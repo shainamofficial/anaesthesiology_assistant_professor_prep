@@ -1,0 +1,322 @@
+{
+  "id": "palliative-pain",
+  "domain": "palliative",
+  "order": 4,
+  "title": "Pain management in palliative care: practical opioid use",
+  "priority": "must",
+  "summary": "Show that you can start, titrate, convert and rotate opioids safely at the bedside, recognise toxicity, choose drugs in renal failure, add the right adjuvant for neuropathic and bone pain, and know when to call for an intervention.",
+  "highYield": [
+    "Start oral **immediate-release morphine 5 mg every 4 hours** in an opioid-naive adult (**2.5 mg** in the frail, elderly or renally impaired), with the same dose as needed for breakthrough; always co-prescribe a **laxative** and offer an antiemetic for the first week.",
+    "Titrate every 24-48 hours by adding the breakthrough doses used to the regular dose, or by **30-50%** increments; there is no ceiling dose, only the dose limited by adverse effects.",
+    "**Breakthrough (rescue) dose** is conventionally **one-sixth of the 24-hour dose** (about 10-15%), repeated after an hour orally if needed.",
+    "**Oral to subcutaneous morphine is 2:1** (some guidance uses 3:1 for intravenous); the 24-hour subcutaneous dose goes into a syringe driver as a continuous infusion.",
+    "**Fentanyl patch 25 micrograms/hour is roughly 60 mg oral morphine per 24 hours** (EAPC 100:1 ratio); onset 12-24 hours, steady state after about 72 hours, depot persists about a day after removal; not for unstable pain or opioid-naive patients.",
+    "**Opioid toxicity**: drowsiness, myoclonus, pin-point pupils, hallucinations, delirium, hyperalgesia; look for renal failure, dehydration, infection or a recent dose rise. Reduce or rotate rather than reflexly give naloxone.",
+    "**Rotation**: calculate the equianalgesic dose and **reduce by 25-50%** for incomplete cross-tolerance.",
+    "**Renal failure**: prefer **fentanyl, buprenorphine or methadone**; avoid morphine and codeine (active glucuronides accumulate); hydromorphone and oxycodone with dose reduction and caution.",
+    "**Methadone**: mu-agonist plus NMDA antagonism, long and variable half-life, QT prolongation, CYP interactions; conversion ratio rises with the previous morphine dose; specialist use.",
+    "Adjuvants: amitriptyline, gabapentinoids or duloxetine for neuropathic pain; **single 8 Gy fraction radiotherapy**, bisphosphonate or denosumab, NSAID and dexamethasone for bone pain. Refer early for coeliac plexus neurolysis in pancreatic cancer and for intrathecal therapy when systemic opioids fail."
+  ],
+  "deep": [
+    {
+      "h": "Assessment before prescribing",
+      "p": [
+        "Cancer pain is usually several pains. For each one record site, radiation, character, intensity, time course, exacerbating and relieving factors, effect on sleep and function, and previous analgesics with doses and response. Classify by mechanism: nociceptive somatic (bone, soft tissue), nociceptive visceral (capsular stretch, obstruction), neuropathic (plexus or cord involvement, chemotherapy neuropathy) and mixed. Identify incident pain (on movement), end-of-dose failure and spontaneous breakthrough pain separately, because the remedies differ.",
+        "Examine, including neurology. New severe back pain in a patient with cancer is spinal cord compression until excluded. Assess mood, meaning and family concerns: the total pain framework applies. The Edmonton Classification System for Cancer Pain identifies features that predict difficult pain: neuropathic mechanism, incident pain, psychological distress, addictive behaviour and impaired cognition."
+      ],
+      "list": [
+        "Intensity tools: numerical rating scale 0-10, verbal descriptor scale, faces scale; in cognitive impairment use an observational scale such as PAINAD.",
+        "Neuropathic screening: DN4 or LANSS.",
+        "Set a realistic goal with the patient: sleep without pain first, then comfort at rest, then comfort on movement."
+      ]
+    },
+    {
+      "h": "Framework: WHO ladder and what current guidelines say",
+      "p": [
+        "The WHO analgesic ladder (1986) and its principles (by the mouth, by the clock, by the ladder, for the individual, with attention to detail) remain the teaching framework. The **WHO 2018** guidelines for cancer pain in adults and adolescents treat the ladder as a general guide rather than a strict protocol: analgesia should be started with paracetamol, an NSAID or an opioid, alone or in combination, according to clinical assessment and pain severity, and any opioid may be used for maintenance.",
+        "**ESMO 2018** accepts low-dose strong opioid as an alternative to weak opioids for moderate pain. The supporting trial is Bandieri et al. (J Clin Oncol 2016): low-dose oral morphine (up to 30 mg/day) gave better and faster pain relief than weak opioids in opioid-naive patients with moderate cancer pain, with similar tolerability. In India this is practical too, because tramadol has a ceiling, variable CYP2D6 activation, serotonergic interactions and seizure risk, and codeine is a prodrug. **EAPC 2012** (Caraceni et al., Lancet Oncology) recommends oral morphine, oxycodone or hydromorphone as equivalent first-choice step 3 opioids."
+      ]
+    },
+    {
+      "h": "Starting and titrating oral morphine",
+      "list": [
+        "**Preparations in India**: immediate-release tablets (commonly 10 mg, also higher strengths) and modified-release tablets (10, 30, 60 mg); oral solution is prepared in some centres. Injection 10 or 15 mg/mL.",
+        "**Opioid-naive adult**: morphine IR 5 mg four-hourly with 5 mg as needed. Frail, elderly, cachectic or eGFR below about 30: 2.5 mg, six- to eight-hourly intervals, or choose another opioid.",
+        "**Already on a weak opioid** at full dose (for example tramadol 400 mg/day): start morphine IR 10 mg four-hourly.",
+        "A double dose at bedtime to avoid a 2 am dose is traditional; a randomised crossover trial (Todd et al., Palliative Medicine 2002) did not find it superior to regular four-hourly dosing, so it is a convenience rather than evidence-based.",
+        "**Review at 24-48 hours**: total the regular and rescue doses used in the previous 24 hours, divide by six for the new four-hourly dose, and reset the rescue dose. Alternatively raise by 30-50%.",
+        "**Convert to modified release** once stable: the same 24-hour dose divided twelve-hourly, keeping IR morphine at one-sixth of the daily dose for breakthrough. EAPC accepts starting titration with either IR or MR formulations.",
+        "**Always**: stimulant laxative with or without softener from day one; antiemetic available for the first 5-7 days (haloperidol 0.5-1.5 mg at night or metoclopramide 10 mg three times daily); warn about transient drowsiness for a few days; advise against driving until stable.",
+        "**Explain**: morphine is being started because of pain severity, not because death is near; tolerance to nausea and drowsiness develops in days, never to constipation."
+      ]
+    },
+    {
+      "h": "Routes, syringe drivers and conversions",
+      "p": [
+        "Change route when the patient cannot swallow, is vomiting, has bowel obstruction, is in the last days of life or has poor absorption. Subcutaneous is preferred to intravenous outside the ICU: it is simple, can be managed at home through an indwelling butterfly or cannula, and continuous subcutaneous infusion (CSCI) by a portable syringe driver avoids peaks and troughs. Where drivers are unavailable, four-hourly subcutaneous boluses through an indwelling line are an accepted substitute. Intramuscular injections have no place.",
+        "Conversion ratios are approximations with wide individual variability. They are a starting point, not a prescription; review within 24 hours."
+      ],
+      "table": {
+        "head": ["From oral morphine to", "Approximate ratio (oral morphine : target)", "Example for 60 mg oral morphine/day"],
+        "rows": [
+          ["Morphine SC or IV", "2:1 (3:1 is used for IV in some guidance)", "30 mg SC over 24 h; rescue 5 mg SC"],
+          ["Oral oxycodone", "1.5:1", "40 mg/day"],
+          ["Oral hydromorphone", "5:1 (EAPC)", "12 mg/day"],
+          ["Transdermal fentanyl", "100:1 (EAPC)", "25 micrograms/hour patch"],
+          ["Transdermal buprenorphine", "About 75:1 (EAPC)", "35 micrograms/hour patch"],
+          ["Oral tramadol", "1:10 (tramadol is one-tenth as potent)", "Not a sensible step down; shown for conversion upwards: tramadol 400 mg ~ morphine 40 mg"],
+          ["Oral tapentadol", "About 1:2.5 to 1:3", "150-200 mg/day"],
+          ["Oral methadone", "Dose-dependent, see below", "Specialist calculation"]
+        ]
+      },
+      "list": [
+        "**Starting a fentanyl patch**: only for stable pain on a known opioid dose. Apply to clean, dry, hairless skin; continue the previous opioid for the first 12 hours (give the last 12-hourly MR dose with the patch, or continue IR morphine four-hourly for 12 hours); change every 72 hours; provide IR morphine for breakthrough. Fever and external heat increase absorption. Cachexia may reduce absorption.",
+        "**Stopping a patch**: a depot persists with a terminal half-life of roughly 17 hours or more; start the next regular opioid cautiously after about 12 hours and rely on rescue doses in between.",
+        "**In the dying patient on a patch**: leave the patch in place and add a subcutaneous infusion for the extra requirement rather than converting at an unstable time."
+      ]
+    },
+    {
+      "h": "Breakthrough and incident pain",
+      "list": [
+        "Definition (Davies et al.): a transient exacerbation of pain that occurs spontaneously or in relation to a predictable or unpredictable trigger despite relatively stable and adequately controlled background pain.",
+        "Typical episode: peaks within minutes, lasts about 30 minutes; oral morphine takes 30-40 minutes to work, so it suits predictable incident pain (give 30 minutes before dressing or movement) more than spontaneous flares.",
+        "Dose: one-sixth of the daily dose is the conventional start; evidence shows the effective rescue dose correlates poorly with background dose, so titrate it individually.",
+        "More than three or four rescue doses a day means the background dose needs review; pain returning before each MR dose is end-of-dose failure and needs a higher dose or shorter interval, not more rescues.",
+        "Transmucosal fentanyl preparations have faster onset but limited availability and cost in India; subcutaneous or intravenous morphine is the practical rapid option in hospital.",
+        "Incident bone pain: think radiotherapy, orthopaedic fixation, vertebral augmentation, a nerve block or neuraxial technique rather than ever-higher background opioid."
+      ]
+    },
+    {
+      "h": "Adverse effects, toxicity and rotation",
+      "table": {
+        "head": ["Problem", "Features", "Management"],
+        "rows": [
+          ["Constipation", "Universal, no tolerance", "Senna or bisacodyl with or without lactulose or macrogol from the start; titrate laxative with opioid"],
+          ["Nausea", "About a third, usually first week", "Haloperidol 0.5-1.5 mg at night or metoclopramide 10 mg three times daily; stop after a week if settled"],
+          ["Sedation", "First days or after dose rise", "Usually resolves; exclude other causes; reduce dose if persistent"],
+          ["Neurotoxicity", "Myoclonus, vivid dreams, hallucinations, delirium, hyperalgesia and allodynia", "Check renal function and calcium, hydrate, reduce dose by a third or rotate; low-dose haloperidol for hallucinations; a benzodiazepine for myoclonus if needed"],
+          ["Respiratory depression", "Rate below 8/min with reduced consciousness and pin-point pupils", "Stop opioid; titrated low-dose naloxone only if life-threatening (see emergencies topic)"],
+          ["Pruritus, urinary retention, sweating, dry mouth", "Less common orally than neuraxially", "Symptomatic treatment; consider switch"],
+          ["Endocrine and immune effects", "Hypogonadism with long-term use", "Relevant to survivors and chronic non-cancer pain"]
+        ]
+      },
+      "p": [
+        "Opioid rotation (switching) is indicated for intolerable adverse effects despite adequate analgesia, inadequate analgesia despite escalation with adverse effects, renal failure, or need for a different route. Calculate the total 24-hour dose including rescues, convert using a published ratio, reduce by 25-50% for incomplete cross-tolerance (less reduction if pain is uncontrolled, more if the patient is frail, on a high dose or switching to methadone), prescribe a rescue, and review within 24 hours.",
+        "Opioid-induced hyperalgesia should be suspected when pain worsens and spreads with dose escalation, often with allodynia and myoclonus. The response is dose reduction, rotation and an NMDA-acting agent such as methadone or ketamine, not further increases."
+      ]
+    },
+    {
+      "h": "Renal and hepatic impairment",
+      "table": {
+        "head": ["Opioid", "Issue in renal failure", "Recommendation"],
+        "rows": [
+          ["Morphine", "Morphine-6-glucuronide (active) and morphine-3-glucuronide (neuroexcitatory) accumulate", "Avoid if eGFR below 30; if no alternative, small doses at long intervals"],
+          ["Codeine, dihydrocodeine", "Active metabolites accumulate", "Avoid"],
+          ["Tramadol", "Parent and active metabolite accumulate; seizure risk", "Reduce dose and extend interval; avoid in severe impairment where possible"],
+          ["Oxycodone", "Parent and metabolites partly renally cleared", "Use with caution, reduced dose"],
+          ["Hydromorphone", "Hydromorphone-3-glucuronide accumulates but dialysable", "Caution, reduced dose"],
+          ["Fentanyl, alfentanil", "Inactive metabolites; not dialysed significantly", "Preferred, by patch or infusion"],
+          ["Buprenorphine", "Mainly biliary excretion", "Preferred; transdermal"],
+          ["Methadone", "Faecal excretion; not dialysed", "Suitable in experienced hands"],
+          ["Pethidine", "Norpethidine causes seizures", "Never"]
+        ]
+      },
+      "list": [
+        "Gabapentin and pregabalin are renally cleared: reduce the dose and give after haemodialysis.",
+        "Avoid NSAIDs when there is residual renal function worth preserving; in the last days this concern lapses.",
+        "Severe hepatic impairment: reduced first-pass metabolism raises bioavailability of morphine; lower the dose and lengthen the interval; avoid codeine and tramadol (prodrugs) and avoid paracetamol above about 2-3 g/day."
+      ]
+    },
+    {
+      "h": "Methadone in outline",
+      "list": [
+        "Pharmacology: synthetic mu-agonist, NMDA receptor antagonist, monoamine reuptake inhibitor; oral bioavailability about 80%; highly lipophilic with extensive tissue binding; half-life long and unpredictable (roughly 15-60 hours, longer in some), so accumulation occurs over 5-7 days.",
+        "Metabolism by CYP3A4 and CYP2B6 to inactive metabolites, excreted largely in faeces: useful in renal failure, but many interactions (enzyme inducers such as rifampicin, carbamazepine and phenytoin lower levels; azoles, macrolides and some antiretrovirals raise them).",
+        "QTc prolongation and torsades: baseline ECG, repeat after titration, correct potassium and magnesium, caution with other QT-prolonging drugs.",
+        "Indications: neuropathic or mixed pain poorly responsive to other opioids, opioid neurotoxicity or hyperalgesia, renal failure, need for a low-cost long-acting oral opioid.",
+        "Conversion from morphine is not linear: the higher the previous morphine dose, the more potent methadone is relative to it. Published schemes use ratios of roughly 4:1 for lower daily morphine doses rising to 12:1 or more for high doses. Always start low, limit the initial daily dose, and titrate no faster than every 5-7 days.",
+        "It is an Essential Narcotic Drug and is available in India as tablets and syrup, but only in centres that stock it; prescribe only with training or supervision."
+      ]
+    },
+    {
+      "h": "Adjuvants for neuropathic and bone pain",
+      "table": {
+        "head": ["Drug or measure", "Dose and use", "Notes"],
+        "rows": [
+          ["Amitriptyline", "10-25 mg at night, increase gradually to 50-75 mg", "Anticholinergic effects, arrhythmia risk; avoid in the frail elderly"],
+          ["Gabapentin", "100-300 mg at night, titrate to 900-3,600 mg/day in three doses", "Sedation, dizziness; reduce in renal failure"],
+          ["Pregabalin", "25-75 mg twice daily, up to 300 mg twice daily", "As above; oedema"],
+          ["Duloxetine", "30 mg daily, increase to 60 mg", "Best evidence in chemotherapy-induced neuropathy; nausea"],
+          ["Dexamethasone", "4-8 mg daily for nerve compression, liver capsule pain, bone pain flare; 16 mg for cord compression", "Short courses; review at one week"],
+          ["NSAID", "For example ibuprofen 400 mg three times daily or naproxen 250-500 mg twice daily with gastroprotection", "Renal, gastric and cardiovascular risk"],
+          ["Palliative radiotherapy", "Single 8 Gy fraction for uncomplicated bone metastasis", "Equivalent pain response to multi-fraction regimens with more re-treatment; pain flare can be covered with dexamethasone"],
+          ["Bone-modifying agents", "Zoledronic acid 4 mg IV every 3-4 or 12 weeks; denosumab 120 mg SC every 4 weeks", "Reduce skeletal events; modest analgesic effect; dental check for osteonecrosis; renal dose adjustment for zoledronate; calcium and vitamin D"],
+          ["Ketamine", "Low-dose oral or subcutaneous as a specialist third-line agent", "A large placebo-controlled trial (Hardy et al., J Clin Oncol 2012) found no net benefit as an adjuvant to opioids and more adverse effects; reserve for selected refractory cases"],
+          ["Lidocaine infusion, topical lidocaine", "Selected refractory neuropathic pain", "Limited evidence; monitoring needed for infusion"]
+        ]
+      },
+      "p": [
+        "Combining an opioid with a gabapentinoid gives additive analgesia and additive sedation; start low. Review every adjuvant at two to four weeks and stop it if it has not helped."
+      ]
+    },
+    {
+      "h": "When to refer for an intervention",
+      "list": [
+        "Pancreatic or upper abdominal visceral pain: coeliac plexus or splanchnic neurolysis early, not as a last resort.",
+        "Pelvic visceral pain: superior hypogastric plexus block; perineal pain: ganglion impar block or saddle neurolysis in selected patients.",
+        "Unilateral somatic pain below the neck with limited prognosis, for example mesothelioma: percutaneous cervical cordotomy where available.",
+        "Refractory pain or intolerable opioid toxicity despite rotation: intrathecal or epidural drug delivery (morphine with local anaesthetic, with or without clonidine).",
+        "Vertebral compression fracture pain: vertebroplasty or kyphoplasty; long-bone impending fracture: prophylactic fixation (Mirels score).",
+        "Rib or chest wall pain: intercostal, paravertebral or fascial plane blocks and neurolysis.",
+        "Details of techniques and of cancer pain pharmacology are covered in the pain domain; the palliative point is early referral while the patient is fit enough to benefit."
+      ]
+    }
+  ],
+  "pearls": [
+    "Never write a strong opioid without a laxative and a rescue dose.",
+    "One-sixth of the daily dose for rescue; 2:1 oral to subcutaneous morphine; 25 micrograms/hour fentanyl for about 60 mg oral morphine a day. Say that all ratios are approximate and need review.",
+    "Escalating pain with myoclonus and delirium after dose increases is toxicity or hyperalgesia: check creatinine and calcium, then reduce or rotate.",
+    "Fentanyl patches are for stable pain; do not start one in a pain crisis or in the last 48 hours.",
+    "In renal failure the safe list is fentanyl, buprenorphine and methadone.",
+    "Naloxone is for life-threatening respiratory depression, in small titrated doses; full reversal precipitates agonising pain and withdrawal."
+  ],
+  "guidelines": [
+    { "name": "WHO Guidelines for the pharmacological and radiotherapeutic management of cancer pain in adults and adolescents", "year": "2018", "url": "https://www.who.int/publications/i/item/9789241550390" },
+    { "name": "Fallon M et al. Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines (Ann Oncol)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30052758/" },
+    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index, includes cancer pain and bone health)", "year": "current", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" },
+    { "name": "National Cancer Grid: Guidelines for stocking and dispensing Essential Narcotic Drugs in medical institutions", "year": "2017", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Guidelines-for-stocking-and-Dispensing-ENDs-in-Medical-Institutions.pdf" }
+  ],
+  "videos": [
+    { "title": "Starting and titrating oral morphine for cancer pain", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=starting+titrating+oral+morphine+cancer+pain+palliative+care", "kind": "search" },
+    { "title": "Opioid conversion and rotation in palliative care", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opioid+conversion+rotation+palliative+care+equianalgesic", "kind": "search" },
+    { "title": "Syringe driver set-up for continuous subcutaneous infusion", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=syringe+driver+continuous+subcutaneous+infusion+palliative+care+set+up", "kind": "search" }
+  ],
+  "reading": [
+    "Caraceni A et al. Use of opioid analgesics in the treatment of cancer pain: evidence-based recommendations from the EAPC. Lancet Oncol 2012",
+    "Bandieri E et al. Randomized trial of low-dose morphine versus weak opioids in moderate cancer pain. J Clin Oncol 2016",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, monographs on morphine, fentanyl, methadone and on opioid dose conversion",
+    "Oxford Textbook of Palliative Medicine: chapters on opioid therapy, adjuvant analgesics and interventional approaches",
+    "Indian Primer of Palliative Care: chapter on pain management"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 55-year-old man with metastatic carcinoma of the lung has severe chest wall and back pain despite tramadol 100 mg four times daily and paracetamol. Creatinine is normal. How will you start a strong opioid?",
+      "framework": "Assess and exclude an emergency, then prescribe: drug, dose, rescue, co-prescriptions, explanation, review and titration.",
+      "answer": [
+        "I take a pain history for each site, examine for spinal tenderness and neurological deficit, and arrange imaging if cord compression is possible.",
+        "I stop tramadol and start immediate-release oral morphine 10 mg every four hours, because he is already on a full-dose weak opioid, with 10 mg as needed for breakthrough up to hourly.",
+        "I continue paracetamol, consider an NSAID with gastroprotection for bone pain, and co-prescribe senna or bisacodyl nightly plus an antiemetic available for the first week.",
+        "I explain to him and the family why morphine is used, expected drowsiness for a few days, and that it does not mean the end is near.",
+        "At 24 to 48 hours I add up regular and rescue use, set a new four-hourly dose and rescue at one-sixth of the daily total.",
+        "Once stable I convert to modified-release morphine twelve-hourly with immediate-release for breakthrough.",
+        "In parallel I refer for palliative radiotherapy to painful bone metastases and consider a block if chest wall pain is focal."
+      ],
+      "pitfalls": ["Starting a fentanyl patch for uncontrolled pain", "No laxative or rescue", "Missing cord compression"],
+      "followups": ["What if he vomits every dose?", "How would you convert to a syringe driver?", "He becomes drowsy and twitchy on day five. What now?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A woman with carcinoma cervix on modified-release morphine 90 mg twice daily becomes drowsy with myoclonic jerks and visual hallucinations. Her pain is worse. What is going on and what will you do?",
+      "framework": "Name the syndrome, find the precipitant, treat the cause, then adjust the opioid.",
+      "answer": [
+        "This is opioid neurotoxicity, possibly with opioid-induced hyperalgesia, and in carcinoma cervix the likely precipitant is obstructive uropathy with accumulation of morphine glucuronides.",
+        "I check renal function, electrolytes, calcium and look for infection and dehydration; I review recent dose changes and other sedatives.",
+        "If hydronephrosis is confirmed I discuss whether decompression (stent or nephrostomy) fits her goals.",
+        "I hydrate if appropriate and withhold the next morphine dose.",
+        "I rotate to an opioid without active renal metabolites: fentanyl, by subcutaneous infusion if pain is unstable or by patch once stable, at an equianalgesic dose reduced by 25-50%, with a rescue dose prescribed.",
+        "180 mg oral morphine is about 75 micrograms/hour of fentanyl; I would start at about 50 micrograms/hour and titrate.",
+        "Haloperidol in low dose helps hallucinations and a small dose of benzodiazepine helps troublesome myoclonus while metabolites clear; I review at 24 hours and explain to the family that this is drug accumulation, not the final decline."
+      ],
+      "pitfalls": ["Increasing morphine for the worse pain", "Giving a full-dose naloxone bolus", "Not checking renal function"],
+      "followups": ["Which opioids are safe in renal failure?", "What is opioid-induced hyperalgesia?", "How does methadone help in this situation?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you convert a patient from oral morphine to a subcutaneous infusion, and what do you need to know about syringe drivers?",
+      "framework": "Indications, the arithmetic, the rescue dose, set-up and monitoring, and the low-resource alternative.",
+      "answer": [
+        "Indications are inability to swallow, vomiting, bowel obstruction, poor absorption or the last days of life.",
+        "I total the oral morphine taken in 24 hours including rescues and divide by two for the 24-hour subcutaneous dose.",
+        "The rescue dose is one-sixth of the 24-hour subcutaneous dose, given subcutaneously as needed.",
+        "The driver is started when the next oral dose would have been due; after modified-release morphine I start it about when the next dose is due and give a rescue in between if needed.",
+        "I use a fine cannula or butterfly in the anterior chest, abdomen or upper arm, avoiding oedematous or irradiated skin, and check the site, rate and remaining volume at each shift.",
+        "Other drugs can be combined if compatible, usually diluted in water for injection; I check a compatibility reference before mixing.",
+        "If no driver is available, four-hourly subcutaneous boluses through an indwelling line achieve the same result and can be taught to family carers."
+      ],
+      "pitfalls": ["Using a 1:1 conversion", "Forgetting the rescue dose", "Mixing incompatible drugs"],
+      "followups": ["What would you do with an existing fentanyl patch when starting a driver?", "Which drugs are commonly combined with morphine?", "What causes site reactions?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Tell me about methadone for cancer pain. Why is it considered difficult to use?",
+      "framework": "Pharmacology, advantages, hazards, conversion principle, monitoring.",
+      "answer": [
+        "Methadone is a synthetic mu-opioid agonist that also blocks NMDA receptors and inhibits monoamine reuptake, which may help neuropathic pain and hyperalgesia.",
+        "It has high oral bioavailability, no active metabolites and largely faecal excretion, so it suits renal failure, and it is inexpensive.",
+        "Its half-life is long and variable, far longer than its analgesic duration early in treatment, so it accumulates over several days and delayed sedation or respiratory depression can occur.",
+        "It prolongs the QT interval and has many CYP3A4 and CYP2B6 interactions.",
+        "Its potency relative to morphine increases with the prior morphine dose, so fixed ratios are unsafe; published schemes use about 4:1 at low doses up to 12:1 or more at high doses.",
+        "I would use it only with training: baseline ECG, start low, limit the initial dose, titrate no more often than every 5-7 days, and warn the family about late drowsiness.",
+        "It is an Essential Narcotic Drug in India, so an RMI can stock it."
+      ],
+      "pitfalls": ["Quoting a single conversion ratio", "Forgetting QT and interactions"],
+      "followups": ["Which commonly used drugs interact with methadone?", "How does its role in opioid substitution differ?", "What ECG threshold would worry you?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is breakthrough pain and how do you manage it?",
+      "framework": "Definition, subtypes, assessment, pharmacological and non-pharmacological management.",
+      "answer": [
+        "Breakthrough pain is a transient exacerbation of pain occurring despite relatively stable, adequately controlled background pain.",
+        "Subtypes are spontaneous and incident (volitional such as movement, non-volitional such as cough, or procedural); end-of-dose failure is a background dosing problem, not true breakthrough.",
+        "I ask about frequency, onset, duration and triggers; a typical episode peaks in minutes and lasts about half an hour.",
+        "The conventional rescue is immediate-release morphine at one-sixth of the daily dose, titrated individually; for predictable incident pain I give it 30 minutes before the activity.",
+        "For fast-onset episodes, parenteral morphine or a transmucosal fentanyl product, where available, matches the time course better.",
+        "More than three or four rescues a day prompts review of the background dose and of the cause.",
+        "Incident bone pain needs disease-directed measures: radiotherapy, fixation, vertebral augmentation, or a block."
+      ],
+      "pitfalls": ["Treating end-of-dose failure with more rescue doses", "Ignoring non-drug measures"],
+      "followups": ["What is the evidence for the one-sixth rule?", "How do transmucosal fentanyl products differ?", "How would you manage pain during wound dressing?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident to prescribe a fentanyl patch safely?",
+      "framework": "Patient selection, dose calculation, the first 24 hours, counselling, and common errors, taught on a real prescription.",
+      "answer": [
+        "I begin with selection: stable pain on a known opioid dose, difficulty with oral intake or poor adherence, or renal impairment; not for acute, unstable or opioid-naive pain.",
+        "We calculate the dose together from the 24-hour oral morphine equivalent, using 25 micrograms/hour for about 60 mg, rounding down.",
+        "I explain the kinetics: onset 12-24 hours, steady state about 72 hours, so the previous opioid continues for the first 12 hours and rescue morphine is always prescribed.",
+        "Doses are not changed more often than every 72 hours.",
+        "Counselling points: apply to dry hairless skin on the upper trunk or arm, rotate sites, write the date on the patch, avoid heat pads and hot baths, fever increases absorption, fold and dispose of used patches safely away from children.",
+        "On stopping, the depot persists for about a day.",
+        "I finish with errors I have seen: patch started in a pain crisis, two long-acting opioids running together by oversight, and no rescue prescribed; then I watch the resident write one."
+      ],
+      "pitfalls": ["Teaching dose tables without kinetics"],
+      "followups": ["How does a buprenorphine patch differ?", "What would you do with the patch in a dying patient?", "Can patches be cut?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient with carcinoma pancreas has severe epigastric pain radiating to the back on morphine 120 mg a day with marked constipation and drowsiness. What are your options?",
+      "framework": "Optimise what is there, rotate if needed, add adjuvants, and move early to intervention.",
+      "answer": [
+        "I confirm the pain is visceral coeliac-type pain and exclude obstruction, pancreatitis or a vertebral metastasis.",
+        "I optimise laxatives and review other sedating drugs, and check renal and liver function.",
+        "Because adverse effects are dose-limiting, I would not simply escalate; I consider rotation to fentanyl, which is less constipating, at a reduced equianalgesic dose.",
+        "A short trial of dexamethasone and a gabapentinoid may help if there is a neuropathic component from retroperitoneal infiltration.",
+        "The key step is early referral for coeliac plexus neurolysis, percutaneous under imaging or endoscopic ultrasound-guided, which reduces pain and opioid requirement for some months.",
+        "I explain expected benefits and risks: transient hypotension and diarrhoea are common, serious neurological complications are rare.",
+        "If pain remains refractory, intrathecal drug delivery is the next option, and throughout I address fear, mood and the family's understanding of prognosis."
+      ],
+      "pitfalls": ["Leaving neurolysis as a last resort when the patient is too ill", "Ignoring opioid adverse effects"],
+      "followups": ["What agent and volume are used for coeliac neurolysis?", "What is the evidence that the block affects survival?", "How would you manage diarrhoea after the block?"]
+    }
+  ]
+}

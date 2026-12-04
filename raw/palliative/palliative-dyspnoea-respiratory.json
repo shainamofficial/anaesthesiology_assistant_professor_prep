@@ -1,0 +1,292 @@
+{
+  "id": "palliative-dyspnoea-respiratory",
+  "domain": "palliative",
+  "order": 5,
+  "title": "Breathlessness, cough, secretions and haemoptysis",
+  "priority": "must",
+  "summary": "Assess breathlessness as a subjective symptom, treat reversible causes, use non-drug measures and low-dose opioids with an honest account of the recent negative trials, know the limited role of oxygen and benzodiazepines, and manage pleural effusion, death rattle and respiratory support in a goal-directed way.",
+  "highYield": [
+    "Breathlessness is **subjective**: respiratory rate, saturation and blood gases correlate poorly with distress. Measure it with a 0-10 numerical scale or the modified Borg scale; in the non-communicative use the **Respiratory Distress Observation Scale (RDOS)**.",
+    "Treat the treatable first: effusion, infection, bronchospasm, anaemia, heart failure, pulmonary embolism, airway obstruction, SVC obstruction, ascites.",
+    "**Non-drug measures have the best benefit-to-harm ratio**: hand-held **fan** directed at the face, positioning, breathing techniques, pacing, walking aids, pulmonary rehabilitation, anxiety management (breathing-thinking-functioning model).",
+    "**Opioids**: low-dose morphine (opioid-naive: oral **2.5-5 mg four-hourly as needed** or about 10-20 mg modified-release per day; already on opioid: increase by about 25%) is recommended by **ASCO 2021** and **ESMO 2020** for refractory breathlessness in advanced cancer.",
+    "Recent trials in chronic breathlessness are **negative**: Currow 2020 (Thorax), **BEAMS** 2022 (JAMA, COPD) and **MABEL** 2024 (UK) found no improvement in breathlessness with regular low-dose modified-release morphine versus placebo, with more adverse events. Evidence is strongest for short-term use and in the last weeks of life.",
+    "**Oxygen** helps the hypoxaemic; in non-hypoxaemic patients it was no better than room air by nasal cannula (Abernethy, Lancet 2010).",
+    "**Benzodiazepines** are second or third line (no benefit in Cochrane review; more drowsiness); use for associated anxiety or at the end of life (midazolam 2.5-5 mg SC as needed).",
+    "**Malignant pleural effusion**: definitive options are talc pleurodesis or an **indwelling pleural catheter**; TIME2 showed equivalent dyspnoea relief; repeated aspiration is for those with very short prognosis.",
+    "**Death rattle**: explain and reposition first; antimuscarinics (hyoscine butylbromide 20 mg SC, glycopyrronium 0.2 mg SC) work better early; the **SILENCE** trial (JAMA 2021) showed prophylactic hyoscine butylbromide reduced death rattle (13% v 27%).",
+    "**NIV and HFNO** in palliative patients are time-limited trials with a defined goal (reversal, comfort, or buying time); stop if the goal is not met."
+  ],
+  "deep": [
+    {
+      "h": "Mechanism and assessment",
+      "p": [
+        "The American Thoracic Society defines dyspnoea as a subjective experience of breathing discomfort consisting of qualitatively distinct sensations that vary in intensity. It arises from a mismatch between central respiratory drive and afferent feedback from chemoreceptors, mechanoreceptors and the chest wall, processed in limbic and cortical areas, which explains why fear amplifies it and why facial airflow and opioids can reduce it without changing gas exchange. The idea of total dyspnoea parallels total pain.",
+        "Chronic breathlessness syndrome (Johnson et al. 2017) is breathlessness that persists despite optimal treatment of the underlying pathophysiology and results in disability. Episodic breathlessness or a breathlessness crisis is a severe, time-limited exacerbation, often lasting only minutes, which is why slow-onset oral drugs often miss it."
+      ],
+      "list": [
+        "History: onset, triggers, episodes versus continuous, effect on activity, sleep and mood, what the patient fears (commonly suffocation).",
+        "Scales: numerical rating 0-10 for intensity and for unpleasantness, modified Borg, mMRC for functional impact, RDOS when the patient cannot self-report.",
+        "Examination and focused tests guided by goals: saturation, chest ultrasound for effusion, haemoglobin, chest radiograph; CT pulmonary angiography only if the result would change management.",
+        "Prognostic meaning: breathlessness at rest is a component of the Palliative Prognostic Index."
+      ]
+    },
+    {
+      "h": "Reversible causes and disease-directed treatment",
+      "table": {
+        "head": ["Cause", "Palliative-appropriate treatment"],
+        "rows": [
+          ["Pleural effusion", "Aspiration, indwelling pleural catheter or pleurodesis"],
+          ["Pericardial effusion", "Pericardiocentesis or window if prognosis justifies"],
+          ["Central airway obstruction", "Dexamethasone, radiotherapy, bronchoscopic debulking or stent"],
+          ["Lymphangitis carcinomatosa", "Dexamethasone trial, systemic anticancer therapy if appropriate, opioids"],
+          ["Bronchospasm, COPD", "Bronchodilators, short steroid course"],
+          ["Infection", "Antibiotics if they will relieve symptoms and fit goals"],
+          ["Pulmonary embolism", "Anticoagulation if not in the last days"],
+          ["Anaemia", "Transfusion if symptomatic and likely to help function"],
+          ["Heart failure", "Diuretics, optimise medical therapy"],
+          ["Ascites, gross hepatomegaly", "Paracentesis, positioning"],
+          ["SVC obstruction", "Stent, steroids, radiotherapy"],
+          ["Respiratory muscle weakness (MND, cachexia)", "NIV by patient choice, positioning, secretion management"]
+        ]
+      }
+    },
+    {
+      "h": "Non-pharmacological management",
+      "list": [
+        "**Fan**: a hand-held fan directed at the cheeks and nose stimulates trigeminal afferents; a randomised crossover trial (Galbraith et al., J Pain Symptom Manage 2010) showed reduced breathlessness versus fan to the leg. Cheap, safe and suitable for villages without reliable electricity (battery fans).",
+        "Positioning: forward lean with arms supported, high side-lying; for unilateral lung disease, the good lung down if tolerated.",
+        "Breathing techniques: pursed-lip breathing, breathing control, paced activity; recovery-breathing plans for crises.",
+        "Walking aids and energy conservation; pulmonary rehabilitation when fit enough.",
+        "Anxiety and panic management: explanation, relaxation, a written crisis plan, calm carers.",
+        "Breathlessness support services combining these measures improved mastery of breathlessness in a randomised trial (Higginson et al., Lancet Respiratory Medicine 2014).",
+        "Cool room, open window, loose clothing, avoid crowding around the bed."
+      ]
+    },
+    {
+      "h": "Opioids: doses and what the evidence really shows",
+      "p": [
+        "Opioids are thought to reduce ventilatory drive, blunt the central perception of breathlessness and reduce anxiety. Early evidence was positive: a crossover trial of 20 mg modified-release morphine daily in 48 mostly COPD patients reduced breathlessness (Abernethy et al., BMJ 2003), and systematic reviews found a small benefit from oral and parenteral opioids but not nebulised opioids.",
+        "Larger parallel-group trials have not confirmed benefit for regular low-dose morphine in chronic breathlessness: Currow et al. (Thorax 2020, 20 mg/day), the BEAMS trial in COPD (Ekstrom et al., JAMA 2022, 8 or 16 mg/day with possible up-titration) and the UK MABEL trial (2024, 10-20 mg/day for 56 days) showed no improvement in worst breathlessness versus placebo and more constipation, nausea and other adverse events. A dexamethasone trial for cancer dyspnoea (Hui et al., Lancet Oncology 2022) was also negative, with more adverse events.",
+        "How to reconcile this in an interview: the negative trials studied ambulant patients with chronic breathlessness over weeks, mostly non-cancer. Guidelines for advanced cancer (ASCO 2021, ESMO 2020) still recommend a trial of systemic opioid when breathlessness persists despite non-drug measures, and clinical consensus supports opioids for breathlessness at rest in the last days to weeks of life. Prescribe as a monitored individual trial, stop if no benefit, and do not present morphine as proven long-term therapy for COPD breathlessness."
+      ],
+      "table": {
+        "head": ["Situation", "Typical starting regimen", "Comment"],
+        "rows": [
+          ["Opioid-naive, ambulant", "Morphine IR 2.5 mg orally as needed up to four-hourly, or modified-release 10 mg/day titrated to 20-30 mg/day", "Laxative; review in a week; stop if no benefit"],
+          ["Already on morphine for pain", "Increase regular dose by about 25%; rescue dose for breathlessness about 25-50% of the pain rescue dose, titrated", "Tolerance to the dyspnoea effect is not well defined"],
+          ["Cannot swallow or last days", "Morphine 1-2.5 mg SC as needed; 10 mg/24 h by subcutaneous infusion if opioid-naive, titrated", "Combine with midazolam if distress persists"],
+          ["Severe renal impairment", "Fentanyl SC, or very low-dose morphine at long intervals", "Watch for accumulation"],
+          ["Breathlessness crisis", "Parenteral opioid titrated to effect, fan, calm presence; midazolam if panic", "Have a written crisis plan at home"]
+        ]
+      },
+      "list": [
+        "Safety: at these doses, clinically significant respiratory depression has not been demonstrated in trials, including in COPD, but adverse events are more frequent than with placebo. Monitor sedation and respiratory rate after initiation.",
+        "Nebulised opioids are not recommended (no advantage over saline)."
+      ]
+    },
+    {
+      "h": "Oxygen, benzodiazepines, steroids and other drugs",
+      "list": [
+        "**Oxygen**: indicated for symptomatic hypoxaemia (commonly saturation below 90%). In patients with life-limiting illness and PaO2 above 7.3 kPa, oxygen by concentrator was no better than room air by nasal cannula for breathlessness (Abernethy et al., Lancet 2010, 239 patients). Offer a fan first; give a short therapeutic trial of oxygen and continue only if the patient reports benefit. Burdens: cost, immobility, dry nose, fire risk, psychological dependence, and in a hill state the logistics of cylinders and electricity.",
+        "**Benzodiazepines**: a Cochrane review (Simon et al.) found no benefit for breathlessness in advanced disease and more drowsiness. Use when anxiety or panic is prominent or at the end of life: lorazepam 0.5-1 mg sublingually as needed; midazolam 2.5-5 mg SC as needed, 10-30 mg/24 h by infusion. One trial (Navigante 2006) found morphine plus midazolam better than either alone in the last week of life.",
+        "**Corticosteroids**: for specific causes (airway obstruction, lymphangitis, SVC obstruction, radiation pneumonitis, COPD exacerbation), not for non-specific dyspnoea.",
+        "**Bronchodilators and diuretics** when there is a reversible component; nebulised furosemide is not supported by consistent evidence.",
+        "**Mirtazapine and sertraline** have been tested for chronic breathlessness without demonstrated benefit in definitive trials.",
+        "**Palliative sedation** is the last resort for refractory breathlessness in the dying; see the sedation topic."
+      ]
+    },
+    {
+      "h": "Malignant pleural effusion",
+      "p": [
+        "A malignant effusion signals advanced disease; median survival is commonly a few months and varies by tumour (the LENT score uses LDH, ECOG status, neutrophil-to-lymphocyte ratio and tumour type). Treat only if symptomatic. Confirm that breathlessness improves after a first therapeutic aspiration and whether the lung re-expands; a trapped lung will not pleurodese."
+      ],
+      "table": {
+        "head": ["Option", "Best for", "Evidence and notes"],
+        "rows": [
+          ["Therapeutic aspiration (ultrasound-guided, usually up to about 1.5 L at a time)", "Very short prognosis, first diagnostic and symptomatic step", "Recurs in most within weeks; stop if cough or chest discomfort to avoid re-expansion pulmonary oedema"],
+          ["Chest drain and talc slurry pleurodesis", "Expandable lung, prognosis of months, prefers one definitive admission", "Graded talc 4 g; success roughly 70-80%; needs several days in hospital"],
+          ["Thoracoscopic talc poudrage", "Fit patients also needing biopsy", "No clear superiority over slurry in a large UK trial (TAPPS, JAMA 2020)"],
+          ["Indwelling pleural catheter (IPC)", "Trapped lung, failed pleurodesis, preference for home care", "TIME2 (JAMA 2012): equivalent dyspnoea relief to talc; AMPLE (JAMA 2017): fewer hospital days; daily drainage (ASAP) or talc through the catheter (IPC-PLUS, NEJM 2018) raises pleurodesis rates"],
+          ["No drainage, symptom control", "Last days, minimal symptoms", "Opioids, fan, positioning"]
+        ]
+      },
+      "list": [
+        "British Thoracic Society pleural disease guideline 2023 supports patient choice between talc pleurodesis and IPC as first-line definitive management when the lung expands.",
+        "In a rural hill setting the choice hinges on who will drain an IPC at home, catheter and bottle costs, and distance from hospital; training a family member or community nurse can make an IPC feasible."
+      ]
+    },
+    {
+      "h": "Cough and haemoptysis",
+      "list": [
+        "**Cough**: treat cause (infection, effusion, reflux, ACE inhibitor, asthma, endobronchial tumour, aspiration from fistula). Productive cough in a patient able to expectorate: nebulised saline, physiotherapy. Dry or exhausting cough: simple linctus, then an opioid antitussive (codeine linctus, or morphine 2.5-5 mg four-hourly; if already on morphine a further increase adds little). Gabapentin has trial support in refractory chronic cough. Nebulised local anaesthetic is rarely used (aspiration risk, bronchospasm; nil by mouth afterwards).",
+        "**Minor haemoptysis**: review anticoagulants and antiplatelets, treat infection, tranexamic acid 1 g three times daily orally, palliative radiotherapy for bleeding endobronchial tumour (effective in the majority), bronchoscopic therapy or bronchial artery embolisation in selected patients.",
+        "**Massive terminal haemoptysis**: an anticipated catastrophic event in patients with central tumours or cavitation. Plan in advance: dark towels, stay with the patient, bleeding side down if known, and a rapid-acting sedative (midazolam 10 mg IM, IV or buccal) to relieve terror. Details are in the emergencies topic."
+      ]
+    },
+    {
+      "h": "Respiratory secretions at the end of life (death rattle)",
+      "p": [
+        "Noisy breathing from pooled secretions in the hypopharynx and airways occurs in roughly a third to a half or more of dying patients and typically signals death within about a day or two. The patient is usually unconscious and not distressed; the distress is the family's and staff's, so explanation is the first treatment.",
+        "Antimuscarinics do not dry secretions already present, so they work best when started early. A Cochrane review found no drug superior to placebo for established rattle. The SILENCE trial (van Esch et al., JAMA 2021) gave prophylactic subcutaneous hyoscine (scopolamine) butylbromide 20 mg four times daily at the start of the dying phase and reduced death rattle from 27% to 13%."
+      ],
+      "table": {
+        "head": ["Drug", "Dose", "Notes"],
+        "rows": [
+          ["Hyoscine butylbromide", "20 mg SC stat and as needed; 60-120 mg/24 h by infusion", "Does not cross the blood-brain barrier; non-sedating; available in India"],
+          ["Glycopyrronium (glycopyrrolate)", "0.2 mg SC stat and as needed; 0.6-1.2 mg/24 h by infusion", "Non-sedating; familiar to anaesthetists and widely available in India"],
+          ["Hyoscine hydrobromide", "0.4 mg SC as needed; 1.2-2.4 mg/24 h", "Crosses the blood-brain barrier: sedation or paradoxical agitation; limited availability in India"],
+          ["Atropine", "Injection or 1% eye drops sublingually in some protocols", "Central effects and tachycardia; a placebo-controlled trial of sublingual atropine drops showed no benefit"]
+        ]
+      },
+      "list": [
+        "Non-drug: lateral or semi-prone positioning, reduce or stop parenteral fluids and feeds, mouth care; gentle oropharyngeal suction only for visible secretions, since deep suction is distressing and ineffective.",
+        "Distinguish from pulmonary oedema or pneumonia (treat with furosemide or accept as part of dying) and from retained secretions in a conscious patient who is distressed (needs sedation or opioid as well)."
+      ]
+    },
+    {
+      "h": "NIV and high-flow nasal oxygen in palliative patients",
+      "p": [
+        "The Society of Critical Care Medicine task force framework (Curtis et al., 2007) describes three categories of NIV use: life support without preset limits; life support when the patient has declined intubation (success means surviving the reversible episode); and comfort measures only (success means symptom relief or enough alertness to communicate with family). Stating the category before starting prevents drift.",
+        "In patients with end-stage solid tumours and acute respiratory failure, NIV relieved dyspnoea faster and reduced morphine requirement compared with oxygen, particularly in hypercapnic patients (Nava et al., Lancet Oncology 2013). HFNO is better tolerated than a mask, allows eating and speaking, and in a small randomised crossover study both HFNO and BiPAP improved dyspnoea in hypoxaemic patients with advanced cancer (Hui et al., 2013). In MND, NIV improves quality of life and survival in those without severe bulbar dysfunction (Bourke et al., Lancet Neurology 2006)."
+      ],
+      "list": [
+        "Before starting: define the goal, the review time (for example 24-48 hours) and what will be done if it fails; document resuscitation and intubation status.",
+        "Burdens: mask discomfort, claustrophobia, pressure sores, barrier to communication and intimacy, prolonged dying, need for a monitored bed.",
+        "Withdrawal: when the goal is not met or the patient asks, treat anticipated breathlessness with opioid and benzodiazepine first, then remove the interface; prepare the family.",
+        "In India: HFNO consumes large oxygen flows and both tie the patient to hospital; factor this into discussions about preferred place of death."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked about opioids for breathlessness, mention the negative BEAMS and MABEL trials and then explain why guidelines still support an individual trial in advanced cancer and in the dying.",
+    "Oxygen is for hypoxaemia, the fan is for breathlessness.",
+    "Benzodiazepines are not first line for breathlessness; they treat the anxiety that accompanies it.",
+    "TIME2: IPC and talc pleurodesis give equivalent dyspnoea relief; the choice is about preference, lung expansion and hospital days.",
+    "For death rattle, treat the family with explanation; give antimuscarinics early; avoid deep suction.",
+    "NIV in a patient with a do-not-intubate decision is a time-limited trial with a named goal."
+  ],
+  "guidelines": [
+    { "name": "Hui D et al. Management of Dyspnea in Advanced Cancer: ASCO Guideline (J Clin Oncol)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33617290/" },
+    { "name": "Hui D et al. Management of breathlessness in patients with cancer: ESMO Clinical Practice Guidelines (ESMO Open)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7733213/" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life (breathlessness and noisy respiratory secretions)", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" },
+    { "name": "Simon ST et al. Practice review: pharmacological management of severe chronic breathlessness in adults with advanced life-limiting diseases (Palliative Medicine)", "year": "2024", "url": "https://journals.sagepub.com/doi/abs/10.1177/02692163241270945" }
+  ],
+  "videos": [
+    { "title": "Managing breathlessness in palliative care: fan, breathing techniques and opioids", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=managing+breathlessness+palliative+care+fan+opioids+lecture", "kind": "search" },
+    { "title": "Indwelling pleural catheter versus talc pleurodesis for malignant pleural effusion", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=indwelling+pleural+catheter+versus+talc+pleurodesis+malignant+pleural+effusion", "kind": "search" },
+    { "title": "Death rattle and respiratory secretions at the end of life", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=death+rattle+respiratory+secretions+end+of+life+management", "kind": "search" }
+  ],
+  "reading": [
+    "Oxford Textbook of Palliative Medicine: chapters on breathlessness and other respiratory symptoms",
+    "Ekstrom M et al. Effect of regular low-dose extended-release morphine on chronic breathlessness in COPD (BEAMS). JAMA 2022",
+    "Abernethy AP et al. Effect of palliative oxygen versus room air in relief of breathlessness. Lancet 2010",
+    "van Esch HJ et al. Effect of prophylactic subcutaneous scopolamine butylbromide on death rattle (SILENCE). JAMA 2021",
+    "British Thoracic Society Guideline for Pleural Disease 2023: malignant pleural effusion section",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, respiratory section"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 68-year-old man with metastatic lung cancer is breathless at rest. Saturation is 94% on air. He is terrified of suffocating. How do you manage him?",
+      "framework": "Assess the symptom and its causes, treat what is reversible within his goals, then stepwise symptomatic management: non-drug, opioid, anxiolytic, plan for crises.",
+      "answer": [
+        "I ask him to rate the breathlessness and tell me what he fears; I examine and use bedside ultrasound to look for effusion, and check for infection, anaemia, bronchospasm and signs of embolism or airway obstruction.",
+        "I treat whatever is reversible and consistent with his goals, for example aspirating an effusion.",
+        "I sit him forward with arms supported, give him a hand-held fan to the face, teach breathing control and involve the family in a calm routine.",
+        "He is not hypoxaemic, so oxygen is unlikely to help more than airflow; I would offer a brief trial only if he wishes.",
+        "I start low-dose morphine, 2.5 mg orally as needed up to four-hourly, with a laxative, and review response and sedation within 24 to 48 hours.",
+        "For panic I add lorazepam 0.5 mg sublingually as needed.",
+        "I address the fear directly: I tell him we can control breathlessness even if it worsens, write a crisis plan, and document his wishes about hospital admission, ventilation and resuscitation."
+      ],
+      "pitfalls": ["Prescribing oxygen as the main treatment", "Starting with a benzodiazepine", "Not exploring the fear of suffocation"],
+      "followups": ["What is the evidence for opioids in breathlessness?", "What would you do if he were already on 60 mg of morphine a day?", "How would you manage a breathlessness crisis at home in a village?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in the evidence for morphine in chronic breathlessness? Does it change your practice?",
+      "framework": "Summarise the older positive data, then the recent negative trials, then a nuanced practice statement.",
+      "answer": [
+        "Early crossover data, particularly Abernethy 2003 with 20 mg modified-release morphine, and meta-analyses suggested a small benefit.",
+        "Currow and colleagues in Thorax 2020 found no difference between 20 mg/day morphine and placebo in chronic breathlessness.",
+        "BEAMS, published in JAMA in 2022, randomised people with COPD and chronic breathlessness to 8 mg, 16 mg or placebo and found no improvement in worst breathlessness at one week.",
+        "The UK MABEL trial, reported in 2024, tested 10-20 mg/day for 56 days and also found no benefit, with more adverse events in the morphine arm.",
+        "These trials concern ambulant patients with chronic, mostly non-malignant breathlessness treated for weeks.",
+        "So I no longer offer regular long-term low-dose morphine as routine therapy for chronic breathlessness in COPD; I prioritise non-drug measures and disease optimisation.",
+        "I still offer a monitored individual trial in advanced cancer, in line with ASCO 2021 and ESMO 2020, and I use opioids confidently for breathlessness at rest in the last days and weeks of life."
+      ],
+      "pitfalls": ["Being unaware of the negative trials", "Concluding that opioids should never be used for breathlessness"],
+      "followups": ["Why might crossover and parallel trials disagree?", "Is there evidence of respiratory depression at these doses?", "What about benzodiazepines?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A woman with metastatic breast cancer has a recurrent large right pleural effusion, drained twice in six weeks. She lives four hours from the hospital. What do you advise?",
+      "framework": "Confirm benefit and lung expansion, estimate prognosis, lay out options with trade-offs, and tailor to distance and support.",
+      "answer": [
+        "I confirm that drainage relieved her breathlessness and review the post-drainage film or ultrasound for lung re-expansion.",
+        "Her performance status and tumour type suggest a prognosis of months, so repeated aspiration is not a good plan.",
+        "The two definitive options are talc pleurodesis through a chest drain and an indwelling pleural catheter.",
+        "TIME2 showed they relieve breathlessness equally; the catheter means fewer hospital days and suits trapped lung, while pleurodesis avoids living with a catheter but needs an admission of several days and can fail.",
+        "Given the distance, I would explore who could drain a catheter at home, and whether a local nurse or family member can be trained and supplies afforded; if so an IPC lets her stay home.",
+        "If home drainage is not feasible and the lung expands, I would recommend talc slurry pleurodesis during one planned admission.",
+        "Either way I add symptomatic measures and discuss her wider goals and systemic treatment with the oncologist."
+      ],
+      "pitfalls": ["Offering repeated aspiration indefinitely", "Recommending pleurodesis for trapped lung", "Ignoring the home situation"],
+      "followups": ["What is the LENT score?", "What are the complications of an indwelling pleural catheter?", "What dose of talc is used?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A dying patient on your ward has loud rattling breathing. The family is distressed and asks you to suction him. What do you do?",
+      "framework": "Assess the patient, explain to the family, non-drug measures, then drug treatment with its evidence.",
+      "answer": [
+        "I check that he is unconscious and not showing signs of distress such as grimacing or laboured effort, and that this is pooled upper airway secretions, not pulmonary oedema.",
+        "I sit with the family and explain that the noise is air moving over secretions he can no longer clear, that he is not choking and is unaware of it.",
+        "I turn him to a lateral or semi-prone position, review and reduce parenteral fluids and feeds, and ensure mouth care.",
+        "I explain that deep suction is uncomfortable and does not reach the secretions; I would suction only visible secretions in the mouth.",
+        "I give hyoscine butylbromide 20 mg subcutaneously or glycopyrronium 0.2 mg subcutaneously, repeat as needed and add it to the infusion if helpful.",
+        "I am honest that these drugs work best if started early and do not remove secretions already present; the SILENCE trial supports prophylactic use at the start of the dying phase.",
+        "I review after an hour, and stop the drug if it has not helped, while keeping the family informed that death is likely within a day or two."
+      ],
+      "pitfalls": ["Repeated deep suctioning", "Using atropine or hyoscine hydrobromide without considering central effects", "Not talking to the family"],
+      "followups": ["Why is hyoscine butylbromide preferred to hyoscine hydrobromide?", "What did the SILENCE trial show?", "What are the adverse effects of antimuscarinics in a semi-conscious patient?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A patient with end-stage COPD and a documented decision against intubation comes with hypercapnic respiratory failure. Would you offer NIV? What about HFNO in a dying cancer patient?",
+      "framework": "Use the three-category framework, define goals and limits, state when you would not start and how you would stop.",
+      "answer": [
+        "Yes, I would offer NIV in the COPD patient: this is life support with a ceiling of treatment, the second category in the Society of Critical Care Medicine framework, and hypercapnic COPD is where NIV works best.",
+        "Before starting I confirm the decision with the patient or surrogate, define success as reversal of this exacerbation, and set a review at a fixed time.",
+        "If he is not improving or cannot tolerate it, I stop NIV and move to comfort care with opioid and anxiolytic cover.",
+        "For a dying cancer patient, NIV or HFNO is purely a comfort measure, the third category; the goal is relief of breathlessness or enough alertness to speak with family.",
+        "There is trial evidence that NIV relieves dyspnoea faster than oxygen in end-stage cancer and that HFNO is comparable and better tolerated.",
+        "I would not start either if the patient is unconscious and comfortable, if it merely prolongs dying against his wishes, or if it prevents going home when that is the priority.",
+        "I document the category, goals and stopping rule so the night team does not escalate by default."
+      ],
+      "pitfalls": ["Refusing NIV because the patient is 'DNR'", "Starting with no goal or endpoint"],
+      "followups": ["How do you withdraw NIV?", "What are the burdens of HFNO in a resource-limited ward?", "Would you admit this patient to ICU?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is the role of oxygen and of benzodiazepines in breathlessness in palliative care?",
+      "framework": "Oxygen first with the key trial, then benzodiazepines with the review evidence and their legitimate niche.",
+      "answer": [
+        "Oxygen relieves breathlessness in patients who are hypoxaemic, and I prescribe it for symptomatic hypoxaemia.",
+        "In non-hypoxaemic patients with life-limiting illness, Abernethy and colleagues showed in the Lancet in 2010 that oxygen was no better than room air delivered by nasal cannula.",
+        "So for those patients I use a fan and reserve oxygen for a short individual trial, continuing only if the patient feels better.",
+        "Oxygen has burdens: cost, restricted mobility, drying, fire risk and dependence, and at the end of life there is no need to chase saturation numbers.",
+        "Benzodiazepines have not been shown to relieve breathlessness in systematic review and cause drowsiness, so they are not first line.",
+        "I use them when anxiety or panic is driving the symptom, as lorazepam 0.5-1 mg sublingually, or as midazolam 2.5-5 mg subcutaneously in the last days.",
+        "In refractory breathlessness in the dying, midazolam combined with an opioid is standard and may progress to proportionate sedation."
+      ],
+      "pitfalls": ["Titrating oxygen to saturation in a dying patient", "Calling benzodiazepines first-line"],
+      "followups": ["What target saturation would you accept?", "How do you wean oxygen in a dying patient?", "What is the RDOS?"]
+    }
+  ]
+}

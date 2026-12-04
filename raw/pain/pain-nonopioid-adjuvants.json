@@ -1,0 +1,242 @@
+{
+  "id": "pain-nonopioid-adjuvants",
+  "domain": "pain",
+  "order": 4,
+  "title": "Non-opioid analgesics and adjuvants",
+  "priority": "must",
+  "summary": "Know the mechanism, the standard dose, the evidence and the specific harms of each non-opioid, and be able to say which are routine (paracetamol, NSAID, dexamethasone) and which are selective (ketamine, lidocaine, magnesium, alpha-2 agonists, gabapentinoids, duloxetine).",
+  "highYield": [
+    "Routine baseline for almost every operation: **paracetamol plus an NSAID or COX-2 inhibitor**, given regularly, started before or during surgery; the combination is better than either alone.",
+    "Single-dose oral efficacy from the Cochrane overview (Moore et al., 2015), NNT for at least 50% pain relief: ibuprofen 400 mg plus paracetamol 1000 mg about **1.5**; ibuprofen 400 mg about **2.5**; paracetamol 1000 mg about **3.6**; codeine 60 mg about **12**.",
+    "**Paracetamol**: 1 g every 6 hours, maximum 4 g per day in adults; 15 mg/kg per dose. Reduce the daily maximum in low body weight (under 50 kg), malnutrition, chronic alcohol use and hepatic impairment.",
+    "**NSAID harms**: gastrointestinal bleeding, acute kidney injury (hypovolaemia, ACE inhibitor plus diuretic 'triple whammy'), cardiovascular thrombosis (coxibs and diclofenac highest, naproxen lowest), platelet dysfunction (non-selective only), NSAID-exacerbated respiratory disease.",
+    "**Ketamine** (ASRA/AAPM/ASA consensus 2018): sub-anaesthetic bolus up to 0.35 mg/kg and infusion generally not above 1 mg/kg/h outside intensive monitoring; best for painful surgery and opioid-tolerant patients.",
+    "**IV lidocaine** (international consensus, Foo et al., Anaesthesia 2021): bolus not more than 1.5 mg/kg over 10 minutes, infusion not more than 1.5 mg/kg/h for not more than 24 hours, dosed on ideal body weight, with monitoring; the ALLEGRO trial in minimally invasive colorectal surgery did not show faster return of gut function.",
+    "**Gabapentinoids**: Verret et al. (Anesthesiology 2020; 281 trials, 24,682 patients) found no clinically significant analgesic benefit, no prevention of chronic pain, and more dizziness and visual disturbance. Not for routine use.",
+    "**Dexamethasone** 8 mg IV (about 0.1 mg/kg) reduces pain, opioid use and PONV and prolongs nerve blocks; PADDI (NEJM 2021) showed 8 mg did not increase surgical site infection.",
+    "**Dexmedetomidine** 0.5-1 microgram/kg over 10 minutes then 0.2-0.7 microgram/kg/h: opioid sparing, but bradycardia, hypotension and delayed recovery.",
+    "**Magnesium** 30-50 mg/kg bolus with or without infusion: modest opioid sparing; potentiates neuromuscular blockers."
+  ],
+  "deep": [
+    {
+      "h": "Paracetamol",
+      "p": [
+        "Mechanism is central and incompletely understood: inhibition of prostaglandin synthesis in the CNS (peroxidase site of COX), activation of descending serotonergic pathways, and an active metabolite (AM404) acting on TRPV1 and cannabinoid systems. It has negligible peripheral anti-inflammatory action.",
+        "Oral bioavailability is high, so the oral route is as effective as the intravenous route when the gut works; intravenous gives a faster and higher peak and is appropriate intraoperatively or when the patient is nil by mouth. Metabolism is mainly by glucuronidation and sulphation; a small fraction is oxidised by CYP2E1 to NAPQI, which is detoxified by glutathione.",
+        "Dose: adults 1 g every 6 hours, maximum 4 g per day. Intravenous dosing for adults under 50 kg is 15 mg/kg per dose with a maximum of 60 mg/kg per day. Many units cap the daily dose at 3 g in frail, malnourished or chronic alcohol-using patients and in stable chronic liver disease.",
+        "Hazards: tenfold dosing errors with the intravenous preparation in small children, duplication with combination tablets (very common in India, where fixed-dose combinations with tramadol, aceclofenac or diclofenac are widely sold), and hypotension with rapid infusion in the critically ill."
+      ]
+    },
+    {
+      "h": "NSAIDs and COX-2 inhibitors",
+      "p": [
+        "They inhibit cyclo-oxygenase and so reduce prostaglandin-mediated peripheral sensitisation; there is also a spinal action. Opioid sparing is of the order of 30-50% with a reduction in opioid-related nausea and sedation. Unless contraindicated they should be part of every multimodal regimen (Chou et al., APS/ASRA/ASA 2016; PROSPECT).",
+        "Indian formulary examples: ibuprofen 400 mg orally every 8 hours; diclofenac 50 mg orally every 8 hours or 75 mg IV (aqueous formulations permit slow IV bolus or short infusion), maximum 150 mg per day; ketorolac 15-30 mg IV every 6-8 hours for no more than 5 days; celecoxib 200 mg twice daily; etoricoxib 90-120 mg once daily (short course); parecoxib 40 mg IV."
+      ],
+      "table": {
+        "head": ["Risk", "What to say", "Mitigation"],
+        "rows": [
+          ["Gastrointestinal", "Dose and duration dependent; higher with age, previous ulcer, steroids, anticoagulants", "Shortest course, proton pump inhibitor, or a coxib"],
+          ["Renal", "Prostaglandin-dependent perfusion in hypovolaemia, sepsis, heart failure, CKD, with ACE inhibitors, diuretics, contrast, aminoglycosides", "Avoid when eGFR is low or the patient is hypovolaemic; restore volume first; coxibs are not safer for the kidney"],
+          ["Cardiovascular", "All except low-dose aspirin increase thrombotic risk; coxibs and diclofenac most, naproxen least; coxibs contraindicated after CABG", "Avoid in recent MI, stent or stroke; shortest course"],
+          ["Bleeding", "Reversible platelet inhibition with non-selective agents; coxibs spare platelets", "Coxib where surgical bleeding matters (for example tonsillectomy in adults, neurosurgery by local policy)"],
+          ["Respiratory", "NSAID-exacerbated respiratory disease in a minority of asthmatics, especially with nasal polyps", "Ask about previous tolerance; coxibs are usually tolerated"],
+          ["Bone and anastomosis", "Animal data and observational studies suggest harm to fusion and to colorectal anastomoses, mainly with non-selective agents and prolonged high doses; randomised evidence is lacking and inconsistent", "Short courses are accepted by most ERAS programmes; discuss with the surgeon in high-risk anastomoses and spinal fusion"]
+        ]
+      }
+    },
+    {
+      "h": "Ketamine",
+      "p": [
+        "Non-competitive NMDA receptor antagonist (phencyclidine site, use dependent) with additional actions on HCN1, monoamine reuptake and opioid systems. At sub-anaesthetic doses it is anti-hyperalgesic: it attenuates central sensitisation, acute opioid tolerance and opioid-induced hyperalgesia.",
+        "The ASRA/AAPM/ASA consensus guideline (Schwenk et al., 2018) supports sub-anaesthetic ketamine for surgery where severe postoperative pain is expected and for opioid-tolerant or opioid-dependent patients, and suggests it may be considered in sleep apnoea to limit opioids. It advises bolus doses not exceeding 0.35 mg/kg and infusions generally not exceeding 1 mg/kg/h without intensive monitoring. Typical ward practice is far lower, 0.1-0.2 mg/kg/h.",
+        "Contraindications or cautions listed by the consensus: poorly controlled cardiovascular disease, pregnancy, active psychosis, severe hepatic disease (avoid in cirrhosis), and raised intracranial or intraocular pressure.",
+        "Limits of the evidence: Cochrane (Brinck et al., 2018) found reduced pain and opioid consumption of modest size with little increase in CNS adverse events. The PODCAST trial (Avidan et al., Lancet 2017) found that a single intraoperative dose of 0.5 or 1 mg/kg in older adults did not reduce delirium or pain and increased hallucinations and nightmares. Evidence for prevention of chronic post-surgical pain is weak and inconsistent.",
+        "India: ketamine is a Schedule X drug under the Drugs and Cosmetics Rules, so it needs separate storage and records; it is inexpensive and universally available, which makes it the most practical anti-hyperalgesic adjunct here."
+      ]
+    },
+    {
+      "h": "Intravenous lidocaine",
+      "p": [
+        "Proposed mechanisms: sodium channel blockade of ectopic discharge, anti-inflammatory effects on neutrophil priming and cytokines, NMDA and glycinergic effects. Earlier small trials and the Cochrane review (Weibel et al., 2018) suggested less pain, earlier bowel function and shorter stay after abdominal surgery, but concluded that the quality of evidence was low and benefit uncertain.",
+        "The international consensus statement (Foo et al., Anaesthesia 2021) treats it as a high-risk, off-label intervention: obtain informed consent, use ideal body weight, bolus no more than 1.5 mg/kg over 10 minutes, infusion no more than 1.5 mg/kg/h for no more than 24 hours, continuous ECG, pulse oximetry and regular blood pressure in a monitored area, lipid emulsion immediately available, do not use in patients under 40 kg, and do not give within the period that other local anaesthetic techniques (nerve blocks, wound catheters) are active; it recommends an interval of at least 4 hours after a block.",
+        "The large UK ALLEGRO trial of perioperative lidocaine infusion in minimally invasive colorectal resection reported no improvement in return of gut function. Together with the safety concerns this has cooled enthusiasm; current reasonable use is selective: open abdominal surgery where neuraxial and fascial plane techniques are not possible, and opioid-tolerant patients."
+      ]
+    },
+    {
+      "h": "Magnesium and alpha-2 agonists",
+      "list": [
+        "**Magnesium sulphate**: physiological NMDA channel blocker and calcium antagonist. Typical regimen 30-50 mg/kg IV over 15-30 minutes, with or without 6-20 mg/kg/h. Meta-analyses (Albrecht et al., 2013; De Oliveira et al., 2013) show a modest reduction in 24-hour opioid consumption and early pain scores. Prolongs non-depolarising block (monitor quantitatively), causes hypotension and, in renal impairment, toxicity.",
+        "**Clonidine**: alpha-2 to alpha-1 selectivity about 220:1; 1-2 micrograms/kg IV or orally; long half-life; sedation, hypotension.",
+        "**Dexmedetomidine**: selectivity about 1620:1; spinal and locus coeruleus alpha-2A receptors; loading 0.5-1 microgram/kg over 10 minutes then 0.2-0.7 microgram/kg/h. Reduces opioid use and PONV; preserves respiratory drive; bradycardia and hypotension are dose-related; prolongs PACU stay. Useful in bariatric and sleep apnoea patients and as an ICU sedative-analgesic.",
+        "As **block adjuncts**: perineural or IV dexmedetomidine prolongs single-shot blocks by a few hours at the cost of bradycardia and sedation; perineural use is off-label."
+      ]
+    },
+    {
+      "h": "Gabapentinoids: why routine use has been abandoned",
+      "p": [
+        "Gabapentin and pregabalin bind the alpha-2-delta-1 subunit of presynaptic voltage-gated calcium channels and reduce excitatory transmitter release. They are first-line drugs for neuropathic pain. Their perioperative popularity came from small early trials showing opioid sparing.",
+        "Verret et al. (Anesthesiology 2020) pooled 281 randomised trials (24,682 patients): the reduction in pain was below the minimal clinically important difference at 6, 12, 24 and 48 hours; there was no effect on subacute or chronic pain; nausea and vomiting were reduced; dizziness and visual disturbance were increased. The accompanying editorial was titled 'deflating the bubble'.",
+        "Safety signals: the US FDA warned in December 2019 of serious breathing difficulty when gabapentinoids are combined with opioids or used in the elderly or in respiratory disease; a large US cohort (Bykov et al., JAMA Network Open 2020) found more opioid-related adverse events when gabapentinoids were added on the day of surgery.",
+        "Position to state: not routine. Continue them in patients already taking them (abrupt withdrawal is harmful). Consider them selectively where a neuropathic component is likely or other options are exhausted, at reduced dose in the elderly and in renal impairment, and never as an automatic part of an ERAS bundle. PROSPECT and the 2024 Association of Anaesthetists and British Pain Society consensus take the same line."
+      ]
+    },
+    {
+      "h": "Dexamethasone, duloxetine and others",
+      "list": [
+        "**Dexamethasone**: a single intraoperative dose of 8 mg (above 0.1 mg/kg) reduces postoperative pain and opioid consumption (De Oliveira et al., Anesthesiology 2011; Waldron et al., BJA 2013), prevents PONV and prolongs nerve blocks whether given IV or perineurally. PADDI (Corcoran et al., NEJM 2021; 8,725 patients) showed non-inferiority for surgical site infection, including in diabetics, with a transient rise in glucose. It is now a standard PROSPECT component for many procedures.",
+        "**Duloxetine**: SNRI enhancing descending inhibition; 60 mg started before surgery and continued for days to weeks has shown modest reductions in pain and opioid use, mainly after arthroplasty and spinal surgery, in small trials. Evidence is not strong enough for routine use; interactions (tramadol, serotonin toxicity) and nausea matter. Reasonable for patients with central sensitisation features or co-existing depression, in discussion with the pain team.",
+        "**Local anaesthetic infiltration and wound catheters**: the cheapest adjuvant and consistently recommended.",
+        "**Not recommended as routine adjuncts**: cannabinoids, IV or oral methocarbamol-type muscle relaxants, benzodiazepines.",
+        "**Metamizole and nimesulide**: be aware of Indian regulatory history (nimesulide is not permitted in children under 12 years)."
+      ]
+    },
+    {
+      "h": "Putting it together: a tiered approach",
+      "table": {
+        "head": ["Tier", "Components", "Who"],
+        "rows": [
+          ["Basic (everyone)", "Paracetamol, NSAID or coxib, dexamethasone, surgical site infiltration or a regional technique", "All patients without contraindication"],
+          ["Procedure-specific", "The regional technique and adjuncts recommended by PROSPECT for that operation", "Per operation"],
+          ["Selective anti-hyperalgesics", "Ketamine first; dexmedetomidine, magnesium or lidocaine as alternatives", "Major painful surgery, opioid tolerance, chronic pain, sleep apnoea, contraindication to basic analgesics"],
+          ["Rescue", "Opioid by the simplest effective route with monitoring", "Breakthrough pain despite the above"]
+        ]
+      },
+      "p": [
+        "Stacking many sedative adjuncts (the 'kitchen sink' approach) has not been shown to be better than a well-delivered basic regimen and adds interactions and sedation; this is the main criticism of polypharmacy multimodal protocols (Joshi and Kehlet)."
+      ]
+    }
+  ],
+  "pearls": [
+    "Examiners want you to distinguish routine from selective adjuncts and to name the trial that changed practice for gabapentinoids (Verret 2020) and dexamethasone safety (PADDI 2021).",
+    "Lidocaine infusion and a fascial plane block together are a recipe for local anaesthetic toxicity; quote the consensus rule on separation.",
+    "Coxibs spare platelets and the stomach but not the kidney or the heart.",
+    "IV paracetamol is not more effective than oral once the gut is working; this is a cost and stewardship point.",
+    "Ketamine reduces opioid requirement most in those who need most opioid: the opioid-tolerant patient.",
+    "Always check what fixed-dose combination tablets the patient is already taking."
+  ],
+  "guidelines": [
+    { "name": "APS/ASRA/ASA: Management of Postoperative Pain, clinical practice guideline (Chou et al.)", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26827847/" },
+    { "name": "ASRA/AAPM/ASA: Consensus Guidelines on the Use of Intravenous Ketamine Infusions for Acute Pain Management (Schwenk et al.)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29870457/" },
+    { "name": "Verret et al.: Perioperative Use of Gabapentinoids for the Management of Postoperative Acute Pain, systematic review and meta-analysis (Anesthesiology)", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32667154/" },
+    { "name": "Association of Anaesthetists and British Pain Society: Peri-operative pain management in adults, consensus statement", "year": "2024", "url": "https://doi.org/10.1111/anae.16391" },
+    { "name": "ANZCA and FPM: Acute Pain Management: Scientific Evidence, 5th edition", "year": "2020", "url": "https://www.anzca.edu.au/safety-and-advocacy/advocacy/college-publications/acute-pain-management-scientific-evidence" }
+  ],
+  "videos": [
+    { "title": "Non-opioid analgesics and adjuvants in perioperative multimodal analgesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=multimodal+analgesia+non-opioid+adjuvants+ketamine+lidocaine+dexmedetomidine+anaesthesia+lecture", "kind": "search" },
+    { "title": "Perioperative gabapentinoids: the evidence", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+gabapentinoids+evidence+Verret+2020", "kind": "search" }
+  ],
+  "reading": [
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: chapters on NSAIDs and paracetamol, and on non-opioid adjuvants",
+    "Miller's Anesthesia: chapter on acute postoperative pain",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapter on analgesic medicines (free PDF)",
+    "Foo I et al. The use of intravenous lidocaine for postoperative pain and recovery: international consensus statement on efficacy and safety. Anaesthesia 2021",
+    "Schwenk ES et al. Consensus guidelines on intravenous ketamine for acute pain. Regional Anesthesia and Pain Medicine 2018 (open access on PMC)",
+    "ASRA Pain Medicine News 2022: 'Curb your enthusiasm: should gabapentinoids be a routine component of multimodal analgesia?'"
+  ],
+  "questions": [
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Do you give pregabalin as premedication for your surgical patients? Justify your practice.",
+      "framework": "State your practice, the evidence that supports it, the harms, and the exceptions.",
+      "answer": [
+        "No, not routinely.",
+        "The best evidence is the 2020 meta-analysis by Verret and colleagues of 281 trials: the reduction in pain scores was below the minimal clinically important difference at every time point, with no reduction in chronic post-surgical pain.",
+        "There were more adverse effects, particularly dizziness and visual disturbance, and observational data and an FDA warning link gabapentinoids with opioids to sedation and respiratory depression, especially in the elderly, in renal impairment and in sleep apnoea.",
+        "They also delay mobilisation, which works against enhanced recovery.",
+        "I continue them in patients already on long-term treatment because of withdrawal.",
+        "I consider them selectively, at low dose, when there is a pre-existing neuropathic component, in opioid-tolerant patients when other adjuncts are unsuitable, or in operations with a high risk of nerve injury, accepting that the evidence is weak.",
+        "My routine baseline is paracetamol, an NSAID, dexamethasone and a regional or infiltration technique, which is what PROSPECT and the 2024 UK consensus recommend."
+      ],
+      "pitfalls": ["Saying 'it is in our ERAS protocol' as the justification", "Not knowing the Verret meta-analysis"],
+      "followups": ["What dose adjustment is needed in renal failure?", "Is there any operation for which PROSPECT has recommended gabapentinoids?", "How do gabapentinoids act?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the risks of NSAIDs in the perioperative period and how you decide whether to prescribe one.",
+      "framework": "Benefit first, then risks by system, then a decision rule and how to mitigate.",
+      "answer": [
+        "NSAIDs are among the most effective analgesics we have and reduce opioid requirement by a third to a half, so my default is to prescribe unless there is a reason not to.",
+        "Renal: I avoid them in hypovolaemia, sepsis, pre-existing kidney disease, heart failure and with nephrotoxins or the ACE inhibitor and diuretic combination.",
+        "Gastrointestinal: risk rises with age, previous ulcer, steroids and anticoagulants; I use the shortest course with a proton pump inhibitor or choose a coxib.",
+        "Cardiovascular: all increase thrombotic risk, coxibs and diclofenac most; I avoid them after recent coronary events and after coronary bypass surgery.",
+        "Bleeding: non-selective drugs inhibit platelets reversibly; where bleeding into a closed space matters I use a coxib or withhold.",
+        "Respiratory: I ask about aspirin-sensitive asthma and nasal polyps.",
+        "Healing: data on bone fusion and anastomotic leak are observational and inconsistent; I limit duration and agree a policy with the surgical team.",
+        "I prescribe for a defined period, usually 3 to 5 days, and review renal function in at-risk patients."
+      ],
+      "pitfalls": ["Blanket avoidance of NSAIDs", "Believing coxibs are renal-safe"],
+      "followups": ["Which NSAID has the lowest cardiovascular risk?", "Would you give ketorolac after tonsillectomy?", "What is the triple whammy?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 45-year-old man on long-term high-dose opioids for chronic pancreatitis is listed for a Frey procedure. The surgeon declines an epidural. Which adjuvants would you use and how?",
+      "framework": "Baseline opioid continuation, basic analgesics, regional alternative, anti-hyperalgesic adjuncts with doses and monitoring, postoperative plan.",
+      "answer": [
+        "I would continue his baseline opioid on the morning of surgery and document the daily oral morphine equivalent, because requirements will be much higher than in a naive patient.",
+        "Basic: IV paracetamol and, if renal function and bleeding risk allow, an NSAID or coxib; dexamethasone 8 mg at induction.",
+        "Regional alternative to an epidural: bilateral subcostal TAP or rectus sheath catheters, or erector spinae catheters, placed with dose calculated on lean weight.",
+        "Ketamine is my first adjunct: a bolus of up to 0.35 mg/kg at induction and an infusion of about 0.1-0.2 mg/kg/h continued for 24 to 48 hours on a monitored ward, as supported by the 2018 consensus guideline.",
+        "I would add dexmedetomidine or magnesium intraoperatively if haemodynamics allow; I would not combine a lidocaine infusion with local anaesthetic catheters.",
+        "Postoperatively: PCA with a higher bolus and continuation of baseline opioid, with sedation scoring, and daily review by the pain team.",
+        "I would plan the step-down and discharge prescription jointly with his long-term prescriber so that the dose returns to baseline or lower."
+      ],
+      "pitfalls": ["Stopping his baseline opioid", "Running lidocaine infusion with fascial plane catheters", "No monitoring plan for ketamine on the ward"],
+      "followups": ["What are the contraindications to ketamine?", "How would you recognise opioid-induced hyperalgesia?", "What ward monitoring does a ketamine infusion need?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is the current status of intravenous lidocaine infusion for postoperative recovery?",
+      "framework": "Rationale, early evidence, consensus safety statement, the large trial, and where it now fits.",
+      "answer": [
+        "The rationale was analgesic, anti-inflammatory and pro-motility effects, and early small trials after abdominal surgery were encouraging.",
+        "The 2018 Cochrane review included many trials but rated the evidence as low quality and the benefits as uncertain.",
+        "In 2021 an international consensus statement in Anaesthesia set safety rules: informed consent for off-label use, ideal body weight, bolus not above 1.5 mg/kg over 10 minutes, infusion not above 1.5 mg/kg/h for a maximum of 24 hours, continuous monitoring, lipid emulsion available, and no concurrent local anaesthetic blocks or infusions.",
+        "The multicentre ALLEGRO trial in minimally invasive colorectal surgery then found no benefit for return of gut function.",
+        "So it is no longer a routine ERAS element for laparoscopic colorectal surgery.",
+        "I would reserve it for open abdominal surgery when neuraxial and fascial plane techniques are not possible, and for selected opioid-tolerant patients, in a monitored bed.",
+        "For our institute I would want a written protocol, pre-filled concentrations and a rule that it stops before any block is placed."
+      ],
+      "pitfalls": ["Quoting only pre-2018 evidence", "Dosing on actual weight in the obese"],
+      "followups": ["How does local anaesthetic toxicity present under general anaesthesia?", "What plasma concentration is considered toxic?", "What is the lipid emulsion dose?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the role of dexamethasone in postoperative analgesia, and is it safe?",
+      "framework": "Effects, dose, block prolongation, safety evidence, cautions.",
+      "answer": [
+        "A single dose given at induction reduces postoperative pain scores and opioid consumption as well as nausea and vomiting, and improves quality of recovery.",
+        "The analgesic effect needs more than about 0.1 mg/kg; 8 mg is the usual adult dose.",
+        "It prolongs peripheral nerve blocks by several hours; intravenous administration achieves most of the effect of perineural use, which remains off-label.",
+        "Safety: the PADDI trial of nearly 9,000 patients found that 8 mg was non-inferior to placebo for surgical site infection, including in patients with diabetes.",
+        "Blood glucose rises transiently, so I monitor glucose in diabetics and still give it unless control is poor.",
+        "Perineal burning occurs with rapid injection in awake patients, so I give it after induction.",
+        "It is a recommended component of most PROSPECT procedure-specific regimens."
+      ],
+      "pitfalls": ["Using 4 mg and expecting an analgesic effect", "Withholding it from all diabetics"],
+      "followups": ["What did PADDI show?", "Would you add it perineurally?", "Does it affect cancer recurrence?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "A junior resident writes 'paracetamol 1 g IV SOS' for every postoperative patient. How would you use this as a teaching moment?",
+      "framework": "Explore reasoning, teach the principle, give a practical rule, check understanding, follow up.",
+      "answer": [
+        "I would ask why that prescription was chosen; it is usually habit, not reasoning.",
+        "Principle one: basic analgesics work by keeping a steady effect, so they are prescribed regularly, not as required.",
+        "Principle two: route follows gut function; oral is equally effective and far cheaper once the patient is drinking.",
+        "Principle three: paracetamol alone is rarely enough; pairing with an NSAID roughly halves the number needed to treat.",
+        "Safety points: weight under 50 kg, liver disease, and hidden paracetamol in combination tablets.",
+        "I would have the resident rewrite the prescription and then audit ten charts on the ward with them the following week.",
+        "The same conversation is a route into the wider idea of multimodal, procedure-specific analgesia."
+      ],
+      "pitfalls": ["Simply correcting the chart without teaching", "Humiliating the resident"],
+      "followups": ["What is the maximum daily dose in a 40 kg adult?", "How does paracetamol work?", "How would you turn this into a departmental audit?"]
+    }
+  ]
+}

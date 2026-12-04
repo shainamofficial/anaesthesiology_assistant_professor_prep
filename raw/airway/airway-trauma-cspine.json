@@ -1,0 +1,262 @@
+{
+  "id": "airway-trauma-cspine",
+  "domain": "airway",
+  "order": 17,
+  "title": "Airway in trauma and cervical spine injury",
+  "priority": "must",
+  "summary": "Explain how cervical immobilisation changes laryngoscopy, what the DAS 2024 cervical spine guideline recommends, and how you would secure the airway in maxillofacial trauma, laryngotracheal injury and burns with inhalational injury.",
+  "highYield": [
+    "**Cervical spine injury** occurs in roughly 2 to 5% of blunt trauma patients, more with head injury and reduced GCS; assume it until cleared (NEXUS, Canadian C-spine rule, CT).",
+    "**Secondary cord injury attributable to intubation is extremely rare**; hypoxia and hypotension are far commoner causes of neurological deterioration. Do not let spinal precautions delay oxygenation.",
+    "**Manual in-line stabilisation (MILS)** reduces movement less than once believed and **worsens laryngoscopic view**: poor view (grade 3 or 4) in about 22% with MILS and 64% with collar, tape and sandbags (Heath, Anaesthesia 1994); it also increases the force applied by the laryngoscope (Santoni 2009).",
+    "**DAS/AoA/BSOA/ICS/NACCS/FPHC/RCEM 2024 guideline** (Wiles et al, Anaesthesia): 23 recommendations from a systematic review and Delphi; evidence generally modest. Themes: jaw thrust rather than head tilt, second-generation SGA, **videolaryngoscopy for intubation**, adjuncts (stylet/bougie), minimise cervical movement, remove at least the anterior collar during airway management, awake intubation only when indicated, no modification of eFONA.",
+    "**Device**: videolaryngoscopy improves glottic view and first-pass success in immobilised necks; hyperangulated blades need less mouth opening and alignment but need a styletted tube. No device has been shown to improve neurological outcome.",
+    "**Awake flexible bronchoscopic intubation** allows neurological check after intubation and positioning but is not proven safer; it suits the cooperative patient with an unstable spine for elective fixation, not the combative head-injured patient.",
+    "**Maxillofacial trauma**: bilateral mandibular fracture (loss of tongue support), Le Fort II/III (midface mobility, base-of-skull fracture), bleeding and swelling. Options: oral intubation with videolaryngoscope and suction, awake techniques, submental intubation, or tracheostomy.",
+    "**Laryngotracheal trauma**: hoarseness, stridor, surgical emphysema, haemoptysis. Avoid cricoid force, blind intubation and positive pressure before the tube is distal to the injury; awake bronchoscopic intubation or awake tracheostomy under local anaesthesia; cricothyroidotomy is unreliable in cricotracheal separation.",
+    "**Burns/inhalational injury**: early intubation for stridor, hoarseness, deep facial or circumferential neck burns, oropharyngeal oedema, reduced GCS, or large burns needing transfer; **uncut tube**; suxamethonium is unsafe from about 24 to 48 hours after the burn; treat CO (100% oxygen) and cyanide (hydroxocobalamin 5 g IV in adults).",
+    "Trauma RSI: reduced-dose ketamine or etomidate, rocuronium 1.2 mg/kg IV, anterior collar open, MILS from below or beside, videolaryngoscope, bougie, capnography, scalpel-bougie-tube kit open."
+  ],
+  "deep": [
+    {
+      "h": "Principles of the trauma airway",
+      "list": [
+        "**Indications for a definitive airway**: obstruction or impending obstruction (maxillofacial injury, haematoma, burns), failure of oxygenation or ventilation, GCS 8 or less or falling, combative patient needing imaging, anticipated course (transfer, surgery), haemorrhagic shock needing surgery.",
+        "**All trauma patients are assumed** to have a full stomach, a cervical spine injury and hypovolaemia.",
+        "**Haemorrhagic shock** makes this a physiologically difficult airway: resuscitate with blood, reduce induction dose (ketamine 0.5 to 1 mg/kg or etomidate 0.1 to 0.2 mg/kg IV), full-dose relaxant, anticipate collapse with positive pressure especially with pneumothorax or tamponade.",
+        "**Head injury**: avoid hypoxia (SpO2 below 90%) and hypotension (SBP below 100 to 110 mmHg depending on age); blunt the pressor response with opioid; target normocapnia.",
+        "**Preparation in the resuscitation bay**: team brief, roles (intubator, assistant, MILS, drugs, cricoid if used), suction x 2, videolaryngoscope, bougie, SGA, FONA kit, checklist.",
+        "**Contaminated airway**: blood and vomit defeat video optics; use two suction units, the SALAD technique (suction-assisted laryngoscopy and airway decontamination) and be ready to revert to direct view through a Macintosh-shaped videolaryngoscope blade.",
+        "**Pre-hospital SGA in situ**: if ventilating well, do not rush to change it; plan exchange under controlled conditions, ideally with bronchoscope and Aintree catheter or videolaryngoscopy."
+      ]
+    },
+    {
+      "h": "Cervical spine biomechanics and the effect of airway manoeuvres",
+      "p": [
+        "During direct laryngoscopy most movement is extension at the occiput-C1 and C1-C2 levels, with less at C2 to C5 and little below. Basic manoeuvres also move the spine: chin lift and head tilt more than jaw thrust, and facemask ventilation as much as laryngoscopy in cadaver models. The magnitudes are a few degrees and a few millimetres in intact and injured cadaveric spines; the clinical relevance to cord injury is unproven.",
+        "Cord injury after intubation is reported only in isolated cases, usually with unrecognised unstable injuries, severe pre-existing canal stenosis or prolonged malposition. Large series of patients with cervical injuries intubated by direct laryngoscopy with MILS show no excess neurological deterioration. The DAS 2024 guideline therefore takes a pragmatic line: minimise movement, but successful oxygenation and intubation take priority."
+      ],
+      "list": [
+        "**Collar**: a rigid collar restricts mouth opening (inter-incisor distance falls substantially) and makes laryngoscopy and SGA insertion harder; open or remove the anterior part for airway management.",
+        "**MILS**: an assistant holds the mastoids and occiput against the trolley without traction, from the head end (crouching beside the intubator) or from the chest facing cephalad. It allows better mouth opening than a collar but still worsens the view compared with the sniffing position.",
+        "**Cricoid force** may displace an unstable mid-cervical injury in theory; evidence is scant; apply with a hand supporting the back of the neck if used, and release if the view is poor.",
+        "**Spinal cord perfusion**: maintain MAP (commonly 85 to 90 mmHg is targeted in acute cord injury) and avoid hypoxia; high cervical lesions bring bradycardia, neurogenic shock and respiratory failure.",
+        "**Suxamethonium** is safe in the first 48 to 72 hours after cord injury; thereafter risk of hyperkalaemia from receptor up-regulation."
+      ]
+    },
+    {
+      "h": "DAS 2024 cervical spine injury guideline: how to quote it",
+      "p": [
+        "Published in Anaesthesia in 2024 (Wiles et al) by a multi-society group (DAS, Association of Anaesthetists, BSOA, ICS, NACCS, Faculty of Pre-Hospital Care, RCEM). A systematic review of literature from 2012 to 2022 found 67 relevant papers; a three-round Delphi produced 23 recommendations. The authors state that supporting evidence was generally modest, with only one moderate and two strong recommendations.",
+        "The recommendations cover pre-oxygenation and facemask ventilation, supraglottic airway device use, tracheal intubation, adjuncts, cricoid force and external laryngeal manipulation, emergency front-of-neck airway, awake tracheal intubation and cervical spine immobilisation, with signposting for pre-hospital and military settings and human factors."
+      ],
+      "list": [
+        "Use **jaw thrust** rather than head tilt and chin lift for airway opening and facemask ventilation.",
+        "If an SGA is needed, use a **second-generation** device.",
+        "Use **videolaryngoscopy** for tracheal intubation where available and the operator is trained; consider a **stylet or bougie** as an adjunct.",
+        "Attempt to **limit cervical spine movement** during airway management, with MILS or other immobilisation; **remove at least the anterior portion of a semi-rigid collar** to improve mouth opening and view.",
+        "Awake tracheal intubation has no proven neurological advantage; choose it for the usual airway indications and patient factors.",
+        "eFONA technique is unchanged: scalpel cricothyroidotomy when required.",
+        "Multidisciplinary planning for extubation and for positioning (for example prone surgery) in confirmed injuries.",
+        "The overriding message: clinicians should not be so preoccupied with spinal movement that they tolerate hypoxaemia or repeated failed attempts."
+      ]
+    },
+    {
+      "h": "Device choice in the immobilised neck: evidence",
+      "table": {
+        "head": ["Device/technique", "For", "Against", "Evidence summary"],
+        "rows": [
+          ["Macintosh direct laryngoscopy with MILS and bougie", "Universal, fast, works with blood", "Worst view; more force and movement", "Long safety record; bougie rescues most grade 3 views"],
+          ["Videolaryngoscope, Macintosh-type blade", "Better view, allows direct view if camera soiled, familiar tube delivery", "Still needs some alignment", "Trials and meta-analyses in simulated immobilisation: higher first-pass success and better view than DL"],
+          ["Videolaryngoscope, hyperangulated or channelled (Airtraq, King Vision, Pentax AWS)", "Least cervical movement and mouth opening needed", "Tube delivery can fail despite good view; stylet needed; blood obscures", "Radiographic studies show less upper cervical motion; DAS 2024 supports VL without mandating blade type"],
+          ["Flexible bronchoscope, awake", "Minimal movement, neurological check afterwards, spontaneous ventilation", "Needs cooperation, time, expertise, clean airway; coughing moves the neck", "No outcome superiority shown"],
+          ["Flexible bronchoscope via SGA, asleep", "Oxygenation maintained, little movement", "Aspiration risk; two-step", "Useful rescue and elective technique"],
+          ["Intubating LMA / second-generation SGA", "Rescue oxygenation in neutral position", "Exerts pressure on upper cervical vertebrae during insertion; aspiration", "Cadaver data show posterior pressure, clinical significance uncertain; accepted as rescue"],
+          ["Lighted stylet", "Neutral head position", "Blind; unreliable with blood or obesity; largely historical", "Small studies only"]
+        ]
+      },
+      "p": [
+        "Bottom line for the viva: 'For an emergency I use RSI with a videolaryngoscope, anterior collar removed and MILS, with a bougie or styletted tube; for an elective cooperative patient with a difficult airway as well as an unstable spine I would consider awake intubation; no technique has been shown to change neurological outcome.'"
+      ]
+    },
+    {
+      "h": "Maxillofacial trauma",
+      "list": [
+        "**Mechanisms of obstruction** (Hutchison's six): posteroinferior displacement of a fractured maxilla; bilateral anterior mandibular fracture with loss of tongue support; teeth, bone, vomit or foreign bodies; haemorrhage; soft tissue swelling; associated laryngeal or tracheal injury.",
+        "**Le Fort classification**: I horizontal (floating palate); II pyramidal (through nasal bridge and infraorbital rims); III craniofacial dysjunction (face separated from skull base). II and III may involve the cribriform plate: CSF rhinorrhoea, relative contraindication to nasal tubes and nasogastric tubes.",
+        "**Immediate measures**: sit up or nurse lateral/prone if spine permits and the patient is conscious, suction, pull the tongue or mandible forward (tongue suture or towel clip), manually disimpact the maxilla, nasal packing or balloon tamponade for bleeding.",
+        "**Mask ventilation** may be impossible because of an unstable face; do not rely on it.",
+        "**Trismus** from pain or masseter spasm usually resolves on induction; mechanical restriction (zygomatic arch fracture impinging on the coronoid, TMJ injury) does not: check imaging.",
+        "**Securing the airway**: awake videolaryngoscopy or bronchoscopy if the patient can cooperate and bleeding is modest; RSI with videolaryngoscope and double suction with the surgeon ready for FONA ('double set-up') in emergencies; awake tracheostomy under local anaesthesia for gross distortion.",
+        "**For definitive fixation** where dental occlusion must be checked: nasal intubation (acceptable under bronchoscopic guidance even with base-of-skull fracture in many units once the fracture pattern is known), **submental intubation** (reinforced oral tube passed through the floor of the mouth, avoiding tracheostomy), retromolar placement, or tracheostomy for prolonged ventilation or panfacial fractures.",
+        "**Postoperative**: intermaxillary fixation needs wire cutters or elastics scissors at the bedside, antiemetics, nasopharyngeal airway, awake extubation."
+      ]
+    },
+    {
+      "h": "Laryngotracheal and penetrating neck injury",
+      "list": [
+        "**Mechanisms**: blunt ('clothesline', dashboard, strangulation, hanging) and penetrating; rare but lethal; often missed because external signs are slight.",
+        "**Signs**: hoarseness or dysphonia, stridor, dyspnoea, subcutaneous emphysema, haemoptysis, loss of laryngeal prominence, pain on swallowing; pneumomediastinum on imaging.",
+        "**Schaefer-Fuhrman grading**: I minor endolaryngeal haematoma without fracture; II oedema/haematoma, minor mucosal disruption, undisplaced fracture; III massive oedema, mucosal tears, exposed cartilage, displaced fracture, cord immobility; IV as III with two or more fracture lines or anterior commissure disruption; V complete laryngotracheal separation.",
+        "**Dangers**: blind intubation or a bougie may create a false passage or complete a partial transection; positive pressure before the cuff is distal to the tear worsens emphysema and can cause total obstruction; cricoid force can disrupt a fractured larynx; muscle relaxation may remove the tone holding a transected airway in line.",
+        "**Stable patient**: CT and flexible nasendoscopy; then awake bronchoscopic intubation with the tube railroaded under vision beyond the injury, or awake tracheostomy under local anaesthesia (preferred for higher grades).",
+        "**Unstable patient**: maintain spontaneous ventilation (ketamine or inhalational induction), intubate under bronchoscopic or videolaryngoscopic vision with a small tube; open tracheal wound can be intubated directly through the wound; surgical tracheostomy low in the neck if the larynx is destroyed. Cricothyroidotomy is relatively contraindicated in laryngeal fracture and useless in cricotracheal separation.",
+        "**Penetrating neck injury** with expanding haematoma: early intubation before distortion; hard signs mandate exploration; consider associated oesophageal and vascular injury.",
+        "Cardiopulmonary bypass or ECMO has been used for major intrathoracic tracheobronchial disruption; lung isolation beyond the tear may be needed."
+      ]
+    },
+    {
+      "h": "Burns and inhalational injury",
+      "list": [
+        "**Three components**: upper airway thermal injury (oedema peaks at 12 to 36 hours, worsened by fluid resuscitation), lower airway chemical injury from smoke (bronchospasm, casts, ARDS), and systemic toxicity (carbon monoxide, cyanide).",
+        "**Risk markers**: fire in an enclosed space, loss of consciousness, facial burns, singed nasal hair, carbonaceous sputum, hoarseness, stridor, dysphagia, oropharyngeal erythema or blistering. Markers indicate need for assessment (nasendoscopy if available) rather than automatic intubation.",
+        "**Intubate early** for stridor, voice change, visible oropharyngeal oedema, full-thickness facial or circumferential neck burns, respiratory distress, GCS reduced, or extensive burns (commonly over 40% TBSA) and before long transfer. Over-triage has costs (ventilator-associated pneumonia, sedation), so reassess rather than intubate by reflex.",
+        "**Technique**: senior operator; RSI with videolaryngoscope, or awake bronchoscopic intubation if obstruction is advanced; **uncut tube** of adequate size (8.0 mm ID in adults where possible for later bronchoscopy), secured with ties not tape; expect facial swelling to add several centimetres.",
+        "**Suxamethonium**: acceptable in the first 24 to 48 hours; thereafter avoid until burns have healed because of hyperkalaemia; resistance to non-depolarising relaxants develops, so doses are larger.",
+        "**Carbon monoxide**: pulse oximetry over-reads; co-oximetry needed; half-life of COHb about 4 to 5 hours in air, about 60 to 90 minutes on 100% oxygen. **Cyanide**: suspect with persistent lactic acidosis and high venous saturation; hydroxocobalamin 5 g IV (adult dose) where available.",
+        "**Later airway problems**: microstomia and neck contractures (mento-sternal contracture may need release under ketamine and local anaesthesia or tumescent technique before intubation; SGA and bronchoscopic techniques), tracheal stenosis, repeated anaesthetics.",
+        "**Bronchoscopy** confirms and grades inhalation injury and clears casts; nebulised heparin with N-acetylcysteine is used in many burn units though evidence is limited."
+      ]
+    },
+    {
+      "h": "Extubation, tracheostomy and documentation in trauma",
+      "list": [
+        "Extubation after prolonged prone spinal surgery or anterior cervical surgery: check for airway oedema (cuff-leak test, direct look), haematoma risk; consider delayed extubation or an airway exchange catheter.",
+        "After anterior cervical fusion with a halo or occipito-cervical fixation, re-intubation is very difficult: plan, equip and document.",
+        "High cervical cord injury (C4 and above) often needs early tracheostomy for weaning and secretion clearance.",
+        "Document pre-intubation neurology where feasible, the technique, immobilisation used, view obtained and any difficulty."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say the sentence: 'hypoxia injures the cord more reliably than laryngoscopy'. DAS 2024 was written to legitimise that priority.",
+    "Know the Heath numbers (22% vs 64% poor view) to justify removing the collar and using MILS.",
+    "Nasal intubation in base-of-skull fracture is a relative, not absolute, contraindication; submental intubation is the elegant alternative to mention.",
+    "In laryngeal trauma: no cricoid, no blind passage, no paralysis before a secured airway, no cricothyroidotomy for separation; tracheostomy under local is the safest answer.",
+    "Burn airway: uncut tube, early decision, suxamethonium only in the first day or two."
+  ],
+  "guidelines": [
+    { "name": "DAS, Association of Anaesthetists, BSOA, ICS, NACCS, FPHC and RCEM: Airway management in patients with suspected or confirmed cervical spine injury (Wiles et al, Anaesthesia)", "year": "2024", "url": "https://das.uk.com/guidelines/cervical-spine-injury/" },
+    { "name": "PubMed record of the 2024 cervical spine injury airway guideline", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38699880/" },
+    { "name": "DAS/ICS/FICM/RCoA Guidelines for the management of tracheal intubation in critically ill adults (trauma and burns sections)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29406182/" },
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "Manual in-line stabilisation and intubation in cervical spine injury", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=manual+in-line+stabilisation+intubation+cervical+spine+videolaryngoscopy", "kind": "search" },
+    { "title": "Submental intubation technique for maxillofacial trauma", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=submental+intubation+technique+maxillofacial+trauma", "kind": "search" }
+  ],
+  "reading": [
+    "Wiles MD et al. Airway management in patients with suspected or confirmed cervical spine injury. Anaesthesia 2024 (open access)",
+    "Crosby ET. Airway management in adults after cervical spine trauma. Anesthesiology 2006 (classic review)",
+    "Heath KJ. The effect of laryngoscopy of different cervical spine immobilisation techniques. Anaesthesia 1994",
+    "ATLS Student Course Manual: airway and ventilatory management chapter",
+    "Miller's Anesthesia: chapters on anaesthesia for trauma and for burn injury; BJA Education articles on maxillofacial trauma and on burns"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 30-year-old motorcyclist with GCS 7, a hard collar in place, facial abrasions and a blood pressure of 90/50 needs intubation in the emergency room. How will you proceed?",
+      "framework": "Priorities, preparation and team roles, drugs, immobilisation and device, failure plan, post-intubation.",
+      "answer": [
+        "Priorities are oxygenation, cerebral and spinal perfusion and control of haemorrhage; I assume a full stomach, cervical spine injury, raised ICP and hypovolaemia.",
+        "Preparation while pre-oxygenating with a tight mask and jaw thrust (and nasal cannula at 15 L/min): two large IV lines, blood running if shocked, monitoring with capnography, two suction units, videolaryngoscope, bougie, second-generation SGA and scalpel-bougie-tube set opened. Team brief with roles.",
+        "Immobilisation: an assistant applies manual in-line stabilisation; I undo the anterior part of the collar and remove head blocks, because the collar limits mouth opening and Heath showed far worse views with collar and tape than with MILS.",
+        "Drugs: ketamine 1 mg/kg (or etomidate 0.2 mg/kg) reduced for shock, fentanyl 1 to 2 micrograms/kg if pressure allows to blunt the ICP response, rocuronium 1.2 mg/kg; vasopressor drawn up. Gentle ventilation if SpO2 falls.",
+        "Laryngoscopy with a videolaryngoscope and bougie or styletted tube as DAS 2024 recommends; cricoid force only if it does not impair the view.",
+        "Failure plan: maximum three attempts, oxygenate between, second-generation SGA, then front-of-neck access.",
+        "After intubation: confirm with waveform capnography, re-apply collar and blocks, target normocapnia and MAP adequate for cerebral perfusion, sedation, orogastric (not nasogastric) tube given facial injury, then CT head, neck and trauma series.",
+        "I would document pre-intubation limb movement and pupils."
+      ],
+      "pitfalls": ["Leaving the collar fully fastened", "Full-dose propofol in shock", "Nasogastric tube with possible skull base fracture"],
+      "followups": ["What does MILS do to your view?", "Is ketamine safe in head injury?", "Would you use cricoid pressure?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is manual in-line stabilisation? Does it protect the cord, and what does it cost you?",
+      "framework": "Describe technique, evidence on movement, evidence on view/force, guideline position.",
+      "answer": [
+        "MILS is manual holding of the head and neck in neutral alignment by an assistant, hands on the mastoid processes and occiput, without traction, from the head end beside the intubator or from the chest, with the front of the collar removed.",
+        "It is intended to counter extension at the occipito-atlanto-axial complex, where most laryngoscopy movement occurs.",
+        "Cadaver and radiographic studies show only a modest reduction in segmental movement, and there is no clinical evidence that it prevents secondary cord injury, which is very rare in any case.",
+        "The cost is a worse laryngoscopic view: Heath found grade 3 or 4 views in about 22% with MILS and 64% with collar, tape and sandbags; and the operator compensates by applying greater force, as shown by Santoni, which may itself transmit to the spine.",
+        "It may prolong intubation and increase failure, and hypoxia is a proven cause of secondary neurological injury.",
+        "The DAS 2024 multi-society guideline advises attempting to limit movement but prioritising effective airway management, removing at least the anterior collar, and using a videolaryngoscope with an adjunct.",
+        "So I use MILS, but I will ask for it to be relaxed if I cannot obtain a view."
+      ],
+      "pitfalls": ["Claiming MILS is proven to prevent cord injury", "Applying traction", "No data"],
+      "followups": ["Where does most movement occur during laryngoscopy?", "Which is worse for the spine, mask ventilation or laryngoscopy?", "What changed with the 2024 guideline?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do the 2024 DAS guidelines on airway management in cervical spine injury recommend?",
+      "framework": "Who, how, how strong, then the main recommendations by heading and the philosophy.",
+      "answer": [
+        "They were produced by DAS with the Association of Anaesthetists, BSOA, ICS, NACCS, the Faculty of Pre-Hospital Care and RCEM, and published in Anaesthesia in 2024 with Wiles as first author.",
+        "Method: systematic review of 2012 to 2022 literature (67 papers) and a three-round Delphi giving 23 recommendations; the authors acknowledge the evidence is modest, with very few strong recommendations.",
+        "Airway opening and mask ventilation: use jaw thrust in preference to head tilt and chin lift.",
+        "SGA: use a second-generation device when one is needed.",
+        "Intubation: use videolaryngoscopy where available with a trained operator, and consider a stylet or bougie.",
+        "Immobilisation: aim to minimise cervical movement, for example with MILS, and remove at least the anterior part of the collar during airway management.",
+        "Awake intubation, cricoid force and eFONA: no spine-specific mandate; use for normal indications; scalpel cricothyroidotomy unchanged.",
+        "The philosophy is pragmatic: the risk of cord injury from airway management is very low, so the priority is safe, effective, first-pass airway management."
+      ],
+      "pitfalls": ["Saying awake fibreoptic intubation is mandated", "Not knowing it is multi-society", "Overstating the strength of evidence"],
+      "followups": ["Why is the evidence so weak?", "Hyperangulated or Macintosh-type blade?", "Does this apply to elective cervical myelopathy surgery?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A young man is brought after a clothesline injury to the neck from a rope while riding a two-wheeler. He is hoarse, has surgical emphysema of the neck and is maintaining SpO2 of 95% on oxygen sitting up. How do you manage his airway?",
+      "framework": "Recognise laryngotracheal injury, list what to avoid, assess, choose awake technique, crisis plan.",
+      "answer": [
+        "Hoarseness with subcutaneous emphysema after blunt anterior neck trauma is laryngotracheal disruption until proven otherwise; it can progress to complete obstruction or separation.",
+        "He is currently stable, so I do nothing that could convert partial into total obstruction: he stays sitting, on humidified oxygen, no sedatives, no positive-pressure mask ventilation, no cricoid force, no blind tube or bougie.",
+        "Call the senior ENT surgeon; if he remains stable, obtain flexible nasendoscopy and CT of the neck and chest with the airway team in attendance, and look for cervical spine, oesophageal and vascular injury.",
+        "Definitive airway in theatre with ENT scrubbed: for significant injury (displaced fracture, mucosal tears, cord immobility) the safest option is awake tracheostomy under local anaesthesia, placed below the injury.",
+        "For lesser injury or if tracheostomy is not immediately feasible: awake flexible bronchoscopic intubation with a small tube advanced under vision past the injury, with minimal sedation and topical anaesthesia given carefully to limit coughing.",
+        "If he deteriorates suddenly: maintain spontaneous ventilation with ketamine, intubate under vision with videolaryngoscope and bronchoscope, or surgeon performs emergency low tracheostomy; cricothyroidotomy is unreliable and if the trachea has separated the distal stump must be grasped in the wound.",
+        "Afterwards ventilate with low pressures, chest radiograph for pneumothorax, and early surgical repair."
+      ],
+      "pitfalls": ["Standard RSI with cricoid pressure", "Relying on cricothyroidotomy", "Sending him to CT unaccompanied"],
+      "followups": ["What is the Schaefer classification?", "Why avoid muscle relaxants?", "What if the trachea is completely transected?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old woman rescued from a house fire has 30% burns including the face, a hoarse voice and soot in the mouth. She is talking. Would you intubate her, and how?",
+      "framework": "Assess risk markers, decide and justify, technique specifics for burns, toxic gases, ventilation.",
+      "answer": [
+        "She has several markers of inhalational injury: enclosed-space fire, facial burns, soot, and above all hoarseness, which indicates laryngeal oedema; oedema will peak over the next 12 to 36 hours and worsen with fluid resuscitation.",
+        "I would intubate early, electively, with senior help, rather than wait for stridor; if nasendoscopy is immediately available it can confirm supraglottic oedema but should not delay.",
+        "Give 100% oxygen for carbon monoxide; send co-oximetry and lactate; consider cyanide toxicity if lactate is high and treat with hydroxocobalamin 5 g IV if available.",
+        "If mouth opening and anatomy are still normal: RSI with ketamine or reduced propofol, rocuronium 1.2 mg/kg (suxamethonium is acceptable in the first 24 hours but offers no advantage), videolaryngoscope, bougie, a smaller tube ready, FONA kit open.",
+        "If there is already significant swelling or stridor: awake bronchoscopic or videolaryngoscopic intubation sitting up.",
+        "Use an uncut tube, 7.5 to 8.0 mm if it passes, to allow for facial swelling and later bronchoscopy; secure with tape ties and re-check daily.",
+        "Then lung-protective ventilation, bronchoscopy to grade injury and clear soot, head-up nursing, Parkland-type fluid resuscitation titrated to urine output, and transfer to a burns unit."
+      ],
+      "pitfalls": ["Waiting for stridor", "Cutting the tube", "Trusting the pulse oximeter with CO poisoning"],
+      "followups": ["When does suxamethonium become dangerous and why?", "How do you diagnose cyanide poisoning?", "How would you manage her airway for contracture release a year later?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with panfacial fractures (Le Fort II and mandible) needs open reduction and internal fixation. What are your airway options, and what is submental intubation?",
+      "framework": "Surgical requirement (occlusion), list options with pros and cons, describe submental technique and complications.",
+      "answer": [
+        "The surgeon needs intermaxillary fixation to check occlusion, so a standard oral tube is in the way; the Le Fort II fracture raises concern about a skull base fracture for nasal tubes; and nasal bone fixation may also be needed.",
+        "Options are nasal intubation, submental intubation, retromolar tube placement, or tracheostomy.",
+        "Nasal intubation under bronchoscopic guidance is acceptable when CT shows the anterior skull base is intact or the fracture is away from the tube path; it is avoided with comminuted naso-orbito-ethmoid fractures or CSF leak.",
+        "Tracheostomy is chosen for prolonged ventilation needs, severe head or chest injury, or anticipated difficult re-intubation, but carries its own morbidity.",
+        "Submental intubation: after standard oral intubation with a reinforced tube with detachable connector, the surgeon makes a 1.5 to 2 cm paramedian submental incision, dissects bluntly through the floor of the mouth close to the lingual surface of the mandible, and pulls the pilot balloon then the tube (connector removed) out through the tunnel; the connector is reattached and the tube sutured.",
+        "It leaves both the oral and nasal fields free and avoids tracheostomy; at the end the tube is pulled back into the mouth for extubation or left for short-term ventilation.",
+        "Complications: tube dislodgement or endobronchial migration during the manoeuvre, damage to the pilot balloon, bleeding, infection, salivary fistula, lingual nerve or duct injury; apnoea time during disconnection must be managed with pre-oxygenation.",
+        "Extubation is planned awake with wire cutters available if fixation remains."
+      ],
+      "pitfalls": ["Declaring nasal intubation absolutely contraindicated", "Not knowing the reinforced tube connector must detach"],
+      "followups": ["How would you secure the airway initially if he is bleeding heavily?", "What are Hutchison's causes of obstruction?", "How do you extubate with intermaxillary fixation?"]
+    }
+  ]
+}

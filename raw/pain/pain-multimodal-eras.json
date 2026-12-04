@@ -1,0 +1,255 @@
+{
+  "id": "pain-multimodal-eras",
+  "domain": "pain",
+  "order": 5,
+  "title": "Multimodal analgesia, ERAS and procedure-specific analgesia (PROSPECT)",
+  "priority": "must",
+  "summary": "Explain multimodal and preventive analgesia, place analgesia within ERAS, and quote PROSPECT recommendations for the common operations instead of offering a generic ladder.",
+  "highYield": [
+    "**Multimodal analgesia** (Kehlet and Dahl, 1993): combine drugs and techniques acting at different sites to improve analgesia and reduce the dose and side effects of each, especially opioids.",
+    "**Pre-emptive** analgesia is about timing (before incision better than after): clinical trials are largely negative. **Preventive** analgesia is about effect outlasting the drug (conventionally beyond 5.5 half-lives) and about covering the whole period of nociceptive input.",
+    "**PROSPECT** (ESRA working group of anaesthetists and surgeons) produces procedure-specific recommendations by systematic review, weighing benefit against invasiveness and risk, and judging interventions against a background of basic analgesia.",
+    "Basic regimen in almost every PROSPECT review: **paracetamol plus NSAID or COX-2 inhibitor, pre- or intraoperatively and continued; dexamethasone; a local or regional technique; opioid for rescue only**.",
+    "Caesarean section: intrathecal morphine 50-100 micrograms; if not used, TAP or quadratus lumborum block or wound infiltration.",
+    "Total knee arthroplasty: adductor canal block plus periarticular local infiltration; femoral nerve block not recommended. Total hip arthroplasty: fascia iliaca block or local infiltration.",
+    "Laparoscopic cholecystectomy: port-site infiltration, low-pressure pneumoperitoneum; no routine TAP. VATS: paravertebral or erector spinae plane block; thoracic epidural not recommended.",
+    "ERAS analgesia goal is functional: **drinking, eating and mobilising** early. Thoracic epidural remains the standard for open major abdominal and thoracic surgery but not for laparoscopic colorectal surgery.",
+    "The 2026 **ASA practice guideline** strongly recommends fascial plane blocks for open cardiothoracic, abdominal, retroperitoneal and pelvic surgery and mastectomy to reduce pain or opioid use in the first 24 hours, while noting low-quality underlying evidence.",
+    "Generic WHO-ladder thinking is inappropriate for acute pain: pain after surgery is most severe at the start, so start high and step down."
+  ],
+  "deep": [
+    {
+      "h": "Concepts: multimodal, pre-emptive, preventive, protective",
+      "p": [
+        "Multimodal (balanced) analgesia targets transduction (NSAIDs, local infiltration), transmission (nerve and neuraxial blocks), spinal modulation (neuraxial opioids, alpha-2 agonists, ketamine) and perception (systemic opioids, paracetamol). The claim is additive or synergistic analgesia with fewer dose-dependent side effects. The evidence is strongest for two-drug basic combinations and for adding a regional technique; evidence that adding a fourth or fifth systemic drug helps is thin.",
+        "**Pre-emptive analgesia** arose from animal work showing that analgesia given before injury prevented central sensitisation better than the same analgesia given after. The systematic review by Moiniche, Kehlet and Dahl (Anesthesiology 2002) found no consistent advantage of pre-incisional over post-incisional timing for systemic drugs or wound infiltration in humans. The reason is that surgical nociceptive input and inflammation continue for days: a single pre-incisional dose cannot cover it.",
+        "**Preventive analgesia** shifts the question from timing to duration and efficacy: an intervention is preventive if it reduces pain or analgesic consumption beyond its expected pharmacological duration. The practical translation is to start before or during surgery and continue through the period of high-intensity input. Regional techniques and NMDA antagonists have the best supportive data, though effect sizes are small."
+      ]
+    },
+    {
+      "h": "Where analgesia sits in ERAS",
+      "p": [
+        "Enhanced Recovery After Surgery pathways (Kehlet's fast-track concept, formalised by the ERAS Society) aim to attenuate the surgical stress response and remove barriers to recovery. Analgesia is one element among about twenty, and it interacts with others: minimally invasive surgery reduces analgesic need; avoiding long-acting sedative premedication, PONV prophylaxis, early feeding and early mobilisation all depend on opioid-sparing analgesia that does not cause motor block or hypotension."
+      ],
+      "list": [
+        "Pre-admission: education and expectation setting, identification of chronic pain and opioid use, optimisation and tapering where possible.",
+        "Intraoperative: basic analgesics before the end of surgery, procedure-specific regional technique, short-acting opioids, dexamethasone, normothermia, goal-directed fluids.",
+        "Postoperative: regular oral basic analgesics from day 0, regional catheter or intrathecal opioid as planned, rescue opioid orally where possible, early removal of drains and catheters.",
+        "Discharge: a time-limited analgesic plan with de-escalation instructions; no automatic long opioid prescriptions.",
+        "ERAS Society colorectal guidance (2018): thoracic epidural for open surgery; for laparoscopic surgery alternatives such as intrathecal opioid, TAP block or wound infusion are preferred because epidural can delay mobilisation and discharge without analgesic advantage beyond the first day.",
+        "Audit of compliance is integral; outcomes improve with compliance above about 70%."
+      ]
+    },
+    {
+      "h": "How PROSPECT differs from generic guidelines",
+      "list": [
+        "Procedure-specific: pain characteristics, consequences and feasible regional techniques differ by operation; evidence from one operation is not extrapolated to another.",
+        "Evidence is interpreted for clinical relevance: a statistically significant difference smaller than about 10 mm on a 100 mm VAS is not counted as benefit.",
+        "Interventions are judged on whether they add anything when basic analgesia (paracetamol and NSAID) is already given; many older positive trials used placebo-only comparators.",
+        "Benefit is balanced against invasiveness and adverse effects; hence simple techniques (surgical wound infiltration) are often preferred to deep blocks.",
+        "Methodology was updated in 2019 (Joshi et al., Anaesthesia) to add a Delphi process and grading.",
+        "Limitations: recommendations age quickly; evidence for many blocks is low quality; outcomes are mostly pain scores in the first 24-48 hours, not function; patient subgroups (opioid tolerant, chronic pain) are poorly represented."
+      ]
+    },
+    {
+      "h": "PROSPECT recommendations for common operations",
+      "p": [
+        "The table gives the core of published PROSPECT guidance. The website is updated regularly (several procedures, including total hip arthroplasty and oncological breast surgery, have recent updates), so check esraeurope.org/prospect before a viva and quote the year."
+      ],
+      "table": {
+        "head": ["Operation (PROSPECT publication)", "Systemic", "Regional or local", "Not recommended or other points"],
+        "rows": [
+          ["Elective caesarean under neuraxial (Roofthooft et al., 2021)", "Oral or IV paracetamol and NSAID after delivery, continued; IV dexamethasone after delivery", "Intrathecal morphine 50-100 micrograms (or diamorphine up to 300 micrograms); if no intrathecal morphine: TAP or quadratus lumborum block, or wound infiltration or infusion", "Joel-Cohen incision, non-closure of peritoneum, abdominal binder, TENS as adjuncts; gabapentinoids and IV ketamine not routinely recommended"],
+          ["Total knee arthroplasty (Lavand'homme et al., 2022)", "Paracetamol, NSAID or coxib, IV dexamethasone", "Adductor canal block plus periarticular local infiltration analgesia", "Femoral nerve block not recommended (quadriceps weakness); intrathecal morphine 100 micrograms only in selected inpatients; gabapentinoids not recommended"],
+          ["Total hip arthroplasty (Anger et al., 2021; update on website)", "Paracetamol, NSAID or coxib, IV dexamethasone", "Single-shot fascia iliaca block or local infiltration analgesia", "Femoral, lumbar plexus and epidural techniques not recommended; intrathecal morphine 100 micrograms may be considered with spinal"],
+          ["Laparoscopic cholecystectomy (Barazanchi et al., 2018)", "Paracetamol, NSAID or coxib, dexamethasone", "Port-site local anaesthetic infiltration; intraperitoneal local anaesthetic as alternative", "Low-pressure pneumoperitoneum, saline lavage and aspiration of gas; TAP block not first line; gabapentinoids only if basic analgesics cannot be given"],
+          ["Video-assisted thoracoscopic surgery (Feray et al., 2022)", "Paracetamol, NSAID or coxib; intraoperative dexmedetomidine if basic analgesics not possible", "Paravertebral block or erector spinae plane block first choice; serratus anterior plane block second choice", "Thoracic epidural not recommended for VATS"],
+          ["Oncological breast surgery (Jacobs et al., 2020; update on website)", "Paracetamol, NSAID or coxib, dexamethasone", "Paravertebral block for major surgery; interpectoral-pectoserratus (PECS) block as alternative; wound infiltration", "The 2020 review also listed preoperative gabapentin; check the updated version"],
+          ["Open liver resection (Dieu et al., 2021)", "Paracetamol, NSAID as appropriate", "Thoracic epidural or bilateral oblique subcostal TAP block; intrathecal morphine as alternative", "Coagulopathy after major hepatectomy affects epidural catheter removal"],
+          ["Tonsillectomy (Aldamluji et al., 2021)", "Paracetamol and NSAID, IV dexamethasone", "Not applicable", "Opioid for rescue only; adjuncts such as honey postoperatively; codeine contraindicated in children"],
+          ["Cardiac surgery via sternotomy (Maessen et al., 2023)", "Paracetamol, NSAID postoperatively where appropriate; intraoperative magnesium and dexmedetomidine", "Parasternal block or surgical site infiltration", "Remifentanil infusion discouraged"]
+        ]
+      }
+    },
+    {
+      "h": "Other current guidance worth quoting",
+      "list": [
+        "**APS/ASRA/ASA 2016** (Chou et al.): 32 recommendations; multimodal analgesia for all; oral over IV opioids when feasible; no routine basal infusion with PCA in opioid-naive adults; site-specific regional techniques; neuraxial analgesia for major thoracic and abdominal surgery.",
+        "**Multisociety guiding principles 2022** (Mariano et al., Regional Anesthesia and Pain Medicine): seven principles agreed by fourteen organisations, covering preoperative evaluation including psychosocial risk and substance use, screening for chronic opioid use, multimodal analgesia with non-pharmacological measures, validated assessment, education, and coordinated discharge planning.",
+        "**Association of Anaesthetists and British Pain Society 2024** consensus: perioperative pain management as a pathway from pre-assessment to after discharge, function-based assessment, immediate-release opioids only, no routine gabapentinoids, de-prescribing at discharge.",
+        "**ASA 2026 practice guideline** on local and regional analgesia: strong recommendations for fascial plane blocks in open cardiothoracic, abdominal, retroperitoneal and pelvic surgery and mastectomy in adults and in open cardiothoracic surgery in children; conditional recommendations for minimally invasive cardiothoracic surgery and open hernia repair. The Task Force itself notes low methodological quality and small single-centre trials.",
+        "**ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020)**: the most comprehensive graded summary of acute pain evidence; free to download."
+      ]
+    },
+    {
+      "h": "Regional technique by type of surgery: a working map",
+      "table": {
+        "head": ["Surgery", "First choice", "Alternatives"],
+        "rows": [
+          ["Open thoracotomy", "Thoracic epidural or paravertebral catheter", "Erector spinae or serratus catheters; intercostal blocks by the surgeon"],
+          ["Open upper abdominal", "Thoracic epidural", "Rectus sheath or subcostal TAP catheters; intrathecal morphine; wound catheters"],
+          ["Laparoscopic abdominal", "Port-site infiltration with or without TAP", "Intrathecal morphine for major resections"],
+          ["Lower limb arthroplasty", "Spinal anaesthesia with motor-sparing block and infiltration", "Catheter techniques for revision or opioid-tolerant patients"],
+          ["Shoulder", "Interscalene block", "Superior trunk or suprascapular plus axillary blocks where diaphragm sparing is needed"],
+          ["Hip fracture", "Fascia iliaca or femoral block from the emergency department onward; PENG block increasingly used", "Spinal with minimal sedation"],
+          ["Rib fractures", "Thoracic epidural or paravertebral", "Serratus anterior or erector spinae catheters"]
+        ]
+      }
+    },
+    {
+      "h": "Controversies and critique",
+      "list": [
+        "Protocol-driven polypharmacy: many ERAS bundles include gabapentinoids, lidocaine, ketamine, magnesium and dexmedetomidine together; there is little evidence for incremental benefit and real potential for sedation, interactions and error.",
+        "Opioid-free as a goal in itself versus opioid-sparing guided by function (see the opioid-free topic).",
+        "Fascial plane blocks: widely adopted, but effect sizes against basic analgesia plus infiltration are small (see fascial plane topic; the CLEVELAND trial found no difference between liposomal bupivacaine, plain bupivacaine and saline TAP blocks).",
+        "Outcome measures: pain scores and morphine milligrams are surrogates; quality of recovery, days alive and at home, and function should be primary outcomes.",
+        "Implementation in India: cost of IV paracetamol, lack of ward monitoring for epidurals and intrathecal opioids, limited ultrasound and trained nurses. Low-cost high-value elements are oral basic analgesics, surgeon-delivered infiltration and written protocols."
+      ]
+    },
+    {
+      "h": "Designing a procedure-specific protocol for a department",
+      "list": [
+        "Pick the five highest-volume operations; write one page for each, based on PROSPECT, adapted to local drugs and monitoring.",
+        "Define the basic regimen as a pre-printed or electronic order set, with contraindication prompts.",
+        "Name the regional technique, who performs it and when, and the fall-back if it is not possible.",
+        "Define rescue analgesia, monitoring and escalation.",
+        "Define the discharge analgesia and de-escalation plan.",
+        "Audit pain on movement, opioid consumption, PONV, mobilisation on day 1 and length of stay; feed back quarterly and revise."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked about analgesia for a specific operation, answer with the PROSPECT regimen for that operation, not with a generic ladder.",
+    "Pre-emptive is timing; preventive is duration beyond 5.5 half-lives. Human evidence for pure pre-emptive timing is negative.",
+    "Thoracic epidural is not recommended by PROSPECT for VATS or by ERAS for laparoscopic colorectal surgery.",
+    "PROSPECT judges benefit over and above paracetamol plus NSAID; that is why many popular adjuncts fail.",
+    "Mention de-escalation and discharge planning; examiners increasingly ask about what happens after day 2.",
+    "Know one criticism of ERAS bundles: the contribution of individual elements is unknown."
+  ],
+  "guidelines": [
+    { "name": "ESRA PROSPECT: procedure-specific postoperative pain management recommendations (regularly updated)", "year": "2026", "url": "https://esraeurope.org/prospect/" },
+    { "name": "PROSPECT methodology (Joshi et al., Anaesthesia 2019), open access", "year": "2019", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6916581/" },
+    { "name": "ERAS Society guidelines (all specialties, free access)", "year": "2026", "url": "https://erassociety.org/guidelines/" },
+    { "name": "ASA Practice Guideline: Perioperative Pain Management Using Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries", "year": "2026", "url": "https://www.asahq.org/standards-and-practice-parameters/practice-guideline-pain-management" },
+    { "name": "Multisociety consensus: guiding principles for acute perioperative pain management (Mariano et al., RAPM)", "year": "2022", "url": "https://doi.org/10.1136/rapm-2021-103083" },
+    { "name": "Association of Anaesthetists and British Pain Society: Peri-operative pain management in adults", "year": "2024", "url": "https://www.britishpainsociety.org/media/resources/files/ANAE16391_jqa_final.pdf" },
+    { "name": "APS/ASRA/ASA: Management of Postoperative Pain (Chou et al.)", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26827847/" }
+  ],
+  "videos": [
+    { "title": "PROSPECT procedure-specific pain management explained", "source": "YouTube search (ESRA)", "url": "https://www.youtube.com/results?search_query=ESRA+PROSPECT+procedure+specific+postoperative+pain+management", "kind": "search" },
+    { "title": "ERAS and multimodal analgesia lecture", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ERAS+multimodal+analgesia+anaesthesia+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "ESRA PROSPECT website: individual procedure summaries and the linked open-access papers in Anaesthesia and the European Journal of Anaesthesiology",
+    "Miller's Anesthesia: chapters on acute postoperative pain and on enhanced recovery",
+    "Barash Clinical Anesthesia: chapter on acute pain management",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020)",
+    "Moiniche S, Kehlet H, Dahl JB. A qualitative and quantitative systematic review of preemptive analgesia for postoperative pain relief. Anesthesiology 2002",
+    "BJA Education articles on enhanced recovery and on procedure-specific analgesia (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the difference between pre-emptive and preventive analgesia? Does either work?",
+      "framework": "Define each, give the evidence, explain why pre-emptive failed, state the practical conclusion.",
+      "answer": [
+        "Pre-emptive analgesia is an analgesic intervention started before the noxious stimulus that is more effective than the same intervention started afterwards; it is a question of timing.",
+        "It came from animal experiments on central sensitisation, but the 2002 systematic review by Moiniche and colleagues found no consistent benefit of pre-incisional timing in humans.",
+        "The explanation is that surgery produces prolonged input from the wound and inflammation; a single early dose wears off while sensitising input continues.",
+        "Preventive analgesia is defined by effect: reduced pain or analgesic use lasting beyond the pharmacological duration of the drug, conventionally 5.5 half-lives, whatever the timing.",
+        "The clinical principle is to provide effective analgesia across the whole period of nociceptive input.",
+        "Evidence is modest but best for regional anaesthesia and for NMDA antagonists; for chronic pain prevention the strongest signals are epidural for thoracotomy and paravertebral block for breast surgery, with low-certainty evidence.",
+        "So I give basic analgesics before the end of surgery for practical reasons and continue them regularly; I do not rely on timing alone."
+      ],
+      "pitfalls": ["Using the terms interchangeably", "Claiming strong evidence for pre-emptive analgesia"],
+      "followups": ["Why 5.5 half-lives?", "Which interventions have preventive effects?", "Does this prevent chronic post-surgical pain?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Plan the analgesia for a 68-year-old woman having a primary total knee replacement in an enhanced recovery programme.",
+      "framework": "Pre, intra, post and discharge, anchored to PROSPECT 2022, with mobilisation as the goal.",
+      "answer": [
+        "The goal is walking with the physiotherapist on the day of surgery, so I want good analgesia without quadriceps weakness or sedation.",
+        "Preoperatively I check renal function, anticoagulants, chronic pain and opioid use, and set expectations.",
+        "Anaesthesia: spinal with a short or intermediate duration local anaesthetic, light or no sedation.",
+        "Systemic: paracetamol and an NSAID or coxib started pre- or intraoperatively and continued regularly, and IV dexamethasone.",
+        "Regional: an ultrasound-guided adductor canal block combined with periarticular local infiltration by the surgeon, which is the PROSPECT recommendation; I avoid a femoral nerve block because of falls.",
+        "I would add an iPACK block only as a local preference, since evidence for added benefit is limited; I would not add intrathecal morphine in a day-zero mobilisation pathway.",
+        "Rescue: immediate-release oral opioid in small doses with sedation scoring.",
+        "Discharge: regular paracetamol and NSAID for a defined period, a small quantity of rescue opioid with a stop date, and written advice."
+      ],
+      "pitfalls": ["Femoral block or epidural in a fast-track pathway", "Routine gabapentinoid", "No discharge plan"],
+      "followups": ["Where exactly do you place an adductor canal block?", "What is in your surgeon's infiltration mixture and how do you keep within dose limits?", "How would this change if she were on warfarin?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is PROSPECT, and how does it differ from other pain guidelines?",
+      "framework": "Who, why, method, distinctive features, limitations.",
+      "answer": [
+        "PROSPECT stands for procedure-specific postoperative pain management; it is a working group of anaesthetists and surgeons under ESRA.",
+        "It exists because pain intensity, its consequences and feasible techniques vary between operations, so generic guidelines are of limited practical help.",
+        "For each operation it performs a systematic review of randomised trials and then a Delphi process to produce graded recommendations.",
+        "It is distinctive in three ways: it discounts differences that are not clinically relevant; it asks whether an intervention adds benefit when basic analgesia with paracetamol and an NSAID is already given; and it weighs benefit against invasiveness and risk.",
+        "It therefore often favours simple techniques such as wound infiltration and recommends against routine adjuncts with weak evidence.",
+        "Recommendations are free on the ESRA website with one-page summaries.",
+        "Limitations are that evidence is often low quality, focused on the first 24 to 48 hours, and silent on special populations; and recommendations need regular updating."
+      ],
+      "pitfalls": ["Confusing PROSPECT with ERAS", "Not being able to quote a single recommendation"],
+      "followups": ["Give me the PROSPECT recommendation for caesarean section.", "Why does PROSPECT not recommend epidural for VATS?", "How would you use PROSPECT in our department?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you introduce procedure-specific analgesia protocols in our institute?",
+      "framework": "Stakeholders, baseline data, protocol design, resources, training, audit cycle.",
+      "answer": [
+        "I would form a small working group with surgery, nursing, pharmacy and anaesthesia, with the head of department's mandate.",
+        "I would collect baseline data for the five highest-volume operations: pain on movement at 24 hours, opioid use, PONV, time to mobilisation and length of stay.",
+        "For each operation I would draft a one-page protocol from PROSPECT adapted to our formulary, costs and ward monitoring; for example oral rather than IV paracetamol once drinking.",
+        "I would turn the basic regimen into a pre-printed order set and agree who does the infiltration or block.",
+        "Resources: ultrasound access, block trolley, preservative-free drugs, and a monitoring chart with sedation scores.",
+        "Training for residents and ward nurses, and a launch with one surgical unit as a pilot.",
+        "Re-audit at three months, present at the departmental meeting, then extend; I would register the audit so that residents can use it for dissertations and publication."
+      ],
+      "pitfalls": ["Imposing a protocol without surgical buy-in", "No baseline measurement", "Ignoring cost and ward staffing"],
+      "followups": ["What would you do if the surgeons refuse NSAIDs?", "Which outcome would you report to the hospital administration?", "How does this link to an acute pain service?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in perioperative pain guidelines in the last few years?",
+      "framework": "List four or five documents with year and one key message each; end with a theme.",
+      "answer": [
+        "In 2022 a US multisociety consensus led by Mariano agreed seven guiding principles for acute perioperative pain, emphasising preoperative risk assessment including substance use, multimodal care and discharge coordination.",
+        "In 2024 the Association of Anaesthetists and British Pain Society published a multidisciplinary consensus on perioperative pain as a whole pathway, with function-based assessment and opioid stewardship.",
+        "PROSPECT continues to add and update procedures; recent ones include total knee arthroplasty, VATS, cardiac surgery and updates for hip arthroplasty and breast surgery.",
+        "In January 2026 the ASA published a practice guideline strongly recommending fascial plane blocks for open cardiothoracic, abdominal and pelvic surgery and mastectomy, while acknowledging low-quality evidence.",
+        "Against that, the CLEVELAND trial found no difference in opioid use between liposomal bupivacaine, plain bupivacaine and saline TAP blocks in abdominal surgery, which shows that the debate on fascial plane blocks is not closed.",
+        "On adjuncts: gabapentinoids are no longer routine, dexamethasone is established as safe, and IV lidocaine has lost ground.",
+        "The common theme is a shift from pain scores to function, safety and what happens after discharge."
+      ],
+      "pitfalls": ["Quoting only guidelines older than ten years", "Uncritical acceptance of a guideline"],
+      "followups": ["How do you reconcile the ASA guideline with the CLEVELAND trial?", "Which of these would change your practice tomorrow?", "Is there any Indian guidance?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is thoracic epidural analgesia still the gold standard for major abdominal surgery?",
+      "framework": "Yes for open in selected patients; no for laparoscopic; give reasons, alternatives and failure rate.",
+      "answer": [
+        "For open upper abdominal and thoracoabdominal surgery in patients with significant respiratory risk, a working thoracic epidural still gives the best dynamic analgesia.",
+        "But it fails or needs adjustment in a substantial minority, causes hypotension that can lead to excess fluid, limits mobility, and carries rare catastrophic complications that NAP3 showed are concentrated in perioperative epidurals.",
+        "For laparoscopic colorectal surgery ERAS guidance does not recommend it: pain is less, and epidurals delay mobilisation and discharge.",
+        "Trials have not shown that epidurals reduce mortality or major morbidity in modern practice.",
+        "Alternatives with a better risk profile include intrathecal morphine with fascial plane or rectus sheath catheters, paravertebral block and wound infusion.",
+        "So I regard it as a selective technique: I offer it for open major surgery when the ward can monitor it, an acute pain service can review it daily, and anticoagulation timing allows.",
+        "The gold standard today is a procedure-specific multimodal plan, of which epidural is one option."
+      ],
+      "pitfalls": ["An absolutist answer either way", "Not mentioning failure rate or ward capability"],
+      "followups": ["What is the incidence of permanent harm after perioperative epidural?", "How would you manage epidural-related hypotension on the ward?", "What do you do when the epidural fails on day 1?"]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "airway-asa-2022",
+  "domain": "airway",
+  "order": 5,
+  "title": "ASA 2022 difficult airway guidelines and comparison of the major algorithms",
+  "priority": "must",
+  "summary": "Explain the ASA 2022 decision tree (when to go awake), its adult algorithm and what changed from 2013, and compare DAS, ASA, AIDAA and the Canadian Airway Focus Group side by side.",
+  "highYield": [
+    "ASA 2022 (Apfelbaum et al., Anesthesiology 2022; 136: 31-81) replaces the 2013 guideline; previous versions 1993, 2003, 2013. Developed with international representation and endorsed by multiple airway societies.",
+    "It covers the **anticipated and unanticipated** difficult airway, adults **and children**, and extubation, unlike DAS which is confined to the unanticipated adult intubation.",
+    "Definition is broad: difficulty or failure with **facemask ventilation, laryngoscopy, supraglottic airway ventilation, tracheal intubation, extubation or invasive airway**.",
+    "**Awake intubation decision tree**: suspected difficult laryngoscopy or intubation **plus** any one of: difficult ventilation (facemask or supraglottic), increased aspiration risk, intolerance of apnoea, or difficulty with emergency invasive airway.",
+    "New emphases in 2022: **limit attempts**, be **aware of the passage of time**, give **supplemental oxygen throughout** including during extubation, **confirm intubation with capnography**, and assess ventilation after every attempt.",
+    "After failed intubation the branch point is whether ventilation is **adequate (non-emergency pathway)** or **inadequate (emergency pathway)**.",
+    "Emergency pathway: call for help, try facemask, supraglottic airway and alternative intubation techniques while preparing an **emergency invasive airway**; options are surgical or needle cricothyrotomy with pressure-regulated ventilation, large-bore cannula cricothyrotomy or surgical tracheostomy; rigid bronchoscopy and ECMO are listed as alternatives.",
+    "ASA gives a **toolbox of options** rather than a single mandated sequence or technique; DAS and AIDAA are more prescriptive.",
+    "**CAFG 2021** (Law et al., Can J Anesth, two parts): part 1 the unconscious patient, part 2 the anticipated difficult airway; adds **physiological and contextual** difficulty and recommends an institutional **airway lead**.",
+    "All four agree on the essentials: assess and plan, pre-oxygenate and keep oxygen flowing, videolaryngoscopy, limit attempts, capnography, declare failure, early front-of-neck access, train as a team."
+  ],
+  "deep": [
+    {
+      "h": "Scope, method and definitions",
+      "p": [
+        "The ASA guideline is a practice guideline based on a systematic literature review, expert consultant and member surveys, and task-force consensus. It makes recommendations in domains rather than only presenting an algorithm: evaluation of the airway, preparation, anticipated difficult airway management, unanticipated and emergency difficult airway management, confirmation of intubation, extubation and follow-up care.",
+        "The definitions matter because examiners ask them. A **difficult airway** is the clinical situation in which anticipated or unanticipated difficulty or failure is experienced by a physician trained in anaesthesia care. Components: difficult facemask ventilation (inadequate seal, excessive leak or resistance), difficult laryngoscopy (no part of the cords visible after multiple attempts), difficult supraglottic airway ventilation, difficult or failed tracheal intubation (multiple attempts or failure), difficult or failed extubation (loss of patency and ventilation after removal of the tube or supraglottic airway), and difficult or failed invasive airway."
+      ]
+    },
+    {
+      "h": "Evaluation and preparation",
+      "list": [
+        "Before every anaesthetic or airway management, take an airway risk assessment by history, records and examination; multiple features should be assessed. Imaging, bedside endoscopy, ultrasound and virtual laryngoscopy or 3D printing are options in selected patients.",
+        "Assess specifically the risk of **aspiration** and of **rapid desaturation**, not only anatomy.",
+        "Preparation: a portable storage unit with difficult airway equipment immediately available; inform the patient; ensure a skilled helper is present or available; pre-oxygenate by facemask; **deliver supplemental oxygen throughout** (nasal cannula, facemask, supraglottic airway, insufflation, high-flow); position optimally; monitor to ASA standards.",
+        "Have a pre-formulated strategy that includes awake intubation, the patient who can be ventilated but not intubated, the emergency situation, and extubation."
+      ]
+    },
+    {
+      "h": "The decision tree: awake or after induction",
+      "p": [
+        "The 2022 guideline introduced a simple decision tool, expanded by Rosenblatt and Yanez (Anesth Analg 2022) into a decision-tree approach. It asks the questions in order."
+      ],
+      "list": [
+        "Is laryngoscopy or tracheal intubation suspected to be difficult?",
+        "If so, is **ventilation** by facemask or supraglottic airway also likely to be difficult?",
+        "Is there an increased **risk of aspiration**?",
+        "Is the patient likely to be **intolerant of a brief apnoeic episode** (rapid desaturation: obesity, pregnancy, critical illness, children)?",
+        "Is **emergency invasive airway** rescue expected to be difficult?",
+        "**Suspected difficult intubation plus any one of the others means awake airway management should be performed** (or strongly considered), provided the patient can cooperate.",
+        "If none apply, proceed after induction with the algorithm in mind. If the patient is uncooperative or a child, awake techniques may be impractical and the plan shifts to maintaining spontaneous ventilation or to a carefully prepared induction.",
+        "Other pre-induction choices the guideline asks you to make: non-invasive versus invasive technique first, videolaryngoscopy as the initial approach, and preservation versus ablation of spontaneous ventilation."
+      ]
+    },
+    {
+      "h": "The adult algorithm after induction",
+      "table": {
+        "head": ["Situation", "ASA 2022 guidance"],
+        "rows": [
+          ["Awake pathway", "Awake intubation by flexible scope, videolaryngoscope or other technique; if it fails, options are to postpone, use an alternative approach, or perform an awake or emergency invasive airway"],
+          ["Intubation attempt after induction succeeds", "Confirm with capnography or end-tidal CO2"],
+          ["Intubation fails, ventilation adequate (non-emergency pathway)", "Call for help or consider it; choose among alternative approaches: videolaryngoscope, different blade, supraglottic airway, flexible scope, introducer, lighted stylet, combinations (for example flexible intubation through a supraglottic airway); limit attempts; consider awakening; reassess ventilation after each attempt"],
+          ["Ventilation becomes or is inadequate (emergency pathway)", "Call for help; optimise oxygenation; attempt facemask, supraglottic airway and intubation as appropriate while equipment and a competent operator for the invasive airway are assembled"],
+          ["Cannot intubate, cannot ventilate", "Emergency invasive airway without delay"],
+          ["After any difficult airway", "Extubation strategy, steroid or adrenaline for oedema as indicated, documentation and patient information"]
+        ]
+      },
+      "list": [
+        "The algorithm repeatedly instructs: **limit attempts** at intubation and supraglottic insertion, **be aware of time passing and of saturation**, and move on.",
+        "Invasive airway options are listed without a single preferred technique: surgical cricothyrotomy (for example scalpel-bougie-tube), needle cricothyrotomy with a **pressure-regulated** device, large-bore cannula cricothyrotomy, or surgical tracheostomy. Retrograde wire intubation and percutaneous tracheostomy are options in elective settings. It should be done by the person most trained in the technique.",
+        "Rigid bronchoscopy and extracorporeal membrane oxygenation are named as rescue or pre-emptive alternatives where available, for example in central airway obstruction.",
+        "Neuromuscular block: the guideline does not mandate testing mask ventilation first; it notes that sugammadex availability should be considered when rocuronium is used."
+      ]
+    },
+    {
+      "h": "What changed from ASA 2013",
+      "list": [
+        "International task force and multi-society endorsement, rather than a purely American document.",
+        "A **paediatric algorithm** and paediatric recommendations were added.",
+        "The **awake versus asleep decision tool** was made explicit.",
+        "New **infographics** for adults and children replace the dense 2013 flowchart.",
+        "Robust emphasis on **oxygen delivery throughout**, including apnoeic nasal oxygen and oxygen during extubation.",
+        "**Limiting attempts** and **awareness of time** were added as explicit prompts; task fixation is named as a hazard.",
+        "The definition of difficult airway was widened to include difficult extubation and invasive airway.",
+        "**Videolaryngoscopy** evidence is cited as favouring it over direct laryngoscopy in predicted difficult airways, and combination techniques are recognised.",
+        "Capnography is the stated standard for **confirmation**.",
+        "Extubation: have a pre-formulated strategy; consider an airway exchange catheter or supraglottic airway as a bridge; consider timing, location and personnel; consider elective tracheostomy."
+      ]
+    },
+    {
+      "h": "Canadian Airway Focus Group 2021 in brief",
+      "list": [
+        "Two papers in the Canadian Journal of Anesthesia: Part 1, difficult airway management encountered in an unconscious patient; Part 2, planning and implementing safe management of the patient with an anticipated difficult airway. Authors include anaesthesia, emergency and critical care physicians, so it applies beyond the operating theatre.",
+        "Assess for difficulty with facemask ventilation, tracheal intubation by video or direct laryngoscopy, supraglottic airway use and emergency front-of-neck access, and add **physiological** and **contextual** issues.",
+        "Awake intubation gives an extra margin of safety when video or direct laryngoscopy is predicted to be impossible, when difficulty is predicted with more than one mode, or when anatomical difficulty coincides with physiological or contextual problems.",
+        "If inducing despite predicted difficulty: brief the team with **triggers for moving from one technique to the next**, source expert help in advance and have equipment present.",
+        "In the unconscious patient: limit attempts; after failed intubation with adequate oxygenation, use **exit strategies** (awaken, proceed with a supraglottic airway, further controlled attempt with a different device or operator, or front-of-neck access); with failed oxygenation ('cannot ventilate, cannot oxygenate'), proceed to emergency front-of-neck access using a scalpel-bougie technique after ensuring neuromuscular blockade.",
+        "Institutional recommendation: designate an **airway lead** to implement protocols, training and equipment.",
+        "Extubation of the at-risk patient must be planned, considering tolerance of withdrawal of airway support and difficulty of re-intubation."
+      ]
+    },
+    {
+      "h": "Side-by-side comparison",
+      "table": {
+        "head": ["Feature", "DAS 2025", "ASA 2022", "AIDAA 2025", "CAFG 2021"],
+        "rows": [
+          ["Population and scope", "Adults; unanticipated difficult intubation; includes assessment and planning", "Adults and children; anticipated and unanticipated; extubation", "Adults (separate obstetric, paediatric, extubation papers); failure of any primary plan", "Adults mainly; unconscious patient and anticipated difficulty; multi-specialty"],
+          ["Style", "Single linear algorithm, prescriptive", "Decision tree plus menu of options", "Circular three-device algorithm, prescriptive on limits", "Narrative recommendations with flow diagrams"],
+          ["When to go awake", "Consider if difficulty anticipated in any of Plans A to D", "Difficult intubation plus difficult ventilation, aspiration risk, apnoea intolerance or difficult invasive airway", "Not the focus (unanticipated difficulty)", "Impossible laryngoscopy, more than one mode difficult, or added physiological or contextual issues"],
+          ["First-line laryngoscope", "Videolaryngoscope whenever possible", "Videolaryngoscope favoured when difficulty predicted", "Videolaryngoscope where expertise exists (class 1, level A)", "Videolaryngoscope encouraged"],
+          ["Intubation attempts", "3 + 1", "Limit; no fixed number", "Up to 3 failed, SpO2 95% or more", "Limited (three commonly cited)"],
+          ["Supraglottic rescue", "Plan B, second generation, 3 attempts", "One of several options in both pathways", "Any order with tube and mask; up to 3 failed attempts", "Exit strategy and rescue; limited attempts"],
+          ["Default after rescue ventilation", "Wake the patient", "Consider awakening", "Wake if not an emergency", "Choose an exit strategy"],
+          ["Crisis term", "Cannot intubate, cannot oxygenate (CICO)", "Cannot intubate, cannot ventilate", "Complete ventilation failure", "Cannot ventilate, cannot oxygenate"],
+          ["Invasive airway", "Scalpel-bougie-tube, vertical incision default, 6.0 tube", "Operator choice: surgical, needle with regulated jet, large-bore cannula, tracheostomy; ECMO and rigid bronchoscopy mentioned", "Surgical stab-twist-bougie-tube preferred; others permitted", "Scalpel-bougie technique"],
+          ["Human factors", "Priming, transitioning, assistant empowered, psychological support", "Awareness of time, limit attempts, call for help", "Code D, timekeeper, critical language, debrief and team support", "Briefing with triggers, airway lead, cognitive aids"],
+          ["Evidence grading", "Delphi consensus strength", "Evidence categories and survey agreement", "AHA class and level plus Delphi", "Consensus with evidence review"]
+        ]
+      }
+    },
+    {
+      "h": "Using the comparison in a viva",
+      "list": [
+        "Start with the shared principles, then name two or three true differences: structure (linear, menu, circular), trigger language, and prescriptiveness about cricothyroidotomy.",
+        "ASA's flexibility is a strength for experts and a weakness in a crisis: choice under stress slows action. DAS 2025 removed even the transverse-versus-vertical incision choice for that reason.",
+        "ASA is the only one of the four to integrate paediatrics and extubation in a single document; DAS and AIDAA publish these separately.",
+        "ASA and CAFG give the clearest criteria for choosing awake intubation; quote the ASA decision tree when asked 'when would you do an awake intubation'.",
+        "None of the algorithms has been validated by outcome trials; they are consensus documents whose value lies in shared mental models and training."
+      ]
+    }
+  ],
+  "pearls": [
+    "The one ASA 2022 item worth memorising verbatim is the awake decision tree: difficult intubation plus difficult ventilation, aspiration risk, apnoea intolerance or difficult invasive airway.",
+    "ASA uses 'cricothyrotomy' and 'supraglottic airway'; DAS uses 'cricothyroidotomy' or eFONA and 'SAD'. Use the vocabulary of the guideline you are quoting.",
+    "ASA 2022 does not prescribe a number of attempts in its recommendations; do not attribute '3 + 1' to ASA.",
+    "If asked which guideline you follow, name one, justify it for your setting, and show you know where the others differ.",
+    "ECMO and rigid bronchoscopy appear in ASA 2022; this is a useful hook into the obstructed airway and mediastinal mass discussions."
+  ],
+  "guidelines": [
+    { "name": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway (Anesthesiology 2022; 136: 31-81)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
+    { "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 1: difficult airway management encountered in an unconscious patient", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/" },
+    { "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 2: planning and implementing safe management of the patient with an anticipated difficult airway", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/" },
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" }
+  ],
+  "videos": [
+    { "title": "ASA 2022 difficult airway algorithm explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ASA+2022+difficult+airway+guidelines+algorithm+explained", "kind": "search" },
+    { "title": "Comparison of difficult airway guidelines DAS ASA AIDAA (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=difficult+airway+guidelines+comparison+DAS+ASA+AIDAA+Canadian", "kind": "search" }
+  ],
+  "reading": [
+    "Apfelbaum JL, Hagberg CA, Connis RT, et al. 2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway. Anesthesiology 2022; 136: 31-81 (free full text)",
+    "Rosenblatt WH, Yanez ND. A decision tree approach to airway management pathways in the 2022 Difficult Airway Algorithm of the American Society of Anesthesiologists. Anesth Analg 2022 (open access)",
+    "Law JA, Duggan LV, Asselin M, et al. Canadian Airway Focus Group updated consensus-based recommendations for management of the difficult airway, parts 1 and 2. Can J Anesth 2021 (open access)",
+    "Miller's Anesthesia, chapter on Airway Management in the Adult",
+    "Barash Clinical Anesthesia, chapter on Airway Management"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What are the salient features of the ASA 2022 difficult airway guidelines?",
+      "framework": "Scope and definition, the decision tree, the two pathways after induction, new emphases, extubation.",
+      "answer": [
+        "Published in Anesthesiology in January 2022, replacing 2013, with international input. It covers anticipated and unanticipated difficulty in adults and children, and extubation.",
+        "It defines the difficult airway broadly to include facemask ventilation, laryngoscopy, supraglottic ventilation, intubation, extubation and invasive airway.",
+        "It gives a decision tree for awake airway management: suspected difficult intubation plus difficult ventilation, increased aspiration risk, intolerance of apnoea or difficult emergency invasive airway.",
+        "After induction, if intubation fails the key question is whether ventilation is adequate. If yes, the non-emergency pathway offers alternative devices and the option to wake. If no, the emergency pathway: call for help, try mask, supraglottic airway and alternatives while preparing the invasive airway.",
+        "New emphases are limiting attempts, awareness of time, oxygen throughout, and capnographic confirmation.",
+        "For the invasive airway it lists surgical or needle cricothyrotomy with pressure-regulated ventilation, large-bore cannula or tracheostomy, by the most skilled person, and mentions rigid bronchoscopy and ECMO.",
+        "It ends with an extubation strategy and documentation and communication to the patient."
+      ],
+      "pitfalls": [
+        "Describing the 2013 flowchart.",
+        "Attributing Plans A to D or 3 + 1 to ASA."
+      ],
+      "followups": [
+        "How does it differ from DAS?",
+        "What is new for children?",
+        "What does it say about extubation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "When would you choose an awake intubation? Use a guideline to justify your answer.",
+      "framework": "ASA 2022 decision tree, supported by CAFG 2021 and DAS 2025; then the practical exclusions.",
+      "answer": [
+        "I use the ASA 2022 decision tree. The entry criterion is a suspected difficult laryngoscopy or intubation.",
+        "If that is combined with any one of four things, I manage the airway awake: predicted difficult facemask or supraglottic ventilation, increased aspiration risk, a patient who will not tolerate apnoea, or a difficult front-of-neck rescue.",
+        "CAFG 2021 says the same in different words: when laryngoscopy is expected to be impossible, when more than one mode is predicted difficult, or when anatomical difficulty coincides with physiological or contextual problems.",
+        "DAS 2025 says consider awake intubation if difficulty is anticipated in any of Plans A to D, and specifically in people living with obesity.",
+        "The logic is that awake management preserves spontaneous ventilation, airway tone and protective reflexes until the tube is confirmed.",
+        "Limits: the patient must be able to cooperate. In children, intellectual disability or severe agitation, I use a spontaneous-breathing inhalational or ketamine-based technique with the same level of preparation.",
+        "The only absolute contraindication is refusal; local anaesthetic allergy, active airway bleeding and impending complete obstruction are situations where I would consider awake tracheostomy instead."
+      ],
+      "pitfalls": [
+        "Saying 'whenever Mallampati is 4'.",
+        "Ignoring aspiration risk and apnoea intolerance as criteria."
+      ],
+      "followups": [
+        "Which device would you use for the awake intubation?",
+        "What if the patient refuses?",
+        "How would you manage a 4-year-old with the same anatomy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare the DAS, ASA, AIDAA and Canadian difficult airway guidelines.",
+      "framework": "Common ground first, then four or five axes of difference, then a preference.",
+      "answer": [
+        "Common ground: assess and plan for all rescue techniques, pre-oxygenate and continue oxygen, prefer videolaryngoscopy, limit attempts, confirm with capnography, declare failure and call for help, perform front-of-neck access early, and train regularly.",
+        "Scope: ASA covers anticipated and unanticipated difficulty, adults and children and extubation in one document. DAS 2025 covers the unanticipated difficult intubation in adults. AIDAA 2025 covers failure of any primary plan. CAFG has separate papers for the unconscious patient and the anticipated difficult airway and is multi-specialty.",
+        "Structure: DAS is linear, A to D. AIDAA 2025 is circular with three interchangeable devices. ASA is a decision tree with a menu. CAFG is narrative with exit strategies.",
+        "Limits: DAS 3 + 1 and three SAD attempts; AIDAA up to three failed attempts per device with saturation of 95% or more; ASA and CAFG say limit attempts.",
+        "Crisis language: CICO for DAS, cannot intubate cannot ventilate for ASA, complete ventilation failure for AIDAA, cannot ventilate cannot oxygenate for CAFG.",
+        "Invasive airway: DAS and CAFG scalpel-bougie; AIDAA surgical preferred but others allowed; ASA leaves the choice to the operator and mentions ECMO.",
+        "My preference for a teaching department in India is AIDAA 2025 as the working algorithm, with ASA's decision tree for deciding on awake intubation and DAS 2025 for its human-factors detail."
+      ],
+      "pitfalls": [
+        "Listing each guideline separately without a comparative axis.",
+        "Claiming one is evidence-based and the others are not; all are largely consensus."
+      ],
+      "followups": [
+        "Has any algorithm been shown to improve outcomes?",
+        "Why did DAS stay linear when AIDAA went circular?",
+        "What is an airway lead?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 35-year-old, 130 kg man with severe OSA and a beard needs an emergency laparotomy for perforated peptic ulcer. Mallampati IV, thyromental distance 5 cm, saturation 93% on air. How do the guidelines shape your airway plan?",
+      "framework": "Apply the ASA decision tree explicitly, then build the plan with DAS 2025 obesity and RSI elements, state the failure plan.",
+      "answer": [
+        "Suspected difficult intubation: yes, on Mallampati, thyromental distance and neck. Difficult mask ventilation: yes, on obesity, OSA and beard. Aspiration risk: high. Apnoea tolerance: poor, with reduced FRC and a low starting saturation. Front-of-neck: likely difficult.",
+        "He meets every ASA criterion, so my plan is awake tracheal intubation, and DAS 2025 also advises considering it in obesity.",
+        "Preparation: resuscitate and optimise haemodynamics first, nasogastric tube on suction, sitting or ramped position, high-flow nasal oxygen, ultrasound marking of the cricothyroid membrane, second anaesthetist and surgeon present.",
+        "Technique: topical anaesthesia within 9 mg/kg lean body weight, minimal remifentanil sedation or none given the aspiration risk, awake videolaryngoscopy or flexible bronchoscopy according to my skill, two-point confirmation before induction.",
+        "If he cannot cooperate or deteriorates: a modified rapid sequence induction fully prepared: ramped, positive-pressure pre-oxygenation, high-flow nasal oxygen continued, rocuronium 1.2 mg/kg, videolaryngoscope with stylet as first attempt by me, second-generation supraglottic device and scalpel-bougie-tube kit open, roles allocated.",
+        "Failure plan after awake attempts: front-of-neck access under local anaesthesia by the surgeon rather than induction.",
+        "Extubation planned from the start: awake, sitting, full reversal confirmed, to CPAP or high-flow oxygen in a monitored bed."
+      ],
+      "pitfalls": [
+        "Defaulting to a classic RSI because it is an emergency.",
+        "No physiological optimisation before induction."
+      ],
+      "followups": [
+        "How would you topicalise with a full stomach?",
+        "Would you apply cricoid pressure if you induce?",
+        "What dose scalar would you use for rocuronium and for sugammadex?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "ASA offers a choice of invasive airway techniques while DAS mandates one. Which approach is right?",
+      "framework": "Evidence on techniques, human-factors argument, context of the operator, committed view.",
+      "answer": [
+        "The clinical evidence is weak for all techniques because the event is rare; most data are from manikins, animal models and audits.",
+        "NAP4 found a high failure rate of cannula cricothyroidotomy by anaesthetists and near-universal success of surgical airways, which drove DAS towards the scalpel.",
+        "Cannula techniques need a high-pressure source, a patent upper airway for exhalation, and carry barotrauma risk; they are not a definitive airway.",
+        "The human-factors argument is the strongest: choice in a crisis slows action, and a skill practised once in one way is more likely to be executed. DAS 2025 took this further by removing the incision choice.",
+        "ASA's position respects operators who are highly trained in other techniques, for example Seldinger kits, and practice settings where a surgeon performs the airway.",
+        "My view: a department should mandate one technique, the scalpel-bougie-tube method, stock for it everywhere and train everyone in it. Individuals with additional expertise can use it, but the default must be single and simple.",
+        "The exception is small children, where the anatomy changes the answer; that is covered by paediatric guidance."
+      ],
+      "pitfalls": [
+        "Asserting that cannula techniques are 'banned'.",
+        "Ignoring training and equipment standardisation."
+      ],
+      "followups": [
+        "What pressure-regulated devices do you know?",
+        "Who should perform the front-of-neck airway if an ENT surgeon is in theatre?",
+        "How often should we retrain?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "A postgraduate asks you why there are so many airway algorithms and which one to learn for the exam. What do you tell them?",
+      "framework": "Why they differ, what is common, a learning strategy, and a clinical strategy.",
+      "answer": [
+        "They differ because they are consensus documents written for different health systems, scopes and dates, not because the physiology differs.",
+        "I teach the common core first as six behaviours: plan for failure, oxygenate continuously, make the first attempt the best, limit attempts, declare failure aloud, cut the neck early.",
+        "For examinations in India: know AIDAA 2025 in detail, be able to draw DAS 2025 Plans A to D, and know the ASA awake decision tree and its definition of the difficult airway.",
+        "Learn each guideline's distinguishing features as a table: structure, attempt limits, trigger term, invasive technique.",
+        "Clinically, use the one algorithm displayed in our theatres, because the team has to share the same mental model.",
+        "Then I would take them to the simulator: recalling a flowchart is not the same as transitioning under pressure.",
+        "I also point them to the Vortex as an implementation tool that works with any of the algorithms."
+      ],
+      "pitfalls": [
+        "Telling them to memorise all four flowcharts.",
+        "Not separating exam knowledge from departmental practice."
+      ],
+      "followups": [
+        "How would you assess that they have learnt it?",
+        "What is a high-acuity implementation tool?",
+        "Should nurses and technicians learn the algorithm too?"
+      ]
+    }
+  ]
+}

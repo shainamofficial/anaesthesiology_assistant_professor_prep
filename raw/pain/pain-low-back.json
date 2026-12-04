@@ -1,0 +1,256 @@
+{
+  "id": "pain-low-back",
+  "domain": "pain",
+  "order": 18,
+  "title": "Low back pain, radiculopathy and spinal interventions",
+  "priority": "must",
+  "summary": "Triage low back pain by red flags, identify the pain generator (disc, facet, sacroiliac, radicular), perform epidural steroid, medial branch and sacroiliac procedures safely, and argue both sides of the 2025 BMJ guideline that recommends against them.",
+  "highYield": [
+    "**Triage**: (1) serious pathology (red flags), (2) radicular syndrome or neurogenic claudication, (3) non-specific low back pain (about 90%). Acute <6 weeks, subacute 6-12 weeks, chronic >12 weeks.",
+    "**Cauda equina syndrome** red flags: bilateral sciatica, saddle anaesthesia, urinary retention or new incontinence, reduced anal tone, progressive motor deficit: emergency MRI and surgical referral.",
+    "**Do not image routinely** in non-specific low back pain (NICE NG59; Lancet Low Back Pain Series 2018). Disc bulges and degenerative changes are common in asymptomatic people.",
+    "Pain generators by controlled-block studies in chronic axial LBP: **disc about 40%, facet 15-40% (rising with age), sacroiliac joint 15-30%**.",
+    "**Epidural steroid routes**: interlaminar (easier, less target-specific), **transforaminal** (target-specific, ventral spread, smallest dose, highest neurological risk), caudal (safest for dural puncture, needs 10-20 mL, good for post-surgical backs).",
+    "**Particulate steroids** (methylprednisolone acetate, triamcinolone, betamethasone acetate) can embolise radicular or vertebral arteries causing cord or brainstem infarction. **Dexamethasone is non-particulate** and is first choice for transforaminal injections; never use particulates for cervical transforaminal injection (Rathmell et al., Anesthesiology 2015).",
+    "**Artery of Adamkiewicz**: arises on the left in most people, usually between T8 and L1 but can be as low as L2-S1; enters in the superior-anterior foramen: the reason for the infraneural (Kambin's triangle) alternative to the 'safe triangle'.",
+    "**Facet pain**: diagnose by medial branch block (each joint has dual supply: the medial branch at the same level and the one above; L5 dorsal ramus for L5-S1), 0.5 mL or less per nerve, then **RF ablation** with the cannula parallel to the nerve (ASRA-led multisociety lumbar facet consensus 2020).",
+    "**Sacroiliac joint pain**: 3 or more positive provocation tests (Laslett), confirmed by image-guided intra-articular block; lateral branch (S1-S3 plus L5 dorsal ramus) RF, often cooled, for the posterior complex. Updated multisociety SI joint consensus guidelines were published in RAPM in late 2025.",
+    "**BMJ Rapid Recommendation, February 2025** (Busse et al.): **strong recommendations against** epidural injections, joint injections, RF ablation and intramuscular injections for chronic axial spine pain, and against epidural injections and DRG RF for chronic radicular pain. A multisociety response (March 2025) and IPSIS rebutted on methodology and patient selection."
+  ],
+  "deep": [
+    {
+      "h": "Classification, red flags and initial assessment",
+      "table": {
+        "head": ["Suspected pathology", "Red flags", "First action"],
+        "rows": [
+          ["Cauda equina syndrome", "Saddle anaesthesia, bladder or bowel dysfunction, bilateral leg symptoms, sexual dysfunction", "Emergency MRI, same-day spinal surgical opinion"],
+          ["Malignancy", "Past cancer, age over 50 with new pain, unexplained weight loss, night or rest pain, failure to improve in 4-6 weeks", "MRI, ESR/CRP, myeloma screen, PSA as indicated"],
+          ["Infection (including spinal TB, common in India)", "Fever, immunosuppression, diabetes, IV drug use, recent procedure, TB contact, constitutional symptoms", "MRI with contrast, ESR/CRP, cultures, TB work-up"],
+          ["Fracture", "Significant trauma, minor trauma in osteoporosis, prolonged steroid use, age over 70", "X-ray then CT or MRI"],
+          ["Inflammatory spondyloarthropathy", "Age under 40, insidious onset, morning stiffness over 30 min, improves with exercise, alternating buttock pain", "HLA-B27, CRP, MRI sacroiliac joints, rheumatology"],
+          ["Vascular", "Pulsatile mass, tearing pain, vascular risk", "Ultrasound or CT angiography"]
+        ]
+      },
+      "list": [
+        "**Radicular pain** is pain from ectopic discharge of a dorsal root or DRG (lancinating, band-like, below the knee for L5/S1); **radiculopathy** is conduction block with objective sensory loss, weakness or reflex change. They can coexist. **Referred somatic pain** from facet, disc or SI joint is dull, poorly localised and rarely below the knee.",
+        "**Neurogenic claudication** (lumbar canal stenosis): bilateral leg pain or heaviness on walking and standing, relieved by sitting or flexion (shopping-trolley sign), normal pulses.",
+        "Straight leg raise is sensitive but not specific for L5/S1 root tension; crossed SLR is specific. Femoral stretch test for L2-L4.",
+        "Stratify psychosocial risk with STarT Back.",
+        "First-line care for non-specific LBP (NICE NG59, Lancet series): reassurance, stay active, exercise programme, manual therapy only as part of a package, psychological therapy combined with exercise, NSAID at the lowest dose for the shortest time. Do not offer opioids for chronic LBP; NICE (2020 update) advises against gabapentinoids, other antiepileptics, oral corticosteroids and benzodiazepines for sciatica."
+      ]
+    },
+    {
+      "h": "Epidural steroid injections: three routes",
+      "table": {
+        "head": ["Feature", "Interlaminar", "Transforaminal", "Caudal"],
+        "rows": [
+          ["Target", "Posterior epidural space at or near the level", "Anterior epidural space at the root and disc interface", "Sacral hiatus, spread to lower lumbar roots"],
+          ["Typical volume", "3-6 mL", "1-3 mL", "10-20 mL"],
+          ["Advantages", "Familiar, bilateral spread, treats multilevel disease", "Target-specific, ventral spread, lower dose, also diagnostic (selective nerve root block)", "Lowest dural puncture risk; useful after lumbar surgery when posterior space is scarred"],
+          ["Disadvantages", "Mostly dorsal spread; dural puncture; difficult after laminectomy", "Intra-arterial injection with cord infarction, intraneural injection, discal entry", "Dilution, unpredictable cephalad spread, anatomical variation of hiatus; blind technique misses in up to a quarter"],
+          ["Guidance", "Fluoroscopy with contrast (AP and lateral or contralateral oblique)", "Fluoroscopy with real-time contrast, ideally DSA", "Fluoroscopy or ultrasound"],
+          ["Steroid", "Particulate or non-particulate acceptable in lumbar region", "Dexamethasone first line", "Either"]
+        ]
+      },
+      "p": [
+        "**Indication with best evidence**: acute and subacute lumbosacral radicular pain from disc herniation, where benefit is modest and short term (weeks to about 3 months) and may spare some patients surgery. Evidence in spinal stenosis is weak (LESS trial, Friedly, NEJM 2014: steroid plus lidocaine no better than lidocaine alone at 6 weeks). Evidence in axial pain without radicular features is poor. A 2020 Cochrane review (Oliveira et al.) found epidural steroids probably slightly reduce leg pain and disability at short-term follow-up in radicular pain.",
+        "Proposed mechanisms: inhibition of phospholipase A2 and inflammatory mediators from nucleus pulposus, membrane stabilisation of ectopic discharge, and a washout effect of the injectate (which is why saline or local anaesthetic controls are not true placebos, a central point in the BMJ controversy)."
+      ]
+    },
+    {
+      "h": "Particulate steroid risk and safeguards",
+      "list": [
+        "Mechanism of catastrophe: needle tip in a radiculomedullary artery (lumbar, thoracic) or in the vertebral, ascending or deep cervical artery (cervical), with particles or aggregates larger than red cells occluding end-arterioles: anterior spinal artery syndrome, brainstem and cerebellar infarction, cortical blindness, death.",
+        "Particle size: methylprednisolone and triamcinolone largest and aggregating; betamethasone acetate/phosphate intermediate; **dexamethasone sodium phosphate** particles are smaller than red cells and do not aggregate.",
+        "The **US FDA (April 2014)** required a class warning on injectable corticosteroids about rare serious neurological events after epidural injection; no steroid is licensed for epidural use.",
+        "**Rathmell et al. 2015 multidisciplinary safeguards** (17 clinical considerations) include: cervical and lumbar interlaminar injections with image guidance, appropriate AP, lateral or contralateral oblique views and a contrast test dose; cervical interlaminar injections at C7-T1 preferably and not above C6-C7; review prior imaging to confirm adequate epidural space; **no particulate steroid for cervical transforaminal injections**; **non-particulate dexamethasone for the initial lumbar transforaminal injection**; transforaminal injections with real-time fluoroscopy and/or digital subtraction imaging of contrast before injecting; extension tubing to keep the needle still; face mask and sterile gloves; and **no heavy sedation**: the patient should remain able to communicate.",
+        "Other practical safeguards: blunt or short-bevel needles (unproven), local anaesthetic test dose before steroid, infraneural approach, aspiration is unreliable (negative in most intravascular placements).",
+        "Dexamethasone is non-inferior to particulate steroid for lumbar transforaminal injection in comparative trials (for example Kennedy et al. 2014), although more repeat injections may be needed.",
+        "Other complications: dural puncture and headache, epidural haematoma and abscess, vasovagal reaction, transient hyperglycaemia, HPA suppression, flushing, intradiscal injection, arachnoiditis with intrathecal preservative."
+      ]
+    },
+    {
+      "h": "Facet (zygapophysial) joint pain",
+      "list": [
+        "No history or examination finding is diagnostic; paraspinal tenderness and pain on extension-rotation are suggestive. Imaging does not predict response.",
+        "**Innervation**: each lumbar facet joint receives the medial branch of the dorsal ramus at its own level and from the level above. The L4-L5 joint is supplied by L3 and L4 medial branches, which cross the junction of the superior articular process and transverse process of L4 and L5 respectively. The L5 dorsal ramus is blocked at the sacral ala and S1 superior articular process junction.",
+        "**ASRA-led multispecialty consensus 2020 (Cohen et al.)**: medial branch blocks are preferred to intra-articular injection as the prognostic test; inject no more than 0.5 mL; at least 50% pain relief is a reasonable threshold; a single block is acceptable before RF in appropriately selected patients (dual blocks reduce false positives but also deny treatment to true positives); avoid sedation; RF with larger-gauge cannulae placed near-parallel to the nerve; repeat RF if relief lasted at least 3-6 months.",
+        "**RF technique**: 10 mm active tip, sensory testing at 50 Hz and motor testing at 2 Hz (multifidus twitch but no leg movement), lesion 80-90 degrees C for 90 seconds or more, often two lesions per nerve. Expected benefit 6-12 months until the nerve regenerates.",
+        "**Evidence controversy**: the Dutch **MINT trials** (Juch et al., JAMA 2017) found RF added no clinically important benefit to exercise for facet, SI joint or combined pain; critics point to single low-threshold diagnostic blocks, small-gauge perpendicular electrodes and pragmatic design. NICE NG59 nevertheless recommends considering RF denervation after a positive medial branch block in moderate to severe localised pain.",
+        "Intra-articular facet steroid injection has little supporting evidence."
+      ]
+    },
+    {
+      "h": "Sacroiliac joint pain",
+      "list": [
+        "Pain over the posterior superior iliac spine (**Fortin finger test**), buttock, groin, sometimes to the posterior thigh; associated with spondyloarthropathy, pregnancy, trauma, leg-length discrepancy and **lumbosacral fusion** (adjacent segment stress).",
+        "**Provocation tests** (Laslett): distraction, thigh thrust, compression, sacral thrust, Gaenslen's; FABER (Patrick's) is also used. Three or more positive tests have useful sensitivity and specificity; a single test is unreliable.",
+        "Reference standard is an **image-guided intra-articular local anaesthetic block** (fluoroscopy with contrast arthrogram, CT, or ultrasound for the posterior-inferior joint). Blind injections are intra-articular in a minority.",
+        "Extra-articular (posterior ligamentous) pain is common, so periarticular and lateral branch blocks have a role.",
+        "**Treatment**: physiotherapy and pelvic stabilisation, treat inflammatory disease, intra-articular steroid (short-term), **lateral branch RF** of L5 dorsal ramus and S1-S3 lateral branches (conventional, cooled or bipolar strip lesions; cooled RF has sham-controlled trials by Cohen 2008 and Patel 2012), and minimally invasive SI joint fusion in selected refractory cases.",
+        "Lateral branch RF treats the posterior ligament complex, not the ventral joint, which is supplied anteriorly: counsel accordingly."
+      ]
+    },
+    {
+      "h": "Persistent spinal pain syndrome (failed back surgery syndrome)",
+      "list": [
+        "IASP's ICD-11 work recommended replacing 'failed back surgery syndrome' with **persistent spinal pain syndrome (PSPS)**: type 1 without previous surgery, **type 2 after spinal surgery** (Christelis et al. 2021).",
+        "Causes: wrong diagnosis or wrong patient (psychosocial factors, compensation), wrong level or inadequate decompression, recurrent disc herniation, epidural fibrosis, arachnoiditis, instability or pseudarthrosis, adjacent segment disease, facet or SI joint pain, nerve injury with neuropathic pain, infection, hardware failure.",
+        "Work-up: careful history of whether pain changed after surgery, MRI with gadolinium (enhancing scar versus non-enhancing recurrent disc), flexion-extension films, CT for fusion status, inflammatory markers, psychological assessment.",
+        "Management: multidisciplinary rehabilitation, neuropathic agents, targeted blocks (caudal or transforaminal epidural, facet, SI joint), percutaneous adhesiolysis (Racz; evidence debated), repeat surgery only for a clear structural lesion.",
+        "**Spinal cord stimulation**: North et al. 2005 (SCS better than re-operation) and **PROCESS** (Kumar et al., Pain 2007: SCS plus medical management better than medical management alone for predominant leg pain); SENZA-RCT (Kapural 2015) for 10 kHz. Against this, a placebo-controlled crossover trial of burst SCS (Hara et al., JAMA 2022) and a 2023 Cochrane review (Traeger et al.) concluded SCS probably does not give sustained clinical benefit over placebo in low back pain; societies have contested both. Know that the argument is live."
+      ]
+    },
+    {
+      "h": "The 2025 BMJ guideline and the society responses",
+      "p": [
+        "**What it says** (Busse et al., BMJ 2025;388:e079970, a BMJ Rapid Recommendation based on a linked network meta-analysis of randomised trials by Wang et al. and a review of observational harms data): for adults with **chronic (3 months or more) axial spine pain**, strong recommendations against joint radiofrequency ablation with or without joint-targeted injection, epidural injection of local anaesthetic, steroid or both, joint-targeted injections, and intramuscular injections. For **chronic radicular pain**, strong recommendations against DRG radiofrequency and against epidural injection of local anaesthetic, steroid or both. It does not apply to acute spine pain, cancer, infection or inflammatory arthropathy. The panel included patients, clinicians and methodologists and used GRADE; it judged that the procedures offer little or no benefit over sham, with cost and small risk.",
+        "**Society criticisms** (multisociety statement of 18 March 2025 from a group of anaesthesia, pain, radiology, physiatry and neurosurgical societies; separate IPSIS response): heterogeneous populations pooled without the diagnostic selection used in practice (for example RF trials without proper prognostic blocks or with poor technique); injection of local anaesthetic or saline into the epidural space or near the nerve treated as 'sham' although it may be active; chronic radicular pain evidence generalised from mixed trials; strong recommendations issued on low or moderate certainty evidence; few interventional pain physicians on the panel; and risk that insurers will withdraw access, pushing patients to opioids or surgery.",
+        "**How to answer**: acknowledge that effect sizes over sham are small on average and that indiscriminate, repeated injections for non-specific axial pain are not defensible; but maintain that carefully selected patients (acute or subacute radicular pain from disc herniation; facet pain confirmed by medial branch block, treated with proper technique) are not well represented by the pooled trials. Note that NICE NG59 already advised against spinal injections for non-specific low back pain while supporting epidurals for acute severe sciatica and RF denervation after positive blocks, so the BMJ position is an extension, not a revolution."
+      ]
+    },
+    {
+      "h": "Other interventions and surgery in brief",
+      "list": [
+        "**Discogenic pain**: provocation discography is controversial (may accelerate degeneration, Carragee 2009); intradiscal procedures (IDET, biacuplasty) have limited evidence; **basivertebral nerve ablation** for vertebrogenic pain with Modic 1 or 2 changes has sham-controlled trial support (SMART, INTRACEPT) and is a 'what is new' talking point.",
+        "**Lumbar stenosis**: interspinous spacers and minimally invasive lumbar decompression (MILD) in selected patients; surgery for progressive deficit or disabling claudication (SPORT trials).",
+        "**Surgery for sciatica**: faster relief than conservative care but similar outcomes at 1-2 years (Peul et al., NEJM 2007); absolute indications are cauda equina syndrome and progressive motor deficit.",
+        "**Vertebral compression fracture**: see the cancer interventions topic for vertebroplasty evidence."
+      ]
+    }
+  ],
+  "pearls": [
+    "For any transforaminal question say: 'non-particulate dexamethasone, real-time contrast under live fluoroscopy or DSA, extension tubing, awake patient'.",
+    "Negative aspiration does not exclude intravascular needle position.",
+    "The medial branch is named for the vertebra below the transverse process it crosses: the L4 medial branch lies on the L5 transverse process. Candidates regularly get this wrong.",
+    "Saline or local anaesthetic epidural injection is not an inert placebo: this is the pivot of the BMJ 2025 debate.",
+    "In India, always think of spinal tuberculosis before injecting steroid into a back with constitutional symptoms.",
+    "Fluoroscopic contrast patterns: epidural is vacuolated and outlines the nerve root; subarachnoid is homogeneous with a fluid level; vascular flashes and washes out; intradiscal stays as a blob."
+  ],
+  "guidelines": [
+    { "name": "BMJ Rapid Recommendation: Commonly used interventional procedures for non-cancer chronic spine pain, a clinical practice guideline (Busse et al.)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39971339/" },
+    { "name": "Multisociety response to The BMJ publications on interventional spine procedures for chronic back and neck pain", "year": "2025", "url": "https://www.asnr.org/wp-content/uploads/2025/03/Multisociety-Statement-on-BMJ-Articles-3-18-2025.pdf" },
+    { "name": "International Pain and Spine Intervention Society (IPSIS): BMJ guideline response", "year": "2025", "url": "https://www.ipsismed.org/news/696314/BMJ-Guideline-Response.htm" },
+    { "name": "NICE NG59: Low back pain and sciatica in over 16s, assessment and management", "year": "2016, updated 2020", "url": "https://www.nice.org.uk/guidance/ng59" },
+    { "name": "Rathmell JP et al. Safeguards to prevent neurologic complications after epidural steroid injections: consensus opinions from a multidisciplinary working group and national organizations (Anesthesiology)", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25668411/" },
+    { "name": "ASRA-led multispecialty international working group: Consensus practice guidelines on interventions for lumbar facet joint pain (Cohen et al.)", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/04/01/consensus-practice-guidelines-on-interventions-for-lumbar-facet-joint-pain-from-a-multispecialty-international-working-group" },
+    { "name": "Multispecialty international working group: Consensus practice guidelines on sacroiliac joint complex pain (RAPM)", "year": "2025", "url": "https://rapm.bmj.com/content/early/2025/11/28/rapm-2025-107387" }
+  ],
+  "videos": [
+    { "title": "Lumbar transforaminal epidural steroid injection fluoroscopic technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=lumbar+transforaminal+epidural+steroid+injection+fluoroscopy+technique+safe+triangle+Kambin", "kind": "search" },
+    { "title": "Lumbar medial branch block and radiofrequency ablation technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=lumbar+medial+branch+block+radiofrequency+ablation+fluoroscopic+technique", "kind": "search" },
+    { "title": "Sacroiliac joint provocation tests and injection (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=sacroiliac+joint+provocation+tests+Laslett+fluoroscopic+injection", "kind": "search" }
+  ],
+  "reading": [
+    "Lancet Low Back Pain Series 2018 (Hartvigsen, Foster, Buchbinder et al.)",
+    "Rathmell JP et al. Anesthesiology 2015;122:974-84",
+    "Cohen SP et al. Consensus practice guidelines on interventions for lumbar facet joint pain. Reg Anesth Pain Med 2020 (open access)",
+    "Bonica's Management of Pain: chapters on low back pain and on epidural steroid injections",
+    "Atlas of Image-Guided Intervention in Regional Anesthesia and Pain Medicine (Rathmell): chapters on epidural, facet and sacroiliac injections",
+    "BJA Education: articles on epidural steroid injections and on radiofrequency denervation"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 42-year-old man has 7 weeks of left leg pain to the lateral foot after lifting, with a positive straight leg raise, a diminished ankle jerk and an MRI showing an L5-S1 paracentral disc extrusion. He has failed NSAIDs and physiotherapy and wants to avoid surgery. What do you offer?",
+      "framework": "Confirm concordance and exclude red flags, discuss options with evidence, choose route and drug, describe safeguards, consent and follow-up.",
+      "answer": [
+        "The clinical picture is S1 radicular pain with radiculopathy, concordant with imaging. I exclude cauda equina features and progressive motor deficit, which would mandate surgical referral.",
+        "I explain the natural history is favourable, and that an epidural steroid injection offers modest short-term relief of leg pain that can bridge him through this period and may avoid surgery; it does not change long-term outcome.",
+        "I would offer a fluoroscopically guided left S1 or L5-S1 transforaminal injection as it delivers drug to the ventral epidural space at the disc-root interface; an interlaminar injection is a reasonable alternative.",
+        "I check antithrombotics per ASRA pain guidelines (intermediate-risk procedure), diabetes and infection.",
+        "Safeguards: awake patient, AP and lateral views, contrast under live fluoroscopy or DSA to exclude vascular uptake, extension tubing, lidocaine test dose, then dexamethasone 8-10 mg as a non-particulate steroid.",
+        "Consent includes failure, temporary flare, dural puncture, infection, bleeding, nerve injury and the rare risk of spinal cord infarction.",
+        "Review at 2-4 weeks; repeat only if there was a partial response; refer for discectomy if severe pain persists beyond about 3 months or if deficit progresses."
+      ],
+      "pitfalls": ["Using particulate steroid transforaminally without justification", "Booking a routine 'series of three'", "Missing a progressive deficit"],
+      "followups": ["Why not a caudal?", "What does vascular uptake look like on fluoroscopy?", "He is on clopidogrel after a stent; what now?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "The BMJ published a guideline in 2025 recommending against most spinal interventions for chronic back pain. As someone who wants to run a pain clinic here, how do you respond?",
+      "framework": "State accurately what it says, concede valid points, give the methodological criticisms, then your practice position.",
+      "answer": [
+        "The BMJ Rapid Recommendation by Busse and colleagues, February 2025, issued strong recommendations against epidural injections, joint injections, joint radiofrequency ablation and intramuscular injections for chronic axial spine pain, and against epidural injections and DRG radiofrequency for chronic radicular pain. It was based on a network meta-analysis of randomised trials and used GRADE.",
+        "I accept its central message: on average, these procedures show little benefit over sham in trials, and routine, repeated injections for non-specific chronic back pain are low-value care.",
+        "The limitations are real, though. Trials pooled heterogeneous patients without the diagnostic selection we use; several RF trials used inadequate blocks or technique; and epidural saline or local anaesthetic was counted as sham though it is probably active.",
+        "It excludes acute and subacute radicular pain, which is where epidural steroids have their best evidence.",
+        "A multisociety statement in March 2025 and IPSIS made these points and warned of loss of access leading to more opioids and surgery.",
+        "My practice: interventions are a minority of what a pain clinic does. I would offer them to patients with a specific, block-confirmed diagnosis, as part of a rehabilitation plan, with outcomes recorded prospectively and procedures stopped if they do not deliver functional gain.",
+        "For this institute that means an audit-driven service and an opportunity for pragmatic research in an Indian population."
+      ],
+      "pitfalls": ["Dismissing the guideline as anti-intervention bias", "Misquoting it as applying to acute sciatica or cancer pain"],
+      "followups": ["What did the MINT trials show?", "What does NICE say about radiofrequency denervation?", "How would you design a trial to settle this?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Why are particulate steroids dangerous in transforaminal injections, and what safeguards do you follow?",
+      "framework": "Anatomy, mechanism, which drugs, the consensus safeguards.",
+      "answer": [
+        "Radiculomedullary arteries accompany nerve roots through the foramen to reinforce the anterior spinal artery; the largest, the artery of Adamkiewicz, usually enters on the left between T8 and L1 but may be lower. In the neck the vertebral, ascending cervical and deep cervical arteries are at risk.",
+        "Unrecognised intra-arterial injection of particulate steroid causes embolic occlusion of end-arterioles, producing spinal cord, brainstem or cerebellar infarction.",
+        "Methylprednisolone and triamcinolone have large aggregating particles; dexamethasone is effectively non-particulate.",
+        "The 2015 multidisciplinary safeguards state: no particulate steroid for cervical transforaminal injection, and dexamethasone for the first lumbar transforaminal injection.",
+        "Inject contrast under real-time fluoroscopy, preferably with digital subtraction, before steroid; use extension tubing so the needle does not move.",
+        "Keep the patient awake and communicative; avoid heavy sedation.",
+        "I add a local anaesthetic test dose, consider the infraneural approach, and remember that negative aspiration is unreliable."
+      ],
+      "pitfalls": ["Saying aspiration excludes intravascular placement", "Forgetting that the FDA issued a class warning in 2014"],
+      "followups": ["Where is Kambin's triangle?", "Is dexamethasone as effective as particulate steroid?", "What would you do if the patient develops leg weakness on the table?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you diagnose and treat lumbar facet joint pain?",
+      "framework": "Clinical suspicion, anatomy of innervation, diagnostic block standards, RF technique, expected outcome, evidence.",
+      "answer": [
+        "Facet pain accounts for perhaps 15-40% of chronic axial low back pain, more in the elderly; there are no pathognomonic clinical or imaging features.",
+        "Each joint has dual innervation from the medial branches of the dorsal rami at its level and the level above; for L4-5 I block the L3 and L4 medial branches at the L4 and L5 transverse process and superior articular process junctions.",
+        "Diagnosis is by fluoroscopically guided medial branch block with 0.5 mL or less of local anaesthetic, no sedation, and a pain diary; I accept at least 50% relief for the duration of the anaesthetic, in line with the 2020 multisociety consensus, which accepts a single block.",
+        "Treatment is thermal radiofrequency ablation with a 10 mm active tip placed parallel to the nerve, after sensory and motor testing, at 80-90 degrees for at least 90 seconds.",
+        "Relief typically lasts 6-12 months and the procedure can be repeated.",
+        "Complications: neuritis, numbness, multifidus denervation, rarely root injury or burns.",
+        "Evidence is contested: the MINT trials and the 2025 BMJ guideline are negative, while NICE supports RF after a positive block; technique and selection explain much of the difference."
+      ],
+      "pitfalls": ["Blocking the wrong levels", "Using large volumes that spread to other structures", "Relying on imaging to diagnose"],
+      "followups": ["Why is intra-articular injection not preferred?", "Would you perform RF in a patient with a pacemaker?", "What is the consequence of multifidus denervation?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 55-year-old woman had L4-5 discectomy and fusion two years ago and still has back and bilateral leg pain. She has been to four hospitals. How do you approach her?",
+      "framework": "Name the syndrome, find a cause systematically, biopsychosocial assessment, stepwise treatment to neuromodulation.",
+      "answer": [
+        "This is persistent spinal pain syndrome type 2, formerly failed back surgery syndrome.",
+        "I ask whether the pain is the same as before surgery, new, or changed; early failure suggests wrong diagnosis or level, late recurrence suggests recurrent disc, adjacent segment disease, SI joint or facet pain.",
+        "I screen red flags including infection, examine neurology and SI joints, and assess mood, catastrophising, opioid use and expectations.",
+        "Investigations: gadolinium MRI to distinguish scar from recurrent disc and to look for arachnoiditis and adjacent stenosis; flexion-extension films and CT for pseudarthrosis and hardware; ESR and CRP.",
+        "If there is a surgical lesion I refer back; otherwise I start multidisciplinary rehabilitation, neuropathic drugs, and rationalise opioids.",
+        "Targeted interventions: caudal or transforaminal epidural for radicular pain, SI joint and facet blocks if suggested clinically, since fusion loads adjacent joints.",
+        "If leg-dominant neuropathic pain persists, I would refer for a spinal cord stimulation trial, citing PROCESS, while being frank about the recent negative placebo-controlled data and the cost."
+      ],
+      "pitfalls": ["Offering repeat surgery without a structural target", "Ignoring psychosocial factors", "Not considering the SI joint after fusion"],
+      "followups": ["What is epidural adhesiolysis?", "How does gadolinium help distinguish scar from disc?", "Which SCS waveform would you choose for back-dominant pain?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a senior resident to perform a fluoroscopically guided caudal epidural injection safely?",
+      "framework": "Knowledge, demonstration, supervised practice with checkpoints, assessment.",
+      "answer": [
+        "Start with anatomy: sacral hiatus bounded by the cornua and covered by the sacrococcygeal ligament; dural sac ends around S2; marked variation.",
+        "Pre-procedure checklist: indication, consent, antithrombotics, infection, allergy, glucose, IV access, monitoring, time-out.",
+        "Demonstrate positioning prone with a pillow under the pelvis, palpation, and lateral fluoroscopic view to identify the hiatus.",
+        "Needle entry at a shallow angle through the ligament, advance only a short distance (not beyond S3) to avoid the dura, confirm on lateral and AP views.",
+        "Aspirate for blood and CSF, inject contrast and recognise the 'Christmas tree' epidural pattern versus vascular or subarachnoid patterns.",
+        "Inject steroid with saline or dilute local anaesthetic to a total of 10-20 mL slowly; warn about pressure paraesthesia.",
+        "Then supervised performance using a procedure-specific checklist, graded autonomy, radiation safety habits, and a logbook with DOPS assessment; show the ultrasound alternative."
+      ],
+      "pitfalls": ["Skipping radiation protection and consent in the teaching plan", "Teaching blind technique as equivalent"],
+      "followups": ["How far can the needle safely be advanced?", "What does intravascular uptake look like?", "How would you assess competence?"]
+    }
+  ]
+}

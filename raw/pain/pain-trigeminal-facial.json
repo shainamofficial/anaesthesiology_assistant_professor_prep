@@ -1,0 +1,260 @@
+{
+  "id": "pain-trigeminal-facial",
+  "domain": "pain",
+  "order": 19,
+  "title": "Trigeminal neuralgia and facial pain",
+  "priority": "must",
+  "summary": "Classify trigeminal neuralgia by ICHD-3, treat with carbamazepine or oxcarbazepine, and compare microvascular decompression with the percutaneous Gasserian procedures and radiosurgery, including the anaesthetic implications of each.",
+  "highYield": [
+    "**ICHD-3 (13.1.1)** trigeminal neuralgia: recurrent paroxysms of unilateral facial pain in one or more trigeminal divisions, lasting a **fraction of a second to 2 minutes**, severe, **electric shock-like, shooting, stabbing or sharp**, **precipitated by innocuous stimuli** in the affected distribution.",
+    "Three aetiological types: **classical** (neurovascular compression with morphological root change, usually superior cerebellar artery), **secondary** (multiple sclerosis, cerebellopontine angle tumour, AVM), **idiopathic**. Each is 'purely paroxysmal' or 'with concomitant continuous pain'.",
+    "V2 and V3 most often, right more than left, age over 50, women more than men. **Refractory period** after a paroxysm and **trigger zones** are characteristic. Bilateral disease, age under 40 or sensory deficit: think MS or tumour. **MRI for every patient** (EAN 2019).",
+    "**First line**: carbamazepine 200-1200 mg/day or oxcarbazepine 300-1800 mg/day (EAN 2019; NeuPSIG 2025). Watch hyponatraemia, rash, marrow suppression, enzyme induction; **HLA-B*15:02** predicts Stevens-Johnson syndrome in Asian populations.",
+    "**Second line / add-on**: lamotrigine, baclofen, gabapentin, pregabalin, botulinum toxin A. **Acute crisis**: IV fosphenytoin or phenytoin, IV lidocaine; opioids do not work.",
+    "**Microvascular decompression (Jannetta)**: non-ablative, best durability (about 70% pain-free at 10 years in Barker's NEJM 1996 series); first surgical choice in fit patients with classical TN (EAN 2019).",
+    "**Percutaneous Gasserian procedures via foramen ovale**: RF thermocoagulation (awake testing, most selective, most numbness), balloon compression (under GA, spares small fibres so suits V1; trigeminocardiac reflex), glycerol rhizolysis (trigeminal cistern, least sensory loss, least durable).",
+    "**Gamma knife**: 70-90 Gy to the root, non-invasive, latency of weeks, suits the frail and anticoagulated.",
+    "**Anaesthesia dolorosa** (painful numbness in a denervated area) is the feared complication of ablative procedures; corneal anaesthesia risks keratitis.",
+    "**Sphenopalatine ganglion block** (transnasal, infrazygomatic) for cluster headache and other facial pains; for PDPH a blinded RCT found local anaesthetic no better than saline."
+  ],
+  "deep": [
+    {
+      "h": "Diagnosis and differential",
+      "list": [
+        "Diagnosis is clinical. The five features: paroxysmal, provocable, unilateral, trigeminal distribution, stereotyped, with pain-free intervals (a dull background ache defines the 'concomitant continuous pain' phenotype, which responds less well to drugs and surgery).",
+        "Triggers: light touch, washing, shaving, chewing, talking, brushing teeth, cold wind. Patients may be dehydrated and malnourished from avoiding eating.",
+        "Examination is normal in classical TN; sensory loss, absent corneal reflex or other cranial nerve signs imply secondary TN.",
+        "**MRI** with high-resolution 3D T2 (CISS/FIESTA) and MR angiography sequences: identify neurovascular contact with **morphological change** (atrophy, displacement, indentation) at the root entry zone; exclude MS plaque and tumour. Simple contact without morphological change is common in asymptomatic nerves.",
+        "Trigeminal reflex testing (blink reflex) when MRI is not possible."
+      ],
+      "table": {
+        "head": ["Differential", "Distinguishing features"],
+        "rows": [
+          ["Painful trigeminal neuropathy (post-herpetic, post-traumatic)", "Continuous burning with sensory deficit; history of zoster or dental or facial surgery"],
+          ["SUNCT/SUNA and other trigeminal autonomic cephalalgias", "V1, prominent lacrimation and conjunctival injection, no refractory period"],
+          ["Cluster headache", "Orbital, 15-180 min, restlessness, autonomic features, circadian pattern"],
+          ["Glossopharyngeal neuralgia", "Paroxysms in tonsil, tongue base, ear; triggered by swallowing; syncope from vagal involvement"],
+          ["Persistent idiopathic facial pain", "Daily, poorly localised, dull, not in a nerve distribution, normal work-up"],
+          ["Dental pain, cracked tooth, temporomandibular disorder", "Local signs; many TN patients have had needless extractions"],
+          ["Giant cell arteritis", "Age over 50, jaw claudication, scalp tenderness, raised ESR"]
+        ]
+      }
+    },
+    {
+      "h": "Pathophysiology",
+      "list": [
+        "**Ignition hypothesis** (Devor): focal demyelination at the root entry zone (the Obersteiner-Redlich transition from central to peripheral myelin) from vascular pulsation produces hyperexcitable afferents with ectopic impulse generation, ephaptic cross-talk between A-beta and nociceptive fibres, and after-discharge, explaining touch-evoked paroxysms and the refractory period.",
+        "The offending vessel is the superior cerebellar artery in most cases; less often AICA, a vein, or a dolichoectatic basilar artery.",
+        "In MS, a pontine plaque at the root entry zone produces the same demyelination.",
+        "Central sensitisation in the spinal trigeminal nucleus may explain concomitant continuous pain."
+      ]
+    },
+    {
+      "h": "Medical management",
+      "table": {
+        "head": ["Drug", "Dose", "Key points"],
+        "rows": [
+          ["Carbamazepine", "Start 100 mg twice daily; titrate to 200-1200 mg/day in divided doses", "Sodium channel blocker; most effective drug (NNT under 2 in old trials); hyponatraemia, ataxia, diplopia, rash, leucopenia, hepatotoxicity; CYP3A4 autoinduction; interacts with warfarin, OCP, DOACs"],
+          ["Oxcarbazepine", "300 mg/day titrated to 1800 mg/day", "Better tolerated, fewer interactions; more hyponatraemia; cross-reactive rash in about a quarter"],
+          ["Lamotrigine", "25 mg/day titrated slowly to 200-400 mg/day", "Add-on evidence; slow titration to avoid Stevens-Johnson syndrome, so useless for acute control"],
+          ["Baclofen", "5-10 mg three times daily up to about 60-80 mg/day", "Useful in MS; do not stop abruptly"],
+          ["Gabapentin / pregabalin", "Usual neuropathic doses", "Weaker evidence; useful in the elderly and for continuous pain"],
+          ["Botulinum toxin A", "Subcutaneous or submucosal in the trigger area", "Small RCTs positive; transient facial asymmetry"],
+          ["Phenytoin / fosphenytoin IV", "Loading dose with ECG monitoring", "Acute exacerbation rescue while oral drugs are adjusted"]
+        ]
+      },
+      "list": [
+        "Baseline and periodic sodium, full blood count and liver function with carbamazepine or oxcarbazepine. HLA-B*15:02 testing before carbamazepine is advised in populations of Asian ancestry where the allele is prevalent; the allele occurs in India and testing is reasonable where available.",
+        "Refer for surgical opinion when pain is uncontrolled at tolerated doses or side effects are unacceptable: EAN advises not delaying."
+      ]
+    },
+    {
+      "h": "Interventional and surgical options compared",
+      "table": {
+        "head": ["Procedure", "Mechanism and technique", "Results", "Complications", "Best for"],
+        "rows": [
+          ["Microvascular decompression", "Retrosigmoid craniotomy; vessel mobilised from root and held with Teflon felt", "Immediate relief in 80-90%; about 70% pain-free at 10 years", "Hearing loss, CSF leak, facial weakness, cerebellar injury, aseptic meningitis; mortality about 0.2-0.5%", "Fit patient with classical TN"],
+          ["RF thermocoagulation (Sweet)", "Needle through foramen ovale; awake stimulation to localise division; lesions about 60-80 degrees C for 60-90 s under brief sedation", "High initial relief; recurrence about 20-25% by 5 years", "Facial numbness (expected), dysaesthesia, corneal anaesthesia and keratitis, masseter weakness, anaesthesia dolorosa (about 1%), carotid injury, meningitis", "V2/V3 pain; elderly; MS"],
+          ["Balloon compression (Mullan)", "4F Fogarty balloon in Meckel's cave inflated to a pear shape for about 1-2 minutes under GA", "Similar initial relief; recurrence comparable to RF", "Masseter weakness (common, transient), numbness, **bradycardia or asystole** (trigeminocardiac reflex), herpes labialis", "V1 pain (spares corneal reflex), patient who cannot cooperate"],
+          ["Glycerol rhizolysis (Håkanson)", "Anhydrous glycerol about 0.2-0.4 mL into the trigeminal cistern after contrast cisternography, patient sitting with head flexed", "Good initial relief; highest recurrence", "Mild numbness, dysaesthesia, chemical meningitis, herpes reactivation", "Frail patients; repeatable"],
+          ["Stereotactic radiosurgery", "Single 70-90 Gy dose to the cisternal root", "Onset after weeks; about half pain-free off drugs at 3-5 years", "Delayed facial numbness; rare anaesthesia dolorosa", "Elderly, anticoagulated, medically unfit"],
+          ["Peripheral procedures", "Supraorbital, infraorbital, mental nerve blocks; alcohol, RF, cryotherapy, neurectomy", "Short-lived relief", "Numbness, neuroma, dysaesthesia", "Bridging; when nothing else is possible"]
+        ]
+      },
+      "p": [
+        "No large RCT compares these head to head; the EAN 2019 guideline gives a weak recommendation to prefer MVD over radiosurgery and over other ablative procedures in classical TN, and neuroablative treatment where there is no neurovascular compression or the patient is unfit. In MS-related TN, results of all procedures are less durable."
+      ]
+    },
+    {
+      "h": "Percutaneous foramen ovale technique (Härtel approach) and anaesthetic considerations",
+      "list": [
+        "**Landmarks**: skin entry about 2.5-3 cm lateral to the angle of the mouth; needle directed towards the pupil in the frontal plane and towards a point about 3 cm anterior to the external auditory meatus on the zygomatic arch in the sagittal plane; a finger in the mouth prevents mucosal perforation.",
+        "**Fluoroscopy**: submental oblique view to bring the foramen ovale into view medial to the mandibular ramus; lateral view to check depth relative to the clivus (V3 before the clival line, V2 at it, V1 beyond).",
+        "**RF**: sensory stimulation at 50 Hz should reproduce paraesthesia in the painful division below about 0.3 V; motor stimulation at 2 Hz checks for masseter contraction. Then deep sedation (propofol boluses) for each lesion, waking the patient between lesions to map hypoalgesia: the classic 'asleep-awake-asleep' requirement.",
+        "**Balloon compression**: general anaesthesia with airway secured; expect profound **bradycardia, asystole or hypertension** on foramen entry and inflation; have atropine or glycopyrrolate drawn up and external pacing available; some operators regard the depressor response as a sign of adequate compression, so discuss pre-treatment with the team.",
+        "**Complications of needle passage**: cheek haematoma, carotid puncture (needle too posterior-medial), entry into foramen lacerum, jugular foramen or inferior orbital fissure, CSF leak, meningitis, cranial nerve palsies (III, IV, VI).",
+        "Carbamazepine induces enzymes: resistance to non-depolarising relaxants and altered opioid requirement; check sodium pre-operatively.",
+        "**MVD anaesthesia**: posterior fossa craniotomy in the lateral or park-bench position; brainstem auditory evoked potential monitoring; risk of venous air embolism is lower than in the sitting position but present; brainstem reflexes (bradycardia, hypertension) during dissection; post-operative nausea and hearing assessment."
+      ]
+    },
+    {
+      "h": "Sphenopalatine ganglion block",
+      "list": [
+        "**Anatomy**: the largest extracranial parasympathetic ganglion, in the pterygopalatine fossa, posterior to the middle turbinate, suspended from the maxillary nerve; receives the greater petrosal (parasympathetic) and deep petrosal (sympathetic) nerves via the vidian nerve.",
+        "**Approaches**: transnasal topical (cotton-tipped applicators soaked in lidocaine 4% along the middle turbinate to the posterior nasopharyngeal wall for 10-20 min, or catheter devices), **infrazygomatic** fluoroscopic approach through the pterygomaxillary fissure (also for RF), transoral via the greater palatine foramen, endoscopic.",
+        "**Indications**: cluster headache and other trigeminal autonomic cephalalgias, migraine, trigeminal neuralgia (adjunct), persistent idiopathic facial pain, post-herpetic neuralgia, cancer pain of the palate and nasopharynx, PDPH.",
+        "**Evidence**: best for cluster headache (block, RF, and implanted SPG stimulation in the Pathway CH-1 trial). For **PDPH**, a blinded RCT (Jespersen et al., BJA 2020) found no difference between local anaesthetic and saline, so it should not displace the epidural blood patch.",
+        "**Complications**: epistaxis, bitter taste and throat numbness, hypotension; with the infrazygomatic approach: maxillary artery haematoma, cheek numbness, bradycardia with RF, orbital injury."
+      ]
+    },
+    {
+      "h": "Occipital neuralgia and other facial neuralgias",
+      "list": [
+        "**Occipital neuralgia (ICHD-3 13.4)**: paroxysmal stabbing pain in the distribution of the greater (C2 dorsal ramus), lesser (C2-C3 ventral rami) or third occipital nerves, with dysaesthesia or allodynia and tenderness over the nerve, **relieved temporarily by local anaesthetic block**.",
+        "**Greater occipital nerve block landmark**: about one third of the distance from the external occipital protuberance to the mastoid, medial to the occipital artery at the superior nuchal line. **Ultrasound**: distally beside the artery, or proximally at C2 where the nerve lies between **obliquus capitis inferior and semispinalis capitis** (identify the bifid C2 spinous process).",
+        "Treatment: neuropathic drugs, physiotherapy, block with local anaesthetic and steroid, pulsed RF, botulinum toxin, occipital nerve stimulation for refractory cases; C2 ganglionectomy rarely.",
+        "GON block is also used for cluster headache, migraine and cervicogenic headache (see the headache topic).",
+        "**Glossopharyngeal neuralgia**: carbamazepine; block at the styloid process (risk to carotid, jugular, vagus); MVD.",
+        "**Painful post-traumatic trigeminal neuropathy** after dental procedures: neuropathic drugs; avoid further surgery."
+      ]
+    },
+    {
+      "h": "Choosing for the individual patient",
+      "list": [
+        "Fit, under about 70, classical TN on MRI: MVD.",
+        "Elderly or comorbid, V2/V3: RF thermocoagulation or radiosurgery.",
+        "V1 involvement: balloon compression or radiosurgery, to protect the cornea.",
+        "On anticoagulants that cannot be stopped: radiosurgery.",
+        "MS: percutaneous procedure or radiosurgery; MVD less effective.",
+        "Recurrence after one procedure: repeat or switch modality; each ablative repeat raises the risk of dysaesthesia.",
+        "In a centre without neurosurgical MVD expertise, the pain physician's percutaneous RF service is often the only accessible definitive option: an argument for developing it under fluoroscopy with proper training."
+      ]
+    }
+  ],
+  "pearls": [
+    "Pain lasting hours, crossing the midline, or with sensory loss is not classical TN: say 'I would get an MRI and reconsider'.",
+    "Opioids are ineffective in TN paroxysms; the acute rescue is IV phenytoin or fosphenytoin, or lidocaine.",
+    "Balloon compression is done under GA and is the percutaneous choice for V1 because it preferentially injures large myelinated fibres, sparing the corneal reflex.",
+    "Glycerol is injected with the patient sitting so it pools in the cistern; RF needs a cooperative awake patient.",
+    "Always check sodium in a TN patient on carbamazepine or oxcarbazepine who presents confused or for anaesthesia.",
+    "MVD is the only option that treats the cause without intentionally damaging the nerve."
+  ],
+  "guidelines": [
+    { "name": "European Academy of Neurology guideline on trigeminal neuralgia (Bendtsen et al., Eur J Neurol)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30860637/" },
+    { "name": "NeuPSIG revised recommendations (carbamazepine and oxcarbazepine first line for trigeminal neuralgia)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40252663/" }
+  ],
+  "videos": [
+    { "title": "Gasserian ganglion RF ablation through foramen ovale, fluoroscopic technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gasserian+ganglion+radiofrequency+ablation+foramen+ovale+fluoroscopy+trigeminal+neuralgia", "kind": "search" },
+    { "title": "Microvascular decompression for trigeminal neuralgia (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=microvascular+decompression+trigeminal+neuralgia+operative+video", "kind": "search" },
+    { "title": "Ultrasound-guided greater occipital nerve block at C2 (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+greater+occipital+nerve+block+C2+obliquus+capitis+inferior", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Trigeminal Neuralgia",
+    "ICHD-3 (International Classification of Headache Disorders, 3rd edition), section 13: painful lesions of the cranial nerves and other facial pain",
+    "Bendtsen L et al. European Academy of Neurology guideline on trigeminal neuralgia. Eur J Neurol 2019",
+    "Cruccu G, Di Stefano G, Truini A. Trigeminal neuralgia. N Engl J Med 2020",
+    "Cottrell and Patel's Neuroanesthesia: posterior fossa surgery; Bonica's Management of Pain: chapter on facial pain"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you diagnose and classify trigeminal neuralgia?",
+      "framework": "ICHD-3 criteria, three aetiological types and two phenotypes, red flags, imaging.",
+      "answer": [
+        "By ICHD-3, trigeminal neuralgia is recurrent paroxysms of unilateral facial pain confined to one or more trigeminal divisions, lasting a fraction of a second to two minutes, severe, electric shock-like or stabbing, and triggered by innocuous stimuli.",
+        "It is classical when MRI or surgery shows neurovascular compression with morphological change in the root; secondary when due to MS, tumour or AVM; idiopathic when investigations are normal.",
+        "Each can be purely paroxysmal or with concomitant continuous pain.",
+        "Typical patient: over 50, V2 or V3, trigger zones, refractory period, normal neurological examination.",
+        "Red flags for secondary TN: young age, bilateral pain, sensory deficit, other cranial nerve signs.",
+        "I request MRI with thin-section T2 and MR angiography in every patient, as recommended by EAN 2019.",
+        "I exclude dental causes, post-herpetic and post-traumatic neuropathy, SUNCT and glossopharyngeal neuralgia."
+      ],
+      "pitfalls": ["Calling any facial pain trigeminal neuralgia", "Saying MRI is needed only for atypical cases"],
+      "followups": ["What is the ignition hypothesis?", "What distinguishes SUNCT from V1 trigeminal neuralgia?", "Which vessel is usually responsible?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 68-year-old woman with right V2-V3 trigeminal neuralgia on carbamazepine 800 mg/day has breakthrough paroxysms, unsteadiness and a sodium of 126 mmol/L. She has diabetes and ischaemic heart disease with a stent, on aspirin and clopidogrel. What are her options?",
+      "framework": "Deal with drug toxicity, optimise medical therapy, then choose a procedure matched to comorbidity and antithrombotics.",
+      "answer": [
+        "She has carbamazepine toxicity and hyponatraemia with inadequate control, so she has failed medical therapy at tolerated doses.",
+        "I would reduce carbamazepine, correct sodium, and add a second agent: gabapentin or pregabalin (no sodium effect), or baclofen; lamotrigine needs slow titration. Oxcarbazepine would worsen hyponatraemia.",
+        "For acute control, IV fosphenytoin or lidocaine infusion with monitoring, or a peripheral nerve block (infraorbital, mental) as a bridge.",
+        "I confirm the MRI findings and refer early for procedural treatment.",
+        "MVD has the best durability but carries craniotomy risk at her age and comorbidity and requires interrupting antiplatelets.",
+        "Percutaneous RF thermocoagulation suits V2-V3 in an elderly patient, but per ASRA pain guidelines it is an intermediate-risk procedure in a deep vascular area; clopidogrel would need stopping for 7 days in consultation with her cardiologist, depending on stent age.",
+        "If dual antiplatelets cannot be interrupted, stereotactic radiosurgery is the safest, accepting a latency of weeks. I would present these at a joint neurosurgery-pain meeting and let her choose."
+      ],
+      "pitfalls": ["Switching to oxcarbazepine in hyponatraemia", "Ignoring the antiplatelet problem", "Prescribing opioids"],
+      "followups": ["Why does carbamazepine cause hyponatraemia?", "What sensory deficit would you expect after RF?", "What if she had V1 pain instead?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Compare radiofrequency thermocoagulation, balloon compression and glycerol rhizolysis of the Gasserian ganglion.",
+      "framework": "Common access, then for each: mechanism, anaesthesia, selectivity, results, complications, niche.",
+      "answer": [
+        "All three reach the ganglion or retrogasserian rootlets through the foramen ovale by the Härtel approach under fluoroscopy, and all work by controlled injury to trigeminal fibres.",
+        "RF thermocoagulation: awake sensory and motor stimulation localises the division, then lesions at about 60-80 degrees for 60-90 seconds under brief sedation. It is the most selective and has high initial success, but produces the most numbness, and risks corneal anaesthesia and anaesthesia dolorosa.",
+        "Balloon compression: under general anaesthesia a Fogarty balloon is inflated in Meckel's cave to a pear shape for one to two minutes. It preferentially injures large myelinated fibres, sparing the corneal reflex, so it suits V1 pain and uncooperative patients. Expect bradycardia or asystole and transient masseter weakness.",
+        "Glycerol rhizolysis: after confirming the trigeminal cistern with contrast, anhydrous glycerol is injected with the patient sitting. Sensory loss is mildest, but recurrence is highest.",
+        "Initial relief is around 80-95% with each; recurrence over 5 years is roughly a quarter to a half, lowest with RF.",
+        "All are repeatable and suit elderly or unfit patients and MS-related TN; none matches MVD for durability."
+      ],
+      "pitfalls": ["Saying balloon compression is done awake", "Not mentioning the trigeminocardiac reflex", "Confusing glycerol position with phenol-in-glycerine baricity rules"],
+      "followups": ["Describe the Härtel landmarks.", "What is anaesthesia dolorosa and how would you treat it?", "Which structures are at risk if the needle is too posterior?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are anaesthetising a patient for percutaneous balloon compression of the trigeminal ganglion. As the surgeon enters the foramen ovale the heart rate falls to 28. What is happening and what do you do?",
+      "framework": "Name the reflex, immediate actions, drugs, prevention and communication.",
+      "answer": [
+        "This is the trigeminocardiac reflex: afferent via the trigeminal nerve to the sensory nucleus, efferent via the vagus, causing bradycardia, hypotension or asystole. It is expected in this procedure.",
+        "I ask the surgeon to stop the stimulus immediately; this usually restores rhythm.",
+        "I confirm oxygenation and ventilation and check the monitor and pulse.",
+        "If bradycardia persists, atropine 0.6 mg IV or glycopyrrolate; if asystole persists, begin CPR and follow ALS; external pacing pads should already be applied.",
+        "A hypertensive, tachycardic response can follow inflation, so I have a short-acting agent ready and an arterial line in high-risk patients.",
+        "Before resuming, I discuss with the surgeon whether to pre-treat with an anticholinergic; some prefer to see the reflex as a marker of adequate compression.",
+        "I document the event and monitor post-operatively."
+      ],
+      "pitfalls": ["Treating with drugs before asking the surgeon to stop", "Not having pacing available"],
+      "followups": ["Which other procedures provoke this reflex?", "Why is this done under GA while RF is done awake?", "What are the specific post-operative complications?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the sphenopalatine ganglion block: anatomy, techniques, indications and evidence.",
+      "framework": "Anatomy, approaches, indications, evidence including the PDPH trial, complications.",
+      "answer": [
+        "The sphenopalatine ganglion is a parasympathetic ganglion in the pterygopalatine fossa, posterior to the middle turbinate, with sensory fibres from the maxillary nerve and sympathetic fibres passing through.",
+        "The simplest technique is transnasal: applicators soaked in 4% lidocaine advanced along the upper border of the middle turbinate to the posterior nasopharynx and left for 10-20 minutes.",
+        "The infrazygomatic fluoroscopic approach places a needle through the pterygomaxillary fissure into the fossa and allows RF ablation; a transoral greater palatine approach also exists.",
+        "Indications: cluster headache, migraine, trigeminal and atypical facial pain, head and neck cancer pain, and post-dural puncture headache.",
+        "Evidence is strongest in cluster headache. For PDPH, a blinded randomised trial in the BJA in 2020 found no difference between local anaesthetic and saline, so I would use it only as a low-risk adjunct and not delay an epidural blood patch.",
+        "Complications: epistaxis, bitter taste, transient hypotension; with the infrazygomatic approach, maxillary artery haematoma and cheek numbness."
+      ],
+      "pitfalls": ["Overstating its efficacy for PDPH", "Not knowing which nerves traverse the ganglion"],
+      "followups": ["How does blocking a parasympathetic ganglion relieve headache?", "How would you counsel a parturient with PDPH who asks for it?", "What is the role of SPG stimulation?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Neurosurgery at our institute does few microvascular decompressions. How would you develop a trigeminal neuralgia service here?",
+      "framework": "Joint clinic, pathway, capability building, safety, audit.",
+      "answer": [
+        "I would propose a monthly joint facial pain clinic with neurology, neurosurgery, dental surgery and pain medicine so that diagnosis, MRI protocol and drug titration are standardised.",
+        "Agree a written pathway: MRI for all, carbamazepine or oxcarbazepine with sodium monitoring, defined criteria for early referral for a procedure.",
+        "Develop percutaneous RF thermocoagulation in the pain procedure room under C-arm guidance, which needs only an RF generator and trained staff; I would arrange proctoring from an established centre for the first cases.",
+        "Offer balloon compression jointly with neurosurgery for V1 pain; refer for MVD or radiosurgery to a partner centre until local capability grows.",
+        "Safety: checklists, sedation protocol, emergency drugs for the trigeminocardiac reflex, antithrombotic policy per ASRA.",
+        "Prospective registry with pain scores, numbness, complications and recurrence; present results annually.",
+        "Use the service for postgraduate teaching and a thesis topic, for example comparing outcomes of RF and medical therapy in our population."
+      ],
+      "pitfalls": ["Planning to do Gasserian procedures without mentoring or neurosurgical back-up", "No outcome tracking"],
+      "followups": ["What equipment would you need to request?", "How would you obtain consent for RF thermocoagulation?", "What training have you had in this procedure?"]
+    }
+  ]
+}

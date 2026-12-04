@@ -1,0 +1,296 @@
+{
+  "id": "airway-paediatric",
+  "domain": "airway",
+  "order": 16,
+  "title": "Paediatric difficult airway",
+  "priority": "must",
+  "summary": "Know how the child's airway and physiology differ, the APA/DAS algorithms, the ten ESAIC/BJA 2024 neonatal and infant recommendations, the AIDAA 2025 paediatric update, the syndromes that predict difficulty, and how you would manage foreign body, epiglottitis and croup.",
+  "highYield": [
+    "**The paediatric problem is oxygenation, not laryngoscopy**: VO2 6 to 8 mL/kg/min in infants, small FRC, closing capacity above FRC; hypoxaemia leads rapidly to bradycardia and arrest. Functional obstruction (laryngospasm, light anaesthesia, gastric distension) is far commoner than anatomical difficulty.",
+    "**Anatomy** (infant): large occiput and tongue, high larynx (C3 to C4), long floppy omega-shaped epiglottis, anteriorly angled cords, narrowest functional point at the cricoid; 1 mm of circumferential oedema in a 4 mm airway reduces cross-section by about 75% and raises resistance about 16-fold (laminar flow).",
+    "**PeDI registry** (Fiadjoe et al, Lancet Respir Med 2016; 1,018 difficult intubations): complications in about 20%; more than two direct laryngoscopy attempts, weight under 10 kg and short thyromental distance were associated with complications; cardiac arrest in about 2%.",
+    "**APA/DAS 2015** (Black et al, Paediatr Anaesth): three algorithms for unanticipated difficulty in children aged 1 to 8 years: difficult mask ventilation, unanticipated difficult tracheal intubation, and cannot intubate cannot ventilate (CICV).",
+    "**ESAIC/BJA 2024** (Disma et al) neonates and infants, ten recommendations: assess; adequate sedation or GA; **neuromuscular blocker** before intubation when spontaneous breathing is not needed; **videolaryngoscope with age-adapted standard blade first choice**; **apnoeic oxygenation** in neonates; SGA for rescue; **limit attempts**; stylet with hyperangulated blades; confirm with clinical assessment plus EtCO2 waveform; HFNO/CPAP/NIPPV after extubation where appropriate.",
+    "**AIDAA 2025 paediatric** (Doctor et al, Indian J Anaesth): ages 1 to 12 years; first failed attempt, call for help (**Code D**), keep SpO2 above 95%; circular algorithm allowing interchange of tracheal tube, second-generation SGA and facemask; **complete ventilation failure** triggers emergency surgical airway (technique depends on age and surgical help); airway alert card to parents.",
+    "**Anticipated difficult airway**: maintain spontaneous ventilation (inhalational sevoflurane or titrated IV), secure IV access early, SGA as conduit for flexible bronchoscopic intubation is the workhorse technique; awake techniques are rarely feasible.",
+    "**Syndromes**: Pierre Robin (improves with age), Treacher Collins and mucopolysaccharidoses (worsen with age), Goldenhar (unilateral), Down (large tongue, atlanto-axial instability, subglottic narrowing), Klippel-Feil, Beckwith-Wiedemann.",
+    "**Front-of-neck access in small children** has a poor success rate: cricothyroid membrane is tiny (about 2.6 x 3 mm in neonates); cannula technique or surgical tracheostomy by ENT is favoured below about 8 years; prevention is everything.",
+    "**Cuffed tubes** are now standard beyond the neonatal period with cuff pressure kept at 20 cmH2O or below (Microcuff sizing: age/4 + 3.5 for children 2 years and over)."
+  ],
+  "deep": [
+    {
+      "h": "Anatomy and physiology that matter",
+      "table": {
+        "head": ["Feature in infant/small child", "Consequence", "Practical response"],
+        "rows": [
+          ["Large occiput, short neck", "Neck flexion when supine obstructs airway", "Shoulder roll in neonates/infants; neutral position; head ring in older children"],
+          ["Large tongue, small mandible", "Obstruction on induction; little room for blade", "Oral airway, jaw thrust, CPAP; paraglossal straight blade in micrognathia"],
+          ["Larynx high (C3 to C4), epiglottis long and omega-shaped", "Acute angle between tongue base and glottis", "Straight (Miller) blade lifting epiglottis, or videolaryngoscope"],
+          ["Cricoid ring is the narrowest rigid point", "Oedema causes post-extubation stridor and subglottic stenosis", "Correct tube size, leak at 20 to 25 cmH2O, cuff pressure monitoring"],
+          ["Short trachea (4 to 5 cm in neonate)", "Endobronchial intubation and accidental extubation with head movement", "Depth marks, auscultation, re-check after positioning"],
+          ["High VO2, low FRC, compliant chest wall", "Desaturation within seconds", "Pre-oxygenate, mask ventilate through apnoea, apnoeic oxygen"],
+          ["Vagal predominance", "Hypoxic and reflex bradycardia", "Treat hypoxia first; atropine 20 micrograms/kg IV (paediatric dose) available"],
+          ["Obligate/preferential nasal breathing in neonates", "Nasal obstruction (choanal atresia, secretions, NG tube) causes distress", "Oral airway; avoid bilateral nasal blockage"]
+        ]
+      },
+      "p": [
+        "MRI and bronchoscopic studies suggest the paediatric larynx is more elliptical than the classical 'funnel' and that the narrowest point may be at the glottis or subglottis functionally, but the cricoid remains the non-distensible segment that determines tube fit and injury."
+      ]
+    },
+    {
+      "h": "Epidemiology and prediction",
+      "list": [
+        "**Difficult mask ventilation**: uncommon in healthy children; most 'difficulty' is functional: inadequate depth, laryngospasm, bronchospasm, stomach inflation, operator technique.",
+        "**Difficult direct laryngoscopy** in general paediatric practice is about 1% or less, higher in infants; **NECTARINE** (Disma, BJA 2021; neonates and infants across Europe) found difficult tracheal intubation in 5.8%, often unanticipated, with hypoxaemia common during repeated attempts.",
+        "**APRICOT** (Habre, Lancet Respir Med 2017): severe perioperative critical events in 5.2% of paediatric anaesthetics, mostly respiratory (laryngospasm, bronchospasm); risk falls with operator paediatric experience.",
+        "**Predictors**: syndromes and dysmorphism, micrognathia/retrognathia, limited mouth opening, facial asymmetry, ear anomalies (a marker of mandibular hypoplasia), macroglossia, limited neck movement, stridor, snoring/OSA, previous difficulty, and age under 1 year.",
+        "Bedside adult tests (Mallampati, thyromental distance) are poorly validated and often impossible in small children; history, facial profile and parental report are more useful.",
+        "**Parents**: ask about noisy breathing, feeding difficulty, sleeping position, previous anaesthetics and alert cards."
+      ]
+    },
+    {
+      "h": "Syndromes and conditions: what makes each difficult",
+      "table": {
+        "head": ["Condition", "Airway features", "Course with age", "Notes"],
+        "rows": [
+          ["Pierre Robin sequence", "Micrognathia, glossoptosis, U-shaped cleft palate", "Improves as mandible grows", "Prone or lateral positioning, nasopharyngeal airway; SGA rescues well; may need mandibular distraction or tracheostomy"],
+          ["Treacher Collins", "Mandibular and malar hypoplasia, small mouth, choanal atresia possible", "Worsens", "Among the hardest; SGA plus bronchoscope"],
+          ["Goldenhar / hemifacial microsomia", "Unilateral mandibular hypoplasia, cervical vertebral anomalies", "Worsens", "Difficulty greater with right-sided involvement"],
+          ["Mucopolysaccharidoses (Hurler, Hunter, Morquio, Maroteaux-Lamy)", "Glycosaminoglycan deposition: macroglossia, thick soft tissues, short stiff neck, narrowed trachea; odontoid hypoplasia and atlanto-axial instability especially Morquio", "Progressively worsens", "Mask ventilation and intubation both difficult; cardiac involvement; extubation failure; enzyme replacement does not reliably reverse airway disease"],
+          ["Down syndrome", "Macroglossia, midface hypoplasia, tonsillar hypertrophy, subglottic stenosis, atlanto-axial instability, OSA", "Stable", "Use a tube 0.5 to 1 size smaller; bradycardia with sevoflurane induction"],
+          ["Cleft lip and palate", "Blade falls into cleft; associated syndromes in a minority", "Improves after repair", "Pack the cleft with gauze; post-palatoplasty obstruction, tongue stitch, nasopharyngeal airway"],
+          ["Apert, Crouzon, Pfeiffer (craniosynostoses)", "Midface hypoplasia, choanal stenosis", "Variable", "Difficult mask ventilation more than intubation; OSA"],
+          ["Beckwith-Wiedemann", "Macroglossia, hypoglycaemia", "Improves", "Oral airway, lateral position"],
+          ["Klippel-Feil", "Fused cervical vertebrae", "Stable", "Limited extension; bronchoscopic technique"],
+          ["Cystic hygroma, haemangioma, epidermolysis bullosa", "Mass effect; fragile mucosa", "Variable", "Avoid friction and adhesive in EB; lubricate everything"]
+        ]
+      }
+    },
+    {
+      "h": "Unanticipated difficulty: APA/DAS 2015 algorithms",
+      "list": [
+        "**Difficult mask ventilation**: give 100% oxygen and call for help; optimise head position, check equipment, adjust depth of anaesthesia, CPAP; then oropharyngeal airway, two-person technique, deflate the stomach (orogastric tube), consider functional causes: laryngospasm (deepen with propofol; suxamethonium), bronchospasm, light anaesthesia. If still failing, insert an SGA (maximum three attempts); if SpO2 remains below 80%, attempt intubation after paralysis; if that fails, move to CICV.",
+        "**Unanticipated difficult intubation** (child anaesthetised and paralysed, mask ventilation satisfactory): Plan A, initial intubation plan: no more than **four attempts** in total, optimising position, external laryngeal manipulation, bougie, smaller tube, straight blade or videolaryngoscope. Plan B, secondary plan: insert an SGA (maximum three attempts), oxygenate and ventilate; then consider one attempt at bronchoscopic intubation through the SGA by an experienced operator, or proceed with surgery on the SGA if safe, or wake. If SGA oxygenation fails, revert to facemask, reverse relaxant and wake the child.",
+        "**CICV** (SpO2 below 80% and falling, bradycardia): call for specialist ENT help; continue attempts at oxygenation; ensure paralysis or reverse with sugammadex 16 mg/kg IV if rocuronium or vecuronium was used and waking is feasible; if deteriorating, ENT surgical tracheostomy or rigid bronchoscopy; if ENT unavailable, percutaneous cannula cricothyroidotomy with jet or pressure-limited oxygen delivery starting at low pressure, or surgical cricothyroidotomy in older children.",
+        "The algorithms were written for the non-specialist anaesthetist and rely on expert consensus because randomised evidence is scarce."
+      ],
+      "p": [
+        "**AIDAA 2025 paediatric guideline** uses a circular algorithm for ages 1 to 12 years: after a failed first attempt call for help (Code D) and maintain SpO2 above 95%; a more experienced operator may re-attempt after re-optimisation and with an alternative device; a second-generation SGA or facemask can be used as rescue with interchange between the three devices; if oxygenation is satisfactory the decision to continue or wake depends on urgency and the anaesthesiologist's comfort; inability to ventilate by any device is complete ventilation failure, leading to an emergency surgical airway whose type depends on age and available surgical expertise; parents receive an airway alert card."
+      ]
+    },
+    {
+      "h": "ESAIC/BJA 2024 neonatal and infant guideline in detail",
+      "list": [
+        "**1. Assessment**: use medical history and physical examination to predict difficult airway management (1C).",
+        "**2. Depth**: ensure an adequate level of sedation or general anaesthesia during airway management (1B). Awake intubation of neonates without sedation is discouraged.",
+        "**3. Neuromuscular blockade**: administer a neuromuscular blocker before tracheal intubation when spontaneous breathing is not necessary (1C): improves conditions and reduces adverse events.",
+        "**4. Device**: use a videolaryngoscope with an age-adapted standard (Macintosh or Miller type) blade as first choice for tracheal intubation (1B).",
+        "**5. Oxygenation**: apply apnoeic oxygenation during tracheal intubation in neonates (1B).",
+        "**6. Rescue**: consider a supraglottic airway for rescue oxygenation and ventilation when tracheal intubation fails (1B).",
+        "**7. Attempts**: limit the number of tracheal intubation attempts (1C).",
+        "**8. Stylet**: use a stylet to reinforce and preshape tracheal tubes when hyperangulated videolaryngoscope blades are used and when the larynx is anatomically anterior (1C).",
+        "**9. Confirmation**: verify successful intubation with clinical assessment and end-tidal CO2 waveform (1C).",
+        "**10. After extubation**: apply high-flow nasal oxygenation, CPAP or nasal intermittent positive pressure ventilation for post-extubation respiratory support when appropriate (1B)."
+      ],
+      "p": [
+        "Why it matters for interview: it is the first evidence-graded guideline for this age group, it overturns two habits (awake/unparalysed neonatal intubation and direct laryngoscopy as default), and it applies to NICU and PICU as well as theatre."
+      ]
+    },
+    {
+      "h": "The anticipated difficult paediatric airway: planning and conduct",
+      "list": [
+        "**Where and who**: elective, daytime, in a centre with paediatric anaesthesia, ENT and PICU; two experienced anaesthetists; ENT with rigid bronchoscope and tracheostomy set in theatre for the highest-risk cases.",
+        "**Premedication**: avoid heavy sedation in obstructive lesions; antisialagogue (glycopyrrolate 5 to 10 micrograms/kg IV, paediatric dose) helps bronchoscopy; IV access before induction if at all possible.",
+        "**Induction: inhalational vs IV**. Sevoflurane in oxygen with CPAP maintains spontaneous ventilation and can be reversed, but induction is slow in obstruction, airway reflexes pass through a vulnerable light plane, and obstruction may worsen as tone is lost. Titrated IV induction (propofol in small increments, ketamine 1 to 2 mg/kg IV, dexmedetomidine, remifentanil) with oxygen by nasal cannula or HFNO gives a steadier depth and is increasingly used. Neither is proven superior; the principle is **preserve spontaneous ventilation until you have shown you can mask ventilate or have secured the airway**.",
+        "**Test**: once deep, confirm mask ventilation and CPAP are effective; if a quick look with a videolaryngoscope shows a manageable view, give a relaxant and intubate; if not, proceed to a bronchoscopic plan.",
+        "**SGA as conduit**: insert an SGA (air-Q or similar intubating design, or a classic LMA), ventilate through it, then pass a flexible bronchoscope loaded with a tracheal tube; remove the SGA over a second tube or stabilising rod. This is the highest-success technique in PeDI-type patients because the child is oxygenated throughout.",
+        "**Nasal bronchoscopic intubation** under spontaneous ventilation with oxygen via a nasopharyngeal airway in the other nostril or modified facemask.",
+        "**Combined videolaryngoscope plus bronchoscope** for very difficult anatomy.",
+        "**Limit attempts**, oxygenate between each, change something each time, and agree the stop point (wake, tracheostomy) in advance.",
+        "**Extubation** fully awake, with dexamethasone (0.15 to 0.6 mg/kg IV, paediatric dose) if instrumentation was prolonged, in theatre with the same team and equipment; document and inform parents."
+      ]
+    },
+    {
+      "h": "Foreign body in the bronchus",
+      "list": [
+        "Peak age 1 to 3 years; organic material (peanut, seeds, gram) common in India; right main bronchus slightly commoner but less asymmetric than in adults.",
+        "Presentation: witnessed choking then cough, wheeze, unilateral reduced air entry; radiograph may show unilateral hyperinflation with mediastinal shift on expiration (ball-valve), collapse, or be normal; most are radiolucent.",
+        "**Urgency**: stable child: wait for fasting and an experienced daytime team; unstable or tracheal/laryngeal foreign body: emergency.",
+        "**Anaesthetic debate**: spontaneous ventilation (less risk of distal displacement and of converting partial to complete obstruction; continued ventilation during bronchoscopy) versus controlled ventilation with relaxant (still field, less coughing and laryngospasm, shorter procedure). Reviews (for example Fidkowski et al, Anesth Analg 2010) find no clear outcome difference; follow institutional familiarity and stay flexible.",
+        "**Conduct**: IV access, atropine or glycopyrrolate, dexamethasone; sevoflurane or propofol TIVA with remifentanil or dexmedetomidine; topical lidocaine to cords (total dose within 3 to 4 mg/kg, paediatric limit); ventilate through the side arm of the rigid bronchoscope (high leak, need high flows; TIVA avoids theatre pollution and maintains depth).",
+        "**Complications**: laryngospasm, bronchospasm, hypoxia during instrumentation, dropped foreign body at the cords (push it back into one bronchus and ventilate the other lung), pneumothorax, airway oedema, post-obstructive pneumonia.",
+        "After removal: second look, mask or tube to recover, humidified oxygen, nebulised adrenaline for stridor, observe."
+      ]
+    },
+    {
+      "h": "Epiglottitis and croup",
+      "table": {
+        "head": ["", "Acute epiglottitis (supraglottitis)", "Viral croup (laryngotracheobronchitis)"],
+        "rows": [
+          ["Age", "Classically 2 to 6 years; now rarer after Hib vaccination and seen in older children and adults", "6 months to 3 years"],
+          ["Cause", "Haemophilus influenzae type b; streptococci, staphylococci in vaccinated populations", "Parainfluenza, RSV, influenza"],
+          ["Onset", "Hours; toxic, high fever", "Days; coryzal prodrome, low-grade fever"],
+          ["Signs", "Drooling, dysphagia, muffled voice, tripod posture, soft stridor, no cough", "Barking cough, hoarse voice, harsh inspiratory stridor"],
+          ["Imaging", "Not needed; 'thumb sign' on lateral film if done", "'Steeple sign' on AP film; not needed"],
+          ["Treatment", "Secure airway in theatre; ceftriaxone; ICU", "Dexamethasone 0.15 to 0.6 mg/kg oral (paediatric); nebulised adrenaline 0.5 mL/kg of 1:1000 (maximum 5 mL) for severe; intubation rarely"],
+          ["Tube", "0.5 to 1 mm smaller than predicted; extubate when leak returns, usually 24 to 48 h", "Smaller tube; extubate when leak appears"]
+        ]
+      },
+      "list": [
+        "**Epiglottitis conduct**: do not upset the child: no throat examination, no cannulation, no lying flat; parent accompanies to theatre; senior anaesthetist and ENT surgeon scrubbed with rigid bronchoscope and tracheostomy tray open.",
+        "Inhalational induction with sevoflurane in 100% oxygen in the sitting position with CPAP; expect it to be slow; IV access once deep; atropine if bradycardic.",
+        "Laryngoscopy when deep and still breathing: look for the cherry-red epiglottis; if the glottis is not identifiable, a bubble on chest compression may show the way; intubate orally with a styletted smaller tube, later change to nasal for security if desired.",
+        "Avoid relaxants until the airway is secured unless you have demonstrated easy mask ventilation and the team agrees.",
+        "Differentials to state: bacterial tracheitis (toxic child with croup that fails to respond; Staphylococcus aureus; thick secretions), retropharyngeal abscess, foreign body, anaphylaxis, diphtheria in the unimmunised."
+      ]
+    }
+  ],
+  "pearls": [
+    "In a child who is hard to ventilate, think functional first: depth, laryngospasm, stomach. Say 'I would deepen and give a relaxant' rather than reaching for exotic devices.",
+    "ESAIC/BJA 2024 in one breath: paralyse, videolaryngoscope with standard blade, apnoeic oxygen, limit attempts, SGA rescue, waveform capnography.",
+    "Pierre Robin gets better, Treacher Collins and MPS get worse: a perennial viva line.",
+    "The SGA is both the rescue and the conduit in paediatric difficult intubation.",
+    "Scalpel cricothyroidotomy is not a reliable rescue in infants; the honest answer is ENT in the room for predicted cases and sugammadex/wake-up for unanticipated ones."
+  ],
+  "guidelines": [
+    { "name": "ESAIC and BJA joint guidelines: Airway management in neonates and infants (Disma et al)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38065762/" },
+    { "name": "APA/DAS Paediatric difficult airway guidelines (difficult mask ventilation, unanticipated difficult intubation, CICV; ages 1 to 8)", "year": "2015", "url": "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 guidelines: unanticipated difficult airway in paediatrics under general anaesthesia (Doctor et al, Indian J Anaesth)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293146/" },
+    { "name": "ESAIC guideline page: Airway Management in Neonates and Infants", "year": "2024", "url": "https://esaic.org/guideline/airway-management-in-neonates-and-infants/" }
+  ],
+  "videos": [
+    { "title": "Paediatric difficult airway management lectures", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=paediatric+difficult+airway+management+anaesthesia+lecture", "kind": "search" },
+    { "title": "Rigid bronchoscopy for foreign body in children: anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+rigid+bronchoscopy+foreign+body+child", "kind": "search" }
+  ],
+  "reading": [
+    "WFSA Update in Anaesthesia: Paediatric difficult airway management (open access PDF, resources.wfsahq.org)",
+    "Fiadjoe JE et al. Airway management complications in children with difficult tracheal intubation from the Pediatric Difficult Intubation (PeDI) registry. Lancet Respir Med 2016",
+    "Disma N et al. Difficult tracheal intubation in neonates and infants. NECTARINE. Br J Anaesth 2021",
+    "Smith's Anesthesia for Infants and Children: chapters on the paediatric airway and ENT anaesthesia",
+    "Fidkowski CW, Zheng H, Firth PG. The anesthetic considerations of tracheobronchial foreign bodies in children. Anesth Analg 2010"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How does the paediatric airway differ from the adult airway, and what are the practical implications?",
+      "framework": "Anatomy top to bottom, then physiology, each with an implication.",
+      "answer": [
+        "Head and neck: large occiput flexes the neck, so infants need a shoulder roll rather than a pillow; small nares and preferential nasal breathing in neonates.",
+        "Oral cavity: relatively large tongue and small mandible cause early obstruction; an oral airway and CPAP are routine.",
+        "Larynx: higher (C3 to C4), with a long omega-shaped epiglottis and anteriorly inclined cords, favouring a straight blade or videolaryngoscope.",
+        "Subglottis: the cricoid is the narrowest rigid part; 1 mm of oedema reduces a 4 mm airway's cross-section by about three-quarters, so tube size and cuff pressure (20 cmH2O or less) are critical; cuffed tubes are now standard outside the neonatal period.",
+        "Trachea is short, so endobronchial intubation and accidental extubation occur with small head movements.",
+        "Physiology: oxygen consumption is two to three times the adult per kilogram with a small FRC and closing capacity encroaching on it, so desaturation is very rapid and leads to bradycardia; I therefore ventilate gently through apnoea rather than performing a classical RSI.",
+        "Airway reflexes are brisk: laryngospasm is commoner, especially with recent upper respiratory infection.",
+        "Consequently most paediatric airway crises are failures of oxygenation from functional obstruction, and the guidelines emphasise depth, paralysis, limited attempts and SGA rescue."
+      ],
+      "pitfalls": ["Reciting anatomy without implications", "Saying uncuffed tubes are mandatory under 8 years"],
+      "followups": ["How do you size a cuffed tube?", "Where is the narrowest part, really?", "How would you manage a child with a recent URTI?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What are the recommendations of the 2024 ESAIC/BJA guideline on airway management in neonates and infants?",
+      "framework": "Context, then the ten recommendations grouped as before, during and after intubation, then your critique.",
+      "answer": [
+        "It is the first evidence-graded joint guideline specifically for neonates and infants (Disma and colleagues, published in BJA and EJA in 2024), prompted by NECTARINE and PeDI data showing frequent hypoxaemia and multiple attempts in this age group.",
+        "Before: use history and examination to predict difficulty (1C); ensure adequate sedation or general anaesthesia for airway management (1B).",
+        "During: give a neuromuscular blocker before intubation when spontaneous breathing is not required (1C); use a videolaryngoscope with an age-adapted standard blade as first choice (1B); apply apnoeic oxygenation in neonates (1B); limit the number of attempts (1C); use a stylet with hyperangulated blades or an anterior larynx (1C); consider an SGA for rescue oxygenation if intubation fails (1B).",
+        "Confirmation: clinical assessment plus end-tidal CO2 waveform (1C).",
+        "After: HFNO, CPAP or nasal IPPV for post-extubation support where appropriate (1B).",
+        "Significance: it moves neonatal practice, including in NICU, away from awake or unparalysed direct laryngoscopy towards pharmacologically optimised videolaryngoscopy.",
+        "Limitations: much of the evidence is low certainty and from high-resource settings; neonatal videolaryngoscope blades are costly and not widely available in India, so local implementation needs prioritised procurement and training."
+      ],
+      "pitfalls": ["Mixing it up with the APA/DAS 1 to 8 year algorithms", "Not knowing the videolaryngoscope and relaxant recommendations"],
+      "followups": ["Which videolaryngoscope blades exist for neonates?", "How do you deliver apnoeic oxygen to a neonate?", "What did NECTARINE show?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 2-year-old with Hurler syndrome is listed for hernia repair. How will you assess and manage the airway?",
+      "framework": "Why MPS is high risk, multisystem assessment, alternatives to GA, plan with primary and rescue techniques, extubation.",
+      "answer": [
+        "Mucopolysaccharidosis type I causes progressive glycosaminoglycan deposition: macroglossia, thickened pharyngeal and laryngeal tissue, short immobile neck, possible odontoid hypoplasia, tracheal narrowing, OSA, restrictive chest and cardiac valve or coronary involvement. Both mask ventilation and intubation can be difficult and it worsens with age.",
+        "Assessment: previous anaesthetic records, sleep history, cardiac echo, cervical spine imaging if not done, and discussion with the metabolic team; this is a case for a centre with paediatric ENT and PICU on an elective daytime list.",
+        "I would ask whether GA with intubation is needed at all: a caudal or spinal with minimal sedation, or an SGA-based anaesthetic, may avoid tracheal instrumentation.",
+        "If GA: two experienced anaesthetists, ENT aware, difficult airway equipment in the room; IV access awake with topical anaesthetic cream; glycopyrrolate.",
+        "Maintain spontaneous ventilation with titrated sevoflurane or IV agents, CPAP, nasopharyngeal airway early; avoid relaxant until ventilation is proven.",
+        "Primary plan: SGA insertion, which often provides the best airway in MPS; proceed on the SGA for a hernia, or intubate through it with a flexible bronchoscope if a tube is required, keeping the neck neutral.",
+        "Rescue: videolaryngoscope with smaller tube; wake up; ENT surgical airway is very difficult in MPS, so prevention and early abandonment are the strategy.",
+        "Extubation or SGA removal fully awake, in theatre, with nasopharyngeal airway and CPAP available; postoperative high-dependency observation for obstruction."
+      ],
+      "pitfalls": ["Treating it as a routine day case", "Forgetting the cervical spine and the heart", "Planning relaxant-first intubation"],
+      "followups": ["Which MPS type has the worst cervical spine instability?", "Does enzyme replacement change airway risk?", "How do you intubate through a paediatric SGA?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 4-year-old arrives in casualty sitting forward, drooling, febrile and with quiet stridor. The paediatrician suspects epiglottitis. Describe your management.",
+      "framework": "Do no harm in casualty, move to theatre with the right team, induction technique, intubation, aftercare, differentials.",
+      "answer": [
+        "This is a threatened airway. I would keep the child calm on the parent's lap in the position of comfort with blow-by oxygen: no throat examination, no cannula, no radiograph, no lying down.",
+        "Call the senior ENT surgeon and a second anaesthetist; transfer to theatre with the parent, me accompanying with airway equipment and oxygen.",
+        "In theatre: ENT scrubbed with rigid bronchoscope and tracheostomy set ready; monitoring applied gently.",
+        "Inhalational induction sitting, with sevoflurane in 100% oxygen and CPAP; it will be slow. Once deep enough, lay flat, obtain IV access, give fluid and atropine if needed.",
+        "Laryngoscopy while spontaneously breathing; intubate orally with a styletted tube 0.5 to 1 mm smaller than predicted; if the inlet is not visible, look for bubbles with gentle chest compression. I avoid neuromuscular blockers until the tube is in.",
+        "If intubation fails and the child obstructs: mask CPAP, SGA, rigid bronchoscopy by ENT, then tracheostomy.",
+        "After securing: take swabs and blood cultures, start ceftriaxone, sedate and ventilate in PICU with secure tube fixation (change to nasal tube if the team prefers); extubate when a cuff leak returns and the child is afebrile, usually 24 to 48 hours.",
+        "Differentials: croup, bacterial tracheitis, retropharyngeal abscess, foreign body; prophylaxis for contacts if Hib is confirmed."
+      ],
+      "pitfalls": ["Attempting IV cannulation or tongue depressor examination in casualty", "Giving a relaxant before securing the airway", "No ENT presence"],
+      "followups": ["How does croup differ?", "Why is induction slow?", "What if this were an adult?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "For rigid bronchoscopy to remove a peanut from the bronchus of an 18-month-old, do you prefer spontaneous or controlled ventilation? Justify.",
+      "framework": "State the two schools, evidence, your choice with technique, and how you would handle complications.",
+      "answer": [
+        "Both are accepted and reviews such as Fidkowski 2010 show no clear difference in adverse outcomes; what matters is depth, communication with the surgeon and flexibility.",
+        "Spontaneous ventilation avoids pushing the object distally and keeps the child breathing if the surgeon's view or ventilation through the scope is interrupted, but coughing, bucking and laryngospasm are commoner if depth is inadequate.",
+        "Controlled ventilation with a short-acting relaxant gives a still field and reliable depth, but ventilation depends on the scope being in the trachea and there is a theoretical risk of ball-valve hyperinflation or distal displacement.",
+        "My practice: IV induction or sevoflurane, then TIVA with propofol and remifentanil or dexmedetomidine, topical lidocaine to the cords, maintaining spontaneous ventilation initially; if the child coughs or the surgeon needs stillness for a difficult grasp, I give a small dose of relaxant and ventilate gently through the side arm.",
+        "Dexamethasone and an anticholinergic are given; FiO2 1.0 during instrumentation.",
+        "If the foreign body is dropped at the glottis and ventilation fails, I ask the surgeon to push it back into a main bronchus and ventilate the other lung.",
+        "Afterwards I recover the child with a facemask or tube depending on duration and oedema, with nebulised adrenaline available."
+      ],
+      "pitfalls": ["Claiming one technique is proven superior", "Volatile-only maintenance with no plan for leak and light anaesthesia"],
+      "followups": ["How do you ventilate through a rigid bronchoscope?", "What is the lidocaine dose limit?", "When would you postpone to the morning?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During induction of a 3-year-old for squint surgery you cannot ventilate by facemask after giving propofol. SpO2 is 85% and falling. Take me through your actions.",
+      "framework": "Follow the APA/DAS difficult mask ventilation algorithm aloud: call, optimise, functional causes, SGA, intubate, CICV.",
+      "answer": [
+        "I call for help and give 100% oxygen with CPAP.",
+        "Optimise: neutral head position with chin lift and jaw thrust, check the circuit and mask size, insert an oropharyngeal airway, use a two-person technique.",
+        "Think functional causes: the commonest is laryngospasm or inadequate depth. I deepen with propofol 1 to 2 mg/kg IV (paediatric dose); if no improvement give suxamethonium 1 to 2 mg/kg IV with atropine 20 micrograms/kg, or rocuronium if already drawn up.",
+        "Decompress the stomach with an orogastric tube if it has been inflated.",
+        "If ventilation is still inadequate, insert an SGA, with up to three attempts.",
+        "If SpO2 is below 80% despite this, with the child paralysed I attempt tracheal intubation, ideally with a videolaryngoscope.",
+        "If intubation also fails and the child continues to desaturate with bradycardia, this is CICV: ENT called for emergency tracheostomy or rigid bronchoscopy; if not immediately available, cannula cricothyroidotomy with pressure-limited oxygen; treat bradycardia with oxygenation, atropine and CPR if the rate is below 60 with poor perfusion.",
+        "Afterwards: explain to parents, document, alert card, and look for a cause such as an unrecognised foreign body or airway lesion."
+      ],
+      "pitfalls": ["Jumping to cricothyroidotomy before relaxant and SGA", "Not treating laryngospasm", "Ignoring gastric distension"],
+      "followups": ["What dose of sugammadex would you use to rescue?", "How successful is cannula cricothyroidotomy in children?", "What does AIDAA 2025 add?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train our residents in paediatric airway management when our paediatric surgical volume is limited?",
+      "framework": "Competency list, graded exposure, simulation, external rotation, assessment.",
+      "answer": [
+        "Define core competencies: mask ventilation in infants, sizing and insertion of SGAs and tubes, management of laryngospasm, the APA/DAS and AIDAA paediatric algorithms, and bronchoscopic intubation through an SGA on a manikin.",
+        "Concentrate exposure: timetable residents on ENT (adenotonsillectomy), ophthalmology, dental and paediatric surgery lists in blocks with a named faculty supervisor.",
+        "Skills laboratory sessions with infant and child manikins: videolaryngoscopy with neonatal blades, SGA-conduit intubation, cannula cricothyroidotomy on models.",
+        "Scenario simulation of laryngospasm, can't ventilate, foreign body and epiglottitis with ENT residents.",
+        "Arrange an external rotation to a high-volume paediatric centre for senior residents.",
+        "Assessment by logbook, direct observation and a paediatric airway OSCE station; teach from the ESAIC/BJA 2024 and AIDAA 2025 documents in journal club."
+      ],
+      "pitfalls": ["Relying on opportunistic exposure", "No assessment plan"],
+      "followups": ["What numbers would you want in a logbook?", "Which manikins would you buy first?", "How would you involve neonatology?"]
+    }
+  ]
+}
