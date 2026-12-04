@@ -1,0 +1,271 @@
+{
+  "id": "basic-neuro-neuromuscular",
+  "domain": "basic",
+  "order": 3,
+  "title": "Cerebral physiology and the neuromuscular junction",
+  "priority": "must",
+  "summary": "Know the numbers and determinants of cerebral blood flow, metabolism and intracranial pressure, how anaesthetics alter them, and the structure of the neuromuscular junction with the clinical consequences of receptor up- and down-regulation.",
+  "highYield": [
+    "**CBF** is about 50 mL/100 g/min (roughly 750 mL/min, 15% of cardiac output); grey matter about 80 and white matter about 20 mL/100 g/min. **CMRO2** is about 3-3.5 mL/100 g/min (about 50 mL/min, 20% of resting oxygen consumption).",
+    "Ischaemic thresholds: EEG slowing below about 20-25, isoelectric EEG at about 15-20, and membrane failure with infarction below about 10 mL/100 g/min; the zone between is the penumbra.",
+    "**CPP** = MAP - ICP (or CVP if higher). Normal ICP is 5-15 mmHg supine. Brain Trauma Foundation (4th edition, 2016): treat ICP above 22 mmHg and target CPP 60-70 mmHg.",
+    "**CO2 reactivity**: CBF changes by about 1-2 mL/100 g/min (3-4%) per mmHg change in PaCO2 between about 20 and 80 mmHg; the effect wanes over 6-24 hours as CSF bicarbonate adjusts. PaO2 raises CBF only below about 50-60 mmHg.",
+    "**Autoregulation** is classically drawn between MAP 60 and 150 mmHg, but the lower limit is nearer 70 mmHg on average with wide individual variation, shifted right in chronic hypertension, and impaired by volatile agents above 1 MAC, trauma, ischaemia and hypercapnia.",
+    "Intravenous agents (propofol, thiopentone, etomidate) reduce CMRO2 and CBF together; volatile agents uncouple them (CMRO2 falls, CBF rises dose-dependently above about 1 MAC); nitrous oxide and ketamine alone raise CBF.",
+    "**Adult nAChR** is a pentamer of two alpha, one beta, one delta and one epsilon subunit; the **fetal (immature)** form has gamma instead of epsilon, appears extrajunctionally after denervation, burns or immobility, and has a longer open time; **alpha-7** receptors also appear and are activated by choline.",
+    "**Margin of safety**: about 70-75% of receptors must be blocked before twitch height falls and about 90-95% for complete block; clinical tests of recovery can be normal with most receptors still occupied.",
+    "**Up-regulation** (burns, denervation, stroke, spinal cord injury, prolonged immobility or neuromuscular blockade, severe sepsis): hyperkalaemia with suxamethonium and resistance to non-depolarisers. **Down-regulation** (myasthenia gravis, chronic anticholinesterase exposure): resistance to suxamethonium and sensitivity to non-depolarisers.",
+    "**Fade** on train-of-four and tetanus reflects block of prejunctional alpha-3 beta-2 receptors that normally mobilise acetylcholine; it is characteristic of non-depolarising and phase II block."
+  ],
+  "deep": [
+    {
+      "h": "Cerebral blood flow, metabolism and flow-metabolism coupling",
+      "p": [
+        "The brain is about 2% of body weight but receives about 15% of cardiac output and uses about 20% of resting oxygen and 25% of glucose. Roughly 60% of its energy supports electrophysiological function (suppressible by anaesthetics down to an isoelectric EEG) and 40% supports cellular integrity (reducible only by hypothermia, about 6-7% per degree Celsius).",
+        "Flow is coupled to metabolism regionally through neurovascular units (astrocytes, neurones, pericytes) and mediators including nitric oxide, potassium, adenosine and prostaglandins. Coupling is preserved with intravenous anaesthetics and disturbed dose-dependently by volatile agents."
+      ],
+      "table": {
+        "head": ["Determinant", "Effect on CBF", "Clinical note"],
+        "rows": [
+          ["CMRO2 (coupling)", "CBF rises and falls with regional metabolism", "Seizures and pyrexia raise both; hypothermia and intravenous hypnotics lower both"],
+          ["PaCO2", "Near-linear between about 20 and 80 mmHg; about 3-4% per mmHg", "Hyperventilation is a temporising measure for herniation only; below about 30 mmHg risks ischaemia; effect lost over hours"],
+          ["PaO2", "Little effect until below about 50-60 mmHg, then steep rise", "Hypoxaemia is a potent cause of raised ICP"],
+          ["MAP (autoregulation)", "Flat between limits; pressure-passive outside", "Limits vary; right shift in hypertension"],
+          ["Blood viscosity", "Lower haematocrit raises CBF", "Optimal oxygen delivery at haematocrit around 30% is a theoretical figure, not a transfusion target"],
+          ["Venous outflow", "Obstruction raises cerebral blood volume and ICP", "Head-up 30 degrees, neutral neck, avoid tight ties and high intrathoracic pressure"]
+        ]
+      }
+    },
+    {
+      "h": "Intracranial pressure and compliance",
+      "p": [
+        "The Monro-Kellie doctrine: the rigid skull contains brain (about 80%), blood (about 10%) and CSF (about 10%); an increase in one must be compensated by a decrease in another or pressure rises. Compensation is by displacement of CSF to the spinal space and of venous blood; once exhausted, the pressure-volume curve becomes steep and small volume changes cause large pressure rises.",
+        "CSF: total volume about 150 mL, produced at about 0.3-0.4 mL/min (roughly 500 mL/day) mainly by the choroid plexus, absorbed by arachnoid granulations in a pressure-dependent manner.",
+        "ICP waveform has three peaks: P1 (percussion, arterial), P2 (tidal, compliance) and P3 (dicrotic). P2 exceeding P1 indicates reduced compliance. Lundberg A waves (plateau waves of 50-100 mmHg lasting 5-20 minutes) are always pathological; B waves (0.5-2 per minute) suggest reduced compliance; C waves are of little significance."
+      ],
+      "list": [
+        "Herniation syndromes: subfalcine, uncal (ipsilateral third nerve palsy, contralateral hemiparesis), central, and tonsillar (Cushing response, apnoea).",
+        "Brain Trauma Foundation 2016 thresholds: ICP treatment above 22 mmHg; CPP 60-70 mmHg (avoid driving above 70 with fluids and pressors because of ARDS risk); systolic pressure at least 100 mmHg for ages 50-69 and at least 110 mmHg for ages 15-49 and over 70.",
+        "Tiered ICP control: head-up and neck neutral, sedation and analgesia, normocapnia, normothermia, osmotherapy (mannitol 0.25-1 g/kg or hypertonic saline), CSF drainage, then barbiturate coma or decompressive craniectomy. BTF does not recommend prophylactic hyperventilation or steroids (CRASH showed harm with steroids).",
+        "Trials worth citing: DECRA (early decompressive craniectomy for diffuse injury lowered ICP but worsened functional outcome) and RESCUEicp (last-tier craniectomy reduced mortality with more survivors in dependent states); CRASH-3 (tranexamic acid within 3 hours reduced head-injury death in mild to moderate injury)."
+      ]
+    },
+    {
+      "h": "Effects of anaesthetic agents on the brain",
+      "table": {
+        "head": ["Agent", "CMRO2", "CBF", "ICP", "Comment"],
+        "rows": [
+          ["Propofol", "Decreased", "Decreased", "Decreased", "Coupling, autoregulation and CO2 reactivity preserved; watch CPP because MAP falls"],
+          ["Thiopentone", "Decreased (to isoelectric EEG)", "Decreased", "Decreased", "Used for refractory ICP and status epilepticus; accumulates"],
+          ["Etomidate", "Decreased", "Decreased", "Decreased", "MAP maintained; myoclonus, can activate seizure foci"],
+          ["Ketamine", "Little change or regional increase", "Increased when given alone with spontaneous ventilation", "Not increased when ventilation is controlled and other sedatives are used", "The historical contraindication in head injury is no longer accepted"],
+          ["Benzodiazepines", "Modest decrease", "Modest decrease", "Little change", "Anticonvulsant"],
+          ["Opioids", "Minimal", "Minimal", "Minimal if PaCO2 controlled", "Hypercapnia from respiratory depression is the danger"],
+          ["Dexmedetomidine", "Little change or decrease", "Decreased", "Little change", "Useful for awake craniotomy; preserves respiratory drive"],
+          ["Sevoflurane, isoflurane, desflurane", "Decreased", "Unchanged at or below about 1 MAC, increased above", "Increase above about 1 MAC", "Vasodilatory potency: halothane > desflurane, isoflurane > sevoflurane; autoregulation impaired dose-dependently, best preserved with sevoflurane"],
+          ["Nitrous oxide", "Increased", "Increased", "Increased", "Avoid with pneumocephalus and reduced compliance"],
+          ["Suxamethonium", "No direct effect", "Transient increase", "Small transient rise", "Clinically unimportant if hypoxia and hypercapnia are avoided"]
+        ]
+      },
+      "p": [
+        "Practical synthesis: for a tight brain use propofol-based TIVA with remifentanil, normocapnia to mild hypocapnia, head-up position and maintained CPP. For most elective craniotomies with normal compliance, sevoflurane at or below 1 MAC is equally acceptable; no outcome difference between TIVA and volatile techniques has been demonstrated."
+      ]
+    },
+    {
+      "h": "Structure and function of the neuromuscular junction",
+      "p": [
+        "The motor nerve terminal loses its myelin sheath and lies in a synaptic gutter separated from the muscle membrane by a cleft of about 50 nm containing acetylcholinesterase anchored in the basal lamina. Acetylcholine is synthesised from choline and acetyl-CoA by choline acetyltransferase and packaged in vesicles (quanta) each containing several thousand molecules. A nerve action potential opens P/Q-type voltage-gated calcium channels; calcium triggers SNARE-mediated fusion (synaptobrevin, syntaxin, SNAP-25: the targets of botulinum toxins) and release of the order of 200 quanta.",
+        "The postjunctional membrane is thrown into folds with nicotinic receptors concentrated on the crests (of the order of several million per end-plate) and voltage-gated sodium channels in the troughs. Two acetylcholine molecules must bind, one at each alpha subunit interface, to open the non-selective cation channel; the resulting end-plate potential, if above threshold, triggers a muscle action potential. Acetylcholinesterase hydrolyses acetylcholine within about a millisecond; about half the choline is taken back up."
+      ],
+      "list": [
+        "Spontaneous release of single quanta produces miniature end-plate potentials of about 0.5-1 mV.",
+        "Prejunctional nicotinic receptors (alpha-3 beta-2) provide positive feedback, mobilising reserve vesicles during high-frequency stimulation; their block by non-depolarisers explains fade. Suxamethonium has little affinity for them, so phase I block does not fade.",
+        "Margin of safety: far more acetylcholine is released and far more receptors exist than are needed, which is why 70-75% occupancy produces no detectable weakness.",
+        "Factors reducing release: magnesium, aminoglycosides, hypocalcaemia, botulinum toxin, Lambert-Eaton antibodies (against P/Q calcium channels)."
+      ]
+    },
+    {
+      "h": "Receptor types",
+      "table": {
+        "head": ["Receptor", "Subunits", "Location", "Properties"],
+        "rows": [
+          ["Mature (adult, junctional)", "Two alpha-1, beta-1, delta, epsilon", "Crests of junctional folds", "Short open time, high conductance, stable (half-life about two weeks)"],
+          ["Immature (fetal, extrajunctional)", "Two alpha-1, beta-1, delta, gamma", "Whole muscle membrane in the fetus and after denervation, burns, immobilisation", "Long open time (several-fold), low conductance, short half-life (under 24 hours), more sensitive to agonists and less to non-depolarisers"],
+          ["Neuronal alpha-7", "Five alpha-7", "Expressed in muscle after denervation and inflammation", "Activated by acetylcholine, suxamethonium and choline (a suxamethonium metabolite); does not desensitise readily"],
+          ["Prejunctional", "Alpha-3 beta-2", "Nerve terminal", "Positive feedback on transmitter mobilisation; block causes fade"]
+        ]
+      }
+    },
+    {
+      "h": "Up-regulation and down-regulation: clinical consequences",
+      "p": [
+        "Reduced exposure of the muscle membrane to acetylcholine (denervation, immobility, chronic antagonist exposure) or inflammation increases the number of receptors and changes their type and distribution. With suxamethonium, the whole membrane depolarises through long-opening channels and potassium efflux is massive; the alpha-7 receptor adds to this and is activated by choline for longer."
+      ],
+      "table": {
+        "head": ["", "Up-regulation", "Down-regulation"],
+        "rows": [
+          ["Causes", "Upper and lower motor neurone lesions (stroke, spinal cord injury, Guillain-Barre), major burns, prolonged immobilisation or ICU stay, prolonged neuromuscular blocker infusion, severe sepsis, muscle trauma, some muscular dystrophies (different mechanism: rhabdomyolysis)", "Myasthenia gravis (antibody-mediated loss of functional receptors), chronic anticholinesterase therapy or organophosphate poisoning"],
+          ["Suxamethonium", "Exaggerated potassium release, potentially fatal hyperkalaemia", "Resistance: ED95 in myasthenia is roughly 2.6 times normal; block may be prolonged if on anticholinesterases"],
+          ["Non-depolarisers", "Resistance: larger doses, shorter duration", "Marked sensitivity: use about one-tenth to one-fifth of the usual dose guided by quantitative monitoring"],
+          ["Time course", "Risk begins about 24-72 hours after the insult; in burns it lasts until wounds heal and for up to one to two years; after stroke or cord injury it may persist indefinitely in affected muscles", "Persists with the disease; improves with treatment"]
+        ]
+      },
+      "list": [
+        "Safe window for suxamethonium after burns or cord injury: generally accepted as the first 24 hours; thereafter avoid.",
+        "In myasthenia gravis, rocuronium with sugammadex reversal and quantitative monitoring is now the usual approach; neostigmine reversal is unpredictable in patients already on pyridostigmine.",
+        "Lambert-Eaton syndrome: sensitive to both depolarising and non-depolarising relaxants.",
+        "Chronic anticonvulsant therapy (phenytoin, carbamazepine) produces resistance to aminosteroid relaxants through enzyme induction, increased alpha-1 acid glycoprotein and receptor changes."
+      ]
+    }
+  ],
+  "pearls": [
+    "CPP = MAP - ICP only if both are referenced to the same level; state that you level the arterial transducer at the tragus when managing CPP.",
+    "Hyperventilation works by reducing cerebral blood volume, which is only about 10% of intracranial volume; it buys minutes to hours and risks ischaemia: use it as a bridge to definitive treatment.",
+    "Examiners like the 'luxury perfusion' concept with volatile agents: CBF/CMRO2 ratio rises; it is not protection.",
+    "Hyperkalaemia after suxamethonium in up-regulation states is not prevented by precurarisation.",
+    "Fade equals prejunctional block; depth of twitch depression equals postjunctional block. Saying this distinguishes you from a postgraduate.",
+    "A normal rise in potassium after suxamethonium is about 0.5 mmol/L; renal failure itself does not exaggerate the rise, but a high baseline potassium matters."
+  ],
+  "guidelines": [
+    { "name": "Brain Trauma Foundation: Guidelines for the Management of Severe Traumatic Brain Injury, 4th edition", "year": "2016", "url": "https://braintrauma.org/coma/guidelines/severe-tbi" }
+  ],
+  "videos": [
+    { "title": "Search: cerebral blood flow, autoregulation and ICP for anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=cerebral+blood+flow+autoregulation+intracranial+pressure+anaesthesia+physiology", "kind": "search" },
+    { "title": "Search: neuromuscular junction physiology and acetylcholine receptor up-regulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=neuromuscular+junction+physiology+acetylcholine+receptor+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Cottrell and Patel's Neuroanesthesia: chapters on cerebral physiology and effects of anaesthetics on the brain",
+    "Miller's Anesthesia: chapters on cerebral physiology and the effects of anaesthetic drugs, and on neuromuscular physiology and pharmacology",
+    "Martyn JAJ, Richtsfeld M. Succinylcholine-induced hyperkalemia in acquired pathologic states. Anesthesiology 2006",
+    "BJA Education articles on cerebral blood flow and intracranial pressure, and on the neuromuscular junction (open access)",
+    "Carney N et al. Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition. Neurosurgery 2017"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What factors determine cerebral blood flow, and how do you use them in a patient with raised intracranial pressure?",
+      "framework": "Give the normal values, list the determinants with numbers, then convert each into a clinical manoeuvre for the tight brain.",
+      "answer": [
+        "Normal CBF is about 50 mL/100 g/min, 15% of cardiac output, matched to a CMRO2 of about 3-3.5 mL/100 g/min.",
+        "Determinants: metabolism through flow-metabolism coupling, PaCO2, PaO2, perfusion pressure through autoregulation, viscosity and venous drainage, plus drugs.",
+        "PaCO2: about 3-4% change in flow per mmHg; I keep PaCO2 around 35 mmHg and reserve brief hyperventilation to 30 mmHg for impending herniation.",
+        "PaO2: flow rises steeply below about 50-60 mmHg, so I avoid hypoxaemia absolutely.",
+        "Autoregulation: I keep CPP 60-70 mmHg as per BTF 2016, treating ICP above 22 mmHg, with the arterial transducer at the tragus; in injured brain autoregulation may be lost so both hypotension and hypertension are harmful.",
+        "Metabolism: adequate anaesthesia and analgesia, propofol-based technique, seizure control, normothermia and treatment of fever.",
+        "Venous drainage: 30 degrees head-up, neck neutral, no tight tube ties, low intrathoracic pressure, no coughing.",
+        "Osmotherapy with mannitol 0.25-1 g/kg or hypertonic saline, then CSF drainage and surgical decompression as required."
+      ],
+      "pitfalls": [
+        "Recommending routine hyperventilation.",
+        "Quoting the old ICP threshold of 20 mmHg without knowing the BTF 2016 figure of 22 mmHg.",
+        "Ignoring venous drainage."
+      ],
+      "followups": [
+        "Draw the autoregulation curve and show how it changes in chronic hypertension and after head injury.",
+        "Mannitol or hypertonic saline: which and why?",
+        "What did the DECRA and RESCUEicp trials show?",
+        "Is ketamine contraindicated in head injury?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "TIVA or volatile for craniotomy: what do you use and what is the evidence?",
+      "framework": "State the physiological difference, the state of outcome evidence, then your own practice with the situations where you would insist on one technique.",
+      "answer": [
+        "Physiologically, propofol reduces CMRO2, CBF, cerebral blood volume and ICP together and preserves autoregulation and CO2 reactivity; volatile agents reduce CMRO2 but vasodilate dose-dependently above about 1 MAC and impair autoregulation.",
+        "Clinical studies show lower ICP and better brain relaxation scores with propofol in some settings, but no demonstrated difference in neurological outcome, and recovery profiles are similar with modern agents.",
+        "So for a patient with normal intracranial compliance, sevoflurane up to 1 MAC with remifentanil or TIVA are both defensible.",
+        "I use propofol-remifentanil TIVA when ICP is raised or the brain is tight, when motor evoked potentials are being monitored, for awake craniotomy sedation phases and in patients at high risk of nausea.",
+        "I avoid nitrous oxide where there is pneumocephalus or reduced compliance.",
+        "With TIVA I follow the Association of Anaesthetists and SIVA 2018 guideline: processed EEG when a neuromuscular blocker is used, a visible cannula where possible, and anti-siphon and anti-reflux valves.",
+        "Whatever the agent, the bigger determinants of outcome are CPP, PaCO2, oxygenation, positioning and a smooth emergence that allows early neurological assessment."
+      ],
+      "pitfalls": [
+        "Claiming outcome superiority for TIVA.",
+        "Saying volatile agents are contraindicated in neurosurgery."
+      ],
+      "followups": [
+        "How do volatile agents affect evoked potentials?",
+        "What is your plan for emergence hypertension?",
+        "How does desflurane compare with sevoflurane for the brain?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the acetylcholine receptor at the neuromuscular junction and explain why suxamethonium causes hyperkalaemia in a burns patient.",
+      "framework": "Structure of the adult receptor, the immature and alpha-7 isoforms, what triggers up-regulation, the mechanism of potassium efflux, then the time window and safe alternatives.",
+      "answer": [
+        "The adult receptor is a ligand-gated ion channel of five subunits, two alpha, beta, delta and epsilon, clustered on the crests of the junctional folds; two acetylcholine molecules bind at the alpha subunit interfaces to open a non-selective cation channel.",
+        "The fetal or immature form has a gamma subunit in place of epsilon, opens for several times longer and is normally suppressed by neural activity after birth.",
+        "After major burns, denervation, immobilisation or severe sepsis, receptor numbers increase and immature and alpha-7 receptors spread over the whole muscle membrane.",
+        "Suxamethonium then depolarises the entire membrane through long-opening channels, and its metabolite choline keeps alpha-7 receptors open, so potassium efflux is massive rather than the usual 0.5 mmol/L.",
+        "The result can be ventricular arrhythmia and cardiac arrest; treatment is calcium, insulin-dextrose, hyperventilation, salbutamol and prolonged CPR because the efflux continues.",
+        "The risk begins about 24-48 hours after the burn and persists until the burn has healed, conventionally up to one to two years; it is not related simply to percentage area and is not prevented by precurarisation.",
+        "The same patients are resistant to non-depolarisers; I use rocuronium 1.0-1.2 mg/kg for rapid sequence induction with sugammadex available, guided by quantitative monitoring."
+      ],
+      "pitfalls": [
+        "Saying suxamethonium is unsafe from the moment of the burn.",
+        "Not mentioning the alpha-7 receptor or the extrajunctional spread.",
+        "Believing a defasciculating dose prevents the hyperkalaemia."
+      ],
+      "followups": [
+        "In which other conditions is suxamethonium hyperkalaemia a risk?",
+        "Why are these patients resistant to non-depolarising relaxants?",
+        "How do muscular dystrophies differ in mechanism?",
+        "What is the margin of safety of neuromuscular transmission?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 34-year-old woman with generalised myasthenia gravis on pyridostigmine is listed for thymectomy. How does her neuromuscular junction pathology change your use of muscle relaxants?",
+      "framework": "Pathophysiology in one sentence, effect on each class of relaxant, effect of her anticholinesterase therapy, then a concrete plan with monitoring and reversal.",
+      "answer": [
+        "Antibodies to the acetylcholine receptor reduce the number of functional postjunctional receptors and simplify the folds, so her margin of safety is already used up.",
+        "She will be resistant to suxamethonium, needing roughly 1.5-2 mg/kg, and pyridostigmine also inhibits plasma cholinesterase so the block may be prolonged.",
+        "She will be very sensitive to non-depolarisers: a fraction of the usual dose may produce prolonged block.",
+        "My preference is to avoid relaxants if possible, using remifentanil and propofol for intubation, or to use rocuronium in small titrated doses, about 0.1-0.2 mg/kg increments, guided by quantitative monitoring with a baseline TOF ratio recorded before any relaxant, since baseline fade may already be present.",
+        "For reversal I use sugammadex, which is independent of the cholinergic system, and confirm a TOF ratio of at least 0.9; neostigmine is unpredictable and risks cholinergic crisis in a patient already on an anticholinesterase.",
+        "I continue pyridostigmine perioperatively, avoid drugs that worsen transmission such as aminoglycosides and magnesium, and use volatile agents knowing they potentiate block.",
+        "Postoperatively I plan monitored care with attention to bulbar and respiratory function and early reinstitution of her medication; I would discuss predictors of postoperative ventilation, such as disease duration, bulbar symptoms, high pyridostigmine dose and low vital capacity."
+      ],
+      "pitfalls": [
+        "Stopping pyridostigmine routinely.",
+        "Using standard intubating doses without monitoring.",
+        "Relying on neostigmine for reversal."
+      ],
+      "followups": [
+        "How do you distinguish myasthenic from cholinergic crisis?",
+        "How does Lambert-Eaton syndrome differ?",
+        "Which drugs exacerbate myasthenia?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you explain the concept of 'margin of safety' at the neuromuscular junction to an undergraduate, and why does it matter clinically?",
+      "framework": "Simple analogy, the numbers, then two clinical consequences: unreliable clinical tests and vulnerable disease states.",
+      "answer": [
+        "I explain that the junction is over-engineered: each nerve impulse releases several times more acetylcholine than needed and there are several times more receptors than needed to trigger contraction.",
+        "As an analogy, a lecture hall needs only a quarter of its lights on to read; you can switch off three-quarters before anyone notices.",
+        "In numbers, about 70-75% of receptors must be blocked before a single twitch weakens, and about 90-95% for complete block.",
+        "Consequence one: a patient who can lift the head or grip the hand after a relaxant may still have most receptors occupied; clinical tests and even a visually normal train-of-four are unreliable, which is why quantitative monitoring to a ratio of 0.9 is recommended.",
+        "Consequence two: diseases or drugs that reduce the reserve, such as myasthenia gravis, magnesium, aminoglycosides or residual volatile agent, make patients very sensitive to small doses.",
+        "Consequence three: high-frequency activity such as sustained breathing or coughing fails before single movements, which is why fade and tetanic stimulation are sensitive tests.",
+        "I would then show them a train-of-four on a volunteer or simulator and let them feel how hard fade is to detect by touch."
+      ],
+      "pitfalls": [
+        "Overcomplicating with subunit detail for an undergraduate audience.",
+        "Failing to connect to residual blockade."
+      ],
+      "followups": [
+        "How would you assess what the students have learnt?",
+        "At what TOF ratio can fade no longer be felt?",
+        "What is the difference between phase I and phase II block?"
+      ]
+    }
+  ]
+}

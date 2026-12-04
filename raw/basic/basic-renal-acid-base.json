@@ -1,0 +1,270 @@
+{
+  "id": "basic-renal-acid-base",
+  "domain": "basic",
+  "order": 4,
+  "title": "Renal physiology, fluid compartments and acid-base",
+  "priority": "must",
+  "summary": "Interpret any blood gas systematically using both the bicarbonate (Henderson-Hasselbalch, anion gap) and Stewart approaches, and relate fluid compartments and renal physiology to perioperative fluid choice.",
+  "highYield": [
+    "**Body water**: about 60% of body weight in an adult man (42 L in 70 kg): two-thirds intracellular (28 L), one-third extracellular (14 L), of which interstitial about 10.5 L and plasma about 3.5 L. Blood volume is about 70 mL/kg.",
+    "**Renal blood flow** is 20-25% of cardiac output (about 1.2 L/min), GFR about 125 mL/min (180 L/day); autoregulated between a MAP of about 80 and 180 mmHg by myogenic and tubuloglomerular feedback mechanisms. The medulla is hypoxic at baseline (thick ascending limb).",
+    "**Henderson-Hasselbalch**: pH = 6.1 + log(HCO3 / (0.03 x PaCO2)); the simpler Henderson form is H+ (nmol/L) = 24 x PaCO2 / HCO3, useful for checking internal consistency.",
+    "**Anion gap** = Na - (Cl + HCO3), normal about 12 +/- 4 mmol/L (lower on modern analysers); correct for albumin by adding 2.5 mmol/L for every 1 g/dL fall in albumin below 4 g/dL.",
+    "**Expected compensation**: metabolic acidosis PaCO2 = 1.5 x HCO3 + 8 (+/- 2) (Winter); metabolic alkalosis PaCO2 rises about 0.7 mmHg per mmol/L HCO3; respiratory acidosis HCO3 rises 1 (acute) or 4 (chronic) per 10 mmHg; respiratory alkalosis HCO3 falls 2 (acute) or 5 (chronic) per 10 mmHg.",
+    "**Delta ratio** = (AG - 12)/(24 - HCO3): below 0.4 pure normal-gap acidosis, 0.4-0.8 mixed, 1-2 pure high-gap acidosis, above 2 coexisting metabolic alkalosis or chronic respiratory acidosis.",
+    "**Stewart**: pH is determined by three independent variables: PaCO2, strong ion difference (SID, normally about 40 mEq/L) and total weak acids (Atot: albumin and phosphate). Bicarbonate and hydrogen ion are dependent variables.",
+    "0.9% saline has a SID of 0 and causes hyperchloraemic acidosis; Ringer's lactate has an effective SID of about 28 and Plasma-Lyte about 50 once the organic anions are metabolised.",
+    "Hypoalbuminaemia is an alkalinising influence: it masks a high anion gap and is why critically ill patients can have a 'normal' gas with significant unmeasured anions.",
+    "Large trials (SMART and SALT-ED 2018 favouring balanced crystalloids modestly; BaSICS 2021 and PLUS 2022 neutral) leave balanced solutions as a reasonable default, with saline preferred in traumatic brain injury and hypochloraemic alkalosis."
+  ],
+  "deep": [
+    {
+      "h": "Fluid compartments and movement between them",
+      "p": [
+        "Compartment volumes are measured by indicator dilution: total body water with deuterium oxide or tritiated water, extracellular fluid with inulin or bromide, plasma volume with labelled albumin or Evans blue; intracellular and interstitial volumes are derived by subtraction. Total body water is lower in women, the obese and the elderly, and about 75-80% in the neonate.",
+        "Water moves freely between compartments along osmotic gradients; sodium is the main extracellular and potassium the main intracellular cation, maintained by the sodium-potassium ATPase. Plasma osmolality is about 285-295 mOsm/kg, estimated as 2 x Na + glucose/18 + urea nitrogen/2.8 (mg/dL units); an osmolar gap above about 10 suggests unmeasured osmoles such as toxic alcohols or mannitol.",
+        "The classical Starling model has been revised: the endothelial glycocalyx is the semi-permeable layer, the relevant oncotic gradient is across it (plasma to sub-glycocalyx space) rather than plasma to interstitium, and filtered fluid returns mainly by lymph, not venous reabsorption. Consequences: colloids have a smaller volume-sparing effect than predicted (about 1:1.3 rather than 1:3 in trials), and glycocalyx injury in sepsis, trauma, hyperglycaemia and hypervolaemia increases leak."
+      ],
+      "table": {
+        "head": ["Fluid", "Na", "Cl", "Other", "Osmolarity (mOsm/L)", "Effective SID"],
+        "rows": [
+          ["0.9% saline", "154", "154", "None", "308", "0"],
+          ["Ringer's lactate (Hartmann's)", "130-131", "109-111", "K 4-5, Ca, lactate 28-29", "About 273-278", "About 28"],
+          ["Plasma-Lyte 148 type", "140", "98", "K 5, Mg, acetate 27, gluconate 23", "About 294", "About 50"],
+          ["5% dextrose", "0", "0", "Glucose 50 g/L", "278 (hypotonic in effect)", "0"],
+          ["4-5% albumin", "About 130-160", "Varies", "Albumin (a weak acid)", "Near isotonic", "Varies with carrier"]
+        ]
+      },
+      "list": [
+        "Distribution: 1 L of 5% dextrose expands plasma by about 80 mL (distributes through total body water); 1 L of isotonic crystalloid by about 250 mL in the steady state, although context sensitivity means more stays intravascular in the hypovolaemic or anaesthetised patient.",
+        "Hydroxyethyl starch is not recommended in sepsis or critical illness (6S, CHEST: more renal replacement therapy); albumin is safe except in traumatic brain injury (SAFE subgroup)."
+      ]
+    },
+    {
+      "h": "Renal physiology relevant to anaesthesia",
+      "p": [
+        "Each kidney has about one million nephrons. Filtration is governed by Starling forces across the glomerular capillary; filtration fraction is about 20%. Afferent arteriolar tone is controlled by the myogenic response, tubuloglomerular feedback (macula densa sensing chloride delivery, adenosine-mediated) and prostaglandins (vasodilator); efferent tone by angiotensin II. This explains the 'triple whammy' of an NSAID, an ACE inhibitor or ARB and a diuretic or hypovolaemia.",
+        "The cortex receives about 90% of renal blood flow; the outer medulla works at a PO2 of only 10-20 mmHg and the thick ascending limb is the site most vulnerable to ischaemia. The countercurrent multiplier (loop of Henle) and exchanger (vasa recta) with urea recycling create a medullary gradient up to about 1,200 mOsm/kg; ADH inserts aquaporin-2 channels in the collecting duct."
+      ],
+      "list": [
+        "Hormones: renin-angiotensin-aldosterone (sodium retention, potassium and hydrogen excretion), ADH (released by osmolality rise of 1-2% or volume fall of about 10%, and by pain, nausea, surgery and opioids), natriuretic peptides, erythropoietin, calcitriol.",
+        "Effects of anaesthesia and surgery: reduced renal blood flow and GFR through hypotension and sympathetic activation, ADH release with water retention, pneumoperitoneum (oliguria from compression and neurohumoral activation, usually reversible), IPPV and PEEP.",
+        "Intraoperative oliguria alone is a poor predictor of acute kidney injury and should not by itself trigger large fluid boluses; KDIGO defines AKI by a creatinine rise of 0.3 mg/dL within 48 hours or to 1.5 times baseline within 7 days, or urine output below 0.5 mL/kg/h for 6 hours.",
+        "No drug prevents perioperative AKI: low-dose dopamine, furosemide and mannitol are not protective; the effective measures are maintaining perfusion pressure and volume, and avoiding nephrotoxins. RELIEF (NEJM 2018) showed a very restrictive fluid regimen in major abdominal surgery increased AKI compared with a moderately liberal one.",
+        "Renal handling of acid: reabsorption of filtered bicarbonate in the proximal tubule (about 85%), and excretion of the daily fixed acid load (about 1 mmol/kg) as titratable acid (phosphate) and ammonium, which is the adaptable component."
+      ]
+    },
+    {
+      "h": "Buffers and the traditional bicarbonate approach",
+      "p": [
+        "A buffer is a weak acid with its conjugate base that resists change in pH, most effective within one pH unit of its pKa. The bicarbonate system has a pKa of 6.1, far from 7.4, but is the most important extracellular buffer because it is an open system: CO2 is regulated by the lungs and bicarbonate by the kidneys. Haemoglobin (imidazole groups of histidine, more effective when deoxygenated) and plasma proteins are the main non-bicarbonate blood buffers; phosphate and proteins buffer intracellularly; phosphate and ammonia buffer in urine.",
+        "Normal values: pH 7.35-7.45 (hydrogen ion 35-45 nmol/L), PaCO2 35-45 mmHg, bicarbonate 22-26 mmol/L, base excess +/- 2 mmol/L, lactate below 2 mmol/L. Standard base excess is the amount of strong acid needed to return 1 L of blood to pH 7.40 at a PaCO2 of 40 mmHg and 37 degrees Celsius, calculated for an extracellular fluid model with a haemoglobin of about 5 g/dL; it quantifies the metabolic component independent of PaCO2."
+      ],
+      "table": {
+        "head": ["Disorder", "Common perioperative and ICU causes"],
+        "rows": [
+          ["High anion gap metabolic acidosis", "Lactate (shock, ischaemic bowel, metformin, adrenaline, liver failure), ketones (diabetic, starvation, alcoholic; euglycaemic ketoacidosis with SGLT2 inhibitors), renal failure, toxins (methanol, ethylene glycol, salicylate), pyroglutamic acid (paracetamol with sepsis or malnutrition)"],
+          ["Normal anion gap (hyperchloraemic) metabolic acidosis", "Saline infusion, diarrhoea and fistulae, ureteric diversion, renal tubular acidosis, acetazolamide, recovery phase of ketoacidosis"],
+          ["Metabolic alkalosis", "Vomiting or nasogastric loss, diuretics, hypokalaemia, mineralocorticoid excess, post-hypercapnia, massive transfusion (citrate), bicarbonate administration"],
+          ["Respiratory acidosis", "Opioids and sedatives, residual blockade, airway obstruction, COPD, CO2 absorption during laparoscopy, malignant hyperthermia, exhausted absorbent"],
+          ["Respiratory alkalosis", "Pain, anxiety, excessive ventilation, early sepsis, pregnancy, hypoxaemia, altitude, salicylates, hepatic failure"]
+        ]
+      }
+    },
+    {
+      "h": "A method for interpreting a blood gas",
+      "list": [
+        "**Step 0, context and validity**: history, FiO2, temperature, sampling errors (air bubble, delay, heparin dilution, venous sample); check consistency with H+ = 24 x PaCO2/HCO3.",
+        "**Step 1, oxygenation**: PaO2 against FiO2; A-a gradient or PaO2/FiO2 ratio; co-oximetry for carboxy- and methaemoglobin if available.",
+        "**Step 2, pH**: acidaemia or alkalaemia; a normal pH with abnormal PaCO2 and bicarbonate means a mixed disorder (compensation never overcorrects).",
+        "**Step 3, primary process**: does the PaCO2 or the bicarbonate (base excess) explain the pH?",
+        "**Step 4, compensation**: apply the expected-response rules; a measured value outside the expected range indicates a second primary disorder.",
+        "**Step 5, anion gap** in any metabolic acidosis, corrected for albumin; then the delta ratio to look for a hidden normal-gap acidosis or metabolic alkalosis.",
+        "**Step 6, further gaps**: lactate, ketones, glucose, osmolar gap (toxic alcohols), urinary anion gap (Na + K - Cl; negative with gastrointestinal bicarbonate loss, positive in renal tubular acidosis).",
+        "**Step 7, synthesis**: name the disorders, the likely cause and the treatment directed at the cause."
+      ],
+      "p": [
+        "Temperature: analysers measure at 37 degrees Celsius. In alpha-stat management the uncorrected values are kept normal (preserving intracellular electroneutrality and cerebral autoregulation); in pH-stat the temperature-corrected values are kept normal by adding CO2, which increases cerebral blood flow and is favoured in paediatric deep hypothermic circulatory arrest for more homogeneous cooling. Alpha-stat is standard for adult bypass."
+      ]
+    },
+    {
+      "h": "The Stewart (physicochemical) approach",
+      "p": [
+        "Stewart's model applies conservation of mass, electroneutrality and the dissociation equilibria of water and weak acids. Hydrogen ion and bicarbonate concentrations are dependent variables fixed by three independent variables."
+      ],
+      "table": {
+        "head": ["Independent variable", "Definition", "Disorder when abnormal"],
+        "rows": [
+          ["PaCO2", "Controlled by alveolar ventilation", "Respiratory acidosis or alkalosis"],
+          ["Strong ion difference (SID)", "Apparent SID = (Na + K + Ca + Mg) - (Cl + lactate), about 40 mEq/L", "Low SID = acidosis (hyperchloraemia, lactate, unmeasured strong anions, free water excess); high SID = alkalosis (chloride loss, free water deficit)"],
+          ["Total weak acids (Atot)", "Mainly albumin and phosphate", "Raised Atot = acidosis (hyperphosphataemia in renal failure); low Atot = alkalosis (hypoalbuminaemia)"]
+        ]
+      },
+      "list": [
+        "Effective SID = bicarbonate + charge on albumin + charge on phosphate. The **strong ion gap** = apparent SID - effective SID; normally about zero, positive when unmeasured anions (ketones, sulphate, toxins) are present. It is conceptually the albumin- and lactate-corrected anion gap.",
+        "Explains saline acidosis mechanistically: infusing a fluid with SID 0 lowers plasma SID; dilution of albumin offsets this partly. Balanced solutions are designed with an effective SID of about 24-28 to be pH-neutral.",
+        "Explains the alkalosis of hypoalbuminaemia, contraction alkalosis (free water loss concentrates SID) and dilutional acidosis.",
+        "Simplified bedside version (Fencl-Story): partition the base excess into effects of sodium (free water), chloride, albumin and unmeasured anions: sodium-chloride effect = Na - Cl - 38; albumin effect = 0.25 x (42 - albumin in g/L); the remainder is unmeasured anions.",
+        "Limitations: more measurements, propagated measurement error, and no evidence that it changes outcome compared with a base excess plus albumin-corrected anion gap approach; the two are mathematically compatible."
+      ]
+    },
+    {
+      "h": "Management principles and the evidence",
+      "list": [
+        "Treat the cause: restore perfusion, give insulin and fluid for ketoacidosis, source control, fomepizole and dialysis for toxic alcohols, ventilation for respiratory acidosis.",
+        "**Sodium bicarbonate**: indicated for hyperkalaemia, tricyclic and other sodium-channel blocker toxicity, and renal or gastrointestinal bicarbonate loss. For severe metabolic acidaemia (pH 7.20 or below), BICAR-ICU (Lancet 2018) found no overall benefit on the primary composite outcome but improved survival and less renal replacement therapy in the pre-specified subgroup with acute kidney injury. It generates CO2 (needs ventilatory reserve), lowers ionised calcium and carries a sodium load.",
+        "Lactic acidosis: type A (inadequate delivery) versus type B (impaired utilisation or clearance: metformin, adrenaline and beta-agonists, liver failure, thiamine deficiency, malignancy, propofol infusion syndrome). Lactate clearance is a resuscitation marker, not a target to be chased with fluid alone.",
+        "Balanced crystalloid versus saline: SMART (ICU) and SALT-ED (emergency department), both NEJM 2018, showed a small reduction in major adverse kidney events with balanced fluids; BaSICS (JAMA 2021) and PLUS (NEJM 2022) showed no mortality difference. Subsequent meta-analyses suggest a probable small benefit of balanced solutions overall and possible harm in traumatic brain injury.",
+        "Metabolic alkalosis: chloride-responsive (urinary chloride below about 20 mmol/L: give saline and potassium) versus chloride-resistant (mineralocorticoid excess). Severe alkalosis causes hypoventilation, hypokalaemia, reduced ionised calcium and a left-shifted dissociation curve; acetazolamide helps in the ventilated patient who is fluid-replete.",
+        "Permissive hypercapnia is tolerated in lung-protective ventilation down to a pH of about 7.20 unless there is raised ICP, severe pulmonary hypertension or right ventricular failure."
+      ]
+    }
+  ],
+  "pearls": [
+    "Always correct the anion gap for albumin in a sick patient; an uncorrected gap of 12 with an albumin of 2 g/dL is really 17.",
+    "Compensation never fully normalises pH (except chronic respiratory alkalosis occasionally); a normal pH with abnormal PaCO2 and bicarbonate is a mixed disorder.",
+    "The vomiting, dehydrated, septic surgical patient often has a triple disorder: lactic acidosis, metabolic alkalosis and respiratory alkalosis; the delta ratio reveals it.",
+    "Be able to say in one sentence why saline causes acidosis in both languages: 'dilution of bicarbonate by a chloride-rich fluid' and 'reduction in strong ion difference'.",
+    "Euglycaemic ketoacidosis with SGLT2 inhibitors is a current favourite: high-gap acidosis with near-normal glucose; these drugs are stopped about 3 days before major surgery (4 days for ertugliflozin).",
+    "Examiners at altitude centres may give a gas with a chronically low PaCO2 and low bicarbonate: chronic respiratory alkalosis of acclimatisation, not a metabolic acidosis."
+  ],
+  "guidelines": [],
+  "videos": [
+    { "title": "Search: systematic ABG interpretation with anion gap and delta ratio", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=arterial+blood+gas+interpretation+anion+gap+delta+ratio+stepwise", "kind": "search" },
+    { "title": "Search: Stewart approach to acid-base (strong ion difference) explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Stewart+approach+acid+base+strong+ion+difference+explained", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on perioperative acid-base balance, on renal physiology and on perioperative fluid and electrolyte therapy",
+    "Kellum JA, Elbers PWG (eds). Stewart's Textbook of Acid-Base",
+    "Story DA. Stewart acid-base: a simplified bedside approach. Anesth Analg 2016",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on acid-base interpretation and the revised Starling principle (open access)",
+    "Jaber S et al. BICAR-ICU, Lancet 2018; Semler MW et al. SMART, NEJM 2018; Finfer S et al. PLUS, NEJM 2022; Myles PS et al. RELIEF, NEJM 2018"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Interpret this gas from a 60-year-old with perforated peritonitis on arrival in theatre, breathing oxygen at 6 L/min by mask: pH 7.22, PaCO2 28 mmHg, PaO2 92 mmHg, HCO3 11 mmol/L, Na 138, Cl 104, albumin 2.0 g/dL, lactate 6.",
+      "framework": "Follow a fixed sequence aloud: oxygenation, pH, primary disorder, compensation, anion gap corrected for albumin, delta ratio, synthesis and management.",
+      "answer": [
+        "Oxygenation: a PaO2 of 92 mmHg on roughly 40-50% oxygen is impaired, with a widened A-a gradient, consistent with sepsis-related lung dysfunction or atelectasis.",
+        "pH 7.22 is an acidaemia; bicarbonate is low at 11, so the primary process is a metabolic acidosis.",
+        "Expected PaCO2 by Winter's formula is 1.5 x 11 + 8 = 24.5 +/- 2, so 22.5-26.5; the measured 28 is slightly higher, suggesting respiratory compensation is beginning to fail: he is tiring.",
+        "Anion gap is 138 - (104 + 11) = 23; corrected for albumin (2 g/dL below normal, add 5) it is 28: a high anion gap acidosis.",
+        "Delta ratio: (28 - 12)/(24 - 11) = 16/13, about 1.2, so a pure high-gap acidosis without a major additional normal-gap component or alkalosis.",
+        "Lactate of 6 accounts for only part of the gap of 16 excess, so I look for other anions: renal failure, ketones, and I check creatinine, glucose and ketones.",
+        "Synthesis: severe high anion gap metabolic acidosis from septic shock with lactic acidosis and probable acute kidney injury, with inadequate respiratory compensation and impaired oxygenation.",
+        "Management: resuscitate with balanced crystalloid and early noradrenaline, antibiotics and urgent source control; invasive monitoring; rapid sequence induction with a haemodynamically stable technique; after intubation I must match his high minute ventilation or the pH will fall sharply; I would not give bicarbonate routinely but would consider it if pH is 7.20 or below with acute kidney injury, citing BICAR-ICU."
+      ],
+      "pitfalls": [
+        "Not correcting the anion gap for albumin.",
+        "Missing that the PaCO2 is inappropriately 'high' for the degree of acidosis.",
+        "Setting a normal minute ventilation after intubation."
+      ],
+      "followups": [
+        "How would the Stewart approach describe this gas?",
+        "What are the causes of a raised lactate other than tissue hypoxia?",
+        "Which fluid would you use and why?",
+        "When would you give sodium bicarbonate?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Explain the Stewart approach to acid-base. Does it offer anything over the traditional approach?",
+      "framework": "Principles, three independent variables, derived tools (SID, SIG), what it explains better, limitations, and your practical position.",
+      "answer": [
+        "Stewart applied electroneutrality, conservation of mass and dissociation equilibria to plasma and showed that hydrogen ion and bicarbonate are dependent variables.",
+        "They are determined by three independent variables: PaCO2, the strong ion difference and the total concentration of weak acids, mainly albumin and phosphate.",
+        "Apparent SID is the measured strong cations minus strong anions, about 40 mEq/L; a fall in SID is acidifying and a rise alkalinising.",
+        "Weak acids: a rise, as with phosphate in renal failure, is acidifying; hypoalbuminaemia is alkalinising.",
+        "The strong ion gap, apparent minus effective SID, detects unmeasured anions and is not confounded by albumin.",
+        "It explains mechanistically hyperchloraemic acidosis after saline, dilutional acidosis, contraction alkalosis and the hidden acidosis in hypoalbuminaemic ICU patients, and it guides the design of balanced fluids.",
+        "Limitations: it needs more measured variables with cumulative error, is cumbersome at the bedside, and has not been shown to improve outcomes; an albumin-corrected anion gap with base excess gives equivalent diagnostic information.",
+        "My practice is the traditional stepwise method with albumin correction for every gas, and the simplified Fencl-Story partitioning of base excess for complex ICU cases and for teaching fluid effects."
+      ],
+      "pitfalls": [
+        "Saying bicarbonate is irrelevant; it is dependent, not irrelevant.",
+        "Being unable to state the three independent variables."
+      ],
+      "followups": [
+        "What is the SID of normal saline and of Ringer's lactate?",
+        "Why does hypoalbuminaemia cause alkalosis?",
+        "What is the difference between apparent and effective SID?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Normal saline or a balanced crystalloid as your default perioperative fluid: what do you use and what is the evidence?",
+      "framework": "Physicochemical difference, physiological consequences, the four big trials, exceptions, and a committed conclusion.",
+      "answer": [
+        "Saline contains 154 mmol/L of chloride with a strong ion difference of zero; in volume it causes hyperchloraemic metabolic acidosis, and experimentally hyperchloraemia reduces renal blood flow and GFR through tubuloglomerular feedback.",
+        "Balanced solutions such as Ringer's lactate or Plasma-Lyte have near-physiological chloride and an effective SID that is pH-neutral or mildly alkalinising.",
+        "SMART in ICU patients and SALT-ED in emergency department patients, both 2018, found a small reduction, about 1% absolute, in major adverse kidney events at 30 days with balanced crystalloids.",
+        "BaSICS 2021 and PLUS 2022, both in ICU patients, found no difference in mortality; pooled analyses suggest a probable small mortality benefit of balanced fluids but with uncertainty.",
+        "A signal of harm with balanced solutions in traumatic brain injury appeared in BaSICS, consistent with their lower tonicity, so I use saline in neurosurgery and head injury.",
+        "Saline is also preferred for hypochloraemic metabolic alkalosis from vomiting; Ringer's lactate is not contraindicated in hyperkalaemia or renal failure, and trials in renal transplantation favour balanced solutions.",
+        "So my default is Ringer's lactate, which is cheap and universally available in India, with saline for the specific indications above; the volume and timing of fluid matter more than the type."
+      ],
+      "pitfalls": [
+        "Overstating the evidence as proving balanced fluids save lives.",
+        "Saying Ringer's lactate is contraindicated in hyperkalaemia or in liver disease without qualification."
+      ],
+      "followups": [
+        "Is Ringer's lactate compatible with blood transfusion?",
+        "What does RELIEF tell you about how much fluid to give?",
+        "Would lactate-containing fluid affect your lactate measurement?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How is renal blood flow regulated, and how do anaesthesia and surgery affect renal function?",
+      "framework": "Normal values, autoregulation mechanisms, hormonal control, medullary vulnerability, perioperative insults, and what actually protects the kidney.",
+      "answer": [
+        "The kidneys receive 20-25% of cardiac output; GFR is about 125 mL/min with a filtration fraction of 20%.",
+        "Autoregulation between MAP of about 80 and 180 mmHg is by the afferent myogenic response and tubuloglomerular feedback from the macula densa.",
+        "Prostaglandins dilate the afferent arteriole and angiotensin II constricts the efferent arteriole to preserve GFR when perfusion falls; NSAIDs and ACE inhibitors remove these defences.",
+        "The outer medulla is physiologically hypoxic and the thick ascending limb is the first to suffer in hypoperfusion.",
+        "Anaesthesia reduces renal blood flow mainly through hypotension; surgical stress releases ADH, catecholamines and aldosterone causing salt and water retention; pneumoperitoneum and positive pressure ventilation reduce urine output further.",
+        "Direct nephrotoxicity of modern anaesthetics is not clinically relevant: compound A from sevoflurane has not caused renal injury in humans.",
+        "Protection is about haemodynamics and avoiding nephrotoxins: maintain MAP, individualised in hypertensives, avoid hypovolaemia and also venous congestion, avoid NSAIDs, aminoglycosides and contrast where possible; no drug has proved protective.",
+        "Intraoperative oliguria in isolation should prompt assessment, not reflex fluid loading."
+      ],
+      "pitfalls": [
+        "Recommending 'renal dose' dopamine or furosemide for protection.",
+        "Treating urine output of 0.5 mL/kg/h as a rigid intraoperative target."
+      ],
+      "followups": [
+        "How do you define and stage acute kidney injury?",
+        "Which patients are at highest risk of perioperative AKI?",
+        "How does pneumoperitoneum cause oliguria?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "You have been asked to run a one-hour session on blood gas interpretation for first-year residents. How will you structure it?",
+      "framework": "Objectives, pre-work, a single reproducible method, graded worked examples in small groups, assessment and follow-up.",
+      "answer": [
+        "I set three objectives: apply a fixed stepwise method, calculate compensation and the albumin-corrected anion gap, and recognise mixed disorders.",
+        "I circulate a one-page method card and a short pre-reading beforehand so that contact time is for practice, not lecturing.",
+        "I spend ten minutes on the method with one worked example, emphasising clinical context first and internal consistency of the result.",
+        "Then forty minutes on six real, anonymised gases from our own theatres and ICU in small groups, graded from a simple respiratory acidosis in recovery to a triple disorder in a septic patient, each group presenting its reasoning.",
+        "I introduce the Stewart view briefly through one case of saline-induced acidosis so they understand fluid effects, without overloading them.",
+        "I finish with a five-question quiz with immediate feedback, and common errors: ignoring albumin, misreading venous samples, treating numbers rather than the patient.",
+        "Follow-up is at the bedside: each resident presents two gases during the following week's ICU rounds, and I repeat the quiz at a month to check retention."
+      ],
+      "pitfalls": [
+        "Planning a one-hour slide lecture.",
+        "No assessment of learning."
+      ],
+      "followups": [
+        "How would you adapt this for undergraduate students?",
+        "What common sampling errors would you demonstrate?",
+        "How would you evaluate whether your teaching changed practice?"
+      ]
+    }
+  ]
+}

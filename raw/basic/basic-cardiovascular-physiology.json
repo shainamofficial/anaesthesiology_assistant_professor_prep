@@ -1,0 +1,295 @@
+{
+  "id": "basic-cardiovascular-physiology",
+  "domain": "basic",
+  "order": 2,
+  "title": "Applied cardiovascular physiology",
+  "priority": "must",
+  "summary": "Be able to reason from the determinants of cardiac output, the pressure-volume loop and coronary supply-demand balance to the haemodynamic effects of anaesthetic drugs, positive pressure ventilation and common reflexes.",
+  "highYield": [
+    "**Cardiac output** = heart rate x stroke volume; stroke volume depends on preload, afterload and contractility. Normal cardiac index is 2.5-4 L/min/m2; MAP = (CO x SVR) + CVP.",
+    "**Venous return** (Guyton) = (mean systemic filling pressure - right atrial pressure)/resistance to venous return; about 70% of blood volume is venous, and the stressed volume, not total volume, drives return.",
+    "**Pressure-volume loop**: width = stroke volume, area = stroke work; ESPVR slope (Ees) is a load-independent index of contractility, EDPVR describes diastolic compliance, and arterial elastance (Ea) describes afterload.",
+    "**Coronary perfusion pressure** = aortic diastolic pressure - LVEDP. The left ventricle is perfused mainly in diastole; the right ventricle throughout the cycle unless it is hypertrophied or pulmonary hypertension is present.",
+    "Coronary blood flow is about 250 mL/min (5% of cardiac output) at rest; myocardial oxygen extraction is already 70-75%, so increased demand can only be met by increased flow.",
+    "**Autoregulation** holds flow constant between a MAP of roughly 60 and 140-150 mmHg in coronary, cerebral and renal beds; the limits are shifted to the right in chronic hypertension and vary between individuals.",
+    "**Baroreflex**: carotid sinus (glossopharyngeal) and aortic arch (vagus) afferents to the nucleus tractus solitarius; all volatile and most intravenous anaesthetics blunt it dose-dependently.",
+    "**Valsalva** (40 mmHg for 15 seconds) has four phases; absent phase II tachycardia and absent phase IV overshoot indicate autonomic neuropathy; a square-wave response indicates heart failure.",
+    "**IPPV** reduces right ventricular preload and increases right ventricular afterload, while reducing left ventricular afterload (transmural pressure): harmful in hypovolaemia and right ventricular failure, helpful in left ventricular failure.",
+    "**Dynamic indices** (PPV, SVV above about 12-13%) predict fluid responsiveness only with controlled ventilation at tidal volume 8 mL/kg or more, regular rhythm, closed chest and no right ventricular failure."
+  ],
+  "deep": [
+    {
+      "h": "Determinants of cardiac output",
+      "p": [
+        "**Preload** is end-diastolic sarcomere length, approximated clinically by end-diastolic volume. Filling pressures (CVP, PAOP) are poor surrogates because they depend on compliance and intrathoracic pressure. The Frank-Starling relationship describes increased stroke volume with increased end-diastolic volume, through increased myofilament calcium sensitivity as well as filament overlap.",
+        "**Afterload** is ventricular wall stress during ejection. By the law of Laplace, wall stress = (pressure x radius)/(2 x wall thickness); a dilated ventricle therefore has a higher afterload at the same pressure, and concentric hypertrophy normalises wall stress at the cost of diastolic dysfunction. SVR is only the non-pulsatile component; aortic stenosis and reduced arterial compliance also contribute.",
+        "**Contractility** is the intrinsic strength of contraction independent of loading. Bedside indices (ejection fraction, dP/dt max) are load-dependent; end-systolic elastance is the reference standard. The Bowditch (treppe) effect increases contractility with heart rate; the Anrep effect increases it after an abrupt rise in afterload.",
+        "**Heart rate** increases output up to roughly 150-170 beats/min in the healthy young heart; beyond that, and at much lower rates in stenotic valve lesions and diastolic dysfunction, shortened diastole reduces filling and coronary perfusion. Atrial contraction contributes 15-20% of filling normally but up to 40% in a stiff ventricle."
+      ],
+      "list": [
+        "Guyton's model: mean systemic filling pressure is about 7 mmHg; venoconstrictors (noradrenaline, phenylephrine) recruit unstressed into stressed volume and can raise venous return as well as resistance.",
+        "The cardiac output and venous return curves intersect at the operating point; anaesthesia lowers mean systemic filling pressure (venodilatation) and flattens the cardiac function curve.",
+        "Oxygen delivery matters more than output: DO2 = CO x Hb x 1.34 x SaO2 (plus dissolved); mixed venous saturation of 65-75% reflects the balance."
+      ]
+    },
+    {
+      "h": "Pressure-volume loops",
+      "p": [
+        "The loop runs counter-clockwise: mitral valve opening (bottom left), diastolic filling along the EDPVR, mitral closure, isovolumetric contraction, aortic valve opening, ejection, aortic closure at the end-systolic point on the ESPVR, and isovolumetric relaxation. Typical values for the left ventricle: end-diastolic volume about 120 mL, end-systolic volume about 50 mL, stroke volume about 70 mL, ejection fraction 55-65%."
+      ],
+      "table": {
+        "head": ["Change", "Effect on the loop"],
+        "rows": [
+          ["Increased preload", "Wider loop along the same EDPVR and ESPVR; larger stroke volume"],
+          ["Increased afterload", "Taller, narrower loop; end-systolic volume rises, stroke volume falls"],
+          ["Increased contractility", "ESPVR steeper and shifted left; lower end-systolic volume, wider loop"],
+          ["Systolic failure", "ESPVR flatter; loop shifted right to larger volumes; reduced stroke volume"],
+          ["Diastolic dysfunction", "EDPVR shifted up and left; high end-diastolic pressure at normal or small volume"],
+          ["Aortic stenosis", "Very tall loop with high peak systolic pressure and a pressure gradient to the aorta; raised end-diastolic pressure"],
+          ["Mitral stenosis", "Small loop shifted left; reduced end-diastolic volume and stroke volume"],
+          ["Aortic regurgitation", "No true isovolumetric relaxation; very large end-diastolic volume and stroke volume (eccentric hypertrophy)"],
+          ["Mitral regurgitation", "No true isovolumetric contraction; ejection into the low-pressure atrium, reduced end-systolic volume initially"]
+        ]
+      },
+      "list": [
+        "Ventriculo-arterial coupling: the ratio Ea/Ees is about 0.5-1 for efficient energy transfer; it rises in heart failure and with vasoconstrictors.",
+        "Myocardial oxygen consumption correlates with the pressure-volume area (stroke work plus potential energy)."
+      ]
+    },
+    {
+      "h": "Coronary circulation and myocardial oxygen balance",
+      "p": [
+        "The left coronary artery supplies the left ventricle largely in diastole, because systolic intramyocardial pressure exceeds perfusion pressure, especially in the subendocardium. The subendocardium is therefore the first region to become ischaemic when diastolic pressure falls, LVEDP rises or diastole shortens. Coronary flow is coupled to metabolism through adenosine, nitric oxide, potassium channels and local PO2; there is little reserve in oxygen extraction, so coronary sinus saturation is only about 30%."
+      ],
+      "table": {
+        "head": ["Supply", "Demand"],
+        "rows": [
+          ["Coronary perfusion pressure (aortic diastolic pressure minus LVEDP)", "Heart rate (the most important, as it also reduces supply)"],
+          ["Diastolic time (heart rate)", "Wall tension: preload and afterload (Laplace)"],
+          ["Arterial oxygen content (haemoglobin, saturation)", "Contractility"],
+          ["Coronary vessel calibre: stenosis, spasm, viscosity", "Basal metabolism (small)"]
+        ]
+      },
+      "list": [
+        "Haemodynamic goals in coronary disease follow directly: slow rate, adequate diastolic pressure, normal or low-normal LVEDP, adequate haemoglobin.",
+        "Coronary steal: isoflurane dilates small resistance vessels and was implicated in steal in steal-prone anatomy in older studies; at clinical concentrations with maintained perfusion pressure it is not considered a relevant problem.",
+        "Volatile agents and anaesthetic preconditioning: experimental cardioprotection is robust, but the large MYRIAD trial (NEJM 2019) found no reduction in one-year mortality with volatile anaesthesia versus TIVA in CABG.",
+        "Right ventricle: thin-walled, afterload-sensitive, perfused in systole and diastole; in acute pulmonary hypertension maintaining systemic pressure (noradrenaline or vasopressin) protects right coronary perfusion."
+      ]
+    },
+    {
+      "h": "Autoregulation and regional circulations",
+      "p": [
+        "Autoregulation is the intrinsic ability of an organ to keep flow constant despite changes in perfusion pressure, through myogenic (Bayliss), metabolic and, in the kidney, tubuloglomerular feedback mechanisms. Below the lower limit, flow becomes pressure-passive.",
+        "Textbook limits (cerebral MAP about 60-150 mmHg, renal about 80-180 mmHg, coronary about 60-140 mmHg) are population averages. The lower limit of cerebral autoregulation varies widely between individuals and is higher in chronic hypertension, which is the physiological argument for individualised blood pressure targets."
+      ],
+      "list": [
+        "Perioperative evidence: POQI consensus (BJA 2019) concluded that MAP below 60-70 mmHg, even for short periods, is associated with myocardial injury, acute kidney injury and death; the association is with duration and depth.",
+        "INPRESS (JAMA 2017): individualised systolic pressure within 10% of baseline using noradrenaline reduced postoperative organ dysfunction in high-risk abdominal surgery compared with standard care.",
+        "POISE-3 (2022): a hypotension-avoidance strategy versus a hypertension-avoidance strategy made no difference to major vascular complications, so the causal case for tight targets remains incompletely proven.",
+        "Splanchnic and skin beds autoregulate poorly and act as reservoirs; the hepatic arterial buffer response partly compensates for reduced portal flow."
+      ]
+    },
+    {
+      "h": "Cardiovascular reflexes",
+      "table": {
+        "head": ["Reflex", "Stimulus and pathway", "Response and relevance"],
+        "rows": [
+          ["Baroreceptor", "Stretch in carotid sinus (IX) and aortic arch (X) to nucleus tractus solitarius", "Raised pressure causes vagal bradycardia and sympathetic withdrawal; blunted by anaesthetics, age, diabetes and chronic hypertension"],
+          ["Bainbridge", "Atrial stretch via vagal afferents", "Tachycardia with rapid volume loading; reduced venous return under spinal anaesthesia may contribute to bradycardia"],
+          ["Bezold-Jarisch", "Ventricular chemo- and mechanoreceptors, unmyelinated vagal C fibres", "Bradycardia, hypotension, vasodilatation; implicated in sudden bradycardia and asystole under spinal anaesthesia and in the sitting shoulder patient with interscalene block"],
+          ["Chemoreceptor", "Carotid and aortic bodies: hypoxia, hypercapnia, acidosis", "Hyperventilation, sympathetic activation"],
+          ["Cushing", "Raised ICP causing brainstem ischaemia", "Hypertension, bradycardia, irregular breathing: a late sign"],
+          ["Oculocardiac", "Traction on extraocular muscles: trigeminal afferent, vagal efferent", "Bradycardia, asystole; stop the stimulus, then atropine"],
+          ["Diving and other trigemino-vagal reflexes", "Cold water or stimulation in trigeminal territory", "Bradycardia, apnoea, peripheral vasoconstriction"]
+        ]
+      }
+    },
+    {
+      "h": "The Valsalva manoeuvre",
+      "p": [
+        "Forced expiration against a closed glottis, standardised as 40 mmHg held for 15 seconds."
+      ],
+      "list": [
+        "**Phase I** (onset of strain): raised intrathoracic pressure is transmitted to the aorta; blood pressure rises briefly and heart rate falls slightly.",
+        "**Phase II** (maintained strain): venous return falls, so pulse pressure and blood pressure fall; baroreflex tachycardia and vasoconstriction then partly restore pressure.",
+        "**Phase III** (release): intrathoracic pressure falls and pulmonary vessels refill; blood pressure dips for a few beats.",
+        "**Phase IV** (recovery): restored venous return is ejected into a constricted circulation, producing an overshoot in pressure with reflex bradycardia.",
+        "Valsalva ratio = longest R-R interval in phase IV divided by shortest R-R in phase II; normal above about 1.2 (age-dependent).",
+        "Abnormal responses: autonomic neuropathy (progressive fall in phase II without tachycardia, no overshoot); heart failure (square-wave response, pressure stays elevated throughout strain).",
+        "Uses: terminating supraventricular tachycardia (the modified Valsalva with leg elevation in the REVERT trial improved conversion), testing autonomic function, assessing murmurs (louder in HOCM and mitral valve prolapse), checking haemostasis and CSF leaks in surgery."
+      ]
+    },
+    {
+      "h": "Effects of anaesthetic drugs and positive pressure ventilation",
+      "table": {
+        "head": ["Agent", "Principal haemodynamic effects"],
+        "rows": [
+          ["Propofol", "Arterial and venous dilatation, mild negative inotropy, baroreflex blunted so little tachycardia; hypotension greatest in the elderly and hypovolaemic"],
+          ["Thiopentone", "Venodilatation and negative inotropy with preserved baroreflex tachycardia"],
+          ["Etomidate", "Minimal change in rate, pressure or contractility; adrenal suppression is the trade-off"],
+          ["Ketamine", "Central sympathetic stimulation raises rate, pressure and output; direct myocardial depression is unmasked in the catecholamine-depleted patient"],
+          ["Opioids", "Vagally mediated bradycardia; minimal myocardial depression; morphine releases histamine"],
+          ["Benzodiazepines", "Modest fall in SVR; synergistic hypotension with opioids"],
+          ["Dexmedetomidine", "Biphasic: transient hypertension with a rapid bolus, then bradycardia and hypotension"],
+          ["Volatile agents", "Dose-dependent fall in SVR and contractility, baroreflex depression, QT prolongation; desflurane (and isoflurane) cause sympathetic stimulation with rapid rises in concentration above 1 MAC; halothane sensitises to catecholamines"],
+          ["Nitrous oxide", "Mild direct depression offset by sympathetic stimulation; raises pulmonary vascular resistance"],
+          ["Neuraxial block", "Sympathectomy: venous pooling, fall in SVR; block above T4 removes cardioaccelerator fibres"]
+        ]
+      },
+      "p": [
+        "**Positive pressure ventilation** reverses the normal inspiratory fall in intrathoracic pressure. Right atrial pressure rises, reducing the gradient for venous return; lung inflation above FRC compresses alveolar vessels and raises right ventricular afterload; ventricular interdependence may shift the septum leftwards. For the left ventricle, raised intrathoracic pressure reduces transmural pressure and therefore afterload, and squeezes pulmonary venous blood forward in early inspiration. Net effect: output falls in the hypovolaemic or right-ventricle-dependent patient and may improve in left ventricular failure. This cyclic change in stroke volume is the basis of pulse pressure and stroke volume variation.",
+        "Removing positive pressure is also a haemodynamic event: weaning a patient with poor left ventricular function increases venous return and afterload abruptly and can precipitate pulmonary oedema."
+      ]
+    }
+  ],
+  "pearls": [
+    "CVP does not predict fluid responsiveness; say so, and offer dynamic indices, passive leg raising or a measured stroke volume response to a fluid challenge.",
+    "Coronary perfusion pressure uses diastolic, not mean, aortic pressure; in aortic stenosis and regurgitation that distinction is the whole anaesthetic.",
+    "If asked to draw a pressure-volume loop, label the four corners with valve events first; examiners then ask you to redraw it for aortic stenosis or for increased afterload.",
+    "Ketamine is not 'cardiostable' in the shocked, catecholamine-depleted patient: direct myocardial depression predominates.",
+    "PPV limitations (spontaneous breaths, low tidal volume, arrhythmia, open chest, raised abdominal pressure, right ventricular failure) are asked more often than the threshold itself."
+  ],
+  "guidelines": [
+    { "name": "Perioperative Quality Initiative (POQI) consensus statement on intraoperative blood pressure, risk and outcomes for elective surgery (Br J Anaesth)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30916004/" }
+  ],
+  "videos": [
+    { "title": "Search: pressure-volume loops explained for anaesthesia exams", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=left+ventricular+pressure+volume+loops+anaesthesia+physiology", "kind": "search" },
+    { "title": "Search: heart-lung interactions and pulse pressure variation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=heart+lung+interactions+positive+pressure+ventilation+pulse+pressure+variation", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on cardiac physiology and on cardiovascular monitoring",
+    "Kaplan's Cardiac Anesthesia: chapters on cardiac physiology and coronary physiology",
+    "Guyton and Hall Textbook of Medical Physiology: cardiac output, venous return and their regulation",
+    "BJA Education articles on pressure-volume loops, coronary circulation and cardiovascular effects of mechanical ventilation (open access)",
+    "Futier E et al. INPRESS trial, JAMA 2017; Landoni G et al. MYRIAD trial, NEJM 2019"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What determines myocardial oxygen supply and demand, and how does that shape your anaesthetic for a patient with ischaemic heart disease?",
+      "framework": "Supply side, demand side, the central role of heart rate and diastolic pressure, then translate into specific haemodynamic targets and drug choices.",
+      "answer": [
+        "Supply is coronary blood flow multiplied by arterial oxygen content. Flow depends on coronary perfusion pressure (aortic diastolic pressure minus LVEDP), diastolic time and coronary resistance.",
+        "Extraction is already 70-75% at rest, so the myocardium is flow-dependent, and the left ventricular subendocardium, perfused only in diastole, is most vulnerable.",
+        "Demand is determined by heart rate, wall tension (preload and afterload, by Laplace) and contractility.",
+        "Tachycardia is the worst offender because it raises demand and shortens diastole; hypotension and a raised LVEDP reduce supply; anaemia and hypoxaemia reduce content.",
+        "My targets: heart rate 60-80, MAP within about 20% of baseline and never below 65 mmHg, normovolaemia, normothermia, haemoglobin maintained according to symptoms and a restrictive threshold of about 8 g/dL.",
+        "I achieve them with an opioid-supplemented, titrated induction, obtunding the pressor response to laryngoscopy, treating hypotension promptly with phenylephrine or noradrenaline, and good analgesia; beta-blockers are continued, not started on the day of surgery.",
+        "The choice of volatile versus TIVA does not alter mortality (MYRIAD), so control of haemodynamics matters more than the agent.",
+        "I monitor with a five-lead ECG with ST analysis in leads II and V5 and an arterial line for higher-risk surgery, and I plan postoperative troponin surveillance in high-risk patients."
+      ],
+      "pitfalls": [
+        "Using mean rather than diastolic pressure for coronary perfusion pressure.",
+        "Starting high-dose beta-blockade on the day of surgery (POISE showed more stroke and death).",
+        "Claiming isoflurane is contraindicated because of coronary steal."
+      ],
+      "followups": [
+        "Why is the right ventricle perfused throughout the cardiac cycle?",
+        "Which ECG leads detect most intraoperative ischaemia?",
+        "What is MINS and how would you manage it?",
+        "How do these goals change in severe aortic stenosis?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Draw a left ventricular pressure-volume loop. Now show me what happens in acute left ventricular failure and after you start an inodilator.",
+      "framework": "Draw and label axes, corners and the two boundary relationships; then move the ESPVR for failure and explain the compensations; then show the combined effect of increased contractility and reduced afterload.",
+      "answer": [
+        "Volume on the x-axis, pressure on the y-axis; the loop runs counter-clockwise from mitral opening, filling along the EDPVR, mitral closure, isovolumetric contraction, aortic opening, ejection, aortic closure on the ESPVR, isovolumetric relaxation.",
+        "Width is stroke volume (about 70 mL), area is stroke work, ejection fraction is stroke volume over end-diastolic volume.",
+        "The ESPVR slope, end-systolic elastance, is the load-independent measure of contractility; the EDPVR reflects diastolic compliance; the line from end-diastolic volume on the x-axis to the end-systolic point is arterial elastance, representing afterload.",
+        "In acute systolic failure the ESPVR becomes flatter and shifts right: end-systolic volume rises, stroke volume falls, and the loop moves right as end-diastolic volume and pressure rise up the steep part of the EDPVR, producing pulmonary congestion.",
+        "Sympathetic vasoconstriction raises arterial elastance and further reduces stroke volume: the ventricle and arterial system are uncoupled.",
+        "An inodilator such as milrinone or levosimendan, or dobutamine, steepens the ESPVR and reduces arterial elastance, so end-systolic volume falls, stroke volume widens and the loop shifts back left with a lower end-diastolic pressure.",
+        "The cost is hypotension from vasodilatation and arrhythmia, so I often pair it with a vasopressor, and I would use echocardiography to confirm the response."
+      ],
+      "pitfalls": [
+        "Drawing the loop clockwise or mislabelling valve events.",
+        "Describing ejection fraction as a pure measure of contractility."
+      ],
+      "followups": [
+        "How does the loop look in diastolic heart failure?",
+        "What is ventriculo-arterial coupling?",
+        "Draw the loop for aortic regurgitation.",
+        "How does an intra-aortic balloon pump change the loop?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 70-year-old hypertensive man becomes profoundly hypotensive two minutes after induction with propofol and the start of IPPV for an emergency laparotomy. Explain the physiology and your management.",
+      "framework": "Treat first, then explain using venous return, SVR, contractility and heart-lung interaction; finish with how you would have prevented it.",
+      "answer": [
+        "I treat immediately: reduce or stop the anaesthetic agent, give a vasopressor bolus (phenylephrine 50-100 micrograms or, if the heart rate is low, ephedrine 6 mg; noradrenaline if already prepared), give a fluid bolus, reduce tidal volume and PEEP transiently, and check rhythm, EtCO2 and airway pressure.",
+        "The physiology: he is hypovolaemic with a contracted stressed volume and high sympathetic tone maintaining venous return and pressure.",
+        "Propofol causes venodilatation, lowering mean systemic filling pressure and venous return, plus arterial dilatation and blunting of the baroreflex, so there is no compensatory tachycardia.",
+        "IPPV raises right atrial pressure and reduces the venous return gradient further; in hypovolaemia more lung is in zone 1 and 2 conditions, raising right ventricular afterload.",
+        "His autoregulatory curves are shifted right by chronic hypertension, so organ flow becomes pressure-passive at a higher pressure than in a normotensive patient.",
+        "I exclude other causes: anaphylaxis, tension pneumothorax, myocardial ischaemia, auto-PEEP, sepsis-related vasoplegia.",
+        "Prevention: resuscitate before induction where time allows, invasive arterial monitoring before induction, a reduced dose or an alternative agent such as ketamine or etomidate, a vasopressor infusion running at induction, and gentle ventilation settings initially."
+      ],
+      "pitfalls": [
+        "Explaining without treating.",
+        "Attributing everything to 'myocardial depression' by propofol.",
+        "Forgetting that the baroreflex is blunted."
+      ],
+      "followups": [
+        "Which induction agent would you have chosen and why?",
+        "What MAP would you target and what is the evidence?",
+        "How would you assess fluid responsiveness now?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the Valsalva manoeuvre and its clinical uses.",
+      "framework": "Definition and standardisation, four phases with mechanism, abnormal patterns, then uses.",
+      "answer": [
+        "Forced expiration against a closed glottis, standardised at 40 mmHg for 15 seconds.",
+        "Phase I: transmitted intrathoracic pressure raises arterial pressure briefly with a slight fall in rate.",
+        "Phase II: reduced venous return lowers stroke volume and pressure; the baroreflex produces tachycardia and vasoconstriction which partly restore pressure.",
+        "Phase III: on release, pressure falls briefly as intrathoracic pressure drops and the pulmonary bed refills.",
+        "Phase IV: restored output into a constricted circulation gives a pressure overshoot and reflex bradycardia.",
+        "Abnormal patterns: autonomic neuropathy shows a continued fall in phase II without tachycardia and no phase IV overshoot; heart failure shows a square-wave response.",
+        "Uses: test of autonomic function before anaesthesia in diabetics, termination of SVT, augmenting murmurs of HOCM, checking haemostasis in neck surgery, identifying CSF or dural leaks, and equalising middle ear pressure.",
+        "Intraoperatively a sustained manual inflation mimics it, with the same fall in venous return, so I avoid it in hypovolaemic patients."
+      ],
+      "pitfalls": [
+        "Describing only two phases.",
+        "Not knowing the pattern in autonomic neuropathy."
+      ],
+      "followups": [
+        "What other bedside tests of autonomic function do you know?",
+        "Why does autonomic neuropathy matter to the anaesthesiologist?",
+        "What is the modified Valsalva manoeuvre for SVT?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents heart-lung interactions and the use of pulse pressure variation?",
+      "framework": "Start from the arterial trace on a real ventilated patient, build the mechanism for each ventricle, then the conditions for validity and a practical decision rule.",
+      "answer": [
+        "I teach at the bedside in theatre or ICU with an arterial trace on the screen and ask residents to describe what they see across the respiratory cycle.",
+        "Mechanism for the right heart: inspiration under IPPV raises pleural pressure, reduces venous return and raises right ventricular afterload, so right ventricular stroke volume falls in inspiration.",
+        "Mechanism for the left heart: pulmonary venous blood is squeezed forward and afterload falls in inspiration, so left ventricular stroke volume rises in inspiration and then falls a few beats later in expiration when the reduced right ventricular output arrives.",
+        "The swing is large when both ventricles are on the steep part of the Starling curve, which is why it predicts fluid responsiveness; PPV above about 12-13% predicts response, below 9% predicts none, with a grey zone in between.",
+        "Conditions for validity: fully controlled ventilation, tidal volume at least 8 mL/kg, sinus rhythm, closed chest, normal abdominal pressure, no right ventricular failure, and a heart rate to respiratory rate ratio above about 3.6.",
+        "When those are not met I teach alternatives: passive leg raising with a real-time stroke volume measure, a tidal volume challenge, an end-expiratory occlusion test, or echocardiography.",
+        "I close with the principle that fluid responsiveness is not the same as needing fluid, and I assess learning by giving three traces to interpret."
+      ],
+      "pitfalls": [
+        "Presenting PPV as a universal trigger for fluid.",
+        "Not mentioning tidal volume and rhythm requirements."
+      ],
+      "followups": [
+        "What did OPTIMISE II show about goal-directed haemodynamic therapy?",
+        "How does an open chest affect PPV?",
+        "What is the tidal volume challenge?"
+      ]
+    }
+  ]
+}

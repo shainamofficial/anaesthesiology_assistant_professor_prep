@@ -1,0 +1,251 @@
+{
+  "id": "palliative-principles",
+  "domain": "palliative",
+  "order": 1,
+  "title": "Principles and scope of palliative care",
+  "priority": "must",
+  "summary": "Define palliative care precisely (WHO 2002 and IAHPC 2018), explain total pain and early integration with the evidence, separate the overlapping terms, and show you can prognosticate with named tools.",
+  "highYield": [
+    "**WHO 2002**: an approach that improves quality of life of patients and families facing life-threatening illness, through prevention and relief of suffering by early identification and impeccable assessment and treatment of pain and other problems, physical, psychosocial and spiritual.",
+    "**IAHPC 2018 consensus definition**: the active holistic care of individuals across all ages with **serious health-related suffering** due to severe illness, and especially of those near the end of life; it aims to improve quality of life of patients, families and caregivers. It is need-based, not prognosis-based.",
+    "**Total pain** (Cicely Saunders): physical, psychological, social and spiritual components; unrelieved pain despite escalating opioid is a prompt to look at the non-physical domains.",
+    "**Temel 2010 (NEJM)**: 151 patients with newly diagnosed metastatic NSCLC; early palliative care plus oncology gave better quality of life, less depression (16% v 38%), less aggressive end-of-life care (33% v 54%) and longer median survival (11.6 v 8.9 months).",
+    "Palliative care is the umbrella; **hospice** is a philosophy or place of care near the end of life; **end-of-life care** is usually the last year (UK) or last days to weeks; **supportive care** covers the whole cancer journey including toxicity of treatment and survivorship.",
+    "**Illness trajectories** (Lynn and Adamson; Murray 2005): cancer (stable then steep decline over weeks to months), organ failure (gradual decline with acute dips, any of which may be fatal), frailty and dementia (prolonged dwindling), plus sudden death.",
+    "**Prognostic tools**: PPS (0-100% in 10% steps: ambulation, activity and evidence of disease, self-care, intake, conscious level), PPI (Morita: PPS, oral intake, oedema, dyspnoea at rest, delirium; score above 6 predicts survival under 3 weeks), PaP score, Karnofsky, ECOG, and the surprise question.",
+    "**SPICT** identifies need, not survival: general indicators of deteriorating health plus disease-specific indicators; a low-income-setting version (SPICT-LIS) exists.",
+    "Levels of provision: the **palliative care approach** (all clinicians), **general palliative care** (trained primary teams) and **specialist palliative care** (multidisciplinary team for complex need).",
+    "For an anaesthesiologist the entry point is pain and ICU, but the definition demands whole-person and family care, continuity into bereavement and a team."
+  ],
+  "deep": [
+    {
+      "h": "Definitions an examiner expects verbatim",
+      "p": [
+        "The WHO revised its definition in 2002 from the 1990 version, which had restricted palliative care to patients whose disease was not responsive to curative treatment. The 2002 text moved palliative care upstream: it is applicable early in the course of illness, in conjunction with therapies intended to prolong life. The WHO also lists principles: it provides relief from pain and other distressing symptoms, affirms life and regards dying as a normal process, intends neither to hasten nor postpone death, integrates psychological and spiritual aspects, offers a support system to help patients live as actively as possible and to help the family cope during illness and bereavement, and uses a team approach.",
+        "The IAHPC definition (developed through a consensus process commissioned after the Lancet Commission report and published in 2018, with the full paper by Radbruch and colleagues in 2020) replaces 'life-threatening illness' with **serious health-related suffering due to severe illness**. This makes palliative care need-based and not dependent on diagnosis or prognosis, includes all ages, names caregivers explicitly, and adds recommendations for governments such as access to essential medicines, including opioids, and integration into universal health coverage. Not every national association endorsed it without reservation (the debate was about scope and the phrase 'severe illness'), which is a fair point to mention if pressed."
+      ],
+      "table": {
+        "head": ["Element", "WHO 2002", "IAHPC 2018"],
+        "rows": [
+          ["Trigger", "Life-threatening illness", "Serious health-related suffering due to severe illness"],
+          ["Population", "Patients and families (separate text for children)", "Individuals across all ages, families and caregivers"],
+          ["Timing", "Early, with disease-modifying therapy", "Throughout the course of illness, especially near end of life"],
+          ["Stance on death", "Neither hastens nor postpones death", "Same; affirms life and recognises dying as a natural process"],
+          ["System message", "Team approach", "Adds obligations for governments: policy, medicines, education, UHC"]
+        ]
+      }
+    },
+    {
+      "h": "Total pain and the unit of care",
+      "p": [
+        "Cicely Saunders, who founded St Christopher's Hospice in London in 1967, described total pain from patient narratives: suffering has physical, emotional, social and spiritual dimensions that amplify each other. Clinically this means that a patient whose pain score does not fall despite a doubling of opioid dose needs a re-assessment of fear, family conflict, debt, guilt or loss of meaning, not simply another increment.",
+        "The unit of care is the patient and the family. In India the family is usually the caregiver, the payer and often the decision-maker, so assessment has to include caregiver burden and catastrophic health expenditure. Tools that structure a holistic assessment include the Edmonton Symptom Assessment System (ESAS-r, nine symptoms scored 0-10), the Integrated Palliative care Outcome Scale (IPOS) and the distress thermometer."
+      ],
+      "list": [
+        "Physical: pain, breathlessness, nausea, fatigue, wounds, loss of function.",
+        "Psychological: anxiety, depression, fear of dying, loss of role and body image.",
+        "Social: income loss, caregiver strain, stigma, children's future, distance from the treating centre.",
+        "Spiritual and existential: meaning, guilt, unfinished business, religious needs and rituals around death."
+      ]
+    },
+    {
+      "h": "Sorting out the vocabulary",
+      "table": {
+        "head": ["Term", "What it means", "Trap"],
+        "rows": [
+          ["Palliative care", "Need-based holistic care for serious illness at any stage; can run alongside curative intent", "It is not the same as terminal care or giving up"],
+          ["Supportive care", "Oncology term (MASCC): prevention and management of adverse effects of cancer and its treatment from diagnosis through survivorship and end of life", "Broader than palliative care in oncology; includes antiemetic prophylaxis, growth factors, survivorship"],
+          ["Hospice", "A philosophy and, in many countries, a place or programme for comfort-focused care near the end of life", "In the USA it is a benefit tied to prognosis of 6 months or less and forgoing curative treatment; in India it usually means an inpatient facility"],
+          ["End-of-life care", "Care in the last phase of life; UK usage is the last year, ICU usage is the last days", "Define the time-frame you mean before answering"],
+          ["Terminal care / care of the dying", "Last days to hours", "Requires a different prescribing and communication approach"],
+          ["Best supportive care", "Trial-arm term for no anticancer therapy", "Often poorly defined in trials; not a synonym for specialist palliative care"]
+        ]
+      }
+    },
+    {
+      "h": "Early integrated palliative care: models and evidence",
+      "p": [
+        "The older model was sequential: curative treatment, then a hand-over to palliative care when nothing more could be done. The current model is concurrent care, with palliative input rising as disease-directed treatment falls, and continuing after death as bereavement support (the so-called bow-tie or trajectory model).",
+        "Temel et al. (NEJM 2010) randomised 151 ambulatory patients with newly diagnosed metastatic non-small-cell lung cancer at one US centre to early palliative care integrated with standard oncology or oncology alone. The primary outcome, quality of life on FACT-L at 12 weeks, was better (98.0 v 91.5). Depressive symptoms were fewer, fewer patients had aggressive end-of-life care, and median survival was 11.6 v 8.9 months. Survival was a secondary outcome in a single-centre, unblinded trial, so the honest statement is that early palliative care improves quality of life and does not shorten life.",
+        "Supporting trials include the ENABLE studies (Bakitas 2009 and 2015, nurse-led telephone-based intervention in rural New England, relevant to hilly, dispersed populations) and Zimmermann et al. (Lancet 2014, cluster-randomised across tumour sites). ASCO recommends that patients with advanced cancer receive dedicated palliative care services early in the disease course, concurrent with active treatment (guideline 2016, updated 2024). The Lancet Oncology Commission (Kaasa 2018) set out how to integrate oncology and palliative care."
+      ],
+      "list": [
+        "Delivery models: inpatient consultation team, outpatient clinic embedded in oncology, dedicated inpatient unit, home-based care, community volunteer networks, tele-palliative care.",
+        "Referral can be time-based (at diagnosis of advanced cancer), needs-based (symptom score, distress, SPICT positive) or trigger-based in ICU (for example prolonged ventilation, metastatic cancer with organ failure).",
+        "Mechanisms proposed for the Temel effect: better symptom control and mood, more accurate prognostic awareness, less chemotherapy in the last weeks, earlier hospice enrolment."
+      ]
+    },
+    {
+      "h": "Illness trajectories and why they matter",
+      "p": [
+        "Lunney, Lynn and colleagues described functional decline patterns before death, popularised for clinicians by Murray et al. (BMJ 2005). The trajectory tells you when to raise planning conversations and what the family should expect."
+      ],
+      "table": {
+        "head": ["Trajectory", "Typical conditions", "Pattern", "Planning implication"],
+        "rows": [
+          ["Short period of evident decline", "Most solid cancers", "Good function for a long time, then steep decline over weeks to a few months", "Prognosis is relatively predictable once function drops; act when PPS falls"],
+          ["Long-term limitations with intermittent serious episodes", "Heart failure, COPD, cirrhosis", "Gradual decline with exacerbations and partial recovery; death may seem sudden", "Do not wait for a clear terminal phase; discuss during or after each admission"],
+          ["Prolonged dwindling", "Frailty, dementia, stroke sequelae", "Low baseline with slow loss over years", "Focus on feeding decisions, infections, caregiver support"],
+          ["Sudden death", "Trauma, arrhythmia", "No warning", "Bereavement care is the palliative task"]
+        ]
+      }
+    },
+    {
+      "h": "Prognostication: tools, numbers and limits",
+      "p": [
+        "Clinician prediction of survival is consistently over-optimistic (Christakis and Lamont, BMJ 2000, found estimates were on average several-fold too long), and the error grows with the length of the doctor-patient relationship. Tools reduce but do not remove this bias. Give prognosis in ranges (hours to days, days to weeks, weeks to months, months to years)."
+      ],
+      "table": {
+        "head": ["Tool", "Components", "Use"],
+        "rows": [
+          ["Karnofsky Performance Status (KPS)", "0-100 in steps of 10; 100 normal, 50 requires considerable assistance and frequent medical care, 0 dead", "Oncology fitness and trial eligibility; KPS 40 or less in advanced cancer usually means weeks to a few months"],
+          ["ECOG / WHO performance status", "0 fully active to 4 completely disabled, 5 dead; 3 = in bed or chair more than 50% of waking hours", "Simple; ECOG 3-4 generally argues against cytotoxic chemotherapy"],
+          ["Palliative Performance Scale (PPS, Victoria Hospice)", "Five domains: ambulation, activity and evidence of disease, self-care, intake, conscious level; 100% to 0% in 10% steps", "Designed for palliative populations; PPS 10-20% typically days, 30-40% days to weeks, 50% or more usually weeks to months"],
+          ["Palliative Prognostic Index (PPI, Morita 1999)", "PPS, oral intake, oedema, dyspnoea at rest, delirium; no blood tests", "Score above 6: survival under 3 weeks; above 4: under 6 weeks. Suits low-resource and home settings"],
+          ["Palliative Prognostic (PaP) score", "Clinician estimate, KPS, anorexia, dyspnoea, total white cell count, lymphocyte percentage", "Gives 30-day survival probability groups; needs a blood count"],
+          ["Surprise question", "Would I be surprised if this patient died within 12 months?", "Screening for need; modest accuracy, better in cancer than organ failure"],
+          ["SPICT", "General indicators (unplanned admissions, poor or deteriorating performance status, dependence, weight loss, persistent symptoms, patient asks for palliative care) plus disease-specific indicators", "Identifies people who may benefit from assessment and care planning; not a survival calculator"]
+        ]
+      },
+      "list": [
+        "Disease-specific scores you can name: Seattle Heart Failure Model, BODE index for COPD, MELD and Child-Pugh for liver disease, FAST stage 7 for dementia.",
+        "Clinical signs of the last days (Hui et al.): pulselessness of the radial artery, respiration with mandibular movement, Cheyne-Stokes breathing, death rattle, urine output under 100 mL in 12 hours, non-reactive pupils, drooping of the nasolabial fold; highly specific but not sensitive."
+      ]
+    },
+    {
+      "h": "Who delivers it: levels and the anaesthesiologist's place",
+      "p": [
+        "Palliative care is delivered at three levels. The palliative care approach is a core skill of every clinician. General palliative care is given by primary teams with some training. Specialist palliative care is given by a multidisciplinary team (physician, nurse, social worker, counsellor, physiotherapist, volunteers, chaplaincy) for complex problems. In India the specialty grew largely out of anaesthesiology, and MD Palliative Medicine has existed as a separate qualification since 2012.",
+        "The anaesthesiologist brings opioid pharmacology, interventional pain skills, critical care decision-making and procedural sedation. The gaps to close deliberately are communication, psychosocial assessment, family meetings and community linkage."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked to define palliative care, give WHO 2002 first, then say what IAHPC 2018 changed: suffering-based rather than prognosis-based, all ages, caregivers, and duties of governments.",
+    "Temel showed a survival difference as a secondary outcome in a single-centre trial; do not claim that palliative care prolongs life. Say it improves quality of life and mood and does not shorten survival.",
+    "PPS and KPS are not interchangeable: PPS adds intake and conscious level and was built for palliative populations.",
+    "SPICT and the surprise question identify need; PPI and PaP estimate survival. Examiners ask which tool needs no blood test (PPI).",
+    "Hospice in the US sense (a funded benefit tied to a 6-month prognosis) does not map to India; avoid importing that definition."
+  ],
+  "guidelines": [
+    { "name": "WHO fact sheet: Palliative care (definition, need and access figures)", "year": "2020", "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care" },
+    { "name": "IAHPC global consensus-based definition of palliative care", "year": "2018", "url": "https://iahpc.org/resources/publications/getting-started/what-is-palliative-care/" },
+    { "name": "Radbruch et al. Redefining Palliative Care: A New Consensus-Based Definition (J Pain Symptom Manage)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8096724/" },
+    { "name": "SPICT: Supportive and Palliative Care Indicators Tool, University of Edinburgh", "year": "current", "url": "https://www.spict.org.uk/the-spict/" },
+    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index)", "year": "current", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" }
+  ],
+  "videos": [
+    { "title": "What is palliative care? Principles and early integration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=principles+of+palliative+care+early+integration+lecture", "kind": "search" },
+    { "title": "Temel 2010 early palliative care in lung cancer explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Temel+2010+early+palliative+care+lung+cancer+NEJM", "kind": "search" },
+    { "title": "Palliative Performance Scale and prognostication in advanced illness", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=palliative+performance+scale+prognostication+advanced+illness", "kind": "search" }
+  ],
+  "reading": [
+    "Oxford Textbook of Palliative Medicine: chapters on the definition, core concepts and models of delivery of palliative care, and on prognostication",
+    "Twycross, Introducing Palliative Care: opening chapters on scope and total pain",
+    "Temel JS et al. Early palliative care for patients with metastatic non-small-cell lung cancer. N Engl J Med 2010",
+    "Murray SA et al. Illness trajectories and palliative care. BMJ 2005",
+    "Indian Primer of Palliative Care (IAPC / Pallium India): introductory chapters"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Define palliative care. Has the definition changed in recent years?",
+      "framework": "Give the WHO 2002 definition, then the IAHPC 2018 consensus definition, then state the three or four substantive differences.",
+      "answer": [
+        "WHO 2002: an approach that improves the quality of life of patients and their families facing problems associated with life-threatening illness, through prevention and relief of suffering by means of early identification and impeccable assessment and treatment of pain and other problems, physical, psychosocial and spiritual.",
+        "It affirms life, regards dying as a normal process, neither hastens nor postpones death, uses a team, and extends into bereavement.",
+        "The 2002 version replaced the 1990 one, which limited it to disease not responsive to curative treatment; it is now applicable early, alongside disease-modifying therapy.",
+        "IAHPC 2018: the active holistic care of individuals across all ages with serious health-related suffering due to severe illness, and especially of those near the end of life, aiming to improve quality of life of patients, families and caregivers.",
+        "What changed: the trigger is suffering, not prognosis or diagnosis; all ages and caregivers are explicit; it applies across all settings and levels of care; and it adds obligations on governments, including access to essential medicines such as oral morphine.",
+        "The concept of serious health-related suffering came from the Lancet Commission of 2017, which estimated that more than 61 million people a year experience it."
+      ],
+      "pitfalls": ["Equating palliative care with terminal care or with cancer only", "Forgetting the family and bereavement"],
+      "followups": ["What is serious health-related suffering?", "Why did some organisations hesitate to endorse the IAHPC definition?", "How does supportive care differ from palliative care?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the evidence for early integration of palliative care? Tell me about the Temel study and its limitations.",
+      "framework": "State the design and numbers, the outcomes, the limitations, then what followed and what guidelines now say.",
+      "answer": [
+        "Temel and colleagues, NEJM 2010, single centre (Massachusetts General Hospital), 151 ambulatory patients with newly diagnosed metastatic non-small-cell lung cancer.",
+        "Randomised to early palliative care integrated with standard oncology, with visits at least monthly, or standard oncology with palliative referral only on request.",
+        "Primary outcome was quality of life at 12 weeks on FACT-L, which was better in the intervention arm (98.0 v 91.5).",
+        "Secondary outcomes: fewer depressive symptoms (16% v 38%), less aggressive end-of-life care (33% v 54%) and longer median survival (11.6 v 8.9 months).",
+        "Limitations: single centre, unblinded, one tumour type, a specialised team, survival not the primary endpoint, and limited ethnic diversity.",
+        "Later trials (ENABLE II and III, Zimmermann 2014) confirmed quality-of-life and mood benefits; a consistent survival benefit has not been shown, but no trial shows harm.",
+        "ASCO recommends early dedicated palliative care for advanced cancer concurrent with treatment; my conclusion is that it improves patient-centred outcomes and reduces futile treatment without shortening life."
+      ],
+      "pitfalls": ["Claiming survival benefit as proven", "Not knowing the primary outcome"],
+      "followups": ["What exactly did the palliative team do in those visits?", "How would you operationalise early referral in our oncology OPD?", "What is the ENABLE model and why is it relevant to hilly districts?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What do you understand by total pain? How does it change your practice as an anaesthesiologist running a pain clinic?",
+      "framework": "Origin of the concept, the four domains with examples, then three concrete practice changes.",
+      "answer": [
+        "Total pain is Cicely Saunders' concept that suffering in advanced illness has physical, psychological, social and spiritual components that interact.",
+        "Physical: tumour, treatment and debility-related pain. Psychological: fear, depression, anger. Social: loss of income and role, caregiver strain. Spiritual: loss of meaning, guilt, unfinished business.",
+        "A patient whose pain is disproportionate to pathology or unresponsive to rational opioid titration should trigger a search for these components rather than further dose escalation or a block.",
+        "In practice I take a structured history using ESAS or IPOS, ask what worries the patient most, and see the family together and separately.",
+        "I work with a team: nurse, social worker, psychologist and volunteers, because I cannot address debt or a child's schooling with a prescription.",
+        "I still treat the physical component properly: total pain is not an excuse to under-dose opioids."
+      ],
+      "pitfalls": ["Using total pain to label a patient as psychological and withholding analgesia"],
+      "followups": ["Which tools assess multidimensional symptoms?", "How do you assess spiritual distress in a multi-faith population?", "What is chemical coping?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old man with metastatic oesophageal cancer is bed-bound most of the day, takes only sips, has ankle oedema and is intermittently confused. His son asks how long he has. How do you prognosticate and what do you say?",
+      "framework": "Use a named tool to anchor the estimate, look for reversibility, then communicate in ranges with a plan.",
+      "answer": [
+        "I first confirm the picture is not due to something reversible that he would want treated: hypercalcaemia, infection, opioid toxicity, dehydration, obstruction amenable to a stent.",
+        "Functionally he is PPS about 30%: totally bed-bound, needing total care, with reduced intake.",
+        "On the Palliative Prognostic Index he scores for low PPS, severely reduced oral intake, oedema and delirium, which puts him above 6, predicting survival of less than about 3 weeks.",
+        "I would check for signs of the last days such as reduced urine output, altered breathing pattern and peripheral cyanosis, which would shorten the estimate to days.",
+        "I ask the son what he understands and what he wants to know, then say honestly that time is short, probably days to a few weeks, and that I cannot be exact.",
+        "I pair the prognosis with a plan: symptom control, stopping burdensome interventions, preferred place of care, who needs to be called, and how to reach us.",
+        "I document the conversation and the agreed goals of care, including resuscitation status, and offer to speak with the patient himself in a lucid interval if he wishes."
+      ],
+      "pitfalls": ["Giving a single number of days", "Not excluding reversible causes", "Speaking only to the son and never checking what the patient wants to know"],
+      "followups": ["What are the components of the PPS?", "How accurate are clinicians at predicting survival?", "What would change if this were end-stage heart failure instead of cancer?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach postgraduate anaesthesia residents the difference between palliative care, hospice, end-of-life care and supportive care?",
+      "framework": "One diagram, one table, one case, then an assessment.",
+      "answer": [
+        "I start with a timeline diagram of a patient with advanced cancer from diagnosis to bereavement and ask residents to mark where each term applies.",
+        "Palliative care spans the whole line and rises as disease-directed treatment falls; supportive care also spans it but includes managing treatment toxicity and survivorship.",
+        "End-of-life care is the last segment, and I make them state the time-frame they mean; terminal care is the last days.",
+        "Hospice is a philosophy and a place or programme near the end of life; I contrast the US benefit model with Indian inpatient hospices and home-care programmes.",
+        "I then use a real case from our ICU to show the three illness trajectories and how each term would apply.",
+        "I close with levels of provision: every resident must deliver the palliative care approach; the specialist team is for complex need.",
+        "Assessment is a short case-based discussion and an observed family conversation, not an MCQ on definitions."
+      ],
+      "pitfalls": ["Teaching only definitions without a clinical anchor"],
+      "followups": ["Where does palliative care sit in the MD Anaesthesiology curriculum?", "How would you assess communication skills?", "What rotation would you design for residents?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should palliative care be a separate department or remain under anaesthesiology in an institute like ours?",
+      "framework": "Acknowledge both sides, give the criteria that decide it, then commit to a phased position.",
+      "answer": [
+        "Historically in India palliative care grew from anaesthesia because of opioid familiarity and pain clinics, and that parentage gives a new service staff, space and procedural back-up.",
+        "The risk of remaining a sub-unit is that it is seen as a pain service, with faculty time taken by theatre lists and no protected nursing or social-work posts.",
+        "The specialty now has its own MD, a distinct curriculum, and competencies in communication, psychosocial care and community work that are outside anaesthesia training.",
+        "What decides the structure is workload, dedicated trained faculty, beds, and whether the institute wants a training programme.",
+        "My position is phased: begin or continue as a division under anaesthesiology with ring-fenced faculty time and its own nurses and social worker, with a governance committee that includes oncology, medicine and nursing.",
+        "Once there are two or more trained faculty, inpatient beds and a steady home-care programme, move to an independent department able to start MD or fellowship training.",
+        "Whatever the structure, anaesthesiologists should remain core contributors for interventional pain, ICU end-of-life care and procedural sedation."
+      ],
+      "pitfalls": ["Appearing territorial", "Not offering a concrete transition plan"],
+      "followups": ["What staffing would you need for an independent department?", "How would you protect your own time between theatre and palliative work?", "Which institutes in India run MD Palliative Medicine?"]
+    }
+  ]
+}

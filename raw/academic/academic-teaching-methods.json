@@ -1,0 +1,256 @@
+{
+  "id": "academic-teaching-methods",
+  "domain": "academic",
+  "order": 3,
+  "title": "Teaching-learning methods",
+  "priority": "must",
+  "summary": "Show that you choose a teaching method deliberately: from adult-learning principles and the domain and level of the objective, through a written lesson plan, to teaching in the theatre and at the bedside with techniques such as the one-minute preceptor.",
+  "highYield": [
+    "**Andragogy (Knowles)**: adults are self-directed, bring experience, learn what they need for their roles, are problem-centred, internally motivated, and want to know why.",
+    "**Kolb's cycle**: concrete experience, reflective observation, abstract conceptualisation, active experimentation. Good clinical teaching completes the cycle.",
+    "**Three domains**: cognitive (Bloom), psychomotor (Dave/Simpson), affective (Krathwohl). **Revised Bloom (2001)**: remember, understand, apply, analyse, evaluate, create.",
+    "**Miller's pyramid**: knows, knows how, shows how, does. It links a learning objective to the right assessment.",
+    "A **specific learning objective** has an Audience, observable Behaviour (action verb), Condition and Degree (ABCD), and is **SMART**. Avoid 'know', 'understand', 'appreciate'.",
+    "**Lecture** is efficient for transmitting and organising knowledge to large groups; attention falls after about 15 to 20 minutes, so build in interaction. **Small-group** teaching is for application, reasoning, attitudes and skills.",
+    "**One-minute preceptor (five microskills)**: get a commitment, probe for supporting evidence, teach a general rule, reinforce what was right, correct mistakes.",
+    "**Peyton's four steps** for a procedural skill: demonstrate, deconstruct, comprehension (learner talks the teacher through), performance.",
+    "**Flipped classroom**: knowledge acquisition before class, class time for application. It fails without pre-class accountability.",
+    "**Microteaching**: a 5 to 10 minute lesson on one skill to a few peers, recorded, with feedback and re-teach. **Lesson plan**: objectives, set induction, content with time, method, media, assessment, summary."
+  ],
+  "deep": [
+    {
+      "h": "How adults learn: the principles behind every choice",
+      "list": [
+        "**Knowles' assumptions of andragogy**: need to know, self-concept (self-direction), prior experience as a resource, readiness linked to role, problem-centred orientation, intrinsic motivation. Practical consequence: start a session with a case the resident met yesterday, not with a classification.",
+        "**Experiential learning (Kolb)**: experience alone does not teach; reflection and conceptualisation do. A five-minute debrief after a difficult intubation converts a case into learning.",
+        "**Constructivism and prior knowledge**: learners attach new material to what they already know. Activate prior knowledge first (a question, a quick poll, a pre-test).",
+        "**Cognitive load theory**: working memory is limited. Reduce extraneous load (cluttered slides, teaching during induction of a sick patient), manage intrinsic load (chunk, sequence simple to complex), promote germane load (worked examples, self-explanation).",
+        "**Deliberate practice (Ericsson)**: expertise comes from repeated, focused practice on defined sub-tasks with immediate feedback, not from exposure alone. This is the rationale for skills labs and simulation.",
+        "**Zone of proximal development and scaffolding**: pitch the task just beyond what the trainee can do alone, support, then withdraw support. This is graded supervision.",
+        "**Situated learning and communities of practice**: residents learn by legitimate participation in the theatre team; role modelling and the hidden curriculum shape professional behaviour more than lectures.",
+        "**Spaced and retrieval practice**: testing and spacing improve long-term retention more than re-reading; short quizzes at the start of sessions are teaching tools.",
+        "'Learning styles' (visual, auditory, kinaesthetic matching) lack good evidence for improving outcomes; do not base an answer on them."
+      ]
+    },
+    {
+      "h": "Domains, taxonomies and writing objectives",
+      "table": {
+        "head": ["Domain", "Taxonomy and levels", "Verbs to use", "Anaesthesia example"],
+        "rows": [
+          ["Cognitive", "Revised Bloom: remember, understand, apply, analyse, evaluate, create", "List, explain, calculate, interpret, differentiate, justify, design", "Interpret an arterial blood gas showing mixed acidosis; justify the choice of induction agent in hypovolaemic shock"],
+          ["Psychomotor", "Dave: imitation, manipulation, precision, articulation, naturalisation", "Demonstrate, perform, assemble, insert, secure", "Perform ultrasound-guided internal jugular cannulation on a task trainer with correct needle visualisation"],
+          ["Affective", "Krathwohl: receiving, responding, valuing, organising, characterising", "Acknowledge, respond, defend, display, adhere", "Obtain informed consent for spinal anaesthesia showing respect for the patient's questions and refusal"]
+        ]
+      },
+      "list": [
+        "**Hierarchy of statements**: goal (broad intent), competency (integrated ability), specific learning objective (what the learner will do at the end of this session).",
+        "**ABCD**: 'At the end of this session, the first-year resident (A) will be able to list (B), without prompts (C), all five components of the pre-induction machine check in the correct order (D).'",
+        "**Miller's pyramid** maps to assessment: knows (MCQ), knows how (case-based questions), shows how (OSCE, simulation), does (workplace-based assessment). Later additions put 'is' (professional identity) at the apex.",
+        "A session should have **three to five objectives**. More than that and neither teaching nor assessment can cover them.",
+        "Check that the verb level matches the session: an objective at 'analyse' cannot be met by a didactic slide set."
+      ]
+    },
+    {
+      "h": "Choosing the method: lecture, small group, flipped and e-learning",
+      "table": {
+        "head": ["Method", "Best for", "Weakness", "How to do it well"],
+        "rows": [
+          ["Interactive lecture", "Frameworks, overview, difficult concepts, large groups", "Passive; poor for skills and attitudes; attention wanes", "State objectives; one idea per slide; change activity every 15 to 20 minutes (question, buzz group, poll, case); summarise; end with take-home points"],
+          ["Tutorial or seminar", "Clarifying and applying knowledge", "Can become a mini-lecture or one resident reading slides", "Assign a moderator; set questions in advance; ask each member to contribute; faculty summarises"],
+          ["Problem-based or case-based learning", "Clinical reasoning, integration, self-directed learning", "Resource and time heavy; needs trained facilitators", "Realistic case in stages; facilitator asks, does not tell; closure with learning issues"],
+          ["Team-based learning", "Application with a large class and one teacher", "Needs preparation and well-written application exercises", "Pre-reading, individual and team readiness tests, immediate feedback, application tasks"],
+          ["Flipped classroom", "Freeing contact time for higher-order work", "Fails if learners do not prepare", "Short pre-class video or reading with a quiz; class time on cases; hold learners accountable"],
+          ["E-learning and blended learning", "Asynchronous access, standardisation, revision, dispersed learners", "Low completion, no hands-on, digital divide and bandwidth", "Short modules, embedded questions, discussion forum, blended with face-to-face practice; use an LMS to track"],
+          ["Skills lab and simulation", "Psychomotor skills, crisis management, teamwork", "Cost, faculty time", "Deliberate practice with feedback; structured debrief"],
+          ["Bedside and theatre teaching", "Integration of all domains on real patients", "Opportunistic, time-pressured, patient safety first", "Brief, plan, one or two teaching points, feedback"]
+        ]
+      },
+      "p": [
+        "Small-group techniques worth naming: buzz groups, snowballing (pyramiding), fishbowl, role play, brainstorming, think-pair-share, and the jigsaw. The facilitator's skills are questioning (open, probing, at different Bloom levels), wait time, redirecting, and managing the dominant and the silent member."
+      ]
+    },
+    {
+      "h": "Teaching in the operating theatre and at the bedside",
+      "p": [
+        "The theatre is the anaesthesiologist's classroom, but it has competing demands: patient safety, list efficiency and vigilance. Teaching must be planned around phases of low workload (maintenance) and suspended during induction, emergence and critical events (the 'sterile cockpit' idea)."
+      ],
+      "list": [
+        "**Before the list (brief)**: agree learning goals for the day with the resident ('today you will lead the airway plan for case two'); review the pre-anaesthetic notes; let the resident present a plan and defend it.",
+        "**During (teach in the moment)**: think aloud to model reasoning; use the one-minute preceptor for decisions; teach a procedure with Peyton's steps; hand over tasks in a graded way: observe, assist, perform under direct supervision, perform with supervisor nearby.",
+        "**After (debrief)**: two-minute feedback anchored to the goals: what went well, one thing to change, what to read tonight. Complete a DOPS or mini-CEX if planned.",
+        "**One-minute preceptor in theatre**: 'What do you want to do about this falling blood pressure?' (commitment); 'Why phenylephrine and not ephedrine here?' (probe); 'In fixed-output states preserve afterload and avoid tachycardia' (general rule); 'You noticed the trend early' (reinforce); 'Next time check the vaporiser setting before reaching for a vasopressor' (correct).",
+        "**SNAPPS** is the learner-led counterpart: Summarise, Narrow the differential, Analyse, Probe the preceptor, Plan, Select a learning issue.",
+        "**Bedside teaching (ICU, pre-anaesthesia clinic, pain round)**: prepare and seek the patient's permission, introduce the team, let the trainee elicit findings while you observe, avoid jargon and humiliating questions at the bedside, involve the patient, and move sensitive discussion away from the bed. Structured models include the Cox cycle and the three-domain 'patient, learner, teacher' preparation.",
+        "**Graded responsibility and entrustment**: the level of supervision should be an explicit decision based on observed competence and case complexity, documented in the log book.",
+        "**Common failures**: teaching only by service work, questioning that intimidates ('pimping'), teaching during critical phases, and never giving feedback."
+      ]
+    },
+    {
+      "h": "Microteaching and the lesson plan",
+      "list": [
+        "**Microteaching** is a scaled-down teaching encounter used in faculty development: one skill (set induction, explaining, questioning, use of audiovisual aids, reinforcement, closure), a small peer group, 5 to 10 minutes, video-recorded, followed by structured feedback and a re-teach. The cycle is plan, teach, feedback, re-plan, re-teach, re-feedback. It is a core exercise in the Basic Course in Medical Education.",
+        "**Lesson plan** is the teacher's written blueprint for one session. Components: topic, learners and number, duration and venue, prerequisite knowledge, specific learning objectives, set induction, content outline with time allotted, teaching-learning method and media for each segment, learner activity, assessment of objectives (formative questions), summary, take-home message, assignment and references.",
+        "**Set induction** gains attention and links to prior knowledge: a real case, a short video of desaturation, a question. **Closure** summarises and checks objectives.",
+        "**Gagné's nine events** are a useful scaffold: gain attention, state objectives, recall prior learning, present content, guide learning, elicit performance, give feedback, assess, enhance retention and transfer.",
+        "**Media**: slides (six lines or fewer, large font, images over text), whiteboard for derivations, video for procedures, models and manikins, audience response tools. The medium follows the objective."
+      ]
+    },
+    {
+      "h": "Worked example: lesson plan on the unanticipated difficult intubation",
+      "p": [
+        "Topic: Management of unanticipated difficult tracheal intubation in an adult after induction of general anaesthesia. Learners: 12 first-year MD residents who have completed basic airway training. Duration: 60 minutes of small-group teaching, followed by a separately scheduled 90-minute skills and simulation session. Venue: seminar room next to the skills lab. Content should follow the current Difficult Airway Society adult guideline and the All India Difficult Airway Association guidelines; confirm the editions in force before teaching."
+      ],
+      "table": {
+        "head": ["Time", "Segment and content", "Method and media", "Learner activity", "Check of learning"],
+        "rows": [
+          ["0-5 min", "Set induction: a 40-second anonymised clip or narrative of failed laryngoscopy with falling saturation; 'What would you do in the next 60 seconds?'", "Case trigger; think-pair-share", "Pairs commit to a first action", "Responses on whiteboard"],
+          ["5-8 min", "State objectives (below) and link to yesterday's airway assessment tutorial", "Slide", "Listen, ask", "None"],
+          ["8-20 min", "The stepwise structure: Plan A (optimised laryngoscopy with a limited number of attempts and videolaryngoscopy), Plan B (supraglottic airway to maintain oxygenation), Plan C (final attempt at face-mask ventilation with full neuromuscular blockade; wake if possible), Plan D (emergency front-of-neck airway). Oxygenation as the priority at every step; declare failure aloud; call for help early", "Interactive mini-lecture with the algorithm displayed; questions at each transition", "Answer directed questions; annotate printed algorithm", "Directed questions: 'What ends Plan A?'"],
+          ["20-35 min", "Three short paper cases in groups of four: (1) grade 4 view, easy mask ventilation; (2) failed intubation in a full-stomach emergency; (3) cannot intubate, cannot oxygenate", "Case-based small-group discussion; facilitator circulates", "Each group writes its sequence of actions and who it would call", "Group presentations, peer critique"],
+          ["35-45 min", "Human factors: fixation, task overload, hierarchy; role allocation, closed-loop communication, cognitive aids; contents and location of the department's difficult-airway trolley", "Short video or photo of the trolley; discussion", "Identify the items for each plan on a photo of the trolley", "Quick oral quiz"],
+          ["45-55 min", "After the event: airway alert, documentation, explanation to the patient, follow-up, incident reporting", "Discussion; sample airway-alert form", "Draft an alert note for case 3", "Review two drafts"],
+          ["55-60 min", "Closure: learners restate the four plans and the single priority; assignment: pre-reading for the skills session on scalpel cricothyroidotomy", "Summary slide; one-minute paper", "Write one thing learned and one question remaining", "Five-item post-test (MCQ) on LMS that evening"]
+        ]
+      },
+      "list": [
+        "**Specific learning objectives**: at the end of the session the resident will be able to (1) state, in order, the four plans of the unanticipated difficult intubation algorithm and the trigger for moving to the next; (2) justify limiting laryngoscopy attempts and prioritising oxygenation; (3) select appropriate actions for three given scenarios; (4) list the equipment for each plan and locate it on the department's trolley; (5) write an airway alert and describe post-event follow-up.",
+        "**Domains and levels**: objectives 1 and 4 at 'remember/understand', 2 and 3 at 'apply/analyse', 5 at 'apply' with an affective element (communication with the patient).",
+        "**Linked skills session**: second-generation supraglottic airway insertion, videolaryngoscopy with bougie, and scalpel-bougie-tube front-of-neck access on a task trainer taught by Peyton's four steps, followed by one immersive 'cannot intubate, cannot oxygenate' scenario with structured debriefing.",
+        "**Assessment alignment**: knowledge by post-test; application by case discussion; skill by DOPS on the task trainer; team performance by simulation with a non-technical skills rating.",
+        "**Evaluation of the session**: learner feedback form, post-test scores, and observed adherence to the algorithm in the simulation."
+      ]
+    }
+  ],
+  "pearls": [
+    "When asked 'how will you teach X', answer in the order: learners and prior knowledge, objectives, method matched to domain, media, assessment, feedback, evaluation. That order is itself what the examiner is marking.",
+    "Never write an objective with 'understand' or 'know'. Use a verb you could watch the learner do.",
+    "The lecture is not obsolete; the uninterrupted 60-minute monologue is.",
+    "One-minute preceptor is a teaching model, not an assessment tool. Know all five microskills in order.",
+    "Teaching in theatre stops during induction, emergence and crises. Saying so shows you understand patient safety.",
+    "Do not justify methods by 'learning styles'; cite active learning, deliberate practice and feedback instead."
+  ],
+  "guidelines": [
+    { "name": "NMC UGMEB: Competency Based Medical Education Curriculum guidelines (teaching-learning methods and hours)", "year": "2024", "url": "https://nmc.org.in/rules-regulation-nmc/33/file" },
+    { "name": "Eppich W, Cheng A. Promoting Excellence and Reflective Learning in Simulation (PEARLS): blended approach to debriefing (PubMed record)", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25710312/" }
+  ],
+  "videos": [
+    { "title": "One-minute preceptor: five microskills of clinical teaching", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=one+minute+preceptor+five+microskills+clinical+teaching", "kind": "search" },
+    { "title": "Microteaching and lesson planning for medical teachers", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=microteaching+lesson+plan+medical+teachers+basic+course+medical+education", "kind": "search" },
+    { "title": "Teaching in the operating theatre for anaesthetists", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=teaching+in+the+operating+theatre+anaesthesia+trainees", "kind": "search" }
+  ],
+  "reading": [
+    "Savaria MC et al. Enhancing the one-minute preceptor method for clinical teaching. 2021 (open access, PMC8805221)",
+    "Neher JO, Gordon KC, Meyer B, Stevens N. A five-step 'microskills' model of clinical teaching. J Am Board Fam Pract 1992 (the original one-minute preceptor paper)",
+    "Singh T, Gupta P, Singh D. Principles of Medical Education: chapters on learning objectives, lecture, small-group teaching and lesson planning",
+    "Swanwick T, Forrest K, O'Brien BC (eds). Understanding Medical Education (ASME/Wiley): chapters on learning theories and workplace learning",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on teaching in the operating theatre and on teaching practical procedures",
+    "Difficult Airway Society and All India Difficult Airway Association guidelines for unanticipated difficult tracheal intubation (current editions) as content source for the worked lesson plan"
+  ],
+  "questions": [
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How do adults learn, and how does that change the way you teach residents?",
+      "framework": "Name Knowles' principles, add experiential learning and deliberate practice, then translate each into a concrete teaching behaviour.",
+      "answer": [
+        "Adult learning, or andragogy as described by Knowles, assumes that adults are self-directed, bring prior experience, are ready to learn what their role demands, are problem-centred rather than subject-centred, are internally motivated and need to know why.",
+        "So I begin from a real case the resident has managed, not from a textbook heading.",
+        "I involve them in setting goals: at the start of a list we agree what they want to achieve.",
+        "Kolb's cycle tells me that experience needs reflection, so I debrief briefly after significant cases.",
+        "Skills come from deliberate practice with feedback, so I use the skills lab before the patient and observe directly afterwards.",
+        "I respect their experience by asking for their plan first and reasoning with them, which is the one-minute preceptor approach.",
+        "I keep cognitive load manageable: one or two teaching points per case, and not during induction or a crisis.",
+        "And I give feedback every time, because without it experience only consolidates habits, good or bad."
+      ],
+      "pitfalls": ["Reciting theory without application", "Relying on 'learning styles'", "Forgetting feedback and reflection"],
+      "followups": ["What is the difference between pedagogy and andragogy?", "Describe Kolb's cycle.", "What is cognitive load theory?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Write me three specific learning objectives for a class on local anaesthetic systemic toxicity for first-year residents, one in each domain.",
+      "framework": "State the ABCD format, then give one cognitive, one psychomotor and one affective objective with observable verbs and conditions, and say how each would be assessed.",
+      "answer": [
+        "An objective must state the audience, an observable behaviour, the condition and the degree, and be achievable within the session.",
+        "Cognitive: at the end of the session the first-year resident will be able to list, from memory, the early neurological and cardiovascular features of local anaesthetic systemic toxicity and state the maximum recommended doses of lignocaine and bupivacaine from the departmental protocol.",
+        "Cognitive, higher level: given a scenario of seizure after a brachial plexus block, the resident will sequence the immediate management steps according to the current ASRA or AAGBI-style checklist used in the department, including lipid emulsion.",
+        "Psychomotor: on a simulated arm, the resident will prepare and administer the lipid emulsion bolus and infusion using the toxicity box, with correct volume calculation for a 70 kg patient, within a set time.",
+        "Affective: in a role play, the resident will explain the event to the patient's relative honestly and empathetically, acknowledging the complication.",
+        "Assessment follows the level: MCQ and short answer for the first, a scenario question or simulation for the second, DOPS for the third, and a communication OSCE for the fourth.",
+        "I would limit the class to these four so that each can be taught and checked."
+      ],
+      "pitfalls": ["Using 'understand' or 'be aware of'", "Objectives for the teacher rather than the learner", "Quoting doses not in the departmental protocol with false confidence"],
+      "followups": ["Which Bloom level is your second objective?", "How would you teach the affective objective?", "What is the difference between a competency and an objective?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "You have a busy list of six cases and a first-year resident. How do you teach without delaying the list or compromising safety?",
+      "framework": "Before, during, after: brief with goals, teach in low-workload phases with microskills and graded responsibility, short debrief with feedback.",
+      "answer": [
+        "I plan it the evening before: the resident reviews the patients and comes with an anaesthetic plan for each.",
+        "At the morning briefing we agree two learning goals for the day, for example airway plan for one case and conducting a spinal for another, so that teaching is focused.",
+        "Safety and vigilance come first: no teaching conversation during induction, emergence or any critical event.",
+        "During maintenance I use the one-minute preceptor: ask for a commitment, probe the reasoning, teach one general rule, reinforce what was right and correct one error.",
+        "For procedures I use graded responsibility and Peyton's steps: I demonstrate once, they talk me through, then perform under direct supervision.",
+        "I think aloud when I make decisions so that my reasoning is visible.",
+        "At the end of the list we spend two or three minutes on feedback tied to the goals and I give one reading task; if planned, we complete a DOPS or mini-CEX form.",
+        "This costs almost no list time because it uses phases when the workload is low."
+      ],
+      "pitfalls": ["Saying there is no time to teach on a busy list", "Teaching during induction", "No feedback at the end"],
+      "followups": ["What are the five microskills?", "What is SNAPPS?", "How do you decide when a resident can be left with indirect supervision?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Prepare a lesson plan for a one-hour session on unanticipated difficult intubation for first-year residents. Take me through it.",
+      "framework": "Learners and prerequisites, objectives, set induction, timed content with method and media, learner activity, assessment, closure, and the linked skills session.",
+      "answer": [
+        "Learners are twelve first-year residents who have done basic airway training; the session is sixty minutes of small-group teaching with a separate skills and simulation session.",
+        "Objectives: state the four plans in order with the trigger for each transition; justify limiting attempts and prioritising oxygenation; choose actions for three scenarios; identify equipment on our trolley; write an airway alert.",
+        "Set induction for five minutes: a short failed-laryngoscopy narrative with falling saturation and the question 'what will you do in the next minute?', using think-pair-share.",
+        "Twelve minutes of interactive mini-lecture on the stepwise algorithm from the current DAS and AIDAA guidance, with a directed question at every transition.",
+        "Fifteen minutes of case-based work in groups of four on three scenarios, including cannot intubate, cannot oxygenate; groups present and critique.",
+        "Ten minutes on human factors and the contents of the difficult-airway trolley; ten minutes on post-event documentation, airway alert and explaining to the patient.",
+        "Closure in five minutes: learners restate the plans, a one-minute paper, and a five-question post-test on the LMS.",
+        "The psychomotor part, supraglottic rescue and front-of-neck access, is taught in the skills lab with Peyton's method and assessed by DOPS, followed by one simulated scenario with debriefing."
+      ],
+      "pitfalls": ["Sixty minutes of slides", "No objectives or no assessment", "Trying to teach front-of-neck access by lecture"],
+      "followups": ["Why did you separate the skills session?", "How will you know the session worked six months later?", "What goes on your difficult-airway trolley?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is the lecture dead? What is your view of the flipped classroom and e-learning for our residents?",
+      "framework": "Defend a balanced position: what lectures do well, how to make them active, where flipped and e-learning add value and where they fail, and a blended proposal.",
+      "answer": [
+        "The lecture is not dead: it remains the most efficient way to give a framework and explain difficult concepts to a large group.",
+        "What does not work is uninterrupted one-way delivery; attention drops within about twenty minutes, so I build in questions, polls or a short case every fifteen minutes.",
+        "The flipped classroom moves knowledge acquisition before class through a short video or reading and uses contact time for cases and problem-solving, which suits adult learners and shift-working residents.",
+        "It fails when learners do not prepare, so I use a brief pre-class quiz and keep pre-work under twenty to thirty minutes.",
+        "E-learning gives standardised, repeatable, asynchronous content and helps residents on district posting or night duty; an LMS also lets us track completion.",
+        "Its limits are low completion, no hands-on component and connectivity, which matters in this region, so material should be downloadable and light.",
+        "My proposal is blended: pre-recorded core topics, flipped case discussions, weekly face-to-face seminars, and hands-on simulation, with evaluation of what residents actually use."
+      ],
+      "pitfalls": ["Declaring lectures useless", "Ignoring preparation and connectivity problems", "No evaluation plan"],
+      "followups": ["How would you make a lecture to 100 MBBS students interactive?", "What is team-based learning?", "Which LMS would you use?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "What is microteaching? Have you done it, and what did you learn about your own teaching?",
+      "framework": "Define, describe the cycle and the component skills, then give an honest personal reflection with a specific change you made.",
+      "answer": [
+        "Microteaching is a scaled-down, low-risk teaching exercise for training teachers: one skill, a few peers, five to ten minutes, usually video-recorded, followed by structured feedback.",
+        "The cycle is plan, teach, feedback, re-plan, re-teach and re-feedback.",
+        "The skills practised include set induction, explaining, questioning, stimulus variation, use of audiovisual aids, reinforcement and closure.",
+        "It is part of the Basic Course in Medical Education, which I have completed or intend to complete at the first opportunity.",
+        "A candid reflection helps: for example, on watching my recording I found that I spoke too fast, asked closed questions and did not wait for answers.",
+        "I changed to stating objectives first, asking open questions with a deliberate pause, and ending with a summary the learners produce.",
+        "I now ask a colleague to observe one of my sessions each term, because peer observation continues the same process."
+      ],
+      "pitfalls": ["Confusing microteaching with a short lecture to students", "Claiming a course you have not done", "A reflection with no specific change"],
+      "followups": ["What is set induction?", "How do you give feedback to a colleague on their teaching?", "What are Gagné's events of instruction?"]
+    }
+  ]
+}

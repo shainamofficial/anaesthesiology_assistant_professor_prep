@@ -1,0 +1,269 @@
+{
+  "id": "palliative-opioid-law",
+  "domain": "palliative",
+  "order": 3,
+  "title": "Opioid availability and the law in India (NDPS Act)",
+  "priority": "must",
+  "summary": "Explain how the NDPS Act 1985 choked medical morphine, what the 2014 amendment and 2015 rules changed (Essential Narcotic Drugs, Recognised Medical Institutions, single-window State Drugs Controller), and exactly how an institute obtains, stores, records and audits its stock.",
+  "highYield": [
+    "**NDPS Act 1985**: prohibits manufacture, possession, sale, transport and use of narcotic drugs and psychotropic substances **except for medical or scientific purposes**; in practice multiple state licences (possession, transport, import, export) from different agencies made procurement almost impossible.",
+    "Medical morphine use in India fell by about **97%**, from 716 kg in 1985 to 18 kg in 1997 (Rajagopal, Joranson and Gilson, Lancet 2001).",
+    "**NDPS (Amendment) Act 2014**: created the category of **Essential Narcotic Drugs (ENDs)** and moved the power to regulate them from the states to the **Central Government**, giving uniform rules across India.",
+    "**ENDs notified in May 2015**: **morphine, fentanyl, methadone, oxycodone, codeine, hydrocodone**.",
+    "**Recognised Medical Institution (RMI)**: recognised by the **State Drugs Controller** (single window) to possess, dispense and sell ENDs; recognition valid **3 years**; application in **Form 3F** with annual estimate in **Form 3J**; decision within 60 days.",
+    "RMI needs a designated **registered medical practitioner trained in pain relief and palliative care or opioid use**, secure storage (double lock) and record-keeping capacity.",
+    "**Records** (NDPS Third Amendment Rules 2015, as summarised by the National Cancer Grid/Pallium India): day-to-day account **Form 3D**, patient record **Form 3E**, stock register of receipts and disbursements **Form 3H**, consignment note **Form 3C**, annual return **Form 3-I** by 31 March; keep records **2 years** from last entry.",
+    "Prescription must carry the prescriber's full name, address and registration number, the patient's name and address, the drug, daily dose, total quantity and duration, dated and signed.",
+    "Barriers that remain: slow state implementation, fear of penalties among pharmacists and administrators, few trained prescribers, interrupted supply, and **opiophobia** among professionals and families.",
+    "Balance principle (WHO/INCB): governments must prevent diversion **and** ensure availability for medical use; both are obligations under the Single Convention 1961."
+  ],
+  "deep": [
+    {
+      "h": "Why the 1985 Act became a barrier",
+      "p": [
+        "The Narcotic Drugs and Psychotropic Substances Act 1985 was written to meet India's obligations under the UN drug conventions and to control trafficking. It contains an exception for medical and scientific use, but the rule-making power for possession, transport and sale of manufactured drugs such as morphine lay with each state. States issued different rules, typically requiring separate licences for possession, import into the state, export from the supplying state and transport, each from a different office (Excise, Drugs Control, sometimes Health), each valid for a short period. One lapsed licence stopped the whole chain.",
+        "The Act also carried severe penalties, including a mandatory minimum of ten years' rigorous imprisonment for offences involving commercial quantities, with limited provision for bail. Hospital administrators and pharmacists reasonably feared that a clerical error could be treated as an offence, and most stopped stocking morphine. Professional training in oral morphine disappeared with it, creating a cycle of non-availability, unfamiliarity and fear."
+      ],
+      "list": [
+        "Penalties are graded by quantity since the 2001 amendment: small quantity, intermediate, and commercial quantity. For morphine the notified small quantity is 5 g and the commercial quantity 250 g.",
+        "A simplified model state rule was circulated by the Government of India in 1998 on the recommendation of palliative care advocates, and a number of states adopted it, but adoption was patchy.",
+        "India is a licit opium producer; morphine salt is manufactured at the Government Opium and Alkaloid Works and supplied to formulators, with allocations overseen by the Narcotics Commissioner."
+      ]
+    },
+    {
+      "h": "The 2014 amendment and the 2015 rules: what changed",
+      "p": [
+        "The NDPS (Amendment) Act 2014 was passed by Parliament in February 2014 after sustained advocacy by Pallium India, the Lawyers Collective and others. It broadened the object of the Act to promote medical and scientific use of narcotic drugs, introduced the definition of an essential narcotic drug, and empowered the Central Government to make rules for the manufacture, possession, transport, inter-state import and export, sale, purchase, consumption and use of ENDs. The effect is one set of rules for the whole country.",
+        "In May 2015 the Department of Revenue notified the list of ENDs and the NDPS (Third Amendment) Rules 2015, which set out the RMI system and the forms."
+      ],
+      "table": {
+        "head": ["Before 2014", "After 2014-15"],
+        "rows": [
+          ["State rules, different in every state", "Uniform central rules for ENDs"],
+          ["Four or five licences from different departments", "Single recognition as RMI by the State Drugs Controller"],
+          ["Short licence validity, frequent renewal", "Recognition valid for three years, renewable"],
+          ["Inter-state transport needed import and export permits", "RMI orders directly from a licensed manufacturer or dealer with its recognition certificate; consignment note travels with stock"],
+          ["Quantity fixed by licence, slow to revise", "Annual estimate by the institution (Form 3J), revisable during the year"],
+          ["No linkage to training", "Recognition tied to a trained medical practitioner in charge"],
+          ["No recognised framework for opioid substitution", "Methadone listed as an END; management of dependence recognised"]
+        ]
+      }
+    },
+    {
+      "h": "Key terms",
+      "table": {
+        "head": ["Term", "Meaning"],
+        "rows": [
+          ["Essential Narcotic Drug", "A narcotic drug notified by the Central Government for medical and scientific use: morphine, fentanyl, methadone, oxycodone, codeine and hydrocodone"],
+          ["Recognised Medical Institution", "A hospital, hospice, clinic or other medical institution recognised by the State Drugs Controller to purchase, possess, dispense and sell ENDs for medical purposes"],
+          ["Officer in charge", "A registered medical or dental practitioner trained in the medical use of ENDs, designated by the institution and personally responsible for stock, records and rational prescribing"],
+          ["State Drugs Controller / FDA Commissioner", "The single authority that recognises RMIs, receives estimates and returns, inspects and supervises destruction of expired stock"],
+          ["Narcotics Commissioner", "Central authority (Central Bureau of Narcotics) overseeing licit manufacture and national estimates reported to the INCB"]
+        ]
+      },
+      "p": [
+        "Drugs outside the END list are handled differently. Tramadol was notified as a psychotropic substance under the NDPS Act in 2018; buprenorphine, pentazocine, benzodiazepines and ketamine have their own controls under the NDPS Rules and the Drugs and Cosmetics Rules. Know which register your pharmacy keeps for each."
+      ]
+    },
+    {
+      "h": "How an institute obtains morphine: step by step",
+      "list": [
+        "**1. Train.** Identify at least one registered medical practitioner and ensure documented training in pain relief and palliative care with opioid use (for example a recognised foundation or certificate course).",
+        "**2. Apply.** The head of the institution applies to the State Drugs Controller in Form 3F, with Form 3J (estimate of annual requirement of each END and formulation, and the proposed supplier), and the trained doctor's degree, registration and training certificates.",
+        "**3. Inspection.** The Drugs Controller inspects for a trained prescriber, safe storage with a double-lock system, and record-keeping arrangements, and issues the certificate of recognition (Form 3G) or reasons for refusal within 60 days.",
+        "**4. Purchase.** Place the order with a licensed manufacturer or dealer, enclosing a copy of the recognition certificate. Total stock held at any time must not exceed the estimate; the same quantity can be re-ordered during the year, and a revised estimate can be filed if need rises.",
+        "**5. Receive.** The consignment arrives with a consignment note (Form 3C): keep the original, return a copy to the supplier and send a copy to the Drugs Controller.",
+        "**6. Store and dispense.** Double-locked cupboard under the officer in charge; dispense only on valid prescriptions to patients registered with the institution; record every transaction.",
+        "**7. Report and renew.** File the annual return (Form 3-I) by 31 March for the previous calendar year, even if nothing was used; apply for renewal at least 60 days before the three-year recognition expires.",
+        "Government hospitals are treated as deemed RMIs in the National Cancer Grid guidance provided they meet the same requirements and file returns, but in practice a formal certificate avoids disputes with suppliers. Confirm the current forms and any state circulars with the State Drugs Controller, because the rules have been under periodic revision."
+      ]
+    },
+    {
+      "h": "Records, prescribing and audit",
+      "table": {
+        "head": ["Document", "Content", "Retention"],
+        "rows": [
+          ["Form 3D", "Day-to-day account of all transactions in each END", "2 years from last entry"],
+          ["Form 3E", "Record for each patient to whom an END is dispensed: name, address, drug, quantity", "2 years from last entry"],
+          ["Form 3H", "Stock register of receipts and disbursements, a separate section for each drug and strength", "2 years from last entry"],
+          ["Form 3C", "Consignment note accompanying each supply", "2 years"],
+          ["Form 3-I", "Annual return to the Drugs Controller, due by 31 March", "File copy retained"],
+          ["Prescription", "Dated, signed, prescriber's name, address and registration number; patient's name and address; drug, daily dose, total quantity, duration", "Pharmacy copy filed with dispensing record"]
+        ]
+      },
+      "list": [
+        "Daily reconciliation: opening balance minus quantity dispensed equals closing balance, signed by the officer in charge below the last entry of the day.",
+        "Ward and theatre stock: issue against indent to a named nurse, ward register with patient-wise administration, witnessed wastage of part-used ampoules, return of empty ampoules, two-person shift handover count.",
+        "Monthly physical verification by the officer in charge and periodic surprise checks by a pharmacy and therapeutics or narcotics committee; any discrepancy is documented and reported the same day.",
+        "Home care: the officer in charge may authorise deputed qualified staff to carry the quantity needed for registered home-care patients, with an issue-and-return record.",
+        "Returned unused drugs from patients or families are entered as receipts if intact; expired stock is destroyed only in the presence of the Drugs Controller's representative.",
+        "Keep a buffer of about three months' consumption and re-order when three months remain; stock-out is the most harmful audit finding from the patient's point of view.",
+        "Audit indicators: number of patients on strong opioids, milligrams of oral morphine equivalent dispensed per month, stock-out days, discrepancies, proportion of prescriptions complete, time from prescription to first dose."
+      ]
+    },
+    {
+      "h": "Individual practitioners and community pharmacies",
+      "p": [
+        "The rules allow an individual registered medical practitioner to hold a small emergency stock of ENDs for use in his or her own practice without special authorisation, within specified limits (the National Cancer Grid summary lists not more than 500 mg of morphine, 2,000 mg of codeine, 320 mg of hydrocodone, 250 mg of oxycodone and two low-strength fentanyl patches), and to apply in Form 3B for a larger quantity. Licensed chemists can stock and sell ENDs under the rules, but very few do, which is why institutional dispensing remains the practical route for patients."
+      ]
+    },
+    {
+      "h": "Barriers that persist, and opiophobia",
+      "table": {
+        "head": ["Level", "Barrier", "Countermeasure"],
+        "rows": [
+          ["Regulatory", "State officials unfamiliar with amended rules; excise departments still asking for old licences", "Carry the gazette notification and central circular; engage the State Drugs Controller early; state-level workshops"],
+          ["Supply", "Few manufacturers of oral morphine, minimum order sizes, delayed consignments", "Annual estimate with buffer; pooled procurement through the state; more than one supplier"],
+          ["Institutional", "Fear of penalties; no designated officer; morphine kept only in theatre", "Written SOP, narcotics committee, named officer in charge, pharmacy training"],
+          ["Professional", "Fear of respiratory depression and addiction; belief that morphine is only for the dying; no undergraduate training", "Teaching on titration and equianalgesia; bedside mentoring; audit showing safety"],
+          ["Patient and family", "Morphine equated with imminent death or addiction; fear of tolerance", "Explain at first prescription; written information in the local language; involve community volunteers"],
+          ["Geographic", "Morphine available only at tertiary centres; patients cannot travel monthly", "RMI status for district hospitals; home-care dispensing; longer prescriptions for stable patients where rules and stock allow"]
+        ]
+      },
+      "p": [
+        "Opiophobia is the exaggerated fear of opioids among prescribers, regulators and the public. Counter it with definitions: tolerance and physical dependence are expected pharmacological phenomena; addiction (substance use disorder) is a behavioural syndrome of compulsive use despite harm and is uncommon when opioids are titrated for cancer pain; pseudo-addiction is drug-seeking driven by under-treated pain. The opposite error also matters: the North American opioid crisis arose from liberal prescribing for chronic non-cancer pain with aggressive marketing. The balanced position is access for those who need it, with safeguards."
+      ]
+    },
+    {
+      "h": "Safeguards against diversion and misuse",
+      "list": [
+        "Screen for substance use history; use universal precautions rather than suspicion of individuals.",
+        "One prescriber, one pharmacy; limited quantities for patients at risk; pill counts at follow-up; involve a responsible family member.",
+        "Prefer oral immediate-release or modified-release morphine to injectables for outpatients.",
+        "Document indication, dose changes and response at every visit.",
+        "Collect unused medicines after death; this is good practice and reassures regulators.",
+        "For patients with opioid dependence and pain, co-manage with psychiatry; methadone or buprenorphine may serve both needs."
+      ]
+    }
+  ],
+  "pearls": [
+    "The 2014 amendment did not relax control of all narcotics; it created a central, uniform regime only for notified Essential Narcotic Drugs.",
+    "Single window means the State Drugs Controller, not the Excise Department.",
+    "Name the forms: 3F application, 3J estimate, 3G certificate, 3C consignment, 3D daily account, 3E patient record, 3H stock register, 3-I annual return. Add that you would confirm the current versions with the Drugs Controller.",
+    "Recognition is valid for three years and records are kept for two years.",
+    "If asked about addiction risk, define tolerance, dependence, addiction and pseudo-addiction before giving a number."
+  ],
+  "guidelines": [
+    { "name": "National Cancer Grid Palliative Care Committee (Vallath, Rajagopal, Tandon): Guidelines for Stocking and Dispensing Essential Narcotic Drugs in Medical Institutions", "year": "2017", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Guidelines-for-stocking-and-Dispensing-ENDs-in-Medical-Institutions.pdf" },
+    { "name": "Pallium India: Forms and official documents relevant to Essential Narcotic Drugs (NDPS Third Amendment Rules 2015)", "year": "2015", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Forms-and-Official-Documents-Relevant-to-ENDs.pdf" },
+    { "name": "Department of Drugs Control, Government of NCT of Delhi: Procedure for obtaining approval as Recognised Medical Institution", "year": "current", "url": "https://drugs.delhi.gov.in/drugs/procedure-obtaining-approval-rmi" },
+    { "name": "Rajagopal MR. The current status of palliative care in India (includes the NDPS amendment)", "year": "2015", "url": "https://www.cancercontrol.info/wp-content/uploads/2015/07/57-62-MR-Rajagopal-.pdf" },
+    { "name": "Rajagopal MR et al. Access to palliative care: insights into ground realities post-2014 amendment to NDPS Act (Indian J Med Ethics)", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26826658/" }
+  ],
+  "videos": [
+    { "title": "Essential Narcotic Drugs and NDPS Rules explained", "source": "YouTube", "url": "https://www.youtube.com/watch?v=4x04rRgiEl8", "kind": "video" },
+    { "title": "NDPS Amendment 2014 and Recognised Medical Institution status for morphine", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NDPS+amendment+2014+recognised+medical+institution+morphine+palliative+care", "kind": "search" },
+    { "title": "Opiophobia and access to morphine in India", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opiophobia+morphine+access+India+Pallium+India", "kind": "search" }
+  ],
+  "reading": [
+    "Rajagopal MR, Joranson DE, Gilson AM. Medical use, misuse and diversion of opioids in India. Lancet 2001",
+    "Vallath N et al. Civil society-driven drug policy reform for health and human welfare: India. J Pain Symptom Manage 2017",
+    "Indian Primer of Palliative Care: chapter on opioid availability and the law",
+    "WHO: Ensuring balance in national policies on controlled substances",
+    "Oxford Textbook of Palliative Medicine: chapter on access to opioids and policy barriers"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the NDPS Act, and how did the 2014 amendment change access to morphine?",
+      "framework": "Purpose of the 1985 Act, why it obstructed medical use, the three key changes of 2014-15, then what remains to be done.",
+      "answer": [
+        "The Narcotic Drugs and Psychotropic Substances Act 1985 consolidates Indian law on narcotics; it prohibits their manufacture, possession, sale, transport and use except for medical or scientific purposes.",
+        "Because states made their own rules, hospitals needed several licences from different departments, and penalties were severe, so most institutions stopped stocking morphine; consumption fell by about 97% between 1985 and 1997.",
+        "The 2014 amendment created the category of Essential Narcotic Drugs and gave the Central Government power to regulate them, producing uniform rules across the country.",
+        "The ENDs notified in 2015 are morphine, fentanyl, methadone, oxycodone, codeine and hydrocodone.",
+        "The 2015 rules introduced the Recognised Medical Institution: a single recognition from the State Drugs Controller, valid three years, in place of multiple licences.",
+        "Recognition is linked to a trained doctor in charge, secure storage and prescribed registers with an annual return.",
+        "Implementation is still uneven, so a faculty member has to work with the Drugs Controller, pharmacy and administration to make it real."
+      ],
+      "pitfalls": ["Saying the amendment legalised or deregulated opioids", "Naming the Excise Department as the licensing authority"],
+      "followups": ["Which drugs are Essential Narcotic Drugs?", "Is tramadol covered by the NDPS Act?", "What are small and commercial quantities?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "A district hospital in our catchment wants to start dispensing oral morphine. Walk me through how you would help them obtain it.",
+      "framework": "Sequence: train, apply, inspect, procure, store, record, report; add the practical obstacles and how you pre-empt them.",
+      "answer": [
+        "First I would confirm a named medical officer willing to be officer in charge and arrange documented training in opioid use and palliative care at our unit.",
+        "The hospital superintendent applies to the State Drugs Controller in Form 3F with the annual estimate in Form 3J and the doctor's degree, registration and training certificates.",
+        "I would help them calculate the estimate from expected patient numbers and average daily dose, adding a three-month buffer.",
+        "Before inspection we set up a double-locked cupboard, the stock register, patient record and daily account formats, and a written SOP.",
+        "Once the recognition certificate is issued, they order from a licensed supplier enclosing the certificate; I would share our supplier contacts and consider pooled state procurement.",
+        "On receipt they complete the consignment note, enter stock, and dispense only against complete prescriptions to registered patients.",
+        "I would mentor them through the first months by tele-consultation, visit for an audit at three months, and make sure the annual return is filed by 31 March."
+      ],
+      "pitfalls": ["Forgetting training of the prescriber", "Ignoring pharmacy staff, who actually maintain the registers"],
+      "followups": ["How do you estimate the annual requirement?", "What happens if the trained doctor is transferred?", "How would you supply patients in villages far from the district hospital?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "You are made officer in charge of narcotics for the department. How will you audit morphine and fentanyl stock in theatres, ICU and the palliative unit?",
+      "framework": "Governance, physical controls, records, reconciliation, incident handling, indicators.",
+      "answer": [
+        "Set up or join a narcotics sub-committee of the pharmacy and therapeutics committee with pharmacy, nursing, anaesthesia and administration, and write an SOP that everyone signs.",
+        "Physical control: double-locked cupboards, keys held by two different designated people, restricted access, no stock in unlocked trolleys.",
+        "Issue against written indent to a named nurse or technician; each area keeps a register with patient name, hospital number, dose given, dose wasted and two signatures for wastage.",
+        "Empty ampoules are returned for replacement; shift-to-shift counts are signed by both nurses.",
+        "I would do a monthly physical verification against the registers, with unannounced spot checks, and reconcile theatre use against anaesthesia records on a sample basis.",
+        "Any discrepancy is recorded and escalated the same day; repeated discrepancies trigger a formal inquiry and support for staff if substance use is suspected.",
+        "Indicators reported quarterly: discrepancies, stock-out days, expired stock, completeness of prescriptions, and consumption trends; expired stock is destroyed only in the presence of the Drugs Controller's representative."
+      ],
+      "pitfalls": ["Describing only registers without physical verification", "No plan for discrepancies or for impaired colleagues"],
+      "followups": ["How would you handle a suspected case of diversion by a staff member?", "What is your policy for part-used fentanyl ampoules?", "How long must the records be kept?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is opiophobia? How would you deal with a physician colleague who refuses to prescribe morphine for a patient with advanced cancer because of addiction and respiratory depression?",
+      "framework": "Define, give the pharmacological facts, then a collegial practical approach.",
+      "answer": [
+        "Opiophobia is an exaggerated, unfounded fear of opioids among professionals, regulators and the public that leads to under-treatment of pain.",
+        "I would acknowledge the concern and then separate the terms: tolerance and physical dependence are expected; addiction is compulsive use despite harm and is uncommon when opioids are titrated for cancer pain; pseudo-addiction reflects under-treated pain.",
+        "Clinically significant respiratory depression is rare when oral morphine is started low and titrated to pain, because pain antagonises it and tolerance develops quickly; sedation precedes respiratory depression and is the sign to monitor.",
+        "I would offer to see the patient jointly, start immediate-release morphine 5 mg four-hourly with breakthrough doses, a laxative and review in 24 to 48 hours.",
+        "Showing the result at the bedside changes practice more than argument.",
+        "I would follow up with a short departmental teaching session and a one-page protocol, and make myself available for calls.",
+        "I would also acknowledge legitimate caution: renal failure, sleep apnoea, concurrent sedatives and a history of substance use need closer monitoring, not refusal."
+      ],
+      "pitfalls": ["Dismissing the colleague's concern", "Claiming opioids never cause addiction"],
+      "followups": ["What is the difference between dependence and addiction?", "How do you manage cancer pain in a patient with opioid use disorder?", "Has the West's opioid crisis any lessons for India?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What must a valid prescription for morphine contain, and what records does a Recognised Medical Institution keep?",
+      "framework": "Prescription elements, then the registers by form number, retention and returns.",
+      "answer": [
+        "The prescription is written legibly, dated and signed by a registered medical practitioner with full name, address and registration number.",
+        "It states the patient's name and address, the drug and formulation, the daily dose, the total quantity and the duration.",
+        "The institution keeps a patient-wise record of dispensing (Form 3E) and a day-to-day account of transactions (Form 3D).",
+        "A stock register of receipts and disbursements is kept in Form 3H with a separate section for each drug and strength.",
+        "Consignment notes (Form 3C) are filed for each supply.",
+        "An annual return in Form 3-I is filed with the State Drugs Controller by 31 March.",
+        "All records are preserved for two years from the last entry and are open to inspection; I would verify the current forms with the Drugs Controller since rules are revised."
+      ],
+      "pitfalls": ["Omitting total quantity and duration", "Not knowing the retention period"],
+      "followups": ["Who signs the daily register?", "Can a nurse carry morphine for a home visit?", "What do you do with tablets returned by a bereaved family?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "How do you balance improving opioid access with the risk of an opioid epidemic like that in the United States?",
+      "framework": "State the principle of balance, contrast the two contexts, then list safeguards.",
+      "answer": [
+        "The principle of balance, set out by WHO and the INCB, is that a government has two duties: to prevent misuse and diversion and to ensure availability for medical need.",
+        "India's problem is the opposite of North America's: the Lancet Commission estimated that only about 4% of the palliative need for opioids is met.",
+        "The American epidemic was driven by long-term prescribing for chronic non-cancer pain, marketing that minimised addiction risk, and later illicit fentanyl; it was not caused by oral morphine for cancer.",
+        "So the lesson is about indication and stewardship, not about withholding morphine from people with serious illness.",
+        "Safeguards I would build in: prescribing limited to trained doctors, clear indications, institutional dispensing with registers, quantity limits, follow-up, and retrieval of unused drugs.",
+        "For chronic non-cancer pain I would follow a multimodal, non-opioid-first approach and use opioids rarely and with defined goals.",
+        "I would monitor consumption and discrepancies so that we can show regulators that access and control improve together."
+      ],
+      "pitfalls": ["A one-sided answer in either direction"],
+      "followups": ["Would you prescribe strong opioids for chronic low back pain?", "What is opioid stewardship?", "How would you detect diversion in a home-care programme?"]
+    }
+  ]
+}

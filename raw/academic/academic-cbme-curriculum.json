@@ -1,0 +1,251 @@
+{
+  "id": "academic-cbme-curriculum",
+  "domain": "academic",
+  "order": 2,
+  "title": "Competency-based medical education: UG and the MD Anaesthesiology curriculum",
+  "priority": "must",
+  "summary": "Explain what makes a curriculum competency-based, how anaesthesiology sits in the MBBS CBME curriculum (competencies, AETCOM, foundation course, electives), and how the NMC MD Anaesthesiology programme is structured, logged, assessed and now includes district residency.",
+  "highYield": [
+    "CBME is **outcome-driven**: define the competent graduate, derive observable competencies, then align teaching-learning and assessment to them. Time is a resource, not the organising principle.",
+    "MBBS CBME began with the **August 2019 batch** (GMER 2019). The operative documents now are **GMER 2023** and the **CBME Curriculum 2024** guidelines (dated 12 September 2024, with a clarification of 10 October 2024).",
+    "The **Indian Medical Graduate** has five roles: **clinician, leader and member of the health-care team, communicator, lifelong learner, professional**.",
+    "Each competency is coded (for example **AS 2.1**), tagged by **domain** (K/S/A/C), **Miller level** (K, KH, SH, P), whether **core**, suggested teaching-learning and assessment methods, and integration.",
+    "Anaesthesiology in the 2019 competency document: **10 topics, AS1 to AS10** (specialty overview, CPR, pre-operative evaluation, general anaesthesia, regional anaesthesia, post-anaesthesia recovery, intensive care, pain, fluids, patient safety). The 2024 revision reorganised competency lists, so quote numbers from the current volume.",
+    "**AETCOM**: Attitude, Ethics and Communication, a longitudinal programme of **27 modules** across the MBBS phases, taught and assessed by all departments.",
+    "**Foundation course**: one month under GMER 2019; the CBME 2024 guidelines place **two weeks at the start of the course**. **Electives**: two blocks after Phase III Part 1 (two months in 2019, shortened to one month in the later guidelines).",
+    "MD Anaesthesiology follows the NMC **'Guidelines for competency based postgraduate training programme'**: three years, rotations across subspecialties, ICU and pain, log book, quarterly formative appraisal, thesis, and a four-paper theory plus clinical/practical examination.",
+    "**District Residency Programme**: three months in a district hospital in the 3rd, 4th or 5th semester under PGMER 2023; compulsory for appearing in the final examination.",
+    "Interns rotate through **anaesthesiology and critical care** under the Compulsory Rotating Medical Internship Regulations 2021: the department's chance to certify life-support and airway basics."
+  ],
+  "deep": [
+    {
+      "h": "What 'competency-based' actually means",
+      "p": [
+        "A competency is an observable ability of a health professional that integrates knowledge, skills, values and attitudes. A competency-based curriculum works backwards: role of the graduate, then competencies, then specific learning objectives, then teaching-learning methods, then assessment that certifies the competency. This is **constructive alignment**. The contrast with the traditional model is the answer most committees want."
+      ],
+      "table": {
+        "head": ["Aspect", "Traditional curriculum", "Competency-based curriculum"],
+        "rows": [
+          ["Driving force", "Content and syllabus; time spent", "Outcomes: what the graduate can do"],
+          ["Teacher's role", "Transmitter of knowledge", "Facilitator, observer and coach"],
+          ["Learner's role", "Passive recipient", "Active, self-directed, responsible for own progress"],
+          ["Assessment", "Mostly summative, knowledge-heavy, norm-referenced", "Frequent, formative, criterion-referenced, workplace-based, includes skills and attitudes"],
+          ["Progression", "Fixed time", "In principle on demonstration of competence; in India a hybrid, because durations are fixed by regulation"],
+          ["Typical tools", "Lectures, long and short cases, essay papers", "Small groups, skills lab, early clinical exposure, OSCE, DOPS, mini-CEX, log book, reflection"]
+        ]
+      },
+      "list": [
+        "Honest limitations to voice: faculty and time requirements for small-group teaching and direct observation, risk of reducing competence to checklists, large batch sizes, and the fixed-time structure that makes Indian CBME a hybrid.",
+        "Related vocabulary: **milestones** (stages on the way to a competency), **entrustable professional activities** (units of work entrusted once competence is shown), **programmatic assessment** (many low-stakes data points aggregated for high-stakes decisions)."
+      ]
+    },
+    {
+      "h": "The MBBS CBME framework in India",
+      "list": [
+        "**Regulatory trail**: GMER 2019 introduced CBME for the 2019 batch; GMER 2023 (2 June 2023) is the current regulation; CBME guidelines were issued in August 2023 and replaced by the **CBME Curriculum 2024** guidelines (12 September 2024), which came with revised competency volumes.",
+        "**Phases**: Phase I (pre-clinical), Phase II (para-clinical), Phase III Part 1 and Part 2 (clinical), followed by one year of compulsory rotating internship.",
+        "**New elements introduced with CBME**: foundation course, early clinical exposure, horizontal and vertical integration, self-directed learning hours, AETCOM, skills training and certification in a skills lab, electives, learner-doctor method of clinical training, log books, the pandemic module, and (from the 2021 batch) the family adoption programme through village outreach.",
+        "**Competency anatomy**: number, statement, domain (Knowledge, Skill, Attitude, Communication), level (Knows, Knows how, Shows how, Performs), core or non-core, suggested teaching-learning method, suggested assessment, number required to certify (for P level), and integration.",
+        "**Assessment**: internal assessment contributes to eligibility; attendance thresholds apply separately to theory and practical; formative assessment and log-book certification are expected of every department including anaesthesiology.",
+        "The 2024 guidelines stress student-centred methods, integration and alignment across subjects, and specify teaching hours subject-wise. Read the hours table for anaesthesiology in the current guideline rather than quoting from the 2019 document."
+      ]
+    },
+    {
+      "h": "Anaesthesiology for the undergraduate",
+      "p": [
+        "Anaesthesiology is a Phase III subject with lectures, small-group sessions and a clinical posting, and it contributes to assessment within the surgery and allied group. The purpose is not to produce an anaesthetist but a doctor who can resuscitate, manage an airway at a basic level, assess peri-operative risk, treat pain and recognise critical illness."
+      ],
+      "table": {
+        "head": ["Topic code (2019 document)", "Theme", "Best teaching setting", "Best assessment"],
+        "rows": [
+          ["AS1", "Anaesthesiology as a specialty: scope, history, ethics, career", "Interactive lecture", "Short-answer question, viva"],
+          ["AS2", "Cardiopulmonary resuscitation: basic and advanced life support in adults, children and neonates", "Skills lab with manikins; certifiable skill", "OSCE or DOPS on a manikin with checklist"],
+          ["AS3", "Pre-operative evaluation and medication", "Pre-anaesthesia clinic, bedside", "Mini-CEX, case-based viva"],
+          ["AS4", "General anaesthesia: drugs, machine, airway, monitoring, day care and remote locations", "OT demonstration, small group, simulation", "MCQ, structured viva, spotters"],
+          ["AS5", "Regional anaesthesia: spinal, epidural, peripheral nerve blocks, local anaesthetic toxicity", "OT observation, model-based demonstration", "Short answer, viva"],
+          ["AS6", "Post-anaesthesia recovery", "PACU posting", "Case-based discussion"],
+          ["AS7", "Intensive care: ICU functions, oxygen therapy, ventilation basics, the unconscious and head-injured patient", "ICU bedside", "Structured long question, OSCE station on oxygen devices"],
+          ["AS8", "Pain: assessment, acute, chronic and palliative care", "Pain clinic, AETCOM-linked communication session", "Short answer, communication OSCE"],
+          ["AS9", "Fluids: IV access, fluid therapy, blood and blood products", "Skills lab for cannulation; lecture", "DOPS for cannulation, MCQ"],
+          ["AS10", "Patient safety: hazards, checklists, medication error, communication", "Small-group, case-based, integrated with AETCOM", "Reflective writing, viva"]
+        ]
+      },
+      "list": [
+        "Anaesthesiology also carries a large share of **vertical integration**: physiology and pharmacology in Phase I and II (respiratory physiology, autonomic pharmacology, local anaesthetics) are natural places for early clinical exposure sessions from the department.",
+        "**Internship**: the anaesthesiology and critical care posting is where BLS, bag-mask ventilation, IV access and monitoring should be certified in the intern log book.",
+        "A strong candidate offers the committee a concrete plan: a two-hour skills-lab session per small group on BLS and airway, a checklist-based OSCE at the end of posting, and a short AETCOM-linked session on consent and breaking bad news in the pre-anaesthesia clinic."
+      ]
+    },
+    {
+      "h": "AETCOM, foundation course and electives",
+      "list": [
+        "**AETCOM** (Attitude, Ethics and Communication) was published as a competency booklet in 2018 and runs longitudinally: 27 modules distributed across the professional years, using case scenarios, role play, small-group discussion and reflective writing. It is examinable. Anaesthesia-relevant modules cover consent, confidentiality, breaking bad news, working in a health-care team, end-of-life decisions and handling medical error.",
+        "**Foundation course**: orientation to the profession, the institution, basic life support and first aid, communication, professionalism and ethics, language and computer skills, sports and extracurricular activity. One month in GMER 2019; the CBME 2024 guidelines give **two weeks at the start of the course**. Anaesthesia faculty are the natural trainers for the BLS component.",
+        "**Early clinical exposure**: basic science taught in clinical context from the first year. An anaesthesia department can offer oxygen cascade and pulse oximetry sessions in the OT or ICU.",
+        "**Electives**: self-chosen blocks after Phase III Part 1 intended to give research or specialty immersion; two blocks of four weeks in 2019, reduced to one month in two blocks in subsequent guidelines. Anaesthesia can offer electives in critical care, pain and palliative care, simulation, or a small audit project. Each elective needs stated objectives, a preceptor, a log book and an assessment.",
+        "**Family adoption programme**: community medicine-led, but the palliative care and pain service can link home-based care visits to it."
+      ]
+    },
+    {
+      "h": "MD Anaesthesiology: structure of the competency-based PG curriculum",
+      "p": [
+        "The NMC guideline document for MD Anaesthesiology states programme goals, subject-specific objectives and competencies in the cognitive, affective and psychomotor domains, a syllabus, teaching-learning methods, and an assessment scheme with a model quarterly appraisal form. Universities adopt it into their ordinances. PGMER 2023 overlays the mandatory courses, the district residency and the thesis marking scheme."
+      ],
+      "table": {
+        "head": ["Element", "What the programme expects", "What a faculty member organises"],
+        "rows": [
+          ["Year 1", "Basic sciences applied to anaesthesia, machine and monitoring checks, pre-anaesthetic assessment, supervised general and regional anaesthesia for ASA I-II patients; thesis protocol; BCBR", "Induction programme, simulation-based boot camp, protocol and ethics submission, first-year log book targets"],
+          ["Year 2", "Rotations through obstetrics, paediatrics, neuro, cardiothoracic, trauma and emergency, ICU, pain; data collection; district residency window opens in the third semester", "Rotation roster, DRP scheduling, mid-term formative examination, journal club and seminar allotment"],
+          ["Year 3", "Increasing independence with indirect supervision, difficult cases, teaching juniors, thesis completion and submission, examination preparation", "Mock examination with OSCE, thesis pre-submission defence, entrustment decisions"],
+          ["Teaching-learning methods", "Seminars, journal clubs, case presentations, tutorials, morbidity-mortality meetings, inter-departmental meetings, skills-lab and simulation sessions, conferences and CMEs", "A published weekly academic timetable with named moderators"],
+          ["Log book", "Record of cases, procedures with level of supervision, academic presentations, courses and conferences; periodically verified", "Monthly signature by rotation in-charge; six-monthly review by HoD; preferably an electronic log"],
+          ["Formative assessment", "Quarterly appraisal covering journal-based learning, patient-based learning, self-directed learning, departmental and inter-departmental activity, and external and outreach activity", "Appraisal meeting with written feedback and an action plan; documentation retained for inspection"],
+          ["Summative assessment", "Thesis; four theory papers (applied basic sciences; anaesthesia in relation to systemic disease; subspecialty anaesthesia; intensive care, pain and recent advances); clinical cases, OSCE and viva including drugs, equipment, monitoring and investigations", "Blueprinted papers, structured marking, examiner briefing"]
+        ]
+      }
+    },
+    {
+      "h": "Thesis and the District Residency Programme",
+      "list": [
+        "**Thesis purpose**: training in research method, not discovery. A feasible question, sound design, ethics approval, CTRI registration for interventional work, honest analysis and a publishable manuscript.",
+        "**Timeline that works**: topic and guide by three months; protocol with scientific review and ethics clearance by six months; data collection months 7 to 24; analysis and writing by month 28; submission per university calendar. PGMER 2023 leaves the submission date to universities.",
+        "**Evaluation under PGMER 2023**: 20 marks within the clinical/practical component, assessed with viva by the external examiner from outside the state.",
+        "**DRP aims**: expose residents to the district health system and strengthen district services. Residents are designated District Residents, work under the district specialists with a programme coordinator at the district and a nodal structure at state level, and continue to draw stipend from the parent institution.",
+        "**What an anaesthesia resident gains**: obstetric and general surgical anaesthesia with limited resources, emergency and trauma stabilisation, running a district ICU or HDU, transfers, and understanding of referral pathways.",
+        "**What the department must manage**: rostering so that no more than a fixed fraction of a batch is away; pre-departure briefing on equipment checks, safe-practice minimums and when to call; a named faculty contact; a DRP log and feedback from the district; debrief on return. In the North-East, travel time, terrain and language should be planned for, and the posting can be linked to the institute's regional mandate."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked to define CBME in one line: 'an outcome-based approach in which teaching and assessment are organised around observable competencies the graduate must demonstrate'.",
+    "Indian CBME is a time-bound hybrid. Saying that students 'progress at their own pace' is wrong for our regulations.",
+    "Know one anaesthesiology competency well enough to derive a specific learning objective, a teaching method and an assessment from it. Committees often ask for exactly this.",
+    "AETCOM is not the humanities department's job: every clinical department teaches and assesses it.",
+    "Formative assessment for MD residents is a regulatory requirement with a prescribed appraisal format, not an optional extra.",
+    "For durations (foundation course, electives, posting weeks), quote the CBME 2024 guideline and say you would confirm any later amendment."
+  ],
+  "guidelines": [
+    { "name": "NMC UGMEB: Competency Based Medical Education (CBME) Curriculum guidelines", "year": "2024", "url": "https://nmc.org.in/rules-regulation-nmc/33/file" },
+    { "name": "NMC UGMEB: Graduate Medical Education Regulations", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/25/file" },
+    { "name": "NMC: Guidelines and syllabus for competency-based postgraduate training programme, MD Anaesthesiology (National Digital Library of India record)", "year": "2022", "url": "https://ndl.iitkgp.ac.in/he_document/nmc/nmc/guideline_syllabus_md_03" },
+    { "name": "NMC PGMEB: Post-Graduate Medical Education Regulations (District Residency Programme, mandatory courses, thesis)", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/13/file" },
+    { "name": "NMC UGMEB: Compulsory Rotating Medical Internship Regulations", "year": "2021", "url": "https://nmc.org.in/rules-regulation-nmc/36/file" }
+  ],
+  "videos": [
+    { "title": "CBME curriculum 2024 guidelines explained for medical teachers", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CBME+curriculum+2024+NMC+guidelines+medical+teachers", "kind": "search" },
+    { "title": "AETCOM module teaching and assessment", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=AETCOM+module+teaching+assessment+NMC", "kind": "search" }
+  ],
+  "reading": [
+    "NMC CBME Curriculum 2024, Volume III (competencies for Anaesthesiology) and the guidelines document (hours, foundation course, electives)",
+    "Medical Council of India. AETCOM: Attitude, Ethics and Communication competencies for the Indian Medical Graduate (2018 booklet)",
+    "Frank JR et al. Competency-based medical education: theory to practice. Medical Teacher 2010 (the International CBME Collaborators' definition paper)",
+    "Shah HK et al. Undergraduate competency-based medical curriculum in Community Medicine: an ongoing journey. 2025 (open access, PMC12735364) for a summary of CBME 2019 to 2024 changes",
+    "Singh T, Gupta P, Singh D. Principles of Medical Education (Indian Academy of Pediatrics/Jaypee): chapters on curriculum and CBME"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is competency-based medical education and how is it different from what you and I went through?",
+      "framework": "Define, give the design logic (outcomes to competencies to objectives to assessment), contrast with traditional, then state Indian features and limitations.",
+      "answer": [
+        "CBME is an outcomes-based approach in which the curriculum is designed, delivered and assessed around observable competencies that the graduate must demonstrate.",
+        "It starts with the roles of the Indian Medical Graduate: clinician, leader and team member, communicator, lifelong learner and professional.",
+        "Each competency integrates knowledge, skill, attitude and communication and is pitched at a Miller level from 'knows' to 'performs'.",
+        "Teaching shifts from lectures to small groups, skills labs, early clinical exposure and integration; assessment shifts from a single summative examination to frequent, criterion-referenced, directly observed assessment with feedback.",
+        "In India it began with the 2019 MBBS batch and now runs under GMER 2023 and the CBME 2024 guidelines; postgraduate curricula were rewritten in the same format.",
+        "Unlike pure CBME our durations are fixed, so it is a hybrid.",
+        "The challenges are faculty time, large batches, and the risk of tick-box certification; the answer is faculty development and well-designed formative assessment."
+      ],
+      "pitfalls": ["Describing CBME only as 'more practicals'", "Claiming students progress at their own pace in India", "Not naming the IMG roles"],
+      "followups": ["What is a competency versus an objective?", "What is constructive alignment?", "What is an EPA?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Take one undergraduate anaesthesiology competency and show me how you would teach and assess it.",
+      "framework": "Pick a certifiable skill competency, write two or three SLOs, choose the method and setting, then align assessment and documentation.",
+      "answer": [
+        "I will take the CPR competency under AS2: the student should be able to perform basic life support on a manikin, which is a skill at 'shows how' level and is certifiable.",
+        "Specific learning objectives: at the end of a two-hour session the student will recognise cardiac arrest within ten seconds, deliver compressions at the recommended rate and depth with full recoil, give two effective breaths with a pocket mask or bag-mask, and operate an AED safely.",
+        "Method: small groups of eight to ten in the skills lab, using a four-stage approach: real-time demonstration, demonstration with commentary, learner talks the trainer through, learner performs.",
+        "Each student practises until they complete a full cycle; feedback manikins or a metronome give objective feedback.",
+        "Formative assessment: a peer checklist during practice with immediate feedback.",
+        "Summative for certification: an OSCE station with a validated checklist and a global rating; those not yet competent get remedial practice and a re-test.",
+        "Documentation: certified in the log book; integration with physiology of circulation and with the foundation-course BLS session.",
+        "I would evaluate the session by station pass rates and student feedback, and repeat it in internship because skill decay is well documented."
+      ],
+      "pitfalls": ["Choosing a lecture for a psychomotor competency", "Vague objectives such as 'understand CPR'", "No assessment or certification step"],
+      "followups": ["How would you manage a batch of 100 with two manikins?", "What is the Peyton four-step method?", "How do you set the pass mark for an OSCE station?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "You are made the PG teaching coordinator. How will you structure the three-year MD Anaesthesiology programme in this department?",
+      "framework": "Anchor to the NMC curriculum and PGMER 2023, then describe year-wise goals, rotations, the weekly academic timetable, assessment and feedback loops.",
+      "answer": [
+        "I would start from the NMC competency-based MD curriculum and PGMER 2023 and write a departmental curriculum map that assigns each competency to a rotation and an assessment.",
+        "First month: an induction boot camp with simulation on machine check, airway, cannulation, monitoring, BLS/ACLS and safe handover, before any independent work.",
+        "Year one: supervised basics, pre-anaesthesia clinic, thesis protocol and BCBR; year two: subspecialty, ICU and pain rotations with the district residency scheduled in the third to fifth semester; year three: complex cases with graded independence, teaching juniors and thesis completion.",
+        "A fixed weekly timetable: seminar, journal club, case presentation, tutorial on equipment or drugs, morbidity-mortality meeting and a monthly simulation session, each with a named faculty moderator.",
+        "An electronic log book reviewed monthly by the rotation in-charge, with minimum numbers for key procedures.",
+        "Formative assessment every quarter in the NMC format, with workplace-based tools (mini-CEX, DOPS, case-based discussion) and written feedback; a six-monthly theory and OSCE examination.",
+        "A mentor for each resident and a clear pathway for residents in difficulty.",
+        "Annual review using examination results, log-book analysis and anonymous resident feedback."
+      ],
+      "pitfalls": ["A list of topics without assessment", "Forgetting DRP and the mandatory courses", "No mechanism for feedback from residents"],
+      "followups": ["How many journal clubs a month, and how would you run them?", "How will you cover lists when residents are away on district posting?", "What would you include in the boot camp?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What is your opinion of the District Residency Programme for anaesthesia residents? Is it a loss of training time?",
+      "framework": "State the rule, the intent, the benefits for an anaesthesia trainee, the genuine risks, and how to make it educationally worthwhile.",
+      "answer": [
+        "PGMER 2023 makes three months of district residency mandatory in the third, fourth or fifth semester, and completion is needed to appear in the final examination.",
+        "The intent is two-way: exposure of residents to the district health system and reinforcement of district services.",
+        "For an anaesthesia resident the benefits are real: obstetric and emergency surgical anaesthesia with limited resources, decision-making about transfer, running an HDU, and an appreciation of referral delays that shape the patients we later receive.",
+        "The risks are inadequate supervision, variable equipment, service exploitation without teaching, and loss of subspecialty exposure at the parent institute.",
+        "It becomes worthwhile if we prepare the resident: only after basic competence is certified, with a pre-departure safety briefing, a named faculty contact, a district log and defined learning objectives.",
+        "The department can add value by pairing the posting with outreach teaching and an audit of district anaesthesia safety standards.",
+        "So I regard it as part of training, provided the timing and supervision are managed."
+      ],
+      "pitfalls": ["Dismissing DRP as cheap labour", "Not knowing the timing or that it is mandatory", "Ignoring patient-safety risk of an unsupervised junior"],
+      "followups": ["Which semester would you choose and why?", "What minimum equipment would you insist on before your resident gives a spinal there?", "How would you assess the posting?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "What is AETCOM, and what would the anaesthesia department contribute to it?",
+      "framework": "Expand, describe structure and methods, then give two or three anaesthesia-specific sessions with assessment.",
+      "answer": [
+        "AETCOM stands for Attitude, Ethics and Communication: a longitudinal, modular programme of 27 modules across the MBBS course, introduced with CBME to teach professionalism explicitly rather than leave it to the hidden curriculum.",
+        "It uses case scenarios, small-group discussion, role play, standardised patients and reflective writing, and it is assessed.",
+        "Anaesthesia is well placed for consent: students can observe and then role-play taking informed consent for anaesthesia in the pre-anaesthesia clinic.",
+        "From the ICU and palliative care service we can teach breaking bad news using a structured approach such as SPIKES, and discussions on limitation of treatment.",
+        "From the theatre we can teach teamwork and patient safety through the WHO Surgical Safety Checklist and a session on disclosure of error.",
+        "Assessment would be a communication OSCE station with a standardised relative and a short reflective narrative in the log book.",
+        "Faculty need to model the behaviour: students learn professionalism mostly from what they see us do."
+      ],
+      "pitfalls": ["Not knowing the expansion or that it is assessed", "Treating it as a lecture topic", "No anaesthesia-specific example"],
+      "followups": ["How do you assess attitude reliably?", "What is the hidden curriculum?", "What is SPIKES?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "CBME has been running since 2019. Has it worked? What would you change?",
+      "framework": "Acknowledge gains, state the evidence gap honestly, list implementation problems, then give specific, feasible proposals.",
+      "answer": [
+        "It has changed the vocabulary and structure: explicit competencies, skills labs, early clinical exposure, AETCOM and electives are now part of every college's timetable.",
+        "Robust outcome data comparing CBME and pre-CBME graduates in India are still limited, and the first cohorts were disrupted by the pandemic, so claims of success or failure should be modest.",
+        "Common implementation problems are well documented: too few trained faculty for small-group teaching, documentation burden, tick-box certification, and assessment that remains largely knowledge-based at university level.",
+        "Frequent revisions of guidelines in 2023 and 2024 created uncertainty for colleges.",
+        "What I would change locally: invest in faculty development, protect time for direct observation, use fewer but better workplace-based assessments with real feedback, and blueprint internal examinations to the competencies.",
+        "At system level, align the university examination with the competencies, since assessment drives learning.",
+        "And evaluate: track skill-certification rates, intern performance and student feedback rather than assuming the curriculum works."
+      ],
+      "pitfalls": ["Uncritical praise or blanket dismissal", "No concrete proposals", "Inventing outcome statistics"],
+      "followups": ["How would you measure whether our interns are more competent?", "What is programmatic assessment?", "How do you reduce documentation burden?"]
+    }
+  ]
+}

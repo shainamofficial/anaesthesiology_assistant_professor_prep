@@ -1,0 +1,278 @@
+{
+  "id": "clinical-cardiac-risk-ihd",
+  "domain": "clinical",
+  "order": 2,
+  "title": "Ischaemic heart disease and non-cardiac surgery",
+  "priority": "must",
+  "summary": "Know the stepwise ESC 2022 and ACC/AHA 2024 approach, what to do with stents and antiplatelets, which drugs to continue, how to prevent and detect myocardial injury (MINS), and the haemodynamic goals that protect the supply-demand balance.",
+  "highYield": [
+    "Two current documents: **ESC 2022** (endorsed by ESAIC) and **ACC/AHA 2024** (replaces 2014). ESC is more liberal with routine biomarkers; ACC/AHA 2024 is more selective and explicitly discourages routine stress testing and prophylactic revascularisation.",
+    "Stepwise logic: urgency of surgery, then active cardiac conditions, then surgical risk, then patient risk (RCRI or NSQIP), then functional capacity (**DASI 34 or less** is poor), then biomarkers or imaging only if the result changes management.",
+    "**Coronary revascularisation before surgery does not improve outcome in stable disease** (CARP trial, 2004). Revascularise only for the indications that would apply without surgery (for example left main disease, ACS).",
+    "**Stents**: ACC/AHA 2024: delay elective surgery at least **6 months after DES for chronic coronary disease** and at least **12 months after DES for ACS**; time-sensitive surgery may be considered after 3 months; at least 30 days after bare-metal stent and 14 days after balloon angioplasty. ESC 2022: 6 months after elective PCI, 12 months after ACS; time-sensitive surgery after a minimum of 1 month of DAPT (3 months if ACS or high-risk PCI).",
+    "**Aspirin** is continued in patients with previous PCI unless the bleeding risk is prohibitive (closed-space surgery). Do not start aspirin for surgery (POISE-2). P2Y12 inhibitor interruption: ticagrelor 3 to 5 days, clopidogrel 5 days, prasugrel 7 days.",
+    "**Beta-blockers**: continue if already taking; never start on the day of surgery (POISE: fewer MIs, more strokes and deaths). **Statins**: continue, and start in patients with an indication. **SGLT2 inhibitors**: stop 3 to 4 days before.",
+    "**MINS**: postoperative troponin elevation of presumed ischaemic origin within 30 days, with or without symptoms or ECG change. Most cases are silent, and 30-day mortality is several-fold higher (about 10% versus 1% in the first VISION cohort).",
+    "Timing after MI: surgery within 60 days of an MI without revascularisation carries high risk; historically 'wait 6 months', current guidance treats at least 60 days as the minimum for elective surgery.",
+    "Intraoperative goals: slow heart rate, normal to high diastolic pressure, avoid hypotension (MAP at least 60 to 65 mmHg or SBP at least 90 mmHg per ACC/AHA 2024), adequate haemoglobin and oxygenation, normothermia, good analgesia. Technique matters less than haemodynamic control."
+  ],
+  "deep": [
+    {
+      "h": "Pathophysiology of perioperative myocardial infarction and injury",
+      "p": [
+        "Two mechanisms coexist. Type 1 MI is plaque rupture or erosion with thrombosis, promoted by the surgical inflammatory and prothrombotic state and by catecholamine surges. Type 2 MI is supply-demand mismatch in the presence of fixed stenoses: tachycardia, hypotension, anaemia, hypoxaemia, hypertension and shivering. Angiographic and autopsy series suggest both contribute, with type 2 being more frequent in the perioperative period.",
+        "Most events occur in the first 48 to 72 hours after surgery, when analgesia masks pain and patients are on general wards. Fewer than one in five patients with perioperative myocardial injury have ischaemic symptoms, which is the argument for troponin surveillance."
+      ],
+      "list": [
+        "Determinants of supply: coronary perfusion pressure (aortic diastolic pressure minus LVEDP), diastolic time (heart rate), arterial oxygen content, coronary calibre.",
+        "Determinants of demand: heart rate, wall tension (preload and afterload), contractility.",
+        "Heart rate is the single most important controllable variable because it affects both sides of the equation."
+      ]
+    },
+    {
+      "h": "Preoperative evaluation: the stepwise approach",
+      "list": [
+        "**Step 1, urgency**: emergency surgery proceeds with risk-factor-guided monitoring; do not delay for testing.",
+        "**Step 2, active or unstable conditions**: ACS, decompensated heart failure, significant arrhythmia, severe symptomatic valve disease. Treat first, by guideline-directed therapy, and defer elective surgery.",
+        "**Step 3, surgical risk**: low (under 1%), intermediate (1 to 5%), high (over 5%) by ESC; ACC/AHA 2024 uses low versus elevated (1% or more) combined patient and surgical risk.",
+        "**Step 4, patient risk and functional capacity**: RCRI, NSQIP or similar; DASI. Low risk or good functional capacity: proceed.",
+        "**Step 5, further testing only if it will change management**: biomarkers (BNP or NT-proBNP, high-sensitivity troponin), echocardiography for suspected ventricular or valve disease, stress testing or coronary CT angiography only in patients with poor or unknown functional capacity and elevated risk before high-risk surgery.",
+        "**Step 6, team decision**: for high-risk patients the anaesthetist, surgeon and cardiologist decide between proceeding with optimal medical therapy, a less invasive procedure, or (rarely) revascularisation first."
+      ],
+      "p": [
+        "Differences worth knowing. ESC 2022 gives a Class I recommendation for high-sensitivity troponin before and at 24 and 48 hours after intermediate or high-risk surgery in patients with cardiovascular disease, cardiovascular risk factors (including age 65 or over) or symptoms, and a Class IIa recommendation for BNP or NT-proBNP. ACC/AHA 2024 regards preoperative biomarkers as reasonable in selected patients before elevated-risk surgery and treats postoperative troponin surveillance as an option rather than routine. Both guidelines discourage routine stress testing in low-risk surgery or in patients with good functional capacity.",
+        "NT-proBNP thresholds from the Canadian Cardiovascular Society 2017 guideline (which made biomarkers the centre of its pathway) are NT-proBNP 300 ng/L or more, or BNP 92 ng/L or more, as markers of increased risk warranting postoperative troponin monitoring."
+      ]
+    },
+    {
+      "h": "Coronary stents, antiplatelet drugs and timing of surgery",
+      "table": {
+        "head": ["Situation", "ACC/AHA 2024", "ESC 2022"],
+        "rows": [
+          ["Balloon angioplasty without stent", "Delay at least 14 days", "Not specified separately"],
+          ["Bare-metal stent", "Delay at least 30 days", "Minimum 1 month of DAPT"],
+          ["DES for chronic coronary disease", "Delay elective surgery at least 6 months; time-sensitive surgery may be considered after 3 months", "Delay elective surgery 6 months; time-sensitive surgery after at least 1 month of DAPT"],
+          ["DES (or any PCI) for ACS", "Delay elective surgery at least 12 months", "Delay 12 months; time-sensitive surgery after at least 3 months of DAPT"],
+          ["Aspirin in patients with prior PCI", "Continue where possible", "Continue where bleeding risk allows"]
+        ]
+      },
+      "list": [
+        "Stent thrombosis is uncommon but carries a high risk of MI and death; the highest risk is in the first month, with premature DAPT cessation, ACS as the indication, complex or bifurcation stenting, diabetes, renal failure and low ejection fraction.",
+        "If the P2Y12 inhibitor must be stopped: continue aspirin, stop ticagrelor 3 to 5 days, clopidogrel 5 days and prasugrel 7 days before, restart as soon as haemostasis allows (ideally within 48 hours), and operate in a hospital with 24-hour catheter laboratory access.",
+        "Bridging with intravenous cangrelor or a glycoprotein IIb/IIIa inhibitor is considered only for very high thrombotic risk when DAPT must be stopped; heparin is not a substitute because stent thrombosis is platelet mediated.",
+        "Surgery with prohibitive bleeding risk even on aspirin: intracranial, spinal canal, posterior chamber of the eye, and some prostate surgery. The decision is joint and documented.",
+        "Neuraxial block: aspirin alone is not a contraindication; P2Y12 inhibitors require the full ASRA interval (see regional anaesthesia topic).",
+        "After CABG no specific delay is mandated beyond recovery, although very early surgery carries higher risk."
+      ]
+    },
+    {
+      "h": "Perioperative drugs: what the trials showed",
+      "table": {
+        "head": ["Drug", "Key evidence", "What to do"],
+        "rows": [
+          ["Beta-blockers", "POISE (Lancet 2008): metoprolol started hours before surgery reduced MI but increased stroke and death. DECREASE trials discredited.", "Continue chronic therapy. If newly indicated, start well in advance (more than a week) and titrate. Never start on the day of surgery."],
+          ["Statins", "Observational data and small trials show fewer cardiac events; abrupt withdrawal is harmful.", "Continue. Start before surgery in patients who have an indication anyway, particularly before vascular surgery."],
+          ["Aspirin", "POISE-2 (NEJM 2014): no reduction in death or MI, more major bleeding. Patients with recent stents were excluded.", "Do not start. Continue for secondary prevention after PCI; individualise otherwise."],
+          ["Clonidine", "POISE-2: no benefit, more hypotension and bradycardia.", "Do not use for cardioprotection."],
+          ["ACE inhibitors / ARBs", "Stop-or-Not (JAMA 2024): no difference in major complications; more intraoperative hypotension if continued. POISE-3: hypotension-avoidance strategy no better.", "Either strategy is acceptable. Reasonable to omit 24 h before in hypertension; continue in heart failure with reduced ejection fraction if tolerated."],
+          ["Tranexamic acid", "POISE-3 (NEJM 2022): less major bleeding; cardiovascular non-inferiority not formally established but event rates were similar.", "IHD is not a reason to withhold when bleeding risk is significant."],
+          ["SGLT2 inhibitors", "Case series of euglycaemic ketoacidosis.", "Stop 3 to 4 days before surgery (ACC/AHA 2024)."],
+          ["Nitrates, nitrous oxide", "Prophylactic nitrates no benefit. ENIGMA-II: nitrous oxide did not increase death or cardiovascular events.", "Nitrates for treatment only. Nitrous oxide is not contraindicated."]
+        ]
+      }
+    },
+    {
+      "h": "Intraoperative management",
+      "list": [
+        "**Monitoring**: five-lead ECG with leads II and V5 and ST-segment trending (the combination detects about 80% of ischaemia; adding V4 increases this further); invasive arterial pressure for major surgery or poor ventricular function; transoesophageal echocardiography for unexplained haemodynamic instability rather than routinely.",
+        "**Induction**: avoid tachycardia and hypotension. Titrated propofol or etomidate with an opioid; blunt the pressor response to laryngoscopy (fentanyl 2 to 3 micrograms/kg, lidocaine 1 to 1.5 mg/kg IV, or esmolol 0.5 to 1 mg/kg).",
+        "**Maintenance**: volatile or TIVA; no outcome difference in non-cardiac surgery. Volatile agents have experimental preconditioning effects; coronary steal with isoflurane is not clinically important.",
+        "**Pressure**: keep MAP within about 20% of baseline and above 65 mmHg; treat hypotension promptly with phenylephrine or noradrenaline (phenylephrine avoids tachycardia) and correct the cause.",
+        "**Heart rate**: target roughly 60 to 80 per minute; treat pain, light anaesthesia, hypovolaemia and anaemia before reaching for a beta-blocker.",
+        "**Haemoglobin**: restrictive strategy is acceptable, with a threshold of about 8 g/dL in established coronary disease; higher if there is active ischaemia.",
+        "**Temperature and analgesia**: normothermia and effective multimodal or regional analgesia reduce sympathetic drive. Neuraxial techniques do not reduce cardiac events by themselves, and sympathetic block needs careful pressure control.",
+        "**Emergence**: this is a high-risk period; smooth extubation, treat hypertension and tachycardia (esmolol, labetalol), avoid shivering, give oxygen."
+      ],
+      "p": [
+        "Intraoperative ischaemia: confirm (ST depression of 1 mm or more, new regional wall motion abnormality), then restore the balance: 100% oxygen, correct hypotension with a vasopressor, slow the heart rate with esmolol if pressure allows, deepen anaesthesia and analgesia, correct anaemia, and use glyceryl trinitrate if the pressure is adequate. Inform the surgeon, consider abandoning or shortening surgery, send troponin, obtain a 12-lead ECG and involve cardiology early. ST elevation means urgent discussion of primary PCI against the bleeding risk."
+      ]
+    },
+    {
+      "h": "Myocardial injury after non-cardiac surgery (MINS)",
+      "p": [
+        "MINS is defined (VISION investigators) as a postoperative troponin elevation, judged to be due to myocardial ischaemia, occurring within 30 days of surgery, with or without symptoms or ECG changes. Non-ischaemic causes (sepsis, pulmonary embolism, renal failure with chronic elevation, rapid AF) are excluded. With high-sensitivity troponin T the VISION thresholds were 20 to under 65 ng/L with an absolute change of at least 5 ng/L, or 65 ng/L or more.",
+        "It occurs in a substantial minority of older surgical patients (in the order of one in six to one in eight in VISION), the large majority without ischaemic symptoms, and it is independently associated with 30-day and 1-year mortality."
+      ],
+      "list": [
+        "Who to screen: ESC 2022 recommends surveillance in at-risk patients having intermediate or high-risk surgery; ACC/AHA 2024 lists it as an option. A baseline value is essential for interpretation.",
+        "Management: look for and correct triggers (hypotension, tachycardia, anaemia, hypoxia, pain), 12-lead ECG, echocardiography if haemodynamically significant, cardiology review.",
+        "Secondary prevention: aspirin and a statin are widely used on observational evidence. The **MANAGE trial (Lancet 2018)** found dabigatran 110 mg twice daily reduced major vascular complications without a significant increase in major bleeding. ACC/AHA 2024: outpatient cardiology follow-up is reasonable; antithrombotic therapy may be reasonable.",
+        "Prevention is unproven: no drug or blood pressure strategy has yet been shown to reduce MINS in a large trial, including the hypotension-avoidance arm of POISE-3."
+      ]
+    },
+    {
+      "h": "Heart failure with ischaemic cardiomyopathy and special situations",
+      "list": [
+        "Recent MI: the risk of reinfarction and death falls steeply with time; elective surgery should wait at least 60 days after MI not treated with revascularisation, and stent timing applies if PCI was performed.",
+        "Emergency surgery with unstable coronary disease: proceed for life-threatening surgical conditions with invasive monitoring, haemodynamic control, post-operative high-dependency care and early cardiology input; a combined decision about antiplatelets.",
+        "Left bundle branch block, paced rhythm and digoxin make ST monitoring unreliable; rely on trends, echocardiography and troponin.",
+        "Coronary CT angiography and CT-derived fractional flow reserve are new options in the 2024 guideline for selected patients, but must not delay necessary surgery.",
+        "Indian context: premature coronary disease is common, many patients have had PCI in the private sector with incomplete records; insist on the stent date, type and indication, and telephone the cardiologist."
+      ]
+    }
+  ],
+  "pearls": [
+    "The commonest wrong answer is 'send for stress test and angiography'. Testing is indicated only if it would be indicated without surgery or would change perioperative management.",
+    "Know POISE cold: fewer MIs, more strokes, more deaths; mechanism is hypotension and bradycardia from a large fixed dose in beta-blocker-naive patients.",
+    "For a stent question always ask four things: when, what type, why (ACS or stable), and what the bleeding risk of the surgery is.",
+    "Heparin bridging does not protect a stent.",
+    "MINS is mostly silent; a normal postoperative ECG and no chest pain do not exclude it.",
+    "Regional anaesthesia is not 'safer for the heart' by itself; controlled haemodynamics are."
+  ],
+  "guidelines": [
+    { "name": "AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" },
+    { "name": "ACC: 2024 AHA/ACC Perioperative Guideline, key points summary", "year": "2024", "url": "https://www.acc.org/latest-in-cardiology/ten-points-to-remember/2024/09/23/04/15/2024-aha-acc-perioperative-guideline-gl" },
+    { "name": "ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery (endorsed by ESAIC)", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/39/3826/6675076" },
+    { "name": "ESC guideline landing page: non-cardiac surgery", "year": "2022", "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/non-cardiac-surgery/" }
+  ],
+  "videos": [
+    { "title": "2024 AHA/ACC perioperative cardiovascular guideline explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=2024+AHA+ACC+perioperative+cardiovascular+management+noncardiac+surgery+guideline", "kind": "search" },
+    { "title": "Coronary stents and non-cardiac surgery: antiplatelet management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=coronary+stent+noncardiac+surgery+dual+antiplatelet+anesthesia", "kind": "search" },
+    { "title": "Myocardial injury after non-cardiac surgery (MINS)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=myocardial+injury+after+noncardiac+surgery+MINS+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Kaplan's Cardiac Anesthesia / Kaplan's Essentials: chapters on cardiovascular risk assessment and the cardiac patient for non-cardiac surgery",
+    "Miller's Anesthesia: chapter on anaesthetic implications of concurrent diseases (cardiovascular section)",
+    "Yao & Artusio's Anesthesiology: case on ischaemic heart disease and non-cardiac surgery",
+    "Stoelting's Anesthesia and Co-Existing Disease: ischaemic heart disease chapter",
+    "Cohn SL. 2024 ACC/AHA guideline on perioperative cardiovascular management before noncardiac surgery: What's new? Cleveland Clinic Journal of Medicine 2025 (open access)",
+    "POISE, POISE-2, POISE-3, VISION and MANAGE trial reports"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 62-year-old man had a drug-eluting stent to the LAD four months ago after an NSTEMI and is on aspirin and ticagrelor. He now has a carcinoma of the colon and the surgeon wants to operate next week. You are the consultant in the PAC. How do you proceed?",
+      "framework": "Frame the competing risks, state the guideline timings, then give a committed multidisciplinary plan covering antiplatelets, technique and postoperative surveillance.",
+      "answer": [
+        "This is time-sensitive cancer surgery four months after PCI for ACS: stent thrombosis risk if DAPT is interrupted versus bleeding if it is continued and oncological harm if surgery waits until 12 months.",
+        "Guidelines: elective surgery should wait 12 months after ACS, but for time-sensitive surgery ESC 2022 accepts a minimum of 3 months of DAPT after ACS and ACC/AHA 2024 allows consideration after 3 months when the risk of delay outweighs the stent risk. He has passed that minimum.",
+        "I convene the surgeon, cardiologist and, if relevant, oncologist: can surgery reasonably wait a few more weeks, for example with neoadjuvant therapy? If not, we proceed.",
+        "Antiplatelet plan: continue aspirin throughout; stop ticagrelor 3 to 5 days before surgery; no heparin bridging; restart ticagrelor within 24 to 48 hours once haemostasis is secure. Cangrelor bridging would be considered only if the cardiologist judges stent risk very high, and it is rarely available.",
+        "Assess the heart: symptoms, DASI, ECG, echocardiography for ventricular function after his infarct, baseline high-sensitivity troponin and NT-proBNP. Continue beta-blocker and statin. No stress testing unless symptomatic.",
+        "Anaesthesia: general anaesthesia with invasive arterial pressure, five-lead ECG with ST trending, heart rate and pressure control, restrictive transfusion threshold around 8 g/dL, normothermia. I would not place an epidural with ticagrelor stopped for under 5 days; I would use abdominal wall blocks and multimodal analgesia.",
+        "Location and aftercare: operate where a catheter laboratory is available round the clock; HDU for 48 hours with troponin at 24 and 48 hours and early ECG for any instability.",
+        "Document the shared decision and the specific risks discussed with the patient."
+      ],
+      "pitfalls": [
+        "Postponing cancer surgery for 12 months by rote.",
+        "Stopping both antiplatelets or bridging with heparin.",
+        "Offering an epidural without respecting the P2Y12 interval."
+      ],
+      "followups": [
+        "What would you do if he develops ST elevation on the second postoperative day?",
+        "What makes a stent high risk for thrombosis?",
+        "How would this differ if the stent was 5 weeks old?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about perioperative beta-blockade. Would you start a beta-blocker in a high-risk patient before surgery?",
+      "framework": "History of the evidence, the pivotal trial with numbers in words, current recommendations, your practice.",
+      "answer": [
+        "The rationale is reduction of heart rate and myocardial oxygen demand and stabilisation of plaques against catecholamine surges.",
+        "Early small trials suggested large benefits, and guidelines once recommended liberal use; the DECREASE family of trials was later discredited for research misconduct.",
+        "POISE, published in the Lancet in 2008, randomised over 8000 patients to extended-release metoprolol started two to four hours before surgery or placebo. Metoprolol reduced myocardial infarction but increased stroke and total mortality, attributed to hypotension and bradycardia.",
+        "Current position in both ESC 2022 and ACC/AHA 2024: continue beta-blockers in patients already taking them, because withdrawal is harmful; do not start on the day of surgery.",
+        "Initiation may be considered in patients who have an independent indication, such as known coronary disease with ischaemia or heart failure with reduced ejection fraction, but it should be started well before surgery, more than a week, with a low dose titrated to heart rate and pressure.",
+        "So I would not start one in the pre-anaesthetic clinic the week of surgery. If the patient has an indication I would ask the physician to start it early and reassess.",
+        "Intraoperatively I use short-acting esmolol to treat tachycardia once hypovolaemia, pain and anaemia are excluded."
+      ],
+      "pitfalls": [
+        "Saying beta-blockers are contraindicated perioperatively.",
+        "Not knowing the direction of the POISE results for stroke and death."
+      ],
+      "followups": [
+        "What did POISE-2 and POISE-3 study?",
+        "Which beta-blocker would you choose and why?",
+        "How do you manage a patient who missed his morning beta-blocker?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What are the important changes in the 2024 ACC/AHA perioperative guideline compared with 2014, and how does it differ from ESC 2022?",
+      "framework": "Group the changes: risk assessment, testing, drugs, stents, new sections; then two or three contrasts with ESC.",
+      "answer": [
+        "It replaces the 2014 guideline after a decade and is a multisociety document with an updated stepwise algorithm.",
+        "Risk assessment: emphasis on validated calculators and on structured functional capacity with DASI rather than subjective METs; frailty assessment is included.",
+        "Testing: a more restrictive stance on stress testing and on routine echocardiography; biomarkers (BNP or NT-proBNP, troponin) are reasonable in selected higher-risk patients; coronary CT angiography appears as an option.",
+        "Revascularisation: routine preoperative coronary revascularisation to reduce perioperative events is not recommended; stent timing is refined to 6 months after DES for chronic disease and 12 months after ACS, with 3 months as a minimum for time-sensitive surgery.",
+        "Drugs: SGLT2 inhibitors stopped 3 to 4 days before; continuation of chronic beta-blockers and statins; a flexible approach to renin-angiotensin inhibitors; guidance on direct oral anticoagulants and GLP-1 agonists.",
+        "New or expanded sections: myocardial injury after non-cardiac surgery with follow-up recommendations, postoperative atrial fibrillation, pulmonary hypertension, adult congenital heart disease, mechanical circulatory support, focused cardiac ultrasound for unexplained instability, and intraoperative blood pressure targets.",
+        "Contrast with ESC 2022: ESC gives a stronger recommendation for routine high-sensitivity troponin surveillance before and after surgery in at-risk patients and wider use of BNP; ESC allows time-sensitive surgery after one month of DAPT following elective PCI.",
+        "For our department the practical message is the same from both: fewer reflex tests and angiograms, more structured risk assessment, and organised postoperative surveillance."
+      ],
+      "pitfalls": [
+        "Reciting 2014 recommendations (for example 'METs of 4 by history') as current.",
+        "Confusing the two guidelines' stent timings."
+      ],
+      "followups": [
+        "What are the intraoperative blood pressure recommendations?",
+        "Would you introduce routine troponin surveillance here? What are the resource implications?",
+        "What does the guideline say about postoperative AF?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "On the second day after a hip hemiarthroplasty, a 74-year-old diabetic woman has a high-sensitivity troponin T of 85 ng/L (preoperative value 12). She has no chest pain and the ECG shows 1 mm ST depression in V4 to V6. The orthopaedic resident calls you. What is your assessment and plan?",
+      "framework": "Name the diagnosis, exclude non-ischaemic causes, treat triggers, risk-stratify, secondary prevention and follow-up.",
+      "answer": [
+        "This meets the definition of myocardial injury after non-cardiac surgery, and with a rise and fall of troponin plus new ECG changes it also fulfils the universal definition of myocardial infarction, most likely type 2.",
+        "The absence of chest pain is typical; most perioperative infarctions are silent because of analgesia and diabetes.",
+        "I examine her and look for triggers and alternative causes: hypotension, tachycardia or AF, anaemia from blood loss, hypoxia, pain, sepsis, pulmonary embolism, fluid overload, and renal function.",
+        "Immediate management: oxygen to normal saturation, correct pressure and heart rate, transfuse if haemoglobin is below about 8 g/dL, optimise analgesia, serial ECG and troponin, monitored bed.",
+        "Echocardiography for regional wall motion and ventricular function; cardiology consultation the same day.",
+        "Medical therapy: aspirin once the surgeon agrees haemostasis is safe, high-intensity statin, cautious beta-blocker if tachycardic and not hypotensive. Anticoagulation or dual antiplatelets are individualised against the wound bleeding risk; urgent angiography is reserved for ST elevation, haemodynamic instability or ongoing ischaemia.",
+        "Evidence: aspirin and statin are supported by observational data; the MANAGE trial showed benefit from dabigatran 110 mg twice daily in MINS.",
+        "Follow-up: outpatient cardiology review, risk factor control, and I would record the event in our audit of postoperative cardiac complications."
+      ],
+      "pitfalls": [
+        "Dismissing the troponin because she has no symptoms.",
+        "Sending her directly for angiography and dual antiplatelets without considering bleeding.",
+        "Not looking for a simple trigger such as anaemia or hypotension."
+      ],
+      "followups": [
+        "What is the prognosis of MINS?",
+        "Should we measure troponin routinely after surgery in this hospital?",
+        "How do you distinguish type 1 from type 2 MI?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident the anaesthetic goals for a patient with coronary artery disease?",
+      "framework": "One organising principle, a visual model, then a case-based application and assessment.",
+      "answer": [
+        "I start with one idea: every decision either improves or worsens the balance between myocardial oxygen supply and demand.",
+        "I draw the balance on a board: supply is diastolic pressure, diastolic time, haemoglobin and saturation; demand is heart rate, wall tension and contractility. Heart rate appears on both sides.",
+        "From this the resident derives the goals without memorising: slow rate, normal pressure, full oxygen-carrying capacity, no shivering, no pain.",
+        "Then I take the resident through the time points where the balance is threatened: laryngoscopy, incision, blood loss, emergence and the first two postoperative days, and ask what they would do at each.",
+        "At the bedside we set up five-lead ECG with ST analysis in leads II and V5 and agree alarm limits and vasopressor and esmolol plans before induction.",
+        "I use a simulated scenario of intraoperative ST depression to practise the response sequence and communication with the surgeon.",
+        "I close with the evidence: POISE on beta-blockers, the stent timing rules, and MINS, and I assess with a short case-based discussion a week later."
+      ],
+      "pitfalls": [
+        "Giving a list of drugs to avoid rather than a principle.",
+        "Not including the postoperative period."
+      ],
+      "followups": [
+        "Which ECG leads detect most ischaemia?",
+        "How do you assess whether the resident has learned it?",
+        "What simulation resources would you need?"
+      ]
+    }
+  ]
+}

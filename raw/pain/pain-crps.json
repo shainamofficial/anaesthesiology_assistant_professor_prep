@@ -1,0 +1,256 @@
+{
+  "id": "pain-crps",
+  "domain": "pain",
+  "order": 17,
+  "title": "Complex regional pain syndrome",
+  "priority": "must",
+  "summary": "Diagnose CRPS with the Budapest criteria, explain its multi-mechanism pathophysiology, and manage it by early functional restoration supported by drugs, sympathetic blocks and neuromodulation, including what you would do if such a patient needs surgery.",
+  "highYield": [
+    "**CRPS** = regional pain disproportionate in time or degree to the inciting event, with sensory, vasomotor, sudomotor or oedema and motor or trophic changes, not confined to a nerve territory. **Type I**: no demonstrable nerve lesion (old RSD). **Type II**: defined nerve injury (old causalgia). **CRPS-NOS**: partially meets criteria.",
+    "**Budapest clinical criteria (IASP 2012)**: (1) continuing disproportionate pain; (2) **symptoms in at least 3 of 4 categories**; (3) **signs in at least 2 of 4 categories** at examination; (4) no other diagnosis better explains it. Research criteria need symptoms in all 4.",
+    "The four categories: **sensory** (allodynia, hyperalgesia), **vasomotor** (temperature or colour asymmetry), **sudomotor/oedema**, **motor/trophic** (weakness, tremor, dystonia, hair, nail, skin changes).",
+    "Budapest clinical criteria: sensitivity about 0.99, specificity about 0.68 (old IASP 1994 criteria had specificity about 0.41).",
+    "**Valencia consensus (Goebel et al., Pain 2021)** kept the Budapest criteria, clarified their use and added the subtype **'CRPS with remission of some features'**.",
+    "Commonest trigger is distal radius fracture; female to male about 3-4:1; upper limb more than lower. Diagnosis is clinical: three-phase bone scan, X-ray osteopenia and thermography are supportive only.",
+    "**Treatment core is functional restoration**: physiotherapy and occupational therapy, desensitisation, **graded motor imagery and mirror therapy**; everything else exists to make rehabilitation possible.",
+    "Drugs with RCT support: **bisphosphonates**, early short-course **oral corticosteroids**, **ketamine infusion** (temporary), gabapentin (modest). IV immunoglobulin was negative in the LIPS trial.",
+    "**Sympathetic blocks**: useful diagnostically for sympathetically maintained pain and as a window for physiotherapy; Cochrane review finds evidence of efficacy low quality.",
+    "**SCS** (Kemler, NEJM 2000) and **DRG stimulation** (ACCURATE trial 2017: 81% versus 56% responders at 3 months for lower-limb CRPS) for refractory cases.",
+    "**Prevention**: vitamin C 500 mg daily for about 50 days after wrist fracture was supported by Zollinger's trials but not by a later RCT (Ekrol 2014); early mobilisation and avoiding tight casts remain uncontroversial."
+  ],
+  "deep": [
+    {
+      "h": "Budapest criteria in full",
+      "table": {
+        "head": ["Category", "Symptoms (patient reports)", "Signs (you observe)"],
+        "rows": [
+          ["Sensory", "Hyperaesthesia and/or allodynia", "Hyperalgesia to pinprick and/or allodynia to light touch, temperature, deep somatic pressure or joint movement"],
+          ["Vasomotor", "Temperature asymmetry and/or skin colour changes or asymmetry", "Temperature asymmetry (more than 1 degree C) and/or colour change or asymmetry"],
+          ["Sudomotor / oedema", "Oedema and/or sweating changes or asymmetry", "Oedema and/or sweating change or asymmetry"],
+          ["Motor / trophic", "Decreased range of motion and/or motor dysfunction (weakness, tremor, dystonia) and/or trophic changes (hair, nail, skin)", "Same, on examination"]
+        ]
+      },
+      "list": [
+        "Clinical diagnosis: continuing pain disproportionate to any inciting event; at least one symptom in **three of four** categories; at least one sign at the time of evaluation in **two or more** categories; no other diagnosis that better explains the signs and symptoms.",
+        "Research diagnosis: symptoms in **all four** categories and signs in two or more (specificity rises to about 0.79, sensitivity falls to about 0.78).",
+        "Differential that must be excluded: infection and cellulitis, DVT, compartment syndrome, occult fracture or non-union, inflammatory arthritis, peripheral neuropathy and nerve entrapment, arterial insufficiency, Raynaud's, erythromelalgia, factitious disorder, disuse.",
+        "Subtypes: **warm** (red, hot, oedematous; usually early; inflammatory) and **cold** (blue, cold, atrophic; often chronic; worse prognosis). The three sequential 'stages' of Bonica are no longer accepted.",
+        "CRPS severity score (CSS, 16 items) tracks change over time."
+      ]
+    },
+    {
+      "h": "Epidemiology and natural history",
+      "list": [
+        "Incidence estimates range from about 5.5 per 100,000 person-years (Olmsted County, USA) to 26 per 100,000 (Netherlands), reflecting different criteria.",
+        "Peak age 40-60; women 3-4 times more often; upper limb about twice as often as lower limb.",
+        "Triggers: fracture (commonest, particularly distal radius), sprain, surgery (carpal tunnel release, Dupuytren's surgery, foot and ankle surgery), immobilisation, stroke, myocardial infarction; no trigger in up to 10%.",
+        "Risk associations: tight or prolonged cast, high pain in the first week after fracture, ACE inhibitor use, asthma, migraine. Psychological factors do not cause CRPS but influence outcome.",
+        "Many early cases improve within a year; a substantial minority have persistent pain and disability. Spread to other limbs occurs in a small proportion."
+      ]
+    },
+    {
+      "h": "Pathophysiology: no single mechanism",
+      "list": [
+        "**Exaggerated inflammation**: raised local and systemic pro-inflammatory cytokines (TNF-alpha, IL-1 beta, IL-6); mast cell activation.",
+        "**Neurogenic inflammation**: release of substance P and CGRP from C-fibres causes vasodilation, plasma extravasation, oedema and sweating; ACE inhibitors may augment by reducing substance P breakdown.",
+        "**Autoimmunity**: autoantibodies against beta-2 adrenergic and M2 muscarinic receptors in a subset; passive transfer of patient IgG reproduces features in mice. Clinical translation has disappointed (LIPS trial of low-dose IVIG was negative).",
+        "**Autonomic dysfunction**: early reduced sympathetic outflow (warm limb), later adrenoceptor supersensitivity and sympathetic-afferent coupling (cold limb, sympathetically maintained pain).",
+        "**Small-fibre loss** on skin biopsy even in type I.",
+        "**Central sensitisation** and NMDA-mediated wind-up (rationale for ketamine).",
+        "**Cortical reorganisation**: shrinkage and shift of the limb's S1 representation, body-perception disturbance and neglect-like symptoms, motor cortex disinhibition; reverses with recovery (rationale for graded motor imagery).",
+        "**Tissue hypoxia and oxidative stress** from microvascular dysfunction (rationale for free-radical scavengers: DMSO cream, N-acetylcysteine, vitamin C).",
+        "**Genetic** associations with HLA types, especially in dystonic CRPS."
+      ]
+    },
+    {
+      "h": "Treatment ladder",
+      "p": [
+        "The Harden 5th-edition practical guidelines (Pain Medicine 2022) and the UK Royal College of Physicians guidance both centre treatment on **interdisciplinary functional restoration** with four pillars: patient education, pain relief (drugs and procedures), physical rehabilitation and psychological intervention. Escalate early if rehabilitation stalls; a commonly taught rule is to move to the next step if there is no progress in 2-4 weeks."
+      ],
+      "table": {
+        "head": ["Step", "Components", "Evidence note"],
+        "rows": [
+          ["1. Education and rehabilitation", "Explain the diagnosis; desensitisation, oedema control, graded exposure and loading, pacing; graded motor imagery (laterality recognition, imagined movement, mirror therapy); pain exposure therapy", "GMI and mirror therapy: low-quality but consistent positive trials (Moseley; Cacchio in post-stroke CRPS)"],
+          ["2. Pharmacotherapy", "Simple analgesics, neuropathic agents (gabapentin, pregabalin, TCAs, SNRIs); bisphosphonates; early oral prednisolone course; topical DMSO 50% (warm CRPS); N-acetylcysteine (cold CRPS)", "Bisphosphonates have the most consistent RCT evidence; steroids help early inflammatory disease"],
+          ["3. Interventions", "Stellate or lumbar sympathetic blocks (series, if the first gives relief), IV regional blocks (guanethidine: ineffective), continuous brachial plexus or epidural infusion to permit physiotherapy, ketamine infusion", "Sympathetic block evidence weak; guanethidine IVRA not recommended"],
+          ["4. Neuromodulation", "Spinal cord stimulation; DRG stimulation for lower limb; peripheral nerve stimulation for type II", "Kemler 2000; ACCURATE 2017"],
+          ["5. Rarely", "Intrathecal baclofen for CRPS dystonia; sympathectomy (chemical, RF) with caution; amputation is not recommended for pain alone", "Post-sympathectomy neuralgia and recurrence are common"]
+        ]
+      }
+    },
+    {
+      "h": "Drug specifics and the trials to quote",
+      "list": [
+        "**Bisphosphonates**: alendronate, pamidronate, clodronate and neridronate each have positive RCTs; the Italian neridronate trial (Varenna 2013; IV 100 mg x 4) was strongly positive in early CRPS, though later confirmatory trials were less convincing. Mechanism is uncertain (osteoclast inhibition, anti-inflammatory).",
+        "**Corticosteroids**: oral prednisolone about 30-40 mg/day tapered over 2-4 weeks in early, warm CRPS (Christensen 1982; Kalita 2006 in post-stroke CRPS showed prednisolone better than piroxicam). No role in established chronic CRPS.",
+        "**Ketamine**: sub-anaesthetic infusion over several days reduces pain for up to about 11-12 weeks (Sigtermans 2009, Schwartzman 2009) without functional improvement; hepatotoxicity with repeated courses; ASRA/AAPM/ASA 2018 ketamine guidelines give weak support.",
+        "**Gabapentin**: modest effect, mainly on sensory symptoms (van de Vusse 2004).",
+        "**Calcitonin**: conflicting; not routinely recommended.",
+        "**Free-radical scavengers** (Dutch practice): DMSO 50% cream five times daily, N-acetylcysteine 600 mg three times daily.",
+        "**IVIG**: early pilot positive; the definitive LIPS RCT (Goebel 2017) showed no benefit of low-dose IVIG.",
+        "**Opioids**: poor evidence; avoid long-term use.",
+        "**Baclofen intrathecal** for dystonia (van Hilten 2000)."
+      ]
+    },
+    {
+      "h": "Sympathetic blocks and neuromodulation",
+      "list": [
+        "**Sympathetically maintained pain (SMP)** is a feature, not a diagnosis: pain relieved by sympathetic blockade. Not all CRPS is SMP, and SMP is not required for the diagnosis.",
+        "Stellate ganglion block for the upper limb and lumbar sympathetic block for the lower; confirm adequacy by temperature rise and, for stellate, do not rely on Horner's syndrome alone.",
+        "Cochrane review (O'Connell et al. 2016): evidence for local anaesthetic sympathetic blockade is scarce and low quality and does not demonstrate efficacy. Reasonable use: a diagnostic block, then a short series tied to intensive physiotherapy if the first clearly helps.",
+        "**SCS**: Kemler et al. (NEJM 2000) randomised 54 patients with chronic CRPS I to SCS plus physiotherapy or physiotherapy alone; SCS reduced pain at 6 months and 2 years; by 5 years the between-group difference was no longer significant on intention-to-treat, though implanted patients remained satisfied.",
+        "**DRG stimulation**: ACCURATE (Deer et al., Pain 2017), 152 patients with lower-limb CRPS or causalgia: 50% or greater relief at 3 months in 81.2% with DRG stimulation versus 55.7% with tonic SCS, maintained at 12 months; device-related adverse events were more frequent with DRG.",
+        "Psychological assessment and a trial precede implantation."
+      ]
+    },
+    {
+      "h": "Prevention and perioperative management of the patient with CRPS",
+      "list": [
+        "**After fracture**: well-fitting cast, elevation, early finger and shoulder mobilisation, good analgesia; warn the fracture clinic to refer early if pain is disproportionate.",
+        "**Vitamin C**: Zollinger et al. (Lancet 1999; JBJS 2007) found 500 mg daily for 50 days reduced CRPS after wrist fracture; Ekrol et al. (JBJS 2014) found no benefit. It is cheap and safe, so many units still give it; say that the evidence is conflicting.",
+        "**Surgery on a limb with current or previous CRPS**: recurrence risk is real. Delay elective surgery until signs are quiescent where possible; minimise tourniquet time; prefer regional anaesthesia (brachial plexus block or catheter, neuraxial) which gives sympathetic blockade and excellent analgesia; consider perioperative vitamin C; multimodal analgesia; early physiotherapy; follow up.",
+        "**Stroke**: correct shoulder positioning and handling to prevent shoulder-hand syndrome.",
+        "**Children**: lower limb predominance, girls, usually responds to intensive physiotherapy and psychology; invasive procedures are rarely needed."
+      ]
+    },
+    {
+      "h": "Investigations: what they add",
+      "list": [
+        "None is required for diagnosis. They are used to exclude mimics.",
+        "**Three-phase bone scintigraphy**: increased periarticular uptake in the delayed phase in early disease; reasonable specificity, poor sensitivity in chronic CRPS.",
+        "**Plain X-ray**: patchy periarticular osteopenia (Sudeck's atrophy) after weeks.",
+        "**MRI**: marrow oedema, soft-tissue oedema; non-specific; useful to exclude other pathology.",
+        "**Skin temperature** (infrared thermometry) difference over 1 degree C; quantitative sudomotor testing (QSART) in research.",
+        "Nerve conduction studies to identify type II."
+      ]
+    }
+  ],
+  "pearls": [
+    "Recite the Budapest criteria as '3 of 4 symptoms, 2 of 4 signs, plus disproportionate pain and no better explanation'.",
+    "Horner's syndrome after stellate block proves cephalic sympathetic block only; arm temperature rise proves limb sympathectomy.",
+    "IV regional guanethidine does not work (systematic reviews) and should not be offered.",
+    "Physiotherapy is the treatment; blocks and drugs are facilitators. Say this in the first sentence of any management answer.",
+    "For a CRPS patient needing surgery, the keywords are: delay if active, regional technique, short tourniquet, vitamin C (conflicting evidence), early mobilisation.",
+    "Type I versus type II does not change treatment."
+  ],
+  "guidelines": [
+    { "name": "Harden RN et al. Complex Regional Pain Syndrome: Practical Diagnostic and Treatment Guidelines, 5th edition (Pain Medicine)", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/" },
+    { "name": "Goebel A et al. The Valencia consensus-based adaptation of the IASP CRPS diagnostic criteria (Pain)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374712/" },
+    { "name": "IASP CRPS Special Interest Group resource page (accepted criteria and key articles)", "year": "2022", "url": "https://www.iasp-pain.org/group/complex-regional-pain-syndrome/" }
+  ],
+  "videos": [
+    { "title": "CRPS Budapest criteria and examination (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=complex+regional+pain+syndrome+Budapest+criteria+examination+lecture", "kind": "search" },
+    { "title": "Graded motor imagery and mirror therapy for CRPS (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=graded+motor+imagery+mirror+therapy+CRPS", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Complex Regional Pain Syndrome",
+    "Harden RN et al. Pain Medicine 2022 (open access on PMC)",
+    "Bonica's Management of Pain: chapter on complex regional pain syndrome",
+    "BJA Education: article on complex regional pain syndrome",
+    "Royal College of Physicians (UK): Complex regional pain syndrome in adults, guidelines for diagnosis, referral and management (2nd edition, 2018)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What are the Budapest criteria for CRPS?",
+      "framework": "Four statements, four categories, clinical versus research thresholds, validity figures.",
+      "answer": [
+        "The Budapest criteria were adopted by IASP in 2012 to improve the poor specificity of the 1994 criteria.",
+        "One: continuing pain disproportionate to any inciting event.",
+        "Two: at least one symptom in three of four categories: sensory, vasomotor, sudomotor or oedema, and motor or trophic.",
+        "Three: at least one sign at the time of examination in two or more of the same categories.",
+        "Four: no other diagnosis better explains the signs and symptoms.",
+        "For research, symptoms are required in all four categories.",
+        "The clinical criteria have sensitivity about 0.99 and specificity about 0.68. The 2021 Valencia consensus retained them and added a subtype for CRPS with remission of some features."
+      ],
+      "pitfalls": ["Mixing up the thresholds (saying 2 symptoms and 3 signs)", "Listing bone scan as a criterion"],
+      "followups": ["How do type I and type II differ?", "What is CRPS-NOS?", "What conditions mimic CRPS?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 48-year-old woman, 8 weeks after cast removal for a Colles fracture, has a swollen, shiny, exquisitely tender hand that she holds protectively. The orthopaedic surgeon asks for a stellate ganglion block. How will you manage her?",
+      "framework": "Confirm diagnosis and exclude mimics, explain, start rehabilitation and drugs, then place the block in context, with escalation plan.",
+      "answer": [
+        "I confirm CRPS by the Budapest criteria and exclude infection, DVT, malunion, carpal tunnel syndrome and inflammatory arthritis with examination, X-ray and basic blood tests.",
+        "I explain the diagnosis and that the limb is safe to move; fear-avoidance is the enemy.",
+        "I start physiotherapy and occupational therapy the same week: desensitisation, oedema control, active movement, graded motor imagery and mirror therapy.",
+        "Drugs: paracetamol and NSAID, a neuropathic agent such as gabapentin or amitriptyline at night; as this is early, warm CRPS I would give a 2-3 week tapering course of oral prednisolone and consider a bisphosphonate.",
+        "The stellate block is not first-line treatment. If pain prevents physiotherapy after 2-4 weeks, I would do an ultrasound-guided block, document temperature rise and pain relief, and if clearly beneficial repeat as a short series timed before physiotherapy sessions.",
+        "If refractory at 3-6 months, I would consider ketamine infusion and referral for spinal cord stimulation after psychological assessment.",
+        "I monitor with a pain score, range of motion, grip strength and CRPS severity score."
+      ],
+      "pitfalls": ["Doing the block as sole treatment", "Not excluding infection or DVT", "Immobilising the limb"],
+      "followups": ["How will you confirm that your stellate block worked?", "What is the evidence for sympathetic blocks?", "Would vitamin C have prevented this?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Discuss the pathophysiology of CRPS.",
+      "framework": "State it is multifactorial, then peripheral, autonomic, central and immune mechanisms, linking each to a treatment.",
+      "answer": [
+        "CRPS is a multi-mechanism disorder; no single process explains all cases, which is why phenotypes differ.",
+        "Peripheral: an exaggerated inflammatory response with raised cytokines, and neurogenic inflammation from substance P and CGRP producing oedema, warmth and sweating. This is the target of early steroids and perhaps bisphosphonates.",
+        "Small-fibre degeneration is seen even in type I.",
+        "Autonomic: early reduced sympathetic outflow, later adrenoceptor upregulation and coupling between sympathetic efferents and nociceptors, giving a cold limb and sympathetically maintained pain, the rationale for sympathetic blocks.",
+        "Immune: autoantibodies against beta-2 adrenergic and M2 muscarinic receptors in a subset, though IVIG failed in the LIPS trial.",
+        "Central: sensitisation with NMDA involvement, the rationale for ketamine; and cortical reorganisation of S1 and M1 with body-perception disturbance, the rationale for graded motor imagery.",
+        "Microvascular hypoxia and oxidative stress underlie free-radical scavenger therapy; genetic and psychological factors modify susceptibility and outcome."
+      ],
+      "pitfalls": ["Describing it as purely 'sympathetic overactivity'", "Saying it is psychogenic"],
+      "followups": ["Why might ACE inhibitors predispose to CRPS?", "What is sympathetically independent pain?", "Why did IVIG fail?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is the place of neuromodulation in CRPS, and what is the evidence?",
+      "framework": "Indication and timing, SCS evidence (Kemler), DRG evidence (ACCURATE), limitations and Indian context.",
+      "answer": [
+        "Neuromodulation is for CRPS refractory to at least 3-6 months of rehabilitation, drugs and blocks, after psychological assessment and a successful trial.",
+        "Kemler's NEJM 2000 trial showed SCS with physiotherapy reduced pain versus physiotherapy alone at 6 months and 2 years; at 5 years the difference narrowed and was not significant on intention-to-treat, but most implanted patients would repeat the treatment.",
+        "The ACCURATE trial in 2017 compared DRG stimulation with tonic SCS for lower-limb CRPS and causalgia: 81% versus 56% achieved at least 50% relief at 3 months, with less postural variation and more focal coverage, at the cost of more device and procedure-related events.",
+        "Newer waveforms (10 kHz, burst) have observational support in CRPS.",
+        "Limitations: open-label designs, industry funding, lead migration, infection, loss of efficacy, explant.",
+        "In India cost is the main barrier; I would reserve it for carefully selected patients and document outcomes in a registry.",
+        "Intrathecal baclofen has a niche in CRPS-related dystonia."
+      ],
+      "pitfalls": ["Quoting only short-term results", "Offering SCS before adequate rehabilitation"],
+      "followups": ["Why is DRG stimulation suited to foot pain?", "What does a trial of stimulation involve?", "Is a trial always necessary?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient with previous CRPS of the right hand, now quiescent, is listed for carpal tunnel release on the same side. What is your anaesthetic plan?",
+      "framework": "Risk of recurrence, timing, technique, adjuncts, post-operative plan, consent.",
+      "answer": [
+        "Surgery on a limb previously affected carries a meaningful risk of recurrence, so I confirm the indication is firm and that signs have been quiescent; I would defer if CRPS is active.",
+        "I counsel the patient about recurrence and the plan to minimise it and document this.",
+        "Technique: regional anaesthesia, an ultrasound-guided axillary or supraclavicular brachial plexus block, which gives dense analgesia and sympathetic blockade; I would avoid intravenous regional anaesthesia because of tourniquet ischaemia and its lack of post-operative analgesia.",
+        "Ask the surgeon to minimise tourniquet time and pressure and to handle tissue gently.",
+        "Multimodal analgesia: paracetamol, NSAID, and consider perioperative gabapentinoid; vitamin C 500 mg daily for about 50 days is low risk although the evidence is conflicting.",
+        "Post-operatively: avoid tight dressings, elevate, start hand therapy early.",
+        "Review in the pain clinic at 1-2 weeks so recurrence is caught and treated early with steroids and physiotherapy."
+      ],
+      "pitfalls": ["Choosing Bier's block", "No follow-up plan", "Proceeding during active CRPS for elective surgery"],
+      "followups": ["Would you leave a perineural catheter?", "What is the evidence for vitamin C?", "What if the surgery is on the opposite limb?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Orthopaedic residents here often label any painful post-fracture hand as 'RSD' and send it for a block. How would you change that?",
+      "framework": "Identify the gap, build a joint pathway, teach, measure.",
+      "answer": [
+        "The gap is diagnostic imprecision and a block-centred view of treatment.",
+        "I would agree a one-page joint pathway with orthopaedics and physiotherapy: Budapest checklist, exclusion of mimics, same-week physiotherapy referral, first-line drugs, and criteria for pain clinic referral.",
+        "A combined teaching session using two real cases, demonstrating the examination and mirror therapy.",
+        "Place the Budapest checklist in the fracture clinic and plaster room, with advice on cast fit and early finger mobilisation as prevention.",
+        "Offer a fast-track slot in the pain clinic so that referral is easy and early.",
+        "Audit time from symptom onset to diagnosis and to physiotherapy, and proportion meeting criteria, before and after.",
+        "Feed results back at a joint departmental meeting."
+      ],
+      "pitfalls": ["Criticising the other department rather than proposing a shared pathway", "No audit loop"],
+      "followups": ["Which term replaced RSD and why?", "What would your referral criteria be?", "How would you involve physiotherapists who have never done graded motor imagery?"]
+    }
+  ]
+}

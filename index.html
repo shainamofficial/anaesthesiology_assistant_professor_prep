@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anaesthesia Faculty Interview Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#map">
+      <svg viewBox="0 0 40 20" width="40" height="20" aria-hidden="true"><path d="M1 16h6c2 0 2-11 6-11h9c3 0 3 11 6 11h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Faculty Interview Prep<small>Anaesthesiology · Assistant Professor</small></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#map" data-nav="map">Map</a>
+      <a href="#scan" data-nav="scan">Scan</a>
+      <a href="#bank" data-nav="bank">Question bank</a>
+      <a href="#mock" data-nav="mock">Mock interview</a>
+      <a href="#about" data-nav="about">Sources</a>
+    </nav>
+    <div class="search">
+      <label class="sr" for="search-box">Search topics and questions</label>
+      <input id="search-box" type="search" placeholder="Search topics and questions" autocomplete="off">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+  </div>
+</header>
+<main id="view" class="view" tabindex="-1"><p class="loading">Loading the syllabus…</p></main>
+<footer class="foot">
+  <p>Study material for interview preparation. Doses, guideline editions and legal positions must be checked against the current primary source before clinical use. Progress is saved only in this browser.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

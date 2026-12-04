@@ -1,0 +1,272 @@
+{
+  "id": "academic-nmc-regulations",
+  "domain": "academic",
+  "order": 1,
+  "title": "The regulatory frame for a medical teacher",
+  "priority": "must",
+  "summary": "Know who regulates you (NMC and its four boards versus an institute's own Act or rules), which regulation currently fixes faculty eligibility and promotion, and what PGMER 2023 and the PG minimum standards demand of a teaching department.",
+  "highYield": [
+    "**NMC Act 2019** replaced the Indian Medical Council Act 1956; the Commission began functioning on **25 September 2020**. Four autonomous boards: **UGMEB, PGMEB, MARB, EMRB**.",
+    "Faculty eligibility is now governed by the **Medical Institutions (Qualifications of Faculty) Regulations, 2025** (gazetted 30 June 2025; NMC FAQs 28 October 2025), which replaced the **Teachers Eligibility Qualifications (TEQ) Regulations 2022**.",
+    "Promotion needs **two research publications** in the current post, as one of the **first three authors**; only **original papers, meta-analyses, systematic reviews and case series** count. Single case reports, narrative reviews and letters do not.",
+    "Accepted indexing (2025 regulations): **Medline, PubMed Central, Science Citation Index, SCIE, Embase, Scopus, DOAJ**.",
+    "Two courses matter for promotion: **BCBR** (Basic Course in Biomedical Research, the online ICMR-NIE/NPTEL course) and **BCME** (Basic Course in Medical Education at an NMC regional or nodal centre).",
+    "**PGMER 2023** (dated 29 December 2023) replaced PGMER 2000: full-time residency, a mandatory **three-month District Residency Programme**, mandatory courses in research methodology, ethics and cardiac life support, and a thesis that is now marked (20 marks) at the practical examination rather than accepted beforehand.",
+    "**PGMSR-2023** (minimum standards for PG courses) has been amended repeatedly; the version on the NMC site is **amended as on 20 February 2026**: 80% bed occupancy, at least 15% ICU/HDU beds in each PG-training department, digital records, AEBAS attendance, 75% faculty attendance.",
+    "**NEIGRIHMS** is an **autonomous institute under MoHFW** (established 1987, registered as a society under the Meghalaya Societies Registration Act), **affiliated to North Eastern Hill University**. It is **not** an Institute of National Importance, so NMC regulations apply to its courses.",
+    "**INIs** (AIIMS, PGIMER, JIPMER, NIMHANS, SCTIMST) are created by Acts of Parliament, award their own degrees and set their own curricula; admissions are through INI-CET, not NEET-PG.",
+    "**NBEMS** (DNB/DrNB) is an autonomous body under MoHFW, separate from NMC; DNB is recognised as equivalent to MD/MS, including for teaching appointments, subject to the conditions in the faculty regulations."
+  ],
+  "deep": [
+    {
+      "h": "NMC Act 2019: architecture you should be able to draw",
+      "p": [
+        "The National Medical Commission Act, 2019 repealed the Indian Medical Council Act, 1956 and dissolved the Medical Council of India. The Commission sits above four autonomous boards, each with a defined statutory function, and is advised by a Medical Advisory Council on which states and union territories are represented.",
+        "A committee wants to see that you know which board you would actually deal with as faculty. Almost everything a clinical teacher in a PG department touches (faculty eligibility, PG curriculum, PG seats and standards) is issued by the **PGMEB**; inspections and ratings come from **MARB**; conduct and registration from **EMRB**."
+      ],
+      "table": {
+        "head": ["Body", "What it does", "Documents a faculty member meets"],
+        "rows": [
+          ["Under-Graduate Medical Education Board (UGMEB)", "MBBS curriculum, standards and internship", "Graduate Medical Education Regulations 2023; CBME Curriculum 2024 (12 September 2024); UG-MSR 2023 with amendments; Compulsory Rotating Medical Internship Regulations 2021"],
+          ["Post-Graduate Medical Education Board (PGMEB)", "PG and super-specialty education, faculty qualifications", "PGMER 2023; PGMSR-2023 (amended to 20 February 2026); Medical Institutions (Qualifications of Faculty) Regulations 2025"],
+          ["Medical Assessment and Rating Board (MARB)", "Permission for new colleges and seats, assessment, rating, penalties", "Establishment of Medical Institutions, Assessment and Rating Regulations 2023"],
+          ["Ethics and Medical Registration Board (EMRB)", "National Medical Register, professional conduct, appeals from State Medical Councils", "Registration of Medical Practitioners and Licence to Practice Medicine Regulations 2023; conduct regulations (see medico-legal topic: the 2023 conduct regulations are in abeyance, so the 2002 regulations operate)"]
+        ]
+      },
+      "list": [
+        "**NExT** (National Exit Test) is provided for in the Act as a common final-year, licentiate and PG-entry examination. The NExT Regulations were notified in June 2023 but the examination was deferred by public notice in July 2023; NEET-PG conducted by NBEMS continues to be the PG entry route. State the current position as 'deferred' unless you have seen a fresh notification.",
+        "State Medical Councils continue to register practitioners and hear complaints at first instance; appeal lies to the EMRB and then the Commission.",
+        "A 2022-23 draft amendment bill proposed absorbing NBEMS into NMC as a fifth board. It has not, to my knowledge, been enacted: treat NBEMS as a separate autonomous body unless you have seen otherwise."
+      ]
+    },
+    {
+      "h": "Who can be a teacher: the 2025 faculty regulations",
+      "p": [
+        "The **Medical Institutions (Qualifications of Faculty) Regulations, 2025** were notified in the Gazette on 30 June 2025 and replaced the TEQ Regulations 2022 (and its 2023 amendment). NMC issued clarifying FAQs on 28 October 2025. The stated intent was to widen the faculty pool for the rapid expansion of colleges, which is why most of the changes relax entry routes rather than tighten them.",
+        "For a broad-specialty clinical subject the conventional route is unchanged in outline: a recognised MD/MS/DNB, then senior residency in a recognised teaching institution, then appointment as Assistant Professor. The 2025 regulations add lateral routes that a committee may ask you to comment on."
+      ],
+      "list": [
+        "**Conventional route**: recognised postgraduate degree in the subject plus senior residency in a teaching institution (one year under the NMC framework), within the prescribed upper age limit for senior residents.",
+        "**New lateral routes (2025)**: specialists or consultants with a recognised PG degree working in a government hospital of at least **220 beds** can be appointed Assistant Professor with **two years** of such experience without mandatory senior residency (BCBR to be completed within two years of appointment), and Associate Professor with **ten years**.",
+        "**Diploma holders** working as specialists or medical officers in government teaching or NBEMS-recognised government institutions can become Assistant Professor after the stipulated cumulative experience (six years in the notified text; the October 2025 FAQ explains how earlier senior-resident service is counted).",
+        "Experience as **tutor or demonstrator** with a PG qualification counts towards Assistant Professor eligibility.",
+        "Per the 2025 FAQ, faculty of **Anaesthesia**, General Medicine, General Surgery, Orthopaedics and Respiratory Medicine can move directly as faculty into **Emergency Medicine**, and prior service counts for promotion there. This is directly relevant if the institute is building an emergency department.",
+        "**Central institutes are stricter than the NMC floor.** AIIMS-pattern recruitment rules, which institutes such as NEIGRIHMS broadly follow, ask for **three years of teaching or research experience after MD/MS** for Assistant Professor. Read the institute's own advertisement and recruitment rules: NMC sets the minimum, the employer may set more."
+      ]
+    },
+    {
+      "h": "Promotion: publications, BCBR and BCME",
+      "p": [
+        "Under the 2025 regulations a 'research publication' means **only original papers, meta-analyses, systematic reviews and case series** published in journals indexed in **Medline, PubMed Central, Science Citation Index, Science Citation Index Expanded, Embase, Scopus or the Directory of Open Access Journals**. The candidate must be among the **first three authors**. The corresponding-author route that existed in earlier versions is not the operative test; position in the first three is."
+      ],
+      "table": {
+        "head": ["Step", "NMC requirement (2025 regulations, broad specialty)", "Comment"],
+        "rows": [
+          ["Assistant Professor to Associate Professor", "Four years as Assistant Professor; at least two research publications after becoming Assistant Professor, among first three authors; BCBR; BCME for subjects taught at undergraduate level", "Anaesthesiology is a UG subject, so BCME applies"],
+          ["Associate Professor to Professor", "Three years as Associate Professor; at least two research publications after becoming Associate Professor, among first three authors", "Publications from the earlier post do not carry forward"],
+          ["Central autonomous institutes", "Institute's own Assessment Promotion Scheme (Assistant, Associate, Additional, Professor) with a standing selection committee", "Requirements are in the institute's rules, not the NMC regulation; ask the establishment section"]
+        ]
+      },
+      "list": [
+        "**BCBR**: the Basic Course in Biomedical Research, an online course run by ICMR-National Institute of Epidemiology on the SWAYAM/NPTEL platform with a proctored examination. It is also mandatory for PG students under PGMER 2023.",
+        "**BCME**: the Basic Course in Medical Education, the successor to the revised Basic Course Workshop, run by NMC regional and nodal centres through the college Medical Education Unit. The earlier training structure also included the **Curriculum Implementation Support Programme (CISP)** and the one-year **Advance Course in Medical Education (ACME)**; FAIMER fellowships are an additional, non-mandatory credential.",
+        "Practical traps: a journal that appears in a PubMed search is not necessarily Medline or PMC indexed (check the NLM Catalog); indexing must hold in the year of publication; a fourth-author paper earns no credit however good the journal.",
+        "A July 2026 NMC public notice directs individuals to their institution or university for eligibility determinations rather than seeking certificates from NMC."
+      ]
+    },
+    {
+      "h": "PGMER 2023: what changed for the PG teacher",
+      "p": [
+        "The Post-Graduate Medical Education Regulations, 2023 (dated 29 December 2023; FAQs 10 April 2024) replaced PGMER 2000. A committee asks about it because it changed how residents are admitted, trained, posted and examined, and therefore what a guide and a department must organise."
+      ],
+      "list": [
+        "**Admission** only through the national entrance examination and common online counselling; no direct college-level admissions.",
+        "**Full-time residency** with 'reasonable working hours', a weekly off subject to exigencies, and defined leave. Residents must attend at least 80% of training in each term.",
+        "**District Residency Programme (DRP)**: a mandatory three-month rotation in a district hospital or district health system during the **third, fourth or fifth semester** (third semester for those admitted after a diploma). Satisfactory completion is a prerequisite for the final examination.",
+        "**Mandatory courses**: research methodology (BCBR, expected in the first year), ethics, and cardiac life support skills (BLS and ACLS). The April 2024 FAQ states that students admitted from 2021 onwards must complete the ethics and life-support courses before the examination, and that the college's Academic Cell designs and conducts them until further direction.",
+        "**Thesis**: still compulsory ('all broad-specialty and super-specialty students will do thesis related research and will write thesis'), submitted through the HoD and Dean, but no longer pre-accepted by three examiners. It carries **20 marks** (5% of clinical/practical and viva marks) and is evaluated with a viva by the **external examiner from outside the state** during the practical examination. The regulation does not set a separate pass mark for the thesis component, a point that has drawn published criticism.",
+        "**Competency-based training**: subject curricula are the NMC 'Guidelines for competency based postgraduate training programme'; log book and periodic formative assessment are required.",
+        "**Standards**: PG seats are tied to faculty strength, beds, clinical load and facilities set out in PGMSR-2023."
+      ]
+    },
+    {
+      "h": "Minimum standards for a department of anaesthesiology running MD seats",
+      "p": [
+        "The governing text is **PGMSR-2023** issued by PGMEB (first issued January 2024, amended August 2024 and January 2025; the version on the NMC website is 'amended as on 20.02.2026'). Do not quote seat-to-faculty numbers from memory in an interview: say that they are specified in the current PGMSR and that you would check the version in force. What you can state with confidence are the general obligations added by the 2026 amendment and the functional requirements of an anaesthesia department."
+      ],
+      "list": [
+        "**Institution-wide (February 2026 amendment)**: at least **80% bed occupancy** through the year; at least **15% of beds in each PG-training department as ICU or HDU beds**; digital patient records with ICD coding; digital library and seminar hall able to relay live OT feeds; **AEBAS** biometric attendance for faculty, senior and junior residents; faculty to be full time with **75% attendance** and no private practice during college hours; monthly website disclosure of faculty, students and clinical statistics; CCTV at prescribed locations.",
+        "**Faculty and seats**: PG intake is calculated from the number of recognised PG teachers and their designation, and from clinical workload. For anaesthesiology the workload is operative load and OT tables, ICU and pain services rather than own beds.",
+        "**Clinical spread a department must demonstrate**: general and super-specialty theatres, obstetric and emergency theatres, a pre-anaesthesia clinic, post-anaesthesia care unit, intensive care, acute and chronic pain services, and anaesthesia outside the theatre (radiology, endoscopy, MRI).",
+        "**Equipment a reviewer looks for**: anaesthesia workstations with agent and gas monitoring, capnography and pulse oximetry at every location, a stocked difficult-airway trolley including videolaryngoscope and flexible bronchoscope, ultrasound for regional and vascular access, nerve stimulator and neuromuscular monitor, defibrillator, infusion pumps, warming devices, blood gas analysis, and a skills laboratory.",
+        "**Academic infrastructure**: departmental library and seminar room, museum of equipment, a written teaching schedule, log books, records of formative assessment, thesis register, and morbidity-mortality minutes."
+      ]
+    },
+    {
+      "h": "DNB/NBEMS versus MD/MS",
+      "table": {
+        "head": ["Feature", "MD/MS", "DNB/DrNB"],
+        "rows": [
+          ["Regulator and awarding body", "NMC regulates; degree awarded by the affiliating university (or by the institute itself if INI or deemed university)", "National Board of Examinations in Medical Sciences, an autonomous body under MoHFW (society established 1975)"],
+          ["Training sites", "Medical colleges and teaching institutions", "Accredited hospitals, including government district and private corporate hospitals, and some medical colleges"],
+          ["Exit examination", "University examination with internal and external examiners", "Centralised national theory examination and centralised practical assessment; historically lower pass rates"],
+          ["Thesis and curriculum", "NMC competency-based curriculum; university thesis", "NBEMS curriculum; thesis protocol and thesis assessed centrally by NBEMS"],
+          ["Recognition", "Recognised under the NMC Act", "Recognised as equivalent to the corresponding MD/MS/DM/MCh; for teaching posts the faculty regulations may attach conditions related to the training hospital, so check the 2025 text for the candidate's own case"]
+        ]
+      },
+      "p": [
+        "A balanced opinion for the committee: DNB widened PG capacity using non-teaching hospitals and has a rigorous, uniform exit examination; MD training usually offers a more structured academic programme, UG teaching exposure and research supervision. As faculty you may also be asked to be an NBEMS examiner or thesis assessor, and central institutes often host both streams of trainees."
+      ]
+    },
+    {
+      "h": "Institute of National Importance versus NMC-governed institute: where NEIGRIHMS sits",
+      "table": {
+        "head": ["Feature", "Institute of National Importance", "NEIGRIHMS (autonomous institute under MoHFW)", "State or private medical college"],
+        "rows": [
+          ["Legal basis", "Act of Parliament (AIIMS Act 1956 as amended, PGIMER Act 1966, JIPMER Act 2008, NIMHANS Act 2012, SCTIMST Act 1980)", "Society registered under the Meghalaya Societies Registration Act; established 1987; funded by the Ministry of Health and Family Welfare", "State government or trust/society/company; NMC permission"],
+          ["Degrees", "Awards its own degrees", "Degrees awarded through North Eastern Hill University (NEHU), a central university", "Affiliating health university"],
+          ["Curriculum and examinations", "Own academic committee and governing body; not bound by NMC curriculum regulations", "NMC regulations (GMER 2023, CBME 2024, PGMER 2023, PGMSR, faculty regulations) and NEHU ordinances", "NMC regulations and university rules"],
+          ["Admissions", "MBBS via NEET-UG; PG via INI-CET; super-specialty via INI-SS", "NEET-UG, NEET-PG and NEET-SS counselling", "NEET-UG, NEET-PG"],
+          ["Governance", "Institute Body, Governing Body, Standing Finance, Academic and Selection Committees", "Governing Council and committees under the society's rules, with MoHFW at the apex; Director as chief executive (confirm current composition from the annual report)", "Dean/Principal under state department or management"],
+          ["Faculty service rules", "Institute regulations; Assessment Promotion Scheme", "Institute recruitment rules on the AIIMS pattern with central pay scales; also must satisfy NMC faculty norms for seat recognition", "State service rules or management; NMC norms"]
+        ]
+      },
+      "p": [
+        "The committed interview line is: 'NEIGRIHMS is a centrally funded autonomous institute under the Ministry of Health and Family Welfare, not an Institute of National Importance. Its MBBS, MD/MS and DM/MCh courses are therefore under NMC regulation and its degrees come through NEHU, while its service conditions follow central-institute rules.' Proposals to upgrade its status have been discussed publicly over the years; do not assert a change unless you have seen the notification."
+      ]
+    }
+  ],
+  "pearls": [
+    "Name the regulation by its current title: 'Medical Institutions (Qualifications of Faculty) Regulations, 2025'. Saying 'TEQ 2022' in December 2026 signals that you have not read the rules that govern your own promotion.",
+    "A single case report no longer counts for promotion; a case series does. Narrative reviews do not count; systematic reviews do.",
+    "PGMER 2023 did not abolish the thesis. It abolished prior acceptance by three examiners and moved evaluation into the practical examination for 20 marks.",
+    "NMC sets a floor. A central institute's recruitment rules can demand more (for example three years' post-MD experience for Assistant Professor), and the committee is applying the institute's rules.",
+    "Never call NEIGRIHMS an INI. It is an autonomous MoHFW institute affiliated to NEHU and inspected by NMC.",
+    "NMC documents are amended frequently (PGMSR has had four versions in about two years). The safe phrase is 'as per the version currently on the NMC website'."
+  ],
+  "guidelines": [
+    { "name": "National Medical Commission: Rules and Regulations index (all boards)", "year": "2026", "url": "https://nmc.org.in/page/rules-regulations-rules-regulations-nmc" },
+    { "name": "NMC PGMEB: Medical Institutions (Qualifications of Faculty) Regulations", "year": "2025", "url": "https://nmc.org.in/rules-regulation-nmc/11/file" },
+    { "name": "NMC PGMEB: FAQs on Medical Institutions (Qualifications of Faculty) Regulations 2025", "year": "2025", "url": "https://nmc.org.in/rules-regulation-nmc/12/file" },
+    { "name": "NMC PGMEB: Post-Graduate Medical Education Regulations (PGMER)", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/13/file" },
+    { "name": "NMC PGMEB: FAQs on PGMER 2023", "year": "2024", "url": "https://nmc.org.in/rules-regulation-nmc/14/file" },
+    { "name": "NMC PGMEB: Minimum Standards of Requirements for Post-Graduate Courses 2023 (amended as on 20.02.2026)", "year": "2026", "url": "https://nmc.org.in/rules-regulation-nmc/52/file" }
+  ],
+  "videos": [
+    { "title": "NMC faculty qualification regulations 2025 explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NMC+Medical+Institutions+Qualifications+of+Faculty+Regulations+2025", "kind": "search" },
+    { "title": "PGMER 2023 key changes and District Residency Programme", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PGMER+2023+district+residency+programme+explained", "kind": "search" }
+  ],
+  "reading": [
+    "Mahajan R. Postgraduate Medical Education Regulations 2023: A Critical Review. Int J Appl Basic Med Res 2024 (open access, PMC10947754)",
+    "Mahajan R. Confusion surrounding the mandatory requirement of thesis submission: review of the PGMER of the NMC. Int J Appl Basic Med Res 2025 (open access, PMC12054657)",
+    "The National Medical Commission Act, 2019 (bare act; read sections on the Commission, the four autonomous boards and recognition of qualifications)",
+    "NEIGRIHMS Annual Report and recruitment rules (institute website) for governance structure and the Assessment Promotion Scheme",
+    "NMC PGMEB public notices page for amendments after February 2026"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Who regulates medical education in this country today, and how is that body organised?",
+      "framework": "Statute, then structure (Commission, four boards, advisory council), then what each board issues that affects a teacher, then one current issue.",
+      "answer": [
+        "Medical education is regulated by the National Medical Commission, constituted under the NMC Act 2019, which replaced the Medical Council of India and the 1956 Act; it has functioned since 25 September 2020.",
+        "It has four autonomous boards: the Under-Graduate and Post-Graduate Medical Education Boards, the Medical Assessment and Rating Board, and the Ethics and Medical Registration Board, with a Medical Advisory Council representing the states.",
+        "UGMEB issues the Graduate Medical Education Regulations 2023 and the CBME curriculum; PGMEB issues PGMER 2023, the PG minimum standards and the faculty qualification regulations.",
+        "MARB grants permissions, inspects and rates colleges; EMRB maintains the National Medical Register and deals with professional conduct and appeals from State Medical Councils.",
+        "Institutes of National Importance are outside this curriculum framework because their own Acts empower them to award degrees.",
+        "NBEMS, which conducts NEET-PG and awards DNB, is a separate autonomous body under the Ministry.",
+        "A current issue is the National Exit Test: provided for in the Act, regulations notified in 2023, but implementation deferred."
+      ],
+      "pitfalls": ["Calling the regulator 'MCI'", "Not being able to name all four boards", "Saying NBEMS is a board of NMC"],
+      "followups": ["Which board would inspect this department for an increase in MD seats?", "What is the status of NExT?", "Where does a patient appeal against a State Medical Council decision?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the present NMC requirements for your promotion from Assistant Professor to Associate Professor?",
+      "framework": "Name the regulation, then service, publications (type, index, author position), courses, and finally the distinction between NMC norms and the institute's own promotion scheme.",
+      "answer": [
+        "The governing document is the Medical Institutions (Qualifications of Faculty) Regulations 2025, notified on 30 June 2025, which replaced the TEQ Regulations 2022.",
+        "For a broad specialty it requires four years as Assistant Professor in a recognised institution.",
+        "I need at least two research publications after joining as Assistant Professor, and I must be among the first three authors.",
+        "Only original papers, meta-analyses, systematic reviews and case series count, in journals indexed in Medline, PubMed Central, Science Citation Index, SCIE, Embase, Scopus or DOAJ.",
+        "I must have completed the Basic Course in Biomedical Research and, because anaesthesiology is taught to undergraduates, the Basic Course in Medical Education.",
+        "From Associate Professor to Professor it is three years and two further publications in that post.",
+        "In a central autonomous institute my actual promotion is decided under the institute's Assessment Promotion Scheme by a selection committee, which looks at teaching, research output, grants and service in addition to these minimums.",
+        "My plan is therefore to register a prospective study and a systematic review in my first year and to complete BCME at the first available cycle."
+      ],
+      "pitfalls": ["Counting case reports or letters", "Quoting four publications or 'corresponding author' rules from older versions", "Ignoring the institute's own promotion scheme"],
+      "followups": ["Is Scopus indexing enough?", "How will you verify that a journal is truly indexed?", "What is BCME and who conducts it?", "Have you completed BCBR?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Is NEIGRIHMS an Institute of National Importance? How does that affect the way we run our MD programme?",
+      "framework": "Answer the status question directly, then walk through the consequences: degree, curriculum, admissions, inspections, faculty rules.",
+      "answer": [
+        "No. NEIGRIHMS is an autonomous institute under the Ministry of Health and Family Welfare, established in 1987 and registered as a society; it is not created by an Act of Parliament.",
+        "Its degrees are awarded through North Eastern Hill University, so university ordinances govern examinations.",
+        "Its courses fall under NMC regulations: PGMER 2023, the NMC competency-based MD Anaesthesiology curriculum, PGMSR-2023 for seats, and the 2025 faculty regulations.",
+        "MD admissions therefore come through NEET-PG counselling, not INI-CET.",
+        "Our residents must complete the three-month District Residency Programme, BCBR, and the ethics and life-support courses, which an INI can choose not to mandate.",
+        "The department is open to MARB assessment, so faculty attendance on AEBAS, clinical workload data and the monthly website disclosures must be kept current.",
+        "Service conditions and promotion, however, follow the institute's central-pattern rules, so faculty live under two frameworks at once.",
+        "The practical advantage is central funding with a regional mandate; the constraint is less curricular freedom than an INI."
+      ],
+      "pitfalls": ["Stating that NEIGRIHMS is an INI or awards its own degrees", "Not knowing the affiliating university", "Being unable to name one concrete consequence for residents"],
+      "followups": ["Name the INIs for medical education.", "What would change if the institute were made an INI?", "Who heads the institute's governing structure?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What did PGMER 2023 change, and what do you think of the changes to the thesis?",
+      "framework": "List the headline changes, then give a committed opinion on the thesis with one advantage, one risk and what you would do locally.",
+      "answer": [
+        "PGMER 2023, dated 29 December 2023, replaced the 2000 regulations.",
+        "Admission is only through the national examination and common online counselling.",
+        "Residents are full-time with defined leave and a weekly off, and need 80% attendance each term.",
+        "A three-month District Residency Programme in the third, fourth or fifth semester is mandatory.",
+        "Courses in research methodology, ethics and cardiac life support are mandatory.",
+        "The thesis remains compulsory but is no longer sent to three examiners for acceptance six months before the examination; it carries 20 marks and is assessed with a viva by the external examiner from outside the state at the practical.",
+        "The advantage is that a delayed thesis no longer blocks a resident from the examination; the risk is that with no pass mark for that component a poor thesis has little consequence.",
+        "My response as a guide is to protect quality locally: protocol presentation within six months, scientific and ethics review, CTRI registration where applicable, six-monthly progress review and a departmental pre-submission defence."
+      ],
+      "pitfalls": ["Saying the thesis is now optional", "Giving DRP timing wrongly", "Offering no opinion"],
+      "followups": ["How would you keep the theatre list running when two residents are away on DRP?", "Who conducts the ethics course?", "How many marks does the thesis carry?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "NMC has opened faculty posts to non-teaching government specialists and relaxed several norms in 2025. Is this good for medical education?",
+      "framework": "State the change, the reason, the benefit, the risk, and a constructive position on safeguarding quality.",
+      "answer": [
+        "The 2025 regulations allow specialists from government hospitals of at least 220 beds to become Assistant Professor after two years and Associate Professor after ten, relax entry for diploma holders, and count tutor and demonstrator experience.",
+        "The driver is arithmetic: the number of colleges and seats has grown faster than the supply of trained teachers, and faculty shortage was the commonest deficiency at assessment.",
+        "The benefit is that experienced clinicians with a large caseload enter teaching, particularly in new and district-attached colleges.",
+        "The risk is that clinical seniority is not the same as competence in teaching, assessment or research supervision, and promotion still needs publications that such entrants may not have been trained to produce.",
+        "So the relaxation is defensible only if it is paired with faculty development: BCBR within two years as mandated, BCME early, mentoring by established departments, and peer observation of teaching.",
+        "A central institute like this one can act as a hub: run BCME, simulation instructor courses and research methodology workshops for new colleges in the region.",
+        "My position: widen the door, but hold everyone who enters to the same outcomes in teaching quality and scholarship."
+      ],
+      "pitfalls": ["Dismissing lateral entrants as inferior", "Uncritical approval without mentioning quality safeguards", "Not knowing the 220-bed and two-year figures"],
+      "followups": ["How would you mentor a new medical college in Meghalaya or a neighbouring state?", "Should publications be mandatory for promotion at all?", "What is the difference between BCME and ACME?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A DNB candidate and an MD candidate both apply for senior residency here. Are the qualifications equivalent? What are the differences in training?",
+      "framework": "Legal equivalence first, then differences in regulator, sites, examination and exposure, then how you would treat them as a trainer.",
+      "answer": [
+        "Legally, DNB awarded by NBEMS is a recognised qualification equivalent to MD for employment and teaching, subject to any conditions in the current faculty regulations.",
+        "MD is regulated by NMC and awarded by a university after training in a medical college; DNB is awarded by NBEMS after training in an accredited hospital, which may not be a teaching institution.",
+        "DNB has a centralised national theory and practical examination with centrally assessed thesis; MD has a university examination with internal and external examiners.",
+        "MD trainees usually have more undergraduate teaching exposure and a structured academic timetable; DNB trainees in large hospitals may have strong subspecialty or private-sector case exposure.",
+        "For selection I would judge the individual: logbook breadth, performance in a structured viva and skills assessment, and referees.",
+        "After selection I would map gaps for each person, for example teaching skills or particular subspecialty exposure, and plan rotations accordingly."
+      ],
+      "pitfalls": ["Declaring one qualification inferior", "Not knowing NBEMS is separate from NMC", "Ignoring the regulation's conditions for teaching eligibility"],
+      "followups": ["Who conducts NEET-PG?", "Would you be willing to act as an NBEMS thesis assessor?", "What is DrNB?"]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": "academic-procurement-equipment",
+  "domain": "academic",
+  "order": 12,
+  "title": "Equipment and procurement in a government institute",
+  "priority": "must",
+  "summary": "A faculty member is an indenter and a technical-committee member from day one: know the General Financial Rules route for any purchase, how to write a specification that survives audit, and how equipment is maintained and condemned.",
+  "highYield": [
+    "Public procurement in central institutes follows the **General Financial Rules 2017** (Ministry of Finance, Department of Expenditure) and the Manual for Procurement of Goods; the guiding principles are efficiency, economy, transparency, fair treatment of bidders and promotion of competition.",
+    "**GeM** (Government e-Marketplace) is mandatory for goods and services available on it (Rule 149). After the July 2024 amendment: direct purchase up to Rs 50,000; up to Rs 10 lakh by comparison among at least three sellers of different manufacturers (L1) or bidding; above Rs 10 lakh mandatory e-bidding or reverse auction.",
+    "Off-GeM thresholds after the July 2024 amendment: purchase without quotation up to Rs 50,000 (Rule 154); Local Purchase Committee Rs 50,000 to Rs 5 lakh (Rule 155); Limited Tender Enquiry up to Rs 50 lakh (Rule 162); Advertised (open) Tender Enquiry Rs 50 lakh and above (Rule 161).",
+    "Single tender is allowed only for a proprietary article (with a signed Proprietary Article Certificate), genuine emergency, or standardisation (Rule 166); it is the route auditors scrutinise most.",
+    "High-value equipment uses the **two-bid system**: technical bids are opened and evaluated first; price bids are opened only for technically responsive bidders; award goes to the lowest responsive bidder (L1).",
+    "Specifications must be generic, functional and measurable, with no brand names or restrictive features; they are finalised by a technical specification committee, not by the indenter alone.",
+    "Warranty is followed by **CMC** (comprehensive: labour plus spares) or **AMC** (labour only, spares extra); CMC rates should be quoted in the original tender and included in bid comparison.",
+    "Make-in-India preference (Public Procurement (Preference to Make in India) Order, 2017): Class-I local suppliers (local content 50% or more) get purchase preference; global tender enquiry below Rs 200 crore needs special approval.",
+    "Condemnation needs a committee, a survey report with history and cost of repair versus replacement, entry in the register of unserviceable stores (Form GFR 10), and disposal by auction or e-waste rules; nothing is simply thrown away.",
+    "Medical oxygen is a drug under the Drugs and Cosmetics Act; bulk liquid oxygen storage needs a PESO licence; pipeline systems follow ISO 7396-1 or HTM 02-01, and the anaesthesiologist is the clinical user who must be able to manage a pipeline failure."
+  ],
+  "deep": [
+    {
+      "h": "From clinical need to installed machine: the pathway",
+      "list": [
+        "**Need assessment and indent**: justification (workload, existing equipment age and downtime, clinical benefit), approximate cost from budgetary quotations, recurring costs, space and utilities. The indent goes through the HOD.",
+        "**Administrative approval and expenditure sanction** from the competent authority under the delegation of financial powers; availability of budget under the correct head (capital versus revenue) is certified.",
+        "**Specification**: drafted by the user department, vetted by a technical specification committee with an outside expert and biomedical engineering; uploaded for pre-bid comments where applicable.",
+        "**Mode of procurement** chosen by estimated value and availability on GeM (see table).",
+        "**Bid evaluation**: technical evaluation committee prepares a compliance statement against each specification clause, may call for demonstration; price bids of responsive bidders are opened and a comparative statement prepared; L1 is recommended.",
+        "**Purchase order, delivery, installation and inspection**: a receiving committee checks against the order; equipment is entered in the asset register; payment is released after satisfactory installation and training.",
+        "**Life-cycle**: warranty, then CMC or AMC, log book, calibration, and finally condemnation and replacement."
+      ],
+      "p": [
+        "Splitting a purchase to bring it under a lower threshold is specifically prohibited and is a classic audit objection."
+      ]
+    },
+    {
+      "h": "Tender types and thresholds (GFR 2017 as amended in July 2024)",
+      "table": {
+        "head": ["Mode", "Rule", "Value band", "Key points"],
+        "rows": [
+          ["GeM direct purchase", "149", "Up to Rs 50,000", "Any available seller meeting quality, specification and delivery period"],
+          ["GeM L1 comparison or bidding", "149", "Above Rs 50,000 up to Rs 10 lakh", "Lowest price among at least three sellers of different manufacturers; bidding or reverse auction tools may be used"],
+          ["GeM e-bid or reverse auction", "149", "Above Rs 10 lakh", "Mandatory bidding"],
+          ["Purchase without quotation", "154", "Up to Rs 50,000", "Certificate by the competent authority that goods are of requisite quality and bought at a reasonable price"],
+          ["Local Purchase Committee", "155", "Above Rs 50,000 up to Rs 5 lakh", "Committee of three members surveys the market and certifies reasonableness; used when the item is not on GeM"],
+          ["Limited Tender Enquiry", "162", "Up to Rs 50 lakh", "Sent to registered suppliers, normally more than three"],
+          ["Advertised (Open) Tender Enquiry", "161", "Rs 50 lakh and above", "Published on the Central Public Procurement Portal and GeM; widest competition"],
+          ["Single Tender Enquiry", "166", "Any", "Proprietary article certificate, emergency, or standardisation; reasons recorded and approved"],
+          ["Global Tender Enquiry", "161", "Restricted", "Not permitted up to Rs 200 crore without prior approval of the competent authority"]
+        ]
+      },
+      "p": [
+        "Thresholds are revised by Office Memoranda of the Department of Expenditure; say 'as per the 2024 amendment' and check the institute's own purchase manual, because autonomous institutes may adopt GFR with delegated variations.",
+        "Other terms worth knowing: earnest money deposit or bid security (waived for MSEs and start-ups against a bid-securing declaration), performance security, rate contract, buy-back, and the integrity pact for high-value contracts."
+      ]
+    },
+    {
+      "h": "Writing specifications and the comparative statement",
+      "list": [
+        "Start from the clinical function ('delivers volume- and pressure-controlled ventilation with tidal volumes from 20 mL, suitable for neonates to adults') rather than a feature copied from one brochure.",
+        "Each clause must be verifiable: range, accuracy, standard complied with (for an anaesthesia workstation, the particular standard ISO 80601-2-13; electrical safety IEC 60601-1), regulatory status (CDSCO registration or licence under the Medical Devices Rules 2017; US FDA or CE where relevant, without making foreign certification an exclusion that defeats domestic bidders).",
+        "Separate **essential** from **desirable** features; only essential clauses determine responsiveness.",
+        "Include the things that are forgotten: accessories and consumables with rates frozen for five to ten years, warranty period, CMC rates for the following years, guaranteed uptime (commonly 95%) with penalty, training of doctors, nurses and technicians, spares availability for ten years, site preparation.",
+        "The technical comparative statement lists every clause against every bidder with 'complies / does not comply' and the document page; deviations are recorded with reasons. The financial comparative statement compares total cost including taxes, consumables and CMC over the life cycle, not the sticker price alone.",
+        "Conflict of interest must be declared; committee members should not report to each other for high-value purchases; all communication with vendors goes through the stores or purchase section."
+      ]
+    },
+    {
+      "h": "Maintenance, registers and condemnation",
+      "list": [
+        "**Warranty** then **CMC** (labour and all spares, preferred for anaesthesia workstations, ventilators and monitors) or **AMC** (labour only). Typical CMC cost is a single-digit percentage of the purchase price per year; it is negotiated at tender stage.",
+        "Each machine has a **log book or history sheet**: installation date, breakdowns, downtime, repairs, calibration, preventive maintenance visits. This is the evidence for both CMC payment and eventual condemnation.",
+        "Stock registers: fixed assets are entered in the register of fixed assets (Form GFR 22) and consumables in the stock register of consumables (Form GFR 23); physical verification of stores is done at least once a year by an officer other than the custodian.",
+        "The department maintains an indent book, an expendable and non-expendable stock ledger, and an issue register; the faculty in charge of stores signs entries and is accountable for discrepancies.",
+        "**Condemnation**: proposal with age, expected life, cumulative repair cost, non-availability of spares or a 'beyond economical repair' certificate from the manufacturer or biomedical engineer; a condemnation committee inspects; the item is entered in the report of surplus, obsolete and unserviceable stores (Form GFR 10); disposal is by auction or through e-waste and biomedical-waste rules; the asset register is updated.",
+        "Adverse events or malfunction of devices should be reported to the **Materiovigilance Programme of India** (Indian Pharmacopoeia Commission)."
+      ]
+    },
+    {
+      "h": "Costing a new service",
+      "p": [
+        "A proposal for, say, an ultrasound-guided regional anaesthesia service or a pain intervention suite needs a short business case: clinical need with local data, capital cost, recurring cost, staffing, expected volume, and benefits."
+      ],
+      "list": [
+        "**Capital (non-recurring)**: equipment, installation, civil and electrical work, furniture.",
+        "**Recurring**: consumables per case, CMC, salaries (or proportion of existing staff time), utilities, training.",
+        "**Cost per case** = (annualised capital cost + annual recurring cost) divided by expected annual cases. Annualise capital over the expected life (commonly 7 to 10 years for major equipment).",
+        "**Offsets**: user charges where applicable, PM-JAY or state-scheme package reimbursement, reduced length of stay or ICU use, avoided referrals.",
+        "State the funding route: institute plan budget, a project or extramural grant, or a scheme such as PM-ABHIM for critical care infrastructure."
+      ]
+    },
+    {
+      "h": "Anaesthesia equipment standards and daily maintenance",
+      "list": [
+        "Minimum monitoring (ISA standards; Association of Anaesthetists 2021 monitoring recommendations): clinical observation, pulse oximetry, non-invasive blood pressure, ECG, capnography for every general anaesthetic and for sedation where verbal contact is lost, airway pressure, inspired oxygen and agent analysis, temperature, and quantitative neuromuscular monitoring when relaxants are used.",
+        "Workstation safety features to quote: pin index and diameter index safety systems, non-interchangeable screw thread (NIST) or quick-connect probes, oxygen failure warning and hypoxic guard, vaporiser interlock, pressure relief, oxygen analyser, and a self-inflating bag and independent oxygen cylinder on every machine.",
+        "Pre-use check every session (Association of Anaesthetists machine checklist; manufacturer's automated self-test is not a substitute for checking the alternative means of ventilation, suction and the breathing system).",
+        "Planned preventive maintenance by the vendor at the specified interval, vaporiser calibration and leak test, electrical safety testing, and battery checks for transport monitors and defibrillators.",
+        "Regulation: all medical devices are regulated under the Medical Devices Rules 2017 with risk classes A to D; radiation-emitting equipment needs AERB licensing."
+      ]
+    },
+    {
+      "h": "Medical gas pipeline and oxygen plant oversight",
+      "list": [
+        "**Sources**: vacuum-insulated evaporator (liquid oxygen at about minus 183 degrees C; one litre of liquid yields roughly 840 to 860 litres of gas), cylinder manifold with automatic changeover as reserve, and PSA plants (zeolite molecular sieve producing 'Oxygen 93', about 93 plus or minus 3 per cent, which has its own Indian Pharmacopoeia monograph).",
+        "**Standards and law**: pipeline design and testing to ISO 7396-1 or UK HTM 02-01; cylinder colour coding to IS 3933 or ISO 32; storage of liquid oxygen licensed by PESO under the Static and Mobile Pressure Vessels (Unfired) Rules and cylinders under the Gas Cylinders Rules; medical oxygen is a licensed drug.",
+        "**Pipeline pressure** about 4 bar (400 kPa) at the terminal outlet; area valve service units isolate zones; local and central alarms signal low and high pressure.",
+        "**Committee**: a medical gas committee (hospital engineer, biomedical engineer, anaesthesiologist, pharmacist as quality controller, nursing, administration) with a permit-to-work system for any pipeline work. After any modification, identity and purity are tested at every outlet before clinical use; cross-connection is a recognised cause of death.",
+        "**Anaesthesiologist's role**: user representative, daily demand estimation, contingency plan, and training staff in the pipeline-failure drill (open the machine cylinder, disconnect the pipeline hose, use low flows, ventilate by hand if the ventilator is gas-driven, inform engineering, check other areas).",
+        "Post-COVID expectations: an oxygen audit committee, daily stock and consumption records, buffer stock, and rational-use protocols."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'how will you buy a videolaryngoscope costing Rs 8 lakh', the first sentence is 'I will check whether it is available on GeM'.",
+    "L1 means lowest among technically responsive bidders; a strong specification, not a preference recorded later, is how you obtain quality.",
+    "A Proprietary Article Certificate is a personal certification that no other make is acceptable; sign one only when it is true.",
+    "CMC covers spares, AMC does not; ventilators and workstations should go on CMC.",
+    "PSA oxygen is about 93%: remember this when interpreting oxygen analyser readings and when calibrating older machines.",
+    "Thresholds change by Office Memorandum: quote the year of the amendment you are citing."
+  ],
+  "guidelines": [
+    { "name": "Ministry of Finance, Department of Expenditure: General Financial Rules 2017 (updated up to 31 July 2024)", "year": "2024", "url": "https://doe.gov.in/files/circulars_document/FInal_GFR_upto_31_07_2024.pdf" },
+    { "name": "Department of Expenditure Office Memorandum: Amendment in General Financial Rules 2017 (revised thresholds)", "year": "2024", "url": "https://mowr.nic.in/core/Circulars/2024/IFD_11-07-2024_14.pdf" }
+  ],
+  "videos": [
+    { "title": "GFR 2017 procurement of goods: GeM, tender types and thresholds", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=GFR+2017+procurement+of+goods+GeM+tender+types+amendment+2024", "kind": "search" },
+    { "title": "Medical gas pipeline system and liquid oxygen plant for anaesthesiologists", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=medical+gas+pipeline+system+liquid+oxygen+VIE+anaesthesia+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Department of Expenditure: Manual for Procurement of Goods (current edition)",
+    "Dorsch and Dorsch, Understanding Anesthesia Equipment: chapters on medical gas supply systems and the anaesthesia machine",
+    "Al-Shaikh and Stacey, Essentials of Equipment in Anaesthesia, Critical Care and Perioperative Medicine: chapter on medical gas supply",
+    "Association of Anaesthetists: Checking Anaesthetic Equipment, and Recommendations for standards of monitoring during anaesthesia and recovery (2021)",
+    "BJA Education article on medical gases: storage and supply"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "You want two new anaesthesia workstations for the new modular theatres. Take us through how you will procure them in this institute.",
+      "framework": "Indent and justification, approval, specification, mode of tender by value, two-bid evaluation, installation and life-cycle.",
+      "answer": [
+        "I begin with a written justification through my HOD: number of theatres, age and downtime of existing machines, cases per year, and an estimated cost from budgetary quotations.",
+        "After administrative approval and financial sanction, I draft generic functional specifications with essential and desirable features, which a technical specification committee including biomedical engineering and an external expert finalises.",
+        "Two workstations will exceed Rs 50 lakh, so the route is e-bidding on GeM if the category exists there, otherwise an advertised open tender on the Central Public Procurement Portal, in a two-bid system.",
+        "The technical committee prepares a clause-by-clause compliance statement and may ask for a demonstration; price bids are opened only for responsive bidders.",
+        "The financial comparison includes consumables and five-year CMC after warranty; the order goes to L1, with Make-in-India purchase preference applied as per the 2017 order.",
+        "On delivery a receiving committee inspects, the machines are installed and tested, staff are trained, and the items are entered in the asset register before payment.",
+        "I would then keep a log book for each machine and make sure the CMC begins the day the warranty ends."
+      ],
+      "pitfalls": [
+        "Naming a brand.",
+        "Skipping GeM.",
+        "Forgetting CMC, consumables and training in the tender."
+      ],
+      "followups": [
+        "What is the two-bid system?",
+        "When can you use a single tender?",
+        "What standard governs anaesthesia workstations?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is the difference between AMC and CMC, and which would you choose for ventilators?",
+      "framework": "Define both, compare cost and risk, commit.",
+      "answer": [
+        "An annual maintenance contract covers labour and preventive maintenance visits; spare parts are charged extra.",
+        "A comprehensive maintenance contract covers labour and all spares, usually excluding consumables and some specified parts such as batteries or sensors.",
+        "CMC costs more per year but transfers the financial risk of a major failure to the vendor and avoids a fresh purchase process for every spare.",
+        "For life-support equipment such as ventilators, workstations and monitors I would choose CMC with a guaranteed uptime clause and penalty for downtime.",
+        "The CMC rate should be obtained in the original tender and included in bid evaluation, otherwise the vendor has a monopoly later.",
+        "I would verify preventive maintenance visits in the log book before certifying payment."
+      ],
+      "pitfalls": [
+        "Not knowing that spares are excluded in AMC."
+      ],
+      "followups": [
+        "What uptime would you specify?",
+        "Who certifies satisfactory service before payment?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "There are three non-functional anaesthesia machines lying in the corridor for years. How do you get them condemned?",
+      "framework": "Evidence, committee, register, disposal.",
+      "answer": [
+        "I would first take out their asset register entries and history sheets: date of purchase, cost, repairs done and downtime.",
+        "I obtain a report from biomedical engineering or the manufacturer that each is beyond economical repair or that spares are no longer available.",
+        "I submit a condemnation proposal through the HOD to the competent authority; a condemnation committee inspects the items.",
+        "Once approved they are entered in the report of surplus, obsolete and unserviceable stores, and removed from the active asset register.",
+        "Disposal is by the stores section through auction or buy-back, with electronic components handled under e-waste rules and any contaminated parts under biomedical waste rules.",
+        "Vaporisers are drained and gas cylinders returned to the supplier before disposal.",
+        "I would use the same file to justify replacement."
+      ],
+      "pitfalls": [
+        "Suggesting the department can discard or cannibalise the machines on its own."
+      ],
+      "followups": [
+        "What is buy-back?",
+        "What is the expected life of an anaesthesia workstation?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are in theatre and the oxygen pipeline pressure alarm sounds across the complex. What do you do, and what would you do afterwards as the faculty in charge?",
+      "framework": "Immediate patient safety, then theatre-wide co-ordination, then system review.",
+      "answer": [
+        "For my patient: open the reserve oxygen cylinder on the machine, disconnect the pipeline hose so the cylinder does not back-feed the pipeline, and reduce fresh gas flow to conserve oxygen.",
+        "If the ventilator is pneumatically driven by oxygen, switch to manual ventilation with a low-flow circle or a self-inflating bag; confirm inspired oxygen on the analyser.",
+        "Call for help and inform the OT co-ordinator; ask surgeons to reach a safe stopping point and do not start new cases.",
+        "Send staff to check every theatre, recovery and ICU for cylinder availability; prioritise ventilated patients; inform the manifold room and hospital engineer.",
+        "Once supply is restored, verify oxygen identity and concentration at the outlet before reconnecting.",
+        "Afterwards: incident report, root cause analysis with the medical gas committee (empty VIE, changeover failure, valve closure, leak), review of alarm and reserve arrangements, and a drill for staff.",
+        "I would also check that every machine carries a full reserve cylinder as part of the daily check."
+      ],
+      "pitfalls": [
+        "Leaving the pipeline hose connected.",
+        "Forgetting gas-driven ventilators.",
+        "Stopping at the single patient and not thinking of the whole complex."
+      ],
+      "followups": [
+        "How long will a full E-type oxygen cylinder last at 2 L/min?",
+        "What is a crossed pipeline and how is it detected?",
+        "What purity does a PSA plant deliver?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you cost and justify starting an ultrasound-guided regional anaesthesia service?",
+      "framework": "Need, capital, recurring, cost per case, offsets, funding route, outcome measures.",
+      "answer": [
+        "Need: number of orthopaedic, trauma, onco-surgical and vascular cases per year suitable for blocks, current opioid use and PACU stay, and resident training requirements.",
+        "Capital: two ultrasound machines with linear and curvilinear probes, a block trolley, nerve stimulator; I would obtain budgetary quotations.",
+        "Recurring: needles and catheters per case, probe covers, local anaesthetic, lipid emulsion stock, CMC.",
+        "Cost per case: annualise the capital over about seven years, add recurring costs and divide by expected blocks per year; with a few hundred blocks a year the equipment cost per case is modest.",
+        "Offsets: shorter PACU stay, less opioid and antiemetic use, potential avoidance of general anaesthesia in high-risk patients, and PM-JAY package claims unaffected.",
+        "Staffing and process: a block room adjacent to the OT with monitoring so blocks run in parallel with the previous case.",
+        "Outcome measures after one year: number of blocks, block success, complications, pain scores, and resident logbook numbers."
+      ],
+      "pitfalls": [
+        "Giving only clinical benefits with no numbers.",
+        "Ignoring recurring cost and CMC."
+      ],
+      "followups": [
+        "Which budget head would the ultrasound machine come under?",
+        "How would you procure consumables of low value quickly?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What safety features prevent delivery of a hypoxic mixture or the wrong gas from wall outlet to patient?",
+      "framework": "Follow the gas from source to patient.",
+      "answer": [
+        "At the source: colour-coded cylinders and pipelines, and pin index safety system for cylinder yokes.",
+        "At the wall: gas-specific, non-interchangeable terminal outlets and probes, and colour-coded hoses with non-interchangeable screw-thread connections to the machine.",
+        "In the machine: oxygen supply failure alarm and a fail-safe that cuts off nitrous oxide, a mechanical or electronic hypoxic guard linking oxygen and nitrous oxide flows, oxygen flowmeter positioned downstream, and vaporiser interlocks.",
+        "At the patient: an oxygen analyser with a low alarm, which is the only device that detects a crossed pipeline or wrong gas.",
+        "Procedural: identity and purity testing after any pipeline work under a permit-to-work system, and the pre-use machine check.",
+        "A self-inflating bag and a separate oxygen cylinder must be available on every machine."
+      ],
+      "pitfalls": [
+        "Saying the hypoxic guard protects against a crossed pipeline; it does not."
+      ],
+      "followups": [
+        "What are the pin index positions for oxygen and nitrous oxide?",
+        "What happens to the bobbin order if the oxygen flowmeter is upstream and there is a leak?"
+      ]
+    }
+  ]
+}

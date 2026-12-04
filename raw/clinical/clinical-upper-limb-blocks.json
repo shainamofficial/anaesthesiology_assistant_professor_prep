@@ -1,0 +1,219 @@
+{
+  "id": "clinical-upper-limb-blocks",
+  "domain": "clinical",
+  "order": 15,
+  "title": "Brachial plexus and upper-limb blocks",
+  "priority": "must",
+  "summary": "Match the approach to the surgical site, know what each block misses and what it endangers (especially the phrenic nerve), and justify ultrasound-guided, low-volume practice.",
+  "highYield": [
+    "Brachial plexus: **roots C5-T1, trunks, divisions, cords, branches**. Roots and trunks lie between scalenus anterior and medius; divisions behind the clavicle; cords around the axillary artery; terminal nerves in the axilla.",
+    "Interscalene block: shoulder and proximal humerus; **spares C8-T1 (ulnar side)**. Supraclavicular: everything distal to the shoulder ('spinal of the arm'). Infraclavicular: elbow, forearm, hand; best site for a catheter. Axillary: forearm and hand; musculocutaneous nerve must be blocked separately.",
+    "Hemidiaphragmatic paresis: almost universal with conventional-volume interscalene block; reduces FVC and FEV1 by roughly a quarter to a third. Frequent with supraclavicular block, uncommon with infraclavicular and costoclavicular, absent with axillary.",
+    "Phrenic-sparing options for shoulder surgery: **superior trunk block**, low-volume (5-10 mL) extrafascial interscalene, suprascapular plus axillary nerve block, anterior suprascapular block, costoclavicular block.",
+    "The medial arm and axilla (T2, **intercostobrachial nerve**) are not covered by any brachial plexus block; infiltrate subcutaneously for tourniquet comfort or proximal medial incisions.",
+    "The top of the shoulder (cape area) is C3-C4 via the supraclavicular nerves: covered by interscalene spread or a superficial cervical plexus block.",
+    "Ultrasound guidance gives faster onset, higher success, fewer vascular punctures, lower volumes and a lower incidence of LAST than nerve stimulation; it has **not** been shown to reduce nerve injury.",
+    "Never perform an interscalene block in an anaesthetised adult: catastrophic cervical cord injection has been reported.",
+    "Intravenous regional anaesthesia (Bier's block): 0.5% lidocaine up to 3 mg/kg (prilocaine 0.5% is preferred where available); **never bupivacaine**; keep the cuff inflated at least 20 minutes.",
+    "Dexamethasone (IV 0.1-0.2 mg/kg, or perineural, which is off-label) prolongs single-shot block analgesia by several hours."
+  ],
+  "deep": [
+    {
+      "h": "Anatomy that examiners ask",
+      "list": [
+        "**Roots** (anterior rami C5-T1) emerge between the anterior and middle scalene muscles. Branches from roots: dorsal scapular (C5), long thoracic (C5-7), contribution to phrenic (C5).",
+        "**Trunks**: superior (C5-6), middle (C7), inferior (C8-T1) in the posterior triangle above the first rib, lateral and posterior to the subclavian artery. The suprascapular nerve leaves the superior trunk here; it supplies about 70% of shoulder joint sensation.",
+        "**Divisions**: anterior (flexor) and posterior (extensor), behind the clavicle.",
+        "**Cords**: named by relation to the second part of the axillary artery: lateral, posterior, medial. At the costoclavicular space the three cords lie together lateral to the artery.",
+        "**Terminal branches**: musculocutaneous (lateral cord; leaves early to enter coracobrachialis), median (lateral and medial cords), ulnar (medial cord), radial and axillary (posterior cord), medial cutaneous nerves of arm and forearm (medial cord).",
+        "**Relations that explain complications**: phrenic nerve on the anterior surface of scalenus anterior, only a few millimetres from C5 at the cricoid level and diverging as it descends; stellate ganglion and sympathetic chain (Horner's); recurrent laryngeal nerve; vertebral artery; dural cuffs of the roots; dome of the pleura medial to the first rib."
+      ]
+    },
+    {
+      "h": "Choosing the approach",
+      "table": {
+        "head": ["Approach", "Level and ultrasound endpoint", "Best for", "Misses / specific risks"],
+        "rows": [
+          ["Interscalene", "Roots C5-C7 stacked between scalenes ('traffic light') at C6", "Shoulder, lateral clavicle, proximal humerus", "Ulnar side spared. Phrenic paresis, Horner's, hoarseness, epidural or intrathecal spread, vertebral artery injection, dorsal scapular and long thoracic nerve injury with a transmiddle-scalene needle path"],
+          ["Superior trunk", "C5-C6 after they fuse, before suprascapular nerve leaves", "Shoulder surgery in patients needing diaphragm preserved", "Less, but not zero, phrenic paresis"],
+          ["Supraclavicular", "Trunks and divisions lateral to subclavian artery on first rib; inject in the 'corner pocket' and within the cluster", "Arm, elbow, forearm, hand", "Pneumothorax, phrenic paresis in about half with conventional volumes, ulnar sparing if the corner pocket is missed"],
+          ["Infraclavicular (lateral sagittal)", "Cords around axillary artery deep to pectoral muscles; single deposit posterior to the artery", "Elbow, forearm, hand; catheters", "Deep block (anticoagulation rules), vascular puncture, uncomfortable needle path"],
+          ["Costoclavicular", "Three cords clustered lateral to artery in costoclavicular space", "As infraclavicular with faster onset and lower volume; proposed for shoulder analgesia by retrograde spread", "Cephalic vein and thoracoacromial artery in the path"],
+          ["Axillary", "Median, ulnar and radial nerves around the artery; musculocutaneous in or beside coracobrachialis", "Forearm and hand surgery, day care, patients with lung disease or on anticoagulants", "Multiple injections; no risk of pneumothorax or phrenic block"],
+          ["Distal (elbow, forearm, wrist)", "Individual nerves", "Hand surgery with preserved motor function, rescue of a patchy block", "Does not cover tourniquet"]
+        ]
+      }
+    },
+    {
+      "h": "The phrenic nerve and shoulder surgery",
+      "p": [
+        "Hemidiaphragmatic paresis is well tolerated by healthy patients but can cause respiratory failure in severe COPD, obesity with hypoventilation, contralateral phrenic or lung pathology, and neuromuscular disease. It results from spread of local anaesthetic anterior to scalenus anterior or to the C3-C5 roots."
+      ],
+      "list": [
+        "**Dose and volume**: reducing interscalene volume from 20 mL to 5 mL at C7 with ultrasound roughly halves the incidence; lower concentration also helps.",
+        "**Injection site**: extrafascial injection lateral to the plexus sheath rather than between the roots reduces paresis with similar analgesia.",
+        "**More distal trunk-level block**: superior trunk block gave non-inferior analgesia to interscalene block for arthroscopic shoulder surgery with far less hemidiaphragmatic paresis in randomised comparison (Kim and colleagues, Anesthesiology 2019).",
+        "**Peripheral 'shoulder block'**: suprascapular nerve (in the suprascapular fossa, or anteriorly under omohyoid) plus axillary nerve in the quadrangular space; analgesia slightly inferior to interscalene in the first hours but no diaphragm effect.",
+        "**Catheters**: continuous interscalene infusion produces persistent paresis; use dilute solutions and low rates.",
+        "**Assessment**: M-mode ultrasound of the diaphragm (subcostal, liver or spleen window) with a sniff test before and after block is easy to teach and makes a good viva point."
+      ]
+    },
+    {
+      "h": "Ultrasound versus nerve stimulator; conduct of a safe block",
+      "list": [
+        "Evidence summarised in the ASRA evidence-based assessments: ultrasound shortens performance and onset time, improves block success, reduces vascular puncture and local anaesthetic volume, and reduces LAST (registry data from Barrington and Kluger suggest about a 65% reduction). It does not eliminate intraneural injection, which may be seen in a minority of blocks without injury.",
+        "Nerve stimulation: a motor response at 0.2 mA or less (0.1 ms) is specific but insensitive for intraneural needle tip position. Its value today is as an additional warning and for confirming nerve identity in deep blocks.",
+        "Standard conduct: consent including specific risks; IV access; ECG, NIBP, SpO2; trained assistant; resuscitation equipment and 20% lipid available; Prep Stop Block; in-plane needling with tip visualised; aspirate and inject in 3-5 mL increments watching for spread; stop if there is pain, paraesthesia or high resistance.",
+        "Typical volumes with ultrasound: interscalene 10-15 mL (less for phrenic sparing), supraclavicular 20-25 mL, infraclavicular 20-30 mL, axillary about 5-7 mL per nerve. Calculate the total dose in mg/kg for every patient.",
+        "Drug choice: lidocaine 1.5-2% with adrenaline for fast onset and short duration; bupivacaine or levobupivacaine 0.25-0.5% and ropivacaine 0.5-0.75% for long duration. Mixing drugs shortens the duration of the long-acting component without a dependable gain in onset."
+      ]
+    },
+    {
+      "h": "Complications",
+      "table": {
+        "head": ["Complication", "Notes"],
+        "rows": [
+          ["Block failure or sparing", "Know the rescue: ulnar at the elbow or forearm after interscalene or supraclavicular; musculocutaneous in the arm after axillary; intercostobrachial infiltration for tourniquet pain"],
+          ["Phrenic nerve paresis", "Usually transient; persistent phrenic palsy after interscalene block is rare and may reflect direct injury, inflammation or cervical spine disease"],
+          ["Horner's syndrome, hoarseness", "Benign spread to sympathetic chain and recurrent laryngeal nerve; warn the patient; beware bilateral cord effects"],
+          ["Pneumothorax", "Supraclavicular and infraclavicular; may present hours later with pleuritic pain. Keep the needle tip and first rib in view"],
+          ["LAST", "Vascular sites: vertebral artery (seizure with tiny dose), subclavian and axillary vessels"],
+          ["Neuraxial spread", "Interscalene: epidural, subdural or total spinal; cord injury if anaesthetised"],
+          ["Nerve injury", "Transient paraesthesia in a few percent, long-term deficit about 2-4 per 10,000. After shoulder surgery consider surgical traction and positioning first"],
+          ["Bezold-Jarisch type hypotension and bradycardia", "Sitting shoulder arthroscopy under interscalene block"],
+          ["Rebound pain", "Severe pain when a dense block wears off; prevent with multimodal analgesia started before block resolution and dexamethasone"]
+        ]
+      }
+    },
+    {
+      "h": "Intravenous regional anaesthesia and wide-awake surgery",
+      "list": [
+        "**Bier's block**: second cannula for access in the other arm; exsanguinate; double cuff inflated to at least 100 mmHg above systolic (commonly 250 mmHg); inject 0.5% lidocaine without preservative, up to 3 mg/kg (about 40 mL in an adult). Cuff stays up at least 20 minutes whatever the duration of surgery; deflate in stages and monitor for LAST.",
+        "Prilocaine 0.5% has the widest safety margin but is not readily available as a plain preservative-free solution in most Indian hospitals. Bupivacaine is contraindicated after deaths in the 1980s.",
+        "Contraindications: sickle cell disease, severe peripheral vascular disease, crush injury, infection, unreliable cuff.",
+        "**WALANT** (wide-awake local anaesthesia no tourniquet): lidocaine 1% with adrenaline 1:100,000 infiltrated by the surgeon, up to 7 mg/kg; increasingly used for hand surgery in resource-limited settings; phentolamine reverses digital vasoconstriction."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'which block for a forearm fracture in a patient with severe COPD?', answer axillary (or infraclavicular) and explain the phrenic logic.",
+    "A hand surgery patient complaining of tourniquet pain 45 minutes in, with a working plexus block, needs systemic analgesia or sedation: tourniquet pain is carried by unmyelinated C fibres and the intercostobrachial nerve.",
+    "After interscalene block, new dyspnoea is phrenic paresis until proved otherwise, but exclude pneumothorax and high neuraxial spread.",
+    "Supraclavicular 'corner pocket' injection (between first rib, subclavian artery and plexus) is the answer to ulnar sparing.",
+    "Ultrasound has not been shown to lower the rate of nerve injury: do not claim it has."
+  ],
+  "guidelines": [
+    { "name": "Second ASRA practice advisory on neurologic complications associated with regional anesthesia and pain medicine: executive summary", "year": "2015", "url": "https://rapm.bmj.com/content/40/5/401" },
+    { "name": "RA-UK and Safe Anaesthesia Liaison Group: Prep Stop Block national standard operating procedure", "year": "2021", "url": "https://ra-uk.org/resources/prep-stop-block" },
+    { "name": "ASRA Pain Medicine checklist for treatment of local anesthetic systemic toxicity", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity" }
+  ],
+  "videos": [
+    { "title": "Ultrasound-guided interscalene and superior trunk block", "source": "YouTube search (NYSORA, ASRA, RA-UK)", "url": "https://www.youtube.com/results?search_query=NYSORA+ultrasound+guided+interscalene+superior+trunk+block", "kind": "search" },
+    { "title": "Ultrasound-guided supraclavicular, infraclavicular and costoclavicular blocks", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+supraclavicular+costoclavicular+brachial+plexus+block", "kind": "search" },
+    { "title": "Ultrasound-guided axillary brachial plexus block", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+axillary+brachial+plexus+block+NYSORA", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Peripheral Nerve Blocks and Ultrasound Guidance for Regional Anesthesia",
+    "Hadzic's Textbook of Regional Anesthesia and Acute Pain Management, chapters on brachial plexus blocks",
+    "NYSORA open-access pages on interscalene, supraclavicular, infraclavicular, costoclavicular and axillary blocks",
+    "BJA Education articles on diaphragm-sparing nerve blocks for shoulder surgery and on brachial plexus anatomy",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on ultrasound-guided brachial plexus blocks and on intravenous regional anaesthesia"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe the anatomy of the brachial plexus and how it determines your choice of block.",
+      "framework": "Roots to branches in one breath, then map each level to an approach and what it covers or misses.",
+      "answer": [
+        "The plexus is formed by the anterior rami of C5 to T1, arranged as roots, trunks, divisions, cords and terminal branches.",
+        "Roots lie between the anterior and middle scalenes and unite into superior, middle and inferior trunks above the first rib; each trunk splits into anterior and posterior divisions behind the clavicle; these re-form as lateral, posterior and medial cords around the axillary artery and give the five terminal nerves.",
+        "An interscalene block at root level covers C5-C7, which is ideal for the shoulder, but the lower roots are often missed, so it is unsuitable for hand surgery.",
+        "A supraclavicular block at the trunks and divisions, where the plexus is most compact, gives rapid dense block of the whole limb below the shoulder.",
+        "Infraclavicular and costoclavicular blocks at cord level cover elbow to hand and spare the diaphragm; axillary block at terminal nerve level is the safest for the lungs but needs the musculocutaneous nerve blocked separately.",
+        "None of these covers T2 or the C3-C4 cape, so I add intercostobrachial infiltration or a superficial cervical plexus block when required.",
+        "The neighbouring structures (phrenic nerve, pleura, vertebral artery, neuraxis) explain the approach-specific complications."
+      ],
+      "pitfalls": [
+        "Unable to say where the suprascapular or musculocutaneous nerve leaves the plexus",
+        "Offering interscalene block for hand surgery"
+      ],
+      "followups": [
+        "Which nerves supply the shoulder joint?",
+        "Where exactly does the phrenic nerve lie relative to C5?",
+        "What is the 'corner pocket'?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 70-year-old man with severe COPD (FEV1 35% predicted) is listed for arthroscopic rotator cuff repair. The surgeon requests 'a block and a light GA'. How will you provide analgesia?",
+      "framework": "Identify the problem (phrenic paresis), list diaphragm-sparing options with their trade-offs, choose one, and plan the rest of the anaesthetic.",
+      "answer": [
+        "A conventional interscalene block will paralyse the ipsilateral hemidiaphragm in almost every patient and reduce FVC by about a quarter to a third, which this patient may not tolerate.",
+        "My preferred plan is a diaphragm-sparing technique: an ultrasound-guided suprascapular nerve block plus an axillary nerve block, or alternatively a low-volume superior trunk block of 5-7 mL with dilute ropivacaine if I am confident of the images.",
+        "I would scan the diaphragm before and after the block, and treat any block as a test of his respiratory reserve while he is still awake.",
+        "Supplement with multimodal analgesia: paracetamol, a short NSAID course if renal function allows, IV dexamethasone, and surgeon-placed local infiltration of portals.",
+        "Anaesthetic: optimise bronchodilators, general anaesthesia with short-acting agents, avoid high airway pressures; beach-chair position with blood pressure referenced to the level of the brain.",
+        "Avoid an interscalene catheter. Have a plan for postoperative non-invasive ventilation and monitored recovery.",
+        "I would explain to the surgeon and the patient that analgesia may be slightly less dense than with interscalene block in the first few hours, in exchange for respiratory safety."
+      ],
+      "pitfalls": [
+        "Giving a 20 mL interscalene block and 'observing'",
+        "Claiming a superior trunk block never affects the phrenic nerve"
+      ],
+      "followups": [
+        "How do you perform diaphragm ultrasound?",
+        "What if he becomes dyspnoeic in recovery after your block?",
+        "What blood pressure issues arise in the beach-chair position?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is there still any role for the peripheral nerve stimulator now that we have ultrasound?",
+      "framework": "Take a position, give the evidence for ultrasound, then the residual roles of the stimulator and the cost and training context in India.",
+      "answer": [
+        "Ultrasound is the standard of care for peripheral nerve blocks wherever it is available: it improves success and onset, reduces vascular puncture, volume and local anaesthetic toxicity.",
+        "It has not been shown to reduce nerve injury, and the needle tip is not always visible, particularly in deep blocks and obese patients.",
+        "The stimulator therefore still has roles: as an added safety monitor, since a motor response at 0.2 mA or below strongly suggests intraneural or epineurial contact; to confirm nerve identity when anatomy is ambiguous; and for deep blocks such as lumbar plexus or proximal sciatic.",
+        "I teach 'dual guidance' with injection pressure awareness for residents in their early learning curve.",
+        "In India many district hospitals and peripheral medical colleges have limited ultrasound access; residents must be competent in landmark and stimulator techniques for the settings in which they will work.",
+        "So my position: ultrasound first, stimulator as an adjunct and as an essential back-up skill, never the reverse where ultrasound is available."
+      ],
+      "pitfalls": [
+        "Saying ultrasound has eliminated nerve injury",
+        "Dismissing nerve stimulator skills as obsolete without considering the local context"
+      ],
+      "followups": [
+        "What current threshold do you accept before injecting?",
+        "How do you monitor injection pressure?",
+        "How would you justify buying a second ultrasound machine to the institute?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Twenty minutes after a supraclavicular block for a forearm plating, the patient has no sensation in the radial and median distributions but feels sharp pain on the ulnar side of the hand. What will you do?",
+      "framework": "Assess, rescue distally, avoid repeating the full proximal dose, have a back-up plan.",
+      "answer": [
+        "This is inferior trunk sparing, the classical failure pattern when local anaesthetic is not deposited in the corner pocket.",
+        "I confirm the pattern by testing each nerve territory for sensation and motor function and allow adequate time if a long-acting drug was used.",
+        "I calculate how much local anaesthetic has been given and how much margin remains.",
+        "Rescue: an ultrasound-guided ulnar nerve block at the mid-forearm or just above the elbow with 3-5 mL, plus medial cutaneous nerve of forearm infiltration if the incision is medial.",
+        "I avoid repeating a full-volume supraclavicular injection into an already partially anaesthetised plexus, where warning paraesthesia is lost and the dose would be excessive.",
+        "If rescue fails or surgery is extensive, convert to general anaesthesia or add controlled sedation and analgesia rather than letting the patient suffer.",
+        "I would document the event and debrief the trainee on needle endpoint and spread."
+      ],
+      "pitfalls": [
+        "Repeating the same block with another 25 mL",
+        "Starting surgery with heavy sedation to mask an inadequate block"
+      ],
+      "followups": [
+        "Where exactly is the ulnar nerve in the forearm on ultrasound?",
+        "What is your maximum dose of bupivacaine and of lidocaine with adrenaline?",
+        "How do you assess a block before surgery starts?"
+      ]
+    }
+  ]
+}

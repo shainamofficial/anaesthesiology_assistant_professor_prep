@@ -1,0 +1,241 @@
+{
+  "id": "subspec-obs-physiology-cs",
+  "domain": "subspec",
+  "order": 1,
+  "title": "Pregnancy physiology and anaesthesia for caesarean section",
+  "priority": "must",
+  "summary": "Link each physiological change of pregnancy to an anaesthetic consequence, then run a caesarean section (spinal dose, vasopressor, uterotonic, GA drill, urgency category) to consensus-statement standard.",
+  "highYield": [
+    "Cardiac output rises 40-50% (stroke volume first, then heart rate), plasma volume about 45%, red cell mass 20-30%: physiological anaemia; SVR falls about 20%; aortocaval compression matters from about 20 weeks.",
+    "FRC falls about 20% and oxygen consumption rises 20% or more: desaturation in apnoea is rapid. Minute ventilation rises 45-50%, giving PaCO2 about 30-32 mmHg and bicarbonate 18-21 mmol/L.",
+    "MAC falls 25-40%; neuraxial local anaesthetic requirement falls about 25-30%; plasma cholinesterase falls about 25% without clinically important prolongation of suxamethonium.",
+    "Spinal for CS: hyperbaric bupivacaine 0.5% 10-12 mg with fentanyl 10-25 micrograms and preservative-free morphine 100-150 micrograms; test for a bilateral block to T4 (cold) and T5 (touch) before incision.",
+    "International consensus (Kinsella, Anaesthesia 2018): phenylephrine is first-line; start a prophylactic infusion 25-50 micrograms/min immediately after the spinal with crystalloid coload; keep systolic BP at or above 90% of baseline and never below 80%.",
+    "Uterotonic consensus (Heesen, Anaesthesia 2019): elective CS oxytocin 1 IU bolus then infusion 2.5-7.5 IU/h; intrapartum CS 3 IU over at least 30 s then 7.5-15 IU/h; carbetocin 100 micrograms slow IV is an alternative; move early to a second-line agent.",
+    "Urgency categories (Lucas classification, used in NICE NG192): 1 immediate threat to life of woman or fetus; 2 compromise that is not immediately life-threatening; 3 no compromise but early delivery needed; 4 elective. Audit standards: category 1 within 30 min, category 2 within 75 min of decision.",
+    "GA for CS: failed intubation about 1 in 390 obstetric GAs (Kinsella 2015 review); accidental awareness about 1 in 670 in NAP5; follow the OAA/DAS 2015 obstetric airway guideline and decide before induction whether you would wake or proceed.",
+    "PROSPECT 2020 for elective CS: intrathecal morphine 50-100 micrograms, paracetamol, NSAID, single-dose IV dexamethasone after delivery; fascial plane block or wound infusion only if intrathecal morphine was not used."
+  ],
+  "deep": [
+    {
+      "h": "Physiology that changes what you do",
+      "table": {
+        "head": ["System", "Change at term", "Anaesthetic consequence"],
+        "rows": [
+          ["Cardiovascular", "CO up 40-50%, further in labour and immediately after delivery (autotransfusion); SVR down about 20%; aortocaval compression", "Left uterine displacement from 20 weeks; fixed-output cardiac lesions decompensate in labour and the first hours postpartum"],
+          ["Respiratory", "FRC down 20%, oxygen consumption up at least 20%, MV up 45-50%, mucosal oedema and capillary engorgement", "Rapid desaturation; smaller tube (6.5-7.0 mm); avoid nasal instrumentation; ramped position; normal PaCO2 is 30-32 mmHg"],
+          ["Gastrointestinal", "Lower oesophageal sphincter tone reduced, gastric axis displaced; gastric emptying is normal until labour and opioids", "Aspiration prophylaxis from mid-pregnancy: antacid plus H2 blocker or PPI, with or without metoclopramide; RSI for GA"],
+          ["Haematological", "Dilutional anaemia, fibrinogen roughly doubles (about 4-6 g/L), factors VII, VIII, X up, platelets fall slightly", "Hypercoagulable: thromboprophylaxis. A fibrinogen of 2 g/L is abnormally low in a bleeding parturient"],
+          ["Neurological", "MAC down 25-40%, engorged epidural veins, reduced CSF volume, increased neural sensitivity to local anaesthetic", "Lower spinal and epidural doses; higher risk of intravascular catheter placement"],
+          ["Renal and hepatic", "GFR up about 50%: lower urea and creatinine; alkaline phosphatase up (placental); albumin down", "A creatinine at the upper limit of the non-pregnant range is abnormal in pregnancy"]
+        ]
+      }
+    },
+    {
+      "h": "Spinal anaesthesia: dose and conduct",
+      "p": [
+        "Single-shot spinal is the default for elective and most urgent caesarean sections. The ED95 of hyperbaric bupivacaine with opioid was about 11 mg in Ginosar's dose-finding work, which is why doses below 8-10 mg need a catheter technique (CSE) as back-up. In Indian practice 10-11 mg (2.0-2.2 mL of 0.5% heavy) with fentanyl is typical; height matters less than is taught, and reducing the dose mainly increases the need for supplementation.",
+        "Fentanyl 10-25 micrograms improves intraoperative quality (visceral traction pain); morphine 100-150 micrograms gives 12-24 h of analgesia with a ceiling above about 150 micrograms where only side-effects increase. Diamorphine 300 micrograms is the UK equivalent. Where preservative-free morphine is unavailable, use a TAP or quadratus lumborum block plus regular paracetamol and NSAID.",
+        "Document block height by modality before incision and offer early conversion to GA if pain is not controlled: pain during caesarean section is now the leading cause of obstetric anaesthesia litigation in the UK."
+      ],
+      "list": [
+        "Epidural top-up for a working labour epidural: 15-20 mL of 2% lignocaine with adrenaline 1:200,000 (with or without fentanyl 50-100 micrograms) in increments; 0.5% levobupivacaine or 0.75% ropivacaine are slower alternatives.",
+        "CSE with low-dose spinal: for cardiac disease, short stature extremes, or long surgery (placenta accreta spectrum).",
+        "Respiratory monitoring after neuraxial morphine: SOAP 2019 consensus allows 2-hourly checks for 12 h in low-risk women after low-dose morphine (up to 150 micrograms)."
+      ]
+    },
+    {
+      "h": "Spinal hypotension: the 2018 international consensus",
+      "p": [
+        "Hypotension occurs in the majority of unprophylaxed spinals and causes maternal nausea and fetal acidosis. The mechanism is mainly arteriolar vasodilatation with a compensatory rise in cardiac output, so an alpha-agonist is the logical treatment.",
+        "Phenylephrine is preferred over ephedrine because ephedrine crosses the placenta and stimulates fetal metabolism, producing lower umbilical artery pH and base excess (no proven difference in clinical neonatal outcome). Phenylephrine causes dose-dependent reflex bradycardia and a fall in cardiac output.",
+        "Noradrenaline has weak beta activity and maintains heart rate and cardiac output better (Ngan Kee 2015); about 6-8 micrograms is roughly equipotent to phenylephrine 100 micrograms. The 2018 consensus regarded it as promising but wanted more data before recommending routine use; many Indian units now use dilute noradrenaline through a peripheral cannula. Ephedrine or mephentermine remain reasonable when hypotension is accompanied by bradycardia; mephentermine is widely used in India and has supporting trial data but is not in the consensus statement."
+      ],
+      "list": [
+        "Prophylactic variable-rate phenylephrine infusion starting at 25-50 micrograms/min straight after intrathecal injection, with boluses of 50-100 micrograms for breakthrough.",
+        "Crystalloid coload (rapid infusion during block onset) or colloid preload; crystalloid preload alone is ineffective.",
+        "Target systolic BP at or above 90% of an accurate baseline until delivery; treat below 80% immediately.",
+        "Left lateral uterine displacement; leg wrapping or elevation as adjuncts.",
+        "Glycopyrrolate or atropine for bradycardia with hypotension; do not pre-treat routinely with anticholinergics.",
+        "Pre-eclampsia: less hypotension; start vasopressor at a lower rate. Cardiac disease: individualise."
+      ]
+    },
+    {
+      "h": "Uterotonics at caesarean section",
+      "p": [
+        "Oxytocin causes dose-related vasodilatation, tachycardia, hypotension and ST changes; rapid 5-10 IU boluses have been implicated in maternal deaths (UK Confidential Enquiries). The ED90 at elective CS is under 1 IU (Carvalho 2004), but about 3 IU in labouring women because of receptor desensitisation after oxytocin augmentation (Balki 2006). This is the basis of the 2019 consensus doses.",
+        "Carbetocin is a long-acting oxytocin analogue (half-life about 40 min against 4-10 min for oxytocin) given as a single 100 microgram slow IV dose: it removes the need for an infusion and reduces additional uterotonic use at CS, with a similar haemodynamic profile. The heat-stable formulation (CHAMPION trial, NEJM 2018, non-inferior to oxytocin after vaginal birth) matters in India where the cold chain for oxytocin is unreliable."
+      ],
+      "table": {
+        "head": ["Drug", "Dose and route", "Cautions"],
+        "rows": [
+          ["Oxytocin", "Elective: 1 IU IV then 2.5-7.5 IU/h. Intrapartum: 3 IU over at least 30 s then 7.5-15 IU/h (Heesen 2019)", "Hypotension, tachycardia, water retention and hyponatraemia with prolonged high dose"],
+          ["Carbetocin", "100 micrograms IV over at least 30 s, single dose", "Do not repeat; same haemodynamic cautions"],
+          ["Methylergometrine", "0.2 mg IM (slow IV in extremis)", "Hypertension, coronary spasm, vomiting: avoid in pre-eclampsia and cardiac disease"],
+          ["Carboprost (15-methyl PGF2 alpha)", "250 micrograms IM, repeat every 15 min, maximum 2 mg", "Bronchospasm, pulmonary hypertension, diarrhoea: avoid in asthma"],
+          ["Misoprostol", "600-800 micrograms sublingual or rectal", "Pyrexia, shivering; weaker than injectables"]
+        ]
+      }
+    },
+    {
+      "h": "General anaesthesia for caesarean section",
+      "list": [
+        "Indications: maternal refusal or contraindication to neuraxial block, insufficient time in a category 1 delivery, failed neuraxial block, major haemorrhage with instability, some cardiac and neurological conditions.",
+        "Before induction: antacid prophylaxis, ramped position with left uterine displacement, airway assessment, team brief including the wake-or-proceed decision (OAA/DAS 2015 Table 1), surgeon scrubbed and patient draped.",
+        "Pre-oxygenate to end-tidal oxygen at or above 0.9 with a tight mask; nasal oxygen during apnoea. High-flow nasal oxygen alone is less reliable in term parturients.",
+        "Induction: propofol 2-2.5 mg/kg has replaced thiopentone 4-5 mg/kg in most units; ketamine 1-1.5 mg/kg or etomidate if unstable. Suxamethonium 1-1.5 mg/kg or rocuronium 1.0-1.2 mg/kg with sugammadex 16 mg/kg available.",
+        "Cricoid pressure remains in OAA/DAS 2015 but should be reduced or released if it impedes laryngoscopy or ventilation; gentle mask ventilation (peak pressure under 20 cmH2O) is acceptable.",
+        "Maintenance: volatile at about 0.7-1 MAC with or without nitrous oxide until delivery (awareness risk is highest between incision and delivery), then reduce to about 0.5-0.75 MAC to limit uterine relaxation, add opioid and consider TAP block.",
+        "Short-acting opioid at induction (remifentanil 1 microgram/kg or alfentanil) for pre-eclampsia, cardiac or intracranial disease: warn the neonatologist.",
+        "Extubate awake, head-up or left lateral, after emptying the stomach if risk is high."
+      ]
+    },
+    {
+      "h": "Urgency, logistics and enhanced recovery",
+      "p": [
+        "The four-grade Lucas classification standardises communication; the 30-minute decision-to-delivery interval is an audit standard, not a clinical threshold, and rushing can harm (NICE NG192). In-utero resuscitation while preparing: stop oxytocin, left lateral position, IV fluid, treat hypotension, tocolysis with terbutaline 250 micrograms SC or GTN.",
+        "Enhanced recovery after caesarean (SOAP ERAC consensus 2021): clear fluids until 2 h pre-operatively, prophylactic vasopressor, two-drug antiemetic prophylaxis, warming, delayed cord clamping, multimodal analgesia built on neuraxial morphine, early feeding and mobilisation, early catheter removal."
+      ]
+    }
+  ],
+  "pearls": [
+    "Examiners like the reasoning behind 1 IU and 3 IU oxytocin: elective versus labour-desensitised receptors.",
+    "Phenylephrine lowers heart rate and cardiac output: heart rate is your bedside surrogate for cardiac output, so titrate to avoid bradycardia rather than chase a number.",
+    "Rapid-sequence spinal for category 1 CS: no-touch technique, one attempt, omit or simplify opioid, pre-oxygenate during the attempt and have GA drugs drawn up.",
+    "Failed spinal: options are repeat spinal with caution (risk of high block after a partial block), CSE or epidural, or GA; never start surgery on an untested block.",
+    "A pregnant woman with PaCO2 of 40 mmHg is hypercapnic."
+  ],
+  "guidelines": [
+    { "name": "Kinsella et al. International consensus statement on the management of hypotension with vasopressors during caesarean section under spinal anaesthesia (Anaesthesia)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29090733/" },
+    { "name": "Heesen et al. International consensus statement on the use of uterotonic agents during caesarean section (Anaesthesia)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/31347151/" },
+    { "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" },
+    { "name": "NICE NG192 Caesarean birth", "year": "2021", "url": "https://www.nice.org.uk/guidance/ng192" }
+  ],
+  "videos": [
+    { "title": "Spinal anaesthesia for caesarean section and management of hypotension", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=spinal+anaesthesia+caesarean+section+phenylephrine+hypotension+lecture", "kind": "search" },
+    { "title": "OAA/DAS obstetric failed intubation algorithm explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=OAA+DAS+obstetric+failed+intubation+guideline", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapters on physiological changes of pregnancy and anesthesia for cesarean delivery",
+    "Miller's Anesthesia: chapter on anesthesia for obstetrics",
+    "PROSPECT guideline for elective caesarean section (Roofthooft et al., Anaesthesia 2021)",
+    "SOAP Enhanced Recovery After Cesarean consensus statement (Bollag et al., Anesthesia & Analgesia 2021)",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on physiological changes of pregnancy and on spinal anaesthesia for caesarean section"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Which vasopressor do you use for spinal hypotension at caesarean section, and why?",
+      "framework": "Mechanism of hypotension, then the consensus recommendation, then alternatives and where each fits.",
+      "answer": [
+        "Spinal hypotension is predominantly arteriolar vasodilatation with reduced SVR; cardiac output initially rises, so an alpha-agonist is the physiological answer.",
+        "I follow the 2018 international consensus statement: phenylephrine first-line, as a prophylactic infusion at 25-50 micrograms/min started at the time of intrathecal injection, with crystalloid coload and left uterine displacement.",
+        "I aim for systolic pressure at or above 90% of baseline and treat anything below 80% immediately with 50-100 microgram boluses.",
+        "Phenylephrine beats ephedrine on fetal acid-base status because ephedrine crosses the placenta and raises fetal metabolic rate; clinical neonatal outcome is not different.",
+        "The cost is reflex bradycardia and reduced cardiac output, so I use heart rate as the titration signal and switch to ephedrine 6 mg or glycopyrrolate if hypotension comes with bradycardia.",
+        "Noradrenaline at about 6-8 micrograms per bolus or a dilute infusion preserves heart rate and cardiac output better; evidence has grown since the consensus and I am comfortable using it peripherally in dilute form.",
+        "Mephentermine is common in India and effective, but has less fetal acid-base data and is not in international guidance."
+      ],
+      "pitfalls": [
+        "Saying ephedrine is first-line because it preserves uterine blood flow (out-of-date sheep data).",
+        "Relying on crystalloid preload."
+      ],
+      "followups": [
+        "How would you make up and run a phenylephrine infusion in a theatre without syringe pumps?",
+        "Does the choice change in severe pre-eclampsia or in mitral stenosis?",
+        "What is the evidence for noradrenaline?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call. A category 1 caesarean section is called for cord prolapse in a woman with a BMI of 42 and no epidural. How do you proceed?",
+      "framework": "Simultaneous actions: in-utero resuscitation, rapid assessment, decide spinal versus GA with an explicit time limit, plan for failure.",
+      "answer": [
+        "Ask the obstetric team to relieve cord compression (manual elevation of the presenting part, knee-chest or head-down left lateral, bladder filling) and consider terbutaline 250 micrograms SC: this buys time and often converts panic into a controlled urgent case.",
+        "Rapid focused assessment on the move: airway, fasting, allergies, back, platelets or coagulation concerns; antacid given; wide-bore access; senior help and a second anaesthetist called.",
+        "My default is a rapid-sequence spinal if fetal heart rate has recovered with the manoeuvres: one attempt by the most experienced operator, with the patient pre-oxygenated and GA drugs and airway equipment ready.",
+        "If there is persistent bradycardia or the spinal fails within my pre-declared limit, I proceed to GA: ramped position, left displacement, pre-oxygenation to end-tidal oxygen 0.9 plus nasal oxygen, videolaryngoscope as first device, propofol and rocuronium 1.2 mg/kg (dosed to lean or adjusted weight) or suxamethonium.",
+        "Before induction I brief the team that this is a proceed-with-surgery case if intubation fails but oxygenation is maintained with a second-generation supraglottic airway, in line with OAA/DAS 2015.",
+        "After delivery: oxytocin 3 IU slowly then infusion, opioid analgesia, TAP blocks, antibiotic and thromboprophylaxis; extubate awake and head-up.",
+        "Debrief and document decision-to-delivery interval and reasoning."
+      ],
+      "pitfalls": [
+        "Treating 30 minutes as a target that justifies an unprepared GA.",
+        "Not declaring the wake-or-proceed plan before induction."
+      ],
+      "followups": [
+        "You cannot intubate after two attempts and saturation is 90%: what next?",
+        "Would you use cricoid pressure?",
+        "How do you dose drugs in morbid obesity in pregnancy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What dose of oxytocin do you give at caesarean section? Has practice changed?",
+      "framework": "Old practice and harm, dose-finding evidence, the 2019 consensus, second-line agents.",
+      "answer": [
+        "Traditional 5-10 IU boluses cause vasodilatation, tachycardia, hypotension and myocardial ischaemia, and were linked to deaths in hypovolaemic and cardiac patients.",
+        "Dose-finding studies showed an ED90 of about 0.35 IU in non-labouring women and about 3 IU in women who had laboured with oxytocin augmentation, because of receptor desensitisation.",
+        "The 2019 international consensus recommends 1 IU for elective and 3 IU over at least 30 seconds for intrapartum caesarean section, each followed by a titrated infusion (2.5-7.5 IU/h and 7.5-15 IU/h respectively), reassessing tone at 2 minutes.",
+        "Carbetocin 100 micrograms slowly is an alternative single-dose agent that reduces need for additional uterotonics; smaller doses may suffice in elective cases.",
+        "If tone is poor after the initial doses I do not keep repeating oxytocin: I move early to methylergometrine 0.2 mg IM or carboprost 250 micrograms IM according to contraindications, plus tranexamic acid 1 g.",
+        "In cardiac disease I give oxytocin only as a slow infusion and avoid ergometrine."
+      ],
+      "pitfalls": [
+        "Quoting 5 IU bolus as standard without acknowledging the consensus.",
+        "Forgetting contraindications to ergometrine and carboprost."
+      ],
+      "followups": [
+        "Why does oxytocin cause hyponatraemia?",
+        "What is heat-stable carbetocin and why is it relevant in India?",
+        "How do you treat oxytocin-induced hypotension in aortic stenosis?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident to assess a spinal block before caesarean section and to manage pain during surgery?",
+      "framework": "Standard to achieve, how to test, what to say to the patient, an escalation ladder, documentation.",
+      "answer": [
+        "Set the standard: bilateral block to T4 to cold and T5 to light touch, with dense motor block of the legs and sacral coverage, tested and documented before the surgeon starts.",
+        "Teach testing from blocked to unblocked dermatomes with a consistent stimulus, and to confirm with a surgical forceps test.",
+        "Pre-warn every woman that pressure and pulling are expected but pain is not, and that she should tell us.",
+        "If she reports pain: believe it, stop surgery if possible, and work up a ladder: check block, nitrous oxide if available, IV fentanyl 25-50 micrograms or small-dose ketamine 10-20 mg, local infiltration by the surgeon, epidural top-up if a catheter is present.",
+        "Offer GA early and document the offer; inadequate neuraxial anaesthesia accounts for a large share of obstetric anaesthesia claims.",
+        "I would teach this at the bedside, then use a simulation scenario and audit our unit's conversion and intraoperative pain rates against RCoA standards (conversion to GA under 1% elective, under 5% category 1-3 overall)."
+      ],
+      "pitfalls": [
+        "Describing only pinprick at a single level.",
+        "Sedating a woman in pain instead of treating the block failure."
+      ],
+      "followups": [
+        "What are the RCoA audit standards for regional to GA conversion?",
+        "How do you follow up a woman who had pain during her caesarean?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up an enhanced recovery pathway for caesarean section in this department?",
+      "framework": "Stakeholders, evidence-based bundle, local constraints, audit.",
+      "answer": [
+        "Form a small group with obstetrics, nursing, neonatology and pharmacy; baseline audit of fasting times, hypotension, PONV, pain scores, time to mobilisation and length of stay.",
+        "Adopt the SOAP ERAC elements: clear fluids to 2 h, carbohydrate drink where feasible, antibiotic before incision, prophylactic vasopressor infusion, two antiemetics, active warming, delayed cord clamping and skin-to-skin.",
+        "Analgesia per PROSPECT: intrathecal morphine 100 micrograms, regular paracetamol and NSAID, dexamethasone, rescue oral opioid; TAP or QL block when morphine is not given.",
+        "Secure the supply of preservative-free morphine and phenylephrine or dilute noradrenaline, and write a nurse-led monitoring protocol for respiratory depression and pruritus.",
+        "Early oral intake within 2 h, catheter out by 6-12 h, mobilise the same day, thromboprophylaxis by risk score.",
+        "Re-audit at 3 and 12 months and present at the departmental meeting; this is also a good postgraduate thesis topic."
+      ],
+      "pitfalls": [
+        "Listing elements without an implementation or audit plan."
+      ],
+      "followups": [
+        "How would you monitor for respiratory depression on a busy postnatal ward?",
+        "What would you do if preservative-free morphine is not available?"
+      ]
+    }
+  ]
+}

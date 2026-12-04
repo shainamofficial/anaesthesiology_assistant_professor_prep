@@ -1,0 +1,276 @@
+{
+  "id": "clinical-valvular-heart-failure",
+  "domain": "clinical",
+  "order": 3,
+  "title": "Valvular disease, heart failure, pulmonary hypertension and adult congenital heart disease for non-cardiac surgery",
+  "priority": "must",
+  "summary": "Be able to state the haemodynamic goals for each lesion in terms of preload, afterload, rate, rhythm and contractility, decide when the valve or the ventricle must be treated before surgery, and manage right ventricular failure and shunts in theatre.",
+  "highYield": [
+    "**Stenotic lesions** (AS, MS) have fixed output: keep sinus rhythm, slow rate, full preload, and maintained afterload. **Regurgitant lesions** (AR, MR) want 'fast, full and forward': higher rate, reduced afterload.",
+    "**Severe AS**: valve area under 1.0 cm2, mean gradient 40 mmHg or more, peak velocity 4 m/s or more. Symptomatic severe AS should have valve intervention (SAVR or TAVI) before elective intermediate or high-risk surgery; asymptomatic severe AS with normal LV function can proceed with invasive monitoring.",
+    "**Mitral stenosis** is still common in India (rheumatic). Severe is a valve area of 1.5 cm2 or less. Tachycardia and AF precipitate pulmonary oedema; avoid hypoxia, hypercarbia and acidosis that raise pulmonary vascular resistance.",
+    "**Phenylephrine or noradrenaline** is the vasopressor for AS, MS and HOCM. **CPR is relatively ineffective in severe AS**, so prevent arrest by treating hypotension early.",
+    "**Heart failure** is a stronger perioperative risk factor than stable coronary disease. Decompensated failure should be treated before elective surgery; continue guideline-directed therapy, except SGLT2 inhibitors (stop 3 to 4 days before).",
+    "**Pulmonary hypertension** (ESC/ERS 2022): mean PAP above 20 mmHg; pre-capillary if wedge pressure 15 mmHg or less and PVR above 2 Wood units. The cause of death is right ventricular failure; protect RV coronary perfusion and avoid rises in PVR.",
+    "**Endocarditis prophylaxis** is limited to the highest-risk patients (prosthetic valves, previous endocarditis, unrepaired cyanotic disease, recent repair with prosthetic material) having dental procedures that breach mucosa.",
+    "**Eisenmenger and Fontan patients** should have elective surgery in centres with congenital cardiac expertise. Eisenmenger: maintain SVR, avoid raising PVR, meticulous air-bubble precautions. Fontan: pulmonary flow is passive; preserve preload, sinus rhythm, low PVR and prefer spontaneous or low-pressure ventilation.",
+    "Mechanical valves: plan anticoagulation bridging according to valve position and type; mitral position and older-generation valves carry the highest thrombotic risk."
+  ],
+  "deep": [
+    {
+      "h": "Haemodynamic goals by lesion",
+      "table": {
+        "head": ["Lesion", "Preload", "Afterload (SVR)", "Heart rate", "Rhythm", "Contractility", "Key points"],
+        "rows": [
+          ["Aortic stenosis", "Maintain or increase", "Maintain (never let it fall)", "Low-normal, 60 to 80", "Sinus essential", "Maintain", "Coronary perfusion depends on diastolic pressure; treat hypotension at once with phenylephrine; cardiovert new AF"],
+          ["Mitral stenosis", "Maintain, avoid overload", "Maintain", "Slow, 60 to 70", "Sinus if possible; control ventricular rate in AF", "Maintain", "Avoid rises in PVR (hypoxia, hypercarbia, acidosis, nitrous oxide); pulmonary oedema with tachycardia or fluid"],
+          ["Aortic regurgitation", "Maintain or slightly increase", "Reduce", "High-normal, 80 to 100", "Sinus", "Maintain", "Bradycardia lengthens diastole and increases regurgitation; diastolic pressure is low, watch coronary perfusion"],
+          ["Mitral regurgitation", "Maintain", "Reduce", "High-normal, 80 to 100", "Sinus preferred", "Maintain", "Avoid bradycardia and hypertension; avoid rises in PVR; ejection fraction overestimates function"],
+          ["HOCM", "Increase", "Maintain or increase", "Slow", "Sinus", "Reduce (avoid inotropes)", "Obstruction worsens with hypovolaemia, vasodilatation, tachycardia and inotropes; treat with fluid, phenylephrine and beta-blocker"],
+          ["Mitral valve prolapse", "Maintain", "Maintain", "Normal", "Watch for arrhythmia", "Avoid increases", "A small, empty ventricle increases prolapse"],
+          ["Pulmonary hypertension / RV failure", "Maintain, avoid overdistension", "Maintain SVR (RV coronary perfusion)", "Normal", "Sinus", "Support RV if needed", "Keep PVR low: oxygen, normocarbia, no acidosis, low airway pressures, normothermia, analgesia"],
+          ["Eisenmenger / right-to-left shunt", "Maintain", "Maintain or increase", "Normal", "Sinus", "Maintain", "A fall in SVR or rise in PVR increases shunt and cyanosis; filter all lines"]
+        ]
+      }
+    },
+    {
+      "h": "Aortic stenosis: assessment and decision-making",
+      "p": [
+        "The classic triad is angina, syncope and dyspnoea; untreated symptomatic severe AS has a poor prognosis. On echocardiography severe AS is a valve area below 1.0 cm2 (indexed below 0.6 cm2/m2), mean gradient of 40 mmHg or more, or peak jet velocity of 4 m/s or more. Low-flow, low-gradient AS with reduced ejection fraction needs dobutamine stress echocardiography or CT calcium scoring to distinguish true severe from pseudo-severe stenosis: a low gradient in a failing ventricle is not reassuring.",
+        "Decision rules (ESC 2022 and ACC/AHA 2024 are aligned): symptomatic severe AS before elective intermediate or high-risk surgery should have aortic valve intervention first; TAVI is appropriate where surgical risk is high or the non-cardiac surgery is time-sensitive, and balloon valvuloplasty is an occasional bridge. Asymptomatic severe AS with preserved ventricular function can proceed with appropriate monitoring. Emergency surgery proceeds with invasive monitoring and a clear haemodynamic plan."
+      ],
+      "list": [
+        "Monitoring: arterial line before induction; external defibrillator pads; consider transoesophageal echocardiography for major surgery.",
+        "Induction: slow, titrated, opioid-based with etomidate or a carefully titrated small dose of propofol; phenylephrine infusion running.",
+        "Neuraxial: a single-shot spinal causes abrupt loss of SVR and is traditionally avoided in severe AS; a carefully titrated epidural or spinal catheter with invasive monitoring and a vasopressor infusion is used by experienced teams. There is no trial evidence that general anaesthesia is safer.",
+        "Arrhythmia: new AF or junctional rhythm with hypotension needs immediate synchronised cardioversion because atrial contraction provides up to 40% of filling in the stiff hypertrophied ventricle.",
+        "Postoperative: HDU, avoid hypovolaemia and pain-induced tachycardia."
+      ]
+    },
+    {
+      "h": "Mitral stenosis and regurgitant lesions",
+      "list": [
+        "**MS physiology**: fixed obstruction to left ventricular filling; left atrial pressure rises with flow and with shortened diastole. A doubling of heart rate can more than double the transmitral gradient. Long-standing disease causes pulmonary hypertension and right ventricular dysfunction.",
+        "**MS management**: continue rate-control drugs on the morning of surgery; anticoagulation plan for AF or left atrial thrombus; avoid tachycardia at laryngoscopy and from pain, atropine, ketamine, pancuronium; cautious fluids; treat hypotension with phenylephrine; esmolol or diltiazem for fast AF; avoid nitrous oxide if pulmonary hypertension is significant.",
+        "**MS and neuraxial block**: epidural with slow incremental dosing is acceptable; avoid rapid preload loss and reflex tachycardia.",
+        "**Pregnancy with MS** is a common Indian scenario: decompensation in the second trimester and immediately postpartum from autotransfusion; percutaneous balloon mitral valvotomy if severe and symptomatic despite therapy; labour epidural analgesia is beneficial; oxytocin as a slow infusion, avoid ergometrine and carboprost.",
+        "**AR**: acute severe AR (endocarditis, dissection) is a surgical emergency and intra-aortic balloon counterpulsation is contraindicated. Chronic AR tolerates anaesthesia well if rate is kept up and afterload low; neuraxial block is well tolerated.",
+        "**MR**: distinguish primary (valve) from secondary (ventricular) MR. An ejection fraction below 60% in severe MR already indicates ventricular dysfunction. Vasodilatation and mild tachycardia promote forward flow; neuraxial anaesthesia is well tolerated.",
+        "**Mixed lesions**: manage for the dominant or more dangerous lesion; in doubt, treat as stenosis."
+      ]
+    },
+    {
+      "h": "Heart failure",
+      "p": [
+        "Heart failure, whether with reduced or preserved ejection fraction, carries a higher perioperative mortality than coronary disease alone, and recently decompensated failure is the highest-risk state. Assessment focuses on current volume status, functional class, ejection fraction (recent echocardiogram if there has been a change in clinical status or none within about a year), natriuretic peptide and renal function.",
+        "Guideline-directed therapy for reduced ejection fraction is now four pillars: a renin-angiotensin inhibitor or ARNI, a beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor. Perioperatively: continue beta-blockers; renin-angiotensin drugs can be continued if the pressure allows (or omitted on the morning of surgery if hypotension is a concern, and restarted early); stop SGLT2 inhibitors 3 to 4 days before; give diuretics according to volume status."
+      ],
+      "list": [
+        "Goals in reduced ejection fraction: avoid myocardial depression, maintain preload without overloading, avoid increases in afterload, maintain sinus rhythm; inodilators (dobutamine, milrinone) with noradrenaline as needed for low output.",
+        "Goals in preserved ejection fraction (stiff ventricle, common in elderly hypertensive women): avoid tachycardia, maintain sinus rhythm, careful fluids because small volume changes cause large pressure changes, control hypertension.",
+        "Monitoring: arterial line; cardiac output monitoring or echocardiography to guide fluid in major surgery.",
+        "Devices: check CRT or ICD (see CIED topic). Patients with ventricular assist devices need a specialist team, are preload dependent and afterload sensitive, and may have no palpable pulse.",
+        "Technique: no proven advantage of regional over general; peripheral nerve blocks are attractive for limb surgery."
+      ]
+    },
+    {
+      "h": "Pulmonary hypertension and the right ventricle",
+      "p": [
+        "ESC/ERS 2022 lowered the haemodynamic definition: mean pulmonary artery pressure above 20 mmHg at rest. Pre-capillary PH has a wedge pressure of 15 mmHg or less with PVR above 2 Wood units; post-capillary PH has a wedge pressure above 15 mmHg. The clinical classification has five groups: pulmonary arterial hypertension, left heart disease, lung disease or hypoxia, chronic thromboembolic or other obstruction, and multifactorial. Groups 2 and 3 are what anaesthetists meet most often.",
+        "Perioperative mortality in significant PH is high and is driven by right ventricular failure. The right ventricle is perfused in both systole and diastole only while aortic pressure exceeds right ventricular pressure; systemic hypotension plus raised right ventricular pressure produces ischaemia, further failure and a downward spiral."
+      ],
+      "list": [
+        "Risk markers: WHO functional class III or IV, 6-minute walk under about 400 m, right ventricular dysfunction or dilatation, raised right atrial pressure, emergency or major surgery, long operations.",
+        "Continue all pulmonary vasodilators (sildenafil, bosentan or ambrisentan, prostanoids); never interrupt intravenous prostacyclin.",
+        "Avoid rises in PVR: hypoxia, hypercarbia, acidosis, hypothermia, pain, high airway pressures, atelectasis and overdistension (PVR is lowest at FRC), nitrous oxide.",
+        "Maintain SVR and right coronary perfusion with noradrenaline or vasopressin (vasopressin has little effect on PVR).",
+        "Right ventricular support: milrinone or dobutamine; inhaled nitric oxide or inhaled prostacyclin for selective pulmonary vasodilatation; nebulised milrinone or sildenafil where these are unavailable.",
+        "Technique: no proven superiority; avoid a rapid sympathectomy. Laparoscopy (carbon dioxide, pneumoperitoneum, head-down) is poorly tolerated in severe disease.",
+        "Postoperative ICU: most deaths occur in the first days after surgery."
+      ]
+    },
+    {
+      "h": "Adult congenital heart disease",
+      "list": [
+        "Classify anatomical complexity (simple, moderate, great) and physiological stage; simple repaired lesions (closed ASD or VSD) with normal function are managed normally.",
+        "Ask four questions: is there a shunt and which way; is there pulmonary hypertension; is there cyanosis; how is ventricular function and rhythm?",
+        "**Left-to-right shunt**: avoid large increases in SVR and decreases in PVR (hyperoxia and hypocarbia increase pulmonary flow); air-bubble precautions still apply because shunts can reverse transiently.",
+        "**Eisenmenger syndrome**: very high risk; avoid elective non-essential surgery. Maintain SVR, avoid myocardial depression, keep haematocrit and volume (secondary erythrocytosis; avoid dehydration and routine venesection), bleeding and thrombosis both occur, air filters on all lines, noradrenaline or phenylephrine available, slow titrated induction (ketamine is acceptable). Pregnancy carries very high maternal mortality.",
+        "**Fontan circulation**: systemic venous return passes to the lungs without a subpulmonary ventricle. Cardiac output depends on the transpulmonary gradient: keep central venous pressure adequate, PVR low and avoid high intrathoracic pressure. Prefer spontaneous ventilation or short inspiratory times with low PEEP; avoid prolonged fasting and dehydration; laparoscopy with low insufflation pressures; arrhythmias are poorly tolerated; liver dysfunction and coagulopathy are common.",
+        "**Repaired tetralogy of Fallot**: pulmonary regurgitation with right ventricular dilatation, ventricular arrhythmias, residual outflow obstruction.",
+        "**Coarctation (repaired)**: hypertension, re-coarctation, measure pressure in the right arm; aneurysms.",
+        "**Endocarditis prophylaxis** for highest-risk lesions before at-risk dental procedures: amoxicillin 2 g orally 30 to 60 minutes before (adult dose)."
+      ]
+    },
+    {
+      "h": "Prosthetic valves and anticoagulation",
+      "list": [
+        "Identify valve type, position, date, last echocardiogram and target INR.",
+        "Bioprosthetic valves beyond the first three months usually need only aspirin unless there is another indication for anticoagulation.",
+        "Mechanical valves: vitamin K antagonist is mandatory (direct oral anticoagulants are contraindicated). For minor procedures with easily controlled bleeding, surgery can proceed on warfarin with INR at the lower end of the range. For major surgery stop warfarin 5 days before; bridge with heparin when thrombotic risk is high (mechanical mitral or tricuspid valve, older-generation aortic valves, additional risk factors such as AF, previous thromboembolism, low ejection fraction).",
+        "Restart heparin and warfarin once haemostasis is secure, usually 12 to 24 hours for low bleeding risk and 48 to 72 hours for high bleeding risk surgery.",
+        "Neuraxial techniques must respect ASRA timing for heparins and INR (see regional topic)."
+      ]
+    }
+  ],
+  "pearls": [
+    "If you forget everything else: stenosis is slow and tight, regurgitation is fast and loose, and HOCM is the lesion where inotropes make things worse.",
+    "A low gradient across the aortic valve in a patient with a poor ventricle does not mean mild AS.",
+    "In MS the dangerous moments are laryngoscopy, AF with fast ventricular rate, and autotransfusion after delivery.",
+    "Spinal anaesthesia in fixed-output lesions is a relative, not absolute, contraindication; examiners want the reasoning and the modifications (catheter technique, arterial line, vasopressor infusion).",
+    "In pulmonary hypertension treat systemic hypotension aggressively with a vasopressor: the right ventricle fails from ischaemia.",
+    "Intra-aortic balloon pump is contraindicated in significant aortic regurgitation."
+  ],
+  "guidelines": [
+    { "name": "ESC/EACTS Guidelines for the management of valvular heart disease", "year": "2025", "url": "https://academic.oup.com/ejcts/article-abstract/67/8/ezaf276/8242828" },
+    { "name": "ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery (sections on valve disease, heart failure, PH and ACHD)", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/39/3826/6675076" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" },
+    { "name": "ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929" }
+  ],
+  "videos": [
+    { "title": "Valvular heart disease for non-cardiac surgery: haemodynamic goals", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=valvular+heart+disease+noncardiac+surgery+anesthesia+hemodynamic+goals", "kind": "search" },
+    { "title": "Anaesthesia for the patient with pulmonary hypertension", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=pulmonary+hypertension+anesthesia+noncardiac+surgery+right+ventricle", "kind": "search" },
+    { "title": "Fontan circulation and non-cardiac surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Fontan+circulation+noncardiac+surgery+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Kaplan's Cardiac Anesthesia: chapters on valvular heart disease and on congenital heart disease in adults",
+    "Stoelting's Anesthesia and Co-Existing Disease: valvular heart disease, heart failure and cardiomyopathies, pulmonary hypertension",
+    "Yao & Artusio's Anesthesiology: cases on valvular heart disease",
+    "Chestnut's Obstetric Anesthesia: cardiovascular disease chapter (mitral stenosis in pregnancy)",
+    "BJA Education articles on aortic stenosis and non-cardiac surgery, pulmonary hypertension, and adults with congenital heart disease",
+    "WFSA Anaesthesia Tutorial of the Week: valvular heart disease tutorials"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 72-year-old man with a fractured neck of femur has an ejection systolic murmur. Bedside echo shows a calcified aortic valve with a peak velocity of 4.3 m/s and good LV function. He gives a history of exertional breathlessness. The orthopaedic team want surgery today. What will you do?",
+      "framework": "Classify the lesion and the urgency, state why delay is harmful, then give a detailed anaesthetic plan with goals and rescue.",
+      "answer": [
+        "He has severe aortic stenosis, probably symptomatic, but hip fracture surgery is urgent: delay beyond 36 to 48 hours increases mortality, pneumonia, thrombosis and delirium, and valve intervention first is not realistic.",
+        "I would proceed within the fracture pathway after a focused work-up: ECG, electrolytes, haemoglobin, a formal echo report if obtainable without delay, and I would not postpone for cardiology clearance alone.",
+        "I explain the elevated risk to the patient and family, document it, and arrange a postoperative HDU bed.",
+        "Analgesia first: a fascia iliaca or femoral nerve block reduces pain-induced tachycardia.",
+        "Monitoring: arterial line before induction, five-lead ECG, defibrillator pads on, large-bore access.",
+        "Goals: sinus rhythm at 60 to 80 per minute, maintained preload, maintained afterload. A phenylephrine or noradrenaline infusion is connected and running at a low rate before anaesthesia begins.",
+        "Technique: either a carefully titrated general anaesthetic (opioid plus etomidate or small increments of propofol, with a nerve block for analgesia) or an incremental neuraxial technique, such as a low-dose spinal or spinal catheter, with invasive monitoring. I would avoid a conventional-dose single-shot spinal. My own preference is general anaesthesia with block, because I can control each variable.",
+        "Specific hazards: hypotension treated within seconds, not minutes; new AF with hypotension gets synchronised cardioversion; warn the surgeon about cement implantation and ask for a pressurised lavage and venting technique or an uncemented option if appropriate.",
+        "Afterwards: HDU, careful fluid balance, analgesia continued with the block, and cardiology referral for valve intervention after recovery."
+      ],
+      "pitfalls": [
+        "Cancelling for days to 'get cardiology fitness'.",
+        "A standard-dose single-shot spinal without invasive monitoring.",
+        "Treating hypotension with fluids alone or with ephedrine-induced tachycardia."
+      ],
+      "followups": [
+        "Why is CPR less effective in severe AS?",
+        "What is low-flow low-gradient AS and how is it assessed?",
+        "What is bone cement implantation syndrome and how would it present here?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 26-year-old primigravida at 36 weeks with rheumatic mitral stenosis, valve area 1.1 cm2, in sinus rhythm on metoprolol, is posted for elective caesarean section. How will you anaesthetise her?",
+      "framework": "Physiology of MS in pregnancy, goals, choice of technique with justification, drugs for the uterus, postpartum risk period.",
+      "answer": [
+        "Pregnancy raises blood volume and heart rate and so raises the transmitral gradient; she is at risk of pulmonary oedema, particularly with tachycardia and at delivery when autotransfusion occurs.",
+        "Preparation: multidisciplinary plan with obstetrician and cardiologist; continue the beta-blocker; recent echocardiogram for gradient, pulmonary pressures and atrial thrombus; check anticoagulation status and timing; HDU bed.",
+        "Goals: heart rate 60 to 80, sinus rhythm, avoid fluid overload and sudden falls in SVR, avoid rises in pulmonary vascular resistance.",
+        "Technique: I prefer a titrated neuraxial technique, either an epidural topped up slowly or a combined spinal-epidural with a low intrathecal dose, with an arterial line and a phenylephrine infusion. This avoids the tachycardia of laryngoscopy and positive pressure ventilation and gives good postoperative analgesia.",
+        "Left uterine displacement, supplemental oxygen, minimal crystalloid co-load; treat hypotension with phenylephrine, not ephedrine.",
+        "If general anaesthesia is required: opioid-supplemented induction to blunt the pressor response, with the neonatologist informed; esmolol available.",
+        "Uterotonics: oxytocin as a slow diluted infusion rather than a bolus; avoid ergometrine (hypertension) and carboprost (pulmonary vasoconstriction).",
+        "After delivery: anticipate autotransfusion; head-up position, furosemide if signs of congestion, beta-blocker continued; monitor in HDU for 24 to 48 hours as pulmonary oedema commonly occurs postpartum.",
+        "Fast AF with haemodynamic compromise at any stage: synchronised cardioversion."
+      ],
+      "pitfalls": [
+        "A rapid full-dose spinal with fluid preloading.",
+        "Bolus oxytocin or ergometrine.",
+        "Sending the patient to the ward after delivery."
+      ],
+      "followups": [
+        "When would you recommend balloon mitral valvotomy during pregnancy?",
+        "How does anticoagulation affect your neuraxial plan?",
+        "What if she is in AF with a ventricular rate of 150 on arrival?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the perioperative concerns in a patient with significant pulmonary hypertension and how do you manage acute right ventricular failure in theatre?",
+      "framework": "Definition and groups, why they die, prevention, then a stepwise rescue.",
+      "answer": [
+        "Pulmonary hypertension is a mean pulmonary artery pressure above 20 mmHg by the ESC/ERS 2022 definition, in five clinical groups; the commonest I see are due to left heart disease and lung disease.",
+        "The danger is right ventricular failure: raised afterload dilates the ventricle, septal shift reduces left ventricular filling, systemic pressure falls, right coronary perfusion falls, and the ventricle fails further.",
+        "Preoperatively I establish the cause and severity, functional class, right ventricular function on echo, and continue all pulmonary vasodilators. Elective surgery in severe disease belongs in a centre with expertise.",
+        "Intraoperatively I avoid everything that raises PVR: hypoxia, hypercarbia, acidosis, hypothermia, light anaesthesia, high airway pressures and atelectasis, and I maintain systemic pressure with noradrenaline or vasopressin.",
+        "If the right ventricle fails, shown by hypotension, rising central venous pressure, falling end-tidal carbon dioxide and a dilated ventricle on echo: 100% oxygen, mild hyperventilation, correct acidosis, and reduce airway pressures.",
+        "Restore coronary perfusion pressure with vasopressin or noradrenaline.",
+        "Add inotropy with milrinone or dobutamine, and a selective pulmonary vasodilator, inhaled nitric oxide or inhaled prostacyclin where available.",
+        "Optimise preload cautiously; a distended right ventricle needs diuresis, not fluid.",
+        "Ask the surgeon to release pneumoperitoneum or stop, and plan ICU care; in specialist centres mechanical support is the final step."
+      ],
+      "pitfalls": [
+        "Giving large fluid boluses to a failing, distended right ventricle.",
+        "Using the old threshold of 25 mmHg without noting the change.",
+        "Forgetting that systemic hypotension is as dangerous as high PVR."
+      ],
+      "followups": [
+        "Which vasopressor has least effect on PVR?",
+        "How does ventilation strategy affect PVR?",
+        "Would you use spinal anaesthesia?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A 24-year-old with a Fontan circulation needs a laparoscopic appendicectomy. Explain the physiology and your anaesthetic approach.",
+      "framework": "Describe the circulation in two sentences, derive the goals, then address ventilation and laparoscopy specifically.",
+      "answer": [
+        "In a Fontan circulation the single ventricle pumps to the systemic circulation and systemic venous blood drains passively to the pulmonary arteries; there is no subpulmonary pump.",
+        "Pulmonary blood flow, and therefore cardiac output, depends on the gradient between central venous pressure and common atrial pressure, on low pulmonary vascular resistance, on sinus rhythm and on good ventricular function.",
+        "Ideally this patient is managed in or after discussion with a congenital cardiac centre; appendicitis is urgent, so I would speak to the patient's cardiologist and obtain the last echo and saturation baseline.",
+        "Preoperative: avoid prolonged fasting and dehydration with intravenous fluid; review anticoagulation, liver function and rhythm.",
+        "Induction: titrated, maintaining preload and contractility; arterial line; avoid air in any line.",
+        "Ventilation: positive pressure reduces venous return to the lungs, so I use low mean airway pressure, short inspiratory time, low PEEP, normocarbia and adequate oxygenation, and return to spontaneous breathing early.",
+        "Laparoscopy: carbon dioxide absorption, raised intra-abdominal pressure and head-down tilt all impede flow. I ask for the lowest workable insufflation pressure, around 8 to 10 mmHg, minimal tilt, and a low threshold to convert to open surgery if output falls.",
+        "Treat hypotension with volume first, then a vasopressor and inotrope; treat arrhythmias early, including cardioversion.",
+        "Postoperatively: HDU, good analgesia, early mobilisation and thromboprophylaxis."
+      ],
+      "pitfalls": [
+        "High PEEP and long inspiratory times.",
+        "Assuming a normal saturation target without asking about a fenestration.",
+        "Managing a complex congenital patient without contacting the specialist team."
+      ],
+      "followups": [
+        "What are the long-term complications of the Fontan circulation?",
+        "How would you interpret a central venous pressure of 15 mmHg in this patient?",
+        "Is regional anaesthesia useful here?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How do you teach postgraduates the anaesthetic management of valvular lesions so that they do not just memorise a table?",
+      "framework": "Derive from pressure-volume physiology, practise on cases, test application.",
+      "answer": [
+        "I start from physiology rather than the table: for each lesion I ask whether the problem is pressure overload or volume overload and what the ventricle has done to compensate.",
+        "We draw the pressure-volume loop for each lesion and ask what tachycardia, a fall in SVR and a fluid bolus would do to it.",
+        "From that the residents fill in the five-column table themselves: preload, afterload, rate, rhythm, contractility.",
+        "I link each goal to a drug decision: which induction agent, which vasopressor, which uterotonic, whether a spinal is reasonable.",
+        "I use real echo reports from the week's list so they learn to read valve area, gradients and pulmonary pressure.",
+        "A simulation session covers induction hypotension in aortic stenosis and fast AF in mitral stenosis.",
+        "Assessment is a case-based discussion: I change one variable, for example the same patient now pregnant, and see whether the reasoning holds."
+      ],
+      "pitfalls": [
+        "Describing only a lecture.",
+        "No assessment of learning."
+      ],
+      "followups": [
+        "Draw the pressure-volume loop of aortic stenosis.",
+        "Which lesion do residents most often get wrong, and why?"
+      ]
+    }
+  ]
+}

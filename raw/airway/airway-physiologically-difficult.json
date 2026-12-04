@@ -1,0 +1,276 @@
+{
+  "id": "airway-physiologically-difficult",
+  "domain": "airway",
+  "order": 13,
+  "title": "The physiologically difficult airway",
+  "priority": "must",
+  "summary": "An airway in which the patient's physiology (hypoxaemia, hypotension, severe metabolic acidosis, right ventricular failure) makes induction, laryngoscopy and the switch to positive-pressure ventilation the dangerous part: the examiner wants 'resuscitate before you intubate' with a committed drug and oxygenation plan.",
+  "highYield": [
+    "**Definition** (Mosier 2015; Society for Airway Management, Kornas et al, Anesth Analg 2021): physiological derangements place the patient at high risk of cardiovascular collapse or cardiac arrest with intubation and conversion to positive-pressure ventilation, irrespective of how easy the anatomy is.",
+    "Classic four: **hypoxaemia, hypotension, severe metabolic acidosis, right ventricular failure**. SAM 2021 adds neurological injury (raised ICP), obesity, pregnancy and the full stomach as physiological modifiers.",
+    "**INTUBE** (Russotto, JAMA 2021; 2,964 critically ill adults, 29 countries): at least one major peri-intubation adverse event in **45.2%**: cardiovascular instability 42.6%, severe hypoxaemia 9.3%, cardiac arrest 3.1%. Haemodynamic collapse, not failed intubation, is the commonest killer.",
+    "**First-pass success matters**: complications rise steeply with each additional attempt; DEVICE (Prekker, NEJM 2023) showed videolaryngoscopy improved first-attempt success in ED/ICU (85.1% vs 70.8%).",
+    "**Pre-oxygenation**: PREOXI (Gibbs, NEJM 2024): NIV vs oxygen mask reduced hypoxaemia (SpO2 <85%) from 18.5% to 9.1%. Head-up, positive pressure, continue oxygen through apnoea ('peroxygenation', DAS 2025).",
+    "**Hypotension**: shock index (HR/SBP) >0.8 to 0.9 predicts post-intubation hypotension. A routine 500 mL fluid bolus did not prevent cardiovascular collapse (PREPARE II, JAMA 2022); vasopressor ready or running before induction is the more logical defence.",
+    "**Induction agent**: the 2025 NEJM RSI trial (Casey et al; 2,365 adults) found no difference in 28-day in-hospital mortality between ketamine and etomidate (28.1% vs 29.1%), but more cardiovascular collapse with ketamine (22.1% vs 17.0%). Dose reduction matters more than the molecule.",
+    "**Severe metabolic acidosis**: the patient is alive because of a huge minute ventilation; apnoea of even 60 seconds can drop pH catastrophically. Minimise apnoea, consider awake/spontaneously breathing intubation, and match the pre-intubation minute ventilation on the ventilator.",
+    "**RV failure**: hypoxia, hypercarbia, acidosis and positive pressure all raise pulmonary vascular resistance; induction drops coronary perfusion of the RV. Avoid intubation if possible; if unavoidable, vasopressor first (noradrenaline or vasopressin), pulmonary vasodilator, low mean airway pressure.",
+    "DAS 2025 (Ahmad et al, BJA) now has a dedicated recommendation: **optimise haemodynamic status before induction and nominate a team member to manage haemodynamics**."
+  ],
+  "deep": [
+    {
+      "h": "Concept, definitions and why it entered the guidelines",
+      "p": [
+        "The traditional difficult-airway literature is anatomical: can I see the cords and pass a tube. Mosier and colleagues (West J Emerg Med 2015) coined 'the physiologically difficult airway' to describe patients in whom the act of intubation itself, however easy, precipitates hypoxaemic or haemodynamic arrest. The Society for Airway Management (SAM) Special Projects Committee published consensus recommendations in 2021 (Kornas et al, Anesth Analg), and an international Delphi study (Karamchandani et al, Intensive Care Med 2024) refined them for critically ill adults.",
+        "The concept is now embedded in mainstream guidance. DAS 2025 states that airway assessment must include screening for a physiologically difficult airway and that anatomical and physiological difficulty are 'particularly hazardous in combination'. AIDAA 2025 (adult and obstetric) defines it as a patient whose physiological (for example pregnancy) or pathophysiological alterations increase the risk of complications during tracheal intubation and the transition to positive-pressure ventilation.",
+        "The practical reframing for a viva: in the anatomically difficult airway the danger is **failure to intubate**; in the physiologically difficult airway the danger is **successful intubation of a patient who then arrests**. The time-critical resource is physiological reserve, not laryngeal view."
+      ]
+    },
+    {
+      "h": "Epidemiology and the evidence base",
+      "list": [
+        "**INTUBE** (JAMA 2021): prospective cohort, 197 sites in 29 countries, 2,964 patients. Major adverse peri-intubation event in 45.2%; cardiovascular instability 42.6%; severe hypoxaemia 9.3%; cardiac arrest 3.1%. First-pass failure was associated with more events.",
+        "**NAP4** (RCoA/DAS 2011): airway events in ICU and ED were far more likely to cause death or brain damage than those in theatre; cited deficiencies were poor planning, absent capnography and failure to recognise the high-risk patient.",
+        "**Peri-intubation cardiac arrest** in ICU/ED cohorts runs at roughly 2 to 4%; consistent predictors are pre-intubation hypotension, hypoxaemia, absence of pre-oxygenation, obesity and older age.",
+        "**NEAR registry** analysis cited by DAS 2025: first-attempt success is lower when anatomical and physiological difficulty coexist.",
+        "Randomised evidence now exists for most steps of the bundle: device (DEVICE 2023), pre-oxygenation (PREOXI 2024), ventilation during apnoea (PreVent 2019), fluid bolus (PREPARE II 2022), stylet vs bougie (BOUGIE 2021, no significant difference in first-attempt success) and induction agent (RSI trial, NEJM 2025)."
+      ]
+    },
+    {
+      "h": "Hypoxaemia: why they desaturate and what to do",
+      "p": [
+        "Hypoxaemic respiratory failure combines shunt (not correctable by FiO2 alone), a reduced FRC (small oxygen reservoir) and a raised oxygen consumption. Pre-oxygenation with a non-rebreathing mask cannot denitrogenate collapsed, flooded or consolidated alveoli; it needs **positive pressure** to recruit them.",
+        "Safe apnoea time may be seconds rather than minutes. The plan must therefore include (1) the best achievable pre-oxygenation, (2) oxygen delivery during apnoea, (3) the shortest possible apnoea with highest first-pass success, and (4) an explicit rescue oxygenation plan."
+      ],
+      "list": [
+        "Position **head-up 20 to 30 degrees** (or reverse Trendelenburg if the spine is not cleared).",
+        "**NIV or CPAP for pre-oxygenation**: PREOXI supports NIV over an oxygen mask in ED/ICU intubations; aspiration was not increased (0.9% vs 1.4%). Typical settings: FiO2 1.0, PEEP 5 to 10 cmH2O, pressure support 5 to 15 cmH2O for at least 3 minutes.",
+        "**HFNO**: useful when NIV is not tolerated and can continue through laryngoscopy. FLORALI-2 (Frat, Lancet Respir Med 2019) found no overall difference between NIV and HFNO for severe hypoxaemia, but NIV was better in the subgroup with PaO2/FiO2 of 200 or less.",
+        "**Mask ventilation between induction and laryngoscopy**: PreVent (Casey, NEJM 2019) halved severe hypoxaemia (10.9% vs 22.8%) without a signal for increased aspiration. The old 'no ventilation in RSI' rule does not apply to the hypoxaemic patient; ventilate gently with PEEP.",
+        "**Delayed sequence intubation** (Weingart): ketamine in dissociative dose to allow pre-oxygenation of the agitated, hypoxic patient who will not tolerate a mask. Evidence is observational plus small trials; use it as a described option, not a standard.",
+        "**Awake intubation** with topical anaesthesia preserves spontaneous ventilation and is an underused option in refractory hypoxaemia with a cooperative patient.",
+        "If refractory (for example severe ARDS on NIV with SpO2 in the 80s): senior operator, videolaryngoscope, neuromuscular blockade, and discuss ECMO availability before, not after, induction."
+      ]
+    },
+    {
+      "h": "Hypotension and shock: resuscitate before you intubate",
+      "p": [
+        "Three mechanisms converge at induction: loss of endogenous catecholamine drive, direct vasodilatation and myocardial depression from induction agents, and reduced venous return when negative-pressure breathing is replaced by positive pressure. Pre-existing hypovolaemia, vasoplegia or pump failure removes the margin."
+      ],
+      "list": [
+        "**Screen**: shock index 0.8 to 0.9 or more, SBP below 90 to 100 mmHg, vasopressor requirement, lactate, bedside echo for LV/RV function, IVC and tamponade.",
+        "**Fluids**: give volume to patients who are genuinely fluid responsive (haemorrhage, vomiting, sepsis early). PREPARE II showed that a blanket 500 mL crystalloid bolus did not reduce cardiovascular collapse even in those receiving positive-pressure ventilation.",
+        "**Vasopressor before induction**: start or increase a noradrenaline infusion (peripheral dilute noradrenaline is acceptable short term through a good proximal cannula) rather than waiting for the pressure to fall. Have push-dose pressor drawn up: phenylephrine 50 to 100 micrograms IV, or adrenaline 10 to 20 micrograms IV boluses.",
+        "**Invasive arterial line** before induction if time allows; otherwise NIBP cycling every minute.",
+        "**Reduce the induction dose**: in shock the central compartment is small and the brain receives a larger fraction of cardiac output; ketamine 0.5 to 1 mg/kg or etomidate 0.1 to 0.2 mg/kg IV is usually enough. Give a full dose of relaxant (rocuronium 1.2 mg/kg or suxamethonium 1.5 mg/kg IV) because circulation time is prolonged.",
+        "**Nominate a haemodynamics person** (DAS 2025 recommendation) so the intubator is not also titrating the pressor.",
+        "After intubation: small tidal volumes initially, low PEEP, avoid over-zealous bagging (breath stacking is a common cause of post-intubation arrest in asthma/COPD)."
+      ]
+    },
+    {
+      "h": "Induction drug choices: what the trials actually show",
+      "table": {
+        "head": ["Agent", "Usual IV dose in the unstable patient", "For", "Against / evidence"],
+        "rows": [
+          ["Ketamine", "0.5 to 1 mg/kg (1 to 2 mg/kg if robust)", "Sympathomimetic, bronchodilator, analgesic, preserves respiratory drive in dissociative doses", "Direct negative inotrope: hypotension in the catecholamine-depleted patient. RSI trial (NEJM 2025): cardiovascular collapse 22.1% vs 17.0% with etomidate; no mortality difference"],
+          ["Etomidate", "0.1 to 0.3 mg/kg", "Most haemodynamically neutral bolus agent", "Single dose suppresses 11-beta-hydroxylase for 24 to 72 h; earlier trials (KETASED 2009, EvK 2022) raised concern but the large RSI trial showed no excess 28-day mortality. Availability in India is variable"],
+          ["Propofol", "0.5 to 1 mg/kg, titrated", "Best intubating conditions, familiar", "Dose-dependent vasodilatation and negative inotropy; associated with post-intubation instability in INTUBE analyses"],
+          ["Fentanyl / midazolam", "Small titrated doses", "Co-induction, blunts pressor response in raised ICP or aortic disease", "Synergistic hypotension; slow onset"],
+          ["Ketofol (ketamine + propofol)", "Variable admixture", "Theoretical balance", "No convincing outcome benefit in trials"],
+          ["Rocuronium", "1.0 to 1.2 mg/kg", "No hyperkalaemia or fasciculations, longer safe apnoea", "Prolonged block; sugammadex 16 mg/kg for immediate reversal is costly"],
+          ["Suxamethonium", "1 to 1.5 mg/kg", "Fast on, fast off", "Hyperkalaemia in burns over 24 to 48 h, denervation, prolonged immobility, renal failure with high K"]
+        ]
+      },
+      "p": [
+        "A defensible summary for the panel: no induction agent has been shown to improve survival; ketamine and etomidate are both reasonable; the larger randomised evidence now favours etomidate for peri-intubation haemodynamics; whichever is used, reduce the dose and run a vasopressor. Always use a neuromuscular blocker: it improves first-pass success and does not need 'breathing back' as a safety net in a patient who cannot be woken."
+      ]
+    },
+    {
+      "h": "Severe metabolic acidosis",
+      "p": [
+        "In diabetic ketoacidosis, salicylate poisoning or severe lactic acidosis the patient maintains a survivable pH only by a minute ventilation that may exceed 30 to 40 L/min with a PaCO2 in the teens (mmHg). During apnoea PaCO2 rises by roughly 1.6 kPa (12 mmHg) in the first minute and about 0.4 to 0.5 kPa (3 to 4 mmHg) per minute thereafter; with no bicarbonate buffer left, pH falls precipitously and causes arrhythmia, vasoplegia and catecholamine resistance. After intubation, a standard ventilator setting (for example 6 mL/kg at 14 breaths/min) is a relative hypoventilation that can be lethal."
+      ],
+      "list": [
+        "Ask first whether intubation can be avoided: treat the cause, consider NIV or HFNO as a bridge while insulin, fluids or dialysis work.",
+        "If it cannot: most experienced operator, shortest apnoea, ventilate through the apnoeic period (bag with PEEP valve or NIV breaths), or keep the patient breathing (awake or ketamine-only technique).",
+        "Set the ventilator to **match pre-intubation minute ventilation**: high rate (for example 25 to 35/min) and adequate tidal volume, watch for auto-PEEP, check a blood gas within 10 to 15 minutes.",
+        "Bicarbonate is a temporising measure only (it generates CO2 that must be exhaled); it is reasonable before induction in profound acidaemia (pH below about 7.1) with a secure ventilatory plan, accepting that evidence is weak.",
+        "Arrange renal replacement therapy early where the acid load is not rapidly reversible."
+      ]
+    },
+    {
+      "h": "Right ventricular failure and pulmonary hypertension",
+      "p": [
+        "The failing RV is afterload-sensitive and depends on systemic pressure for its coronary perfusion (it is perfused in systole and diastole only while aortic pressure exceeds RV pressure). Induction lowers systemic pressure; apnoea adds hypoxia and hypercarbia which raise pulmonary vascular resistance; positive pressure and PEEP raise RV afterload and reduce preload. The result is the 'RV death spiral': dilatation, septal shift, LV underfilling, falling cardiac output, worsening RV ischaemia."
+      ],
+      "list": [
+        "**Assess**: bedside echo (RV dilatation, septal flattening, TAPSE), known pulmonary hypertension, massive pulmonary embolism, severe ARDS with cor pulmonale.",
+        "**Avoid intubation if you can**: HFNO, cautious NIV, treat the cause (thrombolysis for massive PE, diuresis for overload).",
+        "**Before induction**: pre-oxygenate fully (oxygen is a pulmonary vasodilator), start noradrenaline or vasopressin (vasopressin raises SVR with little effect on PVR), consider inhaled pulmonary vasodilator (nitric oxide, or nebulised milrinone/iloprost where available), arterial line.",
+        "**Fluid**: test with small aliquots only; the dilated RV is usually volume-overloaded and more fluid worsens septal shift.",
+        "**Induction**: etomidate or small-dose ketamine with fentanyl; avoid large propofol boluses. Consider awake intubation with topical anaesthesia.",
+        "**Ventilation**: avoid hypoxia, hypercarbia and acidosis; lowest mean airway pressure that achieves this (low PEEP, tidal volume 6 to 8 mL/kg, avoid high plateau pressures).",
+        "Know your rescue: inotrope (dobutamine or milrinone with vasopressor cover) and VA-ECMO referral pathway."
+      ]
+    },
+    {
+      "h": "A practical pre-intubation bundle (how I run it)",
+      "list": [
+        "**Pause and ask**: must this patient be intubated now, here, by me? If yes, call senior help and allocate roles: intubator, airway assistant, drugs/haemodynamics, team leader, runner.",
+        "**Checklist** (DAS/ICS/FICM/RCoA 2018 intubation checklist or local equivalent): patient, equipment, team, plan for failure.",
+        "**Oxygen**: head-up, NIV/CPAP or tight mask with PEEP valve; nasal cannula at 15 L/min under the mask left on for apnoeic oxygenation; target EtO2 0.9 or the best achievable SpO2 plateau.",
+        "**Circulation**: two IV lines, pressor running or drawn up, fluid if responsive, arterial line if time, echo if cause unclear.",
+        "**Drugs**: reduced-dose induction agent, full-dose relaxant, post-intubation sedation ready.",
+        "**Device**: videolaryngoscope first, screen visible to the team, bougie or styletted tube, second-generation SGA and scalpel-bougie-tube kit open at the bedside.",
+        "**Confirm**: waveform capnography ('no trace = wrong place'), then immediate attention to ventilator settings matched to the physiology (acidosis, obstructive disease, RV failure).",
+        "**Post-intubation**: sedation, chest radiograph, blood gas, debrief and documentation."
+      ]
+    }
+  ],
+  "pearls": [
+    "The examiner's favourite follow-up is 'so which induction agent?' Answer with the trial: RSI trial NEJM 2025, no mortality difference, more collapse with ketamine; then say dose and pressor matter more than the drug.",
+    "Do not say 'I will give a fluid bolus to everyone': quote PREPARE II.",
+    "In DKA the dangerous number is not the SpO2 but the PaCO2 after you take over ventilation.",
+    "For RV failure, vasopressin and noradrenaline before induction, and avoid high PEEP; 'I would avoid intubation if at all possible' is a legitimate first sentence.",
+    "A physiologically difficult airway cannot be 'woken up': the fallback is oxygenation by SGA or front-of-neck access, so decide this before induction."
+  ],
+  "guidelines": [
+    { "name": "Society for Airway Management: Evaluation and Management of the Physiologically Difficult Airway, consensus recommendations (Kornas et al, Anesth Analg)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33060492/" },
+    { "name": "Tracheal intubation in critically ill adults with a physiologically difficult airway: international Delphi study (Karamchandani et al, Intensive Care Med)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39162823/" },
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (section on the physiologically difficult airway)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "DAS/ICS/FICM/RCoA Guidelines for the management of tracheal intubation in critically ill adults (Higgs et al, BJA)", "year": "2018", "url": "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/" },
+    { "name": "All India Difficult Airway Association 2025 guidelines: unanticipated difficult airway in adults under general anaesthesia", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293142/" }
+  ],
+  "videos": [
+    { "title": "Physiologically difficult airway: lectures and case discussions", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=physiologically+difficult+airway+resuscitate+before+you+intubate", "kind": "search" },
+    { "title": "Ketamine vs etomidate RSI trial and PREOXI trial discussions", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=RSI+trial+ketamine+etomidate+NEJM+PREOXI+emergency+intubation", "kind": "search" }
+  ],
+  "reading": [
+    "Mosier JM et al. The physiologically difficult airway. West J Emerg Med 2015 (open access)",
+    "Russotto V et al. Intubation practices and adverse peri-intubation events in critically ill patients from 29 countries (INTUBE). JAMA 2021",
+    "Casey JD et al. Ketamine or Etomidate for Tracheal Intubation of Critically Ill Adults. N Engl J Med 2025 (PubMed 41369227)",
+    "Gibbs KW et al. Noninvasive Ventilation for Preoxygenation during Emergency Intubation (PREOXI). N Engl J Med 2024",
+    "Miller's Anesthesia: chapter on airway management in the adult; Oh's Intensive Care Manual: airway management chapter"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What do you understand by the term 'physiologically difficult airway'? How is it different from an anatomically difficult airway?",
+      "framework": "Define, give the four classic derangements, state the evidence for why it matters, then give the management principle in one line each.",
+      "answer": [
+        "It is an airway where the patient's physiology, not the anatomy, makes induction, laryngoscopy and the transition to positive-pressure ventilation likely to cause severe hypoxaemia, cardiovascular collapse or cardiac arrest. The term was introduced by Mosier in 2015 and formalised by the Society for Airway Management in 2021.",
+        "The four classic derangements are hypoxaemia, hypotension, severe metabolic acidosis and right ventricular failure; SAM also includes neurological injury, obesity, pregnancy and aspiration risk.",
+        "In the anatomically difficult airway the risk is failure to place the tube; here the risk is arrest despite a successful tube. The two frequently coexist and are worst in combination, which is why DAS 2025 and AIDAA 2025 now ask us to screen for both.",
+        "The scale of the problem is shown by INTUBE: 45% major adverse events in critically ill intubations, dominated by cardiovascular instability (43%), with cardiac arrest in 3%.",
+        "The principle is 'resuscitate before you intubate': optimise oxygenation with head-up positioning and positive-pressure pre-oxygenation, optimise haemodynamics with vasopressor and fluid if responsive, reduce induction doses, maximise first-pass success with videolaryngoscopy and neuromuscular blockade, and plan post-intubation ventilation to suit the physiology.",
+        "Waking the patient is not a rescue option, so the failure plan (SGA, front-of-neck access) is agreed before induction."
+      ],
+      "pitfalls": ["Describing only Mallampati-type predictors", "Not quoting any data on peri-intubation collapse", "Saying 'I will wake the patient up' as plan B in a critically ill patient"],
+      "followups": ["How do you predict post-intubation hypotension?", "Which guideline bodies have incorporated this concept?", "What is delayed sequence intubation?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant on call. A 58-year-old man with septic shock from pneumonia, on noradrenaline 0.3 micrograms/kg/min, SpO2 86% on a non-rebreathing mask, BP 84/40, lactate 6, needs intubation in the ICU. Talk me through it.",
+      "framework": "Commit to a sequence: decide and call help, oxygenate, support circulation, choose drugs and device, plan for failure, post-intubation care.",
+      "answer": [
+        "This is a combined hypoxaemic and haemodynamic physiologically difficult airway with a high risk of peri-intubation arrest. I would lead it myself, call a second experienced person, and run the ICU intubation checklist with allocated roles, including one person dedicated to haemodynamics.",
+        "Oxygenation: sit him 25 to 30 degrees head-up, pre-oxygenate with NIV (FiO2 1.0, PEEP 5 to 8, pressure support 8 to 10) for 3 to 5 minutes with nasal cannula at 15 L/min underneath to continue during apnoea. PREOXI supports NIV over a mask in exactly this population.",
+        "Circulation: confirm reliable access, arterial line if it will not delay me beyond a few minutes, a quick echo to exclude a dilated RV or empty LV, give 250 to 500 mL balanced crystalloid only if he appears fluid responsive, and increase noradrenaline pre-emptively; add vasopressin if dose is escalating. Push-dose pressor drawn up.",
+        "Drugs: etomidate 0.15 to 0.2 mg/kg if available, otherwise ketamine 0.5 to 1 mg/kg; rocuronium 1.2 mg/kg. I would avoid propofol boluses. I would quote the 2025 RSI trial: no mortality difference, somewhat less collapse with etomidate.",
+        "Technique: gentle mask ventilation with PEEP between induction and laryngoscopy (PreVent), videolaryngoscope with styletted tube or bougie, one best attempt, waveform capnography.",
+        "Failure plan stated aloud: maximum three attempts, second-generation SGA, then scalpel-bougie-tube front-of-neck access; kit at the bedside.",
+        "After intubation: lung-protective ventilation with appropriate PEEP, cautious sedation (pressor-sparing: fentanyl with low-dose midazolam or ketamine), repeat gas, chest radiograph, steroid if on etomidate is not routinely indicated but hydrocortisone is reasonable in refractory septic shock per Surviving Sepsis guidance.",
+        "Debrief and document, including an entry on what worked for the next operator."
+      ],
+      "pitfalls": ["Full-dose propofol 'because it gives the best conditions'", "Waiting for hypotension before starting pressor", "No mention of apnoeic oxygenation or capnography"],
+      "followups": ["He arrests in PEA one minute after intubation: differential?", "Would you use NIV for pre-oxygenation if he had vomited?", "What is the evidence for a fluid bolus before intubation?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in emergency intubation of the critically ill over the last five years? Which trials have changed your practice?",
+      "framework": "Group trials by step of the procedure: pre-oxygenation, ventilation, fluid, device, adjunct, drug. Give one-line results and what you changed.",
+      "answer": [
+        "Epidemiology: INTUBE (JAMA 2021) quantified the problem: 45% major adverse events, mostly haemodynamic.",
+        "Pre-oxygenation: PREOXI (NEJM 2024), 1,301 patients; NIV vs oxygen mask reduced hypoxaemia from 18.5% to 9.1% with no increase in aspiration. I now use NIV or CPAP as default pre-oxygenation in ICU unless contraindicated.",
+        "Ventilation in the apnoeic interval: PreVent (NEJM 2019); bag-mask ventilation halved severe hypoxaemia. I ventilate gently rather than observing strict apnoea.",
+        "Fluid: PREPARE II (JAMA 2022); routine 500 mL bolus did not prevent cardiovascular collapse. I give fluid selectively and prioritise vasopressor.",
+        "Device: DEVICE (NEJM 2023); videolaryngoscopy improved first-attempt success (85.1% vs 70.8%). Videolaryngoscope is my first-line device. BOUGIE (JAMA 2021) showed no clear advantage of routine bougie over stylet.",
+        "Induction agent: the RSI trial (NEJM 2025); ketamine vs etomidate, no difference in 28-day mortality, more cardiovascular collapse with ketamine (22.1% vs 17.0%).",
+        "Guidelines: SAM 2021 recommendations, the 2024 international Delphi on the physiologically difficult airway, and DAS 2025 which introduced 'peroxygenation' and a haemodynamic-optimisation recommendation. AIDAA also issued 2025 updates.",
+        "Caveat I would state: most of these trials are from North American ED/ICU networks with pragmatic designs; applicability to our setting depends on NIV, videolaryngoscope and etomidate availability."
+      ],
+      "pitfalls": ["Quoting trial names without results", "Claiming ketamine is proven superior", "Ignoring applicability to Indian resource settings"],
+      "followups": ["Why might ketamine cause hypotension?", "Does etomidate adrenal suppression matter?", "What was the PREOXI primary outcome definition?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 24-year-old with diabetic ketoacidosis, pH 6.92, PaCO2 14 mmHg, respiratory rate 40, GCS falling to 8. The physician asks you to intubate. What are your concerns and how will you proceed?",
+      "framework": "Explain the physiology of compensatory hyperventilation, question the indication, then describe minimising apnoea and matching minute ventilation.",
+      "answer": [
+        "My main concern is that her survival depends on a very high minute ventilation; apnoea during RSI and then conventional ventilator settings will raise PaCO2 and may drop pH below a level compatible with cardiac function.",
+        "I would first ask whether intubation is truly needed now: is the low GCS from acidosis that will respond to insulin and fluids over the next hour, and can the airway be protected with positioning and close observation meanwhile? If she is obtunded, vomiting or tiring, intubation is required.",
+        "Preparation: senior operator, videolaryngoscope, pre-oxygenation with NIV or tight mask so that I can deliver breaths, arterial line if quick, fluid resuscitation ongoing, potassium checked (suxamethonium avoided if K is high; I would use rocuronium 1.2 mg/kg).",
+        "I would consider sodium bicarbonate before induction as a brief buffer given pH below 7.0, recognising weak evidence, and only because I am about to take control of ventilation.",
+        "Induction with ketamine 1 mg/kg or reduced-dose etomidate; ventilate by mask at a high rate through the onset of paralysis; shortest possible laryngoscopy.",
+        "Immediately set the ventilator to match her pre-intubation effort: rate 30 to 35/min, tidal volume around 8 mL/kg predicted body weight, short inspiratory time, check for auto-PEEP, target the pre-intubation PaCO2 initially and repeat the gas at 10 to 15 minutes.",
+        "Continue DKA treatment; nasogastric tube for gastric stasis; avoid over-sedation that hides neurological recovery.",
+        "An alternative I would mention is a spontaneously breathing technique (topical anaesthesia with ketamine sedation) to avoid apnoea altogether in an experienced unit."
+      ],
+      "pitfalls": ["Standard 'lung-protective' 6 mL/kg at 14/min after intubation", "Suxamethonium without checking potassium", "Not questioning the indication"],
+      "followups": ["How fast does PaCO2 rise in apnoea?", "What does bicarbonate do to intracellular pH?", "Would salicylate poisoning change your approach?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient with known severe pulmonary arterial hypertension and a dilated right ventricle needs emergency laparotomy for perforation. How do you manage induction and the airway?",
+      "framework": "State the RV physiology, then pre-induction optimisation, induction, ventilation, and rescue.",
+      "answer": [
+        "The RV is afterload-sensitive and pressure-perfused. Induction hypotension reduces RV coronary flow; hypoxia, hypercarbia, acidosis, pain and positive pressure raise PVR. My goals are to maintain systemic pressure above pulmonary pressure, avoid any rise in PVR, and keep sinus rhythm.",
+        "Pre-induction: continue pulmonary vasodilator therapy, arterial line and central access awake under local anaesthesia, echo, start noradrenaline with or without vasopressin before induction, have inhaled nitric oxide or nebulised milrinone/iloprost available if the institute has it, and discuss ECMO/cardiology backup.",
+        "Pre-oxygenation thoroughly in head-up position; oxygen is a pulmonary vasodilator. Aspiration risk mandates rapid sequence, but I would ventilate gently to avoid hypercarbia.",
+        "Induction with etomidate (or carefully titrated ketamine with fentanyl), rocuronium 1.2 mg/kg, videolaryngoscopy for a quick first pass, and adequate opioid to blunt the sympathetic surge.",
+        "Ventilation: FiO2 high initially, avoid hypercarbia (mild hyperventilation), lowest PEEP and mean airway pressure that maintain oxygenation, avoid high plateau pressures and nitrous oxide.",
+        "Fluids cautiously guided by echo; treat hypotension with vasopressor first; inotrope (dobutamine or milrinone) if RV output falls.",
+        "Extubation planned in ICU after ensuring analgesia, normocarbia and warmth; avoid coughing and hypoxia."
+      ],
+      "pitfalls": ["Large fluid boluses", "High PEEP recruitment manoeuvres", "Treating it as a routine RSI with propofol"],
+      "followups": ["Why vasopressin rather than phenylephrine?", "Is ketamine contraindicated in pulmonary hypertension?", "How does PEEP affect PVR?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach your junior residents and the ICU nursing team to recognise and prepare for a physiologically difficult airway?",
+      "framework": "Learning objectives, a simple mnemonic or checklist, simulation, then audit.",
+      "answer": [
+        "Objective: every resident should be able to identify the four red-flag physiologies and run a pre-intubation bundle before calling for drugs.",
+        "A short seminar built on real local cases and INTUBE data, followed by a one-page cognitive aid at each ICU and ED resuscitation bay: 'Oxygen, Pressure, pH, RV' with the action for each.",
+        "Adopt a standard intubation checklist (DAS/ICS 2018 style) read aloud by the nurse, with roles including a dedicated haemodynamics person as DAS 2025 recommends.",
+        "In-situ simulation monthly in ICU: scenarios of septic shock, DKA and massive PE, with nurses preparing push-dose pressors and NIV pre-oxygenation; debrief on non-technical skills.",
+        "Workplace-based assessment: each resident supervised for a set number of ICU intubations with direct observation of the preparation phase, not just laryngoscopy.",
+        "Audit first-pass success, SpO2 below 80%, SBP below 65 mmHg and cardiac arrest within 30 minutes, and feed results back quarterly."
+      ],
+      "pitfalls": ["Teaching only laryngoscopy skill", "No nursing involvement", "No measurable outcome"],
+      "followups": ["What would be on your checklist?", "How do you prepare push-dose adrenaline safely?", "Which outcomes would you audit?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Ketamine or etomidate for the shocked patient: where do you stand, given that etomidate is not always available in our hospitals?",
+      "framework": "State your position, support with evidence, address adrenal suppression and availability, finish with what matters more.",
+      "answer": [
+        "My position: both are acceptable; if etomidate is available I prefer it for the patient in established shock, and I use reduced-dose ketamine otherwise.",
+        "The best evidence is the 2025 NEJM RSI trial: 2,365 critically ill adults, 28-day in-hospital mortality 28.1% with ketamine vs 29.1% with etomidate (no significant difference), but cardiovascular collapse during intubation 22.1% vs 17.0%.",
+        "Ketamine's indirect sympathomimetic effect depends on catecholamine stores; in prolonged shock its direct myocardial depression is unmasked.",
+        "Etomidate causes transient adrenal suppression; the large trial did not show this translating into excess mortality, though earlier smaller trials suggested a signal, so I would not use infusions or repeated doses.",
+        "In much of India ketamine is universally available and cheap, while etomidate supply is inconsistent; a department protocol must therefore be built around ketamine 0.5 to 1 mg/kg with a pre-emptive vasopressor.",
+        "The determinants of outcome are dose reduction, vasopressor readiness, pre-oxygenation and first-pass success rather than brand of hypnotic."
+      ],
+      "pitfalls": ["Dogmatic 'etomidate kills' or 'ketamine is always safe'", "No numbers from the trial", "Ignoring local availability"],
+      "followups": ["How long does adrenal suppression last after one dose?", "Would you give hydrocortisone after etomidate?", "What about propofol with a pressor?"]
+    }
+  ]
+}

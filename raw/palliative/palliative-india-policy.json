@@ -1,0 +1,273 @@
+{
+  "id": "palliative-india-policy",
+  "domain": "palliative",
+  "order": 2,
+  "title": "Palliative care in India: policy, programmes and the North-East",
+  "priority": "must",
+  "summary": "Know the national programme and policy landmarks, the Kerala community model, the size of the access gap with attributable figures, and the cancer burden and service status of the North-East.",
+  "highYield": [
+    "**NPPC**: National Programme for Palliative Care, launched by the Government of India in **2012**; implemented through the National Health Mission (states propose activities in their Programme Implementation Plans), with palliative units at district hospitals and training of doctors, nurses and community workers.",
+    "**National Health Policy 2017** names palliative care within the continuum of comprehensive primary care; palliative care is one of the expanded service packages at Ayushman Bharat Health and Wellness Centres (NHSRC operational guidelines).",
+    "**Kerala**: first state palliative care policy in **2008** (revised 2019); delivery through local self-government institutions and the volunteer-led **Neighbourhood Network in Palliative Care (NNPC)**; home-based, community-owned, nurse-led with medical back-up.",
+    "**Lancet Commission 2017** (Knaul et al.): more than **61 million** people a year with serious health-related suffering, over 80% in low- and middle-income countries; India received about **43 mg** morphine-equivalent per patient in need, roughly **4%** of estimated need.",
+    "WHO: about 56.8 million people need palliative care each year and only about 14% of those who need it receive it.",
+    "**Pallium India** (Thiruvananthapuram, founded 2003, M R Rajagopal) and the **Indian Association of Palliative Care** (IAPC, founded 1994) drove advocacy, the NDPS amendment of 2014 and training (IAPC certificate course, foundation courses).",
+    "**North-East cancer burden (ICMR-NCRP)**: highest age-adjusted incidence in India: **Aizawl district 269.4 per 100,000 in men** and **Papumpare district 219.8 in women**; **East Khasi Hills** has the highest oesophageal cancer incidence (AAR **75.4 in men, 33.6 in women**).",
+    "NEIGRIHMS has run palliative care services since 2014, as a unit linked to Anaesthesiology since 2016, with OPD, free home care with NGO volunteers and free oral morphine (IAPC North-East status report 2021).",
+    "Meghalaya was ranked second nationally for NPPC performance on World Hospice and Palliative Care Day 2025 (PIB, October 2025).",
+    "MD Palliative Medicine was approved by the Medical Council of India and began in 2012; palliative care competencies are part of the undergraduate competency-based curriculum."
+  ],
+  "deep": [
+    {
+      "h": "Timeline of landmarks",
+      "table": {
+        "head": ["Year", "Event", "Why it matters"],
+        "rows": [
+          ["1985", "NDPS Act", "Stringent controls made morphine almost unobtainable for decades"],
+          ["1986", "Shanti Avedna Sadan, Mumbai", "First hospice in India"],
+          ["1993", "Pain and Palliative Care Society, Kozhikode", "Start of the Kerala movement; later the Institute of Palliative Medicine, a WHO collaborating centre"],
+          ["1994", "Indian Association of Palliative Care formed", "National professional body; publishes the Indian Journal of Palliative Care"],
+          ["Late 1990s to early 2000s", "Neighbourhood Network in Palliative Care, northern Kerala", "Community volunteers as the backbone of home care"],
+          ["2003", "Pallium India founded", "National advocacy, education and demonstration projects"],
+          ["2008", "Kerala State Palliative Care Policy", "First state policy; integration with local self-government"],
+          ["2012", "National Programme for Palliative Care; MD Palliative Medicine begins", "National strategy and a specialist training pathway"],
+          ["2014", "NDPS (Amendment) Act", "Essential Narcotic Drugs and single-window licensing"],
+          ["2017", "National Health Policy; Lancet Commission report", "Palliative care named in policy; global framing of the access abyss"],
+          ["2018 onwards", "Ayushman Bharat Health and Wellness Centres", "Palliative care listed among primary care service packages"],
+          ["2018, 2023, 2026", "Common Cause judgment, its simplification, and Harish Rana", "Legal framework for advance directives and withdrawal of life-sustaining treatment"]
+        ]
+      }
+    },
+    {
+      "h": "National Programme for Palliative Care",
+      "p": [
+        "The NPPC was launched in 2012 with the goal of making rational, quality pain relief and palliative care available and accessible to the needy as an integral part of health care at all levels. It did not receive a separate budget line as originally proposed; it operates within the National Health Mission, so states must include palliative care activities in their annual Programme Implementation Plans to draw funds. This is the single most useful administrative fact for anyone trying to build a service: funding flows only if the state proposes it.",
+        "Its stated objectives include improving capacity to provide palliative care, refining legal and regulatory systems to ensure opioid availability for medical use while preventing misuse, encouraging attitudinal change among health professionals, promoting community participation, and developing national standards."
+      ],
+      "list": [
+        "State level: a state palliative care cell to plan, train and monitor.",
+        "District level: a palliative care unit at the district hospital with a trained physician, nurses and a multi-task worker, running OPD, a small number of inpatient beds and home visits.",
+        "Primary level: under the HWC guidelines, community health officers, ANMs and ASHAs identify patients, give basic home care and refer; morphine dispensing remains at centres with a trained doctor.",
+        "Training: short courses for medical officers and nurses, commonly delivered with IAPC, Pallium India or a regional institute as the resource centre.",
+        "Weaknesses commonly cited: uneven state uptake, dependence on individual champions, limited monitoring data, and few states with a formal policy."
+      ]
+    },
+    {
+      "h": "The Kerala model and the Neighbourhood Network",
+      "p": [
+        "Kerala has a small share of India's population but a disproportionately large share of its palliative care services. The model rests on three legs: community ownership, government policy and trained professionals.",
+        "The NNPC trains lay volunteers to identify people with chronic and incurable illness in their own neighbourhoods, give social and emotional support, raise local funds (micro-donations) and link to nurse-led home-care teams with medical supervision. The 2008 state policy made palliative care part of primary health care and gave panchayats and municipalities responsibility for home-care programmes, typically with a community nurse funded by the local government. The 2019 revision widened the scope beyond cancer to the elderly, mental illness and other chronic conditions, and envisages an active network in every ward."
+      ],
+      "list": [
+        "What is transferable: volunteer identification of patients, nurse-led home care, local funding, and a link to a centre that stocks morphine.",
+        "What is not automatically transferable: Kerala's literacy, dense population, strong decentralised government and history of social movements.",
+        "Critiques: variable clinical quality, limited physician input in some units, opioid access still uneven, and difficulty measuring outcomes.",
+        "Other state policies followed, including Maharashtra and Karnataka; several North-Eastern states did not have a state palliative care policy at the time of the IAPC 2021 status report."
+      ]
+    },
+    {
+      "h": "The access gap: figures you can attribute",
+      "table": {
+        "head": ["Figure", "Source"],
+        "rows": [
+          ["More than 61 million people a year experience serious health-related suffering; over 80% live in low- and middle-income countries", "Lancet Commission on Global Access to Palliative Care and Pain Relief, 2017"],
+          ["India: about 43 mg distributed opioid morphine-equivalent per patient in need of palliative care, about 4% of estimated need (2010-13 average)", "Lancet Commission 2017, country map of access"],
+          ["An essential package of palliative care and pain relief would cost about US$3 per capita per year in low-income countries", "Lancet Commission 2017"],
+          ["About 56.8 million people need palliative care each year; about 14% of those in need receive it", "WHO fact sheet"],
+          ["Burden of serious health-related suffering has risen since 1990 and is shifting towards non-communicable disease and older age in low- and middle-income countries", "Knaul et al., Lancet Global Health 2025 update of the Commission"],
+          ["Coverage in India is commonly quoted as reaching only a small single-digit percentage of those in need", "Repeated in Indian literature (Rajagopal and others); treat as an estimate, not a measured statistic"]
+        ]
+      },
+      "p": [
+        "The Commission's framing is the access abyss: the richest countries hold almost all the world's medical opioids while low-income countries receive a tiny fraction. India is a striking example because it grows opium for the legal pharmaceutical market and exports it, yet its own patients have little access.",
+        "When asked for the percentage of Indians with access, give the Lancet figure and its definition rather than an unsourced number."
+      ]
+    },
+    {
+      "h": "Cancer burden in the North-East (ICMR-NCRP)",
+      "p": [
+        "The ICMR National Centre for Disease Informatics and Research publishes population-based cancer registry data. The report on the North-East region (2021, based on registry data for 2012-16) and the accompanying paper in the Indian Journal of Medical Research show that the region has the highest cancer incidence in the country, with a distinctive pattern."
+      ],
+      "table": {
+        "head": ["Finding", "Registry area", "Age-adjusted rate per 100,000"],
+        "rows": [
+          ["Highest all-site incidence, men", "Aizawl district, Mizoram", "269.4"],
+          ["Highest all-site incidence, women", "Papumpare district, Arunachal Pradesh", "219.8"],
+          ["Highest oesophageal cancer", "East Khasi Hills district, Meghalaya", "75.4 (men), 33.6 (women); Meghalaya state 54.6 and 23.0"],
+          ["Highest stomach cancer", "Aizawl (men), Papumpare (women)", "44.2 and 27.1"],
+          ["Highest lung cancer, both sexes", "Aizawl district", "38.8 (men), 37.9 (women)"],
+          ["Highest nasopharyngeal cancer", "Nagaland", "14.4 (men), 6.5 (women)"],
+          ["Highest liver and cervical cancer", "Papumpare district", "Liver 35.2 (men); cervix 27.7"]
+        ]
+      },
+      "list": [
+        "Oesophageal incidence in East Khasi Hills men is roughly ten times that of Delhi or Bengaluru in the same report.",
+        "Tobacco-related sites account for a large share of cancers in the region; smoked and smokeless tobacco, areca nut, alcohol, smoked and fermented foods and Helicobacter pylori are the usual explanations, with indoor air pollution implicated for lung cancer in women in Mizoram.",
+        "Late presentation and travel outside the region for treatment are recurring findings, which is precisely the population that needs palliative care close to home.",
+        "Oesophageal cancer means dysphagia, aspiration, fistula, cachexia and difficult oral drug administration: plan for stents, feeding decisions, and transdermal or subcutaneous analgesia."
+      ]
+    },
+    {
+      "h": "Status of palliative care in the North-East",
+      "p": [
+        "The IAPC status update for the North-East zone (2021) described services concentrated in a few tertiary or cancer centres in each state, few trained doctors, difficult terrain, and opioids available only at selected institutions. Assam's services grew from the Guwahati Pain and Palliative Care Society (1999) and are now anchored at Dr B Borooah Cancer Institute and the Assam Cancer Care Foundation network. Manipur has the Palliative Care Society Imphal and RIMS. Arunachal Pradesh started services at TRIHMS in 2018.",
+        "In Meghalaya, palliative care formally began at NEIGRIHMS in March 2014 and has functioned as a unit under leadership from Anaesthesiology and Critical Care since March 2016, with OPD, free home care supported by volunteers from NGOs such as the Voluntary Health Association of Meghalaya, free morphine tablets, and training of state doctors and nurses for the NPPC. The state NPPC programme has since expanded to district hospitals and health and wellness centres, and Meghalaya received second position nationally for NPPC performance in October 2025."
+      ],
+      "list": [
+        "Structural barriers: dispersed hill population, long travel times, monsoon road closures, multiple languages, few palliative-trained staff.",
+        "Assets: strong church and community organisations, village councils (dorbar shnong), high community cohesion, ASHA network, existing telemedicine links.",
+        "An interview answer should acknowledge what exists at the institute before proposing what to add."
+      ]
+    },
+    {
+      "h": "Education, standards and professional bodies",
+      "list": [
+        "IAPC: national body; runs the Certificate Course in Essentials of Palliative Care (CCEPC) for doctors and nurses and holds an annual conference (IAPCON).",
+        "Pallium India: Trivandrum Institute of Palliative Sciences (a WHO collaborating centre), foundation and certificate courses, tele-mentoring through the ECHO model, national opioid policy advocacy.",
+        "Specialist training: MD Palliative Medicine (from 2012; Tata Memorial Hospital was the first), DNB and fellowships; DM Onco-anaesthesia and Palliative Medicine at AIIMS-type institutes.",
+        "National Cancer Grid palliative care committee: shared guidelines, including on stocking and dispensing essential narcotic drugs.",
+        "Standards: an Indian standards audit tool for palliative care programmes was developed by Pallium India with IAPC; hospital accreditation standards also address end-of-life care."
+      ]
+    },
+    {
+      "h": "What an examiner may push on",
+      "list": [
+        "Why did a national programme launched in 2012 not transform access? No dedicated budget, state subject, shortage of trained staff, opioid licensing inertia, low demand because the public and professionals do not know what to ask for.",
+        "Is the Kerala model replicable in a tribal hill state? Partly: community ownership fits well with village and church structures, but distances demand telemedicine and nurse-led outreach with strong protocols.",
+        "What single indicator would you track? Oral morphine consumption per patient in need at district level, alongside the number of patients receiving home visits."
+      ]
+    }
+  ],
+  "pearls": [
+    "NPPC is funded through the NHM Programme Implementation Plan: no state proposal, no money. Say this when asked how you would fund a service.",
+    "Quote the Lancet Commission figure (India about 4% of morphine need met) with its source; avoid unsourced 'less than 1%' statements.",
+    "Know the North-East registry headline numbers: Aizawl 269.4 (men), Papumpare 219.8 (women), East Khasi Hills oesophagus 75.4 (men).",
+    "NEIGRIHMS already has a palliative care unit that grew out of Anaesthesiology; frame answers as strengthening and extending it.",
+    "Kerala's policy date is 2008; the national programme is 2012; the NDPS amendment is 2014."
+  ],
+  "guidelines": [
+    { "name": "Directorate General of Health Services, MoHFW: National Programme for Palliative Care (programme page and operational guidelines)", "year": "2012", "url": "https://dghs.mohfw.gov.in/nppc.php" },
+    { "name": "NHSRC / MoHFW: Operational Guidelines for Palliative Care at Health and Wellness Centres", "year": "2021", "url": "https://nhsrcindia.org/sites/default/files/2021-06/Operational%20Guidelines%20for%20Palliative%20Care%20at%20HWC.pdf" },
+    { "name": "Government of Kerala: State Palliative Care Policy (revised)", "year": "2019", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Kerala-State-Palliative-Care-Policy-2019.pdf" },
+    { "name": "Lancet Commission on Global Access to Palliative Care and Pain Relief: report overview with country figures", "year": "2017", "url": "https://mia.as.miami.edu/_assets/pdf/lancet-palliative-care-report-overview.pdf" },
+    { "name": "Knaul et al. Evolution of serious health-related suffering 1990-2021: update to the Lancet Commission (Lancet Global Health)", "year": "2025", "url": "https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(24)00476-5/fulltext" },
+    { "name": "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India", "year": "2021", "url": "https://ncdirindia.org/All_Reports/NorthEast2021/resources/NE_Complete.pdf" },
+    { "name": "IAPC: Palliative Care Status Update in India, North East Zone", "year": "2021", "url": "https://www.palliativecare.in/palliative-care-status-update-in-india-north-east-zone/" }
+  ],
+  "videos": [
+    { "title": "Kerala model of community-based palliative care (Neighbourhood Network)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Kerala+model+palliative+care+neighbourhood+network", "kind": "search" },
+    { "title": "M R Rajagopal on palliative care and pain relief in India", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=M+R+Rajagopal+palliative+care+India+talk", "kind": "search" },
+    { "title": "National Programme for Palliative Care India overview", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=National+Programme+for+Palliative+Care+India+NPPC", "kind": "search" }
+  ],
+  "reading": [
+    "Cancer scenario in North-East India and need for an appropriate research agenda. Indian J Med Res 2021 (open access, PMC8715693)",
+    "Rajagopal MR. The current status of palliative care in India. Cancer Control 2015 (open access)",
+    "Knaul FM et al. Alleviating the access abyss in palliative care and pain relief: the Lancet Commission report. Lancet 2018",
+    "Indian Primer of Palliative Care (IAPC / Pallium India)",
+    "Kumar SK. Kerala, India: a regional community-based palliative care model. J Pain Symptom Manage 2007"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Tell me about the National Programme for Palliative Care.",
+      "framework": "When and why, objectives, structure at state, district and primary level, funding route, then gaps.",
+      "answer": [
+        "The NPPC was launched by the Ministry of Health and Family Welfare in 2012 to make pain relief and palliative care available as an integral part of health care at all levels.",
+        "It runs within the National Health Mission; states include palliative care in their Programme Implementation Plans to obtain funds.",
+        "Structure: a state palliative care cell; a palliative unit at the district hospital with a trained doctor, nurses and a multi-task worker providing OPD, a few beds and home visits; and primary-level identification and basic home care through health and wellness centres, ASHAs and ANMs.",
+        "Objectives include capacity building, opioid availability with safeguards, attitudinal change, community participation and national standards.",
+        "It is reinforced by the National Health Policy 2017 and the NDPS amendment of 2014.",
+        "Gaps: no ring-fenced budget, uneven uptake across states, few trained staff, and weak monitoring; Kerala is the outlier because of its own policy and community network.",
+        "In this region the state programme has grown with training support from the institute, and Meghalaya was recognised nationally for NPPC performance in 2025."
+      ],
+      "pitfalls": ["Saying NPPC has a separate dedicated budget", "Confusing NPPC with NPCDCS"],
+      "followups": ["How would you use NHM funds to expand home care from this institute?", "What does the National Health Policy 2017 say about palliative care?", "What is the role of the ASHA in palliative care?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the Kerala model? Can it be replicated in Meghalaya?",
+      "framework": "Describe the model in three components, state the evidence of reach, then analyse transferability honestly for a hill state.",
+      "answer": [
+        "The Kerala model is community-based, home-centred palliative care delivered by trained volunteers and nurses with medical support, underpinned by a state policy.",
+        "The Neighbourhood Network in Palliative Care trains local volunteers to identify patients, give psychosocial support, raise small local donations and link to home-care teams.",
+        "The 2008 state policy, revised in 2019, placed responsibility with local self-government institutions and primary health centres, so most panchayats have a home-care programme.",
+        "Kerala therefore has far more palliative care units than its population share would predict.",
+        "Transferable elements for Meghalaya: community ownership through the dorbar shnong, church groups and existing NGOs; nurse-led home care; local fund-raising; a hub that stocks morphine.",
+        "Differences: low population density, hill terrain, monsoon access, several languages and fewer trained staff, so the model needs telemedicine, protocol-driven nurse and medical officer care, and district-level morphine availability.",
+        "I would pilot it in one block with measurable outcomes rather than announce a state-wide copy."
+      ],
+      "pitfalls": ["Uncritical praise without discussing quality and context", "Not knowing the policy year"],
+      "followups": ["How would you train and retain volunteers?", "Who pays the community nurse?", "What are the criticisms of the Kerala model?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How large is the unmet need for palliative care and pain relief? Give me figures you can defend.",
+      "framework": "Global figures with source, then India, then what the figure does and does not measure.",
+      "answer": [
+        "The Lancet Commission of 2017 introduced serious health-related suffering and estimated that more than 61 million people experience it each year, over 80% in low- and middle-income countries.",
+        "WHO estimates about 56.8 million people need palliative care annually and only about 14% of them receive it.",
+        "For India, the Commission's map shows about 43 mg of morphine-equivalent opioid distributed per patient in need, meeting about 4% of estimated need.",
+        "That is a measure of opioid availability, a proxy for access, not a count of patients seen by palliative teams.",
+        "The 2025 update in Lancet Global Health shows the burden has grown since 1990 and is shifting towards non-communicable disease.",
+        "Within India access is highly unequal: Kerala has dense coverage while most districts elsewhere have no service that stocks oral morphine.",
+        "The Commission's remedy is an essential package of medicines, basic equipment and trained staff, costing about US$3 per person per year in low-income countries."
+      ],
+      "pitfalls": ["Quoting percentages without a source", "Equating morphine consumption with quality of care"],
+      "followups": ["What is in the essential package?", "Why does India, an opium producer, have low medical morphine use?", "How would you measure access in our catchment?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do you know about the cancer burden in the North-East, and what does it imply for palliative care planning here?",
+      "framework": "Headline registry numbers, the pattern of sites, the reasons, then service implications.",
+      "answer": [
+        "ICMR-NCRP registry data show the North-East has the highest cancer incidence in India.",
+        "Aizawl district has the highest age-adjusted rate in men, 269.4 per 100,000, and Papumpare district the highest in women, 219.8.",
+        "East Khasi Hills has the highest oesophageal cancer incidence in the country: 75.4 in men and 33.6 in women, about ten times the rate in Delhi.",
+        "Stomach and lung cancers peak in Aizawl, nasopharyngeal cancer in Nagaland, liver and cervical cancer in Papumpare.",
+        "Tobacco in smoked and smokeless forms, areca nut, alcohol, and dietary and infective factors drive the pattern, and patients present late.",
+        "Implications: a large population with advanced upper aerodigestive and gastric cancer who need dysphagia management, nutrition decisions, non-oral analgesic routes, and care close to home.",
+        "Service planning should therefore prioritise early referral from oncology and gastroenterology, stenting pathways, home-based care and district-level morphine."
+      ],
+      "pitfalls": ["Vague statements without registry figures", "Ignoring the symptom profile specific to oesophageal cancer"],
+      "followups": ["What are the palliative options for malignant dysphagia?", "How would you give analgesia to a patient who cannot swallow?", "What research question would you frame from this data?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Which organisations and schemes would you approach for training and funding to expand palliative care from this institute?",
+      "framework": "Government routes first, then professional bodies, then NGOs and research funding.",
+      "answer": [
+        "State NPPC cell under the National Health Mission: include institute-led training, home-care vehicles and district morphine availability in the state Programme Implementation Plan.",
+        "The institute's own budget and hospital committee for posts: a nurse coordinator, medical social worker and counsellor.",
+        "IAPC for the certificate course and faculty development; Pallium India for foundation courses and ECHO tele-mentoring.",
+        "National Cancer Grid for shared protocols and audit; regional cancer centre links for joint clinics.",
+        "State Drugs Controller for Recognised Medical Institution status at district hospitals.",
+        "NGOs and faith-based groups already active locally for volunteers and transport.",
+        "ICMR and other extramural grants for implementation research, and corporate social responsibility funds for equipment such as syringe drivers and a home-care vehicle."
+      ],
+      "pitfalls": ["Listing only NGOs and ignoring the NHM route", "No mention of trained human resources"],
+      "followups": ["What would you put in a one-page PIP proposal?", "How would you sustain posts after a grant ends?", "Who would be on your governance committee?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "India launched a national programme in 2012 and amended the narcotics law in 2014, yet most patients still die in pain. Why?",
+      "framework": "Organise causes into policy, drug availability, education and public demand, then give two or three actionable priorities.",
+      "answer": [
+        "Policy: health is a state subject, the national programme has no ring-fenced budget, and only a few states have their own policy.",
+        "Drug availability: the 2014 amendment simplified the law but implementation depends on State Drugs Controllers, institutional willingness to apply for recognition and pharmacists' fear of penalties.",
+        "Education: a generation of doctors and nurses graduated with no palliative care or opioid training, so opiophobia persists and prescribers are few.",
+        "Service design: hospital-centred services do not reach people who are too ill to travel; home-based care is the missing layer outside Kerala.",
+        "Demand: patients and families do not know that relief is possible, and equate morphine with the end.",
+        "Priorities I would argue for: morphine and a trained doctor in every district hospital, palliative care in undergraduate and nursing training, and funded nurse-led home care linked to tele-mentoring.",
+        "Progress is real but uneven, and the lesson of Kerala is that policy plus community ownership works."
+      ],
+      "pitfalls": ["Blaming only the law", "A purely pessimistic answer with no solutions"],
+      "followups": ["What would you measure to show progress in five years?", "Is the opioid crisis in North America a reason for caution here?", "How would you address pharmacists' fear of the NDPS Act?"]
+    }
+  ]
+}

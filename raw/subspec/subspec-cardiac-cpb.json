@@ -1,0 +1,256 @@
+{
+  "id": "subspec-cardiac-cpb",
+  "domain": "subspec",
+  "order": 15,
+  "title": "Cardiopulmonary bypass and cardiac anaesthesia basics",
+  "priority": "should",
+  "summary": "Know the bypass circuit, how anticoagulation is given, monitored and reversed, how the heart is protected and how you separate from bypass, well enough to run a case and to troubleshoot heparin resistance, HIT, a protamine reaction and failure to wean.",
+  "highYield": [
+    "Circuit in order: venous cannula, venous reservoir, pump (roller or centrifugal), oxygenator with heat exchanger, arterial line filter and bubble detector, aortic cannula; plus cardiotomy suckers, vent and a separate cardioplegia circuit.",
+    "Heparin 300-400 IU/kg IV via a central line before cannulation; **ACT above 480 s** before going on bypass is the accepted threshold (STS/SCA/AmSECT 2018), rechecked every 30 minutes.",
+    "**Heparin resistance**: failure to reach the target ACT after 500 IU/kg or more. Commonest cause is antithrombin deficiency from pre-operative heparin. Treat with more heparin, then antithrombin concentrate, or FFP where concentrate is unavailable.",
+    "**HIT** (type II): IgG against PF4-heparin, platelets fall by more than 50% at 5-10 days, thrombosis not bleeding. Defer surgery until antibodies clear if possible; if urgent, bivalirudin is the best-supported alternative.",
+    "Protamine about 1 mg per 100 IU of heparin, given slowly over at least 5-10 minutes. Reactions: type I hypotension from rapid injection, type II anaphylactic or anaphylactoid, type III catastrophic pulmonary vasoconstriction with RV failure.",
+    "On bypass: flow about 2.2-2.5 L/min/m2 at normothermia, MAP usually 50-80 mmHg, haematocrit kept above about 21-24%, oxygen delivery kept above roughly 280 mL/min/m2 to reduce AKI.",
+    "Cardioplegia arrests the heart in diastole with potassium; routes are antegrade (aortic root or ostia) and retrograde (coronary sinus, pressure kept below 40 mmHg). Del Nido gives a long single-dose arrest.",
+    "Weaning checklist: warm, rhythm and rate (pace if needed), ventilating, potassium and acid-base corrected, de-aired on TEE, pressure transducers zeroed, inotrope and vasopressor ready.",
+    "Off-pump CABG avoids the circuit but not the anaesthetic difficulty: heart displacement drops preload and output. ROOBY and CORONARY showed no outcome advantage over on-pump surgery.",
+    "Fast-track means extubation within about 6 hours: short-acting agents, modest opioid doses, fascial plane blocks, normothermia and haemostasis."
+  ],
+  "deep": [
+    {
+      "h": "The circuit and what each part can do to the patient",
+      "p": [
+        "Venous blood drains by gravity (or vacuum assistance) from the right atrium or both cavae into a reservoir, is pumped through a membrane oxygenator with an integral heat exchanger, and returns through an arterial filter to the ascending aorta. The 2024 EACTS/EACTAIC/EBCP guideline lists pressure monitoring, a bubble detector, a level sensor and an arterial line filter as mandatory safety features."
+      ],
+      "table": {
+        "head": ["Component", "Points an examiner expects"],
+        "rows": [
+          ["Venous cannula", "Single two-stage for CABG and aortic valve; bicaval with snares when the right heart is opened. Poor drainage: air lock, kinking, malposition, hypovolaemia."],
+          ["Pump", "Roller: occlusive, flow independent of afterload, can over-pressurise and pump air. Centrifugal: non-occlusive, afterload-sensitive, less haemolysis, will back-flow if stopped without a clamp."],
+          ["Oxygenator", "Microporous polypropylene hollow fibre; sweep gas flow controls CO2, FiO2 of the blender controls oxygenation. Volatile agent is given through the sweep gas and should be scavenged."],
+          ["Arterial cannula", "Smallest lumen of the circuit: high pressure, jetting, dissection and atheroembolism. Epiaortic ultrasound helps choose a clean site."],
+          ["Prime", "About 1-1.5 L balanced crystalloid in an adult, producing haemodilution; retrograde autologous priming and small circuits reduce it."],
+          ["Suckers and vent", "Cardiotomy suction returns shed blood but drives haemolysis, inflammation and fat emboli. The LV vent prevents distension and warming."]
+        ]
+      }
+    },
+    {
+      "h": "Anticoagulation: heparin, ACT, resistance and HIT",
+      "p": [
+        "Unfractionated heparin potentiates antithrombin roughly a thousand-fold against thrombin and factor Xa. The usual loading dose is 300-400 IU/kg, with further heparin in the prime. STS/SCA/AmSECT 2018 considers an ACT above 480 s reasonable for bypass, while acknowledging the number is historical rather than trial-derived. ACT is prolonged independently of heparin by hypothermia, haemodilution, thrombocytopenia and aprotinin (celite tubes), so heparin concentration monitoring (Hepcon) is a useful adjunct.",
+        "**Heparin resistance** is usually defined as an ACT below 480 s after 500 IU/kg or more. Causes are antithrombin deficiency (pre-operative heparin infusion, congenital, liver disease, nephrotic syndrome, sepsis) and increased heparin binding (thrombocytosis, high factor VIII or fibrinogen, endocarditis). Management is stepwise: check the drug was given and into the circulation, give further heparin up to a total of about 600-800 IU/kg, then antithrombin concentrate (STS/SCA/AmSECT 2018 recommends it when resistance is due to antithrombin deficiency); 2 units of FFP is the pragmatic substitute in most Indian centres.",
+        "**HIT** is immune-mediated platelet activation by IgG against the platelet factor 4-heparin complex. Use the 4Ts score (thrombocytopenia, timing, thrombosis, other causes), then an immunoassay and, if available, a functional assay. For a patient with acute or subacute HIT who needs bypass, the options are: postpone until antibodies are negative, then use heparin for the bypass period only and none afterwards; bivalirudin anticoagulation; or, in specialised centres, plasma exchange or an antiplatelet agent such as tirofiban or cangrelor combined with heparin. Bivalirudin (commonly 1 mg/kg bolus, 50 mg in the prime and 2.5 mg/kg/h, targeting ACT about 2.5 times baseline) has no reversal agent, is cleared by plasma proteolysis and partly by the kidney, and clots in stagnant blood, so the surgical and perfusion technique must change."
+      ]
+    },
+    {
+      "h": "Protamine and its reactions",
+      "p": [
+        "Protamine is a polycationic protein that binds heparin ionically. The traditional dose is 1 mg per 100 IU of the heparin given; titration to measured heparin concentration usually gives a lower dose, and excess protamine is itself an anticoagulant and impairs platelet function. Give it slowly, peripherally or centrally, only after the surgeon confirms that bypass will not be needed again, and tell the perfusionist so the suckers are turned off."
+      ],
+      "table": {
+        "head": ["Type (Horrow)", "Mechanism", "Management"],
+        "rows": [
+          ["I: hypotension", "Histamine release and vasodilatation related to rate of injection", "Slow or stop, volume from the pump, vasopressor"],
+          ["II: anaphylactic or anaphylactoid", "IgE or IgG mediated (prior protamine or NPH insulin exposure is the best-documented risk; fish allergy and vasectomy are weaker associations), or complement mediated; delayed non-cardiogenic pulmonary oedema also described", "Stop, adrenaline, fluids, treat as anaphylaxis"],
+          ["III: catastrophic pulmonary vasoconstriction", "Heparin-protamine complexes trigger thromboxane release: pulmonary hypertension, RV distension, systemic collapse", "Stop, 100% oxygen, inotropes, pulmonary vasodilator (inhaled nitric oxide or milrinone), re-heparinise and return to bypass if needed"]
+        ]
+      }
+    },
+    {
+      "h": "Conduct of bypass and myocardial protection",
+      "list": [
+        "Before bypass: ACT adequate, cannulae secure, pupils and facial colour noted, anaesthesia and paralysis maintained, urine output baseline.",
+        "On bypass: stop ventilation once full flow is confirmed, maintain anaesthesia (volatile on the oxygenator or propofol), keep MAP in the agreed range, treat low pressure with flow first and then vasopressor.",
+        "Temperature: mild hypothermia (32-35 C) for most adult work. On rewarming, avoid cerebral hyperthermia: the STS/SCA/AmSECT temperature management guideline (2015) advises keeping oxygenator arterial outlet temperature below 37 C.",
+        "Blood gas strategy: alpha-stat (no temperature correction, preserves autoregulation) is standard in adults; pH-stat (add CO2, cerebral vasodilatation, more uniform cooling) is used for deep hypothermic circulatory arrest, mainly in children.",
+        "Cardioplegia: high-potassium solution arrests the heart in diastole; blood cardioplegia (commonly 4:1 blood to crystalloid) repeated every 15-20 minutes, del Nido as a single dose lasting up to about 90 minutes, or histidine-tryptophan-ketoglutarate for long arrests. Antegrade delivery fails with significant aortic regurgitation or severe coronary stenoses; retrograde delivery protects the right ventricle poorly.",
+        "Adjuncts: topical cooling, LV venting, avoiding distension and fibrillation in a warm heart, and limiting cross-clamp time.",
+        "Antifibrinolytic: tranexamic acid reduces bleeding and transfusion (ATACAS, NEJM 2017) at the cost of dose-related seizures; the OPTIMAL trial (JAMA 2022) compared high and low dose regimens. Aprotinin is not generally available in India.",
+        "Goal-directed perfusion: keeping oxygen delivery on bypass above about 280 mL/min/m2 reduced stage 1 AKI in the GIFT trial."
+      ]
+    },
+    {
+      "h": "Weaning from bypass and failure to wean",
+      "p": [
+        "Separation is a planned sequence, not an event. Confirm temperature (nasopharyngeal 36-37 C), rhythm (defibrillate, pace atrium or atrioventricular at 80-90/min), laboratory values (potassium below 5.5 mmol/L, ionised calcium, haematocrit, acid-base), ventilation with recruited lungs, de-airing on TEE, and that vasoactive drugs are connected and running. The perfusionist then partially occludes the venous line to fill the heart while arterial flow is reduced stepwise.",
+        "If the heart will not come off, go back on bypass early rather than struggle, and work through a differential."
+      ],
+      "table": {
+        "head": ["Problem", "Clues", "Response"],
+        "rows": [
+          ["LV failure", "High filling pressures, low output, poor LV on TEE, new regional wall motion abnormality", "Check grafts and for coronary air, adrenaline or dobutamine, milrinone, IABP, then other mechanical support"],
+          ["RV failure", "Distended RV, high CVP, low PA pressure pulse, often after air in the right coronary or protamine", "Raise coronary perfusion pressure, inodilator, inhaled pulmonary vasodilator, avoid hypoxia, hypercarbia and high airway pressures"],
+          ["Vasoplegia", "Good or hyperdynamic ventricle, low SVR; more likely with ACE inhibitors, long bypass, sepsis", "Noradrenaline, vasopressin, then methylene blue 1.5-2 mg/kg (avoid with serotonergic drugs and G6PD deficiency) or hydroxocobalamin"],
+          ["Hypovolaemia or bleeding", "Empty heart on TEE", "Transfuse from the reservoir"],
+          ["Structural", "Paravalvular leak, systolic anterior motion of the mitral leaflet, kinked graft, dissection", "TEE diagnosis and surgical revision; for SAM give volume, stop inotropes, raise afterload, beta-block"]
+        ]
+      }
+    },
+    {
+      "h": "Off-pump CABG",
+      "list": [
+        "Heparin is still required, usually 100-200 IU/kg for an ACT above about 300 s; many units give the full dose so conversion is seamless.",
+        "Haemodynamic insult comes from lifting and rotating the heart (worst for circumflex and posterior descending territories), stabiliser compression of the RV and regional ischaemia during each anastomosis.",
+        "Management: Trendelenburg and right tilt, volume, vasopressor to hold coronary perfusion pressure, low heart rate, intracoronary shunts, opening of the right pleura to give the heart room, and a low threshold for pacing.",
+        "Agree conversion triggers in advance: persistent MAP below 50-60 mmHg, malignant arrhythmia, new severe mitral regurgitation or global dysfunction on TEE.",
+        "Keep the patient warm: there is no heat exchanger.",
+        "Evidence: ROOBY (lower graft patency and worse 5-year survival off-pump in a veteran population), CORONARY (no difference in death, stroke, MI or renal failure at 5 years) and GOPCABE in the elderly. The rational indication is the heavily calcified 'no-touch' aorta. Off-pump surgery remains much more widely practised in India than in the West, largely for cost reasons."
+      ]
+    },
+    {
+      "h": "Fast-track and enhanced recovery in cardiac surgery",
+      "p": [
+        "Fast-track cardiac anaesthesia aims at extubation within about 6 hours and a short ICU stay without increasing reintubation or myocardial events. Its elements are patient selection, balanced anaesthesia with moderate opioid doses in place of the high-dose opioid technique, short-acting hypnotics and relaxants with quantitative reversal, normothermia, haemostasis, and a nurse-led extubation protocol.",
+        "The ERAS Cardiac Society guidelines (2019) and the 2024 joint consensus statement with the STS add pre-operative optimisation (HbA1c, albumin, anaemia, smoking cessation, prehabilitation), carbohydrate loading, tranexamic acid, goal-directed therapy, multimodal opioid-sparing analgesia, rigid sternal fixation, delirium screening and early mobilisation. Fascial plane blocks (erector spinae, parasternal intercostal plane, transversus thoracis) have reduced opioid use in small trials; neuraxial techniques remain uncommon because of full heparinisation."
+      ]
+    }
+  ],
+  "pearls": [
+    "If the arterial pressure trace suddenly rises on going on bypass with a swollen or blanched face, think malposition of the aortic cannula into an arch vessel or dissection: tell the perfusionist to stop.",
+    "A low ACT after heparin is first a question of whether the drug reached the circulation: wrong line, wrong syringe, extravasation. Only then call it heparin resistance.",
+    "Protamine given before the perfusionist has stopped the suckers clots the reservoir and removes your route back to bypass.",
+    "Massive air embolism on bypass: stop the pump, steep head-down, remove the aortic cannula and de-air, consider retrograde cerebral perfusion through the SVC cannula, cool, then resume.",
+    "Awareness is commonest during rewarming, when anaesthetic requirement returns and volatile delivery is often forgotten.",
+    "In HIT the platelet count is low but the patient clots: do not transfuse platelets prophylactically and do not give 'just a heparin flush'."
+  ],
+  "guidelines": [
+    { "name": "EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery", "year": "2024", "url": "https://www.eacts.org/clinical-practice-guideline/2024-eacts-eactaic-ebcp-guidelines-on-cardiopulmonary-bypass-in-adult-cardiac-surgery/" },
+    { "name": "STS/SCA/AmSECT Clinical Practice Guidelines: Anticoagulation during Cardiopulmonary Bypass", "year": "2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850589/" }
+  ],
+  "videos": [
+    { "title": "Cardiopulmonary bypass circuit explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=cardiopulmonary+bypass+circuit+explained+anaesthesia", "kind": "search" },
+    { "title": "Weaning from cardiopulmonary bypass", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=weaning+from+cardiopulmonary+bypass+anesthesia+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Kaplan's Cardiac Anesthesia: chapters on cardiopulmonary bypass management and organ protection, and on discontinuing cardiopulmonary bypass",
+    "Miller's Anesthesia: chapter on anesthesia for cardiac surgical procedures",
+    "Yao & Artusio's Anesthesiology: problem-oriented chapters on ischaemic heart disease and coronary artery bypass grafting",
+    "STS/SCA/AmSECT 2018 anticoagulation guideline (open access on PMC)",
+    "2024 EACTS/EACTAIC/EBCP guidelines on cardiopulmonary bypass in adult cardiac surgery (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Take me through anticoagulation for cardiopulmonary bypass. How do you give it, how do you monitor it, and what do you do if the ACT is only 350 seconds?",
+      "framework": "Drug and dose, monitoring and its limits, then a stepwise approach to an inadequate ACT ending in a committed plan.",
+      "answer": [
+        "I give unfractionated heparin 300-400 IU/kg through a central line with aspiration of blood before and after, and check the ACT 3-5 minutes later.",
+        "The accepted threshold before bypass is an ACT above 480 seconds (STS/SCA/AmSECT 2018); I repeat it every 30 minutes and after rewarming.",
+        "ACT is a whole-blood test of the contact pathway; it is prolonged by hypothermia, haemodilution and low platelets, so it overestimates heparin effect on bypass.",
+        "With an ACT of 350 s I first confirm the right drug, dose and route, then repeat the ACT on a second cartridge.",
+        "I give a further 100-200 IU/kg and recheck; if still below target after a total of 500 IU/kg or more, I call it heparin resistance.",
+        "The usual cause is antithrombin deficiency after pre-operative heparin, so the specific treatment is antithrombin concentrate; where that is unavailable I give 2 units of FFP.",
+        "I inform the surgeon and perfusionist throughout and do not allow bypass to start with an unsafe ACT unless it is a rescue situation."
+      ],
+      "pitfalls": [
+        "Calling it heparin resistance before excluding a drug administration error.",
+        "Giving escalating heparin indefinitely without thinking of antithrombin.",
+        "Quoting 400 s without knowing that the widely accepted figure is 480 s."
+      ],
+      "followups": [
+        "What are the limitations of the ACT and what alternatives exist?",
+        "How do you calculate the protamine dose?",
+        "How would you anticoagulate a patient with HIT who needs urgent CABG?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You have just started protamine after an uneventful mitral valve replacement. Within two minutes the systemic pressure falls to 50 mmHg, the pulmonary artery pressure rises and the right ventricle looks distended. What is happening and what do you do?",
+      "framework": "Name the diagnosis, act immediately in priority order, and state the rescue plan and the after-care.",
+      "answer": [
+        "This is a type III protamine reaction: catastrophic pulmonary vasoconstriction with acute right ventricular failure.",
+        "I stop the protamine, call it out to the surgeon and perfusionist, and give 100% oxygen.",
+        "I support the right ventricle: adrenaline in boluses then infusion to restore coronary perfusion, and I avoid large fluid loads into a distended RV.",
+        "I lower pulmonary vascular resistance with inhaled nitric oxide or inhaled or intravenous milrinone if available, with moderate hyperventilation and low airway pressures.",
+        "If the circulation does not recover within a minute or two, I ask for full re-heparinisation and a return to bypass while the cannulae are still in place.",
+        "I check TEE for another cause: air in the right coronary, a valve problem or tamponade.",
+        "Later heparin reversal has to be reconsidered: allowing heparin to wear off with component support, or a very slow test dose; I document the reaction and arrange allergy referral."
+      ],
+      "pitfalls": [
+        "Treating it as simple vasodilatation with fluid and phenylephrine alone.",
+        "Allowing decannulation before protamine is safely completed.",
+        "Not knowing the three types of protamine reaction."
+      ],
+      "followups": [
+        "Who is at increased risk of a protamine reaction?",
+        "What are the alternatives to protamine?",
+        "How do you treat right ventricular failure after bypass in general?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 62-year-old diabetic on an ACE inhibitor has had three-vessel CABG with 140 minutes of bypass. On the first attempt to wean, the MAP is 45 mmHg with a pulmonary artery diastolic of 10 mmHg. How do you proceed?",
+      "framework": "Do not struggle: stay on or return to partial bypass, use TEE to classify the problem as pump, volume, resistance or structure, and treat accordingly.",
+      "answer": [
+        "I ask the perfusionist to maintain partial support while I assess, because hypotension after a long ischaemic time worsens myocardial stunning.",
+        "I check the basics: rhythm and rate, pacing capture, ventilation, temperature, potassium, calcium, haematocrit and transducer zero.",
+        "TEE answers the main question: ventricular function, filling, new regional wall motion abnormality, valves and air.",
+        "A well-contracting, under-filled or normally filled heart with low filling pressures points to vasoplegia, which fits ACE inhibitor therapy and a long pump run: I fill appropriately and start noradrenaline, adding vasopressin, and methylene blue or hydroxocobalamin if refractory.",
+        "A poorly contracting LV calls for adrenaline or dobutamine and milrinone, a check of graft flow, and an intra-aortic balloon pump if two agents are needed.",
+        "RV failure is treated with perfusion pressure, inodilator and pulmonary vasodilator.",
+        "I agree a threshold with the surgeon for mechanical support rather than escalating drugs without limit."
+      ],
+      "pitfalls": [
+        "Starting high-dose inotropes without looking at the heart.",
+        "Missing vasoplegia and giving adrenaline to a hyperdynamic ventricle.",
+        "Not communicating a return to bypass early."
+      ],
+      "followups": [
+        "What is vasoplegic syndrome and what are its risk factors?",
+        "When would you insert an IABP?",
+        "Should ACE inhibitors be stopped before cardiac surgery?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is off-pump CABG better for the patient than on-pump CABG? What is your reading of the evidence?",
+      "framework": "State the theoretical benefits, the trial results, and a committed conclusion on who should get it.",
+      "answer": [
+        "The rationale was avoiding the inflammatory, embolic and coagulopathic effects of the circuit and aortic manipulation.",
+        "The large trials did not confirm an outcome benefit: ROOBY found lower graft patency and worse five-year survival off-pump, and CORONARY found no difference in death, stroke, myocardial infarction or new dialysis at five years.",
+        "Off-pump surgery reduces transfusion and early respiratory and renal complications modestly, at the price of more incomplete revascularisation and repeat revascularisation.",
+        "Results depend heavily on surgeon volume; in experienced hands the outcomes are equivalent.",
+        "My view is that it is an alternative, not a superior technique, with a clear niche in the calcified aorta where a no-touch technique reduces stroke.",
+        "In India it is very widely used, largely because it avoids the cost of the oxygenator and circuit, and our anaesthetic technique must be able to keep the patient stable during cardiac displacement."
+      ],
+      "pitfalls": [
+        "Claiming off-pump surgery reduces stroke or mortality in general.",
+        "Ignoring the Indian cost and volume context."
+      ],
+      "followups": [
+        "How do you manage hypotension during circumflex grafting off-pump?",
+        "What ACT do you target for off-pump surgery?",
+        "What are your criteria to convert to bypass?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach a second-year resident the pre-weaning checklist for coming off bypass?",
+      "framework": "Give a memorable structure, link each item to a consequence, and teach at the table with the perfusionist.",
+      "answer": [
+        "I use a simple head-to-toe sequence that the resident says aloud before every wean.",
+        "Temperature: nasopharyngeal 36-37 C and bladder above 35 C, because cold hearts fibrillate and cold patients bleed.",
+        "Rhythm and rate: sinus if possible, pacing wires tested, rate 80-90/min.",
+        "Chemistry: potassium, ionised calcium, haematocrit, glucose and acid-base on a recent gas.",
+        "Lungs: suction, recruit, ventilate and confirm both lungs expand under vision; alarms back on.",
+        "Heart: de-aired on TEE, contractility and valves assessed, transducers re-zeroed.",
+        "Drugs and blood: inotrope and vasopressor connected to a dedicated lumen, protamine drawn up but not given, blood products checked.",
+        "I reinforce it with a debrief after each case and a simulated failure-to-wean scenario."
+      ],
+      "pitfalls": [
+        "A list with no reasons attached.",
+        "Forgetting to restart ventilation and the ventilator alarms."
+      ],
+      "followups": [
+        "How would you assess that the resident is competent to wean independently?",
+        "What human factors contribute to errors at separation from bypass?"
+      ]
+    }
+  ]
+}

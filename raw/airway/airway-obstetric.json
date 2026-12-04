@@ -1,0 +1,259 @@
+{
+  "id": "airway-obstetric",
+  "domain": "airway",
+  "order": 15,
+  "title": "Obstetric difficult airway",
+  "priority": "must",
+  "summary": "Be able to reproduce the OAA/DAS 2015 algorithms and the wake-or-proceed table, explain why the pregnant airway is anatomically and physiologically difficult, state what AIDAA 2025 changed for India, and manage failed intubation at caesarean section with a committed plan.",
+  "highYield": [
+    "**Incidence** of failed intubation in obstetric GA: about **2.6 per 1,000 (1 in 390)**; at caesarean section 2.3 per 1,000 (1 in 443); unchanged over four decades. Maternal mortality from failed intubation about 2.3 per 100,000 GAs, roughly one death per 90 failed intubations (Kinsella et al, IJOA 2015 literature review).",
+    "**Why difficult**: mucosal oedema and capillary engorgement (worse with pre-eclampsia, labour, pushing, oxytocin, fluids), enlarged breasts, weight gain, full dentition, reduced FRC (about 20%) with raised VO2, aspiration risk, emergency setting out of hours, declining GA experience among trainees.",
+    "**OAA/DAS 2015** (Mushambi et al, Anaesthesia): a master algorithm plus Algorithm 1 (safe obstetric GA), Algorithm 2 (failed tracheal intubation), Algorithm 3 (can't intubate, can't oxygenate), Table 1 (wake or proceed) and Table 2 (management after failed intubation).",
+    "**Attempts**: two intubation attempts, a third only by an experienced colleague; then declare failed intubation, call for help, prioritise oxygenation by facemask or second-generation SGA (maximum two SGA insertion attempts).",
+    "**Algorithm 1 specifics**: plan with the team including wake-or-proceed decision before induction; 20 to 30 degrees head-up with left uterine displacement; pre-oxygenate to EtO2 0.9 or more; nasal oxygen for apnoea; cricoid 10 N awake rising to 30 N; adequate drug doses; gentle mask ventilation permitted (peak pressure 20 cmH2O); release cricoid if view or ventilation is poor.",
+    "**Wake or proceed** factors (Table 1): maternal condition, fetal condition, anaesthetist's experience, obesity, surgical factors, aspiration risk, alternative anaesthesia (regional or awake airway), plus after failure: the airway device in use and airway hazards.",
+    "**CICO**: declare, 100% oxygen, neuromuscular blockade if not given, scalpel cricothyroidotomy; if maternal cardiac arrest, **perimortem caesarean (resuscitative hysterotomy)** started by 4 minutes if no ROSC.",
+    "**AIDAA 2025 obstetric guideline** (Ramkumar et al, Indian J Anaesth): RSI for GA; on first failed attempt call for help (**'Code D'**) and keep SpO2 above 95%; rescue with second-generation SGA or facemask; if ventilation fails declare **'complete ventilation failure'** and perform surgical cricothyroidotomy; resuscitative hysterotomy for arrest; issue an **airway alert card**. It adds the physiologically difficult airway in pregnancy and gastric ultrasound.",
+    "Most UK cases after failed intubation at caesarean section **proceed** with surgery under GA using an SGA (OAA/DAS 2015 observation); the worst outcomes come from repeated intubation attempts.",
+    "Extubation and recovery are as dangerous as induction: MBRRACE/CEMACH reports include deaths from hypoventilation and obstruction after emergence."
+  ],
+  "deep": [
+    {
+      "h": "Why the obstetric airway is difficult: anatomy, physiology, context",
+      "table": {
+        "head": ["Change", "Mechanism", "Consequence for airway management"],
+        "rows": [
+          ["Mucosal oedema, hyperaemia, friability", "Oestrogen, raised blood volume; worsened by pre-eclampsia, labour, Valsalva, oxytocin, IV fluids", "Mallampati class rises during pregnancy and during labour (Pilkington 1995; Kodali 2008); smaller tube (7.0 mm ID or less); bleeding with instrumentation; avoid nasal route"],
+          ["Breast enlargement, weight gain", "Pregnancy, obesity", "Handle obstruction: short-handle or videolaryngoscope, ramped position"],
+          ["Reduced FRC (about 20%), raised VO2 (about 20%, more in labour)", "Diaphragm elevation, fetoplacental demand", "Rapid desaturation; mandatory pre-oxygenation and apnoeic oxygenation"],
+          ["Aspiration risk", "Reduced lower oesophageal sphincter tone (progesterone), raised intragastric pressure, delayed emptying in labour and with opioids", "RSI, antacid prophylaxis, cricoid force, cuffed tube"],
+          ["Aortocaval compression", "Gravid uterus from about 20 weeks", "Left uterine displacement even during airway crisis; affects CPR"],
+          ["Two patients, time pressure", "Category 1 caesarean (decision to delivery 30 minutes)", "Cognitive load, incomplete assessment, pressure to proceed"],
+          ["Declining GA rates", "Neuraxial techniques dominate", "Trainees may see very few obstetric GAs; skills fade"]
+        ]
+      },
+      "p": [
+        "Hypertensive disorders deserve separate mention: laryngeal and pharyngeal oedema may be marked in severe pre-eclampsia (voice change, facial oedema, stridor are warnings), the pressor response to laryngoscopy risks intracranial haemorrhage, and coagulopathy may preclude neuraxial block. AIDAA 2025 frames such patients as having a **physiologically difficult airway** in addition to anatomical difficulty: haemorrhage with hypovolaemia, pre-eclampsia, peripartum cardiomyopathy, pulmonary hypertension, sepsis, amniotic fluid embolism."
+      ]
+    },
+    {
+      "h": "Prevention: assessment, prophylaxis and avoiding GA",
+      "list": [
+        "**Antenatal anaesthetic clinic referral** for known or predicted difficult airway, BMI 40 or more, previous anaesthetic problems; plan documented and visible on the labour ward.",
+        "**Early epidural** in labouring women with a difficult airway or obesity so that an emergency caesarean can be done under top-up; test and replace poorly functioning catheters early.",
+        "**Reassess the airway immediately before every GA**: it may have changed since the antenatal visit and during labour.",
+        "**Aspiration prophylaxis**: H2 antagonist (ranitidine where available, or famotidine) or proton pump inhibitor with metoclopramide for elective cases; 30 mL of 0.3 M sodium citrate immediately before emergency GA; restrict solids in high-risk labour.",
+        "**Gastric ultrasound**: increasingly feasible at term (antrum in right lateral or semi-recumbent position); included in AIDAA 2025 keywords and in DAS 2025 RSI risk assessment.",
+        "**Rapid-sequence spinal** for category 1 caesarean in experienced hands can avoid GA.",
+        "**Awake tracheal intubation** is appropriate when difficulty is anticipated and neuraxial anaesthesia is contraindicated or has failed and time allows: oral route, careful topicalisation (reduced lidocaine requirement, engorged mucosa), minimal sedation.",
+        "**Team brief**: WHO checklist includes the airway plan and the wake-or-proceed decision before induction."
+      ]
+    },
+    {
+      "h": "OAA/DAS 2015 Algorithm 1: safe obstetric general anaesthesia",
+      "list": [
+        "**Pre-theatre**: airway assessment, fasting status, antacid prophylaxis, intrauterine fetal resuscitation if appropriate.",
+        "**Plan with team**: WHO safety checklist/general anaesthetic checklist; identify senior help; plan equipment for difficult or failed intubation; **decide in advance whether to wake or proceed** if intubation fails (Table 1).",
+        "**Position**: head-up 20 to 30 degrees, ramped if obese (external auditory meatus level with sternal notch), left uterine displacement.",
+        "**Pre-oxygenate** to EtO2 0.9 or more; consider nasal oxygen (5 L/min before induction, increased thereafter) for apnoeic oxygenation.",
+        "**Cricoid force**: 10 N awake, 30 N after loss of consciousness; reduce or release if laryngoscopy, SGA insertion or ventilation is difficult.",
+        "**Drugs**: an adequate dose of induction agent (thiopental 5 mg/kg or propofol 2 to 2.5 mg/kg IV; propofol is now the usual choice) and neuromuscular blocker: suxamethonium 1 to 1.5 mg/kg IV or rocuronium 1.0 to 1.2 mg/kg IV with sugammadex 16 mg/kg available. Opioid (for example alfentanil or remifentanil) in pre-eclampsia or cardiac disease, informing the neonatologist.",
+        "**Facemask ventilation** with peak inflation pressure up to 20 cmH2O is acceptable before intubation.",
+        "**Laryngoscopy**: first attempt optimised (short-handled Macintosh or videolaryngoscope, bougie, tube 7.0 mm or smaller); if poor view, reduce cricoid force, external laryngeal manipulation, reposition; second attempt with alternative device or operator; third attempt only by an experienced colleague.",
+        "**Verify** with capnography; proceed. If it fails, move to Algorithm 2."
+      ],
+      "p": [
+        "Since 2015 the evidence for videolaryngoscopy has strengthened considerably; DAS 2025 recommends videolaryngoscopy whenever tracheal intubation is performed and AIDAA 2025 supports its early use. An updated answer should say that a videolaryngoscope is the first-choice device for obstetric GA where available."
+      ]
+    },
+    {
+      "h": "Algorithm 2 (failed intubation) and Algorithm 3 (CICO)",
+      "list": [
+        "**Declare failed intubation** aloud; call for help (obstetric anaesthesia senior, second anaesthetist, difficult airway trolley); maintain oxygenation.",
+        "**Oxygenate** by facemask (two-person, oral airway, reduce or remove cricoid force) or by **second-generation SGA** (remove cricoid during insertion, maximum two attempts, pass gastric tube).",
+        "**If oxygenation succeeds**: stop and think: is it essential or safe to proceed with surgery immediately? Use Table 1. Then follow Table 2 (wake, or proceed).",
+        "**If oxygenation fails**: declare CICO, give 100% oxygen, exclude laryngospasm and ensure neuromuscular blockade, and perform **front-of-neck access** (scalpel-bougie-tube cricothyroidotomy as per DAS).",
+        "**Maternal cardiac arrest**: start CPR with manual uterine displacement and perform perimortem caesarean delivery (if 20 weeks or more) beginning by 4 minutes if there is no return of circulation, at the site of arrest.",
+        "**If oxygenation is restored after FONA**: decide whether to wake or proceed as before; urgent ENT review.",
+        "After any event: document, explain to the patient, inform the GP/referring unit, issue an airway alert, debrief the team, and complete incident reporting."
+      ]
+    },
+    {
+      "h": "Table 1: wake or proceed (the favourite viva)",
+      "table": {
+        "head": ["Factor", "Favours waking", "Favours proceeding"],
+        "rows": [
+          ["Maternal condition", "No compromise", "Haemorrhage unresponsive to resuscitation, cardiac arrest, hypovolaemia requiring corrective surgery"],
+          ["Fetal condition", "No compromise; or continuous CTG normal after intrauterine resuscitation", "Sustained bradycardia, fetal haemorrhage, suspected uterine rupture, cord prolapse"],
+          ["Anaesthetist", "Novice", "Experienced consultant or specialist"],
+          ["Obesity", "Supermorbid obesity", "Normal habitus"],
+          ["Surgical factors", "Complex surgery or major haemorrhage anticipated", "Uncomplicated, no risk factors, single previous caesarean"],
+          ["Aspiration risk", "Recent food", "Fasted, antacids given, not in labour"],
+          ["Alternative anaesthesia", "No anticipated difficulty with regional or awake securing of airway", "Regional contraindicated or failed; awake intubation predicted difficult"],
+          ["Airway device/ventilation (after failure)", "Difficult facemask ventilation, front-of-neck airway", "Second-generation SGA well seated with adequate ventilation"],
+          ["Airway hazards (after failure)", "Laryngeal oedema, stridor, bleeding, trauma", "Secretions only, none evident"]
+        ]
+      },
+      "p": [
+        "The table is a decision aid, not a score: factors are weighed, and the criteria are reviewed before induction and again after failed intubation. In practice an uncompromised mother and fetus (elective or category 3) should be woken and delivered under neuraxial block or after awake intubation; a category 1 section for fetal bradycardia with a well-seated second-generation SGA will usually proceed. Maternal life takes priority over the fetus if the two conflict."
+      ]
+    },
+    {
+      "h": "Table 2: how to wake, how to proceed",
+      "list": [
+        "**Waking**: maintain oxygenation and cricoid force if not impeding ventilation; head-up or left lateral position; reverse rocuronium with sugammadex if used; anticipate laryngospasm and CICO during emergence; after waking, review urgency with the obstetrician, then neuraxial anaesthesia (spinal, or epidural/CSE) or awake tracheal intubation; consider intrauterine resuscitation meanwhile.",
+        "**Proceeding**: maintain anaesthesia (volatile or TIVA); maintain ventilation, spontaneous or controlled; decide on neuromuscular blockade (it helps ventilation and surgery; rocuronium reversibility is useful); minimise aspiration risk (maintain cricoid until delivery if tolerated, drain the stomach through the SGA port, antacids); **ask the obstetrician to minimise fundal pressure** and use careful technique (vacuum or forceps assistance for delivery of the head); senior obstetrician to operate; consider intubation through the SGA with a flexible bronchoscope (for example via an Aintree catheter) only if needed and by an expert, usually after delivery.",
+        "**After delivery**: oxytocin as usual, opioids, consider whether to continue on the SGA or secure a tube; plan a controlled awake extubation.",
+        "**Recovery**: observe in a monitored area; consider ICU if aspiration, trauma or FONA occurred."
+      ]
+    },
+    {
+      "h": "AIDAA 2016 and 2025 obstetric guidelines: what an Indian panel expects",
+      "p": [
+        "AIDAA published its first obstetric unanticipated difficult intubation guideline in 2016 (Ramkumar et al, Indian J Anaesth). It emphasised nasal oxygen at 15 L/min during apnoea, limited intubation to two attempts (a third by an expert), maintaining SpO2 at 95% or above between attempts, rescue with a second-generation SGA, and introduced the term **complete ventilation failure** as the trigger for emergency cricothyroidotomy.",
+        "The **2025 update** (Ramkumar et al, Indian J Anaesth, November 2025) covers the whole of obstetric GA rather than only failed intubation. Its abstract states: RSI and intubation for parturients needing GA; if the first attempt fails, call for help by declaring **Code D** and prioritise oxygenation with SpO2 above 95%; a further attempt may be made by a more experienced operator after re-optimising position and considering an alternative device; the team may choose a second-generation SGA as rescue or continue with a facemask; if oxygenation is satisfactory the decision to continue depends on maternal and fetal condition; if ventilation cannot be maintained, declare complete ventilation failure and perform **surgical cricothyroidotomy**; for maternal cardiac arrest proceed to **resuscitative hysterotomy**; continue post-resuscitation care in ICU; and give the woman and her relatives an **airway alert card**.",
+        "It explicitly addresses the **physiologically difficult airway** in the parturient (haemorrhage, pre-eclampsia, cardiomyopathy, pulmonary hypertension, embolism, sepsis) and includes gastric ultrasonography and modified RSI among its themes."
+      ],
+      "list": [
+        "Indian realities to mention: single-handed anaesthetists in peripheral hospitals, limited sugammadex and videolaryngoscope availability, high burden of pre-eclampsia, anaemia and unbooked emergencies, and the consequent emphasis on neuraxial anaesthesia, low-cost apnoeic oxygenation and an SGA in every obstetric theatre."
+      ]
+    },
+    {
+      "h": "Extubation, recovery and system issues",
+      "list": [
+        "Extubate **awake**, head-up or left lateral, after emptying the stomach with an orogastric tube, with full reversal confirmed by quantitative neuromuscular monitoring.",
+        "Airway oedema may be worse at the end (fluids, head-down position, pre-eclampsia, repeated attempts): perform a cuff-leak test and consider delayed extubation in ICU or extubation over an airway exchange catheter if there is doubt.",
+        "Recovery staffing and monitoring to the same standard as the main theatre recovery; capnography where an SGA or tube is in situ.",
+        "**Training**: simulation drills of failed obstetric intubation for the whole team (anaesthetist, assistant, obstetrician, midwife/nurse), since real exposure is rare.",
+        "**Equipment**: difficult airway trolley identical to the main theatre, videolaryngoscope, second-generation SGAs sizes 3 and 4, scalpel-bougie-tube set, short-handled laryngoscope, small tubes (6.0 to 7.0).",
+        "**Audit standards**: GA rate for caesarean section, failed intubation incidents, antacid prophylaxis, documentation of airway assessment, time to delivery."
+      ]
+    }
+  ],
+  "pearls": [
+    "State the numbers: 1 in 390 failed intubation, one death per about 90 failures. They show you have read the 2015 review.",
+    "The wake-or-proceed decision is made **before induction** and revisited after failure; saying this unprompted scores.",
+    "When proceeding on an SGA, tell the obstetrician 'no fundal pressure': it is the classic follow-up.",
+    "Always add left uterine displacement and perimortem caesarean to any obstetric airway crisis answer.",
+    "Mention AIDAA 2025 terms: Code D, complete ventilation failure, resuscitative hysterotomy, airway alert card."
+  ],
+  "guidelines": [
+    { "name": "Obstetric Anaesthetists' Association and Difficult Airway Society guidelines for the management of difficult and failed tracheal intubation in obstetrics (Mushambi et al, Anaesthesia)", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" },
+    { "name": "All India Difficult Airway Association 2025 guidelines for the management of unanticipated difficult airway in obstetrics under general anaesthesia (Ramkumar et al, Indian J Anaesth)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293137/" },
+    { "name": "All India Difficult Airway Association 2016 guidelines for unanticipated difficult tracheal intubation in obstetrics", "year": "2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168892/" },
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "OAA DAS obstetric failed intubation guidelines explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=OAA+DAS+obstetric+failed+intubation+guidelines+2015", "kind": "search" },
+    { "title": "Failed intubation at caesarean section simulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=failed+intubation+caesarean+section+simulation+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Mushambi MC et al. OAA/DAS guidelines for difficult and failed tracheal intubation in obstetrics. Anaesthesia 2015;70:1286-1306 (open access)",
+    "Kinsella SM et al. Failed tracheal intubation during obstetric general anaesthesia: a literature review. Int J Obstet Anesth 2015",
+    "Quinn AC et al. Failed tracheal intubation in obstetric anaesthesia: 2-year national case-control study in the UK (UKOSS). Br J Anaesth 2013",
+    "Chestnut's Obstetric Anesthesia: chapters on the difficult airway and on aspiration",
+    "MBRRACE-UK Saving Lives, Improving Mothers' Care reports: anaesthesia chapters"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant on call. A registrar has had two failed intubation attempts at a category 1 caesarean section for fetal bradycardia. SpO2 is 91% and falling. You walk into theatre. What do you do?",
+      "framework": "Take control, oxygenate first, declare, rescue device, then the wake-or-proceed decision with the specific factors, then how to proceed safely.",
+      "answer": [
+        "I announce myself, confirm that failed intubation has been declared and help called, and make oxygenation the single priority: 100% oxygen, two-person facemask ventilation with an oral airway, cricoid force reduced or released, left uterine displacement maintained.",
+        "If mask ventilation is adequate and SpO2 recovers, I would consider one further attempt myself only if I can change something meaningful (videolaryngoscope, bougie, position) because OAA/DAS allows a third attempt by an experienced colleague; otherwise I insert a second-generation SGA with cricoid released, confirm capnography and pass a gastric tube.",
+        "If neither facemask nor SGA oxygenates: declare can't intubate can't oxygenate, ensure full neuromuscular blockade, and perform scalpel-bougie-tube cricothyroidotomy; if she arrests, CPR with uterine displacement and perimortem delivery by 4 to 5 minutes.",
+        "With oxygenation restored on an SGA, I stop and decide wake or proceed using the OAA/DAS Table 1 factors. Here: fetal bradycardia (favours proceeding), consultant present, SGA seated with good ventilation; I would proceed unless there is airway bleeding, oedema, poor ventilation or supermorbid obesity.",
+        "To proceed: maintain anaesthesia, give or maintain neuromuscular blockade, controlled ventilation with modest pressures, keep cricoid force if it does not impair ventilation, drain the stomach, ask the senior obstetrician to operate with no fundal pressure and assisted delivery of the head.",
+        "After delivery reassess: continue on the SGA if stable; intubation through the SGA with a bronchoscope only if required.",
+        "Emergence awake and head-up, full reversal, monitored recovery; then documentation, explanation to the patient, airway alert card, incident report and team debrief, and support for the registrar."
+      ],
+      "pitfalls": ["A fourth laryngoscopy before oxygenating", "Forgetting uterine displacement and the fetus", "Not telling the obstetrician about fundal pressure"],
+      "followups": ["What if this were an elective section with a normal CTG?", "Which SGA and why?", "Would you intubate through the SGA?", "What would you write on the alert card?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Why is failed intubation more common in obstetrics than in the general surgical population?",
+      "framework": "Anatomical, physiological, situational and training factors, with numbers.",
+      "answer": [
+        "The incidence is about 1 in 390 obstetric GAs compared with roughly 1 in 1,000 to 2,000 in general surgery, and it has not improved in forty years.",
+        "Anatomical: airway mucosal oedema and friability, worsened by pre-eclampsia, labour and bearing down; Mallampati class increases through pregnancy and labour; breast enlargement and weight gain impede laryngoscope insertion; full dentition.",
+        "Physiological: FRC reduced by about 20% and oxygen consumption increased, so desaturation is rapid and the time for a calm attempt is short; aspiration risk mandates RSI with cricoid force, which itself can worsen the view.",
+        "Situational: emergencies out of hours, time pressure from fetal compromise, incomplete assessment, left tilt, a remote theatre with less help.",
+        "Training: GA rates for caesarean have fallen so trainees have little exposure; UKOSS data link failure to junior operators, obesity and older maternal age.",
+        "Human factors: fixation on intubation and repeated attempts, reluctance to abandon because of the fetus."
+      ],
+      "pitfalls": ["Listing only anatomical changes", "No incidence figure"],
+      "followups": ["How does pre-eclampsia affect the airway?", "Is cricoid pressure still justified?", "How do you maintain trainees' GA skills?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the OAA/DAS 2015 guidelines. What are the factors in the wake-or-proceed table?",
+      "framework": "Structure of the guideline (three algorithms, two tables), key numbers in each, then recite Table 1.",
+      "answer": [
+        "The 2015 OAA/DAS guideline has a master algorithm and three specific algorithms: Algorithm 1 safe obstetric general anaesthesia, Algorithm 2 obstetric failed tracheal intubation, Algorithm 3 can't intubate can't oxygenate; plus Table 1 on whether to wake or proceed and Table 2 on management after failed intubation.",
+        "Algorithm 1 stresses planning and team briefing including the wake-or-proceed decision, head-up positioning with uterine displacement, pre-oxygenation to EtO2 0.9, nasal oxygen, cricoid 10 N then 30 N, adequate drug doses, permitted gentle mask ventilation, and two intubation attempts with a third by an experienced colleague.",
+        "Algorithm 2: declare failure, call for help, oxygenate by facemask or second-generation SGA with a maximum of two insertion attempts, then decide whether it is essential or safe to proceed.",
+        "Algorithm 3: declare CICO, 100% oxygen, ensure paralysis, front-of-neck access; perimortem caesarean if cardiac arrest.",
+        "Table 1 factors assessed before induction: maternal condition, fetal condition, anaesthetist's experience, obesity, surgical factors, aspiration risk and alternative anaesthesia; and after failed intubation: the airway device and adequacy of ventilation, and airway hazards such as oedema or bleeding.",
+        "Table 2 gives the practical steps for waking (position, reversal, then regional or awake intubation) and for proceeding (maintain anaesthesia, minimise aspiration, avoid fundal pressure, senior surgeon).",
+        "I would add that DAS 2025 and AIDAA 2025 now place more weight on videolaryngoscopy and peroxygenation than the 2015 document did."
+      ],
+      "pitfalls": ["Confusing with the non-obstetric DAS Plan A to D structure", "Unable to list Table 1 factors"],
+      "followups": ["How many SGA attempts?", "What cricoid force?", "When would you wake a patient with fetal distress?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What does the AIDAA 2025 obstetric airway guideline say, and how does it differ from the 2016 version and from OAA/DAS?",
+      "framework": "Scope change, algorithm steps with AIDAA terminology, new content, then comparison.",
+      "answer": [
+        "The 2025 guideline (Ramkumar and colleagues, Indian Journal of Anaesthesia, November 2025) is part of a full AIDAA update covering adults, obstetrics, paediatrics and at-risk extubation, developed using AHA classes of recommendation with a Delphi process where evidence was weak.",
+        "Scope has widened from 'unanticipated difficult tracheal intubation' in 2016 to management of the unanticipated difficult airway during obstetric GA as a whole.",
+        "It recommends RSI and intubation for parturients needing GA; after the first failed attempt the team calls for help by declaring Code D and prioritises oxygenation to keep SpO2 above 95%; a further attempt may be made by a more experienced operator after re-optimising.",
+        "Rescue is with a second-generation SGA or continued facemask anaesthesia; if oxygenation is satisfactory the decision to continue depends on maternal and fetal condition.",
+        "If ventilation cannot be maintained the team declares complete ventilation failure and performs surgical cricothyroidotomy; maternal cardiac arrest prompts resuscitative hysterotomy; post-resuscitation care continues in ICU.",
+        "New emphases: the physiologically difficult airway in the parturient, gastric ultrasound, modified RSI, and a mandatory airway alert card given to the patient and relatives.",
+        "Compared with OAA/DAS 2015 the logic is similar (limit attempts, oxygenate, SGA, wake or proceed, FONA) but AIDAA uses 'complete ventilation failure' rather than CICO, specifies an SpO2 threshold, and is written for Indian resource settings."
+      ],
+      "pitfalls": ["Quoting only the 2016 guideline", "Inventing differences not in the document"],
+      "followups": ["What is Code D?", "Why 'complete ventilation failure' rather than CICO?", "What goes on an airway alert card?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A primigravida at 36 weeks with severe pre-eclampsia, platelet count 48,000, BMI 44, Mallampati 4 and facial oedema needs caesarean delivery within the next hour or two. How will you anaesthetise her?",
+      "framework": "Identify competing risks, state options, choose and justify, describe conduct including haemodynamic control and extubation.",
+      "answer": [
+        "She has an anticipated difficult airway (obesity, Mallampati 4, pre-eclamptic oedema), a relative contraindication to neuraxial block (platelets below 50,000, possibly falling), and a physiologically difficult airway because the pressor response risks intracranial haemorrhage.",
+        "I would involve senior obstetric, anaesthetic and haematology colleagues, control blood pressure (labetalol or hydralazine), give magnesium sulphate, repeat the platelet count and coagulation screen, cross-match, and consider platelet transfusion to facilitate either technique; she is urgent, not immediate, so there is time to plan.",
+        "With platelets at 48,000 most guidance places her at increased risk for neuraxial haematoma; a single-shot spinal by an expert might be considered by some if platelets are stable and coagulation normal, but with this airway I would not want to be forced into an unplanned GA if the block failed.",
+        "My choice is awake tracheal intubation by the oral route: explanation, antisialagogue, careful topical lidocaine, minimal remifentanil sedation, oxygen by HFNO, a videolaryngoscope or flexible bronchoscope with a 6.0 to 6.5 mm tube, in theatre with the obstetric team scrubbed and the neck marked (ultrasound-identified cricothyroid membrane).",
+        "Before induction after securing the tube: blunt the hypertensive response with remifentanil or alfentanil and labetalol; inform the neonatologist of opioid use; aspiration prophylaxis given beforehand.",
+        "Maintain with volatile and magnesium-aware relaxant dosing with neuromuscular monitoring; treat haemorrhage risk with oxytocin infusion, avoiding ergometrine.",
+        "Extubation is high risk: cuff-leak test, awake, head-up, controlled blood pressure, or delay in ICU if oedema is significant; issue an airway alert card."
+      ],
+      "pitfalls": ["Asleep RSI 'because it is urgent' without discussing awake options", "Nasal route in a pre-eclamptic with low platelets", "Ignoring the pressor response"],
+      "followups": ["What platelet count would you accept for a spinal?", "How does magnesium affect neuromuscular blockers?", "If she refuses awake intubation?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you make obstetric airway management safer in our labour theatre, where residents do very few general anaesthetics for caesarean section?",
+      "framework": "Reduce the need for GA, equip, standardise, train, audit.",
+      "answer": [
+        "Reduce GA exposure: antenatal anaesthetic referral for high-risk women, early epidural policy, rapid-sequence spinal training, and a protocol for epidural top-up.",
+        "Equip the obstetric theatre to the same standard as the main theatre: videolaryngoscope, second-generation SGAs, bougies, scalpel-bougie-tube set, nasal cannulae, capnography, sugammadex access if budget permits, and an AIDAA-style difficult airway cart with a carry kit.",
+        "Standardise: a laminated GA-for-caesarean checklist on the anaesthesia machine including airway reassessment, antacid, position, EtO2 target and the wake-or-proceed decision; OAA/DAS and AIDAA 2025 algorithms displayed; a Code D call system.",
+        "Train: quarterly multidisciplinary in-situ simulation of failed intubation and maternal arrest with obstetricians and nurses; part-task eFONA training; supervised GA lists in gynaecology to maintain RSI skills.",
+        "Supervision policy: a consultant or senior resident physically present for every obstetric GA.",
+        "Audit and feedback: GA conversion rate, failed or difficult intubation incidents, lowest SpO2, aspiration, airway alert cards issued; present at the departmental mortality and morbidity meeting."
+      ],
+      "pitfalls": ["Only buying equipment", "No multidisciplinary element", "No measurable standards"],
+      "followups": ["What GA rate for caesarean would concern you?", "Who pays for the videolaryngoscope?", "How do you run simulation without a simulation centre?"]
+    }
+  ]
+}

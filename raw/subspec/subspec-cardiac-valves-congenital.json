@@ -1,0 +1,278 @@
+{
+  "id": "subspec-cardiac-valves-congenital",
+  "domain": "subspec",
+  "order": 16,
+  "title": "Valve surgery, congenital heart disease, TAVI and structural procedures",
+  "priority": "must",
+  "summary": "State the haemodynamic goals for each valve lesion and each type of shunt without hesitation, manage a tet spell and an Eisenmenger patient safely, and describe anaesthesia for TAVI and other cath-lab structural work.",
+  "highYield": [
+    "**Aortic stenosis**: sinus rhythm, rate 60-80/min, full preload, maintained SVR. Hypotension is treated at once with phenylephrine or noradrenaline; CPR is poorly effective.",
+    "Severe AS: valve area below 1.0 cm2, mean gradient 40 mmHg or more, peak velocity 4 m/s or more. Low-flow low-gradient AS needs dobutamine stress echo or CT calcium scoring.",
+    "**Mitral stenosis**: slow rate, sinus rhythm or controlled AF, adequate preload without overload, avoid rises in pulmonary vascular resistance (hypoxia, hypercarbia, acidosis, pain, nitrous oxide).",
+    "Regurgitant lesions (AR, MR): 'fast, full and forward', meaning high-normal heart rate, maintained preload and reduced afterload.",
+    "HOCM: full, slow, afterload up, contractility down. Treat hypotension with phenylephrine and fluid, never with inotropes.",
+    "Shunts: flow follows the ratio of PVR to SVR. Left-to-right shunt: avoid lowering PVR and raising SVR. Right-to-left shunt: keep SVR up, PVR down, and keep every bubble out of the lines.",
+    "**Tet spell**: 100% oxygen, knee-chest, fluid bolus, deepen anaesthesia or sedate, phenylephrine, beta-blocker, bicarbonate.",
+    "Eisenmenger syndrome: very high perioperative risk; a fall in SVR increases right-to-left shunting. Arterial line, vasopressor running, slow titrated induction, critical care afterwards.",
+    "TAVI: most transfemoral cases now run under local anaesthesia with sedation; SOLVE-TAVI showed sedation comparable to general anaesthesia. Be ready for rapid ventricular pacing, heart block, tamponade, vascular injury and coronary obstruction.",
+    "Rheumatic heart disease remains the dominant valve pathology in young Indian adults, including pregnant women, in contrast to degenerative disease in the West."
+  ],
+  "deep": [
+    {
+      "h": "Haemodynamic goals by lesion",
+      "table": {
+        "head": ["Lesion", "Rate and rhythm", "Preload", "Afterload (SVR)", "Key danger"],
+        "rows": [
+          ["Aortic stenosis", "60-80/min, sinus essential (atrial kick gives up to 40% of filling)", "Full", "Maintain or raise", "Hypotension lowers coronary perfusion of a hypertrophied LV: spiral to arrest"],
+          ["Aortic regurgitation", "80-100/min (short diastole reduces regurgitant time)", "Normal to full", "Low", "Bradycardia and vasoconstriction; IABP is contraindicated"],
+          ["Mitral stenosis", "60-70/min, control AF", "Maintain; overload causes pulmonary oedema", "Maintain", "Tachycardia, raised PVR, RV failure"],
+          ["Mitral regurgitation", "80-100/min", "Maintain", "Low", "Raised afterload and bradycardia; EF overestimates LV function"],
+          ["HOCM", "Slow, sinus", "Full", "High", "Inotropes, vasodilators, hypovolaemia worsen outflow obstruction and SAM"],
+          ["Mixed lesions", "Follow the dominant or stenotic lesion", "", "", ""]
+        ]
+      },
+      "p": [
+        "For non-cardiac surgery, severe symptomatic AS should be treated first if surgery is elective; asymptomatic severe AS can proceed with invasive monitoring. Neuraxial block is not absolutely contraindicated in AS: a carefully titrated epidural or low-dose combined spinal-epidural with a vasopressor infusion is defensible, while a single-shot full-dose spinal is not."
+      ]
+    },
+    {
+      "h": "Valve surgery: practical conduct",
+      "list": [
+        "Pre-induction arterial line; vasopressor drawn up before induction for stenotic lesions.",
+        "Induction is slow and titrated: etomidate or a small dose of propofol with opioid; the drug matters less than the rate of giving it.",
+        "TEE before bypass confirms the lesion, grades it, looks for left atrial appendage thrombus in mitral stenosis, and after bypass assesses the prosthesis, paravalvular leak, gradients, air and ventricular function.",
+        "Mitral valve repair: look for systolic anterior motion after repair; treat with volume, afterload and withdrawal of inotropes.",
+        "Pulmonary hypertension with mitral disease: avoid hypoxia, hypercarbia, acidosis and light anaesthesia; consider milrinone or inhaled vasodilator for the RV after bypass.",
+        "Anticoagulation afterwards: mechanical valves need lifelong vitamin K antagonist; direct oral anticoagulants are not acceptable for mechanical valves or for rheumatic mitral stenosis with AF (INVICTUS trial).",
+        "Endocarditis prophylaxis is now restricted to high-risk cardiac conditions (prosthetic valves, previous endocarditis, unrepaired cyanotic disease) undergoing high-risk dental procedures (ESC endocarditis guideline 2023)."
+      ]
+    },
+    {
+      "h": "TAVI and cath-lab structural procedures",
+      "p": [
+        "TAVI indications have moved steadily to lower-risk and younger patients. The 2020 ACC/AHA guideline favours surgical replacement below 65 years, shared decision-making from 65 to 80 and TAVI above 80; the 2025 ESC/EACTS guideline lowered its age threshold for considering transfemoral TAVI compared with the 2021 edition (check the current wording before the interview, as this is a likely 'what is new' question). The decision belongs to a Heart Team that includes the anaesthesiologist.",
+        "For transfemoral TAVI, monitored anaesthesia care with local infiltration is now the default in most high-volume centres. SOLVE-TAVI randomised patients to sedation or general anaesthesia and found no difference in the composite of death, stroke, myocardial infarction, infection and AKI. General anaesthesia remains appropriate for non-femoral access, inability to lie flat, the need for TEE, and anticipated airway difficulty."
+      ],
+      "list": [
+        "Set-up: arterial line, large-bore access, external defibrillator pads, temporary pacing wire, blood available, plan for emergency sternotomy or peripheral bypass agreed beforehand.",
+        "Rapid ventricular pacing at 160-220/min during balloon valvuloplasty and balloon-expandable valve deployment produces brief circulatory standstill: pre-treat with a vasopressor so the pressure recovers promptly, and limit repeated runs.",
+        "Complications: vascular access injury and retroperitoneal bleeding, complete heart block needing a permanent pacemaker, paravalvular leak, stroke, tamponade from wire perforation, annular rupture, coronary obstruction, AKI from contrast.",
+        "Transcatheter edge-to-edge mitral repair, left atrial appendage occlusion and paravalvular leak closure usually need general anaesthesia with a tube because of prolonged TEE guidance.",
+        "Remote-site issues: limited access to the patient, radiation (distance, shielding, dosimeter), unfamiliar staff, long tubing, hypothermia and a table that does not tilt easily."
+      ]
+    },
+    {
+      "h": "Congenital heart disease: principles",
+      "p": [
+        "Classify by physiology, not by anatomy: left-to-right shunts (ASD, VSD, PDA, AV canal), right-to-left shunts with reduced pulmonary flow (tetralogy of Fallot, pulmonary atresia), mixing lesions (transposition, truncus, single ventricle), and obstructive lesions (coarctation, aortic stenosis). Shunt direction and magnitude depend on the size of the defect and the ratio of pulmonary to systemic vascular resistance."
+      ],
+      "table": {
+        "head": ["Physiology", "Aim", "Avoid", "Induction kinetics"],
+        "rows": [
+          ["Left-to-right shunt", "Balance Qp:Qs; preserve systemic output", "High FiO2 and hyperventilation (lower PVR, flood the lungs), large rises in SVR", "Little clinically important change; IV induction marginally slower"],
+          ["Right-to-left shunt", "Maintain SVR, lower PVR, good hydration", "Falls in SVR, hypoxia, hypercarbia, acidosis, high airway pressure, air bubbles, crying and dehydration", "Inhalational induction slower (blood bypasses the lungs); IV induction faster"],
+          ["Single ventricle, Fontan", "Passive pulmonary flow depends on the transpulmonary gradient: preload, low PVR, sinus rhythm", "Hypovolaemia, high intrathoracic pressure, long inspiratory times, high PEEP", "Spontaneous ventilation is favourable when feasible"],
+          ["Obstructive lesions", "As for the equivalent adult valve lesion", "Tachycardia, hypotension", ""]
+        ]
+      },
+      "list": [
+        "Polycythaemia in cyanotic disease: hyperviscosity and paradoxically a bleeding tendency; avoid prolonged fasting without IV fluids. Phlebotomy is reserved for symptomatic hyperviscosity.",
+        "Meticulous de-airing of lines and air filters for any patient with a potential right-to-left shunt.",
+        "Palliative shunts (Blalock-Taussig-Thomas, Glenn): know the anatomy, as it dictates where blood pressure and saturation can be measured and where central lines should not go.",
+        "Adults with repaired congenital disease carry residual lesions, arrhythmias, ventricular dysfunction and pulmonary hypertension; the 2020 ESC adult congenital heart disease guideline recommends that moderate and complex lesions be managed in specialist centres."
+      ]
+    },
+    {
+      "h": "Tetralogy of Fallot and the hypercyanotic spell",
+      "p": [
+        "A spell is an acute increase in right-to-left shunting from infundibular spasm, a fall in SVR, or both, precipitated by crying, hypovolaemia, sympathetic stimulation or vasodilating drugs. Under anaesthesia it appears as falling saturation and falling end-tidal CO2 with a quiet chest."
+      ],
+      "list": [
+        "100% oxygen, and in the awake child the knee-chest position; under anaesthesia, flex the hips or compress the abdominal aorta to raise SVR.",
+        "Fluid bolus 10-20 mL/kg (paediatric).",
+        "Deepen anaesthesia or give sedation and analgesia: morphine 0.1 mg/kg IV or IM (paediatric), or ketamine 1-2 mg/kg IV (paediatric), which also maintains SVR.",
+        "Phenylephrine 5-10 micrograms/kg IV (paediatric), repeated, then infusion.",
+        "Beta-blocker to relax the infundibulum: esmolol 0.5 mg/kg IV or propranolol 0.1 mg/kg IV slowly (paediatric).",
+        "Sodium bicarbonate 1-2 mmol/kg (paediatric) for metabolic acidosis.",
+        "If refractory: intubate, ventilate with low airway pressures, and proceed to urgent surgical shunt, complete repair or ECMO.",
+        "Prevention: premedication, short fasting with IV fluids, continuation of propranolol, avoidance of sevoflurane overdose and vasodilators, and a vasopressor drawn up."
+      ]
+    },
+    {
+      "h": "Eisenmenger syndrome and pulmonary hypertension",
+      "p": [
+        "Eisenmenger syndrome is a long-standing left-to-right shunt that has reversed because pulmonary vascular disease has raised PVR to systemic levels. The pulmonary vascular resistance is largely fixed, so the modifiable variable is SVR: any fall increases right-to-left shunting and hypoxaemia. Pregnancy carries a very high maternal mortality and is contraindicated; elective non-cardiac surgery should be avoided or done in a centre with expertise."
+      ],
+      "list": [
+        "Pre-operative: baseline saturation, haematocrit, iron status, ventricular function, pulmonary vasodilator therapy continued, no prolonged fasting without fluids.",
+        "Monitoring: arterial line before induction; central access is useful for vasopressors; pulmonary artery catheters carry particular risk and are rarely helpful.",
+        "Technique: either a slow, titrated general anaesthetic (ketamine or etomidate with opioid) or a carefully titrated regional technique with a vasopressor infusion. Single-shot spinal anaesthesia is unsafe. Peripheral nerve blocks are ideal where the surgery allows.",
+        "Avoid rises in PVR: hypoxia, hypercarbia, acidosis, hypothermia, pain, high airway pressures and nitrous oxide.",
+        "Laparoscopy is poorly tolerated (hypercarbia, raised intrathoracic pressure).",
+        "Air filters on all lines; thromboprophylaxis balanced against bleeding tendency.",
+        "Post-operative critical care for at least 24-48 hours: most deaths occur after, not during, surgery."
+      ]
+    },
+    {
+      "h": "Indian context",
+      "list": [
+        "Rheumatic mitral stenosis presents in young adults and in pregnancy; balloon mitral valvotomy is the treatment of choice for suitable anatomy and is widely available.",
+        "Late presentation of congenital disease is common: adults with unrepaired tetralogy, large VSD with pulmonary hypertension and Eisenmenger syndrome still present for non-cardiac surgery and obstetric care.",
+        "Infective endocarditis on rheumatic valves, and prosthetic valve thrombosis from poor anticoagulation control, are frequent emergencies.",
+        "TAVI numbers are rising but cost restricts access; surgical valve replacement remains the standard for most patients in public institutions."
+      ]
+    }
+  ],
+  "pearls": [
+    "In aortic stenosis a 'normal' blood pressure with a low pulse pressure and a slow-rising pulse can hide a critically narrow valve: ask about angina, syncope and breathlessness.",
+    "Atrial fibrillation with a fast ventricular rate in mitral stenosis under anaesthesia is treated with cardioversion if unstable, otherwise esmolol or a rate-limiting calcium channel blocker, not with fluid.",
+    "In a tet spell, end-tidal CO2 falls with saturation because pulmonary blood flow has fallen; a rising end-tidal CO2 is the first sign that treatment is working.",
+    "Ephedrine is a poor choice in AS and HOCM because of tachycardia; phenylephrine is the first-line pressor.",
+    "A Fontan patient who is hypotensive needs volume and lower airway pressures before inotropes.",
+    "During TAVI, sudden hypotension after valve deployment has a short differential: bleeding (vascular or pericardial), coronary obstruction, severe aortic regurgitation, heart block, annular rupture."
+  ],
+  "guidelines": [
+    { "name": "ESC/EACTS Guidelines for the management of valvular heart disease", "year": "2025", "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488" },
+    { "name": "ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease", "year": "2020", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923" },
+    { "name": "ESC Guidelines for the management of adult congenital heart disease", "year": "2020", "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/adult-congenital-heart-disease/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for valvular heart disease: haemodynamic goals", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+valvular+heart+disease+haemodynamic+goals", "kind": "search" },
+    { "title": "Tet spell management in anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=tet+spell+management+anaesthesia", "kind": "search" },
+    { "title": "Anaesthesia for TAVI", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+TAVI+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Kaplan's Cardiac Anesthesia: chapters on valvular heart disease and on congenital heart disease in adults",
+    "Stoelting's Anesthesia and Co-Existing Disease: chapters on valvular heart disease and congenital heart disease",
+    "Yao & Artusio's Anesthesiology: chapters on valvular heart disease and tetralogy of Fallot",
+    "Smith's Anesthesia for Infants and Children: chapter on anesthesia for children with congenital heart disease undergoing non-cardiac surgery",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on adult congenital heart disease and non-cardiac surgery, and on anaesthesia for transcatheter aortic valve implantation"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old man with severe aortic stenosis, valve area 0.7 cm2 and exertional breathlessness, has a fractured neck of femur. The cardiologist says valve intervention can wait. How will you anaesthetise him?",
+      "framework": "Urgency and optimisation, monitoring, choice of technique with reasons, haemodynamic goals, and post-operative plan.",
+      "answer": [
+        "Hip fracture surgery is time-critical; I would not delay beyond a focused echo review, ECG, electrolytes and a discussion of risk with the patient and family.",
+        "My goals are sinus rhythm at 60-80/min, well-maintained preload and a systemic vascular resistance at or above baseline, because coronary perfusion of the hypertrophied ventricle depends on diastolic pressure.",
+        "I give a fascia iliaca or femoral nerve block for analgesia before positioning.",
+        "I place an arterial line before induction and run a phenylephrine or noradrenaline infusion from the start.",
+        "I would choose either a carefully conducted general anaesthetic with slow titrated induction, or a titrated neuraxial technique such as an epidural or low-dose combined spinal-epidural; I would not give a conventional single-shot spinal.",
+        "Hypotension is treated immediately with vasopressor; tachyarrhythmia with cardioversion if unstable.",
+        "I ask the surgeon to consider the cementing risk and warn me before cementation.",
+        "Post-operatively he goes to a high-dependency area with good analgesia, oxygen and early mobilisation; I refer him for definitive valve assessment."
+      ],
+      "pitfalls": [
+        "Saying spinal anaesthesia is absolutely contraindicated, or giving a full-dose spinal without invasive monitoring.",
+        "Using ephedrine or glycopyrrolate freely and causing tachycardia.",
+        "Postponing surgery for days for non-essential investigations."
+      ],
+      "followups": [
+        "How would you manage cardiac arrest in this patient?",
+        "Would balloon valvuloplasty have a role before surgery?",
+        "How does your plan change if he has severe mitral stenosis instead?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 3-year-old with unrepaired tetralogy of Fallot is having dental extractions under general anaesthesia. Ten minutes after induction the saturation falls from 85% to 50%. What do you do?",
+      "framework": "Recognise the spell, exclude airway causes in parallel, then give the treatment sequence aimed at SVR, infundibular spasm and venous return.",
+      "answer": [
+        "I call for help, give 100% oxygen and check the airway, tube position and ventilation at the same time; a falling end-tidal CO2 with clear lungs supports a hypercyanotic spell.",
+        "I ask the surgeon to stop and I flex the child's hips or compress the abdominal aorta to raise systemic resistance.",
+        "I give a fluid bolus of 10-20 mL/kg.",
+        "I deepen anaesthesia and give analgesia, since light anaesthesia and catecholamines provoke infundibular spasm: fentanyl or ketamine 1-2 mg/kg IV.",
+        "I give phenylephrine 5-10 micrograms/kg IV and repeat it.",
+        "If it persists I give esmolol 0.5 mg/kg or propranolol 0.1 mg/kg slowly, and bicarbonate 1-2 mmol/kg for acidosis.",
+        "I ventilate with low mean airway pressure and avoid hypercarbia.",
+        "If refractory I involve the paediatric cardiac team for urgent shunt or ECMO. Afterwards the child is observed in a monitored bed and the cardiologists are informed."
+      ],
+      "pitfalls": [
+        "Giving adrenaline or other beta-agonists, which worsen infundibular spasm.",
+        "Assuming bronchospasm or endobronchial intubation without considering a spell.",
+        "Hyperventilating with high pressures and reducing pulmonary flow further."
+      ],
+      "followups": [
+        "How would you have prevented this?",
+        "Why is inhalational induction slower in this child?",
+        "Does this child need endocarditis prophylaxis?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me how you would anaesthetise a patient for transfemoral TAVI, and what can go wrong.",
+      "framework": "Team and preparation, choice of sedation versus GA with evidence, key procedural steps, complications with immediate responses.",
+      "answer": [
+        "The case is planned by the Heart Team; I see the patient for frailty, airway, ability to lie flat, renal function and access anatomy.",
+        "My default for transfemoral access is local anaesthesia with light sedation, for example low-dose remifentanil or dexmedetomidine, with an arterial line and defibrillator pads. SOLVE-TAVI showed outcomes equivalent to general anaesthesia.",
+        "I use general anaesthesia for alternative access, need for TEE, an uncooperative patient or a difficult airway that I would rather secure electively.",
+        "During rapid ventricular pacing I pre-empt with a small vasopressor dose and make sure the pressure recovers before the next run.",
+        "I keep blood cross-matched and an agreed rescue plan: conversion to GA, pericardial drain, peripheral bypass or sternotomy.",
+        "Complications I watch for are heart block, vascular injury, tamponade, stroke, paravalvular leak, coronary obstruction and annular rupture.",
+        "Afterwards the patient goes to a monitored bed with the pacing wire in place if there is any conduction disturbance."
+      ],
+      "pitfalls": [
+        "Treating sedation as a lesser anaesthetic with less monitoring.",
+        "Having no plan for conversion to GA in a draped patient with the image intensifier over the chest."
+      ],
+      "followups": [
+        "How has the indication for TAVI changed in recent guidelines?",
+        "What are the radiation safety principles for staff in the cath lab?",
+        "How would you set up a TAVI anaesthesia service?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 28-year-old woman with a large VSD and Eisenmenger syndrome, room-air saturation 82%, needs a laparoscopic cholecystectomy for recurrent cholecystitis. What is your advice and how would you conduct the anaesthetic?",
+      "framework": "Challenge the indication and approach first, then optimise, then give a detailed plan built around SVR and PVR.",
+      "answer": [
+        "This is a very high-risk patient; I would convene a multidisciplinary discussion with the surgeon, cardiologist and patient, and ask whether non-operative management or percutaneous drainage would do.",
+        "If surgery is needed I would advise an open or low-pressure approach in a centre with cardiac anaesthesia and intensive care, since pneumoperitoneum causes hypercarbia and raises intrathoracic pressure.",
+        "Pre-operatively I continue pulmonary vasodilators, avoid dehydration with IV fluids during fasting, and check haematocrit, coagulation and ventricular function.",
+        "I place an arterial line awake, use air filters on all lines, and start a noradrenaline or phenylephrine infusion before induction.",
+        "Induction is slow and titrated with ketamine or etomidate and fentanyl; I ventilate with low pressures, high inspired oxygen and normocarbia, and avoid nitrous oxide.",
+        "I maintain SVR, treat any fall in saturation as a fall in SVR until proven otherwise, and keep her warm and pain-free.",
+        "Analgesia is with regional blocks such as subcostal TAP or erector spinae block plus paracetamol.",
+        "She goes to intensive care for at least 48 hours, with early thromboprophylaxis and careful fluid balance."
+      ],
+      "pitfalls": [
+        "Accepting the planned procedure without questioning it.",
+        "Assuming high FiO2 will fix desaturation when the cause is a fall in SVR.",
+        "Discharging to the ward after an uneventful anaesthetic."
+      ],
+      "followups": [
+        "What would you tell her about pregnancy?",
+        "Is neuraxial anaesthesia ever acceptable in Eisenmenger syndrome?",
+        "What is the role of pulmonary vasodilators perioperatively?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach postgraduates the haemodynamic goals for valvular lesions so that they do not just memorise a table?",
+      "framework": "Start from pressure-volume physiology, derive the goals, test with scenarios.",
+      "answer": [
+        "I start with one question for each lesion: is the ventricle pressure-loaded or volume-loaded, and what determines forward flow?",
+        "For stenotic lesions flow across the valve needs time and a pressure gradient, so we want a slow rate, sinus rhythm and maintained preload and afterload.",
+        "For regurgitant lesions the regurgitant fraction depends on the time and the pressure against which the ventricle ejects, so faster, fuller and lower afterload.",
+        "I draw the pressure-volume loop for each and let the residents predict the effect of tachycardia, vasodilatation and a fluid bolus.",
+        "I then run short case vignettes, such as spinal anaesthesia in mitral stenosis, and ask them to choose the vasopressor and justify it.",
+        "I finish with echo clips on the unit's machine so the physiology is tied to what they see in theatre.",
+        "Assessment is by a mini-CEX in the next valve case rather than a written test."
+      ],
+      "pitfalls": [
+        "Teaching mnemonics without the physiology.",
+        "Ignoring mixed lesions and pulmonary hypertension."
+      ],
+      "followups": [
+        "Which pressor would you choose in each lesion and why?",
+        "How would you incorporate simulation?"
+      ]
+    }
+  ]
+}

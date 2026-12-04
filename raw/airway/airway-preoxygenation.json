@@ -1,0 +1,270 @@
+{
+  "id": "airway-preoxygenation",
+  "domain": "airway",
+  "order": 14,
+  "title": "Pre-oxygenation and apnoeic oxygenation",
+  "priority": "must",
+  "summary": "Know the oxygen-store arithmetic behind safe apnoea time, the end points and techniques of pre-oxygenation, the physiology and limits of apnoeic oxygenation (NODESAT, HFNO/THRIVE), and the trial evidence (PREOXI, FLORALI-2, PreVent, FELLOW) with special populations.",
+  "highYield": [
+    "**Purpose**: replace alveolar nitrogen with oxygen so the FRC becomes the oxygen reservoir. Breathing air the lungs hold roughly 450 mL O2; after full denitrogenation about 3,000 mL in a healthy adult (FRC about 30 mL/kg, VO2 about 250 mL/min or 3 mL/kg/min).",
+    "**Safe apnoea time** (time to SpO2 90%): about 8 minutes in a pre-oxygenated healthy 70 kg adult, under 3 minutes in the morbidly obese, under 4 minutes in a small child, and much shorter in the critically ill (Benumof 1997; Farmery and Roe model). Below 90% the curve is steep.",
+    "**End point**: end-tidal oxygen fraction (EtO2) of 0.9 or more (DAS 2025; AIDAA 2025 also quotes end-tidal nitrogen below 4%). SpO2 of 100% is not an end point.",
+    "**Techniques**: 3 minutes tidal breathing, or 8 deep breaths in 60 seconds with flow of at least 10 L/min; 4 vital-capacity breaths in 30 seconds is inferior. A tight seal is essential: a leak is revealed by a flat reservoir bag and absent capnograph trace.",
+    "**Position**: 20 to 30 degrees head-up prolongs apnoea time (Lane 2005 in non-obese; Dixon 2005 in obese). DAS 2025: pre-oxygenate head-up with a positive-pressure technique where feasible.",
+    "**Positive pressure**: CPAP 5 to 10 cmH2O or NIV improves pre-oxygenation in obese and hypoxaemic patients. **PREOXI** (NEJM 2024): NIV vs oxygen mask, hypoxaemia 9.1% vs 18.5% in ED/ICU intubations.",
+    "**Apnoeic oxygenation**: mass flow of oxygen down a patent airway driven by the alveolar pressure deficit (about 250 mL/min O2 absorbed vs 8 to 20 mL/min CO2 delivered). Requires prior denitrogenation and a **patent airway**.",
+    "**CO2 in apnoea**: rises about 1.6 kPa (12 mmHg) in the first minute, then 0.4 to 0.5 kPa (3 to 4 mmHg) per minute. With THRIVE the rise was about 0.15 kPa/min (Patel and Nouraei, Anaesthesia 2015: 25 patients, median apnoea 14 minutes).",
+    "**Peroxygenation** (DAS 2025): continuous oxygen delivery from pre-oxygenation through apnoea and airway attempts until the airway is secured; HFNO is the preferred method in at-risk patients but must not be started as a rescue once mask ventilation has failed.",
+    "ICU trials of low-flow apnoeic oxygenation (FELLOW 2016, ENDAO 2017) were neutral; mask ventilation during apnoea (PreVent 2019) reduced severe hypoxaemia."
+  ],
+  "deep": [
+    {
+      "h": "Oxygen stores and the arithmetic of safe apnoea",
+      "p": [
+        "Body oxygen stores breathing air total about 1.5 L, of which only about 450 mL is in the lungs (FRC 2.2 to 2.5 L x alveolar oxygen fraction about 0.13 to 0.16) and about 850 mL bound to haemoglobin. After complete denitrogenation the lung store rises to roughly 3 L (FRC x about 0.88 to 0.9, the remainder being CO2 and water vapour), while the blood store rises only marginally because haemoglobin is already near-saturated. The lung is therefore the only store that pre-oxygenation meaningfully enlarges.",
+        "Safe apnoea time is approximately usable lung oxygen divided by oxygen consumption. Anything that shrinks FRC (obesity, pregnancy, supine position, anaesthesia, ascites, children, lung disease), raises VO2 (sepsis, pregnancy, children, fever), or adds shunt (ARDS, atelectasis) shortens it. Shunt also blunts the benefit of pre-oxygenation because shunted blood never meets the oxygen.",
+        "Denitrogenation follows wash-out kinetics: time constant = FRC / alveolar ventilation. With an FRC of 2.5 L and alveolar ventilation of 4 L/min the time constant is about 0.6 minutes, so 3 minutes of tidal breathing is about 5 time constants (over 99% wash-out) provided FiO2 is truly 1.0 and there is no leak. Small FRC (pregnancy) washes in faster but also empties faster."
+      ],
+      "table": {
+        "head": ["Patient", "Approximate time to SpO2 90% after full pre-oxygenation", "Why"],
+        "rows": [
+          ["Healthy 70 kg adult", "About 8 minutes", "Normal FRC, VO2 about 250 mL/min"],
+          ["Moderately ill adult", "About 5 minutes", "Reduced FRC, raised VO2, shunt"],
+          ["Obese (about 127 kg)", "Under 3 minutes", "FRC falls towards closing capacity, high VO2"],
+          ["Term parturient", "About 3 to 4 minutes or less", "FRC down about 20%, VO2 up about 20% (more in labour)"],
+          ["Small child (10 kg)", "Under 4 minutes; infants much less", "VO2 6 to 8 mL/kg/min, closing capacity above FRC"],
+          ["Critically ill hypoxaemic", "May be under 1 minute", "Shunt, tiny effective FRC"]
+        ]
+      }
+    },
+    {
+      "h": "Technique and end points",
+      "list": [
+        "**Circuit and flow**: tight-fitting mask, circle system pre-filled with oxygen at 10 L/min or more, or a Mapleson circuit/self-inflating bag with reservoir and PEEP valve. A simple or non-rebreathing mask at 15 L/min delivers FiO2 of only 0.6 to 0.8 unless flow is pushed to flush rate.",
+        "**Seal**: beards, edentulous jaws, nasogastric tubes and patient holding the mask loosely cause air entrainment. Check for a moving reservoir bag and a normal capnograph trace; DAS 2025 points out that pre-oxygenation is also the moment to confirm capnography is working.",
+        "**Breathing pattern**: 3 minutes tidal volume breathing; or 8 deep breaths over 60 seconds (Baraka 1999), which is equivalent and useful in emergencies; 4 vital-capacity breaths in 30 seconds gives a shorter apnoea time. AIDAA 2025 suggests extending to 5 minutes if there is a mask leak and notes forced exhalation before starting improves efficiency.",
+        "**End point**: EtO2 0.9 or more (EtN2 below 4%). With HFNO, EtO2 monitoring is unreliable because exhaled gas is diluted by the flow.",
+        "**Position**: 20 to 30 degrees head-up or ramped; reverse Trendelenburg if the spine must stay neutral.",
+        "**Nasal cannula under the mask** improves FiO2 if there is a leak and is ready for apnoeic oxygenation.",
+        "**Do not interrupt**: a single breath of room air after mask removal substantially reduces alveolar oxygen; keep the mask on until laryngoscopy and keep the airway open with jaw thrust during apnoea."
+      ]
+    },
+    {
+      "h": "Adding positive pressure: CPAP, NIV and recruitment",
+      "p": [
+        "Induction of anaesthesia produces atelectasis in dependent lung within minutes, more so with FiO2 of 1.0 (absorption atelectasis) and in the obese. CPAP of 5 to 10 cmH2O during pre-oxygenation followed by PEEP after induction reduces atelectasis and prolongs non-hypoxic apnoea in obese patients. NIV (pressure support 5 to 15 cmH2O with PEEP 5 to 10 cmH2O) both increases FRC and augments alveolar ventilation so the wash-in is faster."
+      ],
+      "list": [
+        "**Baillard 2006** (ICU, hypoxaemic): NIV pre-oxygenation gave higher SpO2 during intubation than bag-valve-mask.",
+        "**PREOXI** (Gibbs, NEJM 2024): 1,301 adults in 24 US EDs/ICUs; NIV vs oxygen mask. Hypoxaemia (SpO2 below 85% from induction to 2 minutes after intubation) 9.1% vs 18.5%; cardiac arrest was also less frequent with NIV; aspiration was not increased. Patients needing immediate intubation or at high aspiration risk in the clinician's view were not enrolled.",
+        "**FLORALI-2** (Frat, Lancet Respir Med 2019): NIV vs HFNO in acute hypoxaemic respiratory failure; no overall difference in severe hypoxaemia, benefit of NIV in the PaO2/FiO2 200 or less subgroup.",
+        "**OPTINIV** (Jaber 2016): HFNO added to NIV gave higher lowest-SpO2 than NIV alone in severely hypoxaemic ICU patients, the logic being continued oxygen delivery during laryngoscopy.",
+        "**Cautions**: gastric insufflation above about 20 cmH2O inspiratory pressure; relative contraindications are vomiting, facial trauma, upper GI bleeding and inability to protect the airway. Keep inspiratory pressures modest."
+      ]
+    },
+    {
+      "h": "Apnoeic oxygenation: physiology",
+      "p": [
+        "During apnoea oxygen continues to be taken up from the alveoli at about 250 mL/min, but because CO2 is largely buffered in blood and tissues only about 8 to 20 mL/min enters the alveoli. The net loss of alveolar gas volume creates a sub-atmospheric alveolar pressure which draws gas down the airway by mass flow ('aventilatory mass flow'). If that gas is oxygen and the airway is open, alveolar PO2 falls only as fast as CO2 and nitrogen accumulate. Classic studies (Frumin 1959) kept patients oxygenated for 30 to 55 minutes of apnoea at the cost of severe respiratory acidosis.",
+        "Two prerequisites: effective prior denitrogenation, and a patent airway from the oxygen source to the alveoli. It does not work in an obstructed airway and it does not correct shunt. CO2 rises progressively, so the limit is acidosis (and its effects on pulmonary vascular resistance, intracranial pressure and arrhythmias), not hypoxaemia."
+      ],
+      "list": [
+        "**NODESAT** (Levitan; Weingart and Levitan 2012): standard nasal cannula at 10 to 15 L/min during laryngoscopy. Cheap, universally available; AIDAA 2025 suggests it even for routine intubations.",
+        "**Buccal or pharyngeal oxygen** via a catheter or RAE tube: effective alternative in obese patients in small trials.",
+        "**HFNO/THRIVE**: heated humidified oxygen at up to 70 L/min. Adds low-level CPAP (flow and mouth-closure dependent, a few cmH2O), washes out pharyngeal dead space, and produces some CO2 clearance by cardiogenic oscillation and turbulent supraglottic flow in adults: CO2 rise about 0.15 kPa/min in Patel and Nouraei's series versus 0.4 to 0.5 kPa/min with classical apnoeic oxygenation.",
+        "In **children**, HFNO prolongs apnoea time (Humphreys 2017) but does not appear to clear CO2 (Riva 2018)."
+      ]
+    },
+    {
+      "h": "HFNO in practice: uses, limits and hazards",
+      "list": [
+        "**Uses**: pre-oxygenation and peroxygenation for anticipated difficult intubation, awake tracheal intubation (DAS ATI guideline recommends supplemental oxygen, ideally HFNO), tubeless laryngeal surgery, RSI where mask ventilation is undesirable, obese and obstetric patients, extubation support.",
+        "**Set-up**: 30 to 40 L/min awake, increase to 60 to 70 L/min after loss of consciousness; mouth closed during pre-oxygenation; maintain jaw thrust in apnoea.",
+        "**Limits**: EtO2 cannot be reliably measured; pre-oxygenation with HFNO for 3 minutes may be inferior to a tight facemask in some groups (for example term parturients did not reliably reach EtO2 0.9 in a BJA 2019 study by Tan and colleagues); the cannula can break the facemask seal and may need removal for mask ventilation.",
+        "**DAS 2025 warnings**: HFNO may delay but not prevent hypoxaemia; it should be continued if already in use when difficulty arises, but should not be started as a rescue after failed mask ventilation; effective facemask ventilation should still be confirmed.",
+        "**Hazards**: airway fire with diathermy or laser near the airway (oxygen-enriched field); barotrauma if applied with an obstructed upper airway or with a tight-sealing mask over the cannula without an expiratory path; gastric distension; unrecognised hypercarbia; contraindicated with base-of-skull fracture or significant epistaxis.",
+        "**Cost in India**: dedicated devices and consumables are expensive; a nasal cannula at 15 L/min from a wall flowmeter achieves much of the benefit for intubation."
+      ]
+    },
+    {
+      "h": "Evidence summary for apnoeic oxygenation and ventilation during apnoea",
+      "table": {
+        "head": ["Study", "Setting", "Comparison", "Result"],
+        "rows": [
+          ["Patel and Nouraei, Anaesthesia 2015 (THRIVE)", "25 difficult-airway patients, theatre", "HFNO 70 L/min during apnoea (case series)", "Median apnoea 14 min (range 5 to 65), no desaturation below 90%, CO2 rise about 0.15 kPa/min"],
+          ["FELLOW, Semler 2016", "ICU", "Nasal oxygen 15 L/min during laryngoscopy vs none", "No difference in lowest SpO2"],
+          ["ENDAO, Caputo 2017", "ED", "Nasal apnoeic oxygenation vs none", "No difference in lowest SpO2"],
+          ["PreVent, Casey NEJM 2019", "ICU", "Bag-mask ventilation vs none between induction and laryngoscopy", "Severe hypoxaemia 10.9% vs 22.8%; no increase in aspiration signal"],
+          ["FLORALI-2, Frat 2019", "ICU, hypoxaemic", "NIV vs HFNO pre-oxygenation", "No overall difference; NIV better if PaO2/FiO2 200 or less"],
+          ["PREOXI, Gibbs NEJM 2024", "ED/ICU", "NIV vs oxygen mask pre-oxygenation", "Hypoxaemia 9.1% vs 18.5%"]
+        ]
+      },
+      "p": [
+        "Interpretation: in theatre patients with healthy lungs, apnoeic oxygenation reliably extends safe apnoea. In the critically ill with shunt, low-flow nasal oxygen adds little; what works is recruiting the lung before induction (NIV) and ventilating during the apnoeic interval."
+      ]
+    },
+    {
+      "h": "Special populations",
+      "list": [
+        "**Obese**: FRC falls with BMI and falls further supine and after induction. Ramp to bring the tragus level with the sternum, 25 to 30 degrees head-up, CPAP 10 cmH2O or NIV, EtO2 0.9, apnoeic oxygenation (nasal cannula or HFNO), PEEP after intubation. DAS 2025: pre-oxygenate head-up (30 degrees or more) and consider HFNO for peroxygenation.",
+        "**Pregnant**: faster wash-in but faster desaturation. OAA/DAS 2015: 20 to 30 degrees head-up, tight mask with fresh gas flow 10 L/min or more, target EtO2 0.9 or more, add nasal cannula at 5 L/min before pre-oxygenation to continue during apnoea; gentle mask ventilation (maximum inflation pressure 20 cmH2O) is acceptable. AIDAA 2025 obstetric guideline also emphasises pre-oxygenation and apnoeic oxygenation.",
+        "**Paediatric**: cooperation is the limiting factor; even 1 minute of pre-oxygenation helps. Modern paediatric RSI is 'controlled': gentle mask ventilation (inflation pressure 10 to 12 cmH2O) through the apnoeic period. ESAIC/BJA 2024 neonatal and infant guideline recommends apnoeic oxygenation during tracheal intubation in neonates.",
+        "**Critically ill**: NIV/CPAP pre-oxygenation, head-up, ventilate during apnoea; see the physiologically difficult airway topic.",
+        "**Elderly**: closing capacity exceeds FRC supine; denitrogenation is slower with lung disease, so allow longer.",
+        "**Raised ICP or pulmonary hypertension**: prolonged apnoea is undesirable because of hypercarbia even if SpO2 is maintained.",
+        "**Bleomycin exposure**: use the lowest FiO2 that gives adequate saturation, but do not omit pre-oxygenation for induction; brief high FiO2 for airway management is accepted practice."
+      ]
+    },
+    {
+      "h": "Pre-oxygenation before extubation and the downsides of 100% oxygen",
+      "list": [
+        "DAS extubation guidance recommends pre-oxygenating with FiO2 1.0 before extubation to maximise stores for the at-risk period.",
+        "**Absorption atelectasis**: FiO2 1.0 promotes collapse of low V/Q units; FiO2 0.8 causes less atelectasis but shortens safe apnoea by a clinically relevant margin, so at induction of a patient with any airway risk the priority is stores. Mitigate with CPAP/PEEP and a recruitment manoeuvre after intubation.",
+        "Hyperoxia causes coronary and cerebral vasoconstriction and may worsen reperfusion injury; these concerns apply to prolonged exposure, not to the few minutes around airway management.",
+        "Fire risk whenever an oxygen-enriched atmosphere meets an ignition source (head and neck surgery, laser, diathermy)."
+      ]
+    }
+  ],
+  "pearls": [
+    "SpO2 100% tells you nothing about the reservoir; EtO2 0.9 does.",
+    "Apnoeic oxygenation needs a patent airway: say 'jaw thrust maintained' every time you describe it.",
+    "THRIVE's 14-minute median was a case series in theatre patients; the ICU RCTs of low-flow nasal oxygen were neutral. Know the difference.",
+    "DAS 2025 vocabulary: 'peroxygenation'. Using it shows you have read the new guideline.",
+    "Trap: '4 vital capacity breaths' is the weakest technique; 8 deep breaths in 60 seconds is the validated fast method."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (peroxygenation recommendations)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guidelines (pre-oxygenation and apnoeic oxygenation sections)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293142/" },
+    { "name": "OAA/DAS guidelines for difficult and failed tracheal intubation in obstetrics (pre-oxygenation in Algorithm 1)", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" },
+    { "name": "ESAIC/BJA joint guidelines: airway management in neonates and infants (apnoeic oxygenation recommendation)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38065762/" },
+    { "name": "PREOXI trial: Noninvasive Ventilation for Preoxygenation during Emergency Intubation (NEJM)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38869091/" }
+  ],
+  "videos": [
+    { "title": "Pre-oxygenation and apnoeic oxygenation physiology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=preoxygenation+apnoeic+oxygenation+physiology+anaesthesia", "kind": "search" },
+    { "title": "THRIVE high flow nasal oxygen in anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=THRIVE+high+flow+nasal+oxygen+anaesthesia+Patel", "kind": "search" }
+  ],
+  "reading": [
+    "Nimmagadda U, Salem MR, Crystal GJ. Preoxygenation: physiologic basis, benefits, and potential risks. Anesth Analg 2017 (open access review)",
+    "Weingart SD, Levitan RM. Preoxygenation and prevention of desaturation during emergency airway management. Ann Emerg Med 2012",
+    "Patel A, Nouraei SAR. Transnasal Humidified Rapid-Insufflation Ventilatory Exchange (THRIVE). Anaesthesia 2015 (open access)",
+    "Benumof JL, Dagg R, Benumof R. Critical hemoglobin desaturation will occur before return to an unparalyzed state following 1 mg/kg intravenous succinylcholine. Anesthesiology 1997",
+    "Nunn and Lumb's Applied Respiratory Physiology: chapters on oxygen and on anaesthesia"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Why do we pre-oxygenate? Explain the physiology and tell me how you know your pre-oxygenation is adequate.",
+      "framework": "Stores, arithmetic of apnoea time, wash-in kinetics, technique, end point.",
+      "answer": [
+        "The aim is to denitrogenate the FRC so that it becomes an oxygen reservoir, prolonging the time from apnoea to critical desaturation and buying time for intubation and for rescue if intubation fails.",
+        "Breathing air, the lungs contain about 450 mL of oxygen; after denitrogenation about 3 L. With a VO2 of about 250 mL/min this extends safe apnoea in a healthy adult from about 1 minute to about 8 minutes.",
+        "Wash-in is exponential with a time constant of FRC divided by alveolar ventilation, roughly 40 seconds, so 3 minutes of tidal breathing with FiO2 1.0 and a tight seal achieves near-complete denitrogenation; 8 deep breaths over 60 seconds is the validated rapid alternative.",
+        "I position the patient 20 to 30 degrees head-up, use a tight mask with at least 10 L/min, and add CPAP or NIV in obese or hypoxaemic patients.",
+        "The end point is an end-tidal oxygen fraction of 0.9 or more, as stated in DAS 2025. SpO2 is not a measure of the reservoir.",
+        "I also use this period to confirm a capnography trace, and I keep the mask on with the airway open until laryngoscopy, continuing nasal oxygen during the attempt."
+      ],
+      "pitfalls": ["Citing SpO2 as the end point", "Forgetting the importance of mask seal", "Not giving numbers"],
+      "followups": ["Why does the obese patient desaturate faster?", "What is the downside of 100% oxygen?", "Why is EtO2 never 1.0?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Explain the mechanism of apnoeic oxygenation. What happens to carbon dioxide, and how is THRIVE different?",
+      "framework": "Mass flow mechanism, prerequisites, CO2 kinetics, then HFNO-specific mechanisms and limits.",
+      "answer": [
+        "In apnoea about 250 mL/min of oxygen leaves the alveoli but only 8 to 20 mL/min of CO2 enters, because most CO2 is buffered in blood and tissues. The resulting fall in alveolar pressure draws gas down the trachea by mass flow.",
+        "If the pharynx is filled with oxygen and the airway is patent, alveolar oxygen is replenished and oxygenation can be maintained for a long time; it requires prior denitrogenation and does not overcome shunt or obstruction.",
+        "CO2 is not cleared: PaCO2 rises about 1.6 kPa in the first minute as arterial equilibrates with mixed venous, then 0.4 to 0.5 kPa per minute. Respiratory acidosis is the limiting factor.",
+        "THRIVE delivers warmed humidified oxygen at up to 70 L/min by nasal cannula. In addition to mass flow it gives a few cmH2O of CPAP, flushes pharyngeal dead space, and in adults produces some CO2 clearance attributed to cardiogenic oscillations interacting with turbulent supraglottic flow.",
+        "In Patel and Nouraei's 2015 series of 25 difficult-airway patients, median apnoea time was 14 minutes with a CO2 rise of about 0.15 kPa/min.",
+        "Limits: this was a case series; children do not show CO2 clearance; ICU trials of nasal apnoeic oxygenation were neutral; and DAS 2025 cautions that HFNO delays rather than prevents hypoxaemia and should not be started as a rescue."
+      ],
+      "pitfalls": ["Calling it 'diffusion' without explaining mass flow", "Claiming HFNO ventilates the patient", "Ignoring airway patency"],
+      "followups": ["How much PEEP does HFNO generate?", "What are the hazards of HFNO in theatre?", "How long would you allow apnoea in a patient with raised ICP?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Tell me about the PREOXI trial. Has it changed how you pre-oxygenate in the ICU?",
+      "framework": "PICO, result with numbers, strengths and limitations, how you apply it.",
+      "answer": [
+        "PREOXI (Gibbs et al, NEJM 2024) was a pragmatic multicentre randomised trial in 24 US emergency departments and ICUs enrolling 1,301 critically ill adults undergoing tracheal intubation.",
+        "Intervention: pre-oxygenation with non-invasive ventilation; control: oxygen mask (non-rebreather or bag-mask without ventilation).",
+        "Primary outcome: hypoxaemia, defined as SpO2 below 85% between induction and 2 minutes after intubation: 9.1% with NIV vs 18.5% with mask, an absolute reduction of 9.4 percentage points. Cardiac arrest was less frequent with NIV and aspiration was not increased.",
+        "Strengths: large, pragmatic, clinically important outcome, consistent across subgroups.",
+        "Limitations: unblinded; patients judged to need immediate intubation or at high aspiration risk were excluded; the control arm did not use HFNO or CPAP with a tight mask, so it does not tell us NIV is better than those.",
+        "Earlier, FLORALI-2 found NIV and HFNO similar overall but NIV better with PaO2/FiO2 of 200 or less.",
+        "My practice: NIV or tight-mask CPAP pre-oxygenation in the head-up position is my default for ICU intubation unless there is active vomiting, upper GI bleed or facial injury, with nasal cannula left on for the apnoeic period.",
+        "DAS 2025 reflects this by recommending a positive-pressure technique for pre-oxygenation where feasible."
+      ],
+      "pitfalls": ["Wrong comparator (it was not NIV vs HFNO)", "No numbers", "Overgeneralising to elective theatre patients"],
+      "followups": ["What settings would you use on NIV?", "Who was excluded?", "What did PreVent show?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A woman with BMI 52 is listed for laparoscopic cholecystectomy. Describe how you will oxygenate her around induction.",
+      "framework": "Why she is at risk, positioning, technique, apnoeic oxygenation, after intubation, extubation.",
+      "answer": [
+        "Her FRC is reduced towards closing capacity and falls further when supine and anaesthetised, while oxygen consumption is high; safe apnoea may be under 3 minutes even with good technique.",
+        "I induce in theatre on the operating table, ramped so the tragus is level with the sternal notch, with the table 25 to 30 degrees head-up.",
+        "Pre-oxygenation with a tight mask and CPAP of 10 cmH2O (or pressure support with PEEP via the anaesthesia ventilator) until EtO2 is 0.9 or more.",
+        "Nasal cannula at 15 L/min under the mask, or HFNO if available, continued during laryngoscopy; DAS 2025 specifically suggests HFNO peroxygenation in obesity.",
+        "After induction and relaxant I mask ventilate with PEEP, using a two-handed technique and oral airway, and intubate with a videolaryngoscope; a second-generation SGA is immediately available as DAS 2025 advises early use if mask ventilation is suboptimal.",
+        "After intubation: recruitment manoeuvre and PEEP, FiO2 reduced to the lowest that maintains saturation.",
+        "Extubation awake, head-up, fully reversed with quantitative monitoring, pre-oxygenated, with CPAP or HFNO in recovery if she has OSA."
+      ],
+      "pitfalls": ["Supine pre-oxygenation", "No end point", "Forgetting extubation"],
+      "followups": ["What is the evidence for head-up pre-oxygenation?", "Would you do an RSI?", "What dose scalar for suxamethonium?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Should every operating theatre in our institute have a high-flow nasal oxygen machine? How would you justify or refuse the request?",
+      "framework": "Indications where HFNO adds value, alternatives, cost and safety, then a proportionate recommendation.",
+      "answer": [
+        "HFNO adds clear value in specific settings: awake tracheal intubation, anticipated difficult airways, tubeless laryngeal surgery, obese and obstetric general anaesthesia, and post-extubation support.",
+        "For routine intubation in patients with healthy lungs a tight facemask achieving EtO2 0.9 followed by a nasal cannula at 15 L/min gives most of the benefit at negligible cost; AIDAA 2025 endorses this NODESAT approach.",
+        "Evidence is strongest as physiological and case-series data; randomised ICU data for low-flow apnoeic oxygenation were neutral, and DAS 2025 lists limitations of HFNO.",
+        "Costs include the device, single-use circuits and cannulae for each case, and high oxygen consumption, which matters for our oxygen plant capacity.",
+        "Safety: it needs a protocol for fire risk with diathermy and laser, and for not relying on it as a rescue.",
+        "My recommendation: not one per theatre. Two or three units placed with the difficult airway equipment, the ENT theatre and the obstetric theatre, with a written indication list and audit of use, and standard nasal cannulae stocked on every anaesthesia machine."
+      ],
+      "pitfalls": ["Uncritical enthusiasm", "Ignoring consumable cost and oxygen supply", "Not mentioning fire risk"],
+      "followups": ["How much oxygen does HFNO use per hour?", "What is the fire protocol?", "How would you audit benefit?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "A first-year resident takes the mask off after 'three minutes' and the patient desaturates within a minute of induction. How do you use this as a teaching opportunity?",
+      "framework": "Debrief without blame, identify causes, teach principles at the machine, set a behaviour to practise.",
+      "answer": [
+        "After the patient is safe, I debrief privately: what did you see, what do you think happened.",
+        "I show the likely causes on the monitor trend: no capnograph trace and a non-moving bag during pre-oxygenation indicate a leak; EtO2 never reached 0.9; the patient was flat.",
+        "Teach the store arithmetic in two minutes: 450 mL versus 3 L, and why a leak entraining air destroys it.",
+        "Demonstrate correct technique on the next patient: head-up, two-hand seal if needed, flow 10 L/min, read EtO2 aloud before induction, keep the mask on and jaw forward until the blade goes in, nasal cannula left on.",
+        "Explain patient factors that shorten apnoea so they anticipate rather than react.",
+        "Set a habit: 'I will state the EtO2 before I ask for drugs', and observe it over the next week; add it to the department induction checklist."
+      ],
+      "pitfalls": ["Blaming rather than teaching", "Only theory with no bedside demonstration"],
+      "followups": ["What if the gas analyser is not available?", "How would you pre-oxygenate an uncooperative child?", "What is absorption atelectasis?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How does pre-oxygenation differ in the term parturient and in a 6-month-old infant?",
+      "framework": "For each: physiology, technique modifications, guideline statement.",
+      "answer": [
+        "Parturient: FRC is reduced by about 20% and oxygen consumption increased by about 20%, more in labour; denitrogenation is faster but desaturation is too, and airway oedema makes intubation harder.",
+        "Technique: 20 to 30 degrees head-up with left uterine displacement, tight mask at 10 L/min or more, EtO2 0.9 or more; OAA/DAS 2015 advises nasal cannula at 5 L/min applied beforehand for apnoeic oxygenation and permits gentle mask ventilation with peak pressure up to 20 cmH2O.",
+        "HFNO alone may not reliably reach EtO2 0.9 in term women, so a facemask remains the standard with nasal oxygen as an adjunct.",
+        "Infant: oxygen consumption is 6 to 8 mL/kg/min, FRC is small and closing capacity exceeds it, so desaturation begins within tens of seconds; cooperation is limited.",
+        "Technique: as much pre-oxygenation as tolerated (often via the induction itself), then gentle mask ventilation with pressures of 10 to 12 cmH2O during onset of relaxant: the 'controlled RSI'.",
+        "ESAIC/BJA 2024 recommends apnoeic oxygenation during intubation in neonates and adequate depth with neuromuscular blockade to make the first attempt count."
+      ],
+      "pitfalls": ["Classical no-ventilation RSI in an infant", "Forgetting uterine displacement"],
+      "followups": ["What is the VO2 of a neonate?", "What does AIDAA 2025 say for obstetrics?", "Does HFNO clear CO2 in children?"]
+    }
+  ]
+}

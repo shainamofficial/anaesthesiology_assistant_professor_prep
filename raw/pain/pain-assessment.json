@@ -1,0 +1,250 @@
+{
+  "id": "pain-assessment",
+  "domain": "pain",
+  "order": 2,
+  "title": "Pain assessment: scales, special populations and functional assessment",
+  "priority": "must",
+  "summary": "Know which validated tool fits which patient, the cut-offs that trigger treatment, why a number alone is a poor target, and how to screen for a neuropathic component.",
+  "highYield": [
+    "Self-report is the reference standard when it is obtainable. Unidimensional scales: **NRS 0-10**, **VAS 0-100 mm**, **Verbal Rating Scale**. Conventional bands: 1-3 mild, 4-6 moderate, 7-10 severe.",
+    "A change of about **30%** or about 2 points on the NRS is generally regarded as clinically meaningful; small statistically significant differences in trials are often below the minimal clinically important difference.",
+    "Always assess pain **at rest and on movement** (deep breathing, coughing, mobilising) and reassess after every intervention.",
+    "Paediatric: **NIPS** and **CRIES** in neonates, **PIPP-R** in preterm infants, **FLACC** from about 2 months to 7 years (and in non-verbal older children), **Wong-Baker FACES** from 3 years, **Faces Pain Scale-Revised** from about 4 years, NRS or VAS from about 8 years.",
+    "ICU, unable to self-report: **BPS** (3-12; more than 5 indicates significant pain) and **CPOT** (0-8; more than 2 indicates significant pain) are the tools recommended by the SCCM PADIS 2018 guideline. Vital signs alone are not valid indicators of pain.",
+    "Dementia: **PAINAD** (0-10) or the Abbey Pain Scale.",
+    "Neuropathic screening: **DN4** positive at 4 or more of 10; **LANSS** at 12 or more of 24; **painDETECT** 19 or more likely, 12 or less unlikely. They screen; they do not diagnose.",
+    "Multidimensional: **Brief Pain Inventory** (severity and interference), **McGill Pain Questionnaire** (sensory, affective, evaluative) and its short forms.",
+    "Functional assessment: ANZCA **Functional Activity Score** (A no limitation, B mild limitation, C significant limitation) and the question 'can you deep breathe, cough and move?'.",
+    "'**Pain as the fifth vital sign**' (American Pain Society 1990s; US Veterans Health Administration 1999; Joint Commission standards 2001) improved documentation but not outcomes, and was linked to opioid over-prescribing and over-sedation; the Joint Commission revised its standards in 2018 toward function and safety."
+  ],
+  "deep": [
+    {
+      "h": "Principles: what a consultant assessment contains",
+      "list": [
+        "History: site, onset, character, radiation, associated features, time course, exacerbating and relieving factors, severity (SOCRATES or equivalent), plus previous analgesics, opioid tolerance, substance use and expectations.",
+        "Intensity at rest and on movement, with the same scale used serially.",
+        "Function: breathing, coughing, mobilising, sleep, physiotherapy participation.",
+        "Adverse effects of treatment: sedation score, respiratory rate, nausea, pruritus, motor block, urinary retention.",
+        "Red flags for a surgical or medical complication: new, escalating or changed pain (compartment syndrome, anastomotic leak, bleeding, ischaemia, epidural haematoma).",
+        "Psychological contributors: anxiety, catastrophising, low mood; these predict both severe acute pain and chronic post-surgical pain.",
+        "Reassessment at a defined interval after any intervention (for example 15-30 minutes after an intravenous dose, 60 minutes after an oral dose)."
+      ]
+    },
+    {
+      "h": "Unidimensional self-report scales",
+      "table": {
+        "head": ["Scale", "Format", "Strengths", "Limitations"],
+        "rows": [
+          ["Numerical Rating Scale (NRS)", "0-10 verbal or written", "Quick, no equipment, works by telephone, good sensitivity; preferred for routine adult use", "Needs numeracy; anchors must be explained"],
+          ["Visual Analogue Scale (VAS)", "100 mm unmarked line", "Continuous data, good for research", "Needs vision, dexterity and abstraction; failure rate higher in elderly and immediately postoperative patients"],
+          ["Verbal Rating Scale / Verbal Descriptor Scale", "None, mild, moderate, severe", "Simple; best completion rate in the elderly and those with mild cognitive impairment", "Few categories, less sensitive to change"],
+          ["Faces scales (Wong-Baker, FPS-R)", "Six faces", "Children and adults with language or literacy barriers", "Wong-Baker faces include smiling and tears and may confound pain with affect; FPS-R avoids this"]
+        ]
+      },
+      "p": [
+        "In the Indian setting, with many languages and variable literacy, a verbal descriptor scale or a faces scale is often more reliable than a written VAS; whichever is chosen should be used consistently across the hospital and printed on the observation chart."
+      ]
+    },
+    {
+      "h": "Multidimensional tools",
+      "list": [
+        "**Brief Pain Inventory (BPI)**: four severity items (worst, least, average, now) and seven interference items (general activity, mood, walking, work, relations, sleep, enjoyment). Validated in several Indian languages; widely used in cancer and chronic pain.",
+        "**McGill Pain Questionnaire**: 78 descriptors in sensory, affective, evaluative and miscellaneous groups giving a pain rating index; the Short Form has 15 descriptors plus a VAS and present pain intensity; SF-MPQ-2 adds neuropathic items.",
+        "**Outcome batteries for acute pain research**: the International Pain Outcomes questionnaire used by the PAIN OUT registry, and quality of recovery scores (QoR-15), which capture more than intensity.",
+        "Psychological measures used in pain clinics: Pain Catastrophizing Scale, HADS or PHQ-9, Pain Self-Efficacy Questionnaire. Opioid risk tools (Opioid Risk Tool, SOAPP-R) have modest predictive validity and should inform, not replace, judgement."
+      ]
+    },
+    {
+      "h": "Paediatric scales by age",
+      "table": {
+        "head": ["Tool", "Age", "Items and range", "Notes"],
+        "rows": [
+          ["PIPP-R (Premature Infant Pain Profile-Revised)", "Preterm and term neonates", "Gestational age, behavioural state, heart rate, saturation, brow bulge, eye squeeze, nasolabial furrow", "Procedural pain; adjusts for prematurity"],
+          ["NIPS (Neonatal Infant Pain Scale)", "Preterm and term neonates", "Facial expression, cry, breathing pattern, arms, legs, state of arousal; total 0-7", "Procedural pain; purely behavioural"],
+          ["CRIES", "Neonates, postoperative", "Crying, Requires oxygen for saturation above 95%, Increased vital signs, Expression, Sleeplessness; 0-2 each, total 0-10", "Designed for postoperative pain; includes physiological items"],
+          ["FLACC", "About 2 months to 7 years; revised version for cognitive impairment", "Face, Legs, Activity, Cry, Consolability; 0-2 each, total 0-10", "Most widely used observational postoperative scale"],
+          ["CHEOPS", "1-7 years", "Cry, facial, verbal, torso, touch, legs; total 4-13", "Longer; mainly research"],
+          ["COMFORT / COMFORT-B", "PICU, ventilated", "Alertness, calmness, respiratory response or cry, movement, tone, facial tension", "Assesses distress and sedation as well as pain"],
+          ["Wong-Baker FACES", "3 years and above", "Six faces scored 0-10", "Self-report"],
+          ["Faces Pain Scale-Revised", "About 4 years and above", "Six neutral faces scored 0-10", "Preferred for research; no smiles or tears"],
+          ["NRS / VAS", "About 8 years and above", "0-10", "When the child can seriate numbers"]
+        ]
+      },
+      "p": [
+        "Parents' report is a useful adjunct but tends to underestimate pain. Behavioural scores cannot distinguish pain from hunger, fear or emergence delirium; context and response to analgesia help."
+      ]
+    },
+    {
+      "h": "Adults who cannot self-report: ICU and cognitive impairment",
+      "p": [
+        "The hierarchy of assessment is: attempt self-report (even a nod to a yes or no question), look for potential causes of pain, observe behaviour with a validated tool, obtain proxy report from family, and if in doubt give an analgesic trial.",
+        "**Behavioural Pain Scale (BPS)**: facial expression, upper limb movements and compliance with ventilation, each scored 1-4 (total 3-12). A non-intubated version replaces ventilator compliance with vocalisation. **Critical-Care Pain Observation Tool (CPOT)**: facial expression, body movements, muscle tension and either ventilator compliance or vocalisation, each 0-2 (total 0-8). The SCCM PADIS guideline (2018) recommends these two tools, advises against using vital signs alone, and recommends assessment-driven, protocolised analgesia with an analgesia-first approach to sedation. A focused update of PADIS was published in 2025; it did not replace the pain assessment recommendations of 2018.",
+        "Neither tool is validated in deeply sedated or paralysed patients or in those with brain injury affecting motor responses; in these, assume pain is present during nociceptive procedures and treat pre-emptively. Pupillometry and nociception indices are research tools at present.",
+        "**Dementia**: PAINAD scores breathing, negative vocalisation, facial expression, body language and consolability (0-10). The Abbey Pain Scale and PACSLAC are alternatives. A change from the patient's usual behaviour reported by carers is often the best clue."
+      ]
+    },
+    {
+      "h": "Neuropathic pain screening tools",
+      "table": {
+        "head": ["Tool", "Structure", "Cut-off", "Comment"],
+        "rows": [
+          ["DN4 (Douleur Neuropathique 4)", "7 symptom items and 3 examination items (hypoaesthesia to touch, to pinprick, brush allodynia)", "4 or more of 10", "Quick, clinician administered; interview-only version uses 3 or more of 7"],
+          ["LANSS", "5 symptom items and 2 examination items (allodynia, altered pinprick threshold)", "12 or more of 24", "S-LANSS is the self-report version"],
+          ["painDETECT", "Patient-completed: 7 sensory descriptors, pain course pattern, radiation", "19 or more likely; 13-18 uncertain; 12 or less unlikely", "No examination needed; developed in back pain"],
+          ["NPQ, ID Pain", "Self-report questionnaires", "Tool specific", "Less used"]
+        ]
+      },
+      "p": [
+        "Screening tools have sensitivity and specificity of roughly 80%, so they miss or mislabel a meaningful minority. Diagnosis rests on the IASP grading system: history of a relevant lesion or disease, pain in a neuroanatomically plausible distribution (possible), sensory signs in that distribution (probable), and a confirmatory test (definite)."
+      ]
+    },
+    {
+      "h": "The fifth vital sign debate and the move to functional assessment",
+      "p": [
+        "The campaign to make pain 'the fifth vital sign' arose in the United States in the mid-1990s to address under-treatment. Mandatory pain scores and satisfaction-linked incentives followed. Evidence that routine scoring improved pain outcomes is weak, while protocols that treated a number (for example, an opioid for any score above 4) were associated with over-sedation and contributed to opioid over-prescribing. Professional bodies withdrew support for the term from 2016 and the Joint Commission introduced revised pain standards in 2018 that emphasise realistic goals, function, safe prescribing and non-pharmacological options.",
+        "The lesson is not to stop measuring pain but to stop treating the score in isolation. Pain is not a vital sign in the physiological sense: it is subjective and cannot be titrated to zero safely.",
+        "Function-based approaches: the ANZCA **Functional Activity Score** asks the patient to perform an activity relevant to recovery (cough, deep breath, moving in bed) and grades A (no limitation), B (mild limitation), C (significant limitation); a C triggers review. The **Clinically Aligned Pain Assessment** replaces a number with a conversation about comfort, change, control, functioning and sleep. In enhanced recovery pathways the outcome that matters is drinking, eating and mobilising within 24 hours.",
+        "A balanced position for the viva: I record intensity because it is simple and trends matter, but I prescribe against function and safety, with a sedation score always documented alongside."
+      ]
+    },
+    {
+      "h": "Assessment as a quality and audit instrument",
+      "list": [
+        "Hospital accreditation standards in India (NABH) require that patients are screened for pain, assessed with a documented scale and reassessed; this is a useful lever when setting up an acute pain service.",
+        "Useful audit indicators: proportion with pain score documented with each set of observations; proportion with moderate-to-severe pain on movement at 24 hours; time from severe pain to intervention; sedation score documented whenever opioids are given; patient-reported satisfaction and interference with sleep and mobilisation.",
+        "Registries such as PAIN OUT allow benchmarking against other centres using patient-reported outcomes.",
+        "Train the people who do the assessing: nurses and junior residents need a short, repeated module on the chosen scales and on what action each score should trigger."
+      ]
+    }
+  ],
+  "pearls": [
+    "Never quote BPS as 0-10: it runs 3-12. CPOT runs 0-8.",
+    "Tachycardia and hypertension are cues to assess for pain, not measures of pain.",
+    "FLACC score of 4 or more is commonly used to trigger analgesia, but thresholds are institutional; say so.",
+    "DN4 needs an examination; painDETECT does not. Neither replaces clinical grading.",
+    "When a previously comfortable patient's pain suddenly escalates, the assessment question is 'what has gone wrong surgically?' before 'what more analgesia?'.",
+    "State both sides of the fifth vital sign debate and then commit to a function-plus-safety approach."
+  ],
+  "guidelines": [
+    { "name": "SCCM: Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult ICU Patients (PADIS)", "year": "2018", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa" },
+    { "name": "SCCM: Focused Update to the PADIS Guidelines", "year": "2025", "url": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline" },
+    { "name": "ANZCA and Faculty of Pain Medicine: Acute Pain Management: Scientific Evidence, 5th edition (assessment and measurement chapter)", "year": "2020", "url": "https://www.anzca.edu.au/safety-and-advocacy/advocacy/college-publications/acute-pain-management-scientific-evidence" },
+    { "name": "Association of Anaesthetists and British Pain Society: Peri-operative pain management in adults, multidisciplinary consensus statement", "year": "2024", "url": "https://doi.org/10.1111/anae.16391" }
+  ],
+  "videos": [
+    { "title": "CPOT and BPS: pain assessment in the ICU", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CPOT+critical+care+pain+observation+tool+BPS+ICU+pain+assessment", "kind": "search" },
+    { "title": "FLACC and paediatric pain assessment scales", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=FLACC+scale+paediatric+pain+assessment+tutorial", "kind": "search" }
+  ],
+  "reading": [
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapter on assessment and measurement of pain and pain treatment (free PDF)",
+    "Miller's Anesthesia: chapter on acute postoperative pain",
+    "Bonica's Management of Pain: chapters on evaluation of the patient with pain and measurement of pain",
+    "Smith's Anesthesia for Infants and Children: chapter on pain management (assessment section)",
+    "StatPearls (NCBI Bookshelf): Pain Assessment",
+    "BJA Education and WFSA ATOTW articles on pain assessment in adults and children (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you assess postoperative pain in an adult on the ward?",
+      "framework": "Self-report first; intensity at rest and movement; function; side effects; red flags; reassessment.",
+      "answer": [
+        "I begin with self-report using an 11-point numerical rating scale, or a verbal descriptor scale if the patient struggles with numbers, and I use the same scale each time.",
+        "I ask about pain at rest and on movement, because pain on coughing and mobilising is what limits recovery.",
+        "I add a functional check: can the patient take a deep breath, cough and move in bed; I grade it A, B or C.",
+        "I take a brief history of site and character to make sure it is the expected wound pain and to pick up neuropathic features.",
+        "I assess treatment side effects at the same time: sedation score, respiratory rate, nausea, pruritus, and motor and sensory block if a regional technique is in use.",
+        "I look for red flags: pain that is new, disproportionate or escalating prompts a search for a surgical complication.",
+        "I document the result, act according to protocol and reassess within a defined time."
+      ],
+      "pitfalls": ["Only assessing pain at rest", "Giving a score without a sedation score", "Not reassessing"],
+      "followups": ["What is the minimal clinically important difference on a VAS?", "Which scale would you choose for an elderly patient with mild dementia?", "What does a Functional Activity Score of C mean for your plan?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are called to the ICU: a 55-year-old ventilated man on day 2 after laparotomy is hypertensive and tachycardic and the nurse asks for more midazolam. How do you assess whether he is in pain?",
+      "framework": "Hierarchy of pain assessment in the non-communicative patient, validated tool with cut-off, analgesia-first, exclude other causes.",
+      "answer": [
+        "Vital signs are a cue, not a measure, so I first look for other causes: hypoxia, hypercarbia, a blocked tube, full bladder, withdrawal, delirium or a surgical complication.",
+        "I try for self-report: lighten sedation if safe and ask yes or no questions; many ventilated patients can nod or point to a scale.",
+        "If he cannot, I use a validated behavioural tool. With CPOT I score facial expression, body movements, muscle tension and ventilator compliance from 0 to 2 each; a score above 2 indicates significant pain. With BPS a score above 5 does.",
+        "I score at rest and during a nociceptive procedure such as turning or suctioning.",
+        "If pain is likely I treat with an opioid bolus, optimise the regional or multimodal regimen, and rescore; this is the analgesia-first approach recommended by PADIS.",
+        "I would avoid adding a benzodiazepine for what is probably pain; it increases delirium and ventilator days.",
+        "I would then set up protocolised pain assessment every four hours and before procedures, with pre-emptive analgesia for procedures."
+      ],
+      "pitfalls": ["Treating agitation with sedation before analgesia", "Quoting wrong score ranges", "Ignoring a possible surgical cause"],
+      "followups": ["In which patients are BPS and CPOT not valid?", "What does PADIS say about opioid adjuncts in the ICU?", "How would you assess pain in a patient on neuromuscular blockade?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which pain scales would you use in children of different ages after surgery?",
+      "framework": "Go by developmental stage: neonate, infant and preschool, school age, adolescent; then special groups.",
+      "answer": [
+        "Neonates: a composite scale. For postoperative pain I use CRIES; for procedural pain NIPS or, in preterm infants, PIPP-R.",
+        "Infants and children up to about 7 years, or any child who cannot self-report: FLACC, scoring face, legs, activity, cry and consolability from 0 to 2 each.",
+        "From about 3 to 4 years self-report with a faces scale becomes possible: Wong-Baker FACES or the Faces Pain Scale-Revised.",
+        "From about 8 years a numerical rating scale or VAS is reliable.",
+        "Children with cognitive impairment: the revised FLACC with individualised behaviours from the carer.",
+        "Ventilated children in PICU: COMFORT-B.",
+        "Whatever the tool, I pair it with a sedation score, involve the parents and reassess after treatment, because behavioural scales also pick up fear and hunger."
+      ],
+      "pitfalls": ["Using a self-report scale in a 2-year-old", "Not knowing what FLACC stands for"],
+      "followups": ["What do the letters of CRIES stand for?", "How do you differentiate emergence delirium from pain?", "What score would trigger rescue analgesia in your unit?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should pain be the fifth vital sign?",
+      "framework": "Give the origin, the benefit, the harm, the current position of regulators, then your own committed view and what you do instead.",
+      "answer": [
+        "The phrase came from the American Pain Society in the 1990s to make under-treated pain visible and was built into Veterans Health Administration policy and Joint Commission standards around 2000.",
+        "The benefit was real: pain became routinely documented, and that remains good practice.",
+        "The harm came from treating a number. Algorithms that linked a score to an opioid dose, plus satisfaction-linked incentives, were associated with over-sedation and contributed to the opioid crisis; studies did not show that mandatory scoring improved pain outcomes.",
+        "Pain is also not a vital sign in the true sense; it is subjective, multidimensional and cannot safely be driven to zero.",
+        "Professional bodies dropped the slogan from 2016 and the Joint Commission revised its standards in 2018 toward functional goals and safe prescribing.",
+        "My view: we should keep routine assessment but not the slogan. I would chart pain with a sedation score and a functional score, prescribe to function, and audit pain on movement and adverse events together.",
+        "In India the risk is still more often under-treatment than over-treatment, so I would not let the backlash become an excuse for neglect."
+      ],
+      "pitfalls": ["A one-sided answer", "Suggesting that pain should not be measured at all"],
+      "followups": ["How would you design the pain section of our ward observation chart?", "What is the Functional Activity Score?", "Is patient satisfaction a good outcome measure for an acute pain service?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about DN4, LANSS and painDETECT. How do you diagnose neuropathic pain?",
+      "framework": "Describe each tool with its cut-off, state their role as screening tools, then give the grading system.",
+      "answer": [
+        "They are screening questionnaires that identify pain with neuropathic characteristics.",
+        "DN4 has seven symptom questions (burning, painful cold, electric shocks, tingling, pins and needles, numbness, itching) and three examination items (hypoaesthesia to touch and to prick, and brush allodynia). A score of 4 or more out of 10 is positive.",
+        "LANSS has five symptom items and two examination items, scored out of 24; 12 or more suggests neuropathic mechanisms. S-LANSS is self-completed.",
+        "painDETECT is entirely self-reported; 19 or more makes a neuropathic component likely, 12 or less unlikely, with an uncertain zone between.",
+        "Their sensitivity and specificity are around 80%, so they support but do not make the diagnosis.",
+        "Diagnosis uses the IASP grading: a history of a relevant lesion or disease and a plausible distribution makes it possible; sensory signs in the same distribution make it probable; a confirmatory test such as imaging, neurophysiology or skin biopsy makes it definite.",
+        "Probable neuropathic pain is enough to start first-line treatment."
+      ],
+      "pitfalls": ["Calling a screening tool diagnostic", "Wrong cut-offs"],
+      "followups": ["What are the first-line drugs for neuropathic pain?", "What is quantitative sensory testing?", "Which tool would you use in a busy outpatient clinic and why?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Our surgical wards do not record pain scores consistently. As a new faculty member, how would you fix that?",
+      "framework": "Diagnose the gap, standardise the tool and chart, train, link scores to action, audit and feed back.",
+      "answer": [
+        "I would start with a one-week baseline audit of documentation and of pain on movement at 24 hours, so that we have a number to improve.",
+        "I would agree one adult scale and one paediatric scale for the whole hospital and have them printed on the observation chart next to sedation score and respiratory rate.",
+        "I would write a one-page action protocol: what the nurse does for mild, moderate and severe pain, and when to call the pain team or the surgeon.",
+        "Training would be short and repeated: 20-minute ward sessions for nurses and an induction module for residents, with link nurses on each ward.",
+        "I would align it with the NABH requirement for pain assessment so that it has administrative backing.",
+        "I would re-audit at three months and feed results back to wards and to the hospital quality committee.",
+        "The same data become the foundation for an acute pain service and for resident research projects."
+      ],
+      "pitfalls": ["Jumping to buy equipment", "No measurement before and after", "Ignoring nursing workload"],
+      "followups": ["What audit indicators would you choose?", "How would you handle resistance from surgical colleagues?", "How would you involve patients?"]
+    }
+  ]
+}

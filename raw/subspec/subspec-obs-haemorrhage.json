@@ -1,0 +1,222 @@
+{
+  "id": "subspec-obs-haemorrhage",
+  "domain": "subspec",
+  "order": 3,
+  "title": "Obstetric haemorrhage and placenta accreta spectrum",
+  "priority": "must",
+  "summary": "Recognise obstetric bleeding early, run a structured resuscitation with early tranexamic acid and fibrinogen-focused haemostasis, and plan a placenta accreta case as a multidisciplinary major-haemorrhage operation.",
+  "highYield": [
+    "PPH is traditionally 500 mL or more within 24 h of birth (RCOG: minor 500-1000 mL, major above 1000 mL); the WHO/FIGO/ICM 2025 consolidated guideline adds a trigger of 300 mL or more of objectively measured loss with any abnormal haemodynamic sign.",
+    "Causes are the four Ts: Tone (atony, about 70%), Trauma, Tissue (retained or adherent placenta), Thrombin (coagulopathy). Antepartum: placenta praevia, abruption, uterine rupture, vasa praevia.",
+    "Uterine blood flow at term is about 700-900 mL/min; healthy parturients compensate until 1000-1500 mL is lost, and visual estimation underestimates loss. A shock index (HR/SBP) above 0.9-1.0 is abnormal.",
+    "WOMAN trial (Lancet 2017, 20,060 women): tranexamic acid 1 g IV reduced death due to bleeding (1.5% vs 1.9%), with benefit confined to treatment within 3 h of birth; no reduction in hysterectomy and no increase in thrombosis. Repeat 1 g after 30 min if bleeding continues.",
+    "Fibrinogen is the early marker: a level below 2 g/L in PPH predicts progression to severe haemorrhage (Charbit 2007). Replace to keep it above 2 g/L with cryoprecipitate or fibrinogen concentrate; pre-emptive fibrinogen with normal levels does not help (FIB-PPH, OBS2).",
+    "Uterotonic ladder: oxytocin, methylergometrine 0.2 mg IM, carboprost 250 micrograms IM every 15 min (maximum 2 mg), misoprostol 800 micrograms sublingual; then balloon tamponade, compression sutures, devascularisation, interventional radiology, hysterectomy.",
+    "E-MOTIVE (NEJM 2023): calibrated drape plus a first-response bundle (massage, oxytocic, tranexamic acid, IV fluid, examination and escalation) reduced severe PPH, laparotomy or death from bleeding by about 60%.",
+    "Placenta accreta spectrum: risk with placenta praevia rises with each previous caesarean (about 3%, 11%, 40%, 61% for the first to fourth; Silver 2006). Deliver at 34-36 weeks in a centre with blood bank, interventional radiology, urology and ICU.",
+    "Cell salvage is safe in obstetrics with a leucocyte depletion filter; SALVO (2017) showed no significant reduction in donor transfusion with routine use at caesarean, so reserve it for anticipated major loss."
+  ],
+  "deep": [
+    {
+      "h": "Antepartum haemorrhage",
+      "table": {
+        "head": ["Cause", "Features", "Anaesthetic points"],
+        "rows": [
+          ["Placenta praevia", "Painless bleeding, soft uterus; associated with previous caesarean and accreta", "Neuraxial is acceptable if stable and not accreta; lower segment contracts poorly so expect PPH; two large cannulae and blood available"],
+          ["Placental abruption", "Painful, tense uterus, fetal distress; concealed loss; pre-eclampsia, trauma, cocaine", "Early DIC with low fibrinogen: check coagulation before neuraxial; GA often needed; Couvelaire uterus causes atony"],
+          ["Uterine rupture", "Scarred uterus, loss of contractions, fetal bradycardia, pain breaking through an epidural", "Immediate laparotomy under GA; massive transfusion"],
+          ["Vasa praevia", "Bleeding at membrane rupture with fetal collapse", "The blood lost is fetal: category 1 delivery; maternal haemodynamics normal"]
+        ]
+      }
+    },
+    {
+      "h": "Recognition and first response to PPH",
+      "p": [
+        "Delay in recognition and escalation is the recurring theme in maternal death enquiries, and PPH remains a leading direct cause of maternal death in India. Quantify loss with calibrated drapes and swab weighing; act on trends in heart rate and shock index rather than waiting for hypotension. The WHO/FIGO/ICM 2025 guideline recommends starting treatment at 300 mL or more with pulse above 100, shock index above 1, systolic below 100 or diastolic below 60 mmHg, or at 500 mL regardless.",
+        "A staged protocol with defined triggers (for example the California MQC stages or RCOG minor and major pathways) and a named coordinator improves performance. Call the obstetric consultant, anaesthetic consultant, blood bank and theatre early."
+      ],
+      "list": [
+        "Simultaneously: uterine massage, empty the bladder, examine for trauma and retained tissue, bimanual compression.",
+        "Two 14-16 G cannulae; FBC, coagulation with fibrinogen, crossmatch, venous gas with lactate and calcium; point-of-care viscoelastic test if available.",
+        "Warmed crystalloid up to about 2 L while blood arrives; avoid more than 3.5 L of clear fluid before products (RCOG GTG 52).",
+        "Oxytocin 3-5 IU slowly then 10 IU/h infusion; then second-line agents without delay.",
+        "Tranexamic acid 1 g IV over 10 min within 3 h of birth; repeat after 30 min if needed.",
+        "Keep warm, give oxygen, monitor urine output; consider the non-pneumatic anti-shock garment for transfer in peripheral settings.",
+        "Move to theatre early: examination under anaesthesia is diagnostic and therapeutic."
+      ]
+    },
+    {
+      "h": "Transfusion and haemostatic resuscitation",
+      "p": [
+        "Obstetric coagulopathy differs from trauma: fibrinogen starts high (4-6 g/L) and falls first and fastest, particularly in abruption, amniotic fluid embolism and prolonged atony, whereas dilutional coagulopathy comes late. A formulaic 1:1:1 approach is reasonable when laboratory results are unavailable, but targeted therapy guided by Clauss fibrinogen or FIBTEM avoids unnecessary plasma (OBS Cymru used FIBTEM A5 of 12 mm or less, roughly fibrinogen 2 g/L, as the trigger).",
+        "Trials of pre-emptive fibrinogen concentrate (FIB-PPH 2015, OBS2 2017) were negative when fibrinogen was normal. WOMAN-2 (Lancet 2024) found prophylactic tranexamic acid did not reduce PPH in anaemic women after vaginal birth, and TRAAP2 (NEJM 2021) found only a small reduction in calculated blood loss at caesarean without clinical benefit: tranexamic acid is a treatment drug, given early."
+      ],
+      "table": {
+        "head": ["Target or product", "Practical figure"],
+        "rows": [
+          ["Haemoglobin", "Above 7-8 g/dL during active bleeding"],
+          ["Fibrinogen", "Above 2 g/L: cryoprecipitate two pools (10 units) or fibrinogen concentrate 2-4 g"],
+          ["PT/APTT", "Below 1.5 times normal: FFP 15-20 mL/kg"],
+          ["Platelets", "Above 75,000 per microlitre during ongoing bleeding (transfuse below 75,000)"],
+          ["Ionised calcium", "Above 1.0 mmol/L: 10 mL of 10% calcium chloride or 30 mL gluconate as needed"],
+          ["Temperature and pH", "Above 36 degrees C; pH above 7.2"],
+          ["Recombinant factor VIIa", "Not routine; last resort after fibrinogen and platelets are corrected, with thrombotic risk"]
+        ]
+      }
+    },
+    {
+      "h": "Mechanical, surgical and radiological control",
+      "list": [
+        "Intrauterine balloon tamponade (Bakri, or a condom catheter improvised and widely used in South Asia): filled with about 300-500 mL saline; the tamponade test predicts success in atony. Vacuum-induced tamponade devices are a newer alternative.",
+        "Compression sutures (B-Lynch, Hayman) at laparotomy for atony.",
+        "Stepwise devascularisation: uterine then utero-ovarian artery ligation; internal iliac ligation needs an experienced surgeon and has a modest success rate.",
+        "Interventional radiology: uterine artery embolisation needs a relatively stable patient and an available suite; prophylactic internal iliac balloon catheters in accreta have inconsistent evidence and a real complication rate (thrombosis, vessel injury); infrarenal aortic balloon occlusion (REBOA) is used in some centres.",
+        "Hysterectomy: decide early rather than late in accreta, rupture or uncontrolled atony.",
+        "Aortic compression (manual, external or at laparotomy) is a temporising manoeuvre every anaesthetist should ask for while catching up."
+      ]
+    },
+    {
+      "h": "Planning a placenta accreta spectrum case",
+      "p": [
+        "FIGO grades the spectrum as 1 (adherent, accreta), 2 (invasive, increta) and 3 (percreta, through serosa with or without bladder or pelvic invasion). Suspect it with an anterior low placenta over a caesarean scar; ultrasound is the main diagnostic tool with MRI for posterior placenta or parametrial invasion. Median blood loss is 2-3 L and can exceed 10 L.",
+        "RCOG GTG 27a advises planned delivery at 35-36+6 weeks (ACOG 34-35+6) in a specialist centre with a care bundle: consultant obstetrician and anaesthetist, blood and products available, multidisciplinary planning, discussion of hysterectomy and interventional radiology, and a level 2-3 bed."
+      ],
+      "list": [
+        "Pre-operative: correct anaemia (IV iron), antenatal steroids, consent for hysterectomy, cystoscopy and stents if bladder involvement, group and crossmatch 4-6 units with products on standby, cell salvage set up.",
+        "Monitoring and access: two large-bore cannulae or a rapid infusion catheter, arterial line before incision, rapid infuser and warmer, viscoelastic testing, forced-air warming, calf compression.",
+        "Technique: either planned GA, or neuraxial (CSE or epidural) for delivery with conversion to GA once the baby is out or bleeding starts. Neuraxial alone is reasonable for low-grade disease with a good airway; convert early, not during the crisis.",
+        "Surgical plan: fundal or high transverse incision avoiding the placenta, no attempt at placental removal, then hysterectomy or conservative management; tranexamic acid at delivery.",
+        "Post-operative: ICU or HDU, watch for re-bleeding, ureteric injury, DIC, TACO and TRALI; thromboprophylaxis when haemostasis is secure."
+      ]
+    },
+    {
+      "h": "Cell salvage and special situations",
+      "list": [
+        "Concerns about amniotic fluid embolism from salvaged blood have not materialised in large series; use a leucocyte depletion filter (remove it if it causes hypotension or flow is inadequate), and ideally a separate suction for amniotic fluid.",
+        "Rh-negative mothers need a Kleihauer test and anti-D because fetal red cells are returned.",
+        "SALVO (PLoS Medicine 2017, 3028 women): routine salvage at caesarean did not significantly reduce donor transfusion (2.5% vs 3.5%).",
+        "Women who decline blood (for example Jehovah's Witnesses): antenatal haemoglobin optimisation, advance directive listing acceptable products, early tranexamic acid, cell salvage in continuity, early recourse to surgery.",
+        "Resource-limited setting: where components are scarce, fresh whole blood, early tranexamic acid, tamponade, the anti-shock garment and timely referral save lives."
+      ]
+    }
+  ],
+  "pearls": [
+    "Ask for fibrinogen by name: a normal non-pregnant value of 2 g/L is a red flag in a bleeding parturient.",
+    "Tranexamic acid loses benefit with every 15 minutes of delay and has none after 3 hours.",
+    "Carboprost in an asthmatic and ergometrine in a pre-eclamptic are classic traps.",
+    "Under spinal with brisk bleeding, convert to GA before the patient is shocked, not after.",
+    "In abruption the bleeding you see is not the bleeding she has."
+  ],
+  "guidelines": [
+    { "name": "WHO, FIGO, ICM Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage", "year": "2025", "url": "https://www.who.int/publications/i/item/9789240115637" },
+    { "name": "RCOG Green-top Guideline 52: Prevention and Management of Postpartum Haemorrhage (update in development as 52a and 52b)", "year": "2016", "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/prevention-and-management-of-postpartum-haemorrhage-green-top-guideline-no-52/" },
+    { "name": "RCOG Green-top Guideline 27a: Placenta Praevia and Placenta Accreta: Diagnosis and Management", "year": "2018", "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/" }
+  ],
+  "videos": [
+    { "title": "Postpartum haemorrhage management for anaesthetists", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=postpartum+haemorrhage+anaesthesia+management+lecture", "kind": "search" },
+    { "title": "Placenta accreta spectrum anaesthetic management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=placenta+accreta+spectrum+anesthesia+management", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapters on antepartum and postpartum hemorrhage",
+    "WOMAN Trial Collaborators, Lancet 2017; E-MOTIVE (Gallos et al., NEJM 2023)",
+    "Association of Anaesthetists guideline on cell salvage for peri-operative blood conservation (2018)",
+    "BJA Education: articles on major obstetric haemorrhage and on abnormally invasive placenta",
+    "WFSA Anaesthesia Tutorial of the Week: postpartum haemorrhage"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call. Twenty minutes after an uneventful caesarean section under spinal, the recovery nurse reports the patient has soaked three pads, HR 124, BP 92/50. What do you do?",
+      "framework": "Declare, resuscitate, find the cause by the four Ts, escalate drugs then procedures, haemostatic targets.",
+      "answer": [
+        "I declare a major obstetric haemorrhage and call the obstetric consultant, a second anaesthetist, theatre and blood bank; shock index above 1 means she has probably lost more than 1.5 L.",
+        "Oxygen, second large cannula, bloods including fibrinogen, venous gas and crossmatch; warmed fluid, then O-negative or group-specific blood if not immediately available.",
+        "Uterine massage and bladder emptying while I give oxytocin 3 IU slowly and an infusion of 10 IU/h, then methylergometrine 0.2 mg IM if not hypertensive, then carboprost 250 micrograms IM if not asthmatic.",
+        "Tranexamic acid 1 g IV now.",
+        "Back to theatre for examination: atony, retained tissue, uterine angle extension or broad ligament haematoma, coagulopathy. Remember concealed intra-abdominal bleeding after caesarean.",
+        "Anaesthesia: if the block has regressed or she is unstable, GA with ketamine or reduced-dose propofol and RSI; arterial line once control is established.",
+        "Haemostatic targets: fibrinogen above 2 g/L with cryoprecipitate early, platelets above 75,000, PT/APTT ratio below 1.5, calcium, warmth; use ROTEM or TEG if we have it.",
+        "If drugs fail: balloon tamponade, re-laparotomy with compression sutures or vessel ligation, and an early decision on hysterectomy. HDU afterwards and thromboprophylaxis when safe."
+      ],
+      "pitfalls": [
+        "Waiting for a haemoglobin result before acting.",
+        "Giving litres of crystalloid and forgetting fibrinogen and calcium."
+      ],
+      "followups": [
+        "What did the WOMAN trial show, and what are its limitations?",
+        "Fibrinogen comes back at 1.4 g/L: what and how much do you give?",
+        "When would you use recombinant factor VIIa?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A woman with two previous caesarean sections and an anterior placenta praevia with MRI features of percreta is booked for delivery at 35 weeks. How will you plan her anaesthetic?",
+      "framework": "MDT planning, pre-optimisation, monitoring and access, technique choice with reasons, haemorrhage plan, postoperative care.",
+      "answer": [
+        "This is a planned major-haemorrhage case: I would attend the MDT with obstetrics, gynae-oncology or urology, interventional radiology, haematology, neonatology and ICU, and confirm it is done on an elective list in the main theatre complex.",
+        "Pre-operative clinic: airway, haemoglobin optimised with IV iron, antibodies, consent discussion covering GA, transfusion, hysterectomy and ICU.",
+        "On the day: blood bank ready with 6 units and products, major haemorrhage protocol pre-alerted, cell salvage and rapid infuser primed, tranexamic acid drawn up.",
+        "Two large-bore lines plus arterial line before starting; central access if peripheral access is poor.",
+        "For percreta with expected hysterectomy I prefer a combined approach: an epidural or CSE for delivery so the mother is awake and the baby unexposed, with pre-planned conversion to GA after delivery, or GA from the start if the airway or surgical plan favours it.",
+        "Surgery avoids the placenta; after delivery no attempt at removal, oxytocin withheld or minimal if hysterectomy with placenta in situ is planned.",
+        "Haemostatic resuscitation guided by viscoelastic tests with fibrinogen above 2 g/L; warming; calcium; vasopressor support; communicate blood loss aloud every 10-15 minutes.",
+        "ICU or HDU after, with a plan for re-bleeding, analgesia through the epidural if coagulation is normal, and thromboprophylaxis."
+      ],
+      "pitfalls": [
+        "Planning a single-shot spinal for percreta.",
+        "No discussion of where the case should be done."
+      ],
+      "followups": [
+        "What is the evidence for prophylactic iliac artery balloons?",
+        "Would you use cell salvage, and what precautions apply?",
+        "How do you decide between neuraxial and GA?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in the management of postpartum haemorrhage in the last few years?",
+      "framework": "Detection, bundles, antifibrinolytics, fibrinogen and viscoelastic guidance, devices, guidelines.",
+      "answer": [
+        "Detection: E-MOTIVE (2023) showed that objective measurement with a calibrated drape and a bundled first response reduced severe PPH outcomes by about 60%.",
+        "Guidelines: the WHO/FIGO/ICM consolidated guideline of 2025 lowered the action threshold to 300 mL with an abnormal haemodynamic sign and recommends bundled care.",
+        "Tranexamic acid: confirmed as early treatment (WOMAN); prophylaxis has been disappointing (TRAAP, TRAAP2, WOMAN-2).",
+        "Fibrinogen-centred, viscoelastic-guided transfusion (OBS Cymru) rather than empirical plasma; pre-emptive fibrinogen is not useful when the level is normal.",
+        "Uterotonics: heat-stable carbetocin (CHAMPION) for settings with poor cold chain; consensus doses of oxytocin at caesarean.",
+        "Devices: vacuum-induced tamponade as an alternative to balloons; REBOA in accreta centres.",
+        "Systems: accreta centres of excellence and staged haemorrhage protocols with simulation training."
+      ],
+      "pitfalls": [
+        "Quoting trials without the direction of effect."
+      ],
+      "followups": [
+        "Why might prophylactic tranexamic acid fail when treatment works?",
+        "How would you introduce calibrated drapes in our labour room?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a major obstetric haemorrhage protocol in this institute?",
+      "framework": "Stakeholders, activation criteria, roles, product packs, equipment, training, audit.",
+      "answer": [
+        "Convene obstetrics, anaesthesia, transfusion medicine, nursing and laboratory; review our last year of PPH cases and near misses.",
+        "Define activation triggers (for example loss above 1000 mL ongoing, or shock index above 1) and a single phone call that alerts blood bank, theatre, senior obstetrician and anaesthetist.",
+        "Role cards: leader, airway and anaesthesia, circulation and access, scribe, runner.",
+        "Agree shock packs with blood bank: red cells, plasma, cryoprecipitate and platelets in a fixed first pack, then laboratory or viscoelastic-guided; O-negative units held in the labour theatre.",
+        "PPH trolley with uterotonics, tranexamic acid, balloon, rapid infuser, warmer and a laminated algorithm; calibrated drapes on every delivery bed.",
+        "Quarterly multidisciplinary simulation drills and inclusion in resident induction.",
+        "Audit time to tranexamic acid, time to first blood, fibrinogen checked, hysterectomy and ICU admission, and report to the maternal death and near-miss review."
+      ],
+      "pitfalls": [
+        "A protocol with no named roles or blood-bank agreement."
+      ],
+      "followups": [
+        "How would you manage with limited component availability at night?",
+        "What quality indicators would you report?"
+      ]
+    }
+  ]
+}

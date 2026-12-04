@@ -1,0 +1,262 @@
+{
+  "id": "pain-neuropathic",
+  "domain": "pain",
+  "order": 16,
+  "title": "Neuropathic pain: grading, screening, mechanisms and the NeuPSIG 2025 recommendations",
+  "priority": "must",
+  "summary": "Define and grade neuropathic pain, screen for it, explain its mechanisms, and prescribe by the 2025 NeuPSIG update (TCAs, alpha-2-delta ligands and SNRIs first line; topicals second; botulinum toxin, rTMS and opioids third), with specifics for diabetic neuropathy, central post-stroke pain and phantom limb pain.",
+  "highYield": [
+    "**Definition (IASP 2011)**: pain caused by a **lesion or disease of the somatosensory nervous system**. It is a clinical description, not a diagnosis; classify as peripheral or central.",
+    "**Grading (Finnerup et al., Pain 2016)**: **possible** (history of relevant lesion plus neuroanatomically plausible distribution), **probable** (plus sensory signs in the same distribution on examination), **definite** (plus a confirmatory diagnostic test). Probable is enough to treat.",
+    "**Screening tools**: **DN4** (10 items, cut-off 4 or more), **LANSS** (cut-off 12 or more of 24) and S-LANSS, **painDETECT** (19 or more likely, 12 or less unlikely), NPQ, ID Pain. They screen; they do not diagnose and miss 10-20% of cases.",
+    "**NeuPSIG 2025 (Soliman et al., Lancet Neurol)**: 313 trials. **First line (strong)**: TCAs (NNT 4.6), alpha-2-delta ligands (NNT 8.9), SNRIs (NNT 7.4). **Second line (weak)**: capsaicin 8% patch (NNT 13.2), capsaicin cream, lidocaine 5% plaster. **Third line (weak)**: botulinum toxin A (NNT 2.7), rTMS of motor cortex (NNT 4.2), opioids (NNT 5.9).",
+    "What changed from 2015: gabapentinoid NNT worsened (pregabalin 7.7 to class 8.9); **tramadol dropped from second line and grouped with all opioids as third line**; **rTMS added**; topicals may be first line in frail or elderly patients; strong opioids not separated from weak.",
+    "Doses in the NeuPSIG table: amitriptyline 25-150 mg/day, duloxetine 60-120 mg once daily, venlafaxine 150-225 mg/day, gabapentin 1200-3600 mg/day in three doses, pregabalin 150-600 mg/day in two doses. Start low, titrate slowly, reduce in renal impairment for gabapentinoids.",
+    "**Painful diabetic neuropathy**: OPTION-DM (Lancet 2022) showed amitriptyline, duloxetine and pregabalin pathways are equivalent and that **combination therapy** helps when monotherapy fails; 10 kHz SCS is supported by SENZA-PDN.",
+    "**Central post-stroke pain**: about 8% of strokes (higher with thalamic and lateral medullary lesions); amitriptyline and lamotrigine have the best trial evidence; rTMS and motor cortex stimulation for refractory cases.",
+    "**Phantom limb pain** affects the majority of amputees (commonly quoted 60-80%); distinguish from stump (residual limb) pain and phantom sensation; mirror therapy and graded motor imagery target cortical reorganisation.",
+    "India: pregabalin has been placed under **Schedule H1** of the Drugs Rules (notified 2026) because of misuse; counsel and document."
+  ],
+  "deep": [
+    {
+      "h": "Definition, classification and epidemiology",
+      "p": [
+        "The 2011 IASP revision replaced 'dysfunction of the nervous system' with 'lesion or disease of the somatosensory nervous system', deliberately excluding fibromyalgia and CRPS type I (now nociplastic). Population prevalence of pain with neuropathic characteristics is about 7-10% (van Hecke et al., Pain 2014)."
+      ],
+      "table": {
+        "head": ["Peripheral", "Central"],
+        "rows": [
+          ["Painful diabetic and other polyneuropathies (alcohol, HIV, chemotherapy, B12 deficiency, leprosy in India)", "Central post-stroke pain"],
+          ["Post-herpetic neuralgia", "Spinal cord injury pain (at-level and below-level)"],
+          ["Trigeminal neuralgia", "Multiple sclerosis pain"],
+          ["Painful radiculopathy", "Syringomyelia"],
+          ["Peripheral nerve injury, postsurgical neuropathic pain, phantom limb pain", "Parkinson's disease-related central pain"],
+          ["Brachial plexus avulsion (technically mixed: root avulsion is a central lesion)", ""]
+        ]
+      }
+    },
+    {
+      "h": "Clinical features, grading and investigations",
+      "list": [
+        "**Negative signs**: hypoaesthesia, hypoalgesia, thermal loss. **Positive symptoms and signs**: burning, electric-shock paroxysms, paraesthesia and dysaesthesia, **allodynia** (dynamic mechanical with brush; static; thermal), **hyperalgesia**, hyperpathia, temporal summation, after-sensations.",
+        "**Bedside kit**: cotton wisp or brush (A-beta), pinprick (A-delta), 128 Hz tuning fork (A-beta), cold and warm objects (A-delta and C), 10 g monofilament.",
+        "**Grading**: possible, probable, definite as above. Confirmatory tests for 'definite': nerve conduction studies (large fibres only), MRI or CT showing the lesion, skin biopsy for intra-epidermal nerve fibre density (small fibres), quantitative sensory testing, corneal confocal microscopy, laser-evoked potentials.",
+        "**Trap**: nerve conduction studies are normal in pure small-fibre neuropathy.",
+        "**Look for treatable causes**: glucose and HbA1c, B12, TSH, renal function, HIV, drugs (isoniazid, vincristine, platinum, taxanes, bortezomib), alcohol, and in India leprosy (thickened nerves, hypopigmented anaesthetic patches)."
+      ]
+    },
+    {
+      "h": "Mechanisms an examiner will probe",
+      "list": [
+        "**Ectopic discharge**: upregulation and redistribution of voltage-gated sodium channels (Nav1.3, Nav1.7, Nav1.8) at neuromas and in DRG; the target of carbamazepine, lidocaine, mexiletine and TCAs. Nav1.7 gain-of-function mutations cause erythromelalgia and paroxysmal extreme pain disorder; loss-of-function causes congenital insensitivity to pain.",
+        "**Alpha-2-delta-1 subunit upregulation** of presynaptic voltage-gated calcium channels in DRG and dorsal horn: the gabapentinoid target, reducing glutamate and substance P release.",
+        "**Peripheral sensitisation**: TRPV1 upregulation (capsaicin target), inflammatory mediators, sympathetic-sensory coupling with sprouting of sympathetic fibres around DRG.",
+        "**Central sensitisation**: NMDA receptor activation after removal of the magnesium block, wind-up, long-term potentiation, expansion of receptive fields; the rationale for ketamine.",
+        "**Disinhibition**: loss of GABAergic and glycinergic interneurones, KCC2 downregulation, and reduced descending noradrenergic and serotonergic inhibition; the rationale for TCAs and SNRIs (noradrenaline matters more than serotonin).",
+        "**Neuro-immune**: microglial and astrocyte activation (P2X4, BDNF), cytokines.",
+        "**Structural**: A-beta sprouting into lamina II (debated), thalamic and cortical reorganisation (phantom pain, central pain).",
+        "**Sensory phenotypes** (Baron et al.): sensory loss, thermal hyperalgesia ('irritable nociceptor') and mechanical hyperalgesia clusters; phenotype-stratified treatment is the research direction (for example oxcarbazepine works better in the irritable nociceptor phenotype, Demant et al. 2014)."
+      ]
+    },
+    {
+      "h": "NeuPSIG 2025 recommendations (Soliman et al., Lancet Neurology 2025)",
+      "table": {
+        "head": ["Line", "Treatment", "NNT (95% CI)", "NNH", "Certainty and comments"],
+        "rows": [
+          ["First (strong)", "Tricyclic antidepressants (amitriptyline, nortriptyline)", "4.6 (3.2-7.7)", "17.1", "Moderate. Anticholinergic, QT, falls; caution in the elderly and in cardiac disease"],
+          ["First (strong)", "Alpha-2-delta ligands (gabapentin, pregabalin, mirogabalin)", "8.9 (7.4-11.1)", "26.2", "Moderate. Sedation, dizziness, oedema, weight gain; misuse potential; renal dose adjustment"],
+          ["First (strong)", "SNRIs (duloxetine, venlafaxine)", "7.4 (5.6-10.9)", "13.9", "Moderate. Nausea, hypertension, serotonin syndrome with tramadol or linezolid"],
+          ["Second (weak)", "Capsaicin 8% patch", "13.2 (7.6-50.8)", "1129", "Moderate. Peripheral, localised pain; single 30-60 min application repeated at about 3 months"],
+          ["Second (weak)", "Lidocaine 5% plaster", "14.5 (7.8-108.2)", "178", "Very low. Very safe; attractive in the elderly"],
+          ["Second (weak)", "Capsaicin cream", "6.1 (3.1-infinity)", "18.6", "Very low"],
+          ["Third (weak)", "Botulinum toxin A (subcutaneous, specialist)", "2.7 (1.8-9.6)", "216", "Moderate, but small trials in refractory peripheral neuropathic pain"],
+          ["Third (weak)", "rTMS (high-frequency, primary motor cortex)", "4.2 (2.3-28.3)", "652", "Low. Access is the limitation"],
+          ["Third (weak)", "Opioids (including tramadol, tapentadol)", "5.9 (4.1-10.7)", "15.4", "Low. Restricted because of dependence, misuse and overdose risk"]
+        ]
+      },
+      "p": [
+        "The panel judged an NNT of 10 or below as clinically meaningful. Topical agents, though of low effect size, may be proposed first line in vulnerable patients (older adults, multimorbidity, polypharmacy). The review reported inconclusive evidence or recommendations against use for a number of other agents, so do not claim that cannabinoids or other anticonvulsants are recommended. Carbamazepine and oxcarbazepine remain first line specifically for trigeminal neuralgia. This was also the first NeuPSIG guideline to assess non-invasive neuromodulation and to include people with lived experience.",
+        "Other guidance worth naming: NICE CG173 (amitriptyline, duloxetine, gabapentin or pregabalin as initial choices; tramadol only as acute rescue; capsaicin cream for localised pain), the French 2020 recommendations, and the AAN 2022 guideline for painful diabetic polyneuropathy."
+      ]
+    },
+    {
+      "h": "Practical prescribing",
+      "list": [
+        "**Amitriptyline**: start 10-25 mg at night, increase by 10-25 mg every 1-2 weeks; many authorities advise not exceeding 75 mg/day in those over 65. ECG if cardiac risk. Nortriptyline is better tolerated.",
+        "**Duloxetine**: 30 mg once daily for a week, then 60 mg; maximum 120 mg. Avoid in severe hepatic impairment and with other serotonergic drugs.",
+        "**Gabapentin**: 100-300 mg at night, titrate to 300 mg three times daily over a week, then to 1800-3600 mg/day as tolerated; saturable absorption makes kinetics non-linear.",
+        "**Pregabalin**: 25-75 mg at night or twice daily, to 150-300 mg twice daily; linear kinetics, faster titration. Both gabapentinoids are renally excreted unchanged; reduce dose by creatinine clearance; additive respiratory depression with opioids.",
+        "Give each drug an **adequate trial**: about 4-6 weeks with at least 2 weeks at the maximum tolerated dose before declaring failure; then switch class or combine.",
+        "**Combination therapy**: gabapentin plus nortriptyline (Gilron, Lancet 2009) and the OPTION-DM pathways support combining a gabapentinoid with an antidepressant. COMBO-DN found duloxetine 60 mg plus pregabalin 300 mg not superior to maximal monotherapy overall.",
+        "**Interventional and neuromodulation options** when drugs fail: sympathetic and peripheral nerve blocks (limited evidence), pulsed radiofrequency, spinal cord and DRG stimulation, intrathecal ziconotide. Psychological therapy and physiotherapy accompany every step."
+      ]
+    },
+    {
+      "h": "Painful diabetic peripheral neuropathy",
+      "list": [
+        "Affects roughly a quarter of people with diabetes; length-dependent, symmetrical, 'stocking then glove', worse at night. Exclude other causes, particularly B12 deficiency with metformin.",
+        "Glycaemic control prevents neuropathy in type 1 diabetes (DCCT) but has a much weaker effect in type 2; rapid tightening can precipitate treatment-induced neuropathy ('insulin neuritis').",
+        "**AAN 2022 guideline**: offer gabapentinoids, SNRIs, TCAs or sodium channel blockers; if one class fails try another class; avoid opioids including tramadol and tapentadol.",
+        "**OPTION-DM** (Tesfaye et al., Lancet 2022): crossover trial of amitriptyline supplemented with pregabalin, pregabalin supplemented with amitriptyline, and duloxetine supplemented with pregabalin. All three pathways gave similar pain reduction; adding the second drug in non-responders gave further benefit.",
+        "**Topical**: capsaicin 8% patch is licensed for PDN of the feet.",
+        "**Neuromodulation**: SENZA-PDN (Petersen et al., JAMA Neurol 2021) randomised 216 patients to 10 kHz SCS plus medical management or medical management alone, with a large responder-rate difference at 6 months sustained in follow-up. It was open-label without sham, a fair criticism.",
+        "Foot care, depression and sleep must be addressed; alpha-lipoic acid and methylcobalamin are widely prescribed in India with limited evidence."
+      ]
+    },
+    {
+      "h": "Central post-stroke pain",
+      "list": [
+        "Dejerine-Roussy described the thalamic syndrome in 1906. Incidence about 8% after stroke (Andersen et al. 1995), higher after lateral medullary (Wallenberg) and ventroposterior thalamic infarcts; onset is often delayed by weeks to months.",
+        "The essential lesion involves the **spinothalamic pathway**: impaired pin and temperature sensation with allodynia is characteristic. Pain is constant burning or freezing, with allodynia to touch and cold, in an area smaller than or equal to the sensory deficit.",
+        "Differential: hemiplegic shoulder pain, spasticity, contractures, CRPS (shoulder-hand syndrome), headache.",
+        "Drugs: **amitriptyline** (Leijon and Boivie 1989) and **lamotrigine** 200 mg/day (Vestergaard et al. 2001) have positive small RCTs; pregabalin showed no primary-outcome benefit in a large RCT (Kim et al. 2011) but improved sleep and anxiety; gabapentinoids and SNRIs are still used. Opioids perform poorly. IV lidocaine and ketamine give transient relief.",
+        "Refractory: rTMS of motor cortex, motor cortex stimulation, deep brain stimulation (variable results). Avoid neuroablation."
+      ]
+    },
+    {
+      "h": "Phantom limb pain and post-amputation pain",
+      "table": {
+        "head": ["Entity", "Features", "Management pointers"],
+        "rows": [
+          ["Phantom sensation", "Non-painful awareness of the limb; almost universal; telescoping", "Reassure and explain pre-operatively"],
+          ["Phantom limb pain", "Pain referred to the absent limb; onset usually in the first week; burning, cramping, shooting", "Neuropathic drugs, mirror therapy, graded motor imagery"],
+          ["Residual limb (stump) pain", "Pain at the stump: neuroma, infection, ischaemia, bone spur, poor prosthetic fit", "Treat the cause; US-guided neuroma injection, RF or surgical options"]
+        ]
+      },
+      "list": [
+        "**Risk factors**: pre-amputation pain, persistent stump pain, bilateral or lower-limb amputation, anxiety and depression.",
+        "**Mechanisms**: peripheral (neuroma ectopic discharge, DRG hyperexcitability), spinal (central sensitisation), supraspinal (cortical reorganisation with invasion of the deafferented zone, correlating with pain intensity, Flor et al. 1995; an alternative 'preserved function' model also exists).",
+        "**Prevention**: optimise pre-amputation pain; perioperative epidural or perineural catheters give excellent acute analgesia but evidence for preventing chronic phantom pain is inconsistent. Surgical techniques (targeted muscle reinnervation, regenerative peripheral nerve interface) reduce neuroma and phantom pain in emerging trials.",
+        "**Treatment**: gabapentinoids, TCAs (trial results mixed), SNRIs; morphine and ketamine reduce pain short term; calcitonin infusion for early phantom pain; mirror therapy (Chan et al., NEJM 2007) and graded motor imagery; TENS; prosthesis use. Refractory: SCS, DRG stimulation, peripheral nerve stimulation; DREZ lesioning for brachial plexus avulsion pain."
+      ]
+    }
+  ],
+  "pearls": [
+    "Quote the 2025 NeuPSIG numbers: TCA 4.6, SNRI 7.4, gabapentinoid 8.9, and say gabapentinoids look weaker with every update because of publication of negative trials and rising placebo response.",
+    "Tramadol is no longer second line; all opioids are third line in 2025. This is a favourite 'what is new' question.",
+    "Screening questionnaires are not diagnostic; the grading system needs examination and, for 'definite', a confirmatory test.",
+    "Brachial plexus avulsion pain is a central (preganglionic) lesion: peripheral blocks will not help, DREZ lesioning may.",
+    "In India always ask about leprosy, B12 deficiency (vegetarian diet, metformin), alcohol and anti-tubercular drugs before labelling neuropathy as diabetic.",
+    "NNT values come from placebo-controlled trials with 50% responder outcomes and cannot be compared head-to-head across classes with confidence."
+  ],
+  "guidelines": [
+    { "name": "NeuPSIG (IASP): Pharmacotherapy and non-invasive neuromodulation for neuropathic pain, systematic review, meta-analysis and revised recommendations (Soliman et al., Lancet Neurology)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40252663/" },
+    { "name": "IASP classification of chronic pain for ICD-11: chronic neuropathic pain (Scholz et al., Pain)", "year": "2019", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310153/" },
+    { "name": "ASRA Pain Medicine: Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain", "year": "2023", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2023/03/31/evidence-based-consensus-guidelines-on-patient-selection-and-trial-stimulation-for-spinal-cord-stimulation-therapy-for-chronic-non-cancer-pain" }
+  ],
+  "videos": [
+    { "title": "NeuPSIG 2025 neuropathic pain recommendations (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NeuPSIG+2025+neuropathic+pain+pharmacotherapy+recommendations+Lancet+Neurology", "kind": "search" },
+    { "title": "Bedside sensory examination for neuropathic pain, DN4 (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=neuropathic+pain+bedside+sensory+examination+DN4+allodynia", "kind": "search" },
+    { "title": "Mirror therapy for phantom limb pain (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=mirror+therapy+phantom+limb+pain+graded+motor+imagery", "kind": "search" }
+  ],
+  "reading": [
+    "Soliman N et al. Lancet Neurol 2025;24:413-28 (NeuPSIG update; abstract on PubMed)",
+    "Finnerup NB et al. Neuropathic pain: an updated grading system for research and clinical practice. Pain 2016 (open access)",
+    "Wall and Melzack's Textbook of Pain: chapters on neuropathic pain mechanisms, phantom limb pain and central pain",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on neuropathic pain and on post-amputation pain",
+    "Miller's Anesthesia: chapter on chronic pain management"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Define neuropathic pain and tell me how you would confirm it at the bedside.",
+      "framework": "Definition, grading system, screening tools, examination, confirmatory tests.",
+      "answer": [
+        "Neuropathic pain is pain caused by a lesion or disease of the somatosensory nervous system (IASP 2011); it is peripheral or central.",
+        "I use the NeuPSIG grading system: possible if history suggests a relevant lesion and the distribution is neuroanatomically plausible; probable if examination shows sensory signs in that distribution; definite if a diagnostic test confirms the lesion.",
+        "History: burning, electric shocks, pins and needles, numbness, pain evoked by light touch or cold.",
+        "Screening with DN4, where 4 or more of 10 is positive, or LANSS or painDETECT.",
+        "Examination with brush, pin, tuning fork and cold stimulus, mapping negative signs and allodynia or hyperalgesia.",
+        "Confirmation with nerve conduction studies or imaging; skin biopsy or quantitative sensory testing for small-fibre neuropathy, remembering nerve conduction can be normal.",
+        "I also look for a treatable cause: diabetes, B12, alcohol, drugs, HIV, leprosy."
+      ],
+      "pitfalls": ["Saying 'dysfunction' of the nervous system (the pre-2011 definition)", "Treating a questionnaire score as a diagnosis"],
+      "followups": ["What is the difference between allodynia and hyperalgesia?", "Why are nerve conduction studies normal in small-fibre neuropathy?", "Is fibromyalgia neuropathic?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in the pharmacological management of neuropathic pain?",
+      "framework": "Name the 2025 NeuPSIG update, give the three tiers with NNTs, then state what changed from 2015 and why.",
+      "answer": [
+        "The NeuPSIG recommendations were updated in Lancet Neurology in 2025 by Soliman and colleagues, a meta-analysis of 313 trials, and for the first time included non-invasive neuromodulation.",
+        "First line, strong recommendation: tricyclic antidepressants with NNT 4.6, SNRIs 7.4 and alpha-2-delta ligands 8.9.",
+        "Second line, weak: capsaicin 8% patch, capsaicin cream and lidocaine 5% plaster for localised peripheral pain; these may be used first in frail patients.",
+        "Third line, weak: botulinum toxin A with NNT 2.7, repetitive TMS of motor cortex 4.2, and opioids 5.9.",
+        "Changes from 2015: tramadol has moved from second line into the third-line opioid group; no distinction between weak and strong opioids; rTMS is new; effect sizes for gabapentinoids have fallen further.",
+        "Other developments: OPTION-DM supports combination therapy in diabetic neuropathy; 10 kHz SCS for PDN after SENZA-PDN; mirogabalin as a newer alpha-2-delta ligand; and tighter regulation of pregabalin, which is now Schedule H1 in India."
+      ],
+      "pitfalls": ["Quoting the 2015 NNTs (TCA 3.6, pregabalin 7.7) as current", "Claiming cannabinoids are recommended"],
+      "followups": ["Why has the NNT of pregabalin worsened over time?", "How is botulinum toxin given for neuropathic pain?", "Is rTMS available in India?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old man with type 2 diabetes, eGFR 40 and ischaemic heart disease has burning feet that stop him sleeping. He is on pregabalin 75 mg at night without benefit. What will you do?",
+      "framework": "Confirm diagnosis and exclude mimics, optimise current drug with renal dose in mind, choose the next class with comorbidity in mind, add non-drug measures, plan escalation.",
+      "answer": [
+        "Confirm a length-dependent painful neuropathy on history and examination, check foot pulses and skin, and exclude B12 deficiency (metformin), hypothyroidism and alcohol.",
+        "Pregabalin 75 mg is a sub-therapeutic trial. With eGFR 40 the maximum is about 300 mg/day; I would titrate to 75 mg twice daily then 150 mg twice daily if tolerated, warning about dizziness and oedema.",
+        "If inadequate after 4-6 weeks, add or switch to duloxetine 30 mg then 60 mg, which is my preferred second agent here because TCAs are relatively contraindicated with ischaemic heart disease and in the elderly.",
+        "OPTION-DM supports combining a gabapentinoid with an antidepressant rather than abandoning partial responders.",
+        "Topical options for localised foot pain: capsaicin 8% patch or lidocaine plaster, which have negligible systemic effects.",
+        "Avoid opioids per AAN 2022; address glycaemic control gradually, foot care, sleep and mood.",
+        "If refractory after adequate trials of two classes and combination, refer for consideration of 10 kHz spinal cord stimulation."
+      ],
+      "pitfalls": ["Declaring pregabalin failure at 75 mg", "Prescribing amitriptyline without considering cardiac disease and age", "Ignoring renal dose adjustment"],
+      "followups": ["How does pregabalin differ pharmacokinetically from gabapentin?", "What did SENZA-PDN show and what are its weaknesses?", "He develops ankle oedema; what now?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Explain the mechanisms of neuropathic pain and link each to a drug target.",
+      "framework": "Go periphery to cortex: ectopic discharge, peripheral sensitisation, central sensitisation, disinhibition, neuro-immune, reorganisation.",
+      "answer": [
+        "After nerve injury, sodium channels Nav1.3, 1.7 and 1.8 accumulate at neuromas and in DRG, producing ectopic firing: targeted by carbamazepine, lidocaine and TCAs.",
+        "The alpha-2-delta-1 subunit of calcium channels is upregulated in DRG and dorsal horn, increasing transmitter release: targeted by gabapentin and pregabalin.",
+        "TRPV1 upregulation and sensitised nociceptors: targeted by high-concentration capsaicin, which defunctionalises the terminals.",
+        "Central sensitisation with NMDA receptor activation, wind-up and expanded receptive fields: ketamine, methadone.",
+        "Loss of spinal GABA and glycine inhibition and of descending noradrenergic inhibition: TCAs and SNRIs restore noradrenergic tone; baclofen acts at GABA-B.",
+        "Microglial and astrocytic activation sustain sensitisation; no licensed drug yet.",
+        "Supraspinal reorganisation in thalamus and cortex underlies phantom and central pain: targeted by mirror therapy, graded motor imagery and motor cortex stimulation."
+      ],
+      "pitfalls": ["Listing mechanisms without drug correlation", "Saying TCAs work through their antidepressant effect or serotonin alone"],
+      "followups": ["What is wind-up?", "Which sodium channel mutations cause human pain syndromes?", "Why do opioids work less well in neuropathic pain?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old man is posted for below-knee amputation for a crush injury. The orthopaedic resident asks you how to prevent phantom limb pain. What is your answer?",
+      "framework": "Be honest about the evidence, then give a perioperative bundle and follow-up plan.",
+      "answer": [
+        "No single intervention reliably prevents phantom limb pain; pre-amputation pain intensity is the strongest modifiable predictor, so I control pain aggressively before surgery.",
+        "I counsel the patient pre-operatively that phantom sensations are expected and normal, which reduces distress.",
+        "Anaesthesia: spinal or general with a continuous sciatic (and adductor canal or femoral) perineural catheter or an epidural, continued for 3-5 days; this gives excellent acute analgesia, though evidence for long-term prevention is inconsistent.",
+        "Multimodal analgesia with paracetamol, NSAID if appropriate, and consider perioperative ketamine and a gabapentinoid, accepting that trials are mixed.",
+        "Ask the surgeon about nerve handling: targeted muscle reinnervation or regenerative peripheral nerve interface where expertise exists.",
+        "Post-operatively: early mirror therapy, desensitisation, prosthetic rehabilitation and psychological support.",
+        "Follow up in the pain clinic at 2-6 weeks; start a TCA or gabapentinoid early if neuropathic features appear."
+      ],
+      "pitfalls": ["Claiming pre-emptive epidural analgesia prevents phantom pain as established fact", "Confusing stump pain with phantom pain"],
+      "followups": ["How does mirror therapy work?", "He has a tender stump neuroma at 6 months; options?", "What is telescoping?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A patient develops burning pain and cold allodynia in the left arm and leg three months after a right thalamic infarct. Discuss.",
+      "framework": "Name it, explain the lesion, exclude differentials, treat stepwise, give prognosis.",
+      "answer": [
+        "This is central post-stroke pain, seen in about 8% of stroke survivors and more often after thalamic and lateral medullary lesions, typically with delayed onset.",
+        "It results from a lesion of the spinothalamic-thalamocortical pathway; I would expect impaired pinprick and temperature sensation in the painful area.",
+        "I exclude hemiplegic shoulder pain, spasticity, CRPS and musculoskeletal causes.",
+        "First-line drugs: amitriptyline if not contraindicated, or lamotrigine titrated slowly to 200 mg/day with rash counselling; gabapentinoids or duloxetine are reasonable alternatives although the large pregabalin trial was negative on its primary outcome.",
+        "Opioids are generally ineffective and I avoid them.",
+        "Adjuncts: physiotherapy, desensitisation, psychological support, treatment of depression and sleep.",
+        "For refractory pain, refer for repetitive TMS of the motor cortex and, if responsive, consider motor cortex stimulation. I would be honest that complete relief is unusual."
+      ],
+      "pitfalls": ["Calling every post-stroke pain 'thalamic pain'", "Promising cure"],
+      "followups": ["What is the Dejerine-Roussy syndrome?", "Why slow titration of lamotrigine?", "How does rTMS relieve pain?"]
+    }
+  ]
+}

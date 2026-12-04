@@ -1,0 +1,232 @@
+{
+  "id": "clinical-anticoagulants-regional",
+  "domain": "clinical",
+  "order": 14,
+  "title": "Regional anaesthesia in patients on antithrombotic drugs",
+  "priority": "must",
+  "summary": "Quote the drug-free intervals of the ASRA fifth edition (2025) and ESAIC/ESRA 2022 guidelines, explain the pharmacological logic behind them, and manage a suspected epidural haematoma.",
+  "highYield": [
+    "Current documents: **ASRA Pain Medicine fifth edition (Kopp et al., published online January 2025)** and the **joint ESAIC/ESRA guideline (Kietaibl et al., 2022)**. Both now classify anticoagulant regimens as **low dose versus high dose** rather than prophylactic versus therapeutic.",
+    "Logic: wait about 2 half-lives after low doses and about 4-5 half-lives after high doses before a neuraxial or deep block; restart no earlier than (8 hours minus time to peak effect) after an atraumatic procedure for low doses.",
+    "LMWH: **12 hours** after a low dose (enoxaparin up to 40 mg daily), **24 hours** after a high dose; longer if creatinine clearance is below 30 mL/min.",
+    "DOACs, high dose: **72 hours**. Low dose: rivaroxaban 24 hours (30 hours if creatinine clearance below 30 mL/min), apixaban 36 hours, dabigatran 48 hours. A drug level below **30 ng/mL** or a drug-calibrated anti-Xa activity of 0.1 IU/mL or less is acceptable evidence of no residual effect.",
+    "Warfarin: stop 5 days and confirm a **normal INR** before neuraxial block; remove an epidural catheter only when INR is below 1.5.",
+    "Low-dose aspirin and NSAIDs alone are **not** a contraindication. Clopidogrel 5-7 days, ticagrelor 5-7 days (ESAIC/ESRA: 5 days), prasugrel 7-10 days (ESAIC/ESRA: 7 days).",
+    "Catheter removal is as hazardous as insertion: apply the same intervals. No DOAC, high-dose LMWH or P2Y12 inhibitor with an epidural catheter in place.",
+    "Deep, non-compressible blocks (lumbar plexus, paravertebral, deep cervical plexus, proximal sciatic) follow neuraxial rules; superficial compressible blocks do not require these intervals (ESAIC/ESRA 2022).",
+    "Vertebral canal haematoma: new or progressive motor block, back pain, sphincter dysfunction. **Urgent MRI and decompression within about 8-12 hours.**",
+    "Ultrasound guidance, bleeding risk scores and drug combinations do not shorten the intervals; a bloody tap should prompt a longer delay before the next dose."
+  ],
+  "deep": [
+    {
+      "h": "Scale of the problem and risk factors",
+      "p": [
+        "Vertebral canal haematoma is rare, so no randomised trial can inform the intervals; the guidelines are pharmacology-based expert consensus built on case series. The historical estimates are below 1 in 150,000 for epidurals and below 1 in 220,000 for spinals. A Swedish national series (Moen 2004) showed how risk depends on the population: about 1 in 200,000 for obstetric epidurals but about 1 in 3,600 for elderly women having knee arthroplasty under epidural."
+      ],
+      "list": [
+        "Patient factors: elderly, female, renal impairment, low body weight, spinal stenosis or ankylosing spondylitis, inherited or acquired coagulopathy, thrombocytopenia.",
+        "Procedural factors: epidural catheter more than single-shot spinal, large needle, multiple or traumatic attempts, catheter removal.",
+        "Drug factors: high dose, twice-daily LMWH, combination of anticoagulant and antiplatelet agents, dosing too close to needle or catheter manipulation.",
+        "The first-generation lesson: the cluster of haematomas after enoxaparin 30 mg twice daily was introduced in the USA in 1993 led to the first ASRA consensus."
+      ]
+    },
+    {
+      "h": "Timing table for common drugs (ASRA 2025 and ESAIC/ESRA 2022)",
+      "p": [
+        "Intervals apply to neuraxial procedures and deep plexus or peripheral blocks. Where the two documents differ slightly the more conservative figure is shown; always check local policy and renal function."
+      ],
+      "table": {
+        "head": ["Drug and dose", "Last dose before needle or catheter removal", "Next dose after needle or catheter removal"],
+        "rows": [
+          ["Unfractionated heparin SC, low dose (5,000 units two or three times daily)", "4-6 hours (or normal aPTT)", "1 hour"],
+          ["Unfractionated heparin IV infusion", "4-6 hours and normal aPTT", "1 hour; catheter may stay with close neurological monitoring"],
+          ["Unfractionated heparin SC, higher doses", "12 hours (up to 20,000 units/day), 24 hours above that, with normal coagulation", "Individualised"],
+          ["LMWH low dose (enoxaparin 40 mg once daily)", "12 hours (24 hours if creatinine clearance below 30 mL/min)", "At least 4 hours after catheter removal; first postoperative dose about 12 hours after needle placement"],
+          ["LMWH high dose (enoxaparin 1 mg/kg twice daily or 1.5 mg/kg daily)", "24 hours", "24 hours after needle placement; remove the catheter first, then wait 4 hours"],
+          ["Fondaparinux 2.5 mg daily", "36 hours (ESAIC/ESRA); ASRA advises avoiding indwelling catheters", "About 6-12 hours"],
+          ["Warfarin", "Stop 5 days; normal INR", "Catheter out at INR below 1.5; restart per thromboprophylaxis policy"],
+          ["Rivaroxaban, apixaban, edoxaban, high dose", "72 hours, or level below 30 ng/mL", "6 hours after needle or catheter removal (ASRA); high doses usually about 24 hours postoperatively"],
+          ["Rivaroxaban low dose (10 mg daily or less)", "24 hours (30 hours if creatinine clearance below 30 mL/min)", "As above"],
+          ["Apixaban low dose (2.5 mg twice daily)", "36 hours", "As above"],
+          ["Dabigatran", "Low dose 48 hours; high dose 72 hours with normal renal function, longer (4-5 days) or measured level as creatinine clearance falls; avoid if below 30 mL/min", "6 hours"],
+          ["Aspirin (low dose), NSAIDs", "No interval", "No interval"],
+          ["Clopidogrel", "5-7 days", "Immediately if no loading dose; 6 hours if loading dose"],
+          ["Prasugrel", "7-10 days", "As clopidogrel"],
+          ["Ticagrelor", "5-7 days", "As clopidogrel"],
+          ["Abciximab; eptifibatide and tirofiban", "24-48 hours; 4-8 hours", "Avoid for 4 weeks after surgery in general"],
+          ["Thrombolytics", "Avoid; if unavoidable wait at least 48 hours and document normal clotting including fibrinogen", "No neuraxial puncture is advised for about 10 days before planned thrombolysis"]
+        ]
+      }
+    },
+    {
+      "h": "What changed in the ASRA fifth edition",
+      "list": [
+        "Terminology changed from prophylactic and therapeutic to **low dose and high dose**, aligning with the European guideline; the same milligram dose may be prophylactic in one patient and therapeutic in another.",
+        "Separate, shorter intervals for **low-dose DOACs** (apixaban 2.5 mg twice daily 36 hours; rivaroxaban 10 mg daily 24 hours, 30 hours with creatinine clearance 15-30 mL/min), with 72 hours retained for high doses.",
+        "Explicit acceptance of **drug-specific assays**: a DOAC plasma level below 30 ng/mL or calibrated anti-Xa activity of 0.1 IU/mL or less allows a block earlier than the time-based interval. For dabigatran, a normal thrombin time excludes significant drug; the dilute thrombin time quantifies it.",
+        "Reversal agents (andexanet alfa, idarucizumab, prothrombin complex concentrate) are **not recommended simply to enable** a neuraxial block.",
+        "ASRA remains deliberately more 'antihaemorrhagic' than the American College of Chest Physicians perioperative guidance, so intervals for apixaban and antiplatelet drugs are longer than the surgical bleeding guidance many physicians quote."
+      ]
+    },
+    {
+      "h": "Applying the rules: bridging, urgent surgery and special groups",
+      "list": [
+        "**Elective surgery on warfarin**: stop 5 days before, check INR the day before; bridge with LMWH only in high thrombotic risk (mechanical mitral valve, recent VTE) and give the last high dose 24 hours before the block.",
+        "**DOAC patients**: no bridging. The PAUSE cohort supports standardised interruption without heparin bridging; note that its 1-2 day interruptions were designed for surgery, not neuraxial block, and a proportion of patients had measurable residual drug.",
+        "**Hip fracture on a DOAC**: surgery should not be delayed beyond 36 hours for the sake of a spinal. Options: general anaesthesia with a superficial compressible block (fascia iliaca, femoral), or neuraxial once the time interval or a drug level allows. Individual risk-benefit, documented and discussed, is legitimate because the guidelines are consensus not law.",
+        "**Dual antiplatelet therapy after stent**: do not stop to facilitate a block. Continue aspirin, use general anaesthesia with superficial blocks.",
+        "**Obstetrics**: same intervals for LMWH. Platelet count: a 2021 Society for Obstetric Anesthesia and Perinatology consensus considers neuraxial block reasonable at 70,000 per microlitre or more in the absence of other risk factors.",
+        "**Renal impairment**: prolongs LMWH, fondaparinux and especially dabigatran (about 80% renal excretion).",
+        "**Herbal preparations** (garlic, ginkgo, ginseng) alone are not a contraindication.",
+        "**Indian context**: drug-calibrated anti-Xa assays and dabigatran levels are available in few centres, so time-based intervals with creatinine clearance are what most units must rely on; many patients do not know the name or timing of their 'blood thinner', so check the prescription and last dose time personally."
+      ]
+    },
+    {
+      "h": "Peripheral nerve blocks and fascial plane blocks",
+      "p": [
+        "Bleeding after peripheral blocks causes morbidity from blood loss and compression rather than paraplegia. ESAIC/ESRA 2022 divides blocks into high bleeding risk (deep, non-compressible, close to large vessels or the neuraxis) and low bleeding risk (superficial, compressible). ASRA advises applying neuraxial rules to deep plexus and deep peripheral blocks and judging superficial blocks by compressibility, vascularity and consequences of bleeding."
+      ],
+      "table": {
+        "head": ["Treat as neuraxial (deep)", "Intervals need not apply (superficial)"],
+        "rows": [
+          ["Lumbar plexus (psoas compartment), paravertebral, deep cervical plexus", "Axillary, interscalene, supraclavicular (operator experience and ultrasound assumed)"],
+          ["Proximal sciatic (parasacral, anterior, transgluteal), quadratus lumborum, infraclavicular", "Femoral, fascia iliaca, adductor canal, popliteal sciatic, ankle"],
+          ["Stellate ganglion, coeliac plexus, lumbar sympathetic", "Superficial cervical plexus, wrist and forearm blocks, TAP and rectus sheath (judge individually)"]
+        ]
+      }
+    },
+    {
+      "h": "Epidural haematoma: recognition and management",
+      "list": [
+        "**Presentation**: progressive motor and sensory block or failure of expected regression is the most common first sign; back pain (often severe, radicular) in about half; bladder or bowel dysfunction. Many present after catheter removal.",
+        "**Prevention in practice**: low-concentration epidural infusions so that motor block is abnormal by definition; motor score charted every 4 hours during infusion and for 24 hours after catheter removal; a written escalation protocol.",
+        "**Action**: stop the infusion; if there is no recovery of power within 4 hours, or there is back pain, obtain an immediate MRI; involve the spinal surgeon at the time of request, not after the result.",
+        "**Treatment**: surgical decompression. Neurological recovery correlates with the severity of the deficit at operation and the delay; outcomes are best when decompression is within 8 hours of symptom onset.",
+        "**Coagulation**: withhold antithrombotics, correct coagulopathy; reversal agents are appropriate here (vitamin K and prothrombin complex concentrate for warfarin, idarucizumab for dabigatran, andexanet or prothrombin complex concentrate for factor Xa inhibitors)."
+      ]
+    }
+  ],
+  "pearls": [
+    "Examiners like the 'catheter removal' question: the interval before removal equals the interval before insertion, and the dose after removal is delayed by at least 4 hours for LMWH and 6 hours for DOACs.",
+    "Twice-daily LMWH with an epidural catheter in situ is not recommended by ASRA; once-daily low-dose regimens are compatible.",
+    "Aspirin alone: proceed. Aspirin plus another antithrombotic: risk rises and the other drug's interval applies in full.",
+    "A normal INR 5 days after stopping warfarin is required for needle insertion; INR below 1.5 is the threshold for removing a catheter after warfarin has been started.",
+    "Be ready to defend a spinal outside guideline intervals in a specific patient (for example severe lung disease with hip fracture): state the benefit, the residual risk, consent, senior operator, single pass with a fine needle and enhanced neurological monitoring."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, evidence-based guidelines (fifth edition), Kopp et al., Reg Anesth Pain Med", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" },
+    { "name": "ASRA Pain Medicine guideline announcement and link to full text (fifth edition)", "year": "2025", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2025/01/31/regional-anesthesia-in-the-patient-receiving-antithrombotic-or-thrombolytic-therapy-american-society-of-regional-anesthesia-and-pain-medicine-evidence-based-guidelines-(fifth-edition)" },
+    { "name": "Joint ESAIC/ESRA guidelines: Regional anaesthesia in patients on antithrombotic drugs (Kietaibl et al., Eur J Anaesthesiol)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34980845/" },
+    { "name": "ESAIC/ESRA 2022 guideline full text PDF (ESRA)", "year": "2022", "url": "https://esraeurope.org/wp-content/uploads/2022/01/Regional-anaesthesia-in-patients-on-antithrombotic.4.pdf" },
+    { "name": "ASRA Pain Medicine fourth edition (Horlocker et al.), for comparison", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29561531/" }
+  ],
+  "videos": [
+    { "title": "ASRA anticoagulation guidelines for regional anaesthesia explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ASRA+anticoagulation+guidelines+regional+anesthesia+fifth+edition+2025", "kind": "search" },
+    { "title": "Neuraxial anaesthesia and anticoagulants: ESRA teaching", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ESRA+regional+anaesthesia+antithrombotic+drugs+guideline+2022", "kind": "search" }
+  ],
+  "reading": [
+    "ASRA Pain Medicine fifth edition guideline (Reg Anesth Pain Med 2025), especially the summary tables",
+    "ESAIC/ESRA 2022 joint guideline, tables on time intervals and on classification of block bleeding risk (open-access PDF on the ESRA website)",
+    "ASRA Pain Medicine problem-based learning discussion: regional anesthesia and pain procedures in anticoagulated patients (2025), open access on asra.com",
+    "Miller's Anesthesia, chapters on neuraxial anaesthesia and on patient blood management and coagulation",
+    "Moen V et al., Severe neurological complications after central neuraxial blockades in Sweden 1990-1999, Anesthesiology 2004"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient is on enoxaparin. When can you site an epidural, when can you remove the catheter, and when is the next dose?",
+      "framework": "Separate low-dose from high-dose regimens; give insertion, maintenance, removal and restart intervals; add renal function.",
+      "answer": [
+        "I first establish the dose, the time of the last injection, renal function and any other antithrombotic.",
+        "Low dose, for example enoxaparin 40 mg once daily: needle placement at least 12 hours after the last dose; 24 hours if creatinine clearance is below 30 mL/min.",
+        "High dose, 1 mg/kg twice daily or 1.5 mg/kg daily: at least 24 hours after the last dose.",
+        "With a catheter in place, once-daily low-dose LMWH is acceptable, with the first postoperative dose about 12 hours after needle placement. Twice-daily and high-dose regimens are not compatible with an indwelling catheter.",
+        "Removal: at least 12 hours after the last low dose, and the next dose not less than 4 hours after removal.",
+        "If high-dose LMWH is needed after surgery, remove the catheter first, wait 4 hours, and give it no sooner than 24 hours after needle placement.",
+        "After a bloody or traumatic tap I would delay the first dose to 24 hours and discuss with the surgeon. These figures are from the ASRA fifth edition and are consistent with ESAIC/ESRA 2022."
+      ],
+      "pitfalls": [
+        "Giving a single '12 hours' answer without asking the dose",
+        "Forgetting catheter removal and renal function"
+      ],
+      "followups": [
+        "Would anti-Xa monitoring change your timing?",
+        "What if the patient is also on aspirin 75 mg?",
+        "What neurological monitoring would you prescribe for the ward?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in the 2025 ASRA guidelines on regional anaesthesia and antithrombotic therapy?",
+      "framework": "State that the fifth edition exists, then four or five concrete changes and what stayed the same.",
+      "answer": [
+        "The fifth edition, by Kopp and colleagues, was published online in Regional Anesthesia and Pain Medicine in January 2025, replacing the 2018 fourth edition.",
+        "First, the terminology has moved from prophylactic and therapeutic to low dose and high dose, in line with the 2022 ESAIC/ESRA guideline.",
+        "Second, direct oral anticoagulants now have dose-specific intervals: 72 hours for high doses, but 36 hours for low-dose apixaban and 24 hours for low-dose rivaroxaban, 30 hours with a creatinine clearance of 15-30 mL/min.",
+        "Third, laboratory thresholds are endorsed: a DOAC level below 30 ng/mL, or a drug-calibrated anti-Xa activity of 0.1 IU/mL or less, is accepted as no meaningful residual effect and allows earlier block.",
+        "Fourth, routine use of reversal agents solely to permit a neuraxial technique is not recommended.",
+        "Unchanged in principle: low-dose aspirin and NSAIDs are not contraindications; LMWH 12 and 24 hours; warfarin needs a normal INR; deep blocks follow neuraxial rules.",
+        "The practical limitation in India is that calibrated assays are rarely available, so we still depend on time and renal function."
+      ],
+      "pitfalls": [
+        "Quoting the 2018 figure of 72 hours for all DOAC doses as current",
+        "Claiming the changes are based on randomised trials"
+      ],
+      "followups": [
+        "How do the American and European documents differ?",
+        "Why are ASRA intervals longer than those in perioperative bleeding guidelines?",
+        "How would you update our departmental protocol?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "An 82-year-old woman with a fractured neck of femur, severe COPD on home oxygen and atrial fibrillation took apixaban 5 mg last night. The orthopaedic team wants to operate today. What is your anaesthetic plan?",
+      "framework": "Balance time-critical surgery against haematoma risk; lay out options and commit to one with safeguards.",
+      "answer": [
+        "Hip fracture surgery should be done within 36 hours; delaying 72 hours for a spinal causes more harm than it prevents.",
+        "She is on high-dose apixaban, last dose about 12-14 hours ago, and is elderly with probable renal impairment, so residual anticoagulation is likely. I check creatinine clearance, haemoglobin and a coagulation screen, and an apixaban level if our laboratory offers it.",
+        "Randomised trials (REGAIN and RAGA) show no outcome difference between spinal and general anaesthesia for hip fracture, so general anaesthesia is not a second-class option.",
+        "My plan: an ultrasound-guided fascia iliaca or femoral block, which is superficial and compressible and does not require an interval, followed by a careful general anaesthetic with a supraglottic airway or tube, lung-protective ventilation, short-acting agents and invasive pressure monitoring if indicated.",
+        "If her respiratory disease made general anaesthesia truly hazardous, a single-pass spinal with a fine pencil-point needle by a senior operator could be justified after documented discussion of the haematoma risk, ideally once a level below 30 ng/mL is shown or towards 48 hours; and with 4-hourly neurological observations.",
+        "I would not give prothrombin complex or andexanet just to enable a spinal.",
+        "Postoperatively: restart thromboprophylaxis with low-dose LMWH at about 6-12 hours and return to apixaban when surgical haemostasis is secure."
+      ],
+      "pitfalls": [
+        "Postponing surgery for 3 days",
+        "Presenting spinal anaesthesia as mandatory for COPD",
+        "Not offering a peripheral block"
+      ],
+      "followups": [
+        "Which blocks would you avoid in this patient and why?",
+        "What does the Association of Anaesthetists hip fracture guideline say about anticoagulated patients?",
+        "How would warfarin with an INR of 2.8 change your plan?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a departmental protocol for neuraxial blocks in patients on antithrombotic drugs?",
+      "framework": "Stakeholders, content, implementation, audit.",
+      "answer": [
+        "Form a small group: anaesthesia, haematology or medicine, cardiology, orthopaedics, obstetrics, nursing and pharmacy.",
+        "Adopt a single source, ASRA 2025 harmonised with ESAIC/ESRA 2022, and condense it into a one-page table of drug, dose, renal function, interval before block, interval before catheter removal and time to next dose.",
+        "Build it into the pre-anaesthetic clinic: a stop-date instruction sheet for patients in English, Hindi and local languages, and a prompt in the pre-operative checklist for the time of last dose.",
+        "Standardise ward care: low-concentration epidural solutions, a motor-block chart, a no-anticoagulant-without-anaesthetist rule while a catheter is in place (sticker on the drug chart), and a catheter removal checklist.",
+        "Define the emergency pathway: who to call, 24-hour MRI access or the referral hospital, and the spinal surgeon contact.",
+        "Train residents and nurses, launch through a departmental meeting, and audit compliance and incidents every 6-12 months; review when guidelines change."
+      ],
+      "pitfalls": [
+        "Describing only the table and not the ward and escalation systems",
+        "No audit loop"
+      ],
+      "followups": [
+        "How would you handle a surgeon who prescribes LMWH twice daily with an epidural in place?",
+        "What would you audit?",
+        "What if MRI is not available at night in your institute?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "icu-respiratory-failure-ards",
+  "domain": "icu",
+  "order": 3,
+  "title": "Acute respiratory failure and ARDS",
+  "priority": "must",
+  "summary": "Define ARDS by the Berlin and 2023 Global definitions, then defend an evidence-ranked management plan: low tidal volume, plateau and driving pressure limits, PEEP, prone positioning, selective neuromuscular blockade, steroids and VV-ECMO.",
+  "highYield": [
+    "Respiratory failure: type 1 (hypoxaemic, PaO2 below 60 mmHg) from V/Q mismatch, shunt, diffusion limitation or low inspired oxygen; type 2 (PaCO2 above 45-50 mmHg with acidosis) from pump failure or increased dead space.",
+    "**Berlin 2012**: onset within 1 week, bilateral opacities, not fully explained by cardiac failure or overload, PaO2/FiO2 300 or less on PEEP/CPAP of at least 5 cmH2O. Mild 200-300, moderate 100-200, severe 100 or less.",
+    "**Global definition 2023** (Matthay, AJRCCM 2024) adds: **HFNO at 30 L/min or more** qualifies; **SpO2/FiO2 315 or less** (with SpO2 97% or less) can replace blood gas; **lung ultrasound** can show bilateral opacities; resource-limited settings need neither PEEP nor a flow threshold.",
+    "Ventilation: **6 mL/kg predicted body weight** (range 4-8), **plateau 30 cmH2O or less**, **driving pressure below 15 cmH2O**, permissive hypercapnia (pH above about 7.20-7.25). ARMA (2000): mortality 31% versus 39.8%.",
+    "**Prone** for at least 12-16 h/day when PaO2/FiO2 is below 150 on FiO2 0.6 or more: PROSEVA (2013) 28-day mortality 16% versus 32.8%.",
+    "PEEP: higher PEEP in moderate-severe ARDS (ATS 2024 conditional; ESICM 2023 no recommendation either way); **no prolonged recruitment manoeuvres** (ART 2017 showed harm).",
+    "Neuromuscular blockade: ACURASYS (2010) positive, **ROSE (2019) neutral**. ESICM 2023 recommends against routine continuous infusion; ATS 2024 suggests it in early severe ARDS; SSC 2026 suggests intermittent boluses over infusion.",
+    "Corticosteroids: ATS 2024 conditional recommendation for ARDS; DEXA-ARDS (2020) dexamethasone 20 mg for 5 days then 10 mg for 5 days reduced mortality.",
+    "VV-ECMO (EOLIA criteria): PaO2/FiO2 below 50 for more than 3 h, or below 80 for more than 6 h, or pH below 7.25 with PaCO2 60 mmHg or more for more than 6 h despite optimisation including prone.",
+    "Do not use: routine high-frequency oscillation (OSCILLATE, OSCAR), ECCO2R outside trials (REST), liberal fluids (FACTT favours conservative strategy after shock resolves)."
+  ],
+  "deep": [
+    {
+      "h": "Classification and physiology of acute respiratory failure",
+      "table": {
+        "head": ["Mechanism", "A-a gradient", "Response to oxygen", "Examples"],
+        "rows": [
+          ["Low inspired oxygen / hypoventilation", "Normal", "Corrects", "Altitude; opioids, neuromuscular disease"],
+          ["V/Q mismatch", "Raised", "Corrects", "COPD, asthma, pulmonary embolism, pneumonia"],
+          ["Shunt", "Raised", "Poor response once shunt exceeds about 30%", "ARDS, lobar collapse, intracardiac shunt"],
+          ["Diffusion limitation", "Raised", "Corrects; worse on exertion", "Interstitial lung disease"],
+          ["Low mixed venous saturation", "Amplifies any of the above", "Variable", "Low cardiac output, anaemia"]
+        ]
+      },
+      "list": [
+        "Type 2 failure is 'won't breathe' (drive), 'can't breathe' (nerve, muscle, chest wall, airway resistance) or increased dead space. Alveolar gas equation and PaCO2 = k x VCO2 / alveolar ventilation should be at your fingertips.",
+        "Escalation ladder for hypoxaemic failure: conventional oxygen, **HFNO** (FLORALI 2015: fewer deaths at 90 days though the primary intubation outcome was not significant), NIV or helmet CPAP in selected patients, awake prone positioning (reduced intubation in COVID-19), then intubation. Delayed intubation of a failing patient is a recognised harm.",
+        "Monitor non-invasive support with respiratory rate, work of breathing, **ROX index** (SpO2/FiO2 divided by respiratory rate; 4.88 or more at 2, 6 or 12 h predicts HFNO success) and for NIV the HACOR score and expired tidal volume (above about 9.5 mL/kg predicts failure and possible self-inflicted lung injury)."
+      ]
+    },
+    {
+      "h": "ARDS: definition, causes and pathology",
+      "p": [
+        "ARDS is acute diffuse inflammatory lung injury with increased alveolar-capillary permeability, loss of aerated lung ('baby lung'), shunt and increased dead space. Pathology passes from exudative (diffuse alveolar damage, hyaline membranes) through proliferative to fibrotic phases. Direct causes are pneumonia, aspiration, contusion, inhalation and drowning; indirect causes are sepsis, pancreatitis, transfusion (TRALI), trauma and burns. In North-East India add scrub typhus, severe malaria, leptospirosis and influenza."
+      ],
+      "table": {
+        "head": ["Criterion", "Berlin 2012", "Global definition 2023"],
+        "rows": [
+          ["Timing", "Within 1 week of insult or new symptoms", "Unchanged"],
+          ["Imaging", "Bilateral opacities on chest radiograph or CT", "Chest radiograph, CT or **ultrasound** (bilateral B-lines and/or consolidations) by a trained operator"],
+          ["Origin of oedema", "Not fully explained by cardiac failure or fluid overload", "Unchanged"],
+          ["Oxygenation", "PaO2/FiO2 300 or less", "PaO2/FiO2 300 or less **or SpO2/FiO2 315 or less with SpO2 97% or less**"],
+          ["Support required", "PEEP or CPAP 5 cmH2O or more", "Three categories: non-intubated (HFNO 30 L/min or more, or NIV/CPAP 5 cmH2O or more), intubated, and a resource-limited variant with no PEEP or flow requirement"],
+          ["Severity (intubated)", "Mild 200-300, moderate 100-200, severe 100 or less", "Same bands; SpO2/FiO2 equivalents about 235-315, 148-235 and below 148"]
+        ]
+      },
+      "list": [
+        "Why the change matters: it recognises patients treated on HFNO, removes dependence on arterial gases and CT, and allows diagnosis in low-resource ICUs. The Kigali modification was the precursor.",
+        "Criticism: SpO2 is less accurate in shock and darker skin; more heterogeneity in trials; earlier labelling without proven treatment for non-intubated ARDS.",
+        "Phenotypes: hyper-inflammatory versus hypo-inflammatory sub-phenotypes (Calfee) respond differently to PEEP, fluids and simvastatin in retrospective analyses; ESICM 2023 says not yet for bedside use."
+      ]
+    },
+    {
+      "h": "Lung-protective ventilation",
+      "list": [
+        "Predicted body weight: men 50 + 0.91 x (height in cm - 152.4); women 45.5 + 0.91 x (height in cm - 152.4). Start at 6 mL/kg; go to 4-5 mL/kg if plateau exceeds 30 cmH2O.",
+        "**Plateau pressure 30 cmH2O or less** (end-inspiratory hold 0.5 s, no patient effort). **Driving pressure** = plateau - total PEEP = tidal volume / compliance; Amato (NEJM 2015) showed it was the ventilator variable most strongly associated with mortality; aim below 15 cmH2O.",
+        "Respiratory rate up to 30-35/min to control pH; accept hypercapnia unless raised intracranial pressure, severe pulmonary hypertension or RV failure.",
+        "Oxygen target: PaO2 55-80 mmHg or SpO2 88-95% in the ARDSNet protocol; the LOCO2 trial was stopped for safety signals with the lower conservative target, so avoid both extremes.",
+        "**Mechanical power** combines tidal volume, pressures, flow and rate into J/min: 0.098 x RR x VT x (peak pressure - half driving pressure). Values above about 17 J/min are associated with mortality in observational data. It is a concept for risk awareness, not a validated target.",
+        "Spontaneous breathing with strong effort can cause patient self-inflicted lung injury; monitor P0.1 and occlusion pressure and control effort early in severe disease.",
+        "Right ventricle: acute cor pulmonale occurs in about a fifth to a quarter of moderate-severe ARDS; limit plateau and driving pressure, treat hypercapnia and hypoxaemia, prone, and consider inhaled vasodilators as rescue (oxygenation improves, mortality does not)."
+      ]
+    },
+    {
+      "h": "PEEP, recruitment and prone positioning",
+      "p": [
+        "PEEP keeps recruited lung open but overdistends aerated lung and loads the right ventricle. The three large higher-versus-lower PEEP trials (ALVEOLI, LOVS, EXPRESS) showed no overall mortality difference; an individual-patient meta-analysis suggested benefit when PaO2/FiO2 was 200 or less. The ART trial (2017) of maximal recruitment with decremental PEEP titration increased mortality, which is why prolonged high-pressure recruitment manoeuvres are now recommended against by ESICM 2023 and ATS 2024, and why SSC 2026 recommends against incremental PEEP titration strategies."
+      ],
+      "list": [
+        "Practical PEEP setting: ARDSNet PEEP/FiO2 table as default; individualise by best compliance or lowest driving pressure in a decremental trial without extreme pressures; recruitment-to-inflation ratio or electrical impedance tomography where available; oesophageal pressure guidance did not improve outcome (EPVent-2).",
+        "**Prone positioning**: improves V/Q matching, homogenises transpulmonary pressure and unloads the right ventricle. PROSEVA criteria: PaO2/FiO2 below 150 with FiO2 0.6 or more and PEEP 5 or more after 12-24 h of stabilisation; sessions of about 16 h; continue until PaO2/FiO2 is 150 or more supine with PEEP 10 or less and FiO2 0.6 or less.",
+        "Contraindications are mostly relative: unstable spine, open chest or abdomen, raised intracranial pressure without monitoring, late pregnancy, massive haemoptysis. Complications: pressure injury (face, eyes), tube displacement, brachial plexus injury, line loss. A checklist-driven five-person turn prevents most.",
+        "Recommendation strength: ATS 2024 strong for prone in severe ARDS; ESICM 2023 recommends it for PaO2/FiO2 below 150; SSC 2026 suggests more than 12 h daily in sepsis-related moderate-severe ARDS."
+      ]
+    },
+    {
+      "h": "Adjuncts: what the trials and guidelines say",
+      "table": {
+        "head": ["Intervention", "Key evidence", "ESICM 2023", "ATS 2024"],
+        "rows": [
+          ["Neuromuscular blockade", "ACURASYS 2010: cisatracurium 48 h improved adjusted 90-day survival; ROSE 2019: no difference against light sedation", "Recommends against routine continuous infusion to reduce mortality", "Suggests use in early severe ARDS (conditional)"],
+          ["Corticosteroids", "Meduri regimens; DEXA-ARDS 2020 (mortality 21% versus 36%); COVID-19 RECOVERY", "Not addressed", "Suggests use (conditional)"],
+          ["Higher PEEP", "ALVEOLI, LOVS, EXPRESS; ART (harm with recruitment)", "No recommendation for or against; recommends against prolonged recruitment", "Suggests higher PEEP without recruitment manoeuvres in moderate-severe; strong against prolonged recruitment"],
+          ["VV-ECMO", "CESAR 2009; EOLIA 2018 (35% versus 46%, p 0.09; Bayesian reanalysis favourable)", "Recommends for severe ARDS meeting EOLIA criteria in experienced centres", "Suggests in selected severe ARDS (conditional)"],
+          ["ECCO2R", "REST 2021: no benefit, more adverse events", "Recommends against outside trials", "Not recommended"],
+          ["HFOV", "OSCILLATE (harm), OSCAR (no benefit)", "Not routine", "Strong against routine use (2017, unchanged)"],
+          ["Fluids", "FACTT 2006: conservative strategy gave more ventilator-free days", "Not addressed", "Not addressed"]
+        ]
+      },
+      "list": [
+        "Steroid practicalities: start early (within 14 days), exclude influenza where steroids may harm, watch glucose and secondary infection, and screen for strongyloides and tuberculosis in the Indian context.",
+        "Not beneficial: inhaled nitric oxide for mortality, surfactant, statins, beta-agonists (BALTI-2 harm), ketoconazole.",
+        "Refractory hypoxaemia sequence: confirm settings and exclude pneumothorax, plug or pulmonary embolism; deepen sedation and paralyse; optimise PEEP; prone; inhaled vasodilator as bridge; call the ECMO centre early rather than after a week of injurious ventilation."
+      ]
+    },
+    {
+      "h": "Supportive care, weaning and outcome",
+      "list": [
+        "Treat the cause: source control and antimicrobials; in this region send scrub typhus IgM, malaria antigen, leptospira serology, influenza PCR and consider tuberculosis.",
+        "Conservative fluid strategy once shock has resolved; early enteral nutrition; thromboprophylaxis; head-up position; light sedation when gas exchange allows; daily spontaneous breathing trial once FiO2 is 0.4 or less and PEEP 8 or less.",
+        "Tracheostomy timing is individual; early tracheostomy has not reduced mortality.",
+        "Outcome: hospital mortality in LUNG SAFE was about 35% in mild, 40% in moderate and 46% in severe ARDS, and the syndrome was under-recognised. Survivors have neuromuscular weakness, cognitive impairment and reduced quality of life (post-intensive care syndrome); lung function largely recovers within 6-12 months."
+      ]
+    }
+  ],
+  "pearls": [
+    "Tidal volume is set on predicted body weight from height, never actual weight; measure the patient.",
+    "Driving pressure is the examiner's favourite: it normalises tidal volume to the size of the functional lung.",
+    "The two interventions with clear mortality benefit are low tidal volume ventilation and prone positioning; everything else is conditional.",
+    "ROSE did not prove that paralysis is useless; it showed no benefit from routine early infusion when the control arm is lightly sedated. Paralysis remains appropriate for dyssynchrony, proning and refractory hypoxaemia.",
+    "Know the EOLIA entry criteria and that the trial was stopped early for futility with 28% crossover.",
+    "Under the Global definition a patient on HFNO at 40 L/min with SpO2/FiO2 of 200 and bilateral B-lines has ARDS without an arterial gas or CT."
+  ],
+  "guidelines": [
+    { "name": "Matthay MA et al. A New Global Definition of Acute Respiratory Distress Syndrome (AJRCCM)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/37487152/" },
+    { "name": "ESICM guidelines on ARDS: definition, phenotyping and respiratory support strategies", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37326646/" },
+    { "name": "American Thoracic Society: An Update on Management of Adult Patients with ARDS, clinical practice guideline", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38032683/" },
+    { "name": "Surviving Sepsis Campaign 2026 (ventilation and ARDS statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" },
+    { "name": "ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/" }
+  ],
+  "videos": [
+    { "title": "ARDS new global definition and ESICM 2023 guideline explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ARDS+global+definition+2023+ESICM+guideline+lecture", "kind": "search" },
+    { "title": "Prone positioning of the ventilated patient: step-by-step", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=prone+positioning+ventilated+patient+ICU+step+by+step+NEJM", "kind": "search" }
+  ],
+  "reading": [
+    "A New Global Definition of ARDS, open access on PubMed Central (PMC10870872)",
+    "StatPearls (NCBI Bookshelf): Acute Respiratory Distress Syndrome",
+    "Miller's Anesthesia, chapter on critical care: respiratory failure and mechanical ventilation",
+    "Tobin's Principles and Practice of Mechanical Ventilation, chapters on ARDS and prone positioning",
+    "BJA Education articles on ARDS and on prone ventilation"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Define ARDS. What is the new global definition and why was it needed?",
+      "framework": "Berlin first in four criteria, then the three additions of 2023, then advantages and criticisms.",
+      "answer": [
+        "ARDS is acute, diffuse, inflammatory lung injury causing non-cardiogenic pulmonary oedema, hypoxaemia and reduced compliance.",
+        "Berlin 2012 requires onset within a week, bilateral opacities, oedema not fully explained by cardiac failure or overload, and PaO2/FiO2 of 300 or less on at least 5 cmH2O of PEEP, graded mild, moderate and severe at 300, 200 and 100.",
+        "The Global definition, published in the AJRCCM in 2024 after a 2023 consensus, keeps timing and origin but changes three things.",
+        "First, patients on high-flow nasal oxygen at 30 L/min or more now qualify, creating a non-intubated ARDS category.",
+        "Second, SpO2/FiO2 of 315 or less with SpO2 97% or less can be used in place of an arterial gas.",
+        "Third, lung ultrasound can provide the imaging criterion, and in resource-limited settings neither PEEP nor a minimum flow is required.",
+        "It was needed because HFNO became standard during COVID-19, and because Berlin excluded most patients in low- and middle-income countries where gases, CT and ventilators are limited.",
+        "The concerns are greater heterogeneity, the inaccuracy of pulse oximetry in shock and darker skin, and operator dependence of ultrasound."
+      ],
+      "pitfalls": [
+        "Forgetting the PEEP requirement in Berlin.",
+        "Saying pulmonary artery wedge pressure is part of the definition; that was the 1994 AECC definition."
+      ],
+      "followups": [
+        "How does SpO2/FiO2 map to severity?",
+        "What ultrasound findings distinguish ARDS from cardiogenic oedema?",
+        "What are ARDS sub-phenotypes?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 38-year-old woman, 160 cm tall, with scrub typhus is ventilated on FiO2 0.9 and PEEP 10 with PaO2 62 mmHg and plateau pressure 34 cmH2O on a tidal volume of 450 mL. How will you manage her?",
+      "framework": "Calculate, correct the ventilator, then escalate in evidence order, alongside cause-specific treatment.",
+      "answer": [
+        "Her predicted body weight is about 52 kg, so 450 mL is 8.6 mL/kg; PaO2/FiO2 is about 69, which is severe ARDS, and plateau and driving pressure of 24 are both too high.",
+        "I reduce tidal volume to 6 mL/kg, about 310 mL, and further to 4-5 mL/kg if plateau stays above 30, raising the rate to about 30 and accepting hypercapnia with pH above 7.20.",
+        "I ensure deep sedation and synchrony, and give a neuromuscular blocker for the first 24-48 hours because she is severely hypoxaemic and will need to be turned.",
+        "I reassess PEEP using the higher PEEP/FiO2 table or a decremental trial looking for the lowest driving pressure, without prolonged recruitment manoeuvres.",
+        "With PaO2/FiO2 below 150 I prone her for 16 hours a day using a team checklist, starting today.",
+        "I treat the cause: intravenous doxycycline with azithromycin for severe scrub typhus, and look for co-infection.",
+        "I run a conservative fluid strategy once perfusion is adequate, check an echo for acute cor pulmonale, and consider dexamethasone after weighing infection risk.",
+        "If after optimisation and proning she still has PaO2/FiO2 below 80 for six hours or below 50 for three hours, or uncontrolled acidosis, I refer for VV-ECMO."
+      ],
+      "pitfalls": [
+        "Using actual body weight.",
+        "Reaching for nitric oxide or recruitment manoeuvres before proning.",
+        "Forgetting specific antimicrobial therapy."
+      ],
+      "followups": [
+        "How do you measure plateau pressure correctly?",
+        "What are the complications of proning?",
+        "How would pregnancy alter your plan?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Do you use neuromuscular blocking agents in ARDS? Justify your practice against the trials.",
+      "framework": "Physiological rationale, ACURASYS versus ROSE, guideline positions, then your selective practice.",
+      "answer": [
+        "The rationale is to abolish dyssynchrony and strong inspiratory effort, lower transpulmonary pressure swings, reduce oxygen consumption and possibly inflammation.",
+        "ACURASYS in 2010 gave cisatracurium for 48 hours in patients with PaO2/FiO2 below 150 and found better adjusted 90-day survival and less barotrauma, with deep sedation in both arms.",
+        "ROSE in 2019, a larger trial, compared early cisatracurium with usual care using lighter sedation and higher PEEP, and found no difference in 90-day mortality, about 42-43% in both arms.",
+        "The difference is the control arm: when the alternative is light sedation, routine paralysis adds nothing, and it prevents mobilisation and may add cardiovascular events.",
+        "Guidelines reflect this: ESICM 2023 recommends against routine continuous infusion; ATS 2024 suggests it for early severe ARDS; SSC 2026 prefers intermittent boluses.",
+        "My practice is selective: bolus doses for intubation and proning, and a short infusion, reviewed daily and usually under 48 hours, for PaO2/FiO2 below 100-150 with dyssynchrony or injurious effort despite sedation, plateau pressure I cannot otherwise control, or raised intracranial pressure.",
+        "I use cisatracurium or atracurium, monitor train-of-four to one or two twitches, ensure sedation and analgesia are adequate before paralysis, and protect eyes and pressure areas."
+      ],
+      "pitfalls": [
+        "Saying ROSE proved harm.",
+        "Paralysing without ensuring amnesia and analgesia."
+      ],
+      "followups": [
+        "Why cisatracurium rather than vecuronium in ICU?",
+        "What is the link between relaxants and ICU-acquired weakness?",
+        "How do you monitor depth of sedation in a paralysed patient?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do the latest ARDS guidelines say about steroids and ECMO?",
+      "framework": "Name the two guidelines, give each recommendation with its strength, then the trials behind them and practical cautions.",
+      "answer": [
+        "There are two current documents: the ESICM 2023 guideline and the ATS 2024 update.",
+        "On steroids, ATS 2024 makes a conditional recommendation to use corticosteroids in ARDS, based on meta-analysis showing lower mortality and more ventilator-free days; ESICM 2023 did not cover drugs.",
+        "The best-known trial is DEXA-ARDS: dexamethasone 20 mg daily for five days then 10 mg for five days in established moderate-severe ARDS reduced 60-day mortality.",
+        "Cautions are to start within two weeks, avoid in influenza, and monitor glucose, weakness and secondary infection; in India I would consider tuberculosis and strongyloides.",
+        "On ECMO, both suggest or recommend VV-ECMO for selected severe ARDS in experienced centres, using EOLIA criteria.",
+        "EOLIA showed 60-day mortality of 35% versus 46% with a p value of 0.09 and substantial rescue crossover; a Bayesian reanalysis and meta-analysis with CESAR support a real benefit.",
+        "Both recommend against extracorporeal CO2 removal outside trials after the REST trial.",
+        "The Surviving Sepsis Campaign 2026 guideline is consistent, suggesting VV-ECMO when conventional ventilation fails in centres with the infrastructure."
+      ],
+      "pitfalls": [
+        "Calling the steroid recommendation strong.",
+        "Not knowing the EOLIA thresholds."
+      ],
+      "followups": [
+        "What ventilator settings do you use on ECMO?",
+        "Who should not be offered ECMO?",
+        "Where is the nearest ECMO centre and how would you transfer?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you introduce a prone-positioning protocol in an ICU that has never done it?",
+      "framework": "Case for change, protocol content, training, safety monitoring and audit.",
+      "answer": [
+        "I would present the PROSEVA data and current guidelines at a unit meeting to get agreement from intensivists, nursing leads and physiotherapy.",
+        "I would write a one-page protocol: inclusion (PaO2/FiO2 below 150 on FiO2 0.6 or more after optimisation), contraindications, session length of 16 hours and stopping criteria.",
+        "A pre-turn checklist: tube secured and depth noted, eyes lubricated and taped, feeds paused and stomach aspirated, lines and drains positioned, pressure-area dressings, deep sedation and relaxant given, ECG leads moved to the back.",
+        "A five-person turn with the airway doctor at the head leading, using the bedsheet 'envelope' technique, then swimmer's position with two-hourly head and arm changes.",
+        "Simulation training on a manikin for every nursing shift, with a short video, before the first patient.",
+        "Low-cost aids: pillows and gel pads; no special bed is needed.",
+        "Audit: proportion of eligible patients proned, hours achieved, pressure injuries, unplanned extubation and line loss, reported monthly.",
+        "Review after the first ten cases and adjust."
+      ],
+      "pitfalls": [
+        "Presenting proning as a rescue therapy for day 7.",
+        "Ignoring nursing workload and pressure-injury prevention."
+      ],
+      "followups": [
+        "How do you manage cardiac arrest in the prone patient?",
+        "Can you feed enterally in the prone position?"
+      ]
+    }
+  ]
+}

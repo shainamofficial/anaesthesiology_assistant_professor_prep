@@ -1,0 +1,221 @@
+{
+  "id": "subspec-obs-hypertensive",
+  "domain": "subspec",
+  "order": 2,
+  "title": "Pre-eclampsia, eclampsia and HELLP",
+  "priority": "must",
+  "summary": "Define pre-eclampsia by current criteria, control blood pressure and seizures with numbers and regimens, justify neuraxial block against a platelet count using the SOAP 2021 consensus, and run a safe GA when you must.",
+  "highYield": [
+    "Pre-eclampsia: new hypertension (140/90 mmHg or more) after 20 weeks with proteinuria or maternal organ dysfunction; proteinuria is not mandatory (ACOG; ISSHP 2021, which also accepts uteroplacental dysfunction).",
+    "Severe hypertension is 160/110 mmHg or more and is an emergency: treat within 30-60 min (ACOG) to prevent intracerebral haemorrhage, the leading cause of death in pre-eclampsia.",
+    "First-line agents: IV labetalol 20 mg then 40 mg then 80 mg at 10-minute intervals (maximum 300 mg), oral nifedipine 10 mg repeated at 20 min, or IV hydralazine 5-10 mg.",
+    "Magnesium sulphate: 4 g IV over 15-20 min then 1 g/h (Zuspan), or 4 g IV plus 10 g IM then 5 g IM every 4 h (Pritchard); continue 24 h after delivery or the last seizure. Recurrent seizure: further 2 g IV.",
+    "Therapeutic magnesium 2-3.5 mmol/L; patellar reflexes are lost at about 3.5-5 mmol/L, respiratory depression above 5 mmol/L, cardiac arrest above about 12 mmol/L. Antidote: 10 mL of 10% calcium gluconate IV slowly.",
+    "SOAP 2021: with a platelet count of 70,000 per microlitre or more and no other coagulopathy the risk of spinal epidural haematoma is very low and neuraxial block is reasonable; 50,000-70,000 is an individual risk-benefit decision; below 50,000 generally avoid.",
+    "HELLP: haemolysis, AST or ALT more than twice normal, platelets below 100,000; platelets can fall fast, so the count should be recent (within about 6 h) and the trend matters. Check before catheter removal too.",
+    "Spinal anaesthesia is safe in severe pre-eclampsia and produces less hypotension than in healthy parturients; start vasopressors at lower doses.",
+    "GA risks: difficult airway from oedema, pressor response to laryngoscopy causing intracranial haemorrhage, and magnesium potentiating non-depolarising relaxants.",
+    "Avoid ergometrine; restrict fluids (about 80 mL/h total in severe disease, NICE NG133); eclampsia can occur postpartum, and blood pressure peaks on days 3-6."
+  ],
+  "deep": [
+    {
+      "h": "Definitions and classification",
+      "table": {
+        "head": ["Entity", "Definition"],
+        "rows": [
+          ["Chronic hypertension", "Present before pregnancy or before 20 weeks"],
+          ["Gestational hypertension", "New hypertension at or after 20 weeks without proteinuria or organ dysfunction"],
+          ["Pre-eclampsia", "Gestational hypertension plus one or more of: proteinuria (300 mg/24 h or more, protein:creatinine ratio 30 mg/mmol or 0.3 mg/mg or more), renal impairment, liver involvement, thrombocytopenia, neurological features, pulmonary oedema; ISSHP adds uteroplacental dysfunction (fetal growth restriction, abnormal Doppler, angiogenic imbalance)"],
+          ["Severe features (ACOG)", "BP 160/110 or more, platelets below 100,000, transaminases twice normal or severe right upper quadrant pain, creatinine above 1.1 mg/dL or doubling, pulmonary oedema, new headache unresponsive to medication, visual disturbance"],
+          ["Eclampsia", "Generalised tonic-clonic seizures in pre-eclampsia not attributable to another cause; may precede hypertension or proteinuria"],
+          ["HELLP", "Haemolysis (LDH 600 IU/L or more, schistocytes, bilirubin), elevated liver enzymes, platelets below 100,000 (Tennessee); Mississippi class 1 at or below 50,000, class 2 50,000-100,000, class 3 100,000-150,000"]
+        ]
+      },
+      "p": [
+        "Pathogenesis is two-stage: abnormal spiral artery remodelling and placental ischaemia, then release of anti-angiogenic factors (sFlt-1, soluble endoglin) with reduced PlGF causing systemic endothelial dysfunction. This explains the vasoconstricted, volume-contracted, leaky circulation. The sFlt-1/PlGF ratio is now used to rule out disease. Prevention: aspirin 75-150 mg at night from 12 weeks in high-risk women (ASPRE trial used 150 mg) and calcium where dietary intake is low, which is relevant in India."
+      ]
+    },
+    {
+      "h": "Blood pressure control",
+      "p": [
+        "The aim is to prevent stroke, not to normalise pressure: target below 160/110 acutely, and about 135/85 for ongoing control (NICE NG133; CHAP trial 2022 supports treating mild chronic hypertension to below 140/90). Avoid precipitous falls, which compromise uteroplacental flow."
+      ],
+      "table": {
+        "head": ["Drug", "Acute dose", "Notes"],
+        "rows": [
+          ["Labetalol", "IV 20 mg, then 40 mg, then 80 mg every 10 min to a maximum of 300 mg; or infusion 1-2 mg/min; oral 200 mg", "Avoid in asthma, heart failure, bradycardia; neonatal bradycardia and hypoglycaemia"],
+          ["Nifedipine (immediate release, oral)", "10 mg, repeat 10-20 mg after 20 min", "Useful without IV access; not sublingual; safe with magnesium in practice"],
+          ["Hydralazine", "IV 5-10 mg every 20 min, maximum 20-30 mg", "Reflex tachycardia, unpredictable hypotension; consider small fluid bolus"],
+          ["Refractory", "GTN infusion (especially with pulmonary oedema), nicardipine infusion; sodium nitroprusside only briefly", "Involve critical care; arterial line"]
+        ]
+      }
+    },
+    {
+      "h": "Magnesium sulphate",
+      "p": [
+        "The Collaborative Eclampsia Trial (1995) showed magnesium superior to diazepam and phenytoin for preventing recurrent seizures; Magpie (2002) showed that prophylaxis more than halves the risk of eclampsia in pre-eclampsia. Mechanisms: cerebral vasodilatation, NMDA antagonism, membrane stabilisation and calcium antagonism at the neuromuscular junction.",
+        "It is excreted renally: with oliguria (under 100 mL in 4 h) or rising creatinine, reduce or stop the maintenance dose and measure levels. Clinical monitoring (patellar reflex, respiratory rate above 12/min, urine output, SpO2) is sufficient in most women. Low-dose regimens (for example the Dhaka regimen) are used in South Asia for smaller women, with limited comparative data.",
+        "Anaesthetic implications: potentiation and prolongation of non-depolarising block (reduce dose, monitor, sugammadex effective for rocuronium); suxamethonium onset is not meaningfully affected and fasciculations may be absent; blunts the pressor response; mild uterine relaxation and possible increased bleeding; do not stop the infusion for caesarean section."
+      ]
+    },
+    {
+      "h": "Neuraxial anaesthesia and the platelet question",
+      "p": [
+        "Early epidural analgesia in labour is beneficial: it reduces catecholamines and blood pressure and provides a route for operative delivery without GA. For caesarean section, single-shot spinal is appropriate even in severe disease; hypotension is less frequent and vasopressor requirements lower than in normotensive women, and neonatal outcomes are similar to epidural.",
+        "The SOAP interdisciplinary consensus statement (Bauer, Anesthesia & Analgesia 2021) pooled published cases: the upper bound of haematoma risk at 70,000 per microlitre or above is very low, so neuraxial block is reasonable if there is no additional risk factor (falling count, coagulopathy, antiplatelet or anticoagulant therapy, clinical bleeding). Between 50,000 and 70,000 the decision balances airway and GA risk; below 50,000 the risk is probably unacceptable. In HELLP, the rate of fall matters as much as the absolute count, and coagulation tests are needed only if platelets are below 100,000 or there is abruption or liver dysfunction.",
+        "Practical points: most experienced operator, single-shot spinal preferred to epidural at borderline counts, midline approach, check the count before removing a catheter, and hourly lower limb neurological observations until block regression. Thromboelastography may support but does not replace judgement."
+      ]
+    },
+    {
+      "h": "General anaesthesia in severe pre-eclampsia",
+      "list": [
+        "Indications: coagulopathy or platelets too low, pulmonary oedema with hypoxia, reduced consciousness after eclampsia, abruption with fetal compromise, failed block.",
+        "Airway: expect oedema and bleeding; smaller tube (6.0-6.5 mm), videolaryngoscope, senior operator, follow OAA/DAS 2015.",
+        "Obtund the pressor response, which can exceed systolic 200 mmHg and cause intracranial haemorrhage: remifentanil 1 microgram/kg or alfentanil 10-25 micrograms/kg, plus labetalol 10-20 mg increments or esmolol 1-1.5 mg/kg; magnesium bolus 30-40 mg/kg and lignocaine 1.5 mg/kg are alternatives. Tell the neonatologist about opioid use.",
+        "Arterial line before induction when BP is labile or above 160/110 despite treatment.",
+        "Induction with propofol; rocuronium at reduced maintenance dosing with monitoring because of magnesium.",
+        "Equal care at extubation: the pressor response recurs; treat BP before emergence and extubate awake.",
+        "Oxytocin by slow injection and infusion; no ergometrine; carboprost if needed."
+      ]
+    },
+    {
+      "h": "Eclampsia and other crises",
+      "list": [
+        "Eclamptic fit: call for help, left lateral, oxygen, protect from injury; most seizures self-terminate within 1-2 minutes. Give magnesium 4 g IV over 5-15 min then infusion; a further 2 g for recurrence. Benzodiazepine or thiopentone only for refractory seizures, with airway control.",
+        "Control BP, stabilise the mother, then deliver: fetal bradycardia during the fit usually recovers and is not an indication for immediate caesarean under unprepared GA.",
+        "Differential for atypical or refractory seizures: intracranial haemorrhage, cerebral venous thrombosis, PRES, local anaesthetic toxicity, hypoglycaemia, hyponatraemia: image if focal signs or failure to recover.",
+        "Pulmonary oedema: sit up, oxygen or NIV, furosemide 20-40 mg IV, GTN infusion, fluid restriction; it most often occurs postpartum with fluid mobilisation.",
+        "HELLP complications: subcapsular liver haematoma and rupture (epigastric or shoulder pain with shock), DIC, abruption, acute kidney injury. Platelet transfusion if below 50,000 before caesarean or below 20,000 before vaginal birth, or if bleeding."
+      ]
+    },
+    {
+      "h": "Postpartum care",
+      "list": [
+        "Level 2 (HDU) care for severe disease: hourly observations, strict fluid balance, magnesium for 24 h.",
+        "One-third or more of eclampsia occurs postpartum, some after 48 h; BP peaks on days 3-6, so do not discharge early without a plan.",
+        "Antihypertensives compatible with breastfeeding: labetalol, nifedipine, enalapril (NICE NG133); avoid methyldopa postpartum (depression).",
+        "NSAIDs: ACOG does not restrict them for postpartum analgesia in hypertensive disorders; avoid with acute kidney injury, low platelets or uncontrolled BP.",
+        "Thromboprophylaxis once haemostasis and platelet count allow; observe neuraxial timing rules (ASRA).",
+        "Long-term: counsel about recurrence and a roughly doubled lifetime cardiovascular risk; the ESC 2025 pregnancy guideline now emphasises follow-up after adverse pregnancy outcomes."
+      ]
+    }
+  ],
+  "pearls": [
+    "The commonest cause of death is intracerebral haemorrhage from uncontrolled systolic pressure, and the most dangerous moments are laryngoscopy and extubation.",
+    "A single platelet count is a snapshot: in HELLP ask for the trend and repeat within 6 h of the block.",
+    "Magnesium toxicity presents first as loss of reflexes: check them before each IM dose in the Pritchard regimen.",
+    "Diastolic pressure does not need to be below 90: over-treatment reduces placental perfusion.",
+    "Oliguria in pre-eclampsia is usually tolerated; fluid challenges cause pulmonary oedema."
+  ],
+  "guidelines": [
+    { "name": "SOAP Interdisciplinary Consensus Statement on Neuraxial Procedures in Obstetric Patients With Thrombocytopenia", "year": "2021", "url": "https://soap.memberclicks.net/assets/docs/Consensus/SOAP%20Consensus%20Statement%20Thrombocytopenia%202021.pdf" },
+    { "name": "ISSHP classification, diagnosis and management recommendations for the hypertensive disorders of pregnancy", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/35066406/" },
+    { "name": "NICE NG133 Hypertension in pregnancy: diagnosis and management", "year": "2019", "url": "https://www.nice.org.uk/guidance/ng133" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for severe pre-eclampsia and eclampsia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+severe+pre-eclampsia+eclampsia+lecture", "kind": "search" },
+    { "title": "SOAP thrombocytopenia consensus statement neuraxial", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=SOAP+consensus+thrombocytopenia+neuraxial+obstetric", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapter on hypertensive disorders",
+    "ACOG Practice Bulletin 222: Gestational Hypertension and Preeclampsia (2020)",
+    "The Magpie Trial (Lancet 2002) and the Collaborative Eclampsia Trial (Lancet 1995)",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on pre-eclampsia",
+    "StatPearls (NCBI Bookshelf): Eclampsia; HELLP syndrome"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 26-year-old primigravida at 34 weeks with BP 170/114, headache and a platelet count of 82,000 needs an urgent caesarean section. How will you anaesthetise her?",
+      "framework": "Stabilise first, risk-assess the platelet count against the SOAP consensus, choose and justify the technique, plan postpartum care.",
+      "answer": [
+        "This is severe pre-eclampsia, possibly evolving HELLP: I stabilise before theatre unless there is immediate fetal or maternal threat.",
+        "Lower BP to below 160/110 with IV labetalol 20 mg increments or oral nifedipine; load magnesium 4 g over 15-20 min then 1 g/h; restrict fluids; send repeat platelets, liver enzymes, creatinine and, as platelets are below 100,000, a coagulation screen.",
+        "I ask when the count was taken and what the previous count was: 82,000 and stable with normal coagulation is above the SOAP 2021 threshold of 70,000, so I would offer a single-shot spinal by an experienced operator.",
+        "Spinal with 10 mg hyperbaric bupivacaine plus fentanyl and morphine; phenylephrine infusion started at a low rate because these women need less; minimal fluid.",
+        "If the count is falling rapidly, below about 50,000, or coagulation is abnormal, I choose GA with arterial line, remifentanil or alfentanil plus labetalol to blunt the pressor response, a videolaryngoscope and a small tube.",
+        "Oxytocin slowly; no ergometrine. Postoperatively HDU, magnesium for 24 h, hourly neurological observations of the legs, platelets rechecked, thromboprophylaxis timed to the block.",
+        "I document the risk-benefit discussion with the patient."
+      ],
+      "pitfalls": [
+        "Quoting a rigid cut-off of 100,000 or 80,000 without reference to trend and the SOAP consensus.",
+        "Rushing to theatre with BP 170/114 untreated."
+      ],
+      "followups": [
+        "The repeat count 4 hours later is 58,000: does your plan change?",
+        "How do you blunt the hypertensive response to intubation?",
+        "She develops a headache and leg weakness 8 hours after the spinal: what do you do?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Tell me about magnesium sulphate in pre-eclampsia: regimens, monitoring and its interaction with your anaesthetic.",
+      "framework": "Indication and evidence, regimen, monitoring and toxicity, anaesthetic interactions.",
+      "answer": [
+        "It is the drug of choice to treat and prevent eclamptic seizures: superior to diazepam and phenytoin in the Collaborative Eclampsia Trial, and it more than halved eclampsia in the Magpie trial.",
+        "IV regimen: 4 g over 15-20 min, then 1 g/h for 24 h after delivery or the last fit. IM (Pritchard): 4 g IV plus 5 g in each buttock, then 5 g IM every 4 h, useful where infusion pumps are scarce.",
+        "Recurrent seizure: further 2 g IV; consider levels and other diagnoses.",
+        "Monitor reflexes, respiratory rate, urine output and SpO2; measure levels in renal impairment. Therapeutic range 2-3.5 mmol/L; reflexes lost from about 3.5-5, respiratory depression above 5, arrest above about 12 mmol/L.",
+        "Toxicity: stop the infusion, support ventilation, give 10 mL of 10% calcium gluconate over 10 minutes.",
+        "Anaesthetic relevance: prolongs non-depolarising block, so I reduce doses and use a nerve stimulator; attenuates the pressor response; mild tocolysis and vasodilatation; continue the infusion through caesarean section.",
+        "It also provides fetal neuroprotection before 30-32 weeks."
+      ],
+      "pitfalls": [
+        "Mixing up mmol/L, mEq/L and mg/dL.",
+        "Stopping magnesium during surgery."
+      ],
+      "followups": [
+        "How does magnesium prevent seizures?",
+        "Would you use sugammadex in this patient?",
+        "What is the Dhaka regimen?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are called to the labour ward: a woman 2 hours after a normal delivery is having a generalised seizure. Take me through your management.",
+      "framework": "Immediate ABC and seizure control, treat as eclampsia until proven otherwise, differential, ongoing care.",
+      "answer": [
+        "Call for help and the eclampsia box; left lateral position, high-flow oxygen, suction, IV access, monitoring, check glucose.",
+        "Treat as eclampsia: magnesium 4 g IV over 5-15 min then 1 g/h; most fits stop spontaneously, and I do not reach for diazepam first.",
+        "If seizures persist or recur: further 2 g magnesium, then a benzodiazepine or propofol with intubation, and urgent CT or MRI.",
+        "Measure BP and treat 160/110 or more with labetalol or hydralazine.",
+        "Actively exclude other causes: was there an epidural (local anaesthetic toxicity or total spinal), haemorrhage with hypoxia, amniotic fluid embolism, intracranial haemorrhage, cerebral venous thrombosis, hyponatraemia from prolonged oxytocin, epilepsy.",
+        "Bloods: FBC, platelets, LFT, creatinine, electrolytes, coagulation, magnesium if renal impairment; urine protein.",
+        "Transfer to HDU, strict fluid balance, magnesium for 24 h, and a debrief with the family and team."
+      ],
+      "pitfalls": [
+        "Assuming eclampsia cannot happen postpartum or without prior hypertension.",
+        "Not considering local anaesthetic toxicity when an epidural is in place."
+      ],
+      "followups": [
+        "What are the features of PRES on imaging?",
+        "When would you intubate?",
+        "How would you manage hyponatraemic seizures after prolonged oxytocin?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What does the SOAP consensus say about neuraxial anaesthesia in thrombocytopenia, and how has it changed your practice?",
+      "framework": "What it is, the thresholds, the caveats, practical application.",
+      "answer": [
+        "It is a 2021 interdisciplinary consensus led by SOAP with ASRA, ACOG, SMFM and haematology input, based on a systematic review of reported neuraxial procedures in thrombocytopenic parturients.",
+        "With platelets at or above 70,000 per microlitre and no other risk factor, the risk of spinal epidural haematoma is likely very low and it is reasonable to proceed.",
+        "Between 50,000 and 70,000 there is no blanket rule: weigh aetiology, trend, airway and GA risk, urgency and the type of block. Below 50,000 there are too few data and the risk probably outweighs benefit in most cases.",
+        "Aetiology matters: gestational thrombocytopenia and ITP have preserved platelet function; in HELLP the count may be falling and there may be coagulopathy.",
+        "It has moved practice from the older 80,000-100,000 cut-offs and reduced unnecessary GAs; I no longer request routine platelet counts in healthy parturients, in line with ASA guidance.",
+        "The numbers are derived from small denominators with wide confidence intervals, so the document supports individualised decisions rather than guaranteeing safety."
+      ],
+      "pitfalls": [
+        "Presenting 70,000 as a guarantee of safety or as applying to patients on anticoagulants."
+      ],
+      "followups": [
+        "How long after prophylactic and therapeutic LMWH can you site a block?",
+        "How would you recognise and manage an epidural haematoma?"
+      ]
+    }
+  ]
+}

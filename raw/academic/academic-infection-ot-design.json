@@ -1,0 +1,286 @@
+{
+  "id": "academic-infection-ot-design",
+  "domain": "academic",
+  "order": 14,
+  "title": "OT design, infection control and occupational hazards",
+  "priority": "should",
+  "summary": "Know the zoning and ventilation numbers used in India, how anaesthesia equipment is decontaminated, the biomedical waste colour code, the needle-stick drill, and the hazards of the job including waste gases, radiation, burnout and substance misuse.",
+  "highYield": [
+    "OT zoning: **protective** (reception, changing), **clean** (pre-op holding, recovery, stores), **sterile or aseptic** (operating room, scrub, sterile store) and **disposal** (dirty corridor, sluice). Traffic, air and pressure flow from clean to dirty.",
+    "NABH Revised Guidelines for Air Conditioning in Operation Theatres (2018): minimum **20 air changes per hour** with **4 fresh-air changes**, positive pressure of at least **2.5 Pa** relative to adjoining areas at all times, temperature **21 plus or minus 3 degrees C** (18 plus or minus 2 for joint replacement), relative humidity 20 to 60%, HEPA filtration 99.97% efficient at 0.3 micron for Type A (super-speciality) theatres.",
+    "Laminar (ultraclean) airflow: WHO 2016 surgical site infection guidelines give a conditional recommendation **against** using it to reduce SSI in arthroplasty; registry data did not confirm the benefit seen in Charnley-era studies.",
+    "Spaulding classification: critical items (enter sterile tissue) need sterilisation; semi-critical (touch mucosa: laryngoscope blades, bronchoscopes, LMAs) need at least high-level disinfection; non-critical (intact skin: BP cuffs, cables) need low-level disinfection.",
+    "Breathing circuits: a new heat-and-moisture-exchanging filter for every patient; with a filter the circuit may be reused per departmental policy and manufacturer advice, and changed if visibly soiled or after an infectious case.",
+    "Bio-Medical Waste Management Rules 2016 (amended 2018, 2019): **yellow** (anatomical, soiled, expired drugs, cytotoxic: incineration), **red** (contaminated recyclable plastics: autoclave then recycle), **white translucent puncture-proof** (metal sharps), **blue** (glass, vials, ampoules, metallic implants). Untreated waste is not stored beyond 48 hours.",
+    "Needle-stick transmission risk per percutaneous exposure: HBV 6 to 30% in the non-immune (depends on e-antigen status), HCV about 1.8% in older CDC estimates, HIV about 0.3%.",
+    "HIV post-exposure prophylaxis: start as early as possible, ideally within 2 hours and not later than 72 hours, three-drug regimen for 28 days as per current NACO guidance; baseline and follow-up serology.",
+    "Waste anaesthetic gas limits (US NIOSH recommended): nitrous oxide 25 ppm time-weighted average; halogenated agents 2 ppm ceiling, 0.5 ppm when used with nitrous oxide. India has no statutory limit; scavenging plus adequate air changes is the control.",
+    "Radiation: AERB occupational limit 20 mSv per year averaged over five years (not more than 30 mSv in any single year), fetus 1 mSv after declaration of pregnancy; protect by time, distance (inverse square law) and shielding; wear the TLD badge under the apron.",
+    "Anaesthesiologists have ready access to opioids and propofol; substance use disorder, burnout and suicide are recognised occupational risks that a department must plan for, not hide."
+  ],
+  "deep": [
+    {
+      "h": "Layout and zoning of an OT complex",
+      "list": [
+        "Location: close to ICU, emergency, CSSD and blood centre; away from general traffic; often the top floor or a separate wing.",
+        "Four zones with unidirectional flow of staff, patients and material. Clean and dirty corridors (double-corridor or 'race-track' design) keep sterile supplies and waste apart; where only one corridor exists, sealed containers and timing achieve separation.",
+        "Each operating room: commonly about 40 to 60 square metres for general work, larger for cardiac, neuro, hybrid and robotic theatres; seamless antistatic flooring with coved skirting, washable walls, flush fittings, pendant-mounted services, pass-through hatches, UPS-backed isolated electrical supply, at least two oxygen outlets, vacuum, medical air and scavenging.",
+        "Support areas: pre-operative holding or block room, induction room where used, PACU with about 1.5 to 2 beds per theatre, scrub area, sterile store, equipment store, sluice, staff rooms, and a teaching or simulation room in a teaching institute.",
+        "Modular theatres use prefabricated panels with integrated laminar ceiling, controls and pendants: quicker to commission and easier to clean, but they still depend on a correctly designed and maintained air-handling unit."
+      ]
+    },
+    {
+      "h": "Ventilation and HVAC standards used in India",
+      "table": {
+        "head": ["Parameter", "NABH 2018 requirement", "Comment"],
+        "rows": [
+          ["Air changes", "Minimum 20 total per hour, of which 4 fresh air", "ASHRAE 170 uses the same 20 total with 4 outdoor; UK HTM 03-01 specifies a similar order (22 to 25) for conventional theatres"],
+          ["Pressure", "Positive, minimum 2.5 Pa to adjoining areas, maintained during non-operational hours too", "Infectious airborne cases ideally in a negative-pressure or neutral room with an anteroom"],
+          ["Temperature", "21 plus or minus 3 degrees C; 18 plus or minus 2 for joint replacement", "Conflict with patient normothermia: warm the patient, not the surgeon"],
+          ["Relative humidity", "20 to 60% (ideal about 55%)", "Low humidity favours static; high favours microbial growth and condensation"],
+          ["Filtration", "Pre-filters in the AHU and HEPA 99.97% at 0.3 micron; terminal HEPA in the ceiling for Type A (super-speciality) theatres", "Type B (general) theatres have less stringent filtration requirements"],
+          ["Air velocity", "Low uniform downward flow over the table from ceiling supply to low-level returns", "Turbulence from doors opening defeats the design; count door openings as an audit"]
+        ]
+      },
+      "p": [
+        "Type A theatres include neurosurgery, cardiac, orthopaedic joint replacement and transplant. Validation of a new theatre includes air-change rate, pressure differentials, HEPA integrity (DOP or PAO) testing, particle counts and settle-plate or air-sampling counts; routine fumigation with formaldehyde is obsolete, and routine microbiological surveillance is of limited value once engineering parameters are monitored.",
+        "Ultraclean laminar systems deliver several hundred air changes per hour through a canopy. They reduce airborne bacterial counts, but large registries have not shown fewer deep infections, and forced-air warming or staff standing between the canopy and the wound disrupt the flow; WHO 2016 advises against installing them solely to reduce SSI in arthroplasty."
+      ]
+    },
+    {
+      "h": "Decontamination of anaesthesia equipment",
+      "table": {
+        "head": ["Item", "Spaulding class", "Method"],
+        "rows": [
+          ["Laryngoscope blade, videolaryngoscope blade, Magill forceps, stylet", "Semi-critical", "Single-use, or clean then sterilise (steam or low-temperature plasma) or high-level disinfect; handle cleaned and at least low-level disinfected after every use"],
+          ["Flexible bronchoscope", "Semi-critical (critical if biopsy channel instruments)", "Bedside pre-clean, leak test, manual enzymatic clean with channel brushing, high-level disinfection (for example ortho-phthalaldehyde 0.55% or peracetic acid, preferably in an automated reprocessor), rinse with filtered water, alcohol flush, forced-air dry, hang vertically; record traceability. Single-use scopes avoid the chain."],
+          ["Supraglottic airways", "Semi-critical", "Single-use preferred; reusable silicone devices autoclaved up to the stated number of cycles"],
+          ["Face masks, breathing circuits, reservoir bags", "Semi-critical", "Filter at the patient end for each patient; circuit reused per policy; single-use where practical"],
+          ["Ultrasound probe", "Non-critical on intact skin; semi-critical for mucosal or broken skin", "Sterile cover and gel for blocks and lines; low-level disinfection after intact-skin use; high-level if mucosal"],
+          ["Machine surfaces, monitor cables, BP cuffs", "Non-critical", "Detergent then disinfectant wipe between cases; terminal clean daily"],
+          ["Carbon dioxide absorber, valves, bellows", "Internal circuit", "Per manufacturer; after known airborne or contaminated cases"]
+        ]
+      },
+      "list": [
+        "Sterilisation methods: steam autoclave (121 degrees C for 15 to 20 minutes or 134 degrees C for 3 to 4 minutes at the corresponding pressures), ethylene oxide (heat-sensitive items; needs aeration; toxic and flammable), hydrogen peroxide plasma, and low-temperature steam formaldehyde.",
+        "Glutaraldehyde 2% is a high-level disinfectant with long contact for sporicidal action and is a respiratory and skin sensitiser; many units have moved to OPA or peracetic acid.",
+        "Prion risk (suspected CJD): single-use equipment and incineration.",
+        "The anaesthetic contribution to SSI prevention: antibiotic within 60 minutes before incision (120 for vancomycin), normothermia, glycaemic control, adequate oxygenation, hand hygiene, clean drug preparation, hub disinfection, and asepsis for neuraxial blocks and central lines (cap, mask, sterile gloves, chlorhexidine in alcohol allowed to dry and kept away from neuraxial equipment)."
+      ]
+    },
+    {
+      "h": "Biomedical waste: the 2016 Rules in theatre",
+      "table": {
+        "head": ["Container", "What goes in", "Treatment"],
+        "rows": [
+          ["Yellow non-chlorinated bag", "Human anatomical waste, soiled dressings, swabs and cotton, blood bags, expired or discarded medicines, cytotoxic waste (in a separately labelled yellow bag), chemical waste, microbiology waste", "Incineration, plasma pyrolysis or deep burial where permitted"],
+          ["Red non-chlorinated bag", "Contaminated recyclable plastic: IV sets, tubing, catheters, syringes without needles, gloves, bottles", "Autoclave or microwave, then shred and send for recycling; never to landfill"],
+          ["White translucent puncture-proof, leak-proof, tamper-proof container", "Metal sharps: needles, syringes with fixed needles, scalpel blades", "Autoclave or dry heat, then shredding, mutilation or encapsulation"],
+          ["Blue box or container", "Glassware: broken glass, vials and ampoules (not cytotoxic), and metallic body implants", "Disinfection or autoclave, then recycling"]
+        ]
+      },
+      "list": [
+        "Segregation at the point of generation is the occupier's duty; bags are bar-coded; untreated waste is not stored beyond 48 hours; liquid waste is pre-treated before discharge.",
+        "The occupier must train and immunise health-care workers (hepatitis B, tetanus), maintain records, report major accidents and submit an annual report to the State Pollution Control Board.",
+        "Anaesthesia-specific points: empty ampoules and vials go in blue, not sharps; needles are not recapped or bent; unused controlled drugs are wasted with a witness and recorded; residual propofol should go into the yellow stream for incineration, not the sink.",
+        "General (non-infectious) waste, such as packaging opened before the patient enters, should be kept out of the biomedical stream; this is both a cost and a sustainability measure."
+      ]
+    },
+    {
+      "h": "Needle-stick and sharps injury protocol",
+      "list": [
+        "**First aid**: do not squeeze or suck; wash the wound with soap and running water; flush mucous membranes with water or saline; no antiseptic scrubbing or bleach.",
+        "**Report** immediately to the designated officer or ART centre or casualty; record the exposure (depth, device, visible blood, hollow-bore) and the source patient.",
+        "**Test** the source (with consent) for HIV, HBsAg and anti-HCV; test the exposed person at baseline.",
+        "**HIV**: assess exposure code and source status; if indicated start PEP as early as possible, ideally within 2 hours and not beyond 72 hours, for 28 days. NACO's revised PEP guidance specified tenofovir 300 mg plus lamivudine 300 mg plus efavirenz 600 mg once daily; national ART guidance has since moved to dolutegravir-based regimens, so follow the ART centre's current protocol. Follow-up testing at 6 weeks, 3 months and 6 months.",
+        "**Hepatitis B**: if the exposed person is vaccinated with documented anti-HBs of 10 mIU/mL or more, nothing further; if non-immune or unknown and the source is positive or unknown, give hepatitis B immunoglobulin and start or boost vaccination at separate sites, preferably within 24 hours.",
+        "**Hepatitis C**: no prophylaxis; follow up with anti-HCV or HCV RNA and treat early with direct-acting antivirals if infection occurs.",
+        "**Prevention**: universal precautions, no recapping (or one-hand scoop technique), sharps container within arm's reach, safety-engineered cannulae, neutral zone for passing sharps, vaccination with antibody check for all residents at joining."
+      ]
+    },
+    {
+      "h": "Occupational hazards of the anaesthesiologist",
+      "list": [
+        "**Waste anaesthetic gases**: sources are mask induction, uncuffed tubes, supraglottic leaks, flushing circuits, vaporiser filling and PACU exhalation. Evidence for reproductive harm at modern scavenged levels is weak and largely from the pre-scavenging era; nitrous oxide inhibits methionine synthase with prolonged heavy exposure. Controls: active scavenging (AGSS), low-flow anaesthesia, keyed vaporiser fillers, good mask technique, adequate air changes, periodic leak testing.",
+        "**Radiation**: scatter from the patient is the main source. Stand at least 2 metres from the tube where possible (dose falls with the square of distance), stay on the image-intensifier side, wear a 0.25 to 0.5 mm lead-equivalent apron and thyroid shield, use lead glasses for long fluoroscopy work (the lens is the most sensitive: cataract), and wear a TLD badge. Dose limits are set by the Atomic Energy Regulatory Board.",
+        "**Infection**: blood-borne viruses, tuberculosis, respiratory viruses during aerosol-generating procedures; fit-tested N95 respirators and eye protection where indicated.",
+        "**Physical and chemical**: electrical hazards, fire (alcohol prep, oxygen, diathermy: the fire triangle), surgical smoke (use smoke evacuators), lasers (eye protection, laser-safe tubes), noise, latex allergy, glutaraldehyde, methyl methacrylate, musculoskeletal strain.",
+        "**Fatigue**: performance after 17 to 24 hours awake is comparable to alcohol intoxication; rosters should allow rest after night duty and discourage driving home exhausted.",
+        "**Burnout** (Maslach: emotional exhaustion, depersonalisation, reduced personal accomplishment) is common among anaesthesiology residents and consultants; drivers are workload, lack of control, production pressure and adverse events ('second victim').",
+        "**Substance use disorder**: anaesthesiologists are over-represented in physician treatment programmes; opioids (fentanyl) and propofol predominate; the first presentation may be death. Warning signs: volunteering for extra cases and opioid-heavy lists, refusing breaks, discrepancies in narcotic registers, patients in unexplained pain, long sleeves, mood change. Response: remove from duty safely, never confront alone, involve the HOD and psychiatry, treat as an illness with structured, monitored return to work. Prevention: double-signature narcotic accounting, return of unused drug, random reconciliation, and an open culture.",
+        "Departmental wellbeing measures: mentorship, debrief after critical events, access to confidential counselling, leave that is actually granted, and faculty modelling of help-seeking."
+      ]
+    }
+  ],
+  "pearls": [
+    "The numbers to carry: 20 air changes, 4 fresh, 2.5 Pa, 21 plus or minus 3 degrees C, HEPA 99.97% at 0.3 micron.",
+    "Laminar flow is a trap question: mention WHO 2016's conditional recommendation against it for SSI reduction.",
+    "Ampoules go in blue, needles in white, plastic in red, soiled and anatomical in yellow.",
+    "For needle-stick, the first three words are 'wash, report, test'; PEP within 2 hours ideally, pointless after 72.",
+    "If asked about a colleague you suspect of diverting opioids: patient safety and the colleague's life are both at risk; escalate confidentially to the HOD, do not confront alone and do not ignore.",
+    "Routine fumigation and routine swab cultures of theatres are outdated; engineering controls and cleaning audits have replaced them."
+  ],
+  "guidelines": [
+    { "name": "NABH: Revised Guidelines for Air Conditioning in Operation Theatres", "year": "2018", "url": "https://nabh-portal-live.s3.ap-south-1.amazonaws.com/wp-content/uploads/2025/08/12125434/Revised-Guidelines-for-Air-Conditioning-OT.pdf" },
+    { "name": "Safdarjung Hospital (MoHFW): Biomedical Waste Management manual based on BMWM Rules 2016", "year": "2016", "url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Biomedical%20wast%20Managment%20manual.pdf" },
+    { "name": "NACO: Revised Guidelines for Post Exposure Prophylaxis (PEP) for HIV", "year": "2014", "url": "https://naco.mohfw.gov.in/files/RevisedGuidelinesforPostExposureProphylaxis(PEP)forHIV.pdf" }
+  ],
+  "videos": [
+    { "title": "Operation theatre design, zoning and HVAC", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=operation+theatre+design+zoning+HVAC+air+changes+NABH+anaesthesia", "kind": "search" },
+    { "title": "Biomedical waste management rules 2016 colour coding", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=biomedical+waste+management+rules+2016+colour+coding+amendment", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapters on occupational safety and infection control, and on the anaesthesia workplace",
+    "Association of Anaesthetists guideline: Infection prevention and control (2020)",
+    "WHO Global Guidelines for the Prevention of Surgical Site Infection (2016, updated 2018)",
+    "Central Pollution Control Board guidelines for management of healthcare waste under the BMWM Rules 2016",
+    "BJA Education articles on operating theatre ventilation and on substance misuse in anaesthetists",
+    "StatPearls (NCBI Bookshelf): Needlestick, and Occupational hazards in anaesthesia"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What ventilation standards would you insist on when the institute commissions new operating theatres?",
+      "framework": "Name the Indian reference, give the numbers, add validation and maintenance.",
+      "answer": [
+        "I would use the NABH 2018 revised guidelines for air conditioning in operation theatres, cross-checked with ASHRAE 170.",
+        "A minimum of 20 air changes per hour with at least 4 fresh-air changes.",
+        "Positive pressure of at least 2.5 Pascal relative to adjoining areas, maintained round the clock, with a visible gauge.",
+        "Temperature 21 plus or minus 3 degrees C, lower for joint replacement, and humidity between 20 and 60%.",
+        "HEPA filtration of 99.97% efficiency at 0.3 micron, terminal in the ceiling for super-speciality theatres, with air supplied over the table and exhausted at low level.",
+        "Before handover: validation of air changes, pressure differentials, filter integrity and particle counts, repeated periodically and after any maintenance.",
+        "I would not ask for laminar flow solely for infection control, given the WHO 2016 recommendation, and I would plan patient warming because these temperatures cause hypothermia."
+      ],
+      "pitfalls": [
+        "Quoting 15 or 25 without a source.",
+        "Asking for routine fumigation.",
+        "Forgetting pressure and monitoring."
+      ],
+      "followups": [
+        "What is a HEPA filter and how is it tested?",
+        "How would you manage a patient with open tuberculosis who needs surgery?",
+        "Does laminar flow reduce infection?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 1,
+      "q": "A first-year resident comes to you with a needle-stick injury from a patient of unknown status. Take us through what you do.",
+      "framework": "First aid, report, assess source and exposure, PEP decisions for each virus, follow-up, prevention.",
+      "answer": [
+        "First aid: wash with soap and running water, no squeezing or antiseptic scrubbing.",
+        "I relieve the resident from the case and send them to the designated PEP officer or ART centre immediately; the injury is documented in the register.",
+        "The source patient is counselled and tested for HIV, HBsAg and anti-HCV; the resident has baseline tests.",
+        "HIV PEP is started without waiting for results if the exposure is significant, ideally within 2 hours and certainly within 72 hours, as a three-drug regimen for 28 days according to the current NACO protocol, and stopped if the source is negative.",
+        "Hepatitis B: I check vaccination and anti-HBs titre; if non-immune, immunoglobulin and vaccine.",
+        "Hepatitis C: no prophylaxis, but follow-up testing.",
+        "Follow-up serology at 6 weeks, 3 and 6 months, counselling, and I review how the injury occurred: recapping, sharps bin location, workload."
+      ],
+      "pitfalls": [
+        "Delaying PEP until the source report arrives.",
+        "Forgetting hepatitis B, which is far more transmissible than HIV.",
+        "Ignoring the system cause."
+      ],
+      "followups": [
+        "What are the transmission risks for each virus?",
+        "What would you do if the resident is pregnant?",
+        "Who pays for and supplies PEP in a government institute?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you segregate waste generated at the anaesthesia workstation according to the Bio-Medical Waste Management Rules?",
+      "framework": "Four colour categories with theatre examples, then the general rules.",
+      "answer": [
+        "The 2016 Rules, amended in 2018 and 2019, use four colour categories and require segregation at source.",
+        "Yellow: soiled gauze, used swabs, body tissue, expired or leftover drugs and cytotoxic waste, for incineration.",
+        "Red: contaminated plastics such as IV sets, tubing, tracheal tubes, airways, syringes without needles and gloves, for autoclaving and recycling.",
+        "White translucent puncture-proof container: needles, cannula stylets and scalpel blades.",
+        "Blue: ampoules, vials and other glass, and metallic implants.",
+        "Uncontaminated packaging is general waste and must not go into biomedical bags.",
+        "Bags are bar-coded, waste is not stored beyond 48 hours, and staff must be trained and immunised."
+      ],
+      "pitfalls": [
+        "Putting ampoules in the sharps container.",
+        "Describing the old 1998 ten-category system."
+      ],
+      "followups": [
+        "How do you dispose of unused fentanyl?",
+        "Where does a used LMA go?",
+        "Who is the 'occupier' under the Rules?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you reprocess a flexible bronchoscope after an awake fibreoptic intubation?",
+      "framework": "Spaulding class, then steps in order, then documentation and alternatives.",
+      "answer": [
+        "It is a semi-critical device and needs high-level disinfection at minimum.",
+        "At the bedside: wipe the insertion tube and suction detergent through the channel immediately so secretions do not dry.",
+        "Leak test before immersion.",
+        "Manual cleaning with enzymatic detergent, brushing every channel and port; this step removes most of the bioburden and cannot be skipped.",
+        "High-level disinfection with an agent such as ortho-phthalaldehyde or peracetic acid for the validated contact time, ideally in an automated endoscope reprocessor.",
+        "Rinse with filtered or sterile water, flush channels with alcohol, dry with forced air and hang vertically in a ventilated cabinet.",
+        "Record patient, scope and cycle for traceability; single-use bronchoscopes are a reasonable alternative for infectious cases and out-of-hours use."
+      ],
+      "pitfalls": [
+        "Skipping manual cleaning.",
+        "Storing the scope coiled and wet in its case."
+      ],
+      "followups": [
+        "What are the hazards of glutaraldehyde?",
+        "What would you do after use in a patient with suspected CJD?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "The narcotics register in one theatre repeatedly shows discrepancies, and a senior resident always volunteers for that list. What do you do?",
+      "framework": "Recognise the pattern, protect patients and the colleague, escalate through the proper channel, treat as illness, fix the system.",
+      "answer": [
+        "The pattern raises the possibility of drug diversion, and I would take it seriously because the first presentation of opioid misuse in an anaesthesiologist can be death.",
+        "I would not confront the resident alone or make an accusation; I would verify the facts quietly: registers, ampoule counts, patient pain scores on those lists.",
+        "I would inform the HOD confidentially the same day; this is not something to manage informally.",
+        "If concern is confirmed, the resident is removed from clinical duty in a planned way, with a senior colleague present, and is not left alone; urgent psychiatric or addiction-medicine assessment is arranged.",
+        "It is handled as an illness with confidentiality, treatment and a structured, monitored return, within institute and regulatory rules; patients who may have been harmed are reviewed.",
+        "System fixes: double-signature issue and return, witnessed wastage, random reconciliation, and locked storage.",
+        "For the department, I would use it to open a conversation about wellbeing and help-seeking without naming the person."
+      ],
+      "pitfalls": [
+        "Ignoring it to avoid unpleasantness.",
+        "Treating it only as a disciplinary matter.",
+        "Confronting alone."
+      ],
+      "followups": [
+        "What are the warning signs of substance misuse in a colleague?",
+        "Can such a person return to anaesthesia?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You are posted in the cath lab and interventional radiology suite three days a week. How do you protect yourself and your residents from radiation?",
+      "framework": "Source, principles (time, distance, shielding), monitoring, limits, special groups.",
+      "answer": [
+        "The main exposure is scatter from the patient, so the principles are time, distance and shielding, under the ALARA philosophy.",
+        "Distance: dose falls with the square of distance, so I position the machine and extension tubing to stand 2 metres or more away and step back during acquisition runs.",
+        "Shielding: lead apron of 0.25 to 0.5 mm lead equivalence, thyroid collar, lead glasses for regular work, and ceiling-suspended or mobile screens; aprons are hung, not folded, and checked periodically.",
+        "Position: the side of the image intensifier has less scatter than the tube side.",
+        "Monitoring: personal TLD badge worn under the apron at chest level, read quarterly through the AERB-accredited service.",
+        "Limits: 20 mSv a year averaged over five years with no more than 30 in a year; once pregnancy is declared, the fetal dose is kept under 1 mSv, and the resident can be given the option of a different posting.",
+        "I would include radiation safety in resident induction and audit badge compliance."
+      ],
+      "pitfalls": [
+        "Not knowing the dose limits.",
+        "Forgetting the eye lens and thyroid."
+      ],
+      "followups": [
+        "What are deterministic and stochastic effects?",
+        "Who regulates radiation safety in India?"
+      ]
+    }
+  ]
+}

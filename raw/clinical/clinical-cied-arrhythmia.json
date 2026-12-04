@@ -1,0 +1,270 @@
+{
+  "id": "clinical-cied-arrhythmia",
+  "domain": "clinical",
+  "order": 4,
+  "title": "Pacemakers, ICDs, arrhythmias and perioperative atrial fibrillation",
+  "priority": "must",
+  "summary": "Know what the device is, why it is there, whether the patient is pacing dependent and what a magnet will do; reduce electromagnetic interference; and manage perioperative arrhythmias, especially new atrial fibrillation, by treating the cause, the rate and the stroke risk.",
+  "highYield": [
+    "Five preoperative questions: **type of device** (pacemaker, ICD, CRT, leadless, subcutaneous ICD), **indication**, **pacing dependence**, **last interrogation and battery status**, **magnet response**.",
+    "Interrogation intervals accepted by the HRS/ASA 2011 consensus: pacemaker within 12 months, ICD within 6 months, CRT within 3 to 6 months.",
+    "**Magnet on a pacemaker**: asynchronous pacing (AOO, VOO or DOO) at a manufacturer-specific rate, usually 85 to 100 per minute, for as long as the magnet is in place. **Magnet on an ICD**: suspends tachyarrhythmia detection and therapy only; it does **not** make the pacing asynchronous.",
+    "Magnet response can be programmed off in some devices, and leadless pacemakers such as Micra have no magnet response. Always confirm; never assume.",
+    "**EMI risk is highest with monopolar diathermy within about 15 cm of the generator or leads**, mostly surgery above the umbilicus. Below the umbilicus with the return pad on the thigh, reprogramming is usually unnecessary (ASA 2020, BHRS 2023).",
+    "Reduce EMI: bipolar or ultrasonic device, short bursts (under 5 seconds) at the lowest effective power, cutting rather than coagulation mode, return electrode placed so that the current path does not cross the device.",
+    "If an ICD is deactivated: continuous ECG, external defibrillator pads attached (antero-posterior, away from the generator), and the patient stays monitored until therapies are reactivated and documented.",
+    "**New perioperative AF**: look for the trigger (hypovolaemia, sepsis, pain, hypoxia, electrolytes, ischaemia, pulmonary embolism). Unstable: synchronised DC cardioversion. Stable: rate control with a beta-blocker or diltiazem, amiodarone if poor ventricular function, and assess stroke risk for anticoagulation.",
+    "The 2024 ESC AF guideline uses **CHA2DS2-VA** (sex category removed) and the AF-CARE pathway. Postoperative AF after non-cardiac surgery is not benign: it is associated with later stroke and mortality."
+  ],
+  "deep": [
+    {
+      "h": "Device types and the generic codes",
+      "p": [
+        "The NBG pacemaker code has five positions: chamber paced (O, A, V, D), chamber sensed (O, A, V, D), response to sensing (O, I inhibited, T triggered, D dual), rate modulation (O or R) and multisite pacing (O, A, V, D). So VVIR paces and senses the ventricle, is inhibited by sensed beats and is rate responsive; DDD paces and senses both chambers; VOO and DOO are asynchronous modes that ignore sensing.",
+        "ICDs have a similar four-position code (chamber shocked, antitachycardia pacing chamber, tachycardia detection method, antibradycardia pacing chamber). All transvenous ICDs are also pacemakers. CRT devices add a left ventricular lead via the coronary sinus and may be CRT-P or CRT-D."
+      ],
+      "list": [
+        "**Leadless pacemakers** (for example Micra) sit in the right ventricle, provide single-chamber pacing (newer versions give AV synchrony by mechanical sensing) and have no magnet sensor.",
+        "**Subcutaneous ICD**: generator in the left lateral chest with a parasternal lead; shocks only, no bradycardia pacing beyond brief post-shock pacing; a magnet suspends therapy.",
+        "**Implantable loop recorders** carry no perioperative risk; EMI may be recorded as artefact.",
+        "**Rate-response sensors**: minute-ventilation (transthoracic impedance) sensors can be driven by ECG monitor respiratory-rate circuits, mechanical ventilation and diathermy, causing paced tachycardia; accelerometer sensors respond to shivering and vibration.",
+        "**Other implanted stimulators** (deep brain, spinal cord, vagal nerve, sacral) follow similar EMI principles: switch off where possible, bipolar diathermy, keep the current path away."
+      ]
+    },
+    {
+      "h": "Preoperative evaluation",
+      "list": [
+        "Identify the device: patient card, pacing clinic records, chest X-ray (generator shape, number of leads, a thick shock coil indicates an ICD; some generators have a radio-opaque manufacturer code).",
+        "Indication: complete heart block or sinus node disease, heart failure (CRT), primary or secondary prevention of sudden death (ICD).",
+        "Pacing dependence: history of syncope before implantation, AV node ablation, pacing spikes before every QRS on the ECG, or no adequate underlying rhythm on interrogation.",
+        "Interrogation report: programmed mode and rates, battery status (elective replacement indicator), lead thresholds, magnet response, arrhythmia log.",
+        "Surgical factors: site relative to the generator, type and amount of electrosurgery, patient position, and other EMI sources (radiofrequency ablation, lithotripsy, radiotherapy, ECT, nerve stimulators, TENS, MRI).",
+        "Decide with the device team: no change; magnet; or reprogramming to an asynchronous mode and suspension of ICD therapies. Disable rate response and other special features (sleep mode, rate hysteresis) if they could interfere.",
+        "General medical optimisation: electrolytes (potassium and magnesium affect capture threshold and arrhythmia risk), heart failure status, anticoagulants."
+      ],
+      "table": {
+        "head": ["Scenario", "Pacemaker, pacing dependent", "Pacemaker, not dependent", "ICD"],
+        "rows": [
+          ["Surgery above the umbilicus with monopolar diathermy", "Reprogramme to asynchronous mode (or magnet if accessible and response confirmed)", "Monitor; no reprogramming; magnet available", "Suspend tachy-therapy by reprogramming or magnet; if also pacing dependent, reprogramme to asynchronous pacing, since a magnet will not do this"],
+          ["Surgery below the umbilicus", "Monitor; magnet available; usually no reprogramming", "Monitor only", "Usually reasonable to leave therapy on with a magnet immediately available"],
+          ["No electrosurgery or bipolar only (for example cataract)", "No change", "No change", "No change"],
+          ["Emergency, device unknown", "Magnet available and applied if inhibition occurs", "Monitor", "Apply magnet over the generator for the duration of diathermy; external pads on"]
+        ]
+      }
+    },
+    {
+      "h": "Magnet behaviour and its pitfalls",
+      "p": [
+        "A magnet closes a reed switch or activates a Hall-effect sensor. In most pacemakers this produces asynchronous pacing at a fixed magnet rate that also reflects battery status (a slower magnet rate suggests the battery is near elective replacement). In most ICDs it suspends detection and therapy while the magnet remains in place and has no effect on bradycardia pacing."
+      ],
+      "list": [
+        "Asynchronous pacing in a patient with an intrinsic rhythm can deliver a stimulus on the T wave (R-on-T); the risk of ventricular fibrillation is low but real, and is greater with ischaemia or electrolyte disturbance. Do not use a magnet 'just in case' on a non-dependent patient.",
+        "Some manufacturers allow the magnet response to be disabled or altered by programming, and some ICDs give audible tones on magnet application; know your device before relying on it.",
+        "In certain devices magnet suspension of ICD therapy is time-limited; check with the manufacturer or device team.",
+        "A magnet may be difficult to keep in position in the prone or lateral position or when the generator is in the surgical field; reprogramming is safer in those cases.",
+        "Obese patients or deep implants may need two magnets.",
+        "After magnet removal the device returns to its programmed settings, an advantage over reprogramming, which requires someone to remember to restore it."
+      ]
+    },
+    {
+      "h": "Intraoperative management and electromagnetic interference",
+      "list": [
+        "**Monitoring**: ECG with pacing-spike detection enabled plus a mechanical pulse monitor (pulse oximeter plethysmograph or arterial line), because diathermy artefact and pacing spikes can make the ECG rate unreliable.",
+        "**Diathermy**: prefer bipolar or ultrasonic (harmonic) scalpel. If monopolar is required: short irregular bursts, lowest power, cutting mode where possible, and site the dispersive pad so that the current path from active electrode to pad does not cross the generator or leads (for head and neck surgery, pad on the shoulder opposite the device; for abdominal surgery, on the thigh).",
+        "**Effects of EMI**: oversensing with pacing inhibition (asystole in a dependent patient), inappropriate ICD shocks, mode switching, rate-response tachycardia, power-on reset to a backup mode, and rarely generator damage or a lead-tip burn that raises the threshold.",
+        "**Backup**: external defibrillator with transcutaneous pacing capability in the room, pads positioned antero-posteriorly and at least 8 cm from the generator if possible; atropine and isoprenaline or adrenaline for bradycardia with failure to capture.",
+        "**Anaesthetic agents** do not alter pacing thresholds in a clinically important way. Suxamethonium fasciculations and shivering can cause myopotential oversensing in older unipolar systems. Avoid nitrous oxide in the first weeks after implantation (pocket expansion).",
+        "**Factors that raise capture threshold**: hyperkalaemia, severe acidosis or alkalosis, hypoxia, myocardial ischaemia, hypothermia, some antiarrhythmics.",
+        "**Central venous access**: avoid dislodging recently implanted leads (first 4 to 6 weeks); use the side opposite the device where possible.",
+        "**MRI**: only with MR-conditional systems, in a programmed MRI mode, under a protocol with the device team.",
+        "**Defibrillation of a patient with a device**: do not delay; pads away from the generator; interrogate afterwards."
+      ],
+      "p": [
+        "Postoperatively: restore original programming and re-enable ICD therapies before the patient leaves a monitored area; interrogate after any external cardioversion or defibrillation, significant EMI close to the device, emergency surgery above the umbilicus, cardiac or thoracic surgery, or any intraoperative device misbehaviour. Document who reactivated the device and when."
+      ]
+    },
+    {
+      "h": "Perioperative arrhythmias: general approach",
+      "list": [
+        "Assess perfusion first: adverse features are shock, syncope, myocardial ischaemia and heart failure. Unstable tachyarrhythmia gets synchronised cardioversion; unstable bradycardia gets atropine 500 micrograms IV (repeat to 3 mg), then adrenaline or isoprenaline infusion or pacing.",
+        "Look for the cause before the antiarrhythmic: light anaesthesia, hypoxia, hypercarbia, hypovolaemia, electrolyte disturbance (potassium, magnesium), acidosis, ischaemia, surgical traction or vagal reflexes, central line or guidewire in the heart, drugs (local anaesthetic toxicity, QT-prolonging agents), hypothermia, sepsis, pulmonary embolism.",
+        "**Narrow-complex regular tachycardia**: vagal manoeuvres, adenosine 6 mg then 12 mg rapid IV; beta-blocker or diltiazem.",
+        "**Broad-complex tachycardia**: treat as ventricular tachycardia unless proven otherwise; amiodarone 300 mg IV over 20 to 60 minutes if stable; cardioversion if unstable; magnesium 2 g IV for torsades de pointes and stop QT-prolonging drugs.",
+        "**Long QT syndrome**: continue beta-blockers, avoid QT-prolonging drugs (ondansetron in high doses, droperidol, haloperidol), keep potassium and magnesium normal, avoid sympathetic surges; defibrillator available.",
+        "**WPW**: in pre-excited AF avoid AV nodal blockers (adenosine, verapamil, digoxin, beta-blockers); use procainamide or cardioversion. Amiodarone is no longer preferred in this setting.",
+        "**Preoperative conduction disease**: bifascicular block with or without first-degree block does not need prophylactic pacing before anaesthesia; pacing indications are the same as without surgery (symptomatic or high-grade block). Have transcutaneous pacing available."
+      ]
+    },
+    {
+      "h": "Atrial fibrillation: pre-existing and new onset",
+      "p": [
+        "Pre-existing AF: confirm adequate rate control (resting rate under about 110 per minute is acceptable if asymptomatic), continue rate-control and antiarrhythmic drugs, and plan anticoagulant interruption. Direct oral anticoagulants are stopped by bleeding risk and renal function without bridging; warfarin is stopped 5 days before, and the BRIDGE trial (NEJM 2015) showed that omitting heparin bridging in AF was non-inferior for thromboembolism and caused less bleeding. A fast ventricular rate on arrival for elective surgery is a reason to control the rate first.",
+        "New-onset perioperative AF occurs in a few per cent of patients after major non-cardiac surgery and much more often after thoracic and cardiac surgery, typically on days 1 to 4. It is associated with longer stay, and with later stroke and death, so it should not be regarded as a transient curiosity."
+      ],
+      "list": [
+        "Unstable (hypotension, ischaemia, pulmonary oedema): synchronised DC cardioversion, 120 to 200 J biphasic, under appropriate sedation.",
+        "Stable: correct triggers and electrolytes (potassium above 4.0 mmol/L, magnesium replaced); rate control with a beta-blocker (metoprolol 2.5 to 5 mg IV increments, esmolol) or diltiazem; digoxin or amiodarone when ventricular function is poor or pressure is marginal.",
+        "Rhythm control: amiodarone 300 mg IV over 20 to 60 minutes then 900 mg over 24 hours, or elective cardioversion. If AF has lasted more than 48 hours without anticoagulation, exclude left atrial thrombus by transoesophageal echocardiography or anticoagulate for 3 weeks first.",
+        "Anticoagulation: assess stroke risk (CHA2DS2-VA in ESC 2024; CHA2DS2-VASc in older documents) against surgical bleeding risk. Guidelines (ESC 2022 and 2024, ACC/AHA 2024) consider longer-term anticoagulation reasonable for postoperative AF in patients at elevated stroke risk, acknowledging that randomised evidence is limited.",
+        "Follow-up: arrange cardiology review and rhythm monitoring; many patients have recurrences.",
+        "Prevention: continue beta-blockers; avoid hypovolaemia and electrolyte depletion; in thoracic surgery prophylaxis protocols exist, but routine prophylaxis in general surgery is not recommended."
+      ]
+    }
+  ],
+  "pearls": [
+    "The single most examined fact: a magnet does not make an ICD pace asynchronously. A pacing-dependent ICD patient having surgery near the device needs reprogramming.",
+    "Always pair the ECG with a mechanical measure of pulse; a monitor may count pacing spikes with no capture.",
+    "A magnet is not harmless in a non-dependent pacemaker patient: asynchronous pacing competes with the intrinsic rhythm.",
+    "Leadless pacemakers and some programmed devices ignore magnets.",
+    "If you switch an ICD off, you become the defibrillator: pads on, defibrillator in the room, and a named person responsible for reactivation.",
+    "New AF in theatre is a sign, not a diagnosis: think hypovolaemia, sepsis, ischaemia, electrolytes and pulmonary embolism before amiodarone."
+  ],
+  "guidelines": [
+    { "name": "ASA Practice Advisory for the Perioperative Management of Patients with Cardiac Implantable Electronic Devices", "year": "2020", "url": "https://journals.lww.com/anesthesiology/fulltext/10.1097/aln.0000000000002821~practice-advisory-for-the-perioperative-management-of" },
+    { "name": "British Heart Rhythm Society: Management of patients with CIEDs around the time of surgery (revised)", "year": "2023", "url": "https://bhrs.com/document/bhrs-guidelines-management-of-patients-with-cardiac-implantable-electronic-devices-cieds-around-the-time-of-surgery-revised-oct-2023/" },
+    { "name": "British Heart Rhythm Society: Guidelines for the peri-operative management of people with cardiac implantable electronic devices (Anaesthesia)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35429334/" },
+    { "name": "ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery (arrhythmia and CIED sections)", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/39/3826/6675076" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (CIED and postoperative AF sections)", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" }
+  ],
+  "videos": [
+    { "title": "Perioperative management of pacemakers and ICDs", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+management+pacemaker+ICD+anesthesia+magnet", "kind": "search" },
+    { "title": "Pacemaker codes and modes explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=pacemaker+NBG+code+modes+explained+anaesthesia", "kind": "search" },
+    { "title": "Postoperative atrial fibrillation management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=postoperative+atrial+fibrillation+noncardiac+surgery+management", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on implantable cardiac pulse generators (pacemakers and cardioverter-defibrillators)",
+    "Kaplan's Cardiac Anesthesia: chapters on cardiac electrophysiology and on implantable devices",
+    "Stoelting's Anesthesia and Co-Existing Disease: abnormalities of cardiac conduction and rhythm",
+    "Crossley et al., HRS/ASA expert consensus statement on perioperative management of patients with implantable defibrillators, pacemakers and arrhythmia monitors (2011)",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on cardiac implantable electronic devices",
+    "ESC 2024 Guidelines for the management of atrial fibrillation (AF-CARE, CHA2DS2-VA)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 68-year-old man with a dual-chamber ICD for ischaemic cardiomyopathy, who is also pacing dependent after AV node ablation, is posted for a right hemithyroidectomy tomorrow. There is no cardiac physiologist in the hospital after 4 pm. How will you manage the device?",
+      "framework": "Gather device information, identify the two separate risks, choose reprogramming over magnet and say why, then intraoperative precautions and reactivation.",
+      "answer": [
+        "Two risks from monopolar diathermy close to a left pectoral generator: oversensing causing inappropriate shocks, and oversensing causing pacing inhibition and asystole in a dependent patient.",
+        "I obtain the device card and last interrogation: manufacturer, model, programmed mode, battery status, underlying rhythm and magnet response.",
+        "A magnet alone is inadequate here: it suspends tachy-therapy but does not give asynchronous pacing in an ICD, so inhibition could still occur.",
+        "So I arrange reprogramming before 4 pm or first thing on the day, by the cardiology device team or the manufacturer's representative: tachy-therapies off, pacing to an asynchronous mode such as DOO at a rate above his intrinsic rate, rate response off. I would reschedule the list order rather than proceed without this.",
+        "From the moment therapies are off: continuous ECG, external defibrillator pads in an antero-posterior position away from the generator, and a defibrillator with pacing capability in the room.",
+        "In theatre: ask the surgeon to use bipolar diathermy or an ultrasonic device as far as possible; any monopolar use in short bursts at low power with the return pad on the right shoulder or upper arm so that current flows away from the left chest.",
+        "Monitor the pulse mechanically with the plethysmograph and an arterial line given his cardiomyopathy; keep potassium and magnesium normal.",
+        "Postoperatively he remains in a monitored area until the device is reprogrammed to original settings and therapies re-enabled, and this is documented with time and name.",
+        "If this were an emergency out of hours with no programmer, I would use a magnet to prevent shocks, insist on bipolar diathermy only, and have transcutaneous pacing ready."
+      ],
+      "pitfalls": [
+        "Saying 'I will put a magnet and proceed'.",
+        "Forgetting external pads once the ICD is deactivated.",
+        "No plan for who reactivates the device."
+      ],
+      "followups": [
+        "What is R-on-T and why does asynchronous pacing matter?",
+        "How would you manage the same patient for a TURP?",
+        "What would you do if the monitor shows pacing spikes without a pulse?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What does a magnet do to a pacemaker and to an ICD? What are the limitations of relying on it?",
+      "framework": "Mechanism, pacemaker response, ICD response, exceptions, practical cautions.",
+      "answer": [
+        "A magnet activates a reed switch or Hall sensor in the generator.",
+        "In a pacemaker it usually produces asynchronous pacing, AOO, VOO or DOO, at a fixed manufacturer-specific rate, commonly between 85 and 100 per minute, for as long as it is applied. The magnet rate falls as the battery approaches replacement.",
+        "In an ICD it suspends tachyarrhythmia detection and therapy while in place; it does not change bradycardia pacing.",
+        "Exceptions: the magnet response is programmable in some devices and may be switched off; some devices have time-limited or tone-signalled responses; leadless pacemakers have no magnet response.",
+        "Limitations: asynchronous pacing may compete with intrinsic rhythm and risks R-on-T; the fixed rate may be inappropriate for a patient with ischaemia or aortic stenosis; the magnet may slip, particularly prone or lateral, or sit in the surgical field.",
+        "Advantage: removing it restores normal function immediately without a programmer.",
+        "So I use a magnet as a planned tool when I know the device's response, typically for ICDs when surgery is away from the generator, and I prefer formal reprogramming for pacing-dependent patients having surgery near the device."
+      ],
+      "pitfalls": [
+        "Stating that a magnet converts an ICD to VOO.",
+        "Quoting a single magnet rate for all manufacturers."
+      ],
+      "followups": [
+        "How do you tell whether a patient is pacing dependent?",
+        "How would you identify an unknown device in an emergency?",
+        "What is the NBG code for a rate-responsive dual-chamber pacemaker?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "On the second day after an oesophagectomy, a 66-year-old man in your ICU develops atrial fibrillation at 160 per minute with a blood pressure of 100/60. How do you manage him?",
+      "framework": "Stability, triggers, rate or rhythm control, anticoagulation, think of the surgical complication.",
+      "answer": [
+        "He is tachycardic but perfusing, so this is stable fast AF; I confirm with a 12-lead ECG and reassess for ischaemia or failure.",
+        "After oesophagectomy new AF is common but it is also an early sign of anastomotic leak, mediastinitis or pneumonia, so I examine him, check drains, send inflammatory markers and cultures, and discuss imaging with the surgeon.",
+        "I correct triggers: hypovolaemia, pain, hypoxia, potassium to above 4 mmol/L and magnesium replacement, and review vasoactive drugs and the position of the central line.",
+        "Rate control: with a borderline pressure I would use amiodarone 300 mg IV over 20 to 60 minutes followed by 900 mg over 24 hours through a central line, or cautious small doses of a short-acting beta-blocker if the pressure allows.",
+        "If he becomes hypotensive, ischaemic or develops pulmonary oedema: synchronised DC cardioversion under sedation.",
+        "If AF persists beyond 24 to 48 hours I assess stroke risk with CHA2DS2-VA and discuss anticoagulation timing with the surgical team, balancing the fresh anastomosis and epidural catheter if present.",
+        "Any epidural catheter must be managed with ASRA timing before therapeutic anticoagulation.",
+        "On discharge from ICU I arrange cardiology follow-up, because postoperative AF recurs and carries a later stroke risk."
+      ],
+      "pitfalls": [
+        "Treating the rhythm without looking for a leak or sepsis.",
+        "Giving verapamil or a large beta-blocker bolus to a hypotensive patient.",
+        "Starting therapeutic anticoagulation with an epidural in situ without a plan."
+      ],
+      "followups": [
+        "What are the adverse effects of amiodarone?",
+        "When would you cardiovert electively and what precautions are needed?",
+        "What changed in the 2024 ESC AF guideline?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with a permanent pacemaker needs an MRI under general anaesthesia and, next week, extracorporeal shock wave lithotripsy. What are your concerns?",
+      "framework": "Deal with each EMI source separately: risk, conditions for safety, monitoring.",
+      "answer": [
+        "MRI poses three hazards: static field force and torque, radiofrequency heating of lead tips, and gradient-induced currents causing inhibition or rapid pacing.",
+        "It should be done only if the whole system, generator and leads, is MR-conditional, at the specified field strength, with the device programmed to its MRI mode by the device team beforehand and restored afterwards.",
+        "Abandoned or fractured leads and recently implanted systems are generally excluded; non-conditional devices are scanned only under a specialist institutional protocol.",
+        "During the scan I monitor with MR-compatible ECG and pulse oximetry and have resuscitation and external pacing available outside the scanner room.",
+        "For lithotripsy the concern is shock waves triggering or inhibiting the device and damage if the focus is near the generator.",
+        "The focal point should be kept away from the generator; if lithotripsy is ECG-triggered and the patient has dual-chamber pacing, atrial pacing spikes may trigger the lithotripter, so the device team may need to adjust programming; an ICD is deactivated or a magnet applied during treatment.",
+        "Abdominal generators are a relative contraindication. The device is checked afterwards as advised by the device team."
+      ],
+      "pitfalls": [
+        "Saying MRI is absolutely contraindicated with any pacemaker.",
+        "Ignoring the leads when judging MR-conditionality."
+      ],
+      "followups": [
+        "What other perioperative sources of EMI do you know?",
+        "Is a peripheral nerve stimulator safe in a pacemaker patient?",
+        "How does radiotherapy affect devices?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "We have no formal policy for patients with cardiac devices and there have been two near-misses. As a new faculty member, how would you develop one?",
+      "framework": "Analyse the incidents, form a small multidisciplinary group, write a one-page pathway, train, audit.",
+      "answer": [
+        "I would first review the two near-misses with a systems approach: where did identification, communication or reactivation fail?",
+        "Form a working group with cardiology, the pacing technologist, surgery, theatre nursing and biomedical engineering.",
+        "Write a short pathway based on the ASA 2020 advisory and the BHRS guidance: identification at the pre-anaesthetic clinic, a one-page device information form completed by the device clinic, and a decision table by device type, dependence and surgical site.",
+        "Equipment: a clinical magnet in every theatre complex and recovery, defibrillators with pacing capability and adhesive pads, and a contact list for cardiology and manufacturer representatives.",
+        "Add a line to the surgical safety checklist: device present, plan, and who reactivates it; and a recovery discharge criterion that ICD therapies are confirmed on.",
+        "Training: a short teaching module and a simulation of pacing inhibition for residents and theatre staff.",
+        "Audit compliance and incidents every six months and report to the hospital quality committee.",
+        "For a hospital serving a remote region I would also arrange for remote interrogation reports from the patient's implanting centre to be accepted."
+      ],
+      "pitfalls": [
+        "Writing a long guideline nobody reads.",
+        "Leaving out post-procedure reactivation."
+      ],
+      "followups": [
+        "What would be on your one-page device form?",
+        "Who should be responsible for applying the magnet?",
+        "How would you fund the equipment?"
+      ]
+    }
+  ]
+}

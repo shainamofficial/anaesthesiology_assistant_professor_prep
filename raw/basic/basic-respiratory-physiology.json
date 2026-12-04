@@ -1,0 +1,278 @@
+{
+  "id": "basic-respiratory-physiology",
+  "domain": "basic",
+  "order": 1,
+  "title": "Applied respiratory physiology",
+  "priority": "must",
+  "summary": "Explain, with numbers, why anaesthesia produces hypoxaemia (FRC loss, atelectasis, V/Q mismatch and shunt) and how you manipulate the oxygen cascade, the dissociation curve, HPV and positioning to prevent it.",
+  "highYield": [
+    "**FRC** is about 30 mL/kg (roughly 2.5-3 L) upright; it falls by about 0.8-1 L on lying supine and a further 15-20% (about 0.5 L) on induction of general anaesthesia, with or without paralysis; ketamine is the classic exception.",
+    "**Closing capacity** rises with age and equals FRC at about 44 years supine and about 66 years upright; when CC exceeds FRC, airways close during tidal breathing, producing low V/Q units and then absorption atelectasis.",
+    "**Atelectasis** develops in dependent lung in about 90% of anaesthetised adults within minutes; it is driven by compression, gas absorption (high FiO2) and surfactant impairment.",
+    "**Alveolar gas equation**: PAO2 = FiO2 x (PB - 47) - PaCO2/R. At sea level on air, PAO2 is about 100 mmHg; the normal A-a gradient is about (age/4) + 4 mmHg.",
+    "**Shunt equation**: Qs/Qt = (CcO2 - CaO2)/(CcO2 - CvO2). True shunt does not correct with 100% oxygen; above roughly 30% shunt, raising FiO2 gives little rise in PaO2.",
+    "**Dead space** (Bohr-Enghoff): VD/VT = (PaCO2 - PECO2)/PaCO2; normal about 0.3 awake, rising towards 0.4-0.5 under anaesthesia with IPPV. A widening PaCO2-EtCO2 gap signals increased alveolar dead space (low cardiac output, embolism).",
+    "**P50** of adult haemoglobin is 26.6 mmHg. Right shift: acidosis, hypercapnia, hyperthermia, raised 2,3-DPG. Left shift: alkalosis, hypothermia, HbF, COHb, MetHb, stored blood.",
+    "**HPV** is triggered mainly by low alveolar PO2 (also mixed venous PO2), begins within seconds, is maximal over minutes to hours, and is blunted dose-dependently by volatile agents and by vasodilators; intravenous agents spare it.",
+    "**Control of breathing**: central chemoreceptors (CSF hydrogen ion) provide most of the CO2 response; carotid bodies provide the hypoxic response, which is markedly depressed by even sub-anaesthetic (about 0.1 MAC) volatile concentrations and by opioids.",
+    "**Position**: FRC falls upright > supine > Trendelenburg/lithotomy; the prone position with a free abdomen preserves or improves FRC and V/Q matching; in the lateral position under IPPV the non-dependent lung is better ventilated and the dependent lung better perfused."
+  ],
+  "deep": [
+    {
+      "h": "Lung volumes, FRC and closing capacity under anaesthesia",
+      "p": [
+        "FRC is the lung volume at which the inward elastic recoil of the lung balances the outward recoil of the chest wall. It is the oxygen store during apnoea, sets airway calibre and pulmonary vascular resistance (PVR is lowest at FRC), and determines whether tidal breathing takes place above or below closing capacity.",
+        "On induction, loss of tonic inspiratory muscle tone, cephalad displacement of the diaphragm and a change in chest-wall shape reduce FRC by about 15-20% within minutes. Muscle relaxation adds little. The reduction is greater in the obese, in pregnancy, with abdominal distension and in the head-down position, and persists into the postoperative period after upper abdominal and thoracic surgery (FRC nadir classically at 24-48 hours).",
+        "Closing capacity (closing volume + residual volume) is not changed much by anaesthesia but rises with age, smoking and small-airway disease. Once CC exceeds FRC, dependent airways close during part or all of tidal breathing: this is the common pathway to low V/Q and then to atelectasis."
+      ],
+      "list": [
+        "Measurement: FRC cannot be measured by spirometry; use helium dilution, nitrogen washout or body plethysmography (the last also measures gas trapped behind closed airways).",
+        "Factors reducing FRC: supine, anaesthesia, obesity, pregnancy, abdominal distension, restrictive disease, neonates (compliant chest wall).",
+        "Factors increasing FRC: PEEP/CPAP, upright posture, emphysema, asthma (gas trapping).",
+        "Clinical levers: 20-30 degree head-up preoxygenation, CPAP/PEEP during preoxygenation in the obese, avoiding FiO2 1.0 when not needed, recruitment followed by PEEP."
+      ]
+    },
+    {
+      "h": "Atelectasis: mechanisms and what the trials say",
+      "p": [
+        "Three mechanisms act together: **compression** (loss of diaphragmatic tone, abdominal pressure), **absorption** (oxygen uptake from poorly ventilated units exceeds delivery, fastest with FiO2 1.0) and **surfactant dysfunction**. CT studies show dependent densities in about 90% of anaesthetised patients, amounting to a few per cent of lung area but 10-15% of lung tissue, and they correlate with intrapulmonary shunt.",
+        "Preoxygenation with 100% oxygen increases atelectasis compared with 80%, but it buys safe apnoea time, so the consultant answer is to preoxygenate fully when the airway matters and then recruit and apply PEEP, rather than to compromise preoxygenation.",
+        "Evidence on intraoperative ventilation: IMPROVE (Futier, NEJM 2013) showed fewer pulmonary and extrapulmonary complications after abdominal surgery with a lung-protective bundle (tidal volume 6-8 mL/kg predicted body weight, PEEP 6-8 cmH2O, recruitment manoeuvres) compared with non-protective ventilation. PROVHILO (Lancet 2014) in open abdominal surgery and PROBESE (JAMA 2019) in obese patients found that **high PEEP with recruitment manoeuvres did not reduce postoperative pulmonary complications** compared with low PEEP and caused more intraoperative hypotension. The current position is low tidal volume with moderate, individualised PEEP; the benefit of routine high PEEP or of driving-pressure-guided PEEP remains unproven."
+      ]
+    },
+    {
+      "h": "V/Q relationships, shunt and dead space",
+      "p": [
+        "In the upright lung both ventilation and perfusion increase from apex to base, but perfusion increases more steeply, so V/Q falls from about 3 at the apex to about 0.6 at the base. West zones describe the relationship between alveolar (PA), arterial (Pa) and venous (Pv) pressures: zone 1 PA > Pa > Pv (alveolar dead space; appears with hypovolaemia or high airway pressure), zone 2 Pa > PA > Pv (waterfall), zone 3 Pa > Pv > PA. A pulmonary artery catheter tip must lie in zone 3.",
+        "Under anaesthesia the spread of V/Q ratios widens: shunt (V/Q = 0, from atelectasis) rises from the normal 1-2% to around 8-10%, low V/Q units increase, and alveolar dead space also increases. The practical consequence is that an FiO2 of 0.3-0.4 is generally needed to maintain normal PaO2."
+      ],
+      "table": {
+        "head": ["Feature", "Shunt (V/Q = 0)", "Low V/Q", "Dead space (V/Q = infinity)"],
+        "rows": [
+          ["Typical causes", "Atelectasis, endobronchial intubation, consolidation, intracardiac right-to-left shunt", "Bronchospasm, secretions, airway closure below CC", "Pulmonary embolism, low cardiac output, hypovolaemia, excessive PEEP, zone 1"],
+          ["Effect on gases", "Hypoxaemia; PaCO2 usually normal", "Hypoxaemia", "Raised PaCO2-EtCO2 gradient; hypercapnia if minute ventilation not increased"],
+          ["Response to oxygen", "Poor (none for true shunt)", "Good", "Not primarily an oxygenation problem"],
+          ["Quantification", "Shunt equation; iso-shunt diagram", "A-a gradient that corrects with oxygen", "Bohr-Enghoff equation; volumetric capnography"]
+        ]
+      },
+      "list": [
+        "Five causes of hypoxaemia: low inspired oxygen, hypoventilation, V/Q mismatch, shunt, diffusion limitation; only the first two have a normal A-a gradient. Low mixed venous oxygen magnifies the effect of any shunt.",
+        "Anatomical dead space is about 2 mL/kg; it is reduced by intubation or tracheostomy and increased by neck extension, bronchodilatation and apparatus (HME filters, catheter mounts, which matter in small children)."
+      ]
+    },
+    {
+      "h": "The oxygen cascade and oxygen delivery",
+      "table": {
+        "head": ["Step", "PO2 at sea level (mmHg, approximate)", "What lowers it"],
+        "rows": [
+          ["Dry atmospheric air", "159", "Altitude"],
+          ["Humidified tracheal gas", "149", "Water vapour (47 mmHg at 37 C)"],
+          ["Alveolar gas", "100", "CO2 addition and oxygen uptake: hypoventilation, raised oxygen consumption"],
+          ["Arterial blood", "95", "V/Q mismatch, shunt (physiological shunt from bronchial and Thebesian veins), diffusion"],
+          ["Capillary and tissue", "About 40 at the venous end; much lower in cells", "Low delivery (cardiac output, haemoglobin), increased extraction"],
+          ["Mitochondria", "A few mmHg; the Pasteur point is about 1 mmHg", "Diffusion distance, cytopathic hypoxia"]
+        ]
+      },
+      "p": [
+        "Oxygen delivery DO2 = cardiac output x CaO2, where CaO2 = (1.34 x Hb x SaO2) + (0.003 x PaO2) in mL/dL with PaO2 in mmHg. Normal DO2 is about 1,000 mL/min and VO2 about 250 mL/min (extraction ratio 25%). Haemoglobin and cardiac output dominate; dissolved oxygen is trivial except with hyperbaric oxygen or severe anaemia.",
+        "During apnoea after good preoxygenation, the FRC store of roughly 2 L or more of oxygen is consumed at about 250 mL/min in a healthy adult; safe apnoea time shrinks dramatically in the obese, pregnant, septic and paediatric patient because of a smaller FRC and a higher VO2. PaCO2 rises by about 8-16 mmHg in the first minute of apnoea and about 3 mmHg/min thereafter."
+      ]
+    },
+    {
+      "h": "Oxyhaemoglobin dissociation curve",
+      "p": [
+        "The sigmoid shape reflects cooperative binding (the T to R transition). The flat upper part protects saturation against moderate falls in PaO2; the steep part allows large unloading of oxygen for small falls in tissue PO2. Useful anchor points: PO2 26.6 mmHg = 50%, 40 mmHg = 75% (mixed venous), 60 mmHg = 90%, 100 mmHg = 97-98%.",
+        "The Bohr effect (CO2 and hydrogen ions reduce oxygen affinity) aids unloading in tissues; the Haldane effect (deoxygenated haemoglobin carries more CO2) aids CO2 loading. The double Bohr effect at the placenta favours oxygen transfer to the fetus; HbF has a P50 of about 19 mmHg."
+      ],
+      "list": [
+        "Right shift (raised P50, easier unloading): acidosis, hypercapnia, fever, raised 2,3-DPG (chronic anaemia, altitude, chronic hypoxia), sickle haemoglobin.",
+        "Left shift (lower P50): alkalosis, hypocapnia, hypothermia, low 2,3-DPG (stored blood, though it recovers within about 24-72 hours of transfusion), HbF, carboxyhaemoglobin, methaemoglobin.",
+        "Carbon monoxide both reduces carrying capacity and shifts the curve left, which is why tissue hypoxia is disproportionate to the fall in content."
+      ]
+    },
+    {
+      "h": "Hypoxic pulmonary vasoconstriction",
+      "p": [
+        "HPV is an intrinsic response of small pulmonary arteries that diverts flow away from hypoxic alveoli. The sensor lies in pulmonary arterial smooth muscle mitochondria; hypoxia inhibits voltage-gated potassium channels, depolarises the cell and opens L-type calcium channels. The dominant stimulus is alveolar PO2, with a smaller contribution from mixed venous PO2. Onset is within seconds, with a first plateau by about 15 minutes and a slower second phase over hours.",
+        "During one-lung ventilation HPV roughly halves flow to the non-ventilated lung, so shunt is typically 20-30% rather than the 40-50% predicted. It is most effective when 30-70% of the lung is hypoxic; global hypoxia (altitude, hypoventilation) instead causes pulmonary hypertension."
+      ],
+      "list": [
+        "Inhibited by: volatile agents (dose-dependent, clinically modest at 1 MAC or less), vasodilators (nitroglycerin, nitroprusside, calcium channel blockers), alkalosis and hypocapnia, raised pulmonary artery pressure or high cardiac output, hypothermia, sepsis.",
+        "Preserved by: propofol and other intravenous agents, opioids, thoracic epidural at usual doses.",
+        "Augmented by: acidosis, hypercapnia, almitrine (not routinely available), and regional blood-flow manipulation with inhaled nitric oxide to the ventilated lung.",
+        "In practice, hypoxaemia during one-lung ventilation is usually caused by tube malposition, secretions or atelectasis in the ventilated lung; the choice between TIVA and a volatile agent has not been shown to change oxygenation or outcome meaningfully."
+      ]
+    },
+    {
+      "h": "Control of breathing and effects of anaesthetic drugs",
+      "p": [
+        "The respiratory rhythm generator lies in the medulla (pre-Botzinger complex within the ventral respiratory group), modulated by pontine centres. Central chemoreceptors on the ventrolateral medulla respond to CSF hydrogen ion (CO2 crosses the blood-brain barrier freely) and account for roughly 80% of the ventilatory response to CO2; minute ventilation rises by about 2-3 L/min per mmHg rise in PaCO2. Peripheral chemoreceptors in the carotid bodies (glossopharyngeal afferents) respond to low PaO2 (not content), hypercapnia and acidosis; the hypoxic response becomes brisk below a PaO2 of about 60 mmHg.",
+        "Volatile agents shift the CO2 response curve to the right and flatten it, produce rapid shallow breathing, and abolish the hypoxic ventilatory response at very low concentrations, which is why residual volatile matters in recovery. Opioids reduce rate with preserved or larger tidal volume and depress both responses. Benzodiazepines and propofol depress the hypoxic response and upper-airway tone. Ketamine and dexmedetomidine have comparatively little effect on drive."
+      ],
+      "list": [
+        "Chronic hypercapnia: CSF bicarbonate rises and resets the CO2 response; the old 'hypoxic drive' explanation for oxygen-induced hypercapnia is incomplete: release of HPV with worsened V/Q matching and the Haldane effect are the larger contributors. Titrate oxygen to SpO2 88-92% in such patients.",
+        "Residual neuromuscular blockade (TOF ratio below 0.9) impairs the carotid body hypoxic response and pharyngeal function.",
+        "Reflexes worth naming: Hering-Breuer inflation reflex (weak in adult humans, active in neonates), J-receptor reflex, cough reflex."
+      ]
+    },
+    {
+      "h": "Effects of positioning",
+      "table": {
+        "head": ["Position", "Respiratory effect", "Practical point"],
+        "rows": [
+          ["Supine", "FRC falls about 0.8-1 L from upright; dependent atelectasis", "Head-up 20-30 degrees for preoxygenation and extubation"],
+          ["Trendelenburg and pneumoperitoneum", "Further fall in FRC and compliance; cephalad carinal movement risks endobronchial migration; raised airway pressures", "Recheck tube position; PEEP; pressure-controlled or volume-guaranteed modes"],
+          ["Lithotomy", "Small fall in FRC from abdominal contents", "Additive with head-down tilt"],
+          ["Lateral", "Awake: dependent lung better ventilated and perfused. Anaesthetised with IPPV: non-dependent lung preferentially ventilated, dependent lung preferentially perfused: V/Q mismatch", "Basis of hypoxaemia in thoracic surgery before one-lung ventilation is even started"],
+          ["Prone", "FRC and oxygenation maintained or improved if the abdomen hangs free; more homogeneous ventilation", "Correct bolsters matter more than the position itself"],
+          ["Sitting", "FRC best preserved", "Haemodynamic and venous air embolism issues dominate"]
+        ]
+      }
+    }
+  ],
+  "pearls": [
+    "If asked 'why does PaO2 fall under anaesthesia?', answer in one line first: FRC falls below closing capacity, producing atelectasis and shunt plus low V/Q units, with blunted HPV as a minor contributor; then expand.",
+    "Shunt versus V/Q mismatch at the bedside: give 100% oxygen. V/Q mismatch corrects; true shunt does not.",
+    "The PaCO2-EtCO2 gradient is a dead-space monitor: a sudden widening with falling EtCO2 means reduced pulmonary blood flow until proved otherwise.",
+    "Volatile inhibition of HPV is a favourite trap: it is real in vitro but clinically small at 1 MAC, because volatile agents also reduce cardiac output and mixed venous saturation effects offset each other.",
+    "Preoxygenation end-point is an end-tidal oxygen fraction of 0.9 or more, not a fixed number of minutes.",
+    "Know one trial properly: PROBESE (JAMA 2019), high PEEP (12 cmH2O) with recruitment versus low PEEP (4 cmH2O) in obese patients, no difference in postoperative pulmonary complications."
+  ],
+  "guidelines": [],
+  "videos": [
+    { "title": "Search: West zones, V/Q mismatch and shunt explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=respiratory+physiology+V%2FQ+mismatch+shunt+dead+space+anaesthesia", "kind": "search" },
+    { "title": "Search: FRC and closing capacity under anaesthesia (ABCs of Anaesthesia and similar)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=functional+residual+capacity+closing+capacity+anaesthesia+ABCs+of+Anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Nunn and Lumb's Applied Respiratory Physiology: chapters on anaesthesia, distribution of ventilation and perfusion, and oxygen",
+    "West's Respiratory Physiology: The Essentials (ventilation-perfusion relationships; gas transport)",
+    "Miller's Anesthesia: chapter on respiratory physiology and pathophysiology",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on functional residual capacity, hypoxic pulmonary vasoconstriction and the oxygen cascade (open access)",
+    "Futier E et al. A trial of intraoperative low-tidal-volume ventilation in abdominal surgery (IMPROVE). NEJM 2013; PROVE Network. PROVHILO, Lancet 2014; PROBESE, JAMA 2019"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What happens to FRC when you induce general anaesthesia, and why does it matter?",
+      "framework": "Define FRC and its determinants, quantify the change, link it to closing capacity and atelectasis, then give the clinical consequences and what you do about them.",
+      "answer": [
+        "FRC is the volume at end-expiration where lung and chest-wall recoil balance; about 30 mL/kg upright.",
+        "It falls by about 0.8-1 L on lying supine and by a further 15-20% on induction, because of loss of inspiratory muscle tone and cephalad shift of the diaphragm; paralysis adds little; ketamine largely preserves it.",
+        "The fall is exaggerated in obesity, pregnancy, head-down position, pneumoperitoneum and in infants.",
+        "It matters because FRC is the apnoeic oxygen store, and because once FRC falls below closing capacity dependent airways close, producing low V/Q units and absorption atelectasis, seen on CT in about 90% of patients.",
+        "The result is a shunt of around 8-10% and a need for FiO2 0.3-0.4; the atelectasis persists postoperatively and underlies pulmonary complications.",
+        "Mitigation: head-up preoxygenation, CPAP during preoxygenation in high-risk patients, recruitment after intubation followed by PEEP, avoiding unnecessary FiO2 1.0, lung-protective tidal volumes, and head-up extubation with CPAP in the obese.",
+        "Evidence: a protective bundle reduced complications in IMPROVE, but high PEEP with recruitment was not superior to low PEEP in PROVHILO and PROBESE, so I individualise PEEP rather than use high PEEP routinely."
+      ],
+      "pitfalls": [
+        "Saying that muscle relaxants cause the fall in FRC.",
+        "Confusing closing volume with closing capacity.",
+        "Recommending low FiO2 for preoxygenation to avoid atelectasis."
+      ],
+      "followups": [
+        "How would you measure FRC?",
+        "At what age does closing capacity exceed FRC in the supine position?",
+        "How do you perform a recruitment manoeuvre safely and what are its risks?",
+        "What is driving pressure and is there evidence for targeting it?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a laparoscopic cholecystectomy in a 110 kg man, the SpO2 drifts from 99% to 90% twenty minutes after pneumoperitoneum. Talk me through your thinking.",
+      "framework": "Immediate safety actions first, then a structured differential (equipment, airway, lung, circulation) built on physiology, then definitive treatment.",
+      "answer": [
+        "I increase FiO2 to 1.0, hand-ventilate to feel compliance, inform the surgeon and check the capnogram, airway pressure, tidal volume and blood pressure together.",
+        "I confirm it is real: probe position, waveform, and exclude equipment causes (disconnection, low delivered FiO2 on the analyser).",
+        "Most likely physiological causes here: endobronchial migration of the tube as the carina moves cephalad with pneumoperitoneum and head-down tilt, and atelectasis from a further fall in FRC in an obese patient.",
+        "I auscultate, check tube depth at the teeth and, if needed, withdraw the tube or confirm with a fibrescope; I suction if secretions are suspected.",
+        "I look for bronchospasm (prolonged expiratory upslope on capnography, wheeze), pneumothorax or capnothorax (high pressures, unilateral findings, hypotension), and low cardiac output or gas embolism (falling EtCO2, hypotension).",
+        "If the tube is correct and compliance is reduced, I perform a recruitment manoeuvre with haemodynamic monitoring, apply PEEP of 8-10 cmH2O, ask for reduction of insufflation pressure and of the tilt, and return to the lowest FiO2 that keeps saturation acceptable.",
+        "If hypoxaemia persists, I ask the surgeon to deflate the abdomen, level the table, and reassess; a blood gas and lung ultrasound help distinguish atelectasis, pneumothorax and endobronchial intubation."
+      ],
+      "pitfalls": [
+        "Listing causes without first increasing oxygen and checking the tube.",
+        "Forgetting endobronchial intubation, the classic cause after pneumoperitoneum.",
+        "Aggressive recruitment in a hypovolaemic or hypotensive patient."
+      ],
+      "followups": [
+        "How does a shunt of 30% respond to FiO2 1.0?",
+        "How would you set the ventilator for an obese patient in steep Trendelenburg?",
+        "How do you distinguish capnothorax from tension pneumothorax, and does management differ?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Draw the oxyhaemoglobin dissociation curve and tell me what shifts it. Why is it clinically relevant to an anaesthesiologist?",
+      "framework": "Axes and anchor points, the molecular basis of the sigmoid shape, shifts with causes, then three clinical applications.",
+      "answer": [
+        "Saturation on the y-axis against PO2 on the x-axis; anchor points 26.6 mmHg for 50% (P50), 40 mmHg for 75%, 60 mmHg for 90%, 100 mmHg for 97-98%.",
+        "The sigmoid shape reflects cooperative binding as haemoglobin moves from the tense to the relaxed state.",
+        "Right shift with acidosis, hypercapnia, hyperthermia and raised 2,3-DPG; left shift with the opposites, HbF, carboxyhaemoglobin, methaemoglobin and stored blood.",
+        "The Bohr effect helps unloading in tissues and the Haldane effect helps CO2 carriage; the double Bohr effect helps placental oxygen transfer.",
+        "Relevance one: pulse oximetry is insensitive to hyperoxia and to early falls in PaO2 on the flat portion, so after preoxygenation saturation stays at 100% until PaO2 has fallen a long way, then desaturation is rapid on the steep part.",
+        "Relevance two: massive transfusion of stored, 2,3-DPG-depleted, cold, citrate-containing blood with alkalosis shifts the curve left; hypothermia does the same, so tissue unloading is impaired even with a normal saturation.",
+        "Relevance three: at altitude and in chronic anaemia a right shift is a compensation; in carbon monoxide poisoning the saturation reading is falsely reassuring and the curve is shifted left."
+      ],
+      "pitfalls": [
+        "Giving P50 for HbF as higher than adult haemoglobin.",
+        "Mixing up the Bohr and Haldane effects."
+      ],
+      "followups": [
+        "What is the oxygen content of arterial blood and how do you calculate oxygen delivery?",
+        "What is the P50 of fetal haemoglobin and why?",
+        "How do methaemoglobin and carboxyhaemoglobin affect a two-wavelength pulse oximeter?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Tell me about hypoxic pulmonary vasoconstriction and its relevance to one-lung ventilation.",
+      "framework": "Definition, mechanism, time course, modifiers, then quantify its contribution during one-lung ventilation and state the practical stance on anaesthetic choice.",
+      "answer": [
+        "HPV is constriction of small pulmonary arteries in response to low alveolar oxygen tension, unique to the pulmonary circulation, matching perfusion to ventilation.",
+        "The sensor is in pulmonary artery smooth muscle: hypoxia alters mitochondrial redox signalling, closes voltage-gated potassium channels and opens L-type calcium channels.",
+        "It starts in seconds, plateaus at about 15 minutes and has a slower phase over hours; it is biphasic and reverses slowly, which is relevant to repeated lung collapse.",
+        "With one lung collapsed it roughly halves flow to that lung, reducing the shunt from an expected 40-50% to about 20-30%; lateral position and surgical manipulation add to the diversion.",
+        "Inhibitors: volatile agents dose-dependently, vasodilators, alkalosis, hypocapnia, high pulmonary pressures, hypothermia. Intravenous agents do not inhibit it.",
+        "Clinically, at 1 MAC or less the effect of modern volatile agents is small, and trials comparing TIVA with volatile agents show no consistent difference in oxygenation, so I choose on other grounds.",
+        "For hypoxaemia on one-lung ventilation I check tube position, give FiO2 1.0, recruit and apply PEEP to the dependent lung, apply CPAP or oxygen insufflation to the non-dependent lung, and as a last resort ask for pulmonary artery clamping or return to two-lung ventilation."
+      ],
+      "pitfalls": [
+        "Claiming volatile agents must be avoided in thoracic surgery.",
+        "Not knowing that the stimulus is alveolar rather than arterial PO2."
+      ],
+      "followups": [
+        "Why is HPV harmful at high altitude?",
+        "How does a low mixed venous saturation worsen hypoxaemia during one-lung ventilation?",
+        "What ventilator settings do you use during one-lung ventilation?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident the causes of hypoxaemia in the recovery room using physiology rather than a list?",
+      "framework": "Use the oxygen cascade as the scaffold, attach one bedside discriminator to each step, and finish with a practical algorithm.",
+      "answer": [
+        "I start at the bedside with a real patient and the alveolar gas equation, and ask the resident to walk down the oxygen cascade from the wall outlet to the mitochondrion.",
+        "Low inspired oxygen: disconnected or empty cylinder during transfer; teaches checking the source first.",
+        "Hypoventilation: residual opioid, volatile or neuromuscular blockade, airway obstruction; I show how a PaCO2 of 80 mmHg alone lowers PAO2 on air and why a little supplemental oxygen masks it, so saturation is a poor monitor of ventilation.",
+        "V/Q mismatch and shunt: atelectasis, aspiration, bronchospasm, pulmonary oedema, pneumothorax, endobronchial tube; I use the response to oxygen to separate V/Q mismatch from shunt.",
+        "Diffusion hypoxia after nitrous oxide and increased consumption from shivering as modifiers; low cardiac output lowers mixed venous saturation and magnifies any shunt.",
+        "Then the residual effects on control of breathing: sub-anaesthetic volatile and residual paralysis blunt the hypoxic response.",
+        "I finish with an action sequence: airway, oxygen, ventilation adequacy, quantitative TOF, examination and lung ultrasound, blood gas; and I assess the resident by asking them to manage the next case aloud."
+      ],
+      "pitfalls": [
+        "Delivering a didactic list with no bedside application.",
+        "Omitting hypoventilation masked by supplemental oxygen."
+      ],
+      "followups": [
+        "How would you assess whether the resident has understood?",
+        "What is diffusion hypoxia and how long does it last?",
+        "What monitoring standards apply in the recovery room?"
+      ]
+    }
+  ]
+}

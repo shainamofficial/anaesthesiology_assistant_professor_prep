@@ -1,0 +1,246 @@
+{
+  "id": "pain-chronic-classification",
+  "domain": "pain",
+  "order": 15,
+  "title": "Chronic pain: definitions, ICD-11 classification and the multidisciplinary model",
+  "priority": "must",
+  "summary": "Define chronic pain as a disease in its own right, classify it by ICD-11 (chronic primary versus six chronic secondary groups), assess it biopsychosocially with flags, and manage and measure it through a multidisciplinary, function-focused programme.",
+  "highYield": [
+    "**Chronic pain** = pain that persists or recurs for **more than 3 months** (IASP/ICD-11). The IASP 2020 revised definition of pain: 'an unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage'.",
+    "**ICD-11 (code MG30)** has 7 groups: **chronic primary pain** plus 6 **chronic secondary** groups: cancer-related, postsurgical or post-traumatic, neuropathic, secondary headache or orofacial, secondary visceral, secondary musculoskeletal (Treede et al., Pain 2019).",
+    "**Chronic primary pain** = pain in one or more regions for >3 months, with significant emotional distress or functional disability, not better accounted for by another diagnosis. Subtypes: chronic widespread pain (fibromyalgia), CRPS, chronic primary headache or orofacial pain, chronic primary visceral pain, chronic primary musculoskeletal pain.",
+    "Three mechanistic descriptors: **nociceptive**, **neuropathic**, **nociplastic** (IASP 2017: altered nociception without clear tissue damage or somatosensory lesion). Mixed states are common.",
+    "**Flags**: red (serious pathology), **yellow (psychosocial beliefs, emotions, behaviours predicting chronicity)**, orange (psychiatric illness), blue (perceptions about work), black (system, compensation, contextual obstacles).",
+    "**IMMPACT core outcome domains**: pain intensity, physical function, emotional function, patient global impression of change, adverse events, participant disposition. **30% reduction = moderately important; 50% = substantial.**",
+    "**NICE NG193 (2021)** for chronic primary pain: offer supervised exercise, CBT or ACT, consider acupuncture and an antidepressant; **do not start** opioids, gabapentinoids, benzodiazepines, NSAIDs or paracetamol for chronic primary pain.",
+    "A true **multidisciplinary pain programme** (physician, physiotherapist, psychologist, nurse, occupational therapist, social worker) improves function and return to work more than unimodal care; the goal is function and quality of life, not a pain score of zero.",
+    "Indian community surveys put adult chronic pain prevalence at roughly 13% (Dureja et al. 2014) to 19% (Saxena et al. 2018), with low back and knee the commonest sites."
+  ],
+  "deep": [
+    {
+      "h": "Definitions the panel expects verbatim",
+      "list": [
+        "**Pain (IASP 2020, Raja et al.)**: 'An unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage.' Six accompanying notes stress that pain is always personal, is different from nociception, is learned through life experience, and that inability to communicate does not negate pain.",
+        "**Chronic pain**: persists or recurs for longer than 3 months. The 3-month cut-off is pragmatic (beyond normal tissue healing) and is what ICD-11 uses; some older texts and trials use 6 months.",
+        "**Nociceptive pain**: arises from actual or threatened damage to non-neural tissue with activation of nociceptors. **Neuropathic pain**: caused by a lesion or disease of the somatosensory nervous system. **Nociplastic pain**: arises from altered nociception despite no clear evidence of tissue damage or of a lesion of the somatosensory system (fibromyalgia, CRPS type I, many non-specific low back pain and IBS patients).",
+        "**Central sensitisation**: increased responsiveness of nociceptive neurones in the CNS to normal or subthreshold afferent input. It is a neurophysiological term, not a diagnosis; nociplastic is the clinical descriptor.",
+        "**Chronic pain as a disease**: ICD-11 (in effect from January 2022) for the first time gives chronic pain its own codes, which matters for epidemiology, billing, service planning and research in India as ICD-11 is adopted."
+      ]
+    },
+    {
+      "h": "ICD-11 classification (IASP Task Force, Treede et al. 2019)",
+      "table": {
+        "head": ["Group", "What it means", "Examples"],
+        "rows": [
+          ["Chronic primary pain", "Pain is the disease; emotional distress or functional disability; not better explained by another condition", "Fibromyalgia, CRPS, chronic migraine, IBS, non-specific chronic low back pain"],
+          ["Chronic cancer-related pain", "Due to the cancer or its treatment", "Bone metastasis pain, chemotherapy-induced neuropathy, post-radiotherapy pain"],
+          ["Chronic postsurgical or post-traumatic pain", "Develops or increases after surgery or injury and persists >3 months", "Post-thoracotomy, post-mastectomy, post-herniorrhaphy, post-amputation, whiplash"],
+          ["Chronic neuropathic pain", "Lesion or disease of the somatosensory system; peripheral or central", "Painful diabetic neuropathy, PHN, trigeminal neuralgia, central post-stroke pain, spinal cord injury pain"],
+          ["Chronic secondary headache or orofacial pain", "Attributed to an underlying disorder", "Medication-overuse headache, temporomandibular disorder, post-traumatic headache"],
+          ["Chronic secondary visceral pain", "From persistent inflammation, vascular mechanisms or mechanical factors in viscera", "Chronic pancreatitis, endometriosis, mesenteric ischaemia"],
+          ["Chronic secondary musculoskeletal pain", "From persistent inflammation, structural change or neurological disease", "Rheumatoid arthritis, osteoarthritis, spasticity-related pain"]
+        ]
+      },
+      "p": [
+        "Each diagnosis can carry optional **extension codes** for pain severity (intensity, pain-related distress, pain-related interference, each on 0-10 scales), temporal pattern, and the presence of psychosocial factors. A patient may carry both a primary and a secondary diagnosis.",
+        "The point of the primary category is that the old labels 'functional', 'somatoform' and 'idiopathic' are discarded; the diagnosis is made positively and does not require exclusion of every conceivable disease."
+      ]
+    },
+    {
+      "h": "Biopsychosocial model and why it matters to an anaesthesiologist",
+      "p": [
+        "Engel's biopsychosocial model (1977), applied to pain by Loeser (nociception, pain, suffering, pain behaviour) and by Waddell for back pain, holds that disability is predicted far better by psychological and social variables than by pathology or imaging. Melzack's neuromatrix theory gives the neurobiological frame: pain is an output of the brain shaped by sensory, cognitive and affective inputs.",
+        "The **fear-avoidance model** (Vlaeyen and Linton) is the most examined pathway: pain, then catastrophising, then pain-related fear, then avoidance and hypervigilance, then disuse, depression and disability, which feed back into pain. The alternative path is confrontation and recovery."
+      ],
+      "list": [
+        "**Bio**: nociceptive drive, peripheral and central sensitisation, deconditioning, sleep disturbance, drugs (including opioid-induced hyperalgesia), comorbidity.",
+        "**Psycho**: catastrophising, fear-avoidance beliefs, low self-efficacy, depression, anxiety, PTSD, passive coping, anger and perceived injustice.",
+        "**Social**: work dissatisfaction, compensation or litigation, family reinforcement of pain behaviour, financial stress, poor health literacy, cultural beliefs about rest and injections."
+      ]
+    },
+    {
+      "h": "The flag system",
+      "table": {
+        "head": ["Flag", "Domain", "Typical items", "Action"],
+        "rows": [
+          ["Red", "Serious organic pathology", "Cauda equina features, cancer history, fever or immunosuppression, trauma, weight loss, progressive deficit", "Urgent investigation and referral"],
+          ["Yellow", "Psychosocial risk of chronicity (normal but unhelpful psychology)", "Belief that pain equals harm, catastrophising, fear-avoidance, low mood, expectation of passive cure, over-protective family", "Education, graded activity, CBT-informed approach"],
+          ["Orange", "Psychiatric disorder", "Major depression, personality disorder, substance use disorder, PTSD", "Mental health referral"],
+          ["Blue", "Individual perception of work", "Belief that work is harmful, poor support from supervisor, low job satisfaction", "Workplace liaison, graded return"],
+          ["Black", "System and context", "Compensation disputes, insurance rules, heavy manual work with no modified duties, conflicting advice from clinicians", "Case management, clear consistent message"]
+        ]
+      },
+      "p": [
+        "Screening tools for yellow flags: **STarT Back** (9 items, stratifies low, medium, high risk; stratified care was validated in the STarT Back trial, Hill et al., Lancet 2011) and the **Örebro Musculoskeletal Pain Screening Questionnaire**."
+      ]
+    },
+    {
+      "h": "Assessment in a pain clinic",
+      "list": [
+        "**History**: site, onset, character, radiation, timing, aggravating and relieving factors, severity (SOCRATES or OPQRST), neuropathic descriptors, previous treatments and why they failed, drug and substance history, sleep, mood, work, expectations and goals.",
+        "**Examination**: general and regional, neurological including sensory testing for allodynia and hyperalgesia, musculoskeletal, pain behaviours and Waddell signs (non-organic signs indicate distress, not malingering).",
+        "**Screen** for red flags, neuropathic pain (DN4, LANSS, painDETECT), mood (PHQ-9, HADS), catastrophising (Pain Catastrophizing Scale), opioid risk (ORT).",
+        "**Investigations** only when they will change management; explain that imaging findings correlate poorly with pain.",
+        "**Formulation**: a mechanism-based diagnosis (nociceptive, neuropathic, nociplastic or mixed) plus an ICD-11 label plus a list of maintaining factors, leading to shared, functional (SMART) goals."
+      ]
+    },
+    {
+      "h": "Multidisciplinary pain management",
+      "p": [
+        "IASP distinguishes a **multidisciplinary pain centre** (clinical care, teaching and research, wide range of professionals), a **multidisciplinary pain clinic** (clinical care without mandatory research and teaching), a **pain clinic** (a single region or diagnosis) and a **modality-oriented clinic** (for example a nerve block clinic). Interdisciplinary implies the team shares one plan and meets regularly, rather than working in parallel.",
+        "Components: (1) education and pain neuroscience explanation, (2) graded exercise and pacing, (3) psychological therapy (CBT, acceptance and commitment therapy, mindfulness), (4) rational pharmacotherapy with planned review and deprescribing, (5) targeted interventions as a window of opportunity for rehabilitation rather than as stand-alone cures, (6) occupational and social support. Cochrane reviews of multidisciplinary biopsychosocial rehabilitation for chronic low back pain (Kamper et al. 2014) show modest but real benefits for pain, disability and work over usual care.",
+        "**Pain management programmes** are group-based, typically 36 hours or more of contact, delivered by physiotherapist, psychologist and physician. Outcome is self-management and function."
+      ]
+    },
+    {
+      "h": "Outcome measures",
+      "table": {
+        "head": ["Domain (IMMPACT)", "Tools", "Notes"],
+        "rows": [
+          ["Pain intensity", "NRS 0-10, VAS, verbal rating scale", "30% fall (about 2 points) = moderate; 50% = substantial"],
+          ["Pain interference and physical function", "Brief Pain Inventory, Oswestry Disability Index, Roland-Morris, WOMAC, PROMIS", "ODI minimal important change commonly taken as about 10 points"],
+          ["Emotional function", "HADS, PHQ-9, GAD-7, Beck Depression Inventory, Pain Catastrophizing Scale, Pain Self-Efficacy Questionnaire", "PSEQ low scores predict poor outcome"],
+          ["Global rating", "Patient Global Impression of Change (7-point)", "'Much improved' or better is the usual responder definition"],
+          ["Quality of life", "EQ-5D, SF-36 or SF-12", "Needed for health-economic analysis (QALYs)"],
+          ["Neuropathic component", "DN4, LANSS, painDETECT, NPSI", "Screening, not diagnostic"],
+          ["Safety and disposition", "Adverse events, drop-outs, analgesic and opioid use, return to work", "Report in every audit"]
+        ]
+      },
+      "p": [
+        "Multidimensional tools (McGill Pain Questionnaire, BPI) are preferred in chronic pain; unidimensional scales alone are inadequate. In children and cognitively impaired adults use FLACC, Wong-Baker FACES, PAINAD or Abbey scale."
+      ]
+    },
+    {
+      "h": "Transition from acute to chronic pain and prevention",
+      "list": [
+        "Risk factors: severe or poorly controlled acute pain, nerve injury, pre-existing pain, psychological vulnerability (anxiety, catastrophising), younger age, female sex, repeated surgery, adjuvant radiotherapy or chemotherapy.",
+        "Mechanisms: peripheral sensitisation, wind-up and long-term potentiation in dorsal horn, glial activation, loss of descending inhibition (impaired conditioned pain modulation), cortical reorganisation.",
+        "Prevention is the argument for a **transitional pain service**: identify high-risk patients pre-operatively, optimise analgesia, follow up early after discharge, taper opioids. Details of chronic postsurgical pain are cross-referenced in the acute pain topics and in the regional syndromes topic."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say 'ICD-11, MG30, seven groups, one primary and six secondary'. That single sentence signals you are current.",
+    "Nociplastic is a mechanistic descriptor, not a diagnosis; chronic primary pain is the diagnosis. Do not use them interchangeably.",
+    "Yellow flags are psychosocial predictors of chronicity, not psychiatric illness (that is orange) and not signs of malingering.",
+    "When asked for outcome measures, answer with the IMMPACT domains first and then name one tool per domain.",
+    "NICE NG193 is controversial: the Faculty of Pain Medicine and the British Pain Society raised concerns that it would be over-applied to secondary pain and lead to abrupt withdrawal of effective drugs. Know both sides.",
+    "Never promise cure. The committed line is: 'My goal is improved function and quality of life with the least harmful treatment.'"
+  ],
+  "guidelines": [
+    { "name": "IASP Task Force: Chronic pain as a symptom or a disease, the IASP Classification of Chronic Pain for ICD-11 (Treede et al., Pain)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30586067/" },
+    { "name": "IASP: Revision of the International Classification of Diseases (ICD-11) pain classification resource page", "year": "2019", "url": "https://www.iasp-pain.org/advocacy/icd-11-pain-classification/" },
+    { "name": "NICE NG193: Chronic pain (primary and secondary) in over 16s, assessment of all chronic pain and management of chronic primary pain", "year": "2021", "url": "https://www.nice.org.uk/guidance/ng193" }
+  ],
+  "videos": [
+    { "title": "ICD-11 classification of chronic pain explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=IASP+ICD-11+classification+of+chronic+pain+chronic+primary+pain", "kind": "search" },
+    { "title": "Biopsychosocial model of pain and yellow flags (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=biopsychosocial+model+chronic+pain+yellow+flags+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Chronic Pain",
+    "Scholz J et al. The IASP classification of chronic pain for ICD-11: chronic neuropathic pain. Pain 2019 (open access on PMC)",
+    "Bonica's Management of Pain: chapters on taxonomy and on multidisciplinary pain programmes",
+    "Wall and Melzack's Textbook of Pain: chapters on psychological aspects and on measurement of pain",
+    "BJA Education articles on chronic pain assessment and on the biopsychosocial model"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you define chronic pain, and how does ICD-11 classify it?",
+      "framework": "Definition, then the key conceptual shift (pain as disease), then the seven groups, then extension codes.",
+      "answer": [
+        "Chronic pain is pain that persists or recurs for more than 3 months. The IASP 2020 definition of pain itself adds 'or resembling that associated with' tissue damage, which accommodates pain without demonstrable injury.",
+        "ICD-11, in effect since 2022, lists chronic pain under MG30 following the IASP Task Force proposal by Treede and colleagues in 2019.",
+        "There are seven groups. Chronic primary pain is where pain is the disease: more than 3 months, with emotional distress or functional disability, not better explained by another condition. It includes chronic widespread pain, CRPS, chronic primary headache and orofacial pain, chronic primary visceral pain and chronic primary musculoskeletal pain.",
+        "The six chronic secondary groups are cancer-related, postsurgical or post-traumatic, neuropathic, secondary headache or orofacial, secondary visceral and secondary musculoskeletal pain.",
+        "Optional specifiers record severity (intensity, distress, interference), temporal course and psychosocial factors.",
+        "The practical importance is that chronic pain is now countable and codable, which supports service funding, registries and research."
+      ],
+      "pitfalls": ["Quoting 6 months without acknowledging the ICD-11 3-month cut-off", "Calling chronic primary pain 'psychogenic' or 'functional'"],
+      "followups": ["Where does CRPS sit and why?", "What is nociplastic pain and who coined it?", "Can a patient have both primary and secondary chronic pain?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are yellow flags? How do they differ from red, orange, blue and black flags, and how would you use them in clinic?",
+      "framework": "Define each flag in one line, give examples, then describe screening tools and what you do with a positive screen.",
+      "answer": [
+        "Flags are prompts for obstacles to recovery. Red flags indicate possible serious pathology and need urgent work-up.",
+        "Yellow flags are psychosocial factors that predict progression to chronic disabling pain: beliefs that pain means damage, catastrophising, fear-avoidance, low mood, passive coping and expectation of a passive cure.",
+        "Orange flags are frank psychiatric illness; blue flags are the patient's perceptions about work; black flags are system and contextual barriers such as compensation claims and employer policy.",
+        "I screen with STarT Back or the Örebro questionnaire in back pain, with PHQ-9 and the Pain Catastrophizing Scale more generally.",
+        "A high-risk screen means I do not offer an isolated injection; I pair any intervention with education, graded activity and psychological input, as in the stratified-care approach validated in the STarT Back trial.",
+        "I document flags because they predict outcome of interventions including spinal cord stimulation."
+      ],
+      "pitfalls": ["Equating yellow flags with malingering", "Listing flags without saying what you would do about them"],
+      "followups": ["What are Waddell's signs and what do they mean?", "Describe the fear-avoidance model.", "How would you explain pain to a patient who believes rest is the cure?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "NICE says do not start gabapentinoids, opioids, NSAIDs or even paracetamol for chronic primary pain. Do you agree, and what would you do in your clinic?",
+      "framework": "State what the guideline says, acknowledge the evidence base, give the criticism, then your balanced practice.",
+      "answer": [
+        "NICE NG193 (2021) applies to chronic primary pain only. It recommends supervised group exercise, CBT or ACT, a course of acupuncture, and consideration of an antidepressant such as amitriptyline or duloxetine, and advises against initiating opioids, gabapentinoids, benzodiazepines, NSAIDs, paracetamol, ketamine, corticosteroid or local anaesthetic trigger point injections.",
+        "The logic is sound: trials in these conditions show little benefit and real harm, especially dependence with opioids and gabapentinoids.",
+        "My reservations are three. First, the diagnosis of chronic primary pain is difficult and many patients have mixed secondary components for which these drugs do work. Second, most of the evidence was extrapolated from fibromyalgia. Third, the recommended non-drug treatments are scarcely available in India outside a few centres.",
+        "The Faculty of Pain Medicine and the British Pain Society voiced similar concerns and cautioned against abrupt withdrawal from patients already benefiting.",
+        "In practice I make a careful mechanism-based diagnosis, lead with education, exercise and psychological strategies, use a time-limited trial of an antidepressant with defined functional goals, avoid opioids and benzodiazepines, and stop anything that has not worked at review.",
+        "For existing patients I taper by shared decision rather than stop."
+      ],
+      "pitfalls": ["Applying NG193 to neuropathic or cancer pain", "Dismissing the guideline outright rather than engaging with its evidence"],
+      "followups": ["Is acupuncture available and credible in your setting?", "Pregabalin has been moved to Schedule H1 in India; why?", "How would you deliver CBT without a psychologist?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which outcome measures would you use to audit a chronic pain service?",
+      "framework": "IMMPACT domains, one validated tool per domain, definition of a responder, and process measures.",
+      "answer": [
+        "I would follow the IMMPACT core domains: pain intensity, physical functioning, emotional functioning, global impression of change, adverse events and participant disposition.",
+        "Pain intensity by 0-10 NRS, and interference by the Brief Pain Inventory, which has validated Indian-language versions.",
+        "Function by a region-specific tool: Oswestry Disability Index for back pain, WOMAC for knee.",
+        "Emotional function by PHQ-9 or HADS, with the Pain Catastrophizing Scale and Pain Self-Efficacy Questionnaire as predictors.",
+        "Patient Global Impression of Change, and EQ-5D for quality of life and cost-utility.",
+        "Responder definitions: 30% reduction is moderately important and 50% substantial.",
+        "Process and safety measures: waiting time, opioid dose in morphine equivalents, complications of procedures, return to work, and drop-out rate. Data would go into a prospective registry."
+      ],
+      "pitfalls": ["Offering only VAS", "No mention of function or adverse events"],
+      "followups": ["What is the minimal clinically important difference on the NRS?", "Which tools are validated in Hindi or regional languages?", "How would you assess pain in a patient with dementia?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach postgraduates the difference between nociceptive, neuropathic and nociplastic pain?",
+      "framework": "Learning objectives, a clinical anchor for each, bedside discriminators, and assessment.",
+      "answer": [
+        "I would set three objectives: define each mechanism using IASP terminology, recognise each at the bedside, and choose mechanism-appropriate treatment.",
+        "I would use three real patients: knee osteoarthritis (nociceptive), post-herpetic neuralgia (neuropathic) and fibromyalgia (nociplastic).",
+        "Discriminators: nociceptive pain is proportionate, mechanical or inflammatory, and responds to NSAIDs; neuropathic pain has a neuroanatomically plausible distribution with burning, shooting, allodynia and sensory loss, screen-positive on DN4; nociplastic pain is widespread or regional without tissue or nerve lesion, with fatigue, poor sleep, cognitive symptoms and hypersensitivity.",
+        "I would then show that mixed pain is the rule, for example sciatica or cancer pain.",
+        "Teaching method: a short interactive talk, bedside sensory examination with cotton wisp, pin and tuning fork, then case-based discussion.",
+        "Assessment by a mini-CEX in the pain clinic and an OSCE station on neuropathic examination."
+      ],
+      "pitfalls": ["A lecture-only plan with no bedside component", "Treating nociplastic as a diagnosis of exclusion with no positive features"],
+      "followups": ["What is conditioned pain modulation?", "Which drugs would you avoid in nociplastic pain?", "What grading system confirms neuropathic pain?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 38-year-old schoolteacher is referred with 2 years of back, neck and shoulder pain, normal MRI and blood tests, on tramadol three times a day and asking for 'an injection that will fix it'. How do you proceed?",
+      "framework": "Assess biopsychosocially, make a positive diagnosis, set expectations, build a plan, address the opioid.",
+      "answer": [
+        "I take a full pain history, screen for red flags and inflammatory features, examine for trigger points, widespread tenderness and neurological signs, and ask about sleep, mood, work and beliefs.",
+        "I screen with the fibromyalgia 2016 criteria, PHQ-9 and a yellow-flag tool; this picture suggests chronic primary pain, possibly chronic widespread pain.",
+        "I give a positive diagnosis and a pain neuroscience explanation: the pain is real, the alarm system is over-sensitive, and scans are reassuring.",
+        "I explain that an injection is unlikely to help widespread pain, and agree functional goals such as teaching full days and walking 30 minutes.",
+        "Plan: graded aerobic exercise and physiotherapy, sleep hygiene, CBT-based strategies, and a trial of low-dose amitriptyline or duloxetine.",
+        "I plan a gradual taper of tramadol with her agreement, since it is giving little benefit and carries dependence risk; tramadol is a controlled psychotropic substance in India.",
+        "Review at 6-8 weeks with BPI and PGIC, and involve psychology if catastrophising or depression is prominent."
+      ],
+      "pitfalls": ["Offering a trigger point or epidural injection to satisfy the request", "Telling the patient that nothing is wrong"],
+      "followups": ["She has discrete trigger points in trapezius; would you inject?", "How do you taper tramadol?", "What if PHQ-9 suggests severe depression with suicidal ideation?"]
+    }
+  ]
+}

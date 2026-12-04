@@ -1,0 +1,251 @@
+{
+  "id": "icu-post-arrest-paediatric-neonatal",
+  "domain": "icu",
+  "order": 2,
+  "title": "Post-cardiac-arrest care, PALS and neonatal resuscitation",
+  "priority": "must",
+  "summary": "Explain post-arrest care after TTM2 (fever prevention, haemodynamic and ventilation targets, multimodal prognostication at 72 hours or later) and recite the paediatric and neonatal algorithms with their 2025 changes.",
+  "highYield": [
+    "Post-cardiac-arrest syndrome has four parts: brain injury, myocardial dysfunction, systemic ischaemia-reperfusion response, and the persisting precipitating cause.",
+    "**TTM2** (NEJM 2021): 33 °C versus normothermia with early treatment of fever (37.8 °C or above) in out-of-hospital arrest; no difference in 6-month mortality (about 50% versus 48%) and more haemodynamically significant arrhythmia with hypothermia.",
+    "Current guidance: **ERC-ESICM 2025** actively prevent fever (target 37.5 °C or below) for at least 72 h in comatose survivors; **AHA 2025** temperature control (hypothermic 32-34 °C or normothermic 36-37.5 °C) for **at least 36 h**.",
+    "Targets after ROSC: SpO2 94-98% (avoid hypoxaemia and hyperoxaemia), normocapnia, **MAP at least 65 mmHg** (AHA 2025), glucose 140-180 mg/dL, treat seizures; coronary angiography urgently for ST elevation.",
+    "Prognostication is **multimodal and not before 72 h**, off sedation: absent pupillary and corneal reflexes, bilaterally absent N20 SSEP, highly malignant EEG, NSE above 60 micrograms/L at 48-72 h, status myoclonus within 72 h, diffuse anoxic injury on CT/MRI. Two or more are needed with a motor score of 3 or less.",
+    "PALS: compressions one-third of AP diameter (about 4 cm infant, 5 cm child), **15:2** with two rescuers, adrenaline **10 micrograms/kg** IV/IO, shock **2 J/kg then 4 J/kg**, amiodarone 5 mg/kg (paediatric doses).",
+    "AHA/AAP 2025 paediatric changes: children with severe choking get **5 back blows alternating with 5 abdominal thrusts**; the **two-finger infant technique is removed** (use two-thumb encircling or heel of one hand); diastolic targets during CPR of 25 mmHg (infant) and 30 mmHg (child) if an arterial line is present.",
+    "NRP 9th edition (2025): **deferred cord clamping for at least 60 s**; ventilation is the key step; initial PIP 25 cmH2O at 32 weeks or more with PEEP 5; rate 30-60/min; **laryngeal mask as a primary device** at 34 weeks or more; SpO2 targets start at 2 min.",
+    "Neonatal compressions: heart rate below 60/min after 30 s of effective ventilation; **3:1** ratio (90 compressions and 30 breaths per minute), two-thumb technique, 100% oxygen; adrenaline 10-30 micrograms/kg IV/UVC (neonatal dose)."
+  ],
+  "deep": [
+    {
+      "h": "Immediate post-ROSC management",
+      "list": [
+        "Airway and ventilation: intubate if comatose; titrate FiO2 to **SpO2 94-98%** as soon as a reliable reading is available; lung-protective ventilation 6-8 mL/kg predicted body weight; normocapnia (PaCO2 about 35-45 mmHg). The BOX and TAME trials did not support liberal oxygen or mild hypercapnia.",
+        "Circulation: arterial line, echo, avoid hypotension. AHA 2025: maintain **MAP at least 65 mmHg**; four RCTs (including BOX) showed no benefit from higher MAP targets. ERC-ESICM 2025 gives a similar floor and targets urine output and falling lactate. Noradrenaline first, dobutamine for myocardial stunning, mechanical support in highly selected refractory shock.",
+        "Cause: 12-lead ECG. **ST elevation: immediate coronary angiography**. Without ST elevation, immediate angiography showed no benefit (COACT 2019, TOMAHAWK 2021), so it is delayed unless unstable. AHA 2025 adds that head-to-pelvis CT and echo may be reasonable to find the cause and resuscitation injuries.",
+        "Brain: sedate with short-acting agents, treat clinical and EEG seizures (levetiracetam or sodium valproate first line), EEG for unexplained coma. AHA 2025: do not treat myoclonus that has no EEG correlate.",
+        "General: glucose 140-180 mg/dL, head-up 30 degrees, thromboprophylaxis, stress-ulcer prophylaxis if risk factors, early enteral feeding, no routine prophylactic antibiotics.",
+        "Later: structured assessment of survivors and caregivers for emotional distress and cognitive problems before discharge (AHA 2025), rehabilitation, and consideration of organ donation in those who die or meet brain-stem death criteria."
+      ]
+    },
+    {
+      "h": "Temperature control: the evidence and the present position",
+      "table": {
+        "head": ["Trial", "Comparison", "Result"],
+        "rows": [
+          ["HACA and Bernard (NEJM 2002)", "32-34 °C versus no temperature control, shockable OHCA", "Improved neurological outcome; small, controls became febrile"],
+          ["TTM (NEJM 2013)", "33 °C versus 36 °C, OHCA all rhythms", "No difference in mortality or neurological outcome"],
+          ["HYPERION (NEJM 2019)", "33 °C versus 37 °C, non-shockable rhythm", "Better 90-day neurological outcome with 33 °C (10.2% versus 5.7%); fragile result"],
+          ["TTM2 (NEJM 2021)", "33 °C versus normothermia with fever treatment, OHCA", "No difference in 6-month death or function; more arrhythmia with 33 °C"],
+          ["CAPITAL CHILL (JAMA 2021)", "31 °C versus 34 °C", "No difference"],
+          ["BOX (NEJM 2022-23)", "Fever prevention device for 36 h versus 72 h", "No difference"]
+        ]
+      },
+      "p": [
+        "The terminology has moved from 'therapeutic hypothermia' to 'targeted temperature management' to **temperature control**. The consistent signal is that fever is harmful and that 33 °C is not better than controlled normothermia for most patients. ERC-ESICM 2025 therefore recommends actively preventing fever for at least 72 hours in patients who remain comatose. AHA 2025 keeps a range of 32-37.5 °C and specifies at least 36 hours. Practical choice: a feedback-controlled surface or intravascular device set to 36.5-37.5 °C, treat shivering (paracetamol, magnesium, opioid, dexmedetomidine, then neuromuscular blockade), and avoid pre-hospital cold fluid boluses."
+      ]
+    },
+    {
+      "h": "Neuroprognostication",
+      "p": [
+        "Two errors must be avoided: a falsely pessimistic prediction leading to withdrawal (the self-fulfilling prophecy), and prolonged futile care. The ERC-ESICM approach is to wait until at least 72 hours after ROSC, exclude confounders (sedatives, neuromuscular blockade, hypothermia, severe hypotension, metabolic derangement), and apply the algorithm only to patients who are unresponsive with a motor score of 3 or less."
+      ],
+      "table": {
+        "head": ["Modality", "Finding that predicts poor outcome", "Caveat"],
+        "rows": [
+          ["Clinical examination", "Bilaterally absent pupillary (ideally by automated pupillometry) and corneal reflexes at 72 h or later", "Sedation and relaxants abolish corneal reflex"],
+          ["Myoclonus", "Status myoclonus within 72 h", "Distinguish Lance-Adams syndrome; record EEG"],
+          ["SSEP", "Bilaterally absent N20 cortical potentials", "Most specific single test; needs intact peripheral and spinal responses"],
+          ["EEG", "Suppressed background or burst suppression, with or without periodic discharges, after 24 h", "Sedation confounds; unreactive background alone is weaker"],
+          ["Biomarker", "NSE above 60 micrograms/L at 48 and/or 72 h, or rising values", "Haemolysis and tumours raise NSE; AHA 2025 adds neurofilament light chain"],
+          ["Imaging", "Diffuse anoxic injury: loss of grey-white differentiation on CT, extensive diffusion restriction on MRI at 2-5 days", "Needs an experienced reader"]
+        ]
+      },
+      "list": [
+        "Poor outcome is 'very likely' when two or more predictors are present; otherwise observe and reassess.",
+        "New in 2025: both councils now also describe predictors of **good** outcome, for example a continuous, normal-voltage EEG background without discharges within 72 hours, normal NSE, and absence of diffusion restriction on MRI.",
+        "In India, EEG and CT are widely available but SSEP and NSE often are not; say honestly that you would use examination, EEG and imaging, extend observation, and involve neurology."
+      ]
+    },
+    {
+      "h": "Paediatric life support essentials",
+      "p": [
+        "Paediatric arrest is usually hypoxic or circulatory, so ventilation matters more than in adults and bradycardia with poor perfusion is treated as arrest. The 2025 paediatric guidelines were written jointly by the AHA and the American Academy of Pediatrics. ERC paediatric guidance starts with 5 rescue breaths and uses 4 J/kg for every shock; state which council you follow."
+      ],
+      "table": {
+        "head": ["Item", "Paediatric value (AHA/AAP unless stated)"],
+        "rows": [
+          ["Start compressions", "No pulse, or heart rate below 60/min with poor perfusion despite oxygenation and ventilation"],
+          ["Technique and depth", "Infant: two-thumb encircling (or heel of one hand); child: one or two hands; depth one-third of AP diameter (about 4 cm infant, 5 cm child); rate 100-120/min"],
+          ["Ratio", "30:2 single rescuer, 15:2 two rescuers; with advanced airway about 20-30 breaths/min"],
+          ["Adrenaline", "10 micrograms/kg IV/IO (0.1 mL/kg of 1:10,000), every 3-5 min, maximum 1 mg; give as early as possible in non-shockable rhythms"],
+          ["Defibrillation", "2 J/kg, then 4 J/kg, later shocks 4 J/kg or more (maximum 10 J/kg or adult dose)"],
+          ["Antiarrhythmic", "Amiodarone 5 mg/kg (may repeat to 15 mg/kg) or lidocaine 1 mg/kg"],
+          ["Fluid bolus", "10-20 mL/kg balanced crystalloid with reassessment; 10 mL/kg if cardiac dysfunction suspected"],
+          ["Glucose", "Treat hypoglycaemia with 10% dextrose 2-5 mL/kg"],
+          ["Tracheal tube", "Cuffed tubes are acceptable at all ages; internal diameter about age/4 + 3.5 for cuffed tubes over 2 years"],
+          ["SVT", "Vagal manoeuvres; adenosine 0.1 mg/kg (maximum 6 mg) then 0.2 mg/kg (maximum 12 mg); synchronised cardioversion 0.5-1 J/kg then 2 J/kg"]
+        ]
+      },
+      "list": [
+        "2025 changes: back blows alternating with abdominal thrusts for children with severe obstruction (infants: back blows and chest thrusts); two-finger infant compressions deleted; ETCO2 may be used to monitor CPR quality but no single cut-off should end resuscitation; diastolic pressure targets of at least 25 mmHg (infant) and 30 mmHg (child) when an arterial line is in place.",
+        "Post-arrest in children: keep systolic and mean pressure above the 10th percentile for age, avoid fever, use multimodal prognostication."
+      ]
+    },
+    {
+      "h": "Neonatal resuscitation (NRP 9th edition, AHA/AAP 2025)",
+      "p": [
+        "About 5-10% of newborns need help to start breathing and about 1% need advanced measures. Ventilation of the lungs is the single most effective action; a rising heart rate is the best sign that it is working. The 2025 guideline introduces a Newborn Chain of Care and places 'initiate cord management plan' as the first step."
+      ],
+      "list": [
+        "Anticipate: team brief, warm room, radiant warmer, checked T-piece or self-inflating bag, suction, laryngoscope and size 1 laryngeal mask, pulse oximeter and ECG.",
+        "Cord: **defer clamping for at least 60 s** in term and preterm babies who do not need immediate resuscitation; intact-cord milking is not used below 28 weeks.",
+        "Initial steps: warm, dry, stimulate, position; suction only for visible obstruction. Vigorous term babies go skin-to-skin. **No routine tracheal suction** for meconium-stained liquor.",
+        "Apnoea, gasping or heart rate below 100/min: start positive-pressure ventilation within the first minute; rate **30-60/min**; initial PIP **25 cmH2O** (32 weeks or more), PEEP 5 cmH2O; oximeter on the right hand.",
+        "Oxygen: start with **21%** at 35 weeks or more, 21-30% at 32-34 weeks, 30% or more below 32 weeks; titrate to pre-ductal SpO2 targets (65-70% at 2 min, 80-85% at 5 min, 85-95% at 10 min).",
+        "No heart-rate rise: ventilation corrective steps (MR SOPA: mask adjust, reposition, suction, open mouth, pressure increase, alternative airway). A **laryngeal mask** may be the primary alternative airway at 34 weeks or more.",
+        "Heart rate below 60/min after 30 s of effective ventilation through an advanced airway: compressions, two-thumb encircling, lower third of sternum, depth one-third AP, **3:1**, 100% oxygen.",
+        "Still below 60/min: **adrenaline 10-30 micrograms/kg IV via umbilical venous catheter or IO** (neonatal dose); tracheal dose 50-100 micrograms/kg only while access is obtained. Volume 10 mL/kg saline or O-negative blood for suspected blood loss.",
+        "Tracheal tube depth is now measured tip-to-gum in NRP 9.",
+        "After resuscitation: glucose monitoring, avoid hyperthermia, and therapeutic hypothermia (33.5 °C for 72 h, started within 6 h) for moderate to severe hypoxic-ischaemic encephalopathy at 36 weeks or more in units able to provide it.",
+        "If there is no detectable heart rate after about 20 minutes of full resuscitation, it is reasonable to discuss stopping with the team and family."
+      ]
+    },
+    {
+      "h": "The anaesthetist's role at caesarean delivery in India",
+      "list": [
+        "The anaesthetist's first duty is to the mother; a separate NRP-trained person should attend every delivery. In many Indian hospitals that person is absent at night, so every anaesthetist must be able to deliver the first minute of neonatal care.",
+        "India uses the Navjaat Shishu Suraksha Karyakram and the Indian Academy of Pediatrics NRP 'First Golden Minute' project, which follow the same science with a bag-and-mask focus.",
+        "For a faculty role: ensure a checked neonatal resuscitation corner in each obstetric theatre, joint drills with paediatrics and obstetrics, and inclusion of neonatal resuscitation in resident skills logbooks."
+      ]
+    }
+  ],
+  "pearls": [
+    "After TTM2 the correct phrase is 'temperature control with active fever prevention'; do not say hypothermia is abandoned, and do not say it is standard.",
+    "Never prognosticate before 72 hours or on one test; bilaterally absent N20 is the most specific single predictor.",
+    "ST elevation after ROSC goes to the cath lab regardless of coma; no ST elevation does not need immediate angiography.",
+    "Paediatric adrenaline is 0.1 mL/kg of 1:10,000; tenfold errors come from using 1:1000.",
+    "In the newborn, a heart rate that is not rising means the lungs are not being ventilated; fix ventilation before thinking of compressions or drugs.",
+    "Neonatal ratio is 3:1, paediatric 15:2, adult 30:2."
+  ],
+  "guidelines": [
+    { "name": "ERC and ESICM Guidelines 2025: Post-Resuscitation Care", "year": "2025", "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00321-1/fulltext" },
+    { "name": "AHA Highlights of the 2025 Guidelines for CPR and ECC (post-cardiac arrest care, paediatric and neonatal sections)", "year": "2025", "url": "https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en" },
+    { "name": "AHA and AAP Guidelines 2025: Part 5, Neonatal Resuscitation", "year": "2025", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001367" },
+    { "name": "AHA/AAP news release: updated paediatric and neonatal guidelines", "year": "2025", "url": "https://newsroom.heart.org/news/updated-cpr-guidelines-released-for-pediatric-and-neonatal-emergency-care-and-resuscitation" },
+    { "name": "American Academy of Pediatrics: Neonatal Resuscitation Program, 9th edition", "year": "2025", "url": "https://www.aap.org/nrp" }
+  ],
+  "videos": [
+    { "title": "Post-cardiac arrest care and temperature control after TTM2", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=post+cardiac+arrest+care+temperature+control+TTM2+ERC+ESICM+2025", "kind": "search" },
+    { "title": "NRP 9th edition: what is new", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NRP+9th+edition+changes+neonatal+resuscitation+2025", "kind": "search" },
+    { "title": "PALS 2025 paediatric cardiac arrest algorithm", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PALS+2025+pediatric+cardiac+arrest+algorithm+AHA", "kind": "search" }
+  ],
+  "reading": [
+    "ERC-ESICM Guidelines 2025 on post-resuscitation care (open access in Resuscitation and Intensive Care Medicine)",
+    "Dankiewicz J et al. Hypothermia versus normothermia after out-of-hospital cardiac arrest (TTM2). NEJM 2021",
+    "Smith's Anesthesia for Infants and Children, chapter on cardiopulmonary resuscitation",
+    "Miller's Anesthesia, chapters on neonatal resuscitation and paediatric intensive care",
+    "WFSA Anaesthesia Tutorial of the Week: neonatal resuscitation and paediatric life support tutorials"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "After the TTM2 trial, do you still cool patients after cardiac arrest?",
+      "framework": "Trace the evidence in order, state what the 2025 guidelines say, then give your unit protocol.",
+      "answer": [
+        "The 2002 trials showed benefit from 32-34 °C in shockable out-of-hospital arrest, but they were small and the control groups became febrile.",
+        "TTM in 2013 found 33 °C no better than 36 °C, and TTM2 in 2021 found 33 °C no better than normothermia with early treatment of fever, with more arrhythmia in the hypothermia arm.",
+        "HYPERION suggested benefit at 33 °C in non-shockable arrest, but the result was statistically fragile and has not been replicated.",
+        "So the consistent message is that fever is harmful and deep cooling adds nothing for most patients.",
+        "ERC-ESICM 2025 recommends actively preventing fever, keeping temperature at or below 37.5 °C for at least 72 hours in comatose patients. AHA 2025 allows any constant target from 32 to 37.5 °C for at least 36 hours.",
+        "My protocol is controlled normothermia: core temperature monitoring, a feedback device or at minimum scheduled paracetamol and surface cooling set to 36.5-37.5 °C, and a stepwise shivering protocol.",
+        "I would not rewarm a patient who arrives mildly hypothermic faster than about 0.25-0.5 °C per hour, and I would not give pre-hospital cold fluids.",
+        "Temperature is one part of a bundle with oxygenation, MAP, seizure control and delayed multimodal prognostication."
+      ],
+      "pitfalls": [
+        "Saying 'hypothermia is harmful and banned'.",
+        "Not knowing the duration or the fever threshold."
+      ],
+      "followups": [
+        "How do you manage shivering?",
+        "What were the oxygen and blood pressure findings in the BOX trial?",
+        "Which patients might still be considered for 33 °C?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 52-year-old man was resuscitated from out-of-hospital VF after 25 minutes. On day 3 he remains comatose in your ICU and the family asks whether he will wake up. How do you proceed?",
+      "framework": "Exclude confounders, apply the multimodal algorithm at 72 hours or later, communicate uncertainty, and plan the next step for each result.",
+      "answer": [
+        "I first make sure the assessment is valid: sedation and opioids stopped for long enough given his renal and hepatic function, no neuromuscular blockade (train-of-four), normothermic, MAP adequate, and no major metabolic derangement.",
+        "I examine him: Glasgow motor score, pupillary and corneal reflexes, cough, and any myoclonus.",
+        "If his motor score is 3 or less I proceed to tests: EEG for background and seizures, CT brain for grey-white differentiation, and where available SSEP and neuron-specific enolase at 48 and 72 hours; MRI at days 2-5 if the picture is unclear.",
+        "Poor outcome is very likely only if at least two predictors agree, for example absent pupillary and corneal reflexes with a suppressed EEG, or bilaterally absent N20 with diffuse anoxic change on imaging.",
+        "If the results are discordant or only one is abnormal I continue full care and reassess over the next days; late awakening is well described.",
+        "I also look for favourable signs: a continuous reactive EEG, normal imaging, improving motor response.",
+        "I meet the family with the neurologist, explain what we know, what we do not know and when we will know more, and document the discussion.",
+        "If the prognosis is confirmed as very poor, I discuss goals of care within the Indian legal framework for withholding or withdrawing life support, and if he progresses to brain-stem death I follow THOTA certification and offer the option of donation."
+      ],
+      "pitfalls": [
+        "Giving a prognosis on day 1 or on clinical examination alone.",
+        "Ignoring residual sedation, especially after midazolam infusion with renal impairment."
+      ],
+      "followups": [
+        "How does sedation affect each test?",
+        "What is the difference between status myoclonus and Lance-Adams syndrome?",
+        "What does Indian law allow if the family requests withdrawal?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You are giving a spinal for an emergency caesarean section at night. The baby is delivered limp and apnoeic and the paediatric resident has not arrived. What do you do?",
+      "framework": "Mother's safety first, then the NRP sequence in 30-second blocks with numbers.",
+      "answer": [
+        "I confirm the mother is stable and hand her monitoring to my assistant or the nurse; I ask for the paediatric team to be called again and note the time of birth.",
+        "Under the warmer I dry, stimulate and position the head neutral; I suction only if there is visible obstruction.",
+        "The baby is apnoeic, so within the first minute I start mask ventilation with air at 30-60 breaths a minute, initial inflation pressure 25 cmH2O and PEEP 5 if a T-piece is available, and attach an oximeter to the right hand.",
+        "I assess heart rate after 30 seconds. If it is not rising I correct ventilation: mask seal, reposition, suction, open the mouth, increase pressure, and then place a size 1 laryngeal mask or intubate.",
+        "If the heart rate is below 60 despite 30 seconds of effective ventilation, I increase oxygen to 100% and start compressions with two thumbs at 3:1.",
+        "If it remains below 60, adrenaline 10-30 micrograms/kg through an umbilical venous catheter, and 10 mL/kg saline if blood loss is suspected.",
+        "Once the baby is breathing with a heart rate above 100, I keep it warm, check glucose and hand over with times and interventions documented.",
+        "Afterwards I would raise the absence of a neonatal resuscitator as a system issue."
+      ],
+      "pitfalls": [
+        "Abandoning the mother without delegating her care.",
+        "Starting compressions before establishing ventilation.",
+        "Using 100% oxygen from the start in a term baby."
+      ],
+      "followups": [
+        "What are the SpO2 targets in the first 10 minutes?",
+        "What changed about cord clamping in 2025?",
+        "How do you manage a baby born through thick meconium?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach first-year residents the differences between adult, paediatric and neonatal resuscitation?",
+      "framework": "One physiological idea, one comparison table, then hands-on stations and assessment.",
+      "answer": [
+        "I start with the single idea that explains everything: adults arrest from the heart, children and newborns arrest from hypoxia, so the younger the patient the more ventilation matters.",
+        "Then one table on a single slide: ratio 30:2, 15:2 and 3:1; depth 5-6 cm versus one-third of the chest; adrenaline 1 mg versus 10 micrograms/kg; shock 150-200 J versus 2 then 4 J/kg; newborns ventilate first and almost never need a shock.",
+        "I teach when to start compressions: no pulse in adults, heart rate below 60 with poor perfusion in children, heart rate below 60 after effective ventilation in newborns.",
+        "Drug safety: always draw paediatric adrenaline from 1:10,000 and say the volume aloud, 0.1 mL/kg.",
+        "Three 20-minute skill stations on manikins: infant two-thumb compressions with bag-mask, neonatal T-piece ventilation with corrective steps, and a child VF scenario with weight-based energy.",
+        "A short scenario at the end with a structured debrief, and a pre-printed weight-based drug chart on every paediatric trolley.",
+        "Assessment by direct observation checklist in the skills lab, repeated at six months because skills decay quickly."
+      ],
+      "pitfalls": [
+        "A lecture with no hands-on component.",
+        "Teaching obsolete items such as two-finger infant compressions."
+      ],
+      "followups": [
+        "How do you estimate weight in a child?",
+        "What is in your paediatric crash trolley?"
+      ]
+    }
+  ]
+}

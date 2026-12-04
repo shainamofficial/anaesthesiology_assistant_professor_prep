@@ -1,0 +1,273 @@
+{
+  "id": "clinical-preop-assessment",
+  "domain": "clinical",
+  "order": 1,
+  "title": "Pre-anaesthetic evaluation and risk stratification",
+  "priority": "must",
+  "summary": "The examiner wants a structured, evidence-based approach: quantify patient and surgical risk with validated tools, order only tests that change management, know the current fasting positions, and turn the assessment into optimisation, shared decision-making and valid consent.",
+  "highYield": [
+    "**ASA-PS** (I to VI, suffix E) describes physiological status, not operative risk; inter-rater agreement is only moderate, so ASA added approved examples (including paediatric and obstetric examples in the 2020 amendment).",
+    "**Functional capacity**: self-reported METs are unreliable. In the **METS study (Lancet 2018)** clinicians' subjective assessment missed most patients who could not reach 4 METs on CPET; the **DASI** (12 items, score 0 to 58.2) did predict death or MI. A **DASI of 34 or less** is the threshold now quoted by ESC 2022 and ACC/AHA 2024.",
+    "**RCRI (Lee 1999)**: high-risk surgery, ischaemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL. Original MACE rates about 0.4%, 0.9%, 6.6% and 11% for 0, 1, 2 and 3 or more factors. It underestimates risk in vascular surgery.",
+    "**ACS NSQIP surgical risk calculator**: procedure-specific (CPT code) plus about 20 patient variables; gives probabilities for multiple complications and is good for shared decision-making, but is derived from US data and needs internet access.",
+    "**Investigations**: no routine tests in ASA I to II patients for minor surgery (NICE NG45, 2016). Test because of a clinical question, not because of age alone. A routine chest X-ray is not recommended.",
+    "**Fasting (adults)**: solids 6 h, clear fluids 2 h (ASA 2017, ESA 2011). **ASA 2023 update**: carbohydrate-containing clear liquids up to 2 h are acceptable, do not delay for chewing gum, and evidence is insufficient to recommend 1 h over 2 h clear-fluid fasting in children. **ESAIC paediatric 2022**: clear fluids until 1 h, breast milk 3 h, formula 4 h, solids 6 h.",
+    "**GLP-1 receptor agonists**: the 2023 ASA advice (hold a daily dose on the day, a weekly dose a week before) was superseded by the **2024 multisociety guidance**: continue in most patients, individualise by risk (dose-escalation phase, high dose, weekly agent, GI symptoms), use a 24 h liquid diet and gastric ultrasound, and treat as a full stomach if in doubt.",
+    "**ESAIC 2024 update** (Lamperti et al., EJA 2025) of the adult preoperative assessment guideline focuses on a structured pathway, functional capacity, frailty, anaemia and newer drugs rather than repeating test lists.",
+    "**Prehabilitation** is multimodal: exercise, nutrition, psychological support, plus smoking and alcohol cessation and anaemia correction. Trial evidence is strongest in colorectal cancer surgery.",
+    "**Consent in India** follows Samira Kohli v. Dr Prabha Manchanda (Supreme Court, 2008): real, procedure-specific consent from the patient; a separate documented anaesthesia consent is good practice."
+  ],
+  "deep": [
+    {
+      "h": "Purpose and structure of the pre-anaesthetic check-up",
+      "p": [
+        "The modern pre-anaesthetic clinic is not a 'fitness certificate' counter. Its outputs are: a risk estimate that the patient and surgeon can understand, a list of modifiable problems with a plan and timeline, a decision about the anaesthetic technique and postoperative destination, and documented consent. The ESAIC 2024 update frames this as a structured pathway that may begin with a nurse-led or questionnaire-based triage, with anaesthetist review reserved for those who need it.",
+        "A defensible sequence for a viva is: history (including previous anaesthetics, family history, drugs, allergies, functional capacity, frailty in the elderly), examination (airway, cardiorespiratory, spine if neuraxial planned, venous access), targeted investigations, risk scoring, optimisation, plan and consent."
+      ],
+      "list": [
+        "Red flags that justify postponing elective surgery: unstable or new cardiac symptoms, decompensated heart failure, recent MI, stroke or coronary stent, uncontrolled arrhythmia, severe symptomatic valve disease, active respiratory infection, uncontrolled endocrine disease, untreated severe anaemia.",
+        "Time-sensitive surgery (cancer, limb-threatening ischaemia) changes the balance: optimise what can be optimised in the available window and document the shared decision.",
+        "Postoperative destination (ward, HDU, ICU) should be decided at the clinic using risk tools, not on the morning of surgery."
+      ]
+    },
+    {
+      "h": "Risk scores: what each one measures",
+      "table": {
+        "head": ["Tool", "What it uses", "What it predicts", "Strengths and limits"],
+        "rows": [
+          ["ASA-PS", "Clinician's global judgement, I to VI, E for emergency", "Not designed as a risk score, though it correlates with morbidity and mortality", "Universal and quick; subjective, ignores surgery, age and frailty"],
+          ["RCRI (Lee)", "Six equally weighted factors", "Major cardiac complications (MI, pulmonary oedema, VF or cardiac arrest, complete heart block)", "Simple, widely validated; underestimates in vascular surgery, does not predict all-cause mortality well"],
+          ["NSQIP MICA (Gupta)", "Age, ASA class, functional status, creatinine, type of surgery", "Perioperative MI or cardiac arrest", "Better discrimination than RCRI in its derivation data; outcome did not include routine troponin surveillance"],
+          ["ACS NSQIP calculator", "Procedure code plus about 20 patient factors", "Death and multiple named complications, length of stay", "Procedure-specific, patient-friendly output; US data, proprietary, needs web access"],
+          ["SORT", "ASA, urgency, specialty, severity, cancer, age", "30-day mortality", "UK-derived, simple, free; mortality only"],
+          ["POSSUM / P-POSSUM", "12 physiological and 6 operative variables", "Morbidity and mortality", "Needs operative findings, so mainly used for audit and emergency laparotomy; overpredicts in low-risk patients"],
+          ["DASI", "12 self-reported activity items", "Functional capacity; associated with death or MI in METS", "Objective replacement for 'can you climb two flights'; threshold of 34 or less"],
+          ["CPET", "Anaerobic threshold, peak oxygen uptake, ventilatory equivalents", "Cardiorespiratory reserve", "Best physiological test; limited availability in India, thresholds are surgery-specific"]
+        ]
+      },
+      "p": [
+        "No single score is sufficient. A consultant answer combines a patient score (RCRI or NSQIP), surgical risk category (ESC 2022 classifies surgery as low, under 1%; intermediate, 1 to 5%; high, over 5% 30-day cardiovascular death or MI), functional capacity, frailty and, in selected patients, biomarkers.",
+        "CPET values commonly quoted as markers of higher risk are an anaerobic threshold below about 11 mL/kg/min and peak oxygen uptake below about 15 mL/kg/min, but these come from single-specialty cohorts and should not be used as absolute cut-offs to deny surgery."
+      ]
+    },
+    {
+      "h": "Investigations by evidence",
+      "p": [
+        "The principle is that a test is justified only if an abnormal result is reasonably likely and would change management. Routine batteries generate false positives, delay and cost without improving outcome. NICE NG45 (2016) grades tests by ASA class and surgical magnitude (minor, intermediate, major or complex). ESAIC 2024 and ASA practice advisories take the same indication-based position."
+      ],
+      "list": [
+        "**Full blood count**: major surgery, expected blood loss, or clinical suspicion of anaemia. In India the high prevalence of anaemia justifies a lower threshold for testing haemoglobin, especially in women.",
+        "**Renal function**: ASA III or IV, major surgery, diabetes, hypertension, drugs affecting renal function or electrolytes.",
+        "**ECG**: known cardiovascular disease, risk factors or symptoms before intermediate or high-risk surgery; NICE suggests considering it over 65 years if none is available from the last 12 months. Not for low-risk surgery in asymptomatic patients.",
+        "**Resting echocardiography**: new murmur with symptoms, dyspnoea of unknown cause, suspected heart failure, or known valve or ventricular disease with a change in status. Not routine.",
+        "**Chest X-ray**: not routine; only for new or changing cardiorespiratory signs. In India a low threshold is reasonable where tuberculosis is suspected.",
+        "**Coagulation screen**: only with a bleeding history, liver disease, anticoagulants. A structured bleeding questionnaire is more useful than a routine PT and aPTT.",
+        "**HbA1c**: people with diabetes without a result in the previous 3 months (NICE NG45); not as a universal screen.",
+        "**Pulmonary function tests**: not routine for non-thoracic surgery; they do not predict postoperative pulmonary complications better than clinical assessment.",
+        "**Pregnancy test**: ask all women of childbearing potential sensitively on the day; test with consent when pregnancy is possible (NICE NG45).",
+        "**Biomarkers**: ESC 2022 recommends high-sensitivity troponin before and at 24 and 48 h after intermediate or high-risk surgery in patients with cardiovascular disease, risk factors (including age 65 or more) or symptoms, and suggests BNP or NT-proBNP in the same group; ACC/AHA 2024 is more selective."
+      ]
+    },
+    {
+      "h": "Fasting: current positions and the direction of travel",
+      "table": {
+        "head": ["Intake", "ASA 2017 with 2023 update", "ESA 2011 (adults) / ESAIC 2022 (children)"],
+        "rows": [
+          ["Clear fluids", "2 h; carbohydrate-containing clear liquids acceptable up to 2 h", "Adults 2 h; children 1 h"],
+          ["Breast milk", "4 h", "3 h"],
+          ["Infant formula", "6 h", "4 h"],
+          ["Non-human milk, light meal", "6 h", "Solids 6 h (ESAIC 2022 allows a light breakfast up to 4 h in children)"],
+          ["Fried or fatty food, meat", "8 h or more", "Not separately specified"],
+          ["Chewing gum", "Do not delay surgery (2023)", "Do not cancel or delay (2011)"]
+        ]
+      },
+      "p": [
+        "The real-world problem is excessive fasting: patients are often fasted for 10 to 12 hours for fluids, producing thirst, anxiety, dehydration, hypoglycaemia in children and insulin resistance. The emphasis in every recent document is therefore on encouraging drinking until the limit, not just permitting it.",
+        "What is new: an international multidisciplinary consensus statement on perioperative fasting in adults was published in Anaesthesia in 2026 and continues to recommend encouraging clear liquids until 2 h before anaesthesia while leaving room for institutional protocols. ESAIC has published the protocol for a 2026 adult fasting guideline that asks two questions: liberal (0 to 2 h) versus standard clear-fluid fasting, and routine use of gastric ultrasound. Check whether the final recommendations have appeared before your interview; do not quote a final ESAIC adult position on 'sip til send' unless you have read it.",
+        "Fasting rules apply to healthy patients having elective procedures. Delayed gastric emptying (diabetic gastroparesis, opioids, GLP-1 receptor agonists, pregnancy in labour, trauma, bowel obstruction, renal failure) needs individual assessment. Gastric ultrasound of the antrum in the right lateral position (Perlas grading; an estimated volume above about 1.5 mL/kg or any solid content suggests a full stomach) is the bedside tool."
+      ]
+    },
+    {
+      "h": "Medication review and premedication",
+      "list": [
+        "**Continue**: beta-blockers, statins, calcium-channel blockers, anti-anginals, antiepileptics, anti-Parkinson drugs, thyroid drugs, inhalers, steroids (with supplementation if indicated), most psychiatric drugs.",
+        "**ACE inhibitors and ARBs**: practice varies. Withholding for 24 h reduces intraoperative hypotension; the Stop-or-Not trial (JAMA 2024) found no difference in major postoperative complications between continuing and stopping. ACC/AHA 2024 allows omission 24 h before in selected patients and favours continuation in heart failure.",
+        "**SGLT2 inhibitors**: stop 3 days before (ertugliflozin 4 days) per FDA labelling and ACC/AHA 2024; UK CPOC guidance omits the day before and the day of surgery. Risk is euglycaemic ketoacidosis.",
+        "**Metformin**: continue unless there is renal impairment or contrast is planned; omit on the day in many protocols.",
+        "**Anticoagulants and antiplatelets**: plan by bleeding and thrombotic risk (see the haematology and IHD topics).",
+        "**Herbal products** common in India (garlic, ginkgo, ginseng and unlabelled ayurvedic preparations): stop about 2 weeks before where possible; ask specifically because patients rarely volunteer them.",
+        "**Premedication aims**: anxiolysis (explanation first; midazolam only when needed, avoid in the elderly), aspiration prophylaxis in at-risk patients (H2 blocker or PPI, prokinetic, non-particulate antacid in obstetrics), analgesia as part of a multimodal plan, antisialagogue for awake fibreoptic intubation, bronchodilators in reactive airways, PONV prophylaxis by risk score."
+      ]
+    },
+    {
+      "h": "Consent and shared decision-making",
+      "p": [
+        "Consent must be voluntary, informed, specific to the procedure and given by a person with capacity. In India the governing case is Samira Kohli v. Dr Prabha Manchanda (2008): consent must be 'real', obtained before the procedure for that procedure, and an additional procedure cannot be added under an existing consent unless it is life-saving. The court preferred the 'reasonable doctor' standard of disclosure over the patient-centred standard later adopted in the UK in Montgomery (2015), but a faculty candidate should practise to the higher standard: disclose material risks that this particular patient would want to know.",
+        "Practical points: adults (18 years and over) consent for themselves; relatives consent only when the patient lacks capacity or is a minor; use the patient's language and document it; record specific risks discussed (dental damage, awareness, nerve injury, post-dural puncture headache, need for ICU, death in high-risk cases); obtain separate consent for blocks, invasive lines and blood products where relevant; consent taken by the operating anaesthetist's team, not delegated to a junior who cannot explain the alternatives. In emergencies without capacity or relatives, act in the patient's best interests and document two doctors' opinions."
+      ]
+    },
+    {
+      "h": "Optimisation and prehabilitation",
+      "p": [
+        "The waiting period should be used as preparation time. The components with the best evidence are smoking cessation (benefit increases with duration; at least 4 weeks reduces respiratory and wound complications), treatment of iron-deficiency anaemia, glycaemic optimisation, alcohol reduction, and structured exercise with nutritional support.",
+        "Prehabilitation is multimodal: aerobic and resistance exercise, inspiratory muscle training in high pulmonary risk, protein supplementation and dietetic input, and psychological preparation. The PREHAB randomised trial (JAMA Surgery 2023) in colorectal cancer surgery showed fewer severe complications with a 4-week multimodal programme. Evidence in other specialties is less consistent, mostly because of heterogeneity and poor adherence. In an Indian public hospital a realistic model is a home-based programme with a printed plan, a walking target, breathing exercises, protein advice and tobacco cessation referral, checked by telephone."
+      ]
+    }
+  ],
+  "pearls": [
+    "ASA-PS is not a risk score and does not include age, surgery or airway difficulty; say this before the examiner does.",
+    "Do not say 'more than 4 METs if he can climb two flights of stairs' without adding that subjective assessment performed poorly in METS and that DASI is the recommended structured tool.",
+    "Know one number for each tool: DASI 34 or less, RCRI 2 or more as elevated risk, surgical risk bands under 1%, 1 to 5%, over 5%.",
+    "When asked about fasting, quote the source and year for each number and then talk about the harm of prolonged fasting; that is what distinguishes a consultant answer.",
+    "For GLP-1 agonists the examiner wants the change from 2023 to 2024 and a practical plan for a patient who has not stopped the drug: gastric ultrasound, full-stomach precautions, do not automatically cancel.",
+    "A 'routine' test that is ordered and found abnormal but not acted on is medico-legally worse than not ordering it."
+  ],
+  "guidelines": [
+    { "name": "ESAIC: Preoperative assessment of adults undergoing elective noncardiac surgery, updated guidelines (Lamperti et al.)", "year": "2024", "url": "https://esaic.org/guideline/pre-operative-evaluation-of-adults-undergoing-elective-noncardiac-surgery-1st-update/" },
+    { "name": "ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/39/3826/6675076" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" },
+    { "name": "ASA Practice Guidelines for Preoperative Fasting: carbohydrate-containing clear liquids, chewing gum and paediatric fasting duration (modular update)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36629465/" },
+    { "name": "ESA: Perioperative fasting in adults and children", "year": "2011", "url": "https://esaic.org/guideline/perioperative-fasting-in-adults-and-children/" },
+    { "name": "Peri-operative fasting in adults: an international, multidisciplinary consensus statement (Anaesthesia)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41657234/" },
+    { "name": "ESAIC Guidelines on preoperative fasting in adults: guideline protocol (final recommendations to be checked)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42730370/" },
+    { "name": "Multisociety clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period (ASA, AGA, ASMBS, ISPCOP, SAGES)", "year": "2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/" }
+  ],
+  "videos": [
+    { "title": "Preoperative assessment and risk stratification for non-cardiac surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=preoperative+assessment+risk+stratification+anaesthesia+RCRI+DASI", "kind": "search" },
+    { "title": "Gastric ultrasound for aspiration risk assessment", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+aspiration+risk+anesthesia+Perlas", "kind": "search" },
+    { "title": "GLP-1 receptor agonists and anaesthesia: 2024 multisociety guidance", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=GLP-1+receptor+agonists+perioperative+multisociety+guidance+2024+anesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on preoperative evaluation and on risk of anaesthesia",
+    "Barash Clinical Anesthesia: chapter on preoperative patient assessment and management",
+    "Yao & Artusio's Anesthesiology: problem-oriented cases on preoperative evaluation",
+    "NICE guideline NG45: Routine preoperative tests for elective surgery (open access)",
+    "Wijeysundera et al., METS study, Lancet 2018 (functional capacity before major non-cardiac surgery)",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on preoperative assessment, CPET and prehabilitation"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you assess functional capacity before major surgery, and what did the METS study teach us?",
+      "framework": "Define why it matters, list the methods from simplest to most objective, give the METS findings, then state what you actually do.",
+      "answer": [
+        "Functional capacity is a marker of cardiorespiratory reserve; poor capacity is associated with cardiac and non-cardiac complications, and good capacity allows me to proceed without further cardiac testing in most patients.",
+        "Methods: unstructured history in METs, structured questionnaires such as DASI, simple field tests (6-minute walk, incremental shuttle walk, stair climb) and formal cardiopulmonary exercise testing.",
+        "The METS study, a multicentre prospective cohort published in the Lancet in 2018, compared subjective assessment, DASI, NT-proBNP and CPET in about 1400 patients having major non-cardiac surgery.",
+        "Subjective assessment by clinicians was poor: it identified only about one in five patients who could not achieve 4 METs on CPET, and it did not predict outcomes.",
+        "DASI scores were associated with 30-day death or MI; peak oxygen consumption predicted non-cardiac complications; NT-proBNP predicted death or myocardial injury.",
+        "Subsequent analysis suggested a DASI of 34 or less as the threshold for increased risk, and this figure is used in ESC 2022 and ACC/AHA 2024.",
+        "In practice I use DASI in the clinic for patients having intermediate or high-risk surgery, add a 6-minute walk where the answer is unclear, and reserve CPET for selected high-risk surgery where the result would change the decision or the postoperative destination.",
+        "Limitation: orthopaedic or neurological disability limits both questionnaires and exercise tests; here I rely on biomarkers and echocardiography where indicated."
+      ],
+      "pitfalls": [
+        "Quoting 'two flights of stairs equals 4 METs' as if it were validated risk stratification.",
+        "Saying CPET thresholds are absolute contraindications to surgery."
+      ],
+      "followups": [
+        "What are the components of the DASI?",
+        "Which CPET variables do you look at and what values worry you?",
+        "How would you assess a patient who cannot walk because of knee osteoarthritis?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 58-year-old woman on weekly semaglutide for obesity arrives for elective laparoscopic cholecystectomy. She took her dose three days ago and has fasted for 10 hours. Your resident wants to cancel. What do you do?",
+      "framework": "State the risk, the change in guidance, then a bedside risk assessment and a committed plan.",
+      "answer": [
+        "The concern is delayed gastric emptying with retained solid contents despite standard fasting, and therefore regurgitation and aspiration.",
+        "The 2023 ASA consensus advised holding a weekly dose for a week; the 2024 multisociety guidance moved to continuing the drug in most patients with individual risk assessment, because stopping has its own harms and one week does not reliably normalise emptying.",
+        "I assess her risk: is she in the dose-escalation phase, on a high dose, does she have nausea, vomiting, bloating, abdominal pain or early satiety, and does she have diabetes with gastroparesis or other causes of delayed emptying?",
+        "I perform gastric ultrasound in the supine and right lateral positions. An empty antrum or only a small volume of clear fluid lets me proceed as usual.",
+        "If she has no symptoms and the stomach is empty I proceed with a standard anaesthetic. If ultrasound shows solids or a large fluid volume, or I cannot scan and she is symptomatic, I discuss with the surgeon and patient: either postpone, or proceed with full-stomach precautions, that is, rapid sequence induction with a cuffed tube, gastric drainage and awake extubation.",
+        "This is elective surgery for a benign condition, so with solid content on ultrasound I would postpone and give instructions for a 24 hour clear-liquid diet before the next date.",
+        "I would then turn the case into a departmental protocol: a flag at the pre-anaesthetic clinic, written instructions, and gastric ultrasound training for residents."
+      ],
+      "pitfalls": [
+        "Automatic cancellation without assessment.",
+        "Proceeding with a supraglottic airway in a symptomatic patient.",
+        "Not knowing that the guidance changed in 2024."
+      ],
+      "followups": [
+        "How do you perform and interpret gastric ultrasound?",
+        "Would your answer differ if this were an upper GI endoscopy under sedation?",
+        "What about oral semaglutide or tirzepatide?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Our surgeons send every patient with a full panel: CBC, LFT, RFT, coagulation, chest X-ray, ECG and echo. Is that good practice? How would you change it?",
+      "framework": "Give a clear opinion, the evidence, the Indian caveats, then an implementation plan.",
+      "answer": [
+        "No. Routine batteries in healthy patients have a low yield, rarely change management, generate false positives that cause delay and further testing, and add cost that in India is often paid out of pocket.",
+        "The evidence base is consistent: NICE NG45, ESAIC and ASA all recommend indication-based testing determined by comorbidity and surgical magnitude.",
+        "Some adaptation to our population is reasonable: haemoglobin because anaemia is common, blood glucose because undiagnosed diabetes is common, and a chest X-ray where tuberculosis is clinically suspected. That is targeted testing, not a blanket panel.",
+        "Echocardiography should answer a question: unexplained dyspnoea, a murmur with symptoms, or known ventricular or valvular disease with a change.",
+        "To change practice I would agree a one-page test grid with surgery, medicine and cardiology, embed it in the PAC proforma and the hospital information system order set, and present baseline audit data on abnormal results that changed management.",
+        "I would re-audit cancellations, delays and cost at 6 months and feed the results back; this is also a ready-made resident thesis or quality-improvement project.",
+        "The defensive-medicine argument is answered by a written institutional protocol: following a documented evidence-based policy is easier to defend than ordering tests and ignoring the results."
+      ],
+      "pitfalls": [
+        "Criticising surgical colleagues without offering a workable alternative.",
+        "Ignoring local disease prevalence."
+      ],
+      "followups": [
+        "Which patients need a preoperative ECG?",
+        "For how long is a normal investigation valid?",
+        "How would you run a nurse-led pre-anaesthetic clinic?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in preoperative fasting?",
+      "framework": "Baseline rules, then changes in chronological order, then what remains unsettled.",
+      "answer": [
+        "The baseline for adults is unchanged: solids 6 hours and clear fluids 2 hours, from ASA 2017 and ESA 2011.",
+        "Paediatric practice moved first: the ESAIC 2022 paediatric guideline recommends clear fluids until 1 hour, breast milk 3 hours, formula 4 hours and solids 6 hours, and encourages drinking.",
+        "The ASA 2023 modular update supports carbohydrate-containing clear liquids up to 2 hours, says not to delay for chewing gum, and found insufficient evidence to recommend 1 hour over 2 hours for clear fluids in children.",
+        "For adults, several centres have adopted liberal 'sip until send' policies with observational data showing shorter real fasting times without a detectable rise in aspiration, but these are observational data for a rare outcome.",
+        "In 2026 an international multidisciplinary consensus statement in Anaesthesia continued to recommend encouraging clear liquids until 2 hours while allowing for institutional protocols, and ESAIC has published the protocol of a new adult guideline examining liberal fluid fasting and gastric ultrasound.",
+        "The other new element is GLP-1 receptor agonists, where the 2024 multisociety guidance replaced blanket stopping with risk-based assessment.",
+        "My practice: actively encourage clear fluids until 2 hours in adults and 1 hour in children, use carbohydrate drinks in enhanced recovery pathways, and use gastric ultrasound for doubtful cases."
+      ],
+      "pitfalls": [
+        "Claiming that sip-until-send is a guideline recommendation for adults without being able to cite it.",
+        "Forgetting that the rules apply only to healthy elective patients."
+      ],
+      "followups": [
+        "Is tea with milk a clear fluid?",
+        "How would you reduce actual fasting times in this hospital?",
+        "What is the evidence for preoperative carbohydrate loading?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up or improve the pre-anaesthetic clinic in this institute?",
+      "framework": "Aim, structure, process, people, measurement.",
+      "answer": [
+        "Aim: every elective patient assessed early enough for optimisation, with fewer day-of-surgery cancellations and a documented risk estimate and plan.",
+        "Structure: a daily clinic near the surgical outpatient area, with a triage questionnaire so that low-risk patients for minor surgery have a brief review and high-risk patients get a consultant-led appointment at least 2 to 4 weeks before major surgery.",
+        "Process: a standard proforma with ASA-PS, DASI, RCRI, STOP-Bang, frailty screen over 65 years, airway assessment, an indication-based test grid, and written fasting and drug instructions in the local languages.",
+        "Optimisation pathways agreed with other departments: anaemia with iron therapy, diabetes with an HbA1c threshold, hypertension, smoking and tobacco cessation, and a simple prehabilitation leaflet.",
+        "A high-risk multidisciplinary meeting for selected patients, with shared decision-making documented.",
+        "People and training: residents rotate through the clinic with consultant supervision; nurses trained for triage and education.",
+        "Measurement: cancellation rate and reasons, proportion seen more than a week before surgery, unnecessary tests, actual fasting times; reviewed quarterly.",
+        "For a catchment like the Northeast, where patients travel long distances, I would add teleconsultation for review of reports and a one-stop visit model."
+      ],
+      "pitfalls": [
+        "Describing only clinical assessment and nothing about systems or audit.",
+        "Proposing expensive infrastructure such as CPET as the first step."
+      ],
+      "followups": [
+        "Which quality indicators would you report to the hospital administration?",
+        "How do you handle a surgeon who bypasses the clinic?",
+        "What research could come out of this clinic?"
+      ]
+    }
+  ]
+}

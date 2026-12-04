@@ -1,0 +1,5 @@
+# Build output: regenerate with `python3 build.py`
+data/
+# Held back pending the owner's decision (names an individual)
+raw/mywork/
+__pycache__/

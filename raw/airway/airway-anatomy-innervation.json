@@ -1,0 +1,329 @@
+{
+  "id": "airway-anatomy-innervation",
+  "domain": "airway",
+  "order": 1,
+  "title": "Functional airway anatomy and innervation",
+  "priority": "must",
+  "summary": "Know the sensory and motor supply of the airway well enough to justify every airway block, locate and describe the cricothyroid membrane, and explain how the infant airway differs from the adult's.",
+  "highYield": [
+    "Three sensory territories: **trigeminal** (nose and nasopharynx: anterior ethmoidal V1, sphenopalatine/palatine branches V2), **glossopharyngeal** (posterior third of tongue, vallecula, anterior surface of epiglottis, tonsils, oropharyngeal wall) and **vagus** (larynx and trachea).",
+    "**Internal branch of the superior laryngeal nerve (SLN)**: sensation from the base of tongue/posterior epiglottis down to the vocal folds. **Recurrent laryngeal nerve (RLN)**: sensation below the cords and motor to all intrinsic laryngeal muscles except cricothyroid.",
+    "**External branch of SLN** supplies cricothyroid (the only tensor supplied outside the RLN); **posterior cricoarytenoid** is the only abductor of the cords.",
+    "Gag reflex: afferent IX, efferent X. Glottic closure reflex: afferent internal SLN, efferent RLN. Cough reflex from trachea and carina: afferent and efferent vagus.",
+    "Cricothyroid membrane (CTM): between thyroid and cricoid cartilages, roughly 1 cm high and 2 to 3 cm wide in adults, smaller in women; cricothyroid arteries run across its **upper third**, so enter the **lower half** in the midline.",
+    "Adult larynx lies opposite C3 to C6 and its narrowest point is the glottis; the infant larynx is higher (about C3 to C4), the epiglottis is long, floppy and omega-shaped, and the functionally narrowest, non-distensible part is the cricoid ring.",
+    "Adult trachea is 10 to 12 cm long (cricoid at C6 to carina at T4/T5); incisors to cords about 12 to 15 cm, so incisors to carina about 25 cm. Right main bronchus is shorter, wider and more vertical.",
+    "Sniffing position (lower cervical flexion about 35 degrees, atlanto-occipital extension about 15 degrees) aims to bring the external auditory meatus level with the sternal notch; in the obese this needs a ramp.",
+    "Bilateral partial RLN injury is more dangerous than complete injury (Semon's law: abductor fibres fail first, cords lie adducted, stridor)."
+  ],
+  "deep": [
+    {
+      "h": "A functional map from nose to carina",
+      "p": [
+        "The airway is best described by what each segment does and what can go wrong during instrumentation. The nasal cavity warms, humidifies and filters; its lateral wall carries three turbinates and the widest path for a tube or scope is along the floor, beneath the inferior turbinate. Kiesselbach's plexus on the anterior septum (Little's area) is the usual source of epistaxis during nasal intubation; vasoconstrictor (xylometazoline or phenylephrine) and a lubricated, softened tube directed along the floor reduce bleeding.",
+        "The pharynx is a collapsible muscular tube with no bony or cartilaginous support between the hard palate and the larynx. Patency during wakefulness depends on tonic and phasic activity of dilator muscles, mainly **genioglossus** (hypoglossal nerve) and tensor palati. Anaesthetics, opioids and residual neuromuscular block reduce this tone, and the commonest site of obstruction under anaesthesia is the soft palate (velopharynx), followed by the epiglottis and tongue base. This is the anatomical reason jaw thrust (which pulls the hyoid and tongue base forward) is more effective than chin lift alone.",
+        "The larynx protects the lower airway (its primary, phylogenetically oldest function), phonates and regulates airflow. It has three single cartilages (thyroid, cricoid, epiglottis) and three paired (arytenoid, corniculate, cuneiform). The cricoid is the only complete ring, which is the basis of cricoid pressure and the reason the subglottis tolerates oedema poorly."
+      ],
+      "table": {
+        "head": ["Landmark", "Adult value worth quoting"],
+        "rows": [
+          ["Larynx", "Opposite C3 to C6; narrowest point is the rima glottidis"],
+          ["Cricoid cartilage", "Level of C6; the only complete cartilaginous ring"],
+          ["Trachea", "10 to 12 cm long, 16 to 20 C-shaped cartilages, posterior membranous wall (trachealis)"],
+          ["Carina", "T4/T5 (sternal angle) at end-expiration"],
+          ["Incisors to vocal cords", "About 12 to 15 cm"],
+          ["Vocal cords to carina", "About 10 to 13 cm"],
+          ["Right main bronchus", "Shorter (about 2.5 cm to the upper lobe orifice), wider, about 25 degrees from the midline"],
+          ["Left main bronchus", "Longer (about 5 cm), narrower, about 45 degrees from the midline"]
+        ]
+      }
+    },
+    {
+      "h": "Sensory innervation: the basis of topicalisation and blocks",
+      "p": [
+        "Think in three zones, each with a named nerve and a named technique. Topical anaesthesia works because all of these nerves have accessible mucosal terminal branches; nerve blocks work at the points where the trunks are superficial."
+      ],
+      "table": {
+        "head": ["Region", "Nerve", "How it is anaesthetised"],
+        "rows": [
+          ["Nasal cavity, septum, nasopharynx", "Trigeminal: anterior ethmoidal (V1) anteriorly; sphenopalatine ganglion branches (nasopalatine, greater and lesser palatine, V2) posteriorly", "Topical spray or soaked pledgets/cotton-tipped applicators passed along the floor and to the posterior nasal wall; a vasoconstrictor is added"],
+          ["Posterior third of tongue, vallecula, anterior surface of epiglottis, tonsils, pharyngeal walls", "Glossopharyngeal (IX): lingual, tonsillar and pharyngeal branches", "Lidocaine spray or gargle, nebulisation; glossopharyngeal block at the base of the palatoglossal (anterior) or palatopharyngeal (posterior) fold"],
+          ["Base of tongue, posterior epiglottis, aryepiglottic folds, laryngeal inlet down to the vocal folds", "Vagus: internal branch of superior laryngeal nerve", "Spray-as-you-go, pyriform fossa application (Krause forceps), or SLN block at the greater cornu of the hyoid"],
+          ["Below the cords, trachea, carina", "Vagus: recurrent laryngeal nerve", "Translaryngeal (transtracheal) injection through the CTM, spray-as-you-go through the scope, or nebulisation"]
+        ]
+      },
+      "list": [
+        "The anterior two-thirds of the tongue has general sensation from the lingual nerve (V3) and is not part of the gag reflex arc.",
+        "The glossopharyngeal block abolishes the gag reflex but is not essential when topicalisation is good; the DAS 2019 awake intubation guideline favours topical techniques over blocks because blocks carry higher plasma lidocaine levels, more discomfort and more systemic toxicity risk.",
+        "Pressure receptors deep in the tongue base are not blocked by mucosal topicalisation, which is one reason awake direct laryngoscopy is harder to tolerate than awake flexible bronchoscopy or videolaryngoscopy."
+      ]
+    },
+    {
+      "h": "Motor supply of the larynx and patterns of nerve injury",
+      "p": [
+        "All intrinsic laryngeal muscles are supplied by the RLN except cricothyroid (external branch of SLN). The **posterior cricoarytenoid** is the sole abductor. Lateral cricoarytenoid and the interarytenoids adduct; cricothyroid tenses and lengthens the cords; thyroarytenoid and vocalis relax and fine-tune them.",
+        "The left RLN hooks around the arch of the aorta (ligamentum arteriosum) and has a longer intrathoracic course, so it is more vulnerable to mediastinal disease, left atrial enlargement and thoracic surgery. The right RLN hooks around the subclavian artery. A non-recurrent right laryngeal nerve occurs in under 1% and is associated with an aberrant right subclavian artery."
+      ],
+      "table": {
+        "head": ["Lesion", "Cord position", "Clinical picture"],
+        "rows": [
+          ["Unilateral RLN", "Paramedian on the affected side", "Hoarseness, weak cough; airway usually adequate"],
+          ["Bilateral RLN, partial", "Both cords adducted (abductors fail first: Semon's law)", "Stridor and airway obstruction after extubation; may need re-intubation or tracheostomy"],
+          ["Bilateral RLN, complete", "Both cords in the intermediate (cadaveric) position", "Aphonia, aspiration risk, but airway less obstructed than in partial injury"],
+          ["Unilateral or bilateral external SLN", "Loss of cord tension", "Voice fatigue, loss of pitch; often missed"],
+          ["Internal SLN (or its block)", "Normal movement", "Loss of supraglottic sensation and protective glottic closure reflex: aspiration risk"],
+          ["Combined vagal (high) lesion", "Intermediate position, flaccid", "Hoarseness plus aspiration"]
+        ]
+      },
+      "list": [
+        "Laryngospasm is sustained glottic closure mediated by the SLN (afferent) and RLN plus external SLN (efferent); it outlasts the stimulus and involves both true and false cords.",
+        "Suxamethonium given for laryngospasm relaxes the adductors; the cords do not need full paralysis, which is why low doses can break the spasm."
+      ]
+    },
+    {
+      "h": "Airway nerve blocks: technique, dose and what can go wrong",
+      "table": {
+        "head": ["Block", "Technique", "Typical volume", "Cautions"],
+        "rows": [
+          ["Glossopharyngeal (intra-oral)", "Tongue displaced medially; 22 to 25G needle inserted about 0.5 cm at the base of the palatoglossal fold (anterior approach) or behind the palatopharyngeal fold (posterior approach); aspirate before injecting", "1 to 2 mL of 1 to 2% lidocaine each side", "Carotid artery is close: intra-arterial injection causes seizures; headache and haematoma reported; needs mouth opening"],
+          ["Superior laryngeal (internal branch)", "Hyoid displaced towards the side of the block; needle walked off the inferior border of the greater cornu and advanced a few millimetres through the thyrohyoid membrane; negative aspiration for air and blood", "About 2 mL of 2% lidocaine each side", "Avoid with local infection, tumour, coagulopathy or a full stomach where laryngeal protection must be preserved; ultrasound can identify the greater cornu and thyrohyoid membrane"],
+          ["Translaryngeal (transtracheal)", "Midline puncture of the CTM with a 20 to 22G cannula directed caudally, air aspirated, cannula left in and needle withdrawn, injection at end-expiration; the cough spreads the drug above and below the cords", "3 to 4 mL of 2 to 4% lidocaine", "Coughing is undesirable in raised ICP, unstable cervical spine, open eye; bleeding, subcutaneous emphysema; avoid through tumour or distorted anatomy"]
+        ]
+      },
+      "p": [
+        "Dose arithmetic matters in the viva. DAS 2019 sets the maximum topical lidocaine dose for awake intubation at **9 mg/kg lean body weight**, counting every source (spray, gel, nebuliser, block). One mL of 2% lidocaine is 20 mg, 4% is 40 mg, and one metered puff of 10% lidocaine spray is 10 mg. Blocks produce faster absorption than mucosal application, so the total should be planned before starting.",
+        "A fully blocked airway cannot protect itself. Avoid SLN and translaryngeal blocks where aspiration risk is high, or accept the trade-off explicitly and keep the patient sitting up with suction ready."
+      ]
+    },
+    {
+      "h": "The cricothyroid membrane and front-of-neck anatomy",
+      "p": [
+        "The CTM is a dense fibroelastic membrane between the lower border of the thyroid cartilage and the upper border of the cricoid. It is the preferred site for emergency front-of-neck access because it is superficial, relatively avascular in its lower half, has cartilage posteriorly (the cricoid lamina protects the oesophagus) and is caudal to the cords.",
+        "Adult dimensions are small: roughly 1 cm in height and 2 to 3 cm in width, less in women. This is why a size 6.0 mm internal diameter cuffed tracheal tube (outer diameter about 8 mm) is recommended by DAS 2025 and AIDAA 2025, and why some correspondents after DAS 2025 argued for an even smaller tube.",
+        "The cricothyroid arteries (branches of the superior thyroid arteries) anastomose across the upper third of the membrane; the anterior jugular veins run vertically either side of the midline; the thyroid isthmus overlies tracheal rings 2 to 4, and a pyramidal lobe may extend upwards in the midline."
+      ],
+      "list": [
+        "**Laryngeal handshake** (Levitan): grasp the hyoid between thumb and index finger, rock the larynx side to side, slide down over the thyroid laminae, stabilise the cricoid with thumb and middle finger and palpate the CTM with the index finger.",
+        "Palpation is unreliable, particularly in obese women; ultrasound (transverse TACA sequence or longitudinal 'string of pearls') is more accurate and DAS 2025 advises identifying the CTM during airway assessment, with the neck extended.",
+        "In children the CTM is tiny (a few millimetres in the neonate), the larynx is soft and mobile, and the hyoid may overlap the thyroid cartilage, so cricothyroidotomy techniques designed for adults do not transfer. Cross-refer to the paediatric airway topic."
+      ]
+    },
+    {
+      "h": "Paediatric airway: differences that change practice",
+      "table": {
+        "head": ["Feature in infants", "Practical consequence"],
+        "rows": [
+          ["Large occiput, short neck", "Neck flexes when supine: use a shoulder roll in neonates and infants, neutral position rather than sniffing"],
+          ["Relatively large tongue, small mandible", "Obstructs easily; less room to displace the tongue at laryngoscopy"],
+          ["Higher larynx (about C3 to C4 at birth, descending with age)", "Appears 'anterior'; a straight blade lifting the epiglottis gives a better view"],
+          ["Long, narrow, omega-shaped, floppy epiglottis angled over the inlet", "Straight (Miller) blade used to lift the epiglottis directly"],
+          ["Cords attached more anteriorly and inferiorly (slanted)", "Tube may catch at the anterior commissure"],
+          ["Cricoid ring is the functionally narrowest, non-distensible part", "1 mm of circumferential oedema in a 4 mm airway reduces the cross-section by about 75% and multiplies resistance (Poiseuille: resistance varies with the fourth power of radius in laminar flow); microcuff tubes with cuff pressure monitoring are now standard"],
+          ["Short trachea (about 4 to 5 cm in the neonate)", "Endobronchial intubation and accidental extubation with head movement"],
+          ["Preferential nasal breathing in early infancy", "Nasal obstruction (secretions, choanal atresia, nasogastric tube) causes respiratory distress"],
+          ["High oxygen consumption (about 6 to 8 mL/kg/min) and low FRC, closing capacity within tidal breathing", "Very rapid desaturation during apnoea"],
+          ["Compliant chest wall, horizontal ribs, diaphragm with fewer fatigue-resistant fibres", "Early respiratory fatigue; gastric distension impairs ventilation"]
+        ]
+      },
+      "p": [
+        "The classical teaching (Eckenhoff, from cadaveric casts) is a funnel-shaped larynx narrowest at the cricoid. In-vivo MRI and bronchoscopic studies in sedated and paralysed children (Litman 2003; Dalal 2009) suggest the larynx is closer to cylindrical and elliptical, with the narrowest dimension at the glottis or immediate subglottis in the transverse plane. The reconciliation an examiner wants: the glottis may be the narrowest measured aperture, but the cricoid is the narrowest **rigid** point, so it remains the clinically limiting site for tube size and oedema."
+      ]
+    },
+    {
+      "h": "Alignment, positioning and the anatomy of laryngoscopy",
+      "p": [
+        "The three-axis alignment theory (oral, pharyngeal, laryngeal axes; Bannister and Macbeth 1944) is a useful teaching model but has been challenged by MRI data showing that the axes never truly align. The more practical two-curve concept (Greenland) describes a primary oropharyngeal curve and a secondary pharyngo-glotto-tracheal curve: laryngoscopy flattens the primary curve by displacing the tongue into the submandibular space, and head elevation plus external laryngeal manipulation flattens the secondary curve.",
+        "Direct laryngoscopy therefore needs four things: mouth opening, a compliant submandibular space to receive the tongue, mandibular protrusion and atlanto-occipital extension. Each bedside test examines one of these, which is why no single test predicts difficulty."
+      ],
+      "list": [
+        "Sniffing position: ear to sternal notch in the horizontal plane, face parallel to the ceiling. In the obese, build a ramp until this is achieved.",
+        "Head-up (20 to 30 degrees) improves FRC, pre-oxygenation and laryngeal view, and is recommended for pre-oxygenation in DAS 2025.",
+        "Curved (Macintosh) blade: tip in the vallecula, tensing the hyoepiglottic ligament to lift the epiglottis indirectly (glossopharyngeal territory). Straight (Miller) blade: lifts the epiglottis directly (its laryngeal surface is vagal), hence more bradycardia and laryngospasm in light planes.",
+        "Hyperangulated videolaryngoscope blades look around the primary curve without flattening it, so the view is easy but the tube must be shaped to follow the same curve."
+      ]
+    },
+    {
+      "h": "Applied anatomy an examiner may extend into",
+      "list": [
+        "**Cricoid pressure**: relies on the complete cricoid ring compressing the post-cricoid hypopharynx against C6. MRI shows the oesophagus is often lateral to the midline, but the structure compressed is the hypopharynx, which moves with the cricoid.",
+        "**Blood supply of the larynx**: superior laryngeal artery (from the superior thyroid, travels with the internal SLN through the thyrohyoid membrane) and inferior laryngeal artery (from the inferior thyroid, travels with the RLN).",
+        "**Reinke's space**: the superficial lamina propria of the vocal fold has poor lymphatic drainage, so oedema here persists and causes post-extubation hoarseness.",
+        "**Tracheostomy level**: second to fourth tracheal rings; the first ring is avoided to prevent subglottic stenosis; a high-riding innominate artery crosses in front of the trachea low in the neck.",
+        "**Bronchial anatomy for lung isolation**: right upper lobe bronchus arises about 2.5 cm from the carina (may arise from the trachea in about 1 in 250 people), which is why left-sided double-lumen tubes are the default. Cross-refer to lung isolation.",
+        "**Nasotracheal route**: the tube passes the inferior turbinate, the pharyngeal opening of the Eustachian tube and the adenoid bed; contraindications are relative (base of skull fracture, coagulopathy, nasal pathology)."
+      ]
+    }
+  ],
+  "pearls": [
+    "State the nerve, the territory and the block in one sentence each; examiners mark structure. The classic trap is assigning the anterior surface of the epiglottis to the vagus: the vallecular surface is glossopharyngeal, the laryngeal surface is internal SLN.",
+    "Cricothyroid is the muscle people forget: external SLN, tensor of the cords, the reason voice changes after thyroid surgery even with intact RLNs.",
+    "If asked the narrowest part of the paediatric airway, give both answers: glottis on imaging, cricoid functionally, and say why the cricoid still matters.",
+    "Partial bilateral RLN palsy is worse for the airway than complete palsy. Have a plan for stridor after thyroidectomy that distinguishes it from haematoma, tracheomalacia and hypocalcaemia.",
+    "Always convert volumes to milligrams when describing blocks and state the DAS 2019 ceiling of 9 mg/kg lean body weight."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults (topicalisation and lidocaine dose limits)", "year": "2019", "url": "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/" },
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (CTM identification during assessment, eFONA anatomy)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (laryngeal handshake, emergency cricothyroidotomy)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" }
+  ],
+  "videos": [
+    { "title": "Airway nerve blocks for awake intubation (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+nerve+blocks+awake+intubation+superior+laryngeal+transtracheal+glossopharyngeal", "kind": "search" },
+    { "title": "Laryngeal handshake and cricothyroid membrane identification (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=laryngeal+handshake+cricothyroid+membrane+identification+DAS", "kind": "search" },
+    { "title": "Anatomy of the larynx and its innervation (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=larynx+anatomy+innervation+anaesthesia+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Airway Management in the Adult (functional anatomy section)",
+    "Barash Clinical Anesthesia, chapter on Airway Management",
+    "Hagberg and Benumof's Airway Management, chapters on functional anatomy of the airway and on regional anaesthesia of the airway",
+    "NYSORA: Regional and topical anaesthesia for awake endotracheal intubation (open access web chapter)",
+    "StatPearls (NCBI Bookshelf): Anatomy, Head and Neck, Larynx; and Larynx Nerves",
+    "BJA Education / CEACCP article on anatomy of the larynx and paediatric airway differences",
+    "Smith's Anesthesia for Infants and Children, chapter on the paediatric airway"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe the sensory nerve supply of the airway from the nostril to the carina, and tell me how you would anaesthetise each part for an awake nasal intubation.",
+      "framework": "Three zones, three nerves, one technique each; finish with total lidocaine dose and its limit.",
+      "answer": [
+        "Nose and nasopharynx: trigeminal. Anterior ethmoidal nerve (V1) supplies the anterior septum and lateral wall; branches of the sphenopalatine ganglion (V2: nasopalatine, greater and lesser palatine) supply the rest. I use a vasoconstrictor plus lidocaine spray or soaked applicators along the floor of the nose.",
+        "Oropharynx, posterior third of tongue, vallecula and the anterior surface of the epiglottis: glossopharyngeal. Lidocaine 10% spray to the tongue base and posterior pharyngeal wall, or gargle or nebulisation.",
+        "Laryngeal inlet to the cords: internal branch of the superior laryngeal nerve (vagus). Spray-as-you-go through the working channel or an epidural catheter, 2 mL of 2% above the cords.",
+        "Below the cords, trachea and carina: recurrent laryngeal nerve (vagus). Spray-as-you-go at and below the cords, or a translaryngeal injection of 3 to 4 mL of 2 to 4% lidocaine.",
+        "I test adequacy with a soft suction catheter or Yankauer before instrumenting.",
+        "I calculate the total in milligrams before I start and keep under 9 mg/kg lean body weight as per DAS 2019.",
+        "Blocks (glossopharyngeal, SLN) are alternatives if topicalisation is inadequate or secretions and blood prevent mucosal contact, accepting higher plasma levels."
+      ],
+      "pitfalls": [
+        "Saying the whole epiglottis is vagal.",
+        "Quoting volumes and concentrations without converting to a total dose in mg/kg."
+      ],
+      "followups": [
+        "What is the afferent and efferent limb of the gag reflex?",
+        "Why is awake direct laryngoscopy tolerated less well than a flexible scope despite good topicalisation?",
+        "How would you recognise and treat lidocaine toxicity during the procedure?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient is hoarse and has mild stridor in recovery after total thyroidectomy. Take me through the laryngeal nerve injuries that could explain this and how the cord position differs.",
+      "framework": "First exclude the life-threatening differential (haematoma), then nerve injuries by pattern, then how you would confirm and manage.",
+      "answer": [
+        "My first action is clinical: look at the neck for swelling and tension, check the drain, give oxygen sitting up, and call for senior surgical help. Haematoma is managed by the SCOOP approach from the DAS/BAETS/ENT UK 2021 guidance; I would not wait for imaging.",
+        "If the neck is soft: unilateral RLN injury gives a paramedian cord, hoarseness and a weak cough, usually without stridor.",
+        "Bilateral partial RLN injury is the dangerous pattern: abductor fibres are more vulnerable, both cords lie close to the midline, and the patient has stridor that worsens with effort.",
+        "Bilateral complete RLN injury leaves the cords in the cadaveric position: poor voice and aspiration risk but a wider glottis.",
+        "External SLN injury causes loss of pitch and voice fatigue, not stridor.",
+        "Other causes I would consider: laryngeal oedema from intubation or venous congestion, tracheomalacia after a long-standing goitre, and later hypocalcaemic laryngospasm (usually 24 to 72 hours).",
+        "I would confirm cord movement with flexible nasendoscopy or laryngeal ultrasound, and if obstruction is progressing I would re-intubate early with a smaller tube under optimal conditions, with ENT present for tracheostomy if bilateral palsy is confirmed."
+      ],
+      "pitfalls": [
+        "Jumping to nerve injury without excluding haematoma.",
+        "Stating that complete bilateral palsy is worse for the airway than partial."
+      ],
+      "followups": [
+        "What is Semon's law and is it still accepted?",
+        "How does intraoperative nerve monitoring work and how does it change your anaesthetic?",
+        "How would you extubate a patient after surgery for a large retrosternal goitre?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident the anatomy of the cricothyroid membrane and how to find it?",
+      "framework": "Why it matters, surface anatomy, a reproducible palpation method, its limits, then ultrasound; teach on each other, then on patients, then on a model.",
+      "answer": [
+        "I start with why: it is the site for emergency front-of-neck access and translaryngeal block, and failure to locate it is the commonest technical reason for failed cricothyroidotomy.",
+        "Anatomy: between thyroid and cricoid cartilages, about 1 cm high in adults, vessels in the upper third and laterally, cricoid lamina behind it protecting the oesophagus. So we enter low and in the midline.",
+        "Method: the laryngeal handshake with the neck extended. Hyoid, rock the larynx, slide to the thyroid laminae, fix the cricoid, index finger drops into the membrane.",
+        "I make them practise on colleagues and then on every patient during pre-anaesthetic assessment, including women and obese patients, so they learn how often it is impalpable.",
+        "Then ultrasound: linear probe, transverse TACA (thyroid cartilage as a triangle, airline of the membrane, cricoid as a horseshoe, airline again) and longitudinal 'string of pearls' counting tracheal rings up to the cricoid.",
+        "I link it to the guideline: DAS 2025 wants the CTM identified during assessment and a default vertical incision if palpability is uncertain; AIDAA 2025 teaches the laryngeal handshake followed by stab-twist-bougie-tube.",
+        "Assessment of learning: a timed identification on a volunteer checked by ultrasound, repeated at six months because the skill decays."
+      ],
+      "pitfalls": [
+        "Teaching it as a one-off lecture rather than a repeated psychomotor skill.",
+        "Not mentioning that palpation fails most often in exactly the patients who are most likely to need FONA."
+      ],
+      "followups": [
+        "What are the dimensions of the membrane and how do they determine tube size?",
+        "How does the technique differ in a child under 8 years?",
+        "Would you mark the membrane before induction in every obese patient?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the anatomical differences between the infant and adult airway, and how does each one alter your technique?",
+      "framework": "Go from head to trachea, pairing each difference with a consequence; finish with the cricoid versus glottis controversy and physiology.",
+      "answer": [
+        "Large occiput and short neck: I use a shoulder roll and neutral head position.",
+        "Large tongue relative to the oral cavity and a small mandible: early obstruction, so an oral airway and two-handed jaw thrust are used readily.",
+        "Higher larynx with a long, floppy, omega-shaped epiglottis: a straight blade lifting the epiglottis, or a paediatric videolaryngoscope.",
+        "Narrowest rigid point at the cricoid: I choose a cuffed tube half a size smaller, check for a leak and monitor cuff pressure (about 20 cmH2O).",
+        "Short trachea: I fix the tube carefully, confirm bilateral air entry and recheck after any head movement.",
+        "Physiology compounds the anatomy: oxygen consumption is two to three times the adult's per kilogram with a small FRC, so apnoea time is short and I keep oxygen flowing during laryngoscopy.",
+        "On the controversy: imaging studies show an elliptical glottis and subglottis that may be the narrowest dimension, but the cricoid is the non-distensible ring and still determines tube fit and post-extubation stridor."
+      ],
+      "pitfalls": [
+        "Listing differences without consequences.",
+        "Claiming uncuffed tubes are mandatory under 8 years."
+      ],
+      "followups": [
+        "At what age does the airway become 'adult'?",
+        "Why does 1 mm of oedema matter so much more in an infant?",
+        "Which formula do you use for cuffed tube size and depth?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You plan an awake fibreoptic intubation for a 55-year-old man, 50 kg, with carcinoma of the base of tongue after radiotherapy and a mouth opening of 1.5 cm. Your registrar wants to do bilateral superior laryngeal and transtracheal blocks. What is your view?",
+      "framework": "Assess whether blocks are safe and useful in this anatomy, state your preferred technique and dose plan, and the conditions under which you would change.",
+      "answer": [
+        "My preference is topical anaesthesia with spray-as-you-go, because in an irradiated, tumour-bearing neck the landmarks for SLN block are distorted, tissues are woody and vascular, and needling near tumour risks bleeding and seeding.",
+        "The translaryngeal injection provokes coughing; with a friable base of tongue tumour that can cause bleeding into an airway I cannot yet control. I would use it only if the membrane is clearly palpable and away from disease, and I would usually avoid it here.",
+        "Dose plan: at 50 kg my ceiling is about 450 mg lidocaine. For example, nasal lidocaine with vasoconstrictor, 10% spray to the oropharynx in measured puffs, then 2 mL aliquots of 2% through the scope above, at and below the cords, with a running total kept by the assistant.",
+        "Glycopyrrolate beforehand to dry the mucosa, sitting position, high-flow nasal oxygen, and minimal sedation, for example remifentanil target-controlled at a low effect-site concentration.",
+        "Nasal route because of the mouth opening; I would have looked at the CT and done or requested a nasendoscopy to know where the lumen is.",
+        "Plan for failure is agreed before starting: ENT surgeon scrubbed, neck marked with ultrasound, and awake tracheostomy under local anaesthesia as the fallback rather than induction of general anaesthesia.",
+        "I would use this as a teaching moment: blocks are a legitimate technique, but the choice follows the anatomy in front of you."
+      ],
+      "pitfalls": [
+        "Dismissing blocks as obsolete rather than reasoning from this patient's anatomy.",
+        "No explicit lidocaine ceiling or failure plan."
+      ],
+      "followups": [
+        "When would you go straight to awake tracheostomy?",
+        "How does radiotherapy change airway tissues?",
+        "What sedation would you avoid and why?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Why does the upper airway obstruct under anaesthesia, and where does it obstruct?",
+      "framework": "Mechanism (loss of dilator tone in a collapsible tube), sites, modifying factors, and the manoeuvres that follow from the anatomy.",
+      "answer": [
+        "The pharynx is a collapsible tube whose patency depends on the balance between dilator muscle tone and the negative intraluminal pressure of inspiration plus surrounding tissue pressure.",
+        "Anaesthetics, sedatives, opioids and residual neuromuscular block reduce genioglossus and other dilator activity and blunt the reflex response to negative pressure.",
+        "The traditional explanation was the tongue falling back; imaging and endoscopy under anaesthesia show the soft palate (velopharynx) is the most consistent site, with the epiglottis and tongue base contributing.",
+        "Obesity, obstructive sleep apnoea, a small or retruded mandible, tonsillar hypertrophy and neck flexion all raise the closing pressure of the pharynx.",
+        "Manoeuvres follow from this: head tilt and jaw thrust stretch the anterior neck structures and pull the hyoid, tongue base and epiglottis forward; lateral or sitting position reduces gravitational collapse; CPAP splints the airway pneumatically.",
+        "Adjuncts bypass the site: a nasopharyngeal airway passes the velopharynx, an oropharyngeal airway holds the tongue base, a supraglottic device bypasses both.",
+        "Clinical relevance: this is why recovery from neuromuscular block must be quantitative (train-of-four ratio at least 0.9), since pharyngeal muscles are among the most sensitive to residual block."
+      ],
+      "pitfalls": [
+        "Answering only 'the tongue falls back'.",
+        "Forgetting residual neuromuscular block as a cause in recovery."
+      ],
+      "followups": [
+        "What is the critical closing pressure (Pcrit) of the pharynx?",
+        "Why is jaw thrust more effective than chin lift?",
+        "How does this inform your extubation plan in a patient with severe OSA?"
+      ]
+    }
+  ]
+}

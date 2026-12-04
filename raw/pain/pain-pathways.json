@@ -1,0 +1,258 @@
+{
+  "id": "pain-pathways",
+  "domain": "pain",
+  "order": 1,
+  "title": "Pain: definition, pathways, modulation and sensitisation",
+  "priority": "must",
+  "summary": "Be able to quote the IASP 2020 definition with its notes, walk from transduction to perception, and explain gate control, descending modulation, sensitisation and wind-up well enough to justify every drug in a multimodal regimen.",
+  "highYield": [
+    "**IASP 2020**: 'An unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage.' First revision since 1979; the phrase 'described in terms of such damage' was dropped so that inability to communicate does not negate pain.",
+    "Four processes: **transduction** (nociceptor), **transmission** (A-delta and C fibres, dorsal horn, spinothalamic and other tracts), **modulation** (segmental and descending), **perception** (cortical 'pain matrix'; no single pain centre).",
+    "**A-delta**: thinly myelinated, about 5-30 m/s, sharp well-localised 'first pain', terminate in laminae I and V. **C**: unmyelinated, about 0.5-2 m/s, dull burning 'second pain', terminate mainly in lamina II (substantia gelatinosa).",
+    "Dorsal horn transmitters: **glutamate** (AMPA fast; NMDA when the Mg block is relieved), **substance P** (NK1), **CGRP**. Inhibitory: GABA, glycine, enkephalins, noradrenaline (alpha-2), serotonin (mixed).",
+    "**Gate control** (Melzack and Wall, 1965): A-beta input activates inhibitory interneurones in the substantia gelatinosa and closes the gate on the projection (T) cell; basis of rubbing, TENS and dorsal column stimulation.",
+    "**Descending modulation**: PAG to rostral ventromedial medulla (on-cells facilitate, off-cells inhibit) and locus coeruleus to the dorsal horn; opioids, alpha-2 agonists, tricyclics, SNRIs and tramadol/tapentadol act here.",
+    "**Peripheral sensitisation** = lowered nociceptor threshold at the injury site (primary hyperalgesia). **Central sensitisation** = increased dorsal horn excitability, giving secondary hyperalgesia and allodynia beyond the injury.",
+    "**Wind-up**: progressive, frequency-dependent increase in dorsal horn neurone output during repeated C-fibre input (about 0.5 Hz or more); NMDA dependent, lasts seconds to minutes. It is not synonymous with central sensitisation.",
+    "Three mechanistic descriptors: **nociceptive**, **neuropathic** (lesion or disease of the somatosensory nervous system) and **nociplastic** (altered nociception without clear tissue or nerve damage; IASP term adopted 2017).",
+    "New target that reached the clinic: **Nav1.8** (suzetrigine, a selective oral blocker, approved by the US FDA in January 2025 for moderate-to-severe acute pain). Nav1.7 loss of function causes congenital insensitivity to pain."
+  ],
+  "deep": [
+    {
+      "h": "The IASP 2020 definition and its six notes",
+      "p": [
+        "The 2020 revision (Raja et al., Pain 2020) replaced the 1979 Merskey definition. The core change is the addition of 'or resembling that associated with' and the removal of the requirement that pain be 'described' by the patient. That matters for neonates, the cognitively impaired, the intubated ICU patient and animals.",
+        "Examiners often ask for the notes, because they carry the philosophy of modern pain medicine."
+      ],
+      "list": [
+        "Pain is always a personal experience influenced to varying degrees by biological, psychological and social factors.",
+        "Pain and nociception are different phenomena; pain cannot be inferred solely from activity in sensory neurones.",
+        "Through their life experiences, individuals learn the concept of pain.",
+        "A person's report of an experience as pain should be respected.",
+        "Although pain usually serves an adaptive role, it may have adverse effects on function and on social and psychological well-being.",
+        "Verbal description is only one of several behaviours to express pain; inability to communicate does not negate the possibility that a human or a non-human animal experiences pain."
+      ]
+    },
+    {
+      "h": "Transduction: nociceptors and their ion channels",
+      "p": [
+        "Nociceptors are free nerve endings of A-delta and C fibres with cell bodies in the dorsal root or trigeminal ganglion. Most C fibres are polymodal (thermal, mechanical, chemical). 'Silent' nociceptors become responsive only after inflammation.",
+        "Transducer channels convert a stimulus into a generator potential; voltage-gated sodium channels then convert that into action potentials."
+      ],
+      "table": {
+        "head": ["Molecule", "Role", "Clinical link"],
+        "rows": [
+          ["TRPV1", "Noxious heat (above about 43 C), protons, capsaicin", "Capsaicin 8% patch defunctionalises TRPV1-bearing terminals"],
+          ["TRPM8 / TRPA1", "Cold / irritant chemicals", "Cold allodynia, oxaliplatin neuropathy"],
+          ["ASICs, P2X3", "Protons, ATP", "Ischaemic and inflammatory pain"],
+          ["Nav1.7 (SCN9A)", "Threshold channel, amplifies generator potentials", "Loss of function: congenital insensitivity to pain; gain of function: erythromelalgia, paroxysmal extreme pain disorder"],
+          ["Nav1.8", "Carries most of the action potential upstroke in nociceptors", "Target of suzetrigine"],
+          ["Prostaglandin EP, bradykinin B2, TrkA (NGF)", "Sensitise transducers through kinase phosphorylation", "NSAIDs; anti-NGF antibodies (development halted over joint safety)"]
+        ]
+      }
+    },
+    {
+      "h": "Transmission: primary afferent, dorsal horn and ascending tracts",
+      "p": [
+        "Primary afferents enter through the dorsal root, travel one to two segments in Lissauer's tract and synapse in Rexed laminae. Second-order neurones are either **nociceptive-specific** (mainly lamina I) or **wide dynamic range** (mainly lamina V), the latter receiving A-beta, A-delta and C input and being the substrate of wind-up and referred pain (viscerosomatic convergence).",
+        "Axons cross in the anterior white commissure and ascend in the anterolateral system. Do not describe a single spinothalamic tract; describe parallel pathways with different functions."
+      ],
+      "table": {
+        "head": ["Pathway", "Projection", "Function"],
+        "rows": [
+          ["Lateral (neo) spinothalamic", "VPL/VPM thalamus to S1, S2", "Sensory-discriminative: location, intensity, quality"],
+          ["Medial (paleo) spinothalamic", "Medial and intralaminar thalamus to anterior cingulate, insula", "Affective-motivational: unpleasantness"],
+          ["Spinoreticular", "Brainstem reticular formation", "Arousal, autonomic responses"],
+          ["Spinomesencephalic", "Periaqueductal grey, superior colliculus", "Engages descending modulation"],
+          ["Spinoparabrachial", "Parabrachial nucleus to amygdala, hypothalamus", "Fear, emotional memory, stress response"],
+          ["Dorsal column (postsynaptic)", "Gracile nucleus", "Visceral pain; rationale for midline myelotomy"]
+        ]
+      }
+    },
+    {
+      "h": "Modulation: gate control and descending systems",
+      "p": [
+        "**Gate control theory** proposed that substantia gelatinosa interneurones presynaptically inhibit transmission to the T cell; large-fibre activity closes the gate, small-fibre activity opens it, and descending control sets the gain. The original circuit was wrong in detail, but the principle that the dorsal horn is a modifiable gate rather than a relay is the foundation of TENS, spinal cord stimulation and the whole idea of modulation.",
+        "**Descending inhibition**: prefrontal cortex, anterior cingulate, amygdala and hypothalamus project to the periaqueductal grey (PAG), which drives the rostral ventromedial medulla (RVM; nucleus raphe magnus) and the dorsolateral pontine tegmentum (locus coeruleus). Fibres descend in the dorsolateral funiculus. Noradrenaline acts on spinal alpha-2 receptors (inhibitory). Serotonin is bidirectional: inhibitory at 5-HT1 type receptors and facilitatory at 5-HT3.",
+        "**Descending facilitation**: RVM on-cells increase dorsal horn gain. A shift toward facilitation is thought to sustain chronic and nociplastic pain and opioid-induced hyperalgesia. Opioids act by disinhibiting off-cells (they inhibit GABAergic interneurones in the PAG and RVM), as well as acting presynaptically and postsynaptically in the dorsal horn and peripherally in inflamed tissue.",
+        "**Conditioned pain modulation** (the human correlate of diffuse noxious inhibitory controls) is the 'pain inhibits pain' phenomenon. Inefficient conditioned pain modulation before surgery has been associated with chronic post-surgical pain in some cohorts."
+      ]
+    },
+    {
+      "h": "Peripheral sensitisation",
+      "p": [
+        "Tissue injury releases an 'inflammatory soup': protons, ATP, bradykinin, prostaglandin E2, serotonin, histamine, nerve growth factor, cytokines (IL-1 beta, IL-6, TNF-alpha). These act on G-protein-coupled and tyrosine kinase receptors, activate protein kinases A and C, and phosphorylate TRPV1 and Nav1.8, lowering threshold and increasing firing. Neurogenic inflammation follows antidromic release of substance P and CGRP (the flare).",
+        "Clinically this is **primary hyperalgesia**: increased sensitivity to heat and mechanical stimuli confined to the injured area. It is the rationale for NSAIDs, local anaesthetic infiltration and glucocorticoids."
+      ]
+    },
+    {
+      "h": "Central sensitisation and wind-up",
+      "p": [
+        "Central sensitisation is defined by IASP as increased responsiveness of nociceptive neurones in the central nervous system to their normal or subthreshold afferent input. Sustained C-fibre input releases glutamate and substance P; depolarisation removes the magnesium block of the **NMDA receptor**; calcium entry activates kinases (CaMKII, PKC), nitric oxide synthase and gene transcription; AMPA receptors are phosphorylated and trafficked to the membrane. The result is a lower threshold, an expanded receptive field and a response to A-beta input.",
+        "Later contributors are **disinhibition** (loss of GABA and glycine tone, downregulation of the KCC2 chloride transporter driven by microglial BDNF), glial activation, and structural plasticity. Clinical signs are **secondary hyperalgesia** (pinprick hyperalgesia in uninjured surrounding skin), **dynamic mechanical allodynia** and temporal summation.",
+        "**Wind-up** is a short-lived, activity-dependent increase in the response of a dorsal horn neurone to each successive stimulus in a train of C-fibre stimuli. It stops when the stimulus stops. Central sensitisation outlasts the stimulus and is heterosynaptic. Wind-up can initiate central sensitisation but is neither necessary nor sufficient for it. The psychophysical correlate of wind-up is temporal summation.",
+        "Therapeutic consequences: ketamine and magnesium (NMDA), gabapentinoids (alpha-2-delta subunit of presynaptic calcium channels), regional anaesthesia covering the whole period of afferent barrage, and the concept of preventive analgesia."
+      ]
+    },
+    {
+      "h": "Nociceptive, neuropathic and nociplastic pain",
+      "table": {
+        "head": ["", "Nociceptive", "Neuropathic", "Nociplastic"],
+        "rows": [
+          ["IASP definition", "Arises from actual or threatened damage to non-neural tissue; due to activation of nociceptors", "Caused by a lesion or disease of the somatosensory nervous system", "Arises from altered nociception despite no clear evidence of tissue damage or of somatosensory lesion or disease"],
+          ["Examples", "Incisional pain, fracture, arthritis, visceral colic", "Post-herpetic neuralgia, painful diabetic neuropathy, phantom pain, central post-stroke pain", "Fibromyalgia, irritable bowel syndrome, some chronic low back pain, CRPS type I (debated)"],
+          ["Descriptors", "Aching, throbbing, sharp on movement", "Burning, shooting, electric, numbness, pins and needles", "Widespread, disproportionate, with fatigue, sleep and cognitive symptoms"],
+          ["Signs", "Proportionate tenderness", "Sensory loss with allodynia or hyperalgesia in a neuroanatomical distribution", "Hypersensitivity without a neuroanatomical pattern"],
+          ["Drugs that help", "Paracetamol, NSAIDs, opioids, local anaesthetics", "Tricyclics, SNRIs, gabapentinoids; topical lidocaine and capsaicin", "Exercise, education, psychological therapy; SNRIs or tricyclics; opioids help least"]
+        ]
+      },
+      "p": [
+        "The categories overlap; mixed pain is common (cancer pain, radicular low back pain, chronic post-surgical pain). The neuropathic pain **grading system** (Finnerup et al., 2016) classifies pain as possible, probable or definite according to history, neuroanatomically plausible distribution, sensory signs and a confirmatory test."
+      ]
+    },
+    {
+      "h": "Visceral and referred pain; consequences of unrelieved acute pain",
+      "list": [
+        "Visceral afferents are sparse, mostly C fibres, travel with sympathetic and parasympathetic nerves and converge on somatic wide dynamic range neurones; hence poorly localised, midline pain with autonomic features and referral to the dermatome of the same segment.",
+        "Adequate stimuli differ: distension, traction, ischaemia and inflammation hurt; cutting and burning viscera may not.",
+        "Unrelieved acute pain: sympathetic activation (tachycardia, hypertension, increased myocardial oxygen demand), splinting with reduced FRC, atelectasis and pneumonia, ileus, urinary retention, hypercoagulability, catabolic stress response, immune suppression, sleep loss, delayed mobilisation, and a higher risk of chronic post-surgical pain."
+      ]
+    },
+    {
+      "h": "What is new, and what examiners like to hear",
+      "list": [
+        "**Suzetrigine** (formerly VX-548), a selective Nav1.8 blocker acting peripherally, received US FDA approval in January 2025 for moderate-to-severe acute pain in adults: the first new class of non-opioid oral analgesic in decades. Trials showed superiority to placebo after abdominoplasty and bunionectomy but not superiority to hydrocodone-paracetamol. Check Indian regulatory status before quoting availability.",
+        "Neuroimmune interaction: microglia and astrocytes as active participants in central sensitisation, not bystanders.",
+        "Pain as a predictive, context-dependent output of the brain (expectation, placebo and nocebo act through the same descending circuitry as opioids).",
+        "ICD-11 (in effect from 2022) recognises chronic pain as a disease in its own right ('chronic primary pain') alongside six chronic secondary pain groups."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say 'nociception is not pain': nociception is neural encoding of a noxious stimulus; pain is the conscious experience and needs a brain.",
+    "Do not equate wind-up with central sensitisation; give the one-line difference (stops with the stimulus versus outlasts it).",
+    "Lamina II receives C fibres and is rich in opioid receptors; lamina V wide dynamic range neurones explain referred pain and wind-up.",
+    "Allodynia is pain from a stimulus that does not normally provoke pain; hyperalgesia is increased pain from a stimulus that normally provokes pain. In 2008 IASP restricted allodynia to situations where the stimulus is clearly non-nociceptive.",
+    "Link every mechanism to a drug: this is how a consultant answers a basic science question.",
+    "Nociplastic is a mechanistic descriptor, not a diagnosis and not a synonym for psychogenic."
+  ],
+  "guidelines": [
+    { "name": "IASP: Revised definition of pain (Raja et al., Pain 2020), open-access full text", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/" },
+    { "name": "IASP announcement of the revised definition of pain", "year": "2020", "url": "https://www.iasp-pain.org/publications/iasp-news/iasp-announces-revised-definition-of-pain/" },
+    { "name": "IASP Classification of Chronic Pain for ICD-11 (Treede et al., Pain 2019)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30586067/" }
+  ],
+  "videos": [
+    { "title": "Pain pathways and modulation for anaesthesia exams", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=pain+pathways+physiology+anaesthesia+gate+control+descending+modulation", "kind": "search" },
+    { "title": "Central sensitisation and wind-up explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=central+sensitisation+wind-up+NMDA+pain+physiology", "kind": "search" }
+  ],
+  "reading": [
+    "Wall and Melzack's Textbook of Pain: chapters on peripheral mechanisms, dorsal horn plasticity and descending modulation",
+    "Miller's Anesthesia: chapter on acute postoperative pain (pathophysiology section)",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: chapter on pain physiology",
+    "Bonica's Management of Pain: section on basic considerations (neuroanatomy and neurophysiology of pain)",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on the physiology of pain (open access)",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020), chapter on physiology and psychology of acute pain (free PDF)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How does the IASP define pain, and what changed in 2020?",
+      "framework": "Quote the definition, state what was changed from 1979 and why, then give two or three of the accompanying notes and one clinical implication.",
+      "answer": [
+        "The 2020 IASP definition is 'an unpleasant sensory and emotional experience associated with, or resembling that associated with, actual or potential tissue damage'.",
+        "The 1979 version ended 'or described in terms of such damage'; that wording privileged verbal self-report and excluded people who cannot describe pain.",
+        "The revision adds six notes: pain is personal and biopsychosocial; pain and nociception are different; the concept of pain is learned; a person's report should be respected; pain is usually adaptive but can harm function and well-being; and inability to communicate does not negate pain.",
+        "Clinical implication: neonates, people with dementia and sedated ventilated patients must be assessed with behavioural tools, not assumed to be pain free.",
+        "It also legitimises nociplastic and other pains in which no tissue damage can be shown.",
+        "It keeps both dimensions, sensory and emotional, which is why I assess distress and function, not only intensity."
+      ],
+      "pitfalls": ["Quoting the 1979 definition", "Calling pain a 'sensation' only and omitting 'emotional'"],
+      "followups": ["What is the difference between pain and nociception?", "Define allodynia and hyperalgesia.", "How does ICD-11 classify chronic pain?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Trace the pathway of pain from a skin incision to the cortex.",
+      "framework": "Use the four processes as headings: transduction, transmission, modulation, perception. Name a drug at each step.",
+      "answer": [
+        "Transduction: the incision activates polymodal nociceptors; TRP and ASIC channels generate a potential, and Nav1.7 and Nav1.8 fire action potentials. Inflammatory mediators then sensitise the terminals. Local anaesthetics and NSAIDs act here.",
+        "Transmission, first-order: A-delta fibres carry fast sharp pain and C fibres slow burning pain to the dorsal horn, with cell bodies in the dorsal root ganglion.",
+        "Dorsal horn: A-delta fibres end in laminae I and V, C fibres in lamina II; glutamate and substance P excite nociceptive-specific and wide dynamic range neurones. Opioids, alpha-2 agonists, gabapentinoids and ketamine act here.",
+        "Second-order neurones cross in the anterior commissure and ascend in the anterolateral system: lateral spinothalamic to the ventroposterior thalamus and somatosensory cortex for discrimination; medial pathways to the cingulate and insula for affect; spinoreticular, spinomesencephalic and spinoparabrachial tracts for arousal, modulation and emotion.",
+        "Modulation: segmental inhibition by A-beta input and interneurones (gate control) and descending control from the PAG, RVM and locus coeruleus using endogenous opioids, noradrenaline and serotonin.",
+        "Perception: a distributed network (S1, S2, insula, anterior cingulate, prefrontal cortex, thalamus) produces the conscious experience; general anaesthetics and systemic opioids act here.",
+        "With continued input, peripheral and central sensitisation develop, which is why I use multimodal and regional techniques that cover the whole perioperative period."
+      ],
+      "pitfalls": ["Describing a single 'pain centre'", "Forgetting modulation", "Mixing up the laminae"],
+      "followups": ["What are wide dynamic range neurones?", "Why is visceral pain referred?", "Where exactly do opioids act?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is central sensitisation? How is it different from wind-up, and why should an anaesthesiologist care?",
+      "framework": "Define, give mechanism (NMDA, disinhibition, glia), clinical signs, distinguish wind-up, then therapeutic consequences.",
+      "answer": [
+        "Central sensitisation is increased responsiveness of central nociceptive neurones to normal or subthreshold input; it amplifies pain in amplitude, duration and area.",
+        "Mechanism: sustained C-fibre input releases glutamate, substance P and CGRP; depolarisation relieves the magnesium block of NMDA receptors; calcium influx activates kinases, and AMPA receptors are phosphorylated and inserted.",
+        "Later, inhibitory tone falls and microglia release BDNF and cytokines, so the change can persist.",
+        "Clinical signs are secondary hyperalgesia around the wound, dynamic allodynia, temporal summation and spread of pain.",
+        "Wind-up is the progressive increase in a dorsal horn neurone's response during a train of C-fibre stimuli at low frequency; it is homosynaptic and ends within seconds to minutes after the stimulus. Central sensitisation outlasts the input and involves other synapses.",
+        "Why it matters: it explains pain out of proportion to the wound, opioid-induced hyperalgesia, and the transition to chronic post-surgical pain.",
+        "Treatment implications: reduce afferent barrage with regional anaesthesia for the whole perioperative period; use anti-hyperalgesic drugs (ketamine, possibly lidocaine and magnesium) selectively in high-risk patients; avoid unnecessarily high-dose remifentanil."
+      ],
+      "pitfalls": ["Using wind-up and central sensitisation interchangeably", "Claiming that pre-emptive analgesia reliably prevents it"],
+      "followups": ["How does ketamine work at the NMDA receptor?", "What is preventive analgesia?", "How would you test for secondary hyperalgesia at the bedside?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach first-year residents the gate control theory and its relevance today?",
+      "framework": "State the learning objective, the teaching method, the content in three steps, and how you would check understanding.",
+      "answer": [
+        "Objective: by the end, the resident can draw the gate, explain three clinical applications and state what the theory got wrong.",
+        "I start with a shared experience: why does rubbing a bumped elbow help? That gives the hook.",
+        "I have them draw the 1965 model: small fibres and large fibres converging on a T cell, with a substantia gelatinosa interneurone and a descending control arrow.",
+        "Then I update it: the dorsal horn has many interneurone types, inhibition is both presynaptic and postsynaptic, and descending systems can facilitate as well as inhibit.",
+        "Applications: TENS and vibration, spinal cord stimulation, and conceptually every drug that increases inhibition in the dorsal horn.",
+        "I extend to the neuromatrix idea to show that the brain can generate pain without input, as in phantom limb pain.",
+        "I close with two questions for each learner and ask one of them to teach it back the next morning in the recovery room using a real patient."
+      ],
+      "pitfalls": ["Presenting the 1965 circuit as literally correct", "A lecture with no check of learning"],
+      "followups": ["How does TENS work and what settings would you use?", "What is the neuromatrix theory?", "How do you assess whether teaching was effective?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A woman three months after mastectomy with axillary clearance has burning pain over the inner arm and chest wall, with pain on light touch of clothing. What type of pain is this and what is the mechanism?",
+      "framework": "Classify, justify with features, explain the mechanism, outline confirmation and first steps. Cross-refer to chronic post-surgical pain.",
+      "answer": [
+        "This is probable neuropathic pain, most likely intercostobrachial nerve injury, and by three months it meets the definition of chronic post-surgical pain.",
+        "Supporting features: burning quality, a neuroanatomically plausible distribution, and dynamic mechanical allodynia.",
+        "Mechanism: nerve injury produces ectopic discharge from the neuroma and dorsal root ganglion with sodium channel upregulation; persistent input drives central sensitisation and loss of inhibition, so A-beta input from clothing is perceived as painful.",
+        "I would examine for sensory loss, pinprick hyperalgesia and allodynia, and apply a screening tool such as DN4; a score of 4 or more out of 10 supports a neuropathic component.",
+        "I would exclude recurrence, infection, seroma and shoulder pathology.",
+        "First-line treatment is a tricyclic or an SNRI or a gabapentinoid, with topical lidocaine for a small area, plus physiotherapy and explanation.",
+        "If refractory, I would refer to the pain clinic for interventional options; that area is covered separately."
+      ],
+      "pitfalls": ["Labelling it 'psychological'", "Escalating opioids for neuropathic pain", "Not excluding recurrence"],
+      "followups": ["What are the risk factors for chronic pain after breast surgery?", "What is the NNT of amitriptyline in neuropathic pain?", "Would a paravertebral block at the time of surgery have prevented this?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in our understanding of pain mechanisms that has changed, or may change, clinical practice?",
+      "framework": "Pick three or four developments, give one sentence of science and one of clinical relevance for each, and be honest about what is still unproven.",
+      "answer": [
+        "The 2020 IASP definition and the 2017 term nociplastic pain have changed how we classify and explain pain that lacks demonstrable tissue damage.",
+        "ICD-11 now codes chronic pain as a disease, including chronic post-surgical pain, which makes audit and research on our own outcomes possible.",
+        "Sodium channel biology has reached the clinic: suzetrigine, a selective Nav1.8 blocker, was approved in the United States in 2025 for acute pain. It is a proof of concept for peripherally restricted non-opioid analgesia; its place relative to NSAIDs is not yet established.",
+        "Opioid receptor signalling: G-protein-biased agonists such as oliceridine were developed to separate analgesia from respiratory depression; clinical benefit has been modest and the bias hypothesis itself has been challenged.",
+        "Neuroimmune mechanisms: glial activation in central sensitisation and opioid tolerance is well supported experimentally, but glial modulators have not yet delivered in trials.",
+        "Clinically the most practical consequence is mechanism-based, procedure-specific multimodal analgesia with selective, not routine, use of anti-hyperalgesic drugs."
+      ],
+      "pitfalls": ["Overselling a new drug", "Listing molecules without clinical relevance"],
+      "followups": ["Why did anti-NGF antibodies fail to reach the market?", "What is biased agonism?", "Is there any role for genotyping in pain management?"]
+    }
+  ]
+}

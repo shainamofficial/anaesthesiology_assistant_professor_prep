@@ -1,0 +1,295 @@
+{
+  "id": "academic-quality-patient-safety",
+  "domain": "academic",
+  "order": 13,
+  "title": "Quality and patient safety",
+  "priority": "must",
+  "summary": "Show that you think in systems: you know the checklist evidence and its limits, can run an incident analysis and an audit cycle, and can name the indicators an anaesthesia department should report.",
+  "highYield": [
+    "**WHO Surgical Safety Checklist** (2008-09): 19 items in three phases, Sign In (before induction), Time Out (before incision), Sign Out (before the patient leaves theatre). Haynes et al., NEJM 2009: eight hospitals, complications 11.0% to 7.0%, deaths 1.5% to 0.8%.",
+    "The counter-evidence: mandated implementation across Ontario (Urbach, NEJM 2014) showed no significant fall in mortality or complications. Lesson: a checklist works as a team communication tool with local ownership, not as a tick-box.",
+    "**Helsinki Declaration on Patient Safety in Anaesthesiology** (European Board of Anaesthesiology and ESA, June 2010): minimum monitoring standards, protocols for specified crises, sedation standards, the WHO checklist, an annual safety report, morbidity and mortality data, and incident reporting. An updated **Helsinki Declaration 2.0** was launched in May 2025.",
+    "Incident analysis: Reason's Swiss cheese model (active failures and latent conditions); root cause analysis with timeline, fishbone and 'five whys'; contributory-factor frameworks (London Protocol); the aim is system change within a **just culture**.",
+    "Syringe label colours (ISO 26825): induction agents yellow, benzodiazepines orange, neuromuscular blockers warm red, opioids blue, vasopressors violet, local anaesthetics grey, anticholinergics green, antiemetics salmon; antagonists carry diagonal stripes of the agonist colour.",
+    "Never events relevant to anaesthesia: wrong-site block, wrong-route drug (intrathecal or epidural error), ABO-incompatible transfusion, retained throat pack, unintended connection to air instead of oxygen. 'Stop Before You Block' (now 'Prep, Stop, Block') targets wrong-side blocks.",
+    "Audit cycle: choose topic, set standard, measure practice, compare, implement change, re-audit. Audit asks 'are we doing what we should'; research asks 'what should we be doing'.",
+    "NABH (6th edition, 2025): anaesthesia standards sit in Care of Patients: pre-anaesthesia assessment, immediate pre-induction re-assessment, separate informed consent, intra-operative monitoring, post-anaesthesia monitoring with discharge criteria, and recording of adverse anaesthesia events.",
+    "Classic anaesthesia quality indicators: modification of the anaesthesia plan, unplanned ventilation after anaesthesia, adverse anaesthesia events, anaesthesia-related mortality, plus process indicators such as checklist compliance and PACU pain and PONV scores.",
+    "NAP one-liners: NAP3 neuraxial blocks are very safe; NAP4 aspiration and poor planning kill, capnography everywhere; NAP5 awareness clusters around relaxants and induction or emergence; NAP6 antibiotics lead anaphylaxis; NAP7 cardiac arrest 3 per 10,000, haemorrhage the leading cause."
+  ],
+  "deep": [
+    {
+      "h": "The WHO checklist: what the evidence really says",
+      "table": {
+        "head": ["Study", "Design", "Result", "Take-home"],
+        "rows": [
+          ["Haynes et al., NEJM 2009", "Before-after, 8 hospitals in 8 countries, 7,688 patients", "Complications 11.0% to 7.0%; in-hospital deaths 1.5% to 0.8%", "Large effect, strongest in lower-income sites; not randomised"],
+          ["de Vries et al. (SURPASS), NEJM 2010", "Controlled before-after, Dutch hospitals; checklist covers the whole surgical pathway", "Complications 27.3 to 16.7 per 100 patients; mortality 1.5% to 0.8%", "Safety problems lie mostly outside the operating room"],
+          ["Urbach et al., NEJM 2014", "Population study, Ontario, mandatory adoption", "No significant change in mortality or complications at three months", "Mandate without engagement does not work"],
+          ["Haugen et al., Annals of Surgery 2015", "Stepped-wedge cluster randomised, Norway", "Complications 19.9% to 11.5%", "Benefit seen when implementation was genuine and complete"]
+        ]
+      },
+      "p": [
+        "Anaesthesia items in Sign In: identity, site, procedure and consent confirmed; site marked; anaesthesia machine and medication check complete; pulse oximeter on and functioning; known allergy; difficult airway or aspiration risk; risk of blood loss above 500 mL (7 mL/kg in children). The anaesthesiologist usually leads Sign In.",
+        "How to make it work: local adaptation, a named leader for each phase, everyone stops and introduces themselves, observed-compliance audit (not form completion audit), and feedback of near misses caught by the checklist."
+      ]
+    },
+    {
+      "h": "Helsinki Declaration: what a department must have",
+      "list": [
+        "Compliance with minimum monitoring standards in theatres and recovery.",
+        "Protocols and facilities for: pre-operative assessment and preparation; checking equipment and drugs; syringe labelling; difficult or failed intubation; malignant hyperthermia; anaphylaxis; local anaesthetic toxicity; massive haemorrhage; infection control; post-operative care including pain relief.",
+        "Sedation delivered to recognised standards.",
+        "Support for the WHO Safe Surgery Saves Lives initiative and checklist.",
+        "An annual report of measures taken and results obtained in improving patient safety.",
+        "Collection of data to produce an annual report on morbidity and mortality.",
+        "Contribution to recognised national or other major audits of safe practice and to critical incident reporting systems.",
+        "The declaration was signed in Helsinki in June 2010 and has been endorsed widely beyond Europe, including by WFSA. The Helsinki Declaration 2.0 (2025) updates it; read the current text on the declaration's website before the interview rather than rely on the 2010 list alone."
+      ],
+      "p": [
+        "A strong answer to 'how safe is our department' is to walk through this list as a self-audit."
+      ]
+    },
+    {
+      "h": "Incident reporting, root cause analysis and M&M meetings",
+      "list": [
+        "**Definitions**: adverse event (harm from care), near miss (no harm reached the patient), sentinel event (death or serious harm requiring immediate investigation), never event (serious, largely preventable if existing barriers are used).",
+        "**Reporting system features that work**: easy, confidential or anonymous, non-punitive, analysed by people who understand the work, with visible feedback and action. Under-reporting is the rule; a rising report count usually means a better culture.",
+        "**Just culture**: distinguishes human error (console), at-risk behaviour (coach) and reckless behaviour (sanction). It is neither blame nor no-accountability.",
+        "**RCA steps**: secure the patient and disclose to the family; gather facts and build a timeline; identify care-delivery problems; analyse contributory factors (patient, task, individual, team, environment, organisation); identify root causes; make recommendations graded by strength (forcing functions and standardisation are stronger than training and reminders); assign owners and dates; follow up.",
+        "**Tools**: fishbone (Ishikawa) diagram, five whys, barrier analysis; prospective tools such as failure mode and effects analysis for new processes.",
+        "**M&M meeting**: regular, protected, chaired by a senior, cases selected by defined triggers (death within 24 or 48 hours, cardiac arrest, unplanned ICU admission, reintubation, nerve injury, awareness, medication error). Structured presentation (for example SBAR), focus on system factors, minuted action points reviewed at the next meeting. The resident involved should be supported, not exposed.",
+        "India: device problems go to the Materiovigilance Programme of India, drug reactions to the Pharmacovigilance Programme of India, transfusion reactions to the Haemovigilance Programme; there is no single mandatory national anaesthesia incident registry, so departmental systems matter."
+      ]
+    },
+    {
+      "h": "Medication safety in anaesthesia",
+      "list": [
+        "Anaesthesiologists prescribe, prepare, administer and record alone, without the pharmacist and nurse double-check that exists on wards; error rates per administration are low but exposure is huge.",
+        "Common errors: syringe swap, ampoule swap (look-alike packaging), wrong dose or concentration, wrong route (epidural or intrathecal), omission, and infusion pump programming.",
+        "Countermeasures with consensus support: label every syringe at the time of drawing up (ISO 26825 colour code; pre-printed labels), read the ampoule label aloud, standardised drug tray layout across theatres, pre-filled syringes for high-risk drugs where affordable, separate storage of look-alike ampoules and of concentrated potassium, neuraxial-specific non-Luer connectors (ISO 80369-6, 'NRFit'), dedicated colour-coded epidural lines, double-check of infusion pumps and of high-risk drugs.",
+        "Antibiotic and anticoagulant timing should be part of Time Out.",
+        "Local anaesthetic safety: maximum dose calculated and stated before a block; lipid emulsion 20% stocked where blocks are done.",
+        "Tall-man lettering and barcode-assisted administration are system-level additions."
+      ]
+    },
+    {
+      "h": "Clinical audit, quality improvement and KPIs",
+      "p": [
+        "Donabedian's triad organises indicators into **structure** (monitors per theatre, PACU nurse ratio), **process** (checklist compliance, antibiotic within 60 minutes, quantitative neuromuscular monitoring used) and **outcome** (unplanned ICU admission, reintubation, PONV, pain, mortality).",
+        "Quality improvement uses the Model for Improvement: a SMART aim, measures, change ideas, and repeated PDSA (plan-do-study-act) cycles, with run charts rather than before-after means."
+      ],
+      "table": {
+        "head": ["Indicator", "Type", "Comment"],
+        "rows": [
+          ["Pre-anaesthesia assessment completed before day of surgery (%)", "Process", "Links to cancellations"],
+          ["Modification of anaesthesia plan (%)", "Process", "Long-standing NABH indicator"],
+          ["Surgical safety checklist completed as observed (%)", "Process", "Audit by observation"],
+          ["Unplanned ventilation after anaesthesia (%)", "Outcome", "NABH indicator"],
+          ["Adverse anaesthesia events (%) and anaesthesia-related mortality", "Outcome", "Needs clear definitions and a denominator"],
+          ["Reintubation in PACU, unplanned ICU admission within 24 h", "Outcome", "Trigger for M&M review"],
+          ["PACU pain score above 4 and PONV rate", "Outcome", "Patient-centred; easy re-audit"],
+          ["Accidental dural puncture rate, block failure rate", "Outcome", "Regional and obstetric service"],
+          ["Hypothermia below 36 degrees C on PACU arrival", "Outcome", "Simple audit with a clear standard"]
+        ]
+      }
+    },
+    {
+      "h": "NABH and accreditation",
+      "list": [
+        "NABH is a constituent board of the Quality Council of India. The 6th edition of the hospital standards (January 2025) has ten chapters: Access, Assessment and Continuity of Care; Care of Patients; Management of Medication; Patient Rights and Education; Infection Prevention and Control; Patient Safety and Quality Improvement; Responsibilities of Management; Facility Management and Safety; Human Resource Management; Information Management System.",
+        "Anaesthesia-specific expectations: documented pre-anaesthesia assessment by an anaesthesiologist; re-evaluation immediately before induction; informed consent for anaesthesia separate from surgical consent, taken by the anaesthesiologist; monitoring during anaesthesia including heart rate, rhythm, respiratory rate, blood pressure, oxygen saturation, airway security and end-tidal carbon dioxide where applicable; post-anaesthesia monitoring with defined discharge criteria; adverse anaesthesia events recorded and analysed; a policy for procedural sedation.",
+        "Related chapters: medication management (high-alert drugs, narcotics register), infection control (OT air and surface monitoring), facility safety (medical gases, fire drills), and quality indicators reported monthly.",
+        "Government institutes increasingly seek NABH; mention the National Quality Assurance Standards (NQAS) for public facilities as the parallel framework."
+      ]
+    },
+    {
+      "h": "National Audit Projects: one-line lessons",
+      "table": {
+        "head": ["Project", "Topic", "Headline finding", "Practice lesson"],
+        "rows": [
+          ["NAP3 (2009)", "Major complications of central neuraxial block", "Permanent harm about 2.0 to 4.2 per 100,000; higher with epidurals in the peri-operative elderly than in obstetrics", "Blocks are safe; monitor leg strength and act fast on unexpected weakness"],
+          ["NAP4 (2011)", "Major airway complications", "Aspiration the commonest cause of airway death; poor assessment and planning; obesity; worse outcomes in ICU and emergency department; failure to use or interpret capnography", "Plan for failure, capnography wherever a tube is in place, scalpel front-of-neck access"],
+          ["NAP5 (2014)", "Accidental awareness under general anaesthesia", "About 1 in 19,000 overall; about 1 in 8,000 with neuromuscular blockade; much higher at caesarean section; most at induction and emergence", "Nerve stimulator whenever relaxants are used; avoid syringe swaps; depth monitoring with TIVA and relaxant"],
+          ["NAP6 (2018)", "Peri-operative anaphylaxis", "About 1 in 10,000; antibiotics the leading trigger (teicoplanin and co-amoxiclav prominent), then neuromuscular blockers, chlorhexidine, patent blue", "Early adrenaline and fluid; start CPR if systolic pressure is below 50 mmHg; tryptase samples and allergy referral"],
+          ["NAP7 (2023)", "Peri-operative cardiac arrest", "881 cases, about 3 per 10,000 anaesthetics; major haemorrhage the commonest cause; bradyarrhythmia and cardiac ischaemia next", "Recognise high-risk patients, debrief and support staff, rehearse arrest in theatre"],
+          ["NAP8 (in progress)", "Complications of regional anaesthesia including nerve and spinal cord injury", "Case registry opened; no results to quote yet", "Shows you are following the programme"]
+        ]
+      }
+    }
+  ],
+  "pearls": [
+    "Quote Haynes and Urbach together; the panel is testing whether you know the checklist is a team-behaviour intervention.",
+    "The Helsinki Declaration is the anaesthesiology-specific document; the Declaration of Helsinki (WMA) is research ethics. Mixing them up is a classic slip.",
+    "Stronger RCA actions change the system (connectors that cannot be misconnected, standard trays); 'retrain the resident' is the weakest action.",
+    "An increase in incident reports after you introduce a reporting system is success, not failure.",
+    "Audit needs a standard and a re-audit; a one-off survey is not an audit.",
+    "Anaesthesia-related mortality figures need a definition: quote the trend (roughly 1 in 100,000 or better for anaesthesia-attributable deaths in high-income settings) rather than a single number."
+  ],
+  "guidelines": [
+    { "name": "WHO: Implementation Manual, WHO Surgical Safety Checklist 2009 (Safe Surgery Saves Lives)", "year": "2009", "url": "https://iris.who.int/server/api/core/bitstreams/135fa0d8-8c94-4ecc-a606-c1a8d41ecc7d/content" },
+    { "name": "ESAIC / European Board of Anaesthesiology: Helsinki Declaration on Patient Safety in Anaesthesiology", "year": "2010", "url": "https://esaic.org/patient-safety/helsinki-declaration-on-patient-safety-in-anaesthesiology/" },
+    { "name": "Helsinki Declaration on Patient Safety in Anaesthesiology 2.0", "year": "2025", "url": "https://helsinkipatientsafety.org/" },
+    { "name": "Royal College of Anaesthetists: NAP7 Perioperative Cardiac Arrest", "year": "2023", "url": "https://rcoa.ac.uk/nap7-perioperative-cardiac-arrest" },
+    { "name": "Royal College of Anaesthetists: NAP8 Complications of Regional Anaesthesia (in progress)", "year": "2025", "url": "https://rcoa.ac.uk/nap8-complications-regional-anaesthesia" },
+    { "name": "NABH: Hospital Accreditation Standards, 6th edition", "year": "2025", "url": "https://www.scribd.com/document/1054618248/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025" }
+  ],
+  "videos": [
+    { "title": "NABH Accreditation: Understanding All 10 Chapters (6th Edition 2025)", "source": "QualityPulse (YouTube)", "url": "https://www.youtube.com/watch?v=QZxMeVTvFw0", "kind": "video" },
+    { "title": "WHO Surgical Safety Checklist: how to do it", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=WHO+surgical+safety+checklist+how+to+do+sign+in+time+out+sign+out", "kind": "search" },
+    { "title": "NAP4 to NAP7 key findings", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=RCoA+NAP7+perioperative+cardiac+arrest+key+findings", "kind": "search" }
+  ],
+  "reading": [
+    "WFSA Update in Anaesthesia: World Health Organization Surgical Safety Checklist (open access)",
+    "WHO Guidelines for Safe Surgery 2009 (NCBI Bookshelf)",
+    "Miller's Anesthesia, chapters on quality improvement and patient safety, and on human performance and crisis resource management",
+    "Royal College of Anaesthetists NAP3 to NAP7 executive summaries",
+    "BJA Education articles on root cause analysis and on medication errors in anaesthesia",
+    "Vincent C. Patient Safety (textbook), chapters on incident analysis"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell us about the WHO Surgical Safety Checklist. Does it work?",
+      "framework": "Structure, landmark evidence, counter-evidence, why the difference, how you would implement it.",
+      "answer": [
+        "It is a 19-item checklist launched under WHO's Safe Surgery Saves Lives programme, in three phases: Sign In before induction, Time Out before incision and Sign Out before the patient leaves theatre.",
+        "In the original eight-hospital study in the NEJM in 2009, complications fell from 11% to 7% and deaths from 1.5% to 0.8%.",
+        "The Dutch SURPASS study showed similar gains with a whole-pathway checklist, and a Norwegian stepped-wedge randomised trial confirmed fewer complications.",
+        "However, mandatory introduction across Ontario showed no significant benefit, which tells us that completion of a form is not the intervention.",
+        "It works when the team owns it: adapted locally, led by a named person at each phase, everyone pausing, and compliance audited by observation.",
+        "As an anaesthesiologist I lead Sign In, which covers machine check, pulse oximeter, allergy, airway and aspiration risk, and expected blood loss.",
+        "I would add our local items, for example antibiotic timing, block-side confirmation and throat pack."
+      ],
+      "pitfalls": [
+        "Quoting only Haynes.",
+        "Describing it as paperwork for the nurse.",
+        "Confusing Sign In with Time Out."
+      ],
+      "followups": [
+        "What are the items in Sign Out?",
+        "How will you audit real compliance?",
+        "What is 'Stop Before You Block'?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A resident on your list gave 10 mL of 0.5% bupivacaine intravenously instead of the antibiotic. The patient had a brief seizure and recovered. What do you do now, and over the next month?",
+      "framework": "Patient first, disclosure, support the resident, report, analyse the system, strong corrective actions.",
+      "answer": [
+        "Immediately: manage as local anaesthetic toxicity, airway and oxygen, control seizure, lipid emulsion 20% as per protocol, monitoring for arrhythmia, and decide with the surgeon whether to proceed; observe post-operatively in a monitored bed.",
+        "Disclose honestly to the patient and family what happened, what was done and what it means; document factually.",
+        "Support the resident: this is a second-victim situation; I take over the case, debrief the same day and do not assign blame publicly.",
+        "File an incident report and inform the HOD.",
+        "Analyse with a timeline and contributory factors: were the syringes labelled, same size, on the same tray; look-alike ampoules; distraction; fatigue; supervision.",
+        "Actions in order of strength: local anaesthetic for blocks drawn up and kept on a separate tray, mandatory colour-coded labels at the time of drawing up, different syringe size for local anaesthetic, read-aloud check; then teaching.",
+        "Present at M&M with action owners and re-audit labelling compliance in four weeks."
+      ],
+      "pitfalls": [
+        "Concentrating on punishing or retraining the resident.",
+        "Not disclosing to the patient.",
+        "No system-level action."
+      ],
+      "followups": [
+        "What is a just culture?",
+        "What are the standard syringe label colours?",
+        "What dose of lipid emulsion would you use?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a departmental morbidity and mortality meeting that actually changes practice?",
+      "framework": "Purpose, case selection triggers, format, culture, closing the loop.",
+      "answer": [
+        "Purpose stated up front: learning and system improvement, not fault-finding.",
+        "Monthly, protected time, attendance by faculty, residents, and OT nursing and technicians when relevant.",
+        "Cases selected by defined triggers: peri-operative death, cardiac arrest, unplanned ICU admission or ventilation, reintubation, awareness, nerve injury, serious drug error, plus selected near misses.",
+        "A faculty moderator; the resident presents in a structured format with timeline; discussion uses a contributory-factor framework.",
+        "Each case ends with at most two or three actions, each with an owner and a date.",
+        "Minutes are kept; the next meeting opens with the status of previous actions.",
+        "Data are aggregated annually into the departmental safety report, as the Helsinki Declaration asks, and feed audits and resident teaching."
+      ],
+      "pitfalls": [
+        "A meeting that is only a case presentation with literature review.",
+        "No follow-up of actions."
+      ],
+      "followups": [
+        "How is an M&M different from a root cause analysis?",
+        "Are M&M records discoverable in court?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the Helsinki Declaration on Patient Safety in Anaesthesiology?",
+      "framework": "Who, when, what it requires, relevance to an Indian department, update.",
+      "answer": [
+        "It is a statement by the European Board of Anaesthesiology and the European Society of Anaesthesiology, signed in Helsinki in June 2010, and since endorsed internationally.",
+        "It declares that patients have a right to be safe and that anaesthesiology has a key role in peri-operative safety.",
+        "It asks every department to meet minimum monitoring standards and to have protocols for pre-operative assessment, equipment and drug checks, syringe labelling, difficult airway, malignant hyperthermia, anaphylaxis, local anaesthetic toxicity, massive haemorrhage, infection control and post-operative care including pain.",
+        "It requires recognised sedation standards and use of the WHO checklist.",
+        "It requires an annual report on safety measures and on morbidity and mortality, and participation in audit and incident reporting.",
+        "An updated Helsinki Declaration 2.0 was released in 2025.",
+        "It is not to be confused with the World Medical Association's Declaration of Helsinki on research ethics."
+      ],
+      "pitfalls": [
+        "Describing the research ethics declaration."
+      ],
+      "followups": [
+        "Which of these protocols does our department lack?",
+        "How would you produce an annual safety report?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Design a clinical audit for our department. Take any topic.",
+      "framework": "Topic, standard, method, analysis, change, re-audit. Use a concrete example.",
+      "answer": [
+        "Topic: inadvertent peri-operative hypothermia, because it is common, harmful and measurable.",
+        "Standard: core temperature at or above 36 degrees C on arrival in PACU in all patients having surgery longer than 30 minutes; I would cite NICE guidance as the source.",
+        "Method: prospective data on consecutive adult elective cases over four weeks, tympanic or forehead temperature on PACU arrival, with theatre, duration, warming used.",
+        "Approval: registered with the departmental audit lead; ethics committee waiver or notification as institute policy requires.",
+        "Analysis: percentage meeting the standard, by theatre and case type.",
+        "Change: forced-air warming for cases over 30 minutes, fluid warmers, temperature probes available, theatre temperature policy, a prompt added to Time Out.",
+        "Re-audit after three months and present both cycles; this is also a good resident project and a publishable quality-improvement report."
+      ],
+      "pitfalls": [
+        "No explicit standard.",
+        "No re-audit.",
+        "Calling a research study an audit."
+      ],
+      "followups": [
+        "Does an audit need ethics committee approval?",
+        "What is a PDSA cycle?",
+        "What is a run chart?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What did NAP7 tell us, and what is the current National Audit Project?",
+      "framework": "Topic, numbers, causes, recommendations, what is next.",
+      "answer": [
+        "NAP7, published by the Royal College of Anaesthetists in 2023, studied peri-operative cardiac arrest across the UK over one year.",
+        "There were 881 cases, an incidence of about 3 per 10,000 anaesthetics.",
+        "Major haemorrhage was the commonest cause, followed by bradyarrhythmia and cardiac ischaemia; older, frailer, higher ASA and emergency patients were over-represented.",
+        "Care was mostly judged good, but themes included recognition of the high-risk patient, drug choice and dose at induction in the frail, and anaphylaxis management.",
+        "It highlighted the psychological impact on staff and recommended debriefing and wellbeing support, and guidance on whether to continue the list after an arrest.",
+        "The earlier projects covered neuraxial block, airway, awareness and anaphylaxis.",
+        "NAP8 is under way on complications of regional anaesthesia, including nerve and spinal cord injury."
+      ],
+      "pitfalls": [
+        "Inventing survival percentages you are not sure of.",
+        "Not knowing the denominator method (an activity survey)."
+      ],
+      "followups": [
+        "What were the key messages of NAP4?",
+        "Could India run a NAP-style audit? What would be the barriers?"
+      ]
+    }
+  ]
+}

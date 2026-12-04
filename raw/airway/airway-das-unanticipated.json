@@ -1,0 +1,343 @@
+{
+  "id": "airway-das-unanticipated",
+  "domain": "airway",
+  "order": 3,
+  "title": "DAS guidelines for unanticipated difficult intubation in adults (2015 and the 2025 update)",
+  "priority": "must",
+  "summary": "Be able to draw Plans A to D from memory, state the attempt limits and transitions, and explain precisely what the DAS 2025 update (BJA, published online November 2025) changed from 2015.",
+  "highYield": [
+    "**DAS 2025 is published**: Ahmad I, El-Boghdadly K et al., Br J Anaesth 2026; 136: 283-307 (online November 2025). Systematic review of 1,241 papers plus a three-round Delphi; **65 recommendations**. It replaces DAS 2015 (Frerk et al.).",
+    "The **linear Plan A to D structure is retained**: A tracheal intubation, B supraglottic airway device (SAD) ventilation, C final attempt at facemask ventilation, D emergency front-of-neck airway (eFONA).",
+    "New philosophy: **maximise the chance of first-attempt success** rather than only manage failure. 'A suboptimal attempt is a wasted attempt.'",
+    "**Videolaryngoscope first-line whenever possible** (2015 only asked that all anaesthetists be skilled in its use).",
+    "**Peroxygenation**: continuous oxygen delivery from pre-oxygenation, through apnoea and all attempts, until the airway is secured; pre-oxygenate head-up with positive pressure; high-flow nasal oxygen ideally in at-risk patients.",
+    "Attempt limits unchanged: intubation **3 + 1** (the fourth only by a more experienced colleague); SAD **maximum 3**. Failure of Plan A can be declared at any time, even after one attempt.",
+    "**Two-point check** of tube position: sustained exhaled CO2 on waveform capnography plus seeing the tube pass through the cords.",
+    "Plan B: second-generation SAD, then **stop, think and communicate**; the **default is to wake the patient**. Blind intubation through a SAD is not recommended.",
+    "Plan D: **scalpel-bougie-tube** with a number 10 blade, bougie and size 6.0 cuffed tube; **vertical midline incision is the default** unless the cricothyroid membrane was confidently identified beforehand; full neuromuscular block; maximal neck extension.",
+    "New human-factors vocabulary: **priming** (preparing for eFONA in parallel from the declaration of failed intubation) and **transitioning** (declaring failure of a plan aloud and moving on)."
+  ],
+  "deep": [
+    {
+      "h": "Where the guideline sits and how it was made",
+      "p": [
+        "DAS published its first unanticipated difficult intubation guideline in 2004. The 2015 revision (Frerk et al., Br J Anaesth 2015) was shaped by NAP4: it simplified to a single algorithm, limited attempts, introduced 'stop and think', favoured second-generation supraglottic devices and replaced cannula with scalpel cricothyroidotomy. The 2025 guideline keeps that architecture and adds a decade of evidence: videolaryngoscopy, high-flow nasal oxygen, recognition of unrecognised oesophageal intubation, the physiologically difficult airway, point-of-care ultrasound and NAP7 (airway and breathing complications remain an important cause of perioperative cardiac arrest).",
+        "Method: twelve-member group, 65 meetings over three years, systematic review, three-round Delphi, 20 external experts specifically for eFONA, and consultation with DAS members and 16 international experts. The authors acknowledge that many changes rest on expert opinion and that some elements may not be applicable in low-resource settings.",
+        "Scope: adults in whom the primary plan is tracheal intubation after induction of general anaesthesia. If the primary plan was a SAD that fails, you enter at Plan A, but should not repeat SAD attempts that have already failed and may need to move quickly to Plan C."
+      ]
+    },
+    {
+      "h": "Before Plan A: assessment, planning, monitoring, drugs and peroxygenation (DAS 2025)",
+      "list": [
+        "**Assessment** before every induction: history, bedside tests, relevant investigations and the physiologically difficult airway. Identify the cricothyroid membrane (look, palpate or ultrasound) with the neck extended.",
+        "**Strategy** must address anticipated difficulty in A, B, C and D. If difficulty is anticipated in any of them, **consider awake tracheal intubation**.",
+        "Communicate the plan to the anaesthetic assistant and include airway management in the team brief; equipment for Plans A to D must be immediately available wherever airways are managed.",
+        "Out-of-hours airway management carries more risk; consider the best location; consider a checklist for emergency intubation.",
+        "**Monitoring**: check waveform capnography before induction; keep SpO2 tones audible; continuous capnography through all phases; **quantitative neuromuscular monitoring** to confirm adequate block before intubation when feasible.",
+        "**Drugs**: neuromuscular blocking agents should be used routinely to facilitate intubation. **Do not delay neuromuscular block to check facemask ventilation**.",
+        "**Position**: optimise before pre-oxygenation; head-up 30 degrees or more in obesity.",
+        "**Pre-oxygenation** for all, head-up and with a technique allowing positive pressure where feasible (tight facemask with CPAP, non-invasive ventilation or high-flow nasal oxygen); target end-tidal oxygen fraction of 0.9 or more.",
+        "**Peroxygenation** in patients at risk of difficulty, ideally with high-flow nasal oxygen. HFNO needs a patent airway, delays but may not prevent hypoxaemia, may need removing to get a mask seal, and should not be started as a rescue when mask ventilation has failed."
+      ]
+    },
+    {
+      "h": "Plan A: tracheal intubation",
+      "p": [
+        "Aim: confirmed tracheal intubation at the first attempt without complications, while limiting the number and duration of attempts and maintaining oxygenation."
+      ],
+      "list": [
+        "Videolaryngoscope first-line whenever possible; no blade design is recommended over another, but operators must know the technique differences and maintain competence with the departmental device.",
+        "With a **hyperangulated blade use a stylet, bougie or flexible bronchoscope**. Bougies and stylets may be used routinely; shape them first.",
+        "**Avoid blind bougie passage** in Cormack-Lehane grade 3 or 4 views and avoid seeking the 'hold-up' sign, because of perforation and trauma.",
+        "External laryngeal manipulation (BURP) if the view is poor.",
+        "**3 + 1 attempts**. Each further attempt must change something: position, blade or device, introducer, operator, external laryngeal manipulation, suction, removal of cricoid force, neuromuscular block, ergonomics.",
+        "Abandon any attempt if hypoxaemia occurs and re-oxygenate by facemask; ventilate by facemask between attempts; **maintain anaesthesia**.",
+        "Confirm with the **two-point check**. Sustained exhaled CO2 excludes oesophageal placement but does not by itself distinguish tracheal from bronchial or pharyngeal placement.",
+        "Failure can be declared after any attempt if nothing can be improved or further attempts risk harm. On declaring 'failed intubation': call for help, move to Plan B, and make the eFONA kit immediately accessible (priming)."
+      ]
+    },
+    {
+      "h": "Plan B: supraglottic airway device, then stop, think and communicate",
+      "list": [
+        "Use a **second-generation SAD**; no specific device is recommended, although cuffed second-generation devices have higher leak pressures. Maintain competence with the departmental device.",
+        "**Maximum three insertion attempts**, each with a change (size, type, full neuromuscular block), with facemask oxygenation between attempts. The guideline quotes rescue success of about 60 to 65% after failed intubation and notes SADs are under-used as rescue.",
+        "Remove cricoid force for SAD insertion.",
+        "Once oxygenation is confirmed (capnography and SpO2): **stop, think and communicate**, with senior input.",
+        "**Default: discontinue anaesthesia and wake the patient**, with quantitative monitoring to guide full reversal.",
+        "If proceeding is essential and ventilation is satisfactory: consider continuing with the SAD. This is high-risk: the airway is already traumatised and rescue options are limited. Optimise cuff pressure, pass a gastric tube, expedite surgery and plan for device failure.",
+        "If tracheal intubation is essential: **one attempt through a well-functioning SAD under vision** with a flexible bronchoscope (with or without an Aintree catheter), only if the patient is stable and the team is trained; otherwise a controlled front-of-neck airway (tracheostomy or cricothyroidotomy). **Blind intubation through a SAD is not recommended**.",
+        "If SAD ventilation fails after three attempts or at any point: declare failed SAD ventilation, move to Plan C, and **open the eFONA kit**."
+      ]
+    },
+    {
+      "h": "Plan C: final attempt at facemask ventilation",
+      "list": [
+        "Optimise everything at once: **full neuromuscular block, adequate depth of anaesthesia, best position, oral and/or nasal airway, four-handed (two-person) technique**. The guideline notes limited evidence favouring the two-handed V-E grip over the C-E grip.",
+        "Success is a capnography trace with stable or improving saturation. Then stop, think and communicate: wake the patient with full reversal, or consider a controlled front-of-neck airway. Emergence here is hazardous; reversal of block can worsen obstruction.",
+        "If unsuccessful: **declare 'cannot intubate, cannot oxygenate' (CICO)**, allocate roles and proceed immediately to Plan D.",
+        "Subtle deterioration in mask ventilation earlier in the sequence (rising pressures, falling tidal volume, fading capnograph) should be verbalised as an early warning."
+      ]
+    },
+    {
+      "h": "Plan D: emergency front-of-neck airway",
+      "p": [
+        "DAS 2025 keeps scalpel-bougie-tube as the single technique. The main change is removal of the in-crisis decision between a transverse stab (palpable membrane) and a vertical incision (impalpable membrane). Palpability should have been assessed beforehand and verbalised by the end of Plan A; **if not explicitly determined, or if there is any uncertainty, a vertical skin incision is the default**, because it works for both palpable and impalpable membranes and removes a decision under stress."
+      ],
+      "list": [
+        "Equipment: scalpel with **number 10 blade, bougie, size 6.0 cuffed tracheal tube**, suction.",
+        "Give a **full dose of neuromuscular blocking agent**. If sugammadex has already been given, an agent other than rocuronium or vecuronium is likely to be needed.",
+        "**Maximal neck extension** (pillow under the shoulders or drop the head of the bed).",
+        "Continue oxygen to the upper airway (SAD, facemask or nasal cannula); a SAD frees hands and may help define anatomy.",
+        "Described vertical technique: stand on the patient's left if right-handed; stabilise the larynx with the non-dominant hand; midline vertical skin incision up to 8 cm, caudad to cephalad; blunt finger dissection; identify the membrane with the index finger; transverse stab through the membrane with the blade edge towards you; rotate 90 degrees so the edge faces caudally; swap hands and apply gentle lateral traction; slide the coude tip of the bougie along the blade into the trachea, advance 10 to 15 cm; remove the scalpel; railroad the 6.0 tube with rotation; inflate, ventilate and confirm with waveform capnography.",
+        "Alternative scalpel-bougie-tube variants are acceptable; clinicians should train in the one most likely to succeed in their hands.",
+        "If it fails: extend the incision, dissect further, change position or operator, try a smaller tube.",
+        "Afterwards: exclude bronchial intubation and pneumothorax, surgical review, documentation, debrief, and **psychological support** for the team (a formal recommendation)."
+      ]
+    },
+    {
+      "h": "DAS 2015 versus DAS 2025: what changed",
+      "table": {
+        "head": ["Domain", "DAS 2015", "DAS 2025"],
+        "rows": [
+          ["Emphasis", "Managing failure after NAP4", "Maximising first-attempt success, while retaining the failure pathway"],
+          ["Scope", "Algorithm from induction onwards", "Adds assessment, planning, monitoring, drugs, RSI, physiologically difficult airway, obesity, POCUS, documentation, education"],
+          ["Laryngoscope", "Direct or video; all anaesthetists should be skilled in VL", "VL first-line whenever possible"],
+          ["Oxygenation", "Pre-oxygenation; nasal oxygen and HFNO encouraged in high risk", "Named concept of peroxygenation; head-up plus positive pressure pre-oxygenation; HFNO ideally for at-risk patients"],
+          ["Neuromuscular block", "Ensure full block before abandoning; discussed checking mask ventilation", "Routine NMB; do not delay NMB to check mask ventilation; quantitative monitoring before attempts"],
+          ["Attempts at intubation", "3 + 1", "3 + 1 retained; failure may be declared at any time"],
+          ["Tube confirmation", "Waveform capnography", "Two-point check: sustained exhaled CO2 plus visualisation"],
+          ["Bougie use", "Encouraged; blind passage cautioned", "Blind passage in grade 3 or 4 and the hold-up sign should be avoided"],
+          ["Plan B", "Second-generation SAD, maximum 3 attempts; four options after success", "Same limits; explicit default to wake; proceeding with a SAD labelled high-risk; blind intubation via SAD not recommended"],
+          ["Plan C", "Final facemask attempt; if CICO, paralyse and proceed", "Same, with an explicit five-point optimisation list and four-handed technique"],
+          ["Plan D incision", "Transverse stab if membrane palpable; 8 to 10 cm vertical incision if impalpable", "Vertical incision default unless palpability was determined beforehand; decision moved out of the crisis"],
+          ["Human factors", "Stop and think; declare failure", "Priming, transitioning, role of the airway assistant, graded assertiveness, psychological support"],
+          ["Cricoid force", "10 N awake, 30 N after loss of consciousness; release if difficulty", "Use in patients at particularly high aspiration risk; trained assistant; remove for poor view, SAD insertion or vomiting"],
+          ["Method", "Evidence review and expert consensus", "Systematic review plus formal Delphi with strength of consensus"]
+        ]
+      }
+    },
+    {
+      "h": "The new sections: RSI, physiology, obesity, ultrasound, documentation, training",
+      "list": [
+        "**RSI table**: risk assessment including gastric ultrasound; head-up 30 degrees or more; ETO2 0.9 or more; no latency between induction agent and relaxant; adequate dosing (rocuronium 1.2 mg/kg or suxamethonium 1.5 mg/kg); gentle low-pressure mask ventilation or apnoeic oxygenation; videolaryngoscope with shared view; bougie or stylet prepared.",
+        "**Physiologically difficult airway**: optimise haemodynamics before induction; nominate a team member to manage haemodynamics; careful propofol dosing or alternatives (ketamine, etomidate, remimazolam). Cross-refer to that topic.",
+        "**Obesity**: consider awake intubation; pre-oxygenate head-up; consider managing the airway in theatre; HFNO for peroxygenation; early second-generation SAD if mask ventilation is suboptimal; call for help earlier.",
+        "**Point-of-care ultrasound**: cricothyroid membrane and cricoid localisation, gastric assessment; predictive measurements still limited in routine practice.",
+        "**Documentation**: assessment, techniques, difficulties and outcome; tell the patient verbally and in writing; inform primary care with diagnostic coding; consider registry entry.",
+        "**Education**: institutions must support multidisciplinary training including human factors; airway leads reinforce Plans A to D; all team members trained to recognise sustained exhaled CO2; **regular eFONA training**; every failed intubation and eFONA reviewed at morbidity meetings."
+      ]
+    },
+    {
+      "h": "Critique and applicability in India",
+      "list": [
+        "Strengths: one memorable linear algorithm, explicit limits, explicit transitions, and now a pre-emptive 'do it well the first time' message backed by Cochrane 2022 and the DEVICE trial for videolaryngoscopy.",
+        "Criticisms: many changes are consensus-based; the 60 to 65% SAD rescue figure and the vertical-incision default have limited clinical data; correspondence in BJA in 2026 debated tube size and anatomical end-points for eFONA; the linear order may not suit a case that started with a SAD.",
+        "Resource issues: universal videolaryngoscopy, HFNO, quantitative neuromuscular monitoring and sugammadex are not universally available in Indian public hospitals. The guideline itself says some elements may not apply in low-resource settings.",
+        "Local alternative: **AIDAA 2025** addresses the same problem with a non-hierarchical, three-device approach, nasal oxygen at 10 to 15 L/min as the default apnoeic technique, an SpO2 threshold of 95% for re-attempts, and 'complete ventilation failure' as the trigger for cricothyroidotomy. A candidate in India should be able to present both and say which the department should adopt and why.",
+        "Related DAS guidance for other settings: obstetrics (OAA/DAS 2015), critically ill adults (2018), awake tracheal intubation (2019), extubation (2012), cervical spine injury (2024), paediatrics (APA/DAS)."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'what is new in DAS 2025', lead with five items: VL first-line, peroxygenation, two-point check, default wake-up after SAD rescue, vertical incision as default for eFONA. Then add priming and transitioning.",
+    "The order of Plans B and C did not change: SAD before the final facemask attempt. Candidates often reverse them.",
+    "3 + 1 is a maximum, not a target. DAS 2025 explicitly allows failure to be declared after the first attempt.",
+    "Do not say 'check you can ventilate before giving the relaxant'. DAS 2025 recommends against delaying neuromuscular block for that purpose.",
+    "eFONA needs full neuromuscular block; if sugammadex has been given, rocuronium will not work reliably, so suxamethonium or a benzylisoquinolinium is required.",
+    "Know the citation: BJA 2026; 136: 283-307, first author Imran Ahmad, senior author Alistair McNarry."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (algorithms page)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "Difficult Airway Society 2025 guidelines, full text, British Journal of Anaesthesia (open access)", "year": "2025", "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(25)00693-2/fulltext" },
+    { "name": "DAS 2025 guideline, PubMed record (Br J Anaesth 2026; 136: 283-307)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
+    { "name": "DAS/ICS/FICM/RCoA guidelines for the management of tracheal intubation in critically ill adults", "year": "2018", "url": "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/" },
+    { "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" }
+  ],
+  "videos": [
+    { "title": "DAS 2025 unanticipated difficult intubation guidelines explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+2025+guidelines+unanticipated+difficult+tracheal+intubation", "kind": "search" },
+    { "title": "DAS scalpel-bougie-tube emergency front-of-neck airway (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Difficult+Airway+Society+scalpel+bougie+tube+eFONA", "kind": "search" },
+    { "title": "DAS algorithm education package images", "source": "Difficult Airway Society", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/", "kind": "search" }
+  ],
+  "reading": [
+    "Ahmad I, El-Boghdadly K, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. Br J Anaesth 2026; 136: 283-307 (open access)",
+    "Jagannathan N, Aziz MF. Difficult Airway Society 2025 guidelines for tracheal intubation: thoughtful preparation for success and systematic management of failure. Br J Anaesth 2026; 136: 9-11 (editorial)",
+    "Frerk C, et al. Difficult Airway Society 2015 guidelines for management of unanticipated difficult intubation in adults. Br J Anaesth 2015 (open access)",
+    "NAP4 report: Major complications of airway management in the United Kingdom (RCoA and DAS, 2011)",
+    "Miller's Anesthesia, chapter on Airway Management in the Adult"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "The Difficult Airway Society has updated its unanticipated difficult intubation guideline. What has changed from 2015?",
+      "framework": "State that it is published and how it was made, what stayed the same, then changes grouped as before Plan A, within Plans A to D, and human factors; finish with relevance to your department.",
+      "answer": [
+        "The DAS 2025 guideline was published in the British Journal of Anaesthesia, online in November 2025 and in print in January 2026. It used a systematic review and Delphi process and makes 65 recommendations.",
+        "What is unchanged: the linear Plan A to D structure, 3 + 1 intubation attempts, a maximum of three SAD attempts, and scalpel-bougie-tube with a 6.0 tube for front-of-neck access.",
+        "The philosophy has shifted from managing failure to maximising first-attempt success.",
+        "Before Plan A: videolaryngoscopy is first-line whenever possible; pre-oxygenation should be head-up with positive pressure; the concept of peroxygenation with high-flow nasal oxygen for at-risk patients; routine neuromuscular block without first testing mask ventilation; quantitative neuromuscular monitoring.",
+        "In Plan A: a two-point check of tube position with sustained exhaled CO2 and visualisation; avoid blind bougie passage; failure can be declared after any attempt.",
+        "In Plan B: the default after successful SAD rescue is to wake the patient, and blind intubation through the SAD is not recommended.",
+        "In Plan D: a vertical incision is the default unless the membrane was confidently identified in advance, so no decision is needed in the crisis; full neuromuscular block; psychological support afterwards.",
+        "Human factors: priming for eFONA in parallel from the moment intubation fails, and transitioning, meaning each failure is declared aloud.",
+        "New sections cover RSI and cricoid force, the physiologically difficult airway, obesity, ultrasound, documentation and training."
+      ],
+      "pitfalls": [
+        "Saying the update is awaited or still in draft.",
+        "Claiming the plan order or the attempt numbers changed."
+      ],
+      "followups": [
+        "What exactly is peroxygenation?",
+        "Why did they make the vertical incision the default?",
+        "How does AIDAA 2025 differ?",
+        "Which of these changes can we implement here within six months?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are supervising a second-year resident inducing a 60-year-old, 95 kg man for laparoscopic cholecystectomy. After rocuronium the resident gets a grade 3b view with a Macintosh blade and the saturation is 96%. Talk me through what happens next.",
+      "framework": "Run the DAS 2025 algorithm aloud: oxygenate, optimise, limit attempts, declare, transition; say who does what.",
+      "answer": [
+        "I stop the attempt, ask for facemask ventilation with 100% oxygen and an oral airway, confirm a capnography trace, keep nasal oxygen running and deepen anaesthesia. I say out loud that this is a difficult intubation and ask the assistant to bring the videolaryngoscope and difficult airway trolley and to call a colleague.",
+        "That was attempt one. For attempt two I change something meaningful: ramp him so ear is level with sternal notch, confirm full block on the nerve stimulator, and I take over with a videolaryngoscope and a pre-shaped stylet or bougie.",
+        "If the view is still poor: external laryngeal manipulation, a hyperangulated blade with a stylet, suction. I do not pass a bougie blindly behind a grade 3b epiglottis.",
+        "I mask ventilate between attempts and abandon any attempt if the saturation falls.",
+        "Maximum three attempts plus one by a more experienced colleague. If we fail, I declare 'failed intubation', insert a second-generation SAD and ask the assistant to bring the eFONA kit to the bedside.",
+        "If the SAD ventilates well: stop, think, communicate. This is elective surgery, so the default is to wake him with full reversal guided by quantitative monitoring and return another day with an awake or planned videolaryngoscopic technique.",
+        "If the SAD fails after three attempts: final four-handed facemask attempt with adjuncts and full block; if that fails, declare CICO and perform scalpel-bougie-tube cricothyroidotomy.",
+        "Afterwards: documentation, airway alert to the patient, debrief with the resident and presentation at the morbidity meeting."
+      ],
+      "pitfalls": [
+        "Letting the resident have repeated identical attempts.",
+        "Proceeding with a laparoscopic operation on a rescue SAD in an obese patient.",
+        "Reversing with sugammadex and assuming that solves the problem."
+      ],
+      "followups": [
+        "He is waking but obstructing after sugammadex; what now?",
+        "What would make you intubate through the SAD rather than wake him?",
+        "How would you plan his airway when he returns?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Draw the DAS algorithm for unanticipated difficult intubation and tell me the limits on attempts.",
+      "framework": "Four boxes, the arrows between them with the declaration at each transition, then limits and the decision after each success.",
+      "answer": [
+        "Plan A, tracheal intubation: optimise position, pre-oxygenate and peroxygenate, neuromuscular block, videolaryngoscope first-line, maximum 3 + 1 attempts with a change each time, facemask oxygenation between attempts, confirm with capnography and visualisation.",
+        "Transition: declare failed intubation, call for help, make the eFONA kit accessible.",
+        "Plan B, second-generation SAD: maximum three attempts. If successful, stop, think and communicate: wake (default), continue with the SAD if essential, intubate through it under vision once, or controlled front-of-neck airway.",
+        "Transition: declare failed SAD ventilation, open the eFONA kit.",
+        "Plan C, final facemask attempt: full block, depth, position, adjuncts, four hands. If successful, wake or controlled front-of-neck airway.",
+        "Transition: declare CICO, allocate roles.",
+        "Plan D, eFONA: scalpel, bougie, 6.0 cuffed tube, neck extended, fully paralysed, vertical incision by default.",
+        "Throughout: continuous oxygen delivery, continuous capnography, maintain anaesthesia, verbalise each transition."
+      ],
+      "pitfalls": [
+        "Placing facemask ventilation before the SAD.",
+        "Omitting the declarations at each transition."
+      ],
+      "followups": [
+        "Why is the number of attempts limited?",
+        "Why wake the patient rather than proceed on the SAD?",
+        "What does 3 + 1 mean exactly?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "DAS 2025 says a videolaryngoscope should be used first-line whenever possible and that we should not check mask ventilation before paralysing. Do you agree, and can we apply that in a hospital like ours?",
+      "framework": "Take each statement, give the evidence, give the counter-argument, then a committed position and an implementation plan for a resource-limited department.",
+      "answer": [
+        "On videolaryngoscopy I agree. The Cochrane 2022 review of over 200 trials found fewer failed intubations and better first-pass success with all VL designs, and the DEVICE trial in 2023 showed higher first-attempt success in emergency intubation. AIDAA 2025 gives it a class 1, level A recommendation.",
+        "The caveats are training and tube delivery, not the principle. Hyperangulated blades need a stylet and a different technique; a Macintosh-shaped VL lets us teach direct and indirect laryngoscopy with the same device.",
+        "On mask ventilation I also agree. Neuromuscular block improves or does not worsen mask ventilation in the great majority, and delaying it wastes safe apnoea time. The 'wake-up' option that testing was meant to preserve is rarely achievable before critical desaturation.",
+        "The exception I would state is the obstructed or fixed airway, where I would not be doing a standard intravenous induction at all.",
+        "Applicability: we may not have a videolaryngoscope in every theatre. I would prioritise at least one Macintosh-type VL per theatre complex and one in emergency and obstetric theatres, standardise a single device family for training, and ensure direct laryngoscopes and bougies remain for failures of the device.",
+        "I would embed it in a department protocol, with a logbook requirement for residents and audit of first-pass success.",
+        "So: I accept both recommendations as the standard to aim for, and I would present a phased procurement and training plan rather than treat resource limits as a reason to ignore them."
+      ],
+      "pitfalls": [
+        "Rejecting the recommendation because of cost without offering a plan.",
+        "Not knowing any supporting trial."
+      ],
+      "followups": [
+        "Will residents lose direct laryngoscopy skills?",
+        "Which videolaryngoscope would you buy first and why?",
+        "What are the limitations of videolaryngoscopy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "After failed intubation you have a ProSeal LMA in place and ventilation is good. What are your options and how do you choose?",
+      "framework": "Stop-think-communicate; four options; factors that decide; what each option requires to be safe.",
+      "answer": [
+        "First I confirm that oxygenation is genuinely adequate: capnography, tidal volumes, saturation, leak pressure. Then I stop, tell the team where we are and get senior input.",
+        "Option one, the DAS 2025 default: wake the patient. I need full reversal confirmed by quantitative monitoring and a controlled emergence, anticipating laryngospasm in a traumatised airway.",
+        "Option two: proceed with the SAD. Only if surgery is essential or immediately life-saving, the device is functioning well, the procedure is short and suitable, and I have drained the stomach through the gastric channel. I tell the surgeon to be quick and plan for device failure.",
+        "Option three: intubate through the SAD, once, under vision with a flexible bronchoscope, usually with an Aintree catheter through a ProSeal because its airway tube is narrow. Only if I and my assistant are practised and the patient is stable. Never blind.",
+        "Option four: a controlled front-of-neck airway by the surgeon while the SAD maintains oxygenation, for example when tracheal intubation is essential for major emergency surgery and option three is not feasible.",
+        "Factors: urgency of surgery, aspiration risk, how traumatised the airway is, body habitus, duration and position of surgery, my skills and equipment.",
+        "For elective surgery the answer is almost always to wake."
+      ],
+      "pitfalls": [
+        "Removing a working SAD for 'one more look'.",
+        "Proposing blind intubation through the device."
+      ],
+      "followups": [
+        "Describe the Aintree catheter technique.",
+        "What if this were an emergency caesarean section?",
+        "How does AIDAA 2025 word this decision?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach the DAS algorithm to new residents so that they actually follow it in a crisis?",
+      "framework": "Knowledge, then skills for each plan, then team simulation with declarations, then reinforcement in daily work and audit.",
+      "answer": [
+        "I would not rely on a lecture; DAS 2025 itself notes education is the weakest safety control, so I pair teaching with system design.",
+        "Knowledge: a short flipped-classroom session with the DAS education package, focusing on triggers and limits rather than the picture.",
+        "Skills stations for every plan: videolaryngoscopy with stylet and bougie, second-generation SAD insertion and troubleshooting, two-person mask ventilation, and scalpel-bougie-tube on a part-task trainer or animal larynx.",
+        "Team simulation in theatre with real assistants: the learning objectives are verbalising 'failed intubation' and 'CICO', role allocation and priming the eFONA kit. I teach assistants to prompt transitions after the third attempt.",
+        "Daily reinforcement: stating Plans A to D at the pre-list brief, laminated algorithm on every anaesthetic machine, standard difficult airway trolley with drawers labelled A to D.",
+        "'Tea-trolley' ten-minute refreshers in theatre for skills that decay, especially eFONA, repeated at least six-monthly.",
+        "Feedback loop: every failed intubation is debriefed and presented at the morbidity meeting; I audit trolley checks and attendance."
+      ],
+      "pitfalls": [
+        "Teaching only the technical steps and not the declarations and teamwork.",
+        "One-off training with no refresher."
+      ],
+      "followups": [
+        "How would you assess competence in eFONA?",
+        "What would be in each drawer of your airway trolley?",
+        "How do you involve OT technicians and nurses?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What do the terms 'peroxygenation', 'priming' and 'transitioning' mean in the DAS 2025 guideline?",
+      "framework": "Define each, give the practical behaviours, and the rationale.",
+      "answer": [
+        "Peroxygenation is continuous oxygen delivery from before induction, through apnoea and every airway attempt, until the airway is secured. It combines pre-oxygenation, apnoeic oxygenation by nasal cannula or high-flow nasal oxygen, and facemask ventilation between attempts.",
+        "Practically: head-up position, a positive-pressure pre-oxygenation technique, nasal oxygen left on during laryngoscopy, and never an attempt that continues through desaturation.",
+        "Its limits: high-flow oxygen needs a patent airway, delays rather than prevents hypoxaemia, and is not a rescue once mask ventilation has failed.",
+        "Priming is preparing for eFONA in parallel with Plans A to C: kit accessible when intubation fails, operator identified aloud, kit opened when SAD ventilation is failing. The aim is that the decision to cut is not delayed by fetching equipment or by psychological unreadiness.",
+        "Transitioning is recognising that a plan has failed and moving on at once, declared aloud to the whole team, which also triggers a call for help. Triggers can be number of attempts, time elapsed or physiological deterioration, and the assistant is empowered to prompt it.",
+        "The rationale for both is NAP4 and later data showing that fixation and delay, not technical inability, are the usual reasons for harm."
+      ],
+      "pitfalls": [
+        "Confusing peroxygenation with pre-oxygenation alone.",
+        "Describing priming as starting the cricothyroidotomy early."
+      ],
+      "followups": [
+        "How does priming relate to the Vortex 'CICO status' concept?",
+        "What flow would you use for nasal oxygen if you have no high-flow device?",
+        "Who should prompt transition if the consultant is the one fixating?"
+      ]
+    }
+  ]
+}

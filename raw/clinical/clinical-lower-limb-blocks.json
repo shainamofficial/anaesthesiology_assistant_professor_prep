@@ -1,0 +1,222 @@
+{
+  "id": "clinical-lower-limb-blocks",
+  "domain": "clinical",
+  "order": 16,
+  "title": "Lower-limb blocks and pathways for hip fracture and knee replacement",
+  "priority": "must",
+  "summary": "Choose motor-sparing, evidence-based blocks for hip and knee surgery, know the sciatic approaches and ankle block, and place blocks within a hip fracture or arthroplasty pathway.",
+  "highYield": [
+    "Lumbar plexus (L1-L4): femoral, obturator, lateral femoral cutaneous nerves. Sacral plexus (L4-S3): sciatic nerve (tibial and common peroneal) and posterior femoral cutaneous nerve. The only cutaneous supply below the knee not from the sciatic nerve is the **saphenous nerve** (femoral).",
+    "Hip joint: anterior capsule (most nociceptors) from **femoral, obturator and accessory obturator** articular branches; posterior capsule from the nerve to quadratus femoris, superior gluteal and sciatic branches.",
+    "**PENG block** (Giron-Arango 2018): local anaesthetic between the psoas tendon and the pubic ramus near the iliopubic eminence targets the anterior capsular branches; quadriceps weakness still occurs in a minority, from spread to the femoral nerve.",
+    "Suprainguinal **fascia iliaca block** (30-40 mL of dilute solution) covers femoral and lateral femoral cutaneous nerves more reliably than the infrainguinal approach; the obturator nerve is not reliably blocked.",
+    "**Adductor canal block** preserves quadriceps strength compared with femoral block while giving comparable analgesia after knee replacement; combine with **iPACK** or surgical infiltration for the posterior capsule.",
+    "Sciatic approaches: parasacral, transgluteal, subgluteal, anterior, popliteal. At the popliteal fossa inject within the common paraneural sheath at the bifurcation; expect foot drop.",
+    "Ankle block: five nerves. Deep: **tibial** (behind medial malleolus) and **deep peroneal**. Superficial: superficial peroneal, sural, saphenous.",
+    "Hip fracture (Association of Anaesthetists 2020): nerve block on admission and at surgery, surgery within 36 hours, either spinal or general anaesthesia. REGAIN (2021) and RAGA (2022) trials found no difference in mortality, ambulation or delirium between spinal and general anaesthesia.",
+    "Knee replacement (PROSPECT 2022): paracetamol, NSAID or COX-2 inhibitor, IV dexamethasone, adductor canal block and periarticular infiltration; femoral and sciatic blocks and epidurals are not recommended because of motor block and adverse effects.",
+    "Lumbar plexus (psoas compartment) block is a deep block: neuraxial anticoagulant rules apply, with risks of epidural spread, renal haematoma and LAST."
+  ],
+  "deep": [
+    {
+      "h": "Anatomy and innervation by joint",
+      "table": {
+        "head": ["Structure", "Nerve supply", "Clinical implication"],
+        "rows": [
+          ["Hip joint", "Anterior: femoral, obturator, accessory obturator. Posterior: nerve to quadratus femoris, superior gluteal, sciatic", "Fascia iliaca or PENG for fracture analgesia; no single block gives surgical anaesthesia"],
+          ["Skin over lateral hip incision", "Lateral femoral cutaneous (L2-3), subcostal and iliohypogastric", "Add lateral femoral cutaneous block or infiltration with PENG"],
+          ["Knee joint", "Anterior: femoral (nerves to vasti, saphenous), obturator, genicular branches. Posterior: tibial, common peroneal, posterior division of obturator (popliteal plexus)", "Adductor canal block plus iPACK or infiltration"],
+          ["Leg below knee", "Sciatic (tibial, common peroneal) except medial strip from saphenous", "Popliteal sciatic plus saphenous (adductor canal) for foot and ankle surgery"],
+          ["Foot", "Tibial (sole, heel), deep peroneal (first web space, most deep structures of forefoot), superficial peroneal (dorsum), sural (lateral border), saphenous (medial ankle)", "Ankle block for forefoot surgery"]
+        ]
+      },
+      "p": [
+        "The femoral nerve lies lateral to the artery, deep to fascia lata and fascia iliaca and superficial to iliopsoas; the vessels are in a separate compartment within the femoral sheath. The adductor canal runs from the apex of the femoral triangle to the adductor hiatus, bounded by sartorius (roof), vastus medialis and adductor longus/magnus; it carries the saphenous nerve and the nerve to vastus medialis."
+      ]
+    },
+    {
+      "h": "Blocks around the hip",
+      "list": [
+        "**Femoral nerve block**: 10-20 mL; reliable analgesia for femoral shaft and neck fractures; quadriceps weakness and fall risk.",
+        "**Fascia iliaca compartment block**: a volume block. Infrainguinal landmark technique (two pops, junction of lateral and middle thirds of the inguinal ligament) is safe for emergency departments; the ultrasound-guided suprainguinal approach, depositing drug cephalad under the fascia iliaca deep to the 'bow-tie' of sartorius and internal oblique, gives more consistent spread. Use dilute long-acting local anaesthetic within mg/kg limits.",
+        "**PENG block**: curvilinear probe, landmarks are the anterior inferior iliac spine, iliopubic eminence and psoas tendon; 15-20 mL deep to the tendon. Advantages: positioning analgesia for spinal with better preservation of quadriceps power than femoral block in several trials. Evidence that it improves patient-centred outcomes over fascia iliaca block is still inconsistent.",
+        "**Lateral femoral cutaneous nerve block**: between sartorius and tensor fasciae latae; skin graft donor site, meralgia.",
+        "**Obturator nerve block**: between adductor longus, brevis and magnus; prevents adductor spasm during transurethral resection of lateral wall bladder tumours.",
+        "**Lumbar plexus block**: complete unilateral lumbar plexus block for hip surgery, now largely displaced by spinal anaesthesia with a more distal block.",
+        "**Quadratus lumborum and erector spinae blocks** are used for hip arthroplasty analgesia; evidence is evolving and they are not replacements for established pathways."
+      ]
+    },
+    {
+      "h": "Blocks around the knee",
+      "list": [
+        "**Adductor canal block**: 10-20 mL deep to sartorius, lateral to the femoral artery at mid-thigh. Randomised trials in volunteers and patients (Jaeger; Kwofie; Kim) show quadriceps strength largely preserved compared with femoral block, with similar pain scores and better early ambulation. Large volumes or proximal (femoral triangle) injection can still weaken the quadriceps.",
+        "**iPACK** (infiltration between the popliteal artery and the capsule of the knee): 15-20 mL between the artery and femoral condyles/shaft; blocks terminal articular branches to the posterior capsule while sparing tibial and common peroneal motor function.",
+        "**Local infiltration analgesia** by the surgeon is recommended by PROSPECT and overlaps with iPACK; the added value of iPACK when good infiltration is used is modest.",
+        "**Genicular nerve blocks** (superomedial, superolateral, inferomedial) are a motor-sparing alternative and a target for radiofrequency ablation in chronic knee pain.",
+        "**Sciatic block** gives excellent posterior knee analgesia but causes foot drop that masks surgical peroneal nerve injury and delays mobilisation; it is not part of enhanced recovery arthroplasty.",
+        "**Intrathecal morphine** 100 micrograms is recommended by PROSPECT only when given with spinal anaesthesia and with appropriate monitoring."
+      ]
+    },
+    {
+      "h": "Sciatic nerve blocks and the ankle block",
+      "table": {
+        "head": ["Approach", "Key points"],
+        "rows": [
+          ["Parasacral", "Blocks the sacral plexus including posterior femoral cutaneous nerve; deep, close to pelvic viscera and vessels"],
+          ["Transgluteal (Labat) and subgluteal", "Subgluteal: nerve between greater trochanter and ischial tuberosity deep to gluteus maximus; relatively superficial and easy with ultrasound"],
+          ["Anterior", "Supine patient (trauma, traction); deep, near femoral vessels and lesser trochanter; spares the posterior femoral cutaneous nerve"],
+          ["Popliteal", "Lateral or posterior approach; nerve divides a variable distance (often 5-10 cm) above the popliteal crease. Injection inside the paraneural sheath at the bifurcation gives faster onset than separate injections. 20-30 mL"],
+          ["Ankle block", "Tibial nerve posterior to the posterior tibial artery; deep peroneal lateral to the anterior tibial artery; subcutaneous ring for superficial peroneal, sural and saphenous. No adrenaline needed; avoid circumferential high-volume infiltration"]
+        ]
+      },
+      "p": [
+        "For foot and ankle surgery with a calf tourniquet, popliteal sciatic plus saphenous block gives complete anaesthesia; a thigh tourniquet requires spinal or general anaesthesia. Counsel about an insensate foot, protected weight-bearing and rebound pain."
+      ]
+    },
+    {
+      "h": "Hip fracture pathway",
+      "list": [
+        "Fast-track from the emergency department: analgesia with paracetamol and an early fascia iliaca or femoral block performed by trained staff; avoid NSAIDs and minimise opioids in the frail elderly.",
+        "Surgery on a planned trauma list **within 36 hours** (Association of Anaesthetists 2020; NICE). Acceptable reasons to delay are few: Hb below 8 g/dL, sodium below 120 or above 150 mmol/L, potassium below 2.8 or above 6.0 mmol/L, uncontrolled diabetes, uncontrolled or acute left ventricular failure, correctable arrhythmia with ventricular rate above 120/min, chest infection with sepsis, reversible coagulopathy.",
+        "Echocardiography should not delay surgery unless it will change management; treat a murmur as moderate aortic stenosis and use invasive monitoring.",
+        "Anaesthesia: spinal or general, each with a nerve block. Low-dose intrathecal bupivacaine (under 10 mg), avoid intrathecal morphine in the very frail, sedation kept minimal, and avoid hypotension. REGAIN (NEJM 2021) and RAGA (JAMA 2022) showed no difference between spinal and general anaesthesia in death or inability to walk at 60 days, or in delirium.",
+        "Cement: anticipate bone cement implantation syndrome; communicate at cementation, ensure good lavage and venting, maintain blood pressure.",
+        "Orthogeriatric co-management, delirium screening, early mobilisation, nutrition and secondary fracture prevention; audit against a hip fracture database."
+      ]
+    },
+    {
+      "h": "Knee replacement pathway",
+      "list": [
+        "Pre-operative: education, anaemia and diabetes optimisation, carbohydrate drinks where appropriate.",
+        "Anaesthesia: spinal anaesthesia is favoured by the ICAROS international consensus (2019) on the basis of large observational datasets showing fewer complications than general anaesthesia; avoid long-acting sedatives.",
+        "Analgesia (PROSPECT 2022): paracetamol and NSAID or COX-2 inhibitor started before or during surgery, IV dexamethasone 10 mg or more, single-shot adductor canal block, and periarticular local infiltration; opioids as rescue.",
+        "Tranexamic acid (IV, topical or both) reduces blood loss and transfusion.",
+        "Mobilise on the day of surgery; thromboprophylaxis; discharge criteria based on function. Day-case arthroplasty is feasible in selected patients.",
+        "Audit: pain scores, time to first mobilisation, falls, length of stay, block-related complications."
+      ]
+    }
+  ],
+  "pearls": [
+    "For a hip fracture, no block makes the patient pain-free for surgery; blocks are analgesic adjuncts. Say this before the examiner does.",
+    "Fascia iliaca block is a volume block: quote a dilute concentration and check the total dose in a 45 kg elderly woman.",
+    "Adductor canal block is not purely sensory: the nerve to vastus medialis runs in the canal.",
+    "After knee replacement with a sciatic block, foot drop cannot be attributed to the block until it has had time to wear off; surgical peroneal injury must be excluded.",
+    "An ankle block needs the tibial nerve blocked properly; it supplies the sole and most of the deep structures."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists: Guideline for the management of hip fractures 2020 (Griffiths et al., Anaesthesia 2021)", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/33289066/" },
+    { "name": "Joint ESAIC/ESRA guidelines: Regional anaesthesia in patients on antithrombotic drugs (classification of deep and superficial blocks)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34980845/" },
+    { "name": "RA-UK and Safe Anaesthesia Liaison Group: Prep Stop Block", "year": "2021", "url": "https://ra-uk.org/resources/prep-stop-block" }
+  ],
+  "videos": [
+    { "title": "PENG block and suprainguinal fascia iliaca block for hip fracture", "source": "YouTube search (NYSORA, RA-UK, ASRA)", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+PENG+block+suprainguinal+fascia+iliaca+block", "kind": "search" },
+    { "title": "Adductor canal block and iPACK for knee replacement", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+adductor+canal+block+iPACK+NYSORA", "kind": "search" },
+    { "title": "Popliteal sciatic block and ankle block", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+popliteal+sciatic+block+ankle+block", "kind": "search" }
+  ],
+  "reading": [
+    "Hadzic's Textbook of Regional Anesthesia and Acute Pain Management, chapters on lower extremity blocks",
+    "Miller's Anesthesia, chapters on Peripheral Nerve Blocks and on Anesthesia for Orthopedic Surgery",
+    "PROSPECT (ESRA) procedure-specific recommendations for total knee arthroplasty (2022) and total hip arthroplasty, open access on the ESRA PROSPECT website",
+    "Neuman MD et al., Spinal anesthesia or general anesthesia for hip surgery in older adults (REGAIN), N Engl J Med 2021",
+    "Giron-Arango L et al., Pericapsular nerve group (PENG) block for hip fracture, Reg Anesth Pain Med 2018",
+    "NYSORA open-access pages on femoral, fascia iliaca, adductor canal, popliteal and ankle blocks"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An 84-year-old woman with an intertrochanteric fracture, mild dementia and moderate aortic stenosis arrives in the emergency department in severe pain. You are the consultant responsible for the trauma list tomorrow. Outline your perioperative plan.",
+      "framework": "Follow the pathway: early analgesia, rapid optimisation without unnecessary delay, anaesthetic choice with haemodynamic goals, postoperative care.",
+      "answer": [
+        "Immediate analgesia: IV paracetamol and an ultrasound-guided suprainguinal fascia iliaca block (for example 30 mL of 0.2% ropivacaine or 0.25% bupivacaine within her weight limit), to reduce opioid need and delirium.",
+        "Assess quickly: cause of the fall, cognition, frailty, anticoagulants, haemoglobin, electrolytes, ECG. Aim for surgery within 36 hours; I would not postpone for a routine echocardiogram if the clinical picture is of stable, known moderate stenosis.",
+        "Discuss goals of care and consent with the patient and family, including resuscitation status.",
+        "Anaesthesia: either technique is acceptable. With moderate aortic stenosis I would choose a careful general anaesthetic or a titrated low-dose spinal (7.5 mg bupivacaine or less) with an arterial line, and a vasopressor infusion ready to maintain diastolic pressure and sinus rhythm.",
+        "Top up the block or perform a PENG block before positioning; minimal sedation; tranexamic acid if no contraindication; warn and prepare for cementation.",
+        "Postoperatively: regular paracetamol, low-dose opioid only as needed, early mobilisation, oxygen, delirium screening, orthogeriatric review, thromboprophylaxis.",
+        "Audit time to block and time to theatre as departmental quality indicators."
+      ],
+      "pitfalls": [
+        "Cancelling for echo or for mild electrolyte derangement",
+        "Full-dose spinal with heavy sedation in aortic stenosis",
+        "No analgesia plan before theatre"
+      ],
+      "followups": [
+        "What are the acceptable reasons to delay hip fracture surgery?",
+        "What did REGAIN show?",
+        "How would you manage bone cement implantation syndrome?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare the femoral nerve block and the adductor canal block for total knee replacement.",
+      "framework": "Anatomy, analgesic efficacy, motor effects, evidence, how you use them.",
+      "answer": [
+        "The femoral block is performed at the inguinal crease and blocks all motor branches to the quadriceps, the saphenous nerve and anterior cutaneous branches.",
+        "The adductor canal block is performed at mid-thigh beneath sartorius, lateral to the superficial femoral artery; it blocks the saphenous nerve and nerve to vastus medialis, with variable contribution from obturator articular branches.",
+        "Analgesia after knee replacement is similar in randomised trials and meta-analyses.",
+        "Quadriceps strength is largely preserved with the adductor canal block, giving better early ambulation; femoral block reduces quadriceps power substantially and is associated with falls.",
+        "Neither covers the posterior capsule, so I add surgeon infiltration or iPACK rather than a sciatic block.",
+        "Caveats: high volume or proximal injection in the adductor canal spreads to the femoral triangle and weakens the quadriceps; falls after arthroplasty are multifactorial and precautions remain necessary.",
+        "PROSPECT 2022 recommends a single-shot adductor canal block with periarticular infiltration and does not recommend femoral block."
+      ],
+      "pitfalls": [
+        "Calling the adductor canal block a pure sensory block",
+        "Proposing femoral plus sciatic block in an enhanced recovery pathway"
+      ],
+      "followups": [
+        "What are the boundaries of the adductor canal?",
+        "Would you use a catheter?",
+        "What systemic analgesics complete your regimen?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train emergency department doctors and your own residents to deliver fascia iliaca blocks for hip fracture safely?",
+      "framework": "Needs assessment, curriculum, supervised practice, governance, audit.",
+      "answer": [
+        "Start with agreement between anaesthesia, emergency medicine and orthopaedics on a written pathway: who is eligible, who performs the block, monitoring and documentation.",
+        "A short structured course: anatomy and the concept of a compartment block, maximum doses by weight, recognition and management of LAST, contraindications and consent.",
+        "Hands-on training on a phantom and volunteers for sonoanatomy, then supervised blocks on patients with a defined number signed off (DOPS) before independent practice.",
+        "A block pack or trolley in the emergency department: ultrasound access, block needles, pre-calculated dose chart, 20% lipid emulsion and the LAST checklist.",
+        "Prep Stop Block and side marking for every block; observation chart for 30 minutes after the block.",
+        "Governance: a register of blocks, time from arrival to block, pain scores, complications; feedback at joint monthly meetings and refresher sessions for rotating staff."
+      ],
+      "pitfalls": [
+        "Teaching the needle technique without teaching dose limits and LAST",
+        "No plan for supervision or competence sign-off"
+      ],
+      "followups": [
+        "Landmark or ultrasound for the emergency department?",
+        "What concentration and volume would you standardise?",
+        "How would you handle a wrong-side block incident?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A diabetic patient with ischaemic heart disease (ejection fraction 30%) on dual antiplatelet therapy needs a forefoot amputation for wet gangrene. What is your anaesthetic technique?",
+      "framework": "Why avoid GA and neuraxial, which blocks, how to do them safely, back-up.",
+      "answer": [
+        "General anaesthesia carries haemodynamic risk with his ventricular function, and neuraxial block is contraindicated by clopidogrel or ticagrelor, which I would not stop in a patient with recent stents.",
+        "Peripheral nerve blocks are ideal: either an ankle block or an ultrasound-guided popliteal sciatic block with a saphenous (adductor canal or below-knee) block. These are superficial, compressible sites and acceptable on antiplatelets under the ESAIC/ESRA 2022 classification.",
+        "I prefer popliteal plus saphenous if a calf tourniquet or more proximal debridement is possible, and because infected tissue at the ankle makes local infiltration unreliable and undesirable.",
+        "Conduct: standard monitoring, arterial line if unstable, ultrasound guidance, plain long-acting local anaesthetic within mg/kg limits, minimal sedation.",
+        "Continue cardiac medication, control glucose, give antibiotics; avoid a thigh tourniquet.",
+        "Back-up: careful general anaesthesia with invasive monitoring if the block is inadequate.",
+        "Postoperatively the block provides analgesia; protect the insensate limb and monitor for sepsis and cardiac events."
+      ],
+      "pitfalls": [
+        "Offering a spinal on dual antiplatelet therapy",
+        "Forgetting the saphenous nerve"
+      ],
+      "followups": [
+        "Which five nerves are blocked in an ankle block?",
+        "Does diabetic neuropathy change your dose or technique?",
+        "Would you use adrenaline-containing solutions?"
+      ]
+    }
+  ]
+}

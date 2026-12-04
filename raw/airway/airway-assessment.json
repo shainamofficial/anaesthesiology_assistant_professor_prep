@@ -1,0 +1,329 @@
+{
+  "id": "airway-assessment",
+  "domain": "airway",
+  "order": 2,
+  "title": "Airway assessment and prediction of difficulty",
+  "priority": "must",
+  "summary": "Assess for difficulty with each of the four rescue techniques (mask, supraglottic airway, intubation, front-of-neck access) plus physiology and context, know how weak the bedside tests are, and show that you plan for failure in every patient.",
+  "highYield": [
+    "Bedside tests are **specific but insensitive**. Cochrane 2018 (Roth et al.): for difficult laryngoscopy the best single test was the **upper lip bite test** (sensitivity about 0.67); modified Mallampati about 0.53, thyromental distance about 0.37, mouth opening about 0.22; specificities were mostly above 0.80.",
+    "**Danish Anaesthesia Database** (Norskov 2015, 188,064 patients): 93% of difficult intubations and 94% of difficult mask ventilations were **unanticipated**; when difficulty was predicted it actually occurred in only about a quarter.",
+    "Difficult mask ventilation about 1 to 5% depending on definition; impossible mask ventilation about 0.15% (Kheterpal 2009: neck radiation, male sex, OSA, Mallampati III/IV, beard). Langeron 2000 predictors: age over 55, BMI over 26, beard, edentulous, snoring.",
+    "Assess all four plans: **MOANS** (mask), **RODS** (supraglottic airway), **LEMON** (laryngoscopy), **SMART/SHORT** (front-of-neck access), then the **physiologically difficult airway** and context (place, time, team, equipment).",
+    "Previous documented difficulty is the most reliable single predictor (DAS 2025); look for an airway alert card and old anaesthetic records.",
+    "Scores: **Wilson** (5 factors, each 0 to 2; 2 or more predicts difficulty), **El-Ganzouri** (7 factors, 0 to 12; 4 or more), **MACOCHA** for ICU (7 items, 0 to 12; 3 or more).",
+    "ASA 2022 trigger for awake intubation: suspected difficult intubation **plus** any of difficult ventilation (mask or supraglottic), increased aspiration risk, intolerance of apnoea, or difficult emergency invasive airway.",
+    "Ultrasound adds anterior neck soft-tissue measurements (for example skin-to-epiglottis distance), tongue thickness, hyomental distance ratio, CTM marking and gastric content; cut-offs vary between studies and DAS 2025 calls routine use aspirational.",
+    "Flexible nasendoscopy in clinic is quick, safe and changes plans in head and neck pathology; CT with virtual endoscopy maps subglottic and tracheal lesions.",
+    "Indian case-mix that textbooks under-weight: oral submucous fibrosis, tobacco-related head and neck cancer after surgery or radiotherapy, post-burn contracture, TMJ ankylosis, large goitres and Ludwig's angina."
+  ],
+  "deep": [
+    {
+      "h": "Definitions and how common difficulty really is",
+      "p": [
+        "ASA 2022 defines a difficult airway as the clinical situation in which anticipated or unanticipated difficulty or failure is experienced by a physician trained in anaesthesia care, including one or more of: facemask ventilation, laryngoscopy, ventilation using a supraglottic airway, tracheal intubation, extubation, or invasive airway. Each component has its own definition and its own incidence."
+      ],
+      "table": {
+        "head": ["Problem", "Working definition", "Approximate incidence"],
+        "rows": [
+          ["Difficult facemask ventilation", "Inadequate ventilation because of poor seal, excessive leak or resistance; Han grade 3 (inadequate, unstable or needing two providers)", "About 1.4% (Kheterpal 2006); 5% with Langeron's broader definition"],
+          ["Impossible facemask ventilation", "Han grade 4: no end-tidal CO2 or chest movement despite adjuncts and two providers", "About 0.15% (Kheterpal 2009)"],
+          ["Difficult laryngoscopy", "Cormack-Lehane grade 3 or 4 on direct laryngoscopy", "About 6% in pooled data (Shiga 2005 meta-analysis: difficult intubation 5.8%)"],
+          ["Difficult intubation", "Multiple attempts, more than one operator or adjuncts needed; Intubation Difficulty Scale above 5", "1 to 6% depending on definition; about 1.8% in the Danish registry (3,391 of 188,064)"],
+          ["Failed intubation", "Tube not placed after multiple attempts", "About 1 in 1,000 to 2,000 elective; about 1 in 300 to 400 obstetric general anaesthetics"],
+          ["Combined difficult mask ventilation and difficult laryngoscopy", "Both present", "About 0.4% (Kheterpal 2013)"],
+          ["Cannot intubate, cannot oxygenate", "All three upper-airway techniques fail", "Rare in elective anaesthesia; NAP4 emergency surgical airway estimates in the range of 1 in 12,500 to 1 in 50,000"]
+        ]
+      },
+      "list": [
+        "Cormack-Lehane (1984) grades 1 to 4; the modified version (Yentis and Lee) splits grade 2 into 2a (part of cords) and 2b (only arytenoids or posterior commissure), and Cook splits grade 3 into 3a (epiglottis liftable) and 3b (adherent). 2b and 3a usually need a bougie.",
+        "Cormack-Lehane was designed for direct laryngoscopy. For videolaryngoscopy use percentage of glottic opening (POGO) plus a description of tube delivery, or a VL-specific score such as VIDIAC or the Fremantle score.",
+        "Han scale for mask ventilation: 1 easy, 2 needs an oral airway or other adjunct, 3 difficult, 4 impossible."
+      ]
+    },
+    {
+      "h": "History and general examination",
+      "list": [
+        "**Previous anaesthetics**: charts, alert cards, tracheostomy scars, prolonged ICU intubation (subglottic stenosis), post-extubation stridor.",
+        "**Symptoms of obstruction**: stridor at rest or on exertion, voice change, dysphagia, inability to lie flat, nocturnal choking. Positional symptoms identify the safest position for induction.",
+        "**OSA and snoring** (STOP-Bang): DAS 2025 notes these are among the more reliable predictors of difficult airway management; they predict difficult mask ventilation and rapid desaturation.",
+        "**Conditions with fixed deformity**: ankylosing spondylitis, rheumatoid arthritis (atlanto-axial subluxation, cricoarytenoid arthritis, TMJ disease), diabetes with stiff joint syndrome (prayer sign, palm print), acromegaly, scleroderma, previous cervical fusion, halo fixation.",
+        "**Congenital syndromes**: Pierre Robin, Treacher Collins, Goldenhar (worsen with age), Down syndrome (large tongue, atlanto-axial instability, subglottic narrowing), mucopolysaccharidoses (progressive).",
+        "**Acquired pathology**: head and neck tumours, radiotherapy (woody, non-compliant submandibular tissues and fixed larynx), infections (Ludwig's angina, quinsy, epiglottitis), trauma, burns and contractures, oral submucous fibrosis, large thyroid.",
+        "**Pregnancy and obesity**: mucosal oedema, large breasts, reduced FRC; cross-refer to the obstetric airway topic.",
+        "**Aspiration risk and physiology**: these do not make laryngoscopy harder but remove your margin for error, so they change the plan."
+      ]
+    },
+    {
+      "h": "Bedside tests: how to do them and what they are worth",
+      "table": {
+        "head": ["Test", "Abnormal result", "What it examines", "Comment"],
+        "rows": [
+          ["Modified Mallampati (Samsoon and Young)", "Class III (base of uvula only) or IV (hard palate only)", "Tongue size relative to oropharynx", "Sitting, head neutral, mouth fully open, tongue out, no phonation. Poor inter-observer agreement; original Mallampati (1985) had three classes"],
+          ["Inter-incisor distance", "Less than 3 cm (some use 4 cm)", "TMJ rotation and translation", "Under 2 cm makes most supraglottic devices and standard VL blades difficult"],
+          ["Thyromental distance (Patil)", "Less than 6 to 6.5 cm", "Submandibular space and neck extension", "Sensitivity low; ratio of height to thyromental distance performs better in some studies"],
+          ["Sternomental distance (Savva)", "Less than 12.5 cm", "Neck extension", "Head fully extended, mouth closed"],
+          ["Upper lip bite test (Khan 2003)", "Class III: lower incisors cannot bite the upper lip", "Mandibular protrusion and dentition together", "Best single test in Cochrane 2018; cannot be done in edentulous patients"],
+          ["Mandibular protrusion (Calder)", "Class C: lower incisors cannot reach the upper", "Jaw subluxation", "Also predicts difficult mask ventilation"],
+          ["Atlanto-occipital extension", "Less than about 20 degrees (normal about 35)", "Ability to align the visual axis", "Delilkan test or simple observation"],
+          ["Neck circumference", "Over about 40 to 43 cm", "Anterior neck soft tissue", "In the obese, neck circumference predicts better than BMI (Brodsky); neck circumference to thyromental distance ratio of 5 or more"],
+          ["3-3-2 rule", "Fewer than 3 fingers mouth opening, 3 fingers mentum to hyoid, 2 fingers hyoid to thyroid notch", "Geometry of the oral and submandibular space", "Part of LEMON; uses the patient's own fingers"]
+        ]
+      },
+      "p": [
+        "Why the tests fail: difficult intubation is uncommon, so even a test with 90% specificity generates many more false positives than true positives (low positive predictive value), and sensitivities around 20 to 60% mean most difficult airways are missed. The tests are also examiner-dependent and assess external geometry, not the lingual tonsils, epiglottic cysts or glottic lesions that cause genuinely unexpected failure.",
+        "Combining tests improves discrimination modestly. Shiga's 2005 meta-analysis found Mallampati plus thyromental distance the most useful combination. The practical message is to use a consistent multi-item examination, document it, and never be reassured into having no back-up plan."
+      ]
+    },
+    {
+      "h": "Composite scores and mnemonics",
+      "table": {
+        "head": ["Tool", "Components", "Threshold and use"],
+        "rows": [
+          ["Wilson risk sum (1988)", "Weight, head and neck movement, jaw movement (inter-incisor gap and subluxation), receding mandible, buck teeth; each 0 to 2", "Score of 2 or more identified about 75% of difficult laryngoscopies with about 12% false positives in the original series"],
+          ["El-Ganzouri risk index (1996)", "Mouth opening, thyromental distance, Mallampati, neck movement, ability to prognath, body weight, history of difficult intubation; total 0 to 12", "4 or more suggests difficult laryngoscopy; often used to select videolaryngoscopy or awake technique"],
+          ["LEMON", "Look externally, Evaluate 3-3-2, Mallampati, Obstruction/Obesity, Neck mobility", "Emergency department tool validated without the Mallampati element in obtunded patients"],
+          ["MOANS", "Mask seal (beard, facial trauma), Obesity/Obstruction, Age over 55, No teeth, Stiff lungs or snoring", "Predicts difficult bag-mask ventilation"],
+          ["RODS", "Restricted mouth opening, Obstruction at or below the larynx, Disrupted or distorted airway, Stiff lungs or cervical spine", "Predicts difficult supraglottic airway use"],
+          ["SMART or SHORT", "Surgery, Mass (haematoma, abscess), Access or anatomy (obesity), Radiation, Tumour", "Predicts difficult front-of-neck access"],
+          ["MACOCHA (De Jong 2013)", "Mallampati III/IV (5 points), OSA (2), reduced Cervical mobility (1), limited mouth Opening under 3 cm (1), Coma (1), severe Hypoxaemia (1), non-Anaesthetist operator (1)", "3 or more predicts difficult intubation in ICU; the only widely validated ICU score; includes physiology and operator"],
+          ["Simplified Airway Risk Index", "Seven El-Ganzouri-type items", "Tested in the Danish cluster-randomised DIFFICAIR trial (Norskov 2016): systematic use did not reduce unanticipated difficult intubation"]
+        ]
+      }
+    },
+    {
+      "h": "The limits of prediction: what the large datasets tell us",
+      "list": [
+        "**Danish Anaesthesia Database** (Norskov et al., Anaesthesia 2015): of 3,391 difficult intubations in 188,064 patients, 93% were unanticipated. Of those in whom difficulty was anticipated, only about 25% proved difficult. For mask ventilation, 94% of difficult cases were unanticipated.",
+        "**DIFFICAIR** (2016): mandating a structured risk index across departments did not reduce unanticipated difficulty compared with usual assessment.",
+        "**Cochrane 2018** (Roth et al., 133 studies, about 844,000 participants): bedside screening tests alone are not suitable for ruling out a difficult airway in apparently normal patients.",
+        "**NAP4** (2011): the commoner failure was not failure to assess but failure to act on the assessment; a difficult airway was predicted and the plan was unchanged, or there was a plan A with no plan B.",
+        "**DAS 2025** conclusion: assessment remains mandatory before induction and must include history, bedside tests, relevant investigations, physiology and identification of the cricothyroid membrane; its purpose is to shape a strategy, not to give a yes or no answer.",
+        "The corollary: unanticipated difficulty is the usual form of difficulty, so every induction needs equipment and a rehearsed strategy for Plans A to D."
+      ]
+    },
+    {
+      "h": "Imaging, endoscopy and ultrasound",
+      "table": {
+        "head": ["Modality", "What it adds", "Limits"],
+        "rows": [
+          ["Flexible nasendoscopy (awake, in clinic or anaesthetic room)", "Direct view of tongue base, epiglottis, glottis and cord mobility; identifies lingual tonsil hypertrophy and supraglottic tumour; guides choice between awake intubation, asleep VL and tracheostomy", "Does not show subglottis or trachea well; operator skill"],
+          ["CT neck and thorax, with virtual endoscopy or 3D reconstruction", "Site, length and minimum diameter of stenosis; tracheal deviation or compression by goitre or mediastinal mass; plans tube size and whether a tube can pass", "Static, supine, at one phase of respiration; underestimates dynamic collapse"],
+          ["MRI", "Soft-tissue tumours, vascular malformations, mucopolysaccharidoses", "Time, cost, often needs sedation in children"],
+          ["Plain radiographs", "Cervical spine flexion-extension views in rheumatoid disease or Down syndrome; atlanto-dental interval", "Low yield as routine screening"],
+          ["Airway ultrasound", "Anterior neck soft-tissue thickness at the hyoid, thyrohyoid membrane (skin-to-epiglottis) and vocal cord levels; tongue thickness; hyomental distance ratio; CTM marking; tube position; cord movement", "Published cut-offs vary widely by population and probe pressure; needs training; DAS 2025 regards routine predictive use as aspirational"],
+          ["Gastric ultrasound", "Empty, clear fluid or solid; estimated volume in right lateral position", "Does not predict laryngoscopy difficulty; changes the induction plan"],
+          ["Awake 'look' with a videolaryngoscope under topical anaesthesia", "Confirms whether a view is obtainable before committing to induction", "A good awake view does not guarantee the same view after induction, and says nothing about mask ventilation"],
+          ["Spirometry flow-volume loops", "Pattern of fixed, variable extrathoracic or intrathoracic obstruction", "Insensitive until the lumen is markedly narrowed (classically under about 8 mm)"]
+        ]
+      },
+      "p": [
+        "Cross-refer to the airway ultrasound and obstructed airway topics for technique and decision-making."
+      ]
+    },
+    {
+      "h": "From assessment to strategy",
+      "p": [
+        "The output of assessment is a decision about how to manage the airway and where the plan is likely to fail. A consultant-level structure is five questions, adapted from the ASA 2022 decision tree and the CAFG 2021 recommendations."
+      ],
+      "list": [
+        "**Will tracheal intubation be difficult** by my intended technique (direct or video laryngoscopy)?",
+        "**Will rescue oxygenation be difficult**: facemask, supraglottic airway?",
+        "**Will front-of-neck access be difficult**: can I feel or have I marked the cricothyroid membrane?",
+        "**Is there a physiological or aspiration problem** that shortens safe apnoea time or makes induction hazardous: hypoxaemia, shock, right heart failure, severe acidosis, full stomach?",
+        "**Is the context adverse**: remote site, out of hours, no skilled assistant, no videolaryngoscope, uncooperative patient or child?",
+        "If intubation is predicted to be difficult and any one of the others is also a problem, the default is an awake technique (ASA 2022; CAFG 2021; DAS 2025 says consider awake intubation if difficulty is anticipated in any of Plans A to D).",
+        "If proceeding asleep despite predicted difficulty: brief the team, state the triggers for moving between plans, have the equipment open, pre-oxygenate with positive pressure head-up, use high-flow nasal oxygen for peroxygenation, and have a second experienced operator present (CAFG 2021).",
+        "Document the assessment, the plan and the actual findings (view, device, adjuncts, attempts), and issue a difficult airway alert when difficulty is encountered."
+      ]
+    },
+    {
+      "h": "Special groups and the Indian context",
+      "list": [
+        "**Oral submucous fibrosis and trismus**: fibrotic bands do not relax with anaesthesia or neuromuscular block, unlike trismus from pain or infection, which may partly improve. Mouth opening under 2 cm with a fibrotic cause mandates a nasal awake technique.",
+        "**Post-radiotherapy neck**: predicts difficulty with every technique at once: mask (fibrosis), supraglottic airway (distorted inlet), laryngoscopy (immobile tongue base) and front-of-neck access (woody tissue). This is the highest-risk combination in the Kheterpal data.",
+        "**Post-burn mento-sternal contracture**: fixed flexion; options include awake flexible intubation, supraglottic airway as primary device, or contracture release under tumescent local anaesthesia or ketamine before intubation.",
+        "**Beard and turban**: beard is a consistent predictor of difficult mask ventilation; use a two-handed seal, a supraglottic device early, or an occlusive dressing or gel over the beard. Head coverings may alter head position and should be loosened with consent.",
+        "**Obesity**: predicts difficult mask ventilation and rapid desaturation more than difficult laryngoscopy; neck circumference and OSA matter more than BMI.",
+        "**Children**: most paediatric difficult airways are syndromic and therefore predictable; cooperation limits testing. Cross-refer to the paediatric topic.",
+        "**Emergency and ICU**: assessment is abbreviated; use MACOCHA and a physiological assessment. Cross-refer to the ICU and physiologically difficult airway topics."
+      ]
+    }
+  ],
+  "pearls": [
+    "When asked for the sensitivity of Mallampati, give a number (about 50%) and immediately draw the conclusion: most difficult airways are unanticipated, so the plan for failure is universal.",
+    "Examiners like the phrase 'assess all four plans': mask, supraglottic airway, intubation, front-of-neck. Add physiology and context to show consultant thinking.",
+    "A predicted difficult airway that turns out easy is not a wasted awake intubation; with low prevalence, false positives are mathematically inevitable.",
+    "Trismus from fibrosis, ankylosis or radiotherapy does not improve after induction; do not plan around the hope that it will.",
+    "Know one ICU score (MACOCHA) and that it includes operator and physiology, unlike theatre scores.",
+    "Documenting and communicating difficulty (alert card, letter, registry) is part of assessment for the next anaesthetist."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (airway assessment and planning recommendations)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
+    { "name": "American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
+    { "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 2: planning and implementing safe management of the patient with an anticipated difficult airway", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (risk assessment for airway management section)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" }
+  ],
+  "videos": [
+    { "title": "Airway assessment for anaesthesia: bedside tests demonstrated (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+assessment+anaesthesia+Mallampati+thyromental+upper+lip+bite+test", "kind": "search" },
+    { "title": "Airway ultrasound for prediction of difficult laryngoscopy and CTM identification (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+ultrasound+difficult+laryngoscopy+prediction+cricothyroid+membrane+Kristensen", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Airway Management in the Adult (airway assessment section)",
+    "Hagberg and Benumof's Airway Management, chapter on evaluation and recognition of the difficult airway",
+    "Cochrane Review: Roth D et al. Airway physical examination tests for detection of difficult airway management in apparently normal adult patients (2018)",
+    "Norskov AK et al. Diagnostic accuracy of anaesthesiologists' prediction of difficult airway management in daily clinical practice: Danish Anaesthesia Database cohort. Anaesthesia 2015",
+    "Kheterpal S et al. Prediction and outcomes of impossible mask ventilation. Anesthesiology 2009",
+    "De Jong A et al. Early identification of patients at risk for difficult intubation in the intensive care unit (MACOCHA score). Am J Respir Crit Care Med 2013",
+    "BJA Education: articles on airway assessment and on ultrasound of the airway",
+    "WFSA Anaesthesia Tutorial of the Week: airway assessment tutorials"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you assess the airway of a patient in the pre-anaesthetic clinic?",
+      "framework": "History, general examination, specific bedside tests grouped by what they examine, investigations when indicated, then the output: a strategy covering all four plans.",
+      "answer": [
+        "History first: previous anaesthetic records and any alert card, symptoms of obstruction, snoring and sleep apnoea, reflux, and conditions affecting the neck, jaw or airway, including radiotherapy and tobacco-related fibrosis.",
+        "General look: body habitus, beard, facial asymmetry, receding mandible, short thick neck, dentition, scars, masses, voice.",
+        "Mouth: inter-incisor distance, modified Mallampati done properly, dentition, upper lip bite test or mandibular protrusion.",
+        "Submandibular space and neck: thyromental and sternomental distance, compliance of the floor of mouth, neck extension, neck circumference.",
+        "Front of neck: I palpate the cricothyroid membrane with the neck extended in every patient and mark it with ultrasound if it is impalpable and the airway looks difficult.",
+        "Rescue techniques: I specifically ask myself whether mask ventilation and a supraglottic airway would work, using the MOANS and RODS factors.",
+        "Physiology and aspiration risk: baseline saturation, cardiorespiratory reserve, fasting and gastric emptying.",
+        "Investigations only when they will change the plan: nasendoscopy for voice change or head and neck pathology, CT for goitre or stenosis.",
+        "I finish by documenting findings and a named plan A to D, and explaining an awake technique to the patient if that is the plan."
+      ],
+      "pitfalls": [
+        "Reciting tests without saying what you do with the result.",
+        "Assessing only for intubation and ignoring mask, supraglottic and front-of-neck difficulty."
+      ],
+      "followups": [
+        "How accurate is the Mallampati test?",
+        "What would make you choose an awake technique?",
+        "How do you examine the airway of an uncooperative child?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "If bedside airway tests are so poor, why should we bother doing them?",
+      "framework": "Concede the evidence with numbers, then argue for assessment as strategy formation; end with what actually reduces harm.",
+      "answer": [
+        "The evidence is clear that as screening tests they perform poorly. In the Cochrane 2018 review sensitivities ranged from about 0.2 to 0.7, and in the Danish database 93% of difficult intubations were unanticipated.",
+        "That is partly statistics: with a prevalence of a few percent, even a specific test has a low positive predictive value.",
+        "But assessment is not only a screening test. It identifies the small group with gross abnormality in whom an asleep induction would be dangerous: fixed flexion, trismus from fibrosis, obstructing tumours. Those patients are found by history and examination, not missed.",
+        "It makes me consider each rescue technique, the cricothyroid membrane, the physiology and the aspiration risk, which determines pre-oxygenation, positioning, device choice and who should be in the room.",
+        "NAP4 showed harm arose more from ignoring a positive assessment and from having no back-up plan than from false reassurance.",
+        "It is also a medico-legal and professional standard: DAS 2025, ASA 2022 and AIDAA 2025 all recommend routine assessment before induction.",
+        "So my position: do a consistent multi-item assessment, act on positives, and treat a negative assessment as lowering but not removing risk, with the same Plans A to D ready for every case and videolaryngoscopy as my default device."
+      ],
+      "pitfalls": [
+        "Defending the tests as accurate.",
+        "Concluding that assessment is pointless."
+      ],
+      "followups": [
+        "What did the DIFFICAIR trial show?",
+        "Which single test would you keep if you could do only one?",
+        "Does universal videolaryngoscopy make assessment redundant?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant in the pre-anaesthetic clinic. A 48-year-old gutkha chewer with carcinoma of the buccal mucosa, mouth opening of one finger and previous radiotherapy to the neck is posted for composite resection with free flap. How do you evaluate his airway and what do you plan?",
+      "framework": "Identify why every plan is threatened, the extra information you need, the primary plan, the fallback and the extubation plan.",
+      "answer": [
+        "This patient has predicted difficulty with all four techniques: mask ventilation (radiotherapy fibrosis), supraglottic airway (mouth opening and distorted anatomy), laryngoscopy (trismus that will not relax, immobile tongue) and front-of-neck access (irradiated neck).",
+        "I establish the cause of trismus: fibrosis, tumour infiltration of pterygoids and pain. None will reliably improve after induction.",
+        "I check nasal patency on each side, review the CT for tumour extent and airway deviation, and do or request a nasendoscopy to see the tongue base and glottis.",
+        "I mark the cricothyroid membrane and trachea with ultrasound and discuss with the surgeon whether an elective tracheostomy is planned at the end; if so, an awake tracheostomy under local anaesthesia is a reasonable primary plan in the worst anatomy.",
+        "My usual primary plan is awake nasal flexible bronchoscopic intubation with topical anaesthesia, minimal sedation and high-flow nasal oxygen, following the DAS 2019 structure.",
+        "Failure plan agreed beforehand: surgeon scrubbed and ready for awake tracheostomy; I would not induce general anaesthesia after a failed awake attempt.",
+        "I counsel the patient, document the plan and brief the team, including the extubation or tracheostomy strategy after a free flap."
+      ],
+      "pitfalls": [
+        "Planning asleep videolaryngoscopy because the Mallampati could not be assessed.",
+        "No mention of the surgeon or of front-of-neck difficulty after radiotherapy."
+      ],
+      "followups": [
+        "How would you topicalise this airway?",
+        "What if the patient refuses an awake technique?",
+        "How will you manage the airway at the end of surgery?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What predicts difficult or impossible mask ventilation, and why does it matter more than predicting difficult laryngoscopy?",
+      "framework": "Define and grade, give the two classic datasets, explain mechanism, then the management consequences.",
+      "answer": [
+        "Mask ventilation is graded on the Han scale; grade 3 is difficult (inadequate, unstable or needing two people) and grade 4 is impossible.",
+        "Langeron in 2000 found difficulty in about 5% with five predictors: age over 55, BMI over 26, beard, lack of teeth and history of snoring; two or more predicted difficulty.",
+        "Kheterpal's large series found grade 3 in about 1.4% and impossible ventilation in about 0.15%. Independent predictors of impossible ventilation were neck radiation changes, male sex, sleep apnoea, Mallampati III or IV and beard; neck radiation was the strongest.",
+        "Limited mandibular protrusion also predicts difficulty, because jaw thrust is the main corrective manoeuvre.",
+        "It matters more because mask ventilation is the rescue for failed intubation; a patient who is difficult to intubate but easy to ventilate is an inconvenience, whereas one who is difficult for both is heading for front-of-neck access. About 0.4% have both.",
+        "Practical consequences: thorough pre-oxygenation, head-up position, early adjuncts and a two-person V-E grip, early neuromuscular block rather than testing ventilation first (DAS 2025), early supraglottic airway, and considering an awake technique when difficult ventilation coexists with predicted difficult intubation.",
+        "For beards I use gel or an occlusive film, or ask about shaving in elective high-risk cases."
+      ],
+      "pitfalls": [
+        "Saying you would confirm mask ventilation before giving a muscle relaxant.",
+        "Not knowing that neck radiation is the strongest predictor of impossible mask ventilation."
+      ],
+      "followups": [
+        "Why does neuromuscular block improve mask ventilation?",
+        "What is the V-E grip and why is it better than the C-E grip?",
+        "How does the answer change in a patient with an obstructing laryngeal tumour?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is the current role of ultrasound in airway assessment?",
+      "framework": "Group uses into prediction, localisation and aspiration risk; state the strength of evidence and guideline position; say what you actually do.",
+      "answer": [
+        "Three roles: predicting difficult laryngoscopy, locating structures before a procedure, and assessing gastric content.",
+        "Prediction: measurements of anterior neck soft tissue, especially skin-to-epiglottis distance at the thyrohyoid membrane, tongue thickness and the hyomental distance ratio, correlate with Cormack-Lehane grade 3 or 4 in meta-analyses. Cut-offs differ between studies and populations, so I treat them as supportive rather than decisive.",
+        "Localisation: identification of the cricothyroid membrane is more accurate than palpation, particularly in obese women; DAS 2025 recommends pre-induction marking with the neck extended when difficulty is anticipated. The same scan localises the cricoid for cricoid force and the trachea for tracheostomy.",
+        "Aspiration risk: gastric antral scanning in the right lateral position grades the stomach as empty, clear fluid or solid, and estimates volume; it is increasingly used for unreliable fasting and patients on GLP-1 receptor agonists.",
+        "Other uses: confirming tracheal versus oesophageal intubation in real time, lung sliding for endobronchial intubation, and vocal cord movement after thyroid surgery.",
+        "Guideline position: DAS 2025 calls the evidence favourable but routine predictive use aspirational pending validated training.",
+        "My practice: I use it selectively for CTM marking and gastric assessment, and I would include it in resident training with a logbook."
+      ],
+      "pitfalls": [
+        "Quoting a single cut-off as if it were universal.",
+        "Suggesting ultrasound replaces clinical assessment."
+      ],
+      "followups": [
+        "Describe the TACA and string-of-pearls techniques.",
+        "How do you estimate gastric volume from antral cross-sectional area?",
+        "How would you train a department in airway ultrasound?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you ensure that a difficult airway identified in our operating theatre is known to the next anaesthetist who meets that patient?",
+      "framework": "Immediate documentation, patient communication, institutional record, and audit; keep it practical for an Indian public hospital.",
+      "answer": [
+        "At the time: a structured entry in the anaesthetic record stating mask ventilation grade, device, view, adjuncts, number of attempts, what worked and what failed.",
+        "To the patient and family: an explanation in their language once awake, and a written difficult airway alert card or letter to carry; AIDAA provides a difficult airway alert form and recommends a copy to the patient and one kept in the department.",
+        "In the hospital record: an alert flag on the front of the case file and in the electronic record or discharge summary, so that it appears at the next admission regardless of specialty.",
+        "A departmental difficult airway register maintained by the airway lead, which doubles as data for audit and teaching.",
+        "For patients with implanted risk, such as known subglottic stenosis or syndromes, advice on medical alert jewellery and a copy to the referring doctor.",
+        "Discussion of every failed intubation or front-of-neck access at the morbidity meeting, as DAS 2025 recommends.",
+        "Longer term I would support a national registry through AIDAA or ISA, modelled on the DAS Difficult Airway Database."
+      ],
+      "pitfalls": [
+        "Relying only on a note in the anaesthetic chart that will be archived.",
+        "Forgetting to tell the patient."
+      ],
+      "followups": [
+        "What should an airway alert card contain?",
+        "Who should be the airway lead and what are their responsibilities?",
+        "How would you audit compliance?"
+      ]
+    }
+  ]
+}

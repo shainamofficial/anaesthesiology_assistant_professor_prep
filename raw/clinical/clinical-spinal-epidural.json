@@ -1,0 +1,266 @@
+{
+  "id": "clinical-spinal-epidural",
+  "domain": "clinical",
+  "order": 13,
+  "title": "Neuraxial anaesthesia: spinal, epidural and CSE",
+  "priority": "must",
+  "summary": "Know the anatomy and physiology well enough to explain every complication of a neuraxial block, and manage hypotension, high/total spinal and a post-block neurological deficit as the consultant in charge.",
+  "highYield": [
+    "Adult cord ends at **L1-L2** (L3 in the neonate); dural sac ends at **S2** (S3-S4 in the neonate). Tuffier's line crosses L4 or L4-5, but palpation commonly identifies a space one or more levels **higher** than intended, so go low for spinals.",
+    "Block height is determined mainly by **dose, baricity and patient position**; lumbosacral CSF volume is the major (unmeasurable) patient factor. Height and weight matter little within the normal adult range.",
+    "Differential block: sympathetic block is roughly 2 segments above sensory, motor block roughly 2 segments below.",
+    "Spinal hypotension = fall in SVR plus venodilatation and reduced venous return; block of **T1-T4 cardioaccelerator fibres** and reflex (Bezold-Jarisch) bradycardia can precipitate sudden asystole.",
+    "Obstetric spinal hypotension (international consensus, Kinsella 2018): **prophylactic phenylephrine infusion**, crystalloid coload, left uterine displacement; keep systolic BP at or above 90% of baseline and treat promptly if below 80%.",
+    "Classical epidural test dose: 3 mL lidocaine 1.5% with adrenaline 1:200,000 (15 micrograms). Heart rate rise of 20/min or more within about 45 seconds suggests intravascular placement; dense motor block within 5 minutes suggests intrathecal placement. Neither is fully reliable: **every dose is a test dose**.",
+    "NAP3 (RCoA 2009): permanent harm after central neuraxial block 2.0-4.2 per 100,000; paraplegia or death 0.7-1.8 per 100,000. Perioperative epidurals carried more risk than obstetric or spinal techniques.",
+    "Red flags after neuraxial block: motor block that is dense, unilateral, progressing or not regressing by 4 hours after the last dose, new back pain, or sphincter disturbance. **MRI immediately**; decompression of a haematoma within about 8-12 hours gives the best chance of recovery.",
+    "Skin antisepsis: **0.5% chlorhexidine in alcohol**, kept away from the drugs and needles and allowed to dry fully (Association of Anaesthetists 2014) because chlorhexidine is neurotoxic and has been implicated in adhesive arachnoiditis.",
+    "Pre-procedural ultrasound identifies the level and midline and predicts depth; it reduces needle passes in obesity, scoliosis and previous spinal surgery."
+  ],
+  "deep": [
+    {
+      "h": "Applied anatomy",
+      "p": [
+        "From skin: subcutaneous tissue, supraspinous ligament, interspinous ligament, ligamentum flavum, epidural space, dura, arachnoid, subarachnoid space. The ligamentum flavum is thickest in the lumbar midline and may fail to fuse in the midline at cervical and high thoracic levels, which makes loss of resistance less reliable there.",
+        "The epidural space contains fat, the internal vertebral venous (Batson) plexus, lymphatics and nerve roots. Veins engorge in pregnancy and with raised intra-abdominal pressure, which increases the risk of bloody tap and reduces the dose requirement. Skin to epidural space in the lumbar midline averages 4-6 cm in adults but varies widely.",
+        "Blood supply of the cord: one anterior spinal artery supplies the anterior two-thirds (motor), reinforced by radicular arteries, the largest being the artery of Adamkiewicz (usually left-sided, T8-L1). Two posterior spinal arteries supply the posterior third. This explains anterior spinal artery syndrome (motor loss, loss of pain and temperature, preserved proprioception) with hypotension or vasoconstriction."
+      ],
+      "list": [
+        "Dermatomal landmarks for assessing block: T4 nipple, T6 xiphisternum, T10 umbilicus, T12/L1 inguinal ligament, S2-S4 perineum.",
+        "Levels required: caesarean section T4 (to light touch T5), TURP T10, hip surgery T10, lower-limb tourniquet T8-T10, perineal surgery S2-S5.",
+        "Thoracic spinous processes T5-T8 are steeply angled; a paramedian approach is usually easier for mid-thoracic epidurals."
+      ]
+    },
+    {
+      "h": "Physiology of neuraxial block",
+      "p": [
+        "Local anaesthetic acts mainly on spinal nerve roots and dorsal root ganglia, with some action on the cord surface. Small myelinated preganglionic sympathetic B fibres are blocked first, then C and A-delta (pain, temperature), then A-beta (touch) and A-alpha (motor)."
+      ],
+      "list": [
+        "**Cardiovascular**: arterial and venous dilatation, fall in preload and SVR. Block above T4 removes cardioaccelerator drive. Sudden bradycardia or asystole can occur in young, vagotonic patients with an underfilled ventricle; treat early with atropine, ephedrine and, if no immediate response, adrenaline.",
+        "**Respiratory**: quiet breathing is preserved because the diaphragm (C3-C5) is spared; expiratory reserve and cough fall with abdominal and intercostal block. Dyspnoea with a high block is usually loss of chest wall proprioception; apnoea usually indicates brainstem hypoperfusion or a total spinal.",
+        "**Gastrointestinal**: unopposed vagal activity gives a contracted gut with active peristalsis; nausea is usually a sign of hypotension.",
+        "**Thermoregulation**: vasodilatation causes redistribution hypothermia and the patient does not feel cold; shivering is common.",
+        "**Neuroendocrine**: a block to T4 or above attenuates the stress response to lower abdominal and lower-limb surgery; thoracic epidurals improve analgesia and reduce pulmonary complications and ileus after open abdominal surgery, although a mortality benefit has not been consistently shown (MASTER trial)."
+      ]
+    },
+    {
+      "h": "Spinal anaesthesia: drugs, baricity and technique",
+      "p": [
+        "Baricity is the density of the solution relative to CSF at 37 degrees C. Hyperbaric bupivacaine 0.5% (in 8% glucose) follows gravity and the spinal curves: supine, it pools at the thoracic kyphosis (around T4-T6) giving a predictable height. Plain ('isobaric') bupivacaine is in fact slightly hypobaric at body temperature and gives a more variable height with a longer lower-limb block. Hypobaric solutions are useful for the jack-knife or lateral (fracture side up) position."
+      ],
+      "table": {
+        "head": ["Variable", "Practical point"],
+        "rows": [
+          ["Dose (mass of drug)", "Most important controllable factor. Typical adult doses of hyperbaric bupivacaine 0.5%: 10-15 mg for lower-limb and lower abdominal surgery; 10-12 mg with opioid for caesarean section; lower doses (about 7.5-10 mg) in frail elderly hip fracture patients"],
+          ["Baricity and position", "Hyperbaric: adjust table tilt early. Saddle block: sit for several minutes. Unilateral block: lateral for 10-15 minutes with a low dose"],
+          ["Needle", "Pencil-point (Whitacre, Sprotte) 25-27G reduces post-dural puncture headache compared with cutting (Quincke) needles"],
+          ["Adjuvants", "Fentanyl 10-25 micrograms (intraoperative quality); preservative-free morphine 100-150 micrograms (analgesia for up to about 24 hours, needs respiratory monitoring); clonidine or dexmedetomidine prolong block at the cost of hypotension and sedation"],
+          ["Short-acting agents", "Hyperbaric prilocaine 2% and preservative-free 2-chloroprocaine 1% suit day-care surgery; lidocaine has fallen out of favour because of transient neurological symptoms"]
+        ]
+      },
+      "list": [
+        "Failed spinal: check for free CSF flow before and after injection, correct dose and drug, and adequate time. If no block at all at 10-15 minutes a repeat is reasonable; if there is a partial block, a repeat full dose risks a high block and cauda equina pooling. Reduce the dose or change technique.",
+        "Continuous spinal anaesthesia allows titration in severe cardiac disease; microcatheters were linked to cauda equina syndrome from pooling of hyperbaric 5% lidocaine."
+      ]
+    },
+    {
+      "h": "Epidural, CSE and newer variants",
+      "list": [
+        "**Identification**: loss of resistance to saline is preferred over air (less patchy block, no pneumocephalus or air embolism). Catheter left 4-5 cm in the space.",
+        "**Dosing**: roughly 1-2 mL per segment to be blocked in the lumbar region, less in thoracic segments, the elderly and pregnancy. Site of injection and volume determine spread; mass of drug determines density.",
+        "**Test dose**: adrenaline-containing test dose is unreliable in beta-blocked patients, during labour contractions and under general anaesthesia. Aspirate, give fractionated doses and observe.",
+        "**CSE**: needle-through-needle is commonest. Advantages: rapid dense block with the option to extend. The epidural catheter is untested initially. Epidural volume extension (saline 5-10 mL shortly after a low-dose spinal) raises the block by compressing the dural sac.",
+        "**Dural puncture epidural**: dural hole made with a 25-27G spinal needle without intrathecal injection; faster sacral spread and fewer asymmetric blocks than a standard labour epidural in several trials.",
+        "**Programmed intermittent epidural bolus** gives better spread with less drug and less motor block than continuous infusion for labour analgesia.",
+        "**Caudal**: through the sacral hiatus (sacrococcygeal ligament); mainstay in children."
+      ]
+    },
+    {
+      "h": "Hypotension, high block and total spinal",
+      "p": [
+        "Prevention outside obstetrics: correct hypovolaemia first, use the lowest effective dose, coload with crystalloid, and have vasopressor drawn up. Preload with crystalloid alone is ineffective. Choose phenylephrine (50-100 micrograms) when the heart rate is preserved and ephedrine (6 mg) or atropine when hypotension accompanies bradycardia. Noradrenaline by dilute peripheral infusion or small boluses is an accepted alternative to phenylephrine in obstetrics with less bradycardia."
+      ],
+      "list": [
+        "**High block**: tingling or weakness in hands (C8-T1), difficulty in breathing or speaking, bradycardia, hypotension, nausea. Reassure, give oxygen, support blood pressure, stop any epidural infusion, level the table (head-down does not help once hyperbaric solution is fixed and reduces venous return less than leg elevation helps it).",
+        "**Total spinal**: apnoea, loss of consciousness, profound hypotension and bradycardia, fixed dilated pupils. Causes: unrecognised intrathecal injection of an epidural dose, spinal after a failed epidural top-up, subdural spread (slower, patchy, high, with relative sparing of sympathetic and motor function).",
+        "**Management**: call for help; airway, 100% oxygen, intubate and ventilate (little or no induction agent needed but give some hypnotic for amnesia); vasopressors and adrenaline as needed, fluids, atropine; left uterine displacement and deliver the baby if pregnant; sedate and ventilate until the block recedes (usually 1-2 hours); explain to the patient afterwards and document."
+      ]
+    },
+    {
+      "h": "Neurological and other complications",
+      "table": {
+        "head": ["Complication", "Key facts"],
+        "rows": [
+          ["Post-dural puncture headache", "Postural, fronto-occipital, within 5 days. Risk: young, female, pregnant, large cutting needle. After accidental puncture with a 16-18G Tuohy needle more than half develop headache. Conservative: hydration, simple analgesia, caffeine. Epidural blood patch (about 20 mL, stop if pain) is the definitive treatment; success is better if performed after the first 24-48 hours. Exclude cortical vein thrombosis, subdural haematoma, meningitis, pre-eclampsia"],
+          ["Vertebral canal haematoma", "Risk factors: anticoagulants, coagulopathy, traumatic or multiple attempts, catheter removal, elderly women, spinal stenosis"],
+          ["Epidural abscess and meningitis", "Abscess presents at days to weeks with fever, back pain and raised inflammatory markers, usually Staphylococcus aureus. Meningitis after spinal: streptococci from the operator's oropharynx, hence masks"],
+          ["Direct nerve or cord injury", "Pain or paraesthesia on needle insertion or injection: stop and withdraw. Injury to the conus when the level is misjudged"],
+          ["Cauda equina syndrome and arachnoiditis", "Maldistribution of concentrated local anaesthetic, wrong drug or preservative, chlorhexidine contamination"],
+          ["Transient neurological symptoms", "Buttock and leg pain without deficit within 24 hours, resolves in days; lidocaine and lithotomy position are risk factors"],
+          ["Others", "Urinary retention, pruritus and delayed respiratory depression with neuraxial opioids, backache, hearing loss, catheter migration or shearing"]
+        ]
+      },
+      "p": [
+        "Every unit using epidurals needs a written protocol for motor block monitoring (for example Bromage score 4-hourly), a named responder, and access to urgent MRI. An unexpectedly dense block during a low-concentration infusion should prompt stopping the infusion; if there is no recovery within 4 hours, treat it as a compressive lesion until proved otherwise (Association of Anaesthetists and NAP3 recommendations)."
+      ]
+    },
+    {
+      "h": "Ultrasound-guided neuraxial block",
+      "list": [
+        "Low-frequency curvilinear probe. **Paramedian sagittal oblique view**: count up from the sacrum (continuous hyperechoic line) to identify interspaces; visualise the posterior complex (ligamentum flavum and dura) and anterior complex (posterior longitudinal ligament and vertebral body).",
+        "**Transverse interspinous view**: marks the midline, the best interspace and the depth to the posterior complex, which correlates closely with needle depth.",
+        "Evidence: pre-procedural scanning reduces the number of passes and failed or traumatic procedures, with the greatest benefit in predicted difficult spines. NICE recommended ultrasound for epidural catheterisation in 2008. Real-time guidance is technically demanding and not standard.",
+        "Limitations: image quality in the elderly (calcified ligaments) and morbidly obese; a learning curve of several dozen scans."
+      ]
+    }
+  ],
+  "pearls": [
+    "Asked for factors affecting block height, lead with dose, baricity and position; then say that most of the classically quoted patient factors (height, weight, sex) have little effect.",
+    "Sudden bradycardia 20-40 minutes into an uneventful spinal in a young fit patient is a recognised precursor of asystole: treat aggressively and escalate to adrenaline early.",
+    "A spinal placed after a failed or partially working epidural top-up is a classic cause of high block in obstetrics: reduce the dose or use a CSE.",
+    "Persistent motor block is haematoma or abscess until imaged. Do not wait for the neurologist or for the morning.",
+    "Subdural block: slow onset over 15-30 minutes, unexpectedly high and patchy sensory block, Horner's syndrome, minimal motor block and relatively modest hypotension."
+  ],
+  "guidelines": [
+    { "name": "International consensus statement on the management of hypotension with vasopressors during caesarean section under spinal anaesthesia (Kinsella et al., Anaesthesia)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29090733/" },
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, fifth edition", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" },
+    { "name": "Second ASRA practice advisory on neurologic complications associated with regional anesthesia and pain medicine: executive summary", "year": "2015", "url": "https://rapm.bmj.com/content/40/5/401" }
+  ],
+  "videos": [
+    { "title": "Spinal anaesthesia technique and anatomy", "source": "YouTube search (NYSORA and university departments)", "url": "https://www.youtube.com/results?search_query=NYSORA+spinal+anesthesia+technique", "kind": "search" },
+    { "title": "Ultrasound of the lumbar spine for neuraxial block", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+neuraxial+lumbar+spine+paramedian+sagittal+oblique", "kind": "search" },
+    { "title": "Epidural anaesthesia: loss of resistance technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=epidural+loss+of+resistance+technique+anaesthesia+teaching", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Spinal, Epidural and Caudal Anesthesia",
+    "Barash Clinical Anesthesia, chapter on Neuraxial Anesthesia",
+    "Chestnut's Obstetric Anesthesia, chapters on neuraxial techniques and on post-dural puncture headache",
+    "RCoA NAP3 report: Major complications of central neuraxial block in the United Kingdom (2009)",
+    "NYSORA open-access chapters on spinal anaesthesia and epidural anaesthesia",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on high spinal, post-dural puncture headache and neuraxial ultrasound"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What determines the height of block after a subarachnoid injection?",
+      "framework": "Classify into drug, patient and technique factors, then state which ones actually matter clinically.",
+      "answer": [
+        "The major determinants are the dose of local anaesthetic, the baricity of the solution and the position of the patient during and shortly after injection.",
+        "Hyperbaric solutions move with gravity and settle at the lowest point of the thoracic curve when supine, giving a block to about T4-T6; plain solutions give lower but less predictable spread.",
+        "The most important patient factor is lumbosacral CSF volume, which varies widely and cannot be measured; it is reduced in pregnancy, obesity and raised intra-abdominal pressure, which explains the lower dose requirement.",
+        "Age matters modestly: the elderly have higher and longer blocks. Extremes of height matter; ordinary variation in height and weight does not.",
+        "Technique factors with a small effect: level of injection, direction of the needle aperture, and volume when the dose is held constant. Speed of injection and barbotage have little consistent effect.",
+        "Adjuvant opioids improve quality and duration without raising the height.",
+        "So in practice I choose the dose and baricity for the surgery and use table tilt in the first 10-15 minutes to adjust the level."
+      ],
+      "pitfalls": [
+        "Reciting a long undifferentiated list without committing to the three factors that matter",
+        "Saying plain bupivacaine is isobaric at body temperature without qualification"
+      ],
+      "followups": [
+        "Why does the same dose give a higher block in a term parturient?",
+        "How would you produce a unilateral spinal for a frail patient?",
+        "What is the density of CSF and how does temperature affect baricity?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant on call. A resident tops up a labour epidural with 15 mL of 2% lidocaine with adrenaline for a category 2 caesarean. Within three minutes the mother cannot move her arms, is whispering that she cannot breathe and her saturation is falling. Take me through your management.",
+      "framework": "Name the diagnosis, then manage in parallel: airway and breathing, circulation, the fetus, and afterwards the debrief and documentation.",
+      "answer": [
+        "This is a high or total spinal from an intrathecal (or subdural) catheter. I declare an emergency, call for help and ask for the obstetric and neonatal teams.",
+        "Stop any further injection, give 100% oxygen, maintain left uterine displacement and reassure her while I prepare to secure the airway.",
+        "If she is apnoeic or losing consciousness I perform a rapid sequence intubation with a small dose of induction agent and suxamethonium, since she is still at aspiration risk and may be aware.",
+        "Support the circulation at the same time: phenylephrine or ephedrine boluses, early adrenaline 10-50 micrograms if profound, atropine for bradycardia, rapid crystalloid, legs elevated.",
+        "Proceed with the caesarean once the mother is stable; the block is certainly adequate. If she arrests, start CPR with manual uterine displacement and aim for delivery within 5 minutes.",
+        "Maintain anaesthesia and ventilation until the block regresses, usually 1-2 hours; check for spontaneous breathing and motor power before extubation.",
+        "Afterwards: aspirate and label the catheter, explain to the patient and family, document, report the incident and debrief the resident. Follow up for headache."
+      ],
+      "pitfalls": [
+        "Tilting head-down to 'improve venous return' as the first action",
+        "Intubating without any hypnotic in a conscious paralysed patient",
+        "Forgetting the fetus and left uterine displacement"
+      ],
+      "followups": [
+        "How would a subdural block have presented differently?",
+        "How do you teach residents to top up an epidural for caesarean safely?",
+        "What would you document and what would you tell her about future anaesthetics?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 68-year-old man had a total knee replacement under spinal anaesthesia at 10 am. At 8 pm the ward nurse calls: he still cannot move either leg and now complains of back pain. He received enoxaparin at 6 pm. What will you do?",
+      "framework": "Treat as vertebral canal haematoma until excluded: assess, image, refer, with explicit time targets.",
+      "answer": [
+        "A spinal with bupivacaine should have regressed well within 4-6 hours. A dense bilateral motor block at 10 hours with new back pain is a compressive lesion until proved otherwise.",
+        "I review him myself immediately: full neurological examination including sensory level, perianal sensation and bladder, and compare with the documented block.",
+        "Check what was injected, number of attempts, any bloody tap, drugs given since (anticoagulants, antiplatelets) and renal function.",
+        "Arrange an urgent MRI of the whole spine now, and at the same time inform the spinal or neurosurgical team so that theatre is available. If MRI is not available on site, I arrange transfer rather than wait until morning; CT is a poor substitute.",
+        "Withhold further anticoagulant, send coagulation screen and platelet count, and correct abnormalities.",
+        "If haematoma is confirmed, decompressive laminectomy as soon as possible; recovery is best when decompression is within about 8 hours of onset of symptoms.",
+        "Keep the patient and family informed, document times carefully, and report the event for departmental review."
+      ],
+      "pitfalls": [
+        "Attributing the block to 'prolonged spinal' and reviewing in the morning",
+        "Requesting a neurology opinion before imaging",
+        "Not knowing the time-critical nature of decompression"
+      ],
+      "followups": [
+        "What are the risk factors for vertebral canal haematoma?",
+        "When should the first dose of LMWH be given after a single-shot spinal?",
+        "What does NAP3 tell us about the incidence of permanent harm?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you prevent and treat hypotension after spinal anaesthesia for caesarean section?",
+      "framework": "Mechanism, then prevention bundle, then treatment targets, quoting the 2018 international consensus.",
+      "answer": [
+        "The mechanism is sympathetic block causing arteriolar dilatation and venous pooling, compounded by aortocaval compression; cardiac output is usually maintained or raised initially, so the logical treatment is an alpha-agonist.",
+        "Prevention is a bundle: left uterine displacement, intravenous crystalloid coload at the time of injection, the lowest effective intrathecal dose with opioid, and a prophylactic vasopressor.",
+        "The international consensus statement (Kinsella 2018) recommends a prophylactic phenylephrine infusion started immediately after the spinal, at 25-50 micrograms per minute and titrated, with boluses for breakthrough.",
+        "Targets: systolic pressure at least 90% of an accurate baseline until delivery, and avoid falls below 80% of baseline.",
+        "Ephedrine in large doses causes fetal acidosis by crossing the placenta and raising fetal metabolism; I reserve it for hypotension with bradycardia. Anticholinergics are used for bradycardia with hypotension, not routinely.",
+        "Noradrenaline in dilute peripheral infusion is an acceptable alternative with less maternal bradycardia; evidence of better neonatal outcome is not established.",
+        "In pre-eclampsia hypotension is less frequent and vasopressor requirements are lower, so start at a lower rate."
+      ],
+      "pitfalls": [
+        "Relying on crystalloid preload alone",
+        "Stating that ephedrine is the vasopressor of choice in obstetrics"
+      ],
+      "followups": [
+        "Why does phenylephrine cause bradycardia and does it matter?",
+        "Is there a role for ondansetron or leg wrapping?",
+        "How would your approach differ in a patient with severe aortic stenosis?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a first-year resident to use ultrasound before a difficult spinal in an obese patient?",
+      "framework": "Set objectives, demonstrate the two standard views, let the resident mark and measure, then supervise needle insertion and give feedback.",
+      "answer": [
+        "I start with the indication and the evidence: pre-procedural scanning reduces needle passes and failures in difficult spines; it does not replace a sound landmark technique.",
+        "Equipment and ergonomics: curvilinear low-frequency probe, depth 8-12 cm, patient in the same sitting position that will be used for the block.",
+        "First view, paramedian sagittal: find the sacrum as a continuous bright line, slide cephalad, tilt medially to obtain the paramedian sagittal oblique view and count the L5-S1, L4-5 and L3-4 interspaces; mark them on the skin.",
+        "Second view, transverse: rotate 90 degrees over the chosen space, identify the spinous process shadow then slide into the interspace to see the posterior and anterior complexes; mark the midline and probe centre, and measure depth to the posterior complex.",
+        "The needle entry point is the intersection of the two marks; the probe angle is the needle angle. Do not let the patient move after marking.",
+        "The resident practises on colleagues and normal patients first, then scans and marks under my supervision on real cases; I use a workplace-based assessment (DOPS) and aim for a logbook of supervised scans before independent use."
+      ],
+      "pitfalls": [
+        "Teaching real-time needling to a novice",
+        "No mention of structured assessment or of practising on normal spines first"
+      ],
+      "followups": [
+        "What are the posterior and anterior complexes?",
+        "What does the evidence say about ultrasound in normal-anatomy parturients?",
+        "How would you set up a regional anaesthesia skills lab in the department?"
+      ]
+    }
+  ]
+}

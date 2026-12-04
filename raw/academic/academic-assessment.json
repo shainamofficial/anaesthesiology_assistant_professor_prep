@@ -1,0 +1,268 @@
+{
+  "id": "academic-assessment",
+  "domain": "academic",
+  "order": 4,
+  "title": "Assessment and feedback",
+  "priority": "must",
+  "summary": "Demonstrate that you can design a fair assessment (purpose, blueprint, method matched to Miller level, standard), judge its quality (validity, reliability, item analysis), use workplace-based tools and entrustment, give feedback that changes behaviour, and manage a struggling resident properly.",
+  "highYield": [
+    "**Formative** assessment is for learning (low stakes, feedback); **summative** is of learning (decisions). The same tool can serve either; the purpose and consequence define it.",
+    "**Van der Vleuten's utility** = reliability x validity x educational impact x acceptability x cost-effectiveness. No single method scores high on all, so use several.",
+    "**Validity** is an argument that score interpretations are justified (modern unitary view: content, response process, internal structure, relations to other variables, consequences). **Reliability** is reproducibility: Cronbach's alpha, inter-rater agreement, generalisability.",
+    "A test cannot be valid if it is unreliable, but a reliable test can still be invalid.",
+    "**Blueprint**: a table of specifications mapping content against domain/level and weightage, so the examination samples what was taught and intended.",
+    "**Item analysis**: **difficulty index** P = proportion correct (ideal about 30 to 70%); **discrimination index** D = (upper group correct minus lower group correct) / number in one group (at least 0.2 acceptable, 0.35 and above excellent, negative means flawed); **distractor efficiency**: a functional distractor is chosen by at least 5%.",
+    "**OSCE** (Harden, 1975): multiple timed stations, standardised tasks, checklists or global ratings. Reliability comes from **sampling many stations and examiners**, not from the checklist itself.",
+    "**Workplace-based assessment**: mini-CEX (observed clinical encounter), DOPS (procedure), CbD (reasoning from the record), MSF/360-degree (behaviour). They assess 'does' and are formative first.",
+    "**EPA**: a unit of professional work entrusted once competence is shown; **five supervision levels** from observation only to supervising others.",
+    "**Feedback models**: Pendleton (learner first, positives first), ALOBA (agenda-led, outcome-based analysis), sandwich, R2C2. Effective feedback is timely, specific, based on observed behaviour, limited in quantity and ends with a plan."
+  ],
+  "deep": [
+    {
+      "h": "Purposes and principles",
+      "list": [
+        "**Why assess**: to drive and support learning, to certify competence and protect patients, to select or rank, and to evaluate the programme.",
+        "**Formative versus summative**: formative assessment is frequent, low stakes and feedback-rich (quarterly appraisal, DOPS in theatre); summative is high stakes and needs defensible reliability (university examination). Internal assessment sits between the two.",
+        "**Norm-referenced versus criterion-referenced**: ranking against peers (entrance tests) versus judging against a pre-set standard (certification). Competency-based education requires criterion referencing.",
+        "**Assessment drives learning**: residents study what is examined, in the way it is examined. An examination of recall produces rote learners.",
+        "**Miller's pyramid** selects the tool: knows (MCQ, short answer), knows how (extended matching, case-based questions, modified essay, viva), shows how (OSCE, simulation), does (workplace-based assessment, log book, MSF).",
+        "**Programmatic assessment** (van der Vleuten and Schuwirth): many low-stakes data points from different methods and assessors over time, each giving feedback, aggregated by a competence committee for high-stakes decisions.",
+        "**Standard setting** makes the pass mark defensible. Relative (norm) methods fix the proportion passing; absolute methods include Angoff (judges estimate the probability that a borderline candidate answers each item correctly), Ebel (difficulty by relevance grid), and for OSCEs the borderline-group and borderline-regression methods. A fixed 50% is a convention, not a standard."
+      ]
+    },
+    {
+      "h": "Validity and reliability",
+      "table": {
+        "head": ["Concept", "Meaning", "How it is supported or estimated", "How to improve it"],
+        "rows": [
+          ["Content validity", "Test samples the intended curriculum", "Blueprint; expert review", "Blueprint every examination; avoid examiner hobby-horses"],
+          ["Construct validity (unitary modern view)", "Scores mean what we claim", "Evidence from content, response process, internal structure, relation to other variables, consequences (Messick; Kane's argument approach)", "Match format to construct; train raters; study consequences"],
+          ["Criterion validity", "Agreement with another measure now (concurrent) or later (predictive)", "Correlation with an external standard or future performance", "Follow-up studies"],
+          ["Face validity", "Appears appropriate to candidates and teachers", "Opinion only; weakest form", "Not sufficient alone"],
+          ["Internal consistency", "Items measure the same construct", "Cronbach's alpha or KR-20; about 0.8 or above for high stakes, 0.7 acceptable for lower stakes", "More items; remove poor items"],
+          ["Inter-rater reliability", "Different examiners agree", "Kappa, intraclass correlation", "Structured marking, rater training, multiple examiners"],
+          ["Case or content specificity", "Performance on one case predicts poorly performance on another", "Generalisability analysis", "Wide sampling: more cases, more stations, more occasions"]
+        ]
+      },
+      "p": [
+        "The practical message for an examiner: reliability problems in clinical examinations come mainly from too few cases and too few examiners, so a single long case judged by two examiners is the least reliable format in common use, and many short, structured encounters are better. Objectivity (checklists) helps less than adequate sampling; trained global ratings by experts are often as reliable as checklists and capture expertise better."
+      ]
+    },
+    {
+      "h": "Written assessment: blueprinting and MCQ item analysis",
+      "list": [
+        "**Blueprint construction**: list topics (rows) and competency domains or Bloom levels (columns); assign weight by importance (frequency and clinical impact) and teaching time; allot marks and item types to each cell. It guarantees content validity, guides item writers and tells learners what matters.",
+        "**Question formats**: single-best-answer MCQ with a clinical vignette tests application efficiently and reliably; extended-matching items test diagnostic reasoning; short-answer and modified essay questions test recall with less cueing; long essays sample poorly and are marked unreliably unless structured.",
+        "**Writing a good single-best-answer item**: a focused clinical stem, a clear lead-in answerable with the options covered, one best answer, three or four plausible homogeneous distractors, no 'all/none of the above', no negatives or absolutes, no grammatical cues, options of similar length.",
+        "**Difficulty index (P, facility value)** = number answering correctly / total, often computed from upper and lower groups: (H + L) / N x 100. Below about 30% is too difficult, above about 70% easy; a spread centred near 50 to 60% maximises discrimination.",
+        "**Discrimination index (D)** = (H - L) / n, where H and L are correct responses in the upper and lower 27% groups and n is the size of one group. Range -1 to +1: 0.35 and above excellent, 0.2 to 0.34 acceptable, below 0.2 poor, negative means the weaker candidates did better (miskeyed or ambiguous). The point-biserial correlation is the alternative.",
+        "**Distractor analysis**: a non-functional distractor is chosen by fewer than 5% of candidates; distractor efficiency is the proportion of functional distractors. Replace non-functional ones.",
+        "**Use of results**: discard or rekey flawed items before finalising scores, feed statistics into an item bank, and report whole-test reliability (KR-20 or alpha)."
+      ]
+    },
+    {
+      "h": "OSCE and clinical examinations",
+      "list": [
+        "**OSCE** (Objective Structured Clinical Examination, Harden 1975): candidates rotate through a circuit of timed stations (typically 5 to 10 minutes), each testing a defined task on a patient, simulated patient, manikin or data set, scored by an examiner with a checklist and/or global rating. **OSPE** is the practical-subject equivalent.",
+        "**Station types**: procedure (machine check, neonatal bag-mask ventilation), history and communication (consent for epidural, breaking bad news), interpretation (ECG, ABG, chest radiograph, capnograph trace), equipment (identify and explain a circle system fault), simulated emergency (anaphylaxis), and unobserved question stations.",
+        "**Design steps**: blueprint the circuit; write each station with candidate instructions, examiner instructions, simulated-patient script, equipment list and marking scheme; pilot; train examiners and simulated patients; plan rest stations, timing bells and logistics; set the standard (borderline regression is widely used); analyse station statistics afterwards.",
+        "**Strengths**: wide sampling, standardisation, direct observation of skills, feedback potential. **Weaknesses**: resource heavy, compartmentalises patient care, checklists may reward thoroughness over expertise, risk of rehearsed behaviour.",
+        "**Reliability** depends mainly on the number of stations and total testing time; a rule of thumb is that high-stakes OSCEs need several hours of testing across many stations.",
+        "**Long case and viva**: retain authenticity but suffer from case specificity and examiner variability. Improve with structure: observed long case, more than one case, structured oral examination with pre-agreed questions and marking, and paired independent examiners."
+      ]
+    },
+    {
+      "h": "Workplace-based assessment and entrustable professional activities",
+      "table": {
+        "head": ["Tool", "What is observed", "Typical format", "Anaesthesia example"],
+        "rows": [
+          ["Mini-CEX (mini clinical evaluation exercise; anaesthesia variant A-CEX)", "A focused real clinical encounter", "About 15 minutes of observation plus 5 minutes of feedback; rating scales for history, examination, judgement, communication, professionalism, organisation, overall", "Pre-anaesthetic assessment of a patient with severe aortic stenosis; conduct of a rapid-sequence induction"],
+          ["DOPS (direct observation of procedural skills)", "A practical procedure from preparation to aftercare", "Structured form: indication, consent, preparation, asepsis, technique, seeking help, post-procedure management, communication", "Lumbar epidural insertion; ultrasound-guided supraclavicular block; arterial line"],
+          ["CbD (case-based discussion)", "Reasoning and decision-making using the trainee's own record", "Structured 15 to 20 minute discussion of a recent case from the anaesthetic chart", "Why general rather than regional anaesthesia for this hip fracture on clopidogrel"],
+          ["MSF (multisource or 360-degree feedback)", "Professional behaviour, teamwork, communication over time", "Anonymous questionnaires from consultants, peers, nurses, technicians, sometimes patients, plus self-assessment; collated and fed back by a supervisor", "Feedback from OT nurses and surgical colleagues on a second-year resident"],
+          ["Log book and portfolio", "Volume, case mix, reflection", "Verified record with level of supervision; reflective entries", "Numbers of paediatric cases and neuraxial blocks before unsupervised practice"],
+          ["Simulation-based assessment and ANTS", "Crisis management and non-technical skills", "Scenario with behavioural marker system", "Malignant hyperthermia drill rated with Anaesthetists' Non-Technical Skills"]
+        ]
+      },
+      "list": [
+        "**Principles**: each encounter is one data point; reliability comes from **multiple encounters with multiple assessors across settings**; feedback is the main purpose; narrative comments are more useful than the numbers.",
+        "**Known problems**: leniency and tick-box completion, assessments done retrospectively, trainees choosing easy cases and friendly assessors, lack of protected time. Remedies: assessor training, trainer-triggered assessments, electronic forms completed at the time, using entrustment-anchored scales.",
+        "**EPA** (ten Cate): a unit of professional practice that can be entrusted to a trainee once sufficient competence is demonstrated; observable, time-bound and requiring integration of several competencies. Example: 'provide anaesthesia for an ASA I-II patient undergoing elective caesarean delivery'.",
+        "**Supervision (entrustment) levels**: 1 observe only; 2 perform under direct, proactive supervision in the room; 3 perform with indirect supervision, supervisor immediately available; 4 perform unsupervised with distant oversight; 5 supervise others.",
+        "**Entrustment-anchored scales** ask 'how much supervision does this trainee need for this task?', which assessors find natural and which discriminates better than 'below/meets/above expectations'.",
+        "EPAs are established in several countries' anaesthesia programmes; in India they are discussed and piloted but are not a regulatory requirement for MD Anaesthesiology, where the log book and quarterly appraisal are mandated."
+      ]
+    },
+    {
+      "h": "Giving feedback",
+      "table": {
+        "head": ["Model", "Steps", "Best use and limitation"],
+        "rows": [
+          ["Pendleton's rules", "Check the learner wants feedback; learner says what went well; observer says what went well; learner says what could be improved; observer adds what could be improved; agree an action plan", "Safe and learner-centred; can feel formulaic and delays the learner's main concern"],
+          ["ALOBA (agenda-led, outcome-based analysis; Calgary-Cambridge)", "Start with the learner's agenda; identify the outcome they were trying to achieve; encourage self-assessment and problem-solving; descriptive, non-judgemental feedback; rehearse alternatives; summarise", "Efficient and focused on what the learner needs; requires a skilled facilitator"],
+          ["Feedback sandwich", "Positive, critical, positive", "Simple; learners learn to wait for the 'but' and the critical message may be lost"],
+          ["R2C2", "Build relationship; explore reactions; explore content; coach for change", "Useful for collated data such as multisource feedback"],
+          ["Advocacy-inquiry (debriefing with good judgment)", "State what you observed and your concern, then ask for the learner's frame", "Uncovers reasoning behind actions; standard in simulation debriefing"]
+        ]
+      },
+      "list": [
+        "**Characteristics of effective feedback**: expected and agreed, timely, private when corrective, based on first-hand observation, descriptive of behaviour not personality, specific, limited to two or three points, balanced, checked for understanding, and closed with an action plan and follow-up.",
+        "**Feedback versus evaluation**: feedback is information to improve; evaluation is a judgement. Mixing them makes learners defensive.",
+        "**Barriers**: no direct observation, fear of damaging the relationship, hierarchy, lack of time and privacy, and a culture where feedback is equated with criticism. Building an 'educational alliance' makes honest feedback acceptable.",
+        "Ask for feedback on your own teaching: it models the behaviour."
+      ]
+    },
+    {
+      "h": "The struggling resident",
+      "p": [
+        "'Trainee in difficulty' is a diagnosis to be made, not a label. The approach mirrors clinical practice: recognise early, gather objective data, find the cause, treat with a specific plan, review, and escalate through a fair process. Patient safety is the first consideration throughout."
+      ],
+      "list": [
+        "**Early signs**: the 'disappearing act', low work rate, ward or theatre rage, rigidity, bypass syndrome (staff avoid them), career or examination problems, lack of insight (Paice's signs).",
+        "**Diagnose the domain**: knowledge, clinical reasoning, technical skill, communication, professionalism, organisation, or health. Then the cause: the learner (illness, depression, substance use, learning difficulty, language, family or financial stress), the teacher (poor supervision, bullying), or the system (workload, rota, lack of orientation).",
+        "**Gather evidence** from more than one source: direct observation, workplace-based assessments, log book, incident reports, multisource feedback. Avoid acting on corridor reputation.",
+        "**Meet early and privately**: describe specific observations, listen to the resident's account, screen for health and personal issues, and document.",
+        "**Remediation plan**: SMART objectives, targeted teaching or simulation, a named mentor separate from the assessor, adjusted supervision level, defined review dates and the consequences of non-progress, signed by both.",
+        "**Support**: occupational health or psychiatry referral where relevant, counselling, leave. In India depression, burnout and suicide among residents are recognised problems; institutes are expected to have grievance, anti-ragging and wellbeing mechanisms. Know yours.",
+        "**Escalate** to the HoD and Dean or academic committee when there is a patient-safety risk, serious professionalism lapse or failure to progress; follow due process, since extension of training or termination are university and institute decisions.",
+        "**Protect patients meanwhile**: restrict independent practice to what has been demonstrated safely."
+      ]
+    }
+  ],
+  "pearls": [
+    "Validity is a property of the interpretation of scores for a purpose, not of the test itself. Saying 'the OSCE is a valid test' without a purpose is the classic slip.",
+    "Checklists do not make an OSCE reliable; the number of stations does.",
+    "A negative discrimination index means check the key first.",
+    "Workplace-based assessments are formative and need many encounters and assessors; one DOPS proves nothing.",
+    "In feedback, examiners look for: learner's self-assessment first, behaviour not person, specific, and an agreed plan.",
+    "With a struggling resident the wrong answers are 'I would report to the HoD immediately' and 'I would counsel him' with nothing else. The right answer has diagnosis, documentation, a plan, review and patient safety."
+  ],
+  "guidelines": [
+    { "name": "NMC PGMEB: Post-Graduate Medical Education Regulations (formative and summative assessment framework for MD/MS)", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/13/file" },
+    { "name": "NMC UGMEB: Competency Based Medical Education Curriculum guidelines (assessment provisions)", "year": "2024", "url": "https://nmc.org.in/rules-regulation-nmc/33/file" },
+    { "name": "Anaesthetists' Non-Technical Skills (ANTS) System Handbook v1.0, University of Aberdeen (copy hosted as journal supplement)", "year": "2012", "url": "https://www.jeehp.org/upload/media/jeehp-13-44-supple1.pdf" }
+  ],
+  "videos": [
+    { "title": "MCQ item analysis: difficulty index, discrimination index, distractor efficiency", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=MCQ+item+analysis+difficulty+index+discrimination+index+distractor+efficiency", "kind": "search" },
+    { "title": "Mini-CEX and DOPS demonstration with feedback", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=mini-CEX+DOPS+workplace+based+assessment+demonstration+feedback", "kind": "search" },
+    { "title": "Pendleton's rules and ALOBA feedback in medical education", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Pendleton+feedback+model+ALOBA+medical+education", "kind": "search" }
+  ],
+  "reading": [
+    "Bamber H et al. Evaluation of the workplace-based assessment Anaesthesia-Clinical Evaluation Exercise (A-CEX). 2023 (open access, PMC10171902)",
+    "Weissenbacher A et al. Development and consensus of entrustable professional activities for final-year medical students in anaesthesiology. 2022 (open access, PMC9052481)",
+    "van der Vleuten CPM. The assessment of professional competence: developments, research and practical implications. Adv Health Sci Educ 1996 (utility formula)",
+    "Norcini J, Burch V. Workplace-based assessment as an educational tool: AMEE Guide No. 31. Medical Teacher 2007",
+    "ten Cate O. Nuts and bolts of entrustable professional activities. J Grad Med Educ 2013",
+    "Singh T, Anshu. Principles of Assessment in Medical Education (Jaypee): chapters on blueprinting, item analysis, OSCE and standard setting"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is the difference between formative and summative assessment? How do you use formative assessment for your residents?",
+      "framework": "Define both by purpose, give the regulatory requirement for MD residents, then describe your actual practice with tools and feedback.",
+      "answer": [
+        "Formative assessment is assessment for learning: low stakes, frequent, and its product is feedback; summative assessment is assessment of learning: it leads to a decision such as pass, fail or promotion.",
+        "The tool does not define the type; the purpose does. An OSCE can be either.",
+        "For MD residents the NMC curriculum requires periodic formative assessment, with a quarterly appraisal covering journal-based learning, patient-based learning, self-directed learning, departmental and outreach activity, alongside the log book.",
+        "In practice I use workplace-based tools: DOPS for procedures, mini-CEX for peri-operative encounters and case-based discussion from the anaesthetic chart.",
+        "Each is followed immediately by specific feedback and one agreed action.",
+        "Every six months I would hold a theory test and an OSCE as formative examinations, analysed and discussed with the batch.",
+        "The results feed a quarterly mentor meeting where we set goals for the next rotation.",
+        "The aim is that no resident reaches the university examination with a deficiency nobody told them about."
+      ],
+      "pitfalls": ["Saying formative means internal and summative means university", "No mention of feedback", "Not knowing that formative appraisal is mandated"],
+      "followups": ["What is programmatic assessment?", "Is internal assessment formative or summative?", "What is criterion-referenced assessment?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You have set a 50-item MCQ paper for the residents. How will you analyse the items afterwards?",
+      "framework": "Describe the procedure (rank, upper and lower groups), define the three indices with formulae and cut-offs, then say what you do with the results.",
+      "answer": [
+        "I rank the candidates by total score and take the upper and lower 27 percent, or halves if the group is small.",
+        "Difficulty index is the proportion answering correctly, calculated as upper plus lower correct divided by the total in both groups, as a percentage; about 30 to 70 percent is acceptable and items near 50 to 60 discriminate best.",
+        "Discrimination index is upper correct minus lower correct divided by the number in one group; 0.35 or more is excellent, 0.2 to 0.34 acceptable, below 0.2 poor.",
+        "A negative value means weaker candidates outperformed stronger ones, so I check for a wrong key or an ambiguous stem.",
+        "Distractor analysis: a distractor chosen by fewer than five percent is non-functional and should be rewritten; distractor efficiency is the proportion of functional distractors.",
+        "For the whole test I look at KR-20 or Cronbach's alpha for internal consistency.",
+        "Flawed items are removed or rekeyed before results are finalised, good items go into the item bank with their statistics, and common wrong answers tell me what to re-teach.",
+        "With small resident numbers these statistics are unstable, so I interpret them with caution and accumulate data over years."
+      ],
+      "pitfalls": ["Confusing difficulty and discrimination", "Not knowing what a negative discrimination index implies", "Ignoring small-sample instability"],
+      "followups": ["What is the point-biserial correlation?", "How do you write a good distractor?", "How would you set the pass mark? What is the Angoff method?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Design an OSCE for end-of-first-year anaesthesia residents.",
+      "framework": "Purpose and blueprint, station list across domains, logistics and examiner training, scoring and standard setting, feedback and quality check.",
+      "answer": [
+        "Purpose: a formative-plus-progression assessment of core first-year competencies, at the 'shows how' level.",
+        "Blueprint: I map stations to domains (procedural skill, clinical assessment, communication, interpretation, crisis management, equipment) and to first-year curriculum areas.",
+        "A twelve-station circuit of seven minutes each with one minute to move: anaesthesia machine check; airway assessment on a simulated patient; consent for spinal anaesthesia; bag-mask ventilation and supraglottic airway on a manikin; adult BLS with AED; ABG interpretation; capnography traces; ECG rhythm recognition; drug dilution and labelling of a vasopressor; management of anaphylaxis on a simulator; equipment station on a breathing system; and a post-operative pain prescription.",
+        "Each station has candidate instructions, examiner instructions, a marking scheme with checklist items for key steps plus a global rating, and an equipment list; simulated patients are scripted.",
+        "Examiners are briefed together to calibrate; stations are piloted with a senior resident.",
+        "Standard setting by borderline regression if numbers allow; for a small batch I would pre-define critical 'must-pass' safety items.",
+        "Immediate feedback at the end of the circuit and a written report to each resident and mentor.",
+        "Afterwards I review station statistics and resident feedback to improve the next cycle."
+      ],
+      "pitfalls": ["Three or four long stations and calling it an OSCE", "No blueprint", "Checklist only with no global rating or no feedback"],
+      "followups": ["How many stations do you need for acceptable reliability?", "Checklist or global rating: which is better?", "How would you run this with only four faculty?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "A second-year resident has just done an epidural under your supervision; it took three attempts and asepsis was imperfect. Show me how you would give feedback.",
+      "framework": "Set the scene, self-assessment first, specific observed positives, specific corrections limited to two, check understanding, agree a plan and follow-up. Name the model.",
+      "answer": [
+        "I would do it the same day, in private, after the patient is settled, and ask permission: 'Shall we spend five minutes on that epidural?'",
+        "Using Pendleton's sequence I ask first what went well, then add what I saw: good explanation to the patient, correct positioning and appropriate loss-of-resistance technique.",
+        "I then ask what the resident would do differently; most will raise the multiple attempts themselves.",
+        "I describe behaviour, not the person: 'After scrubbing, your gloved hand touched the unsterile trolley edge, and the needle was reinserted without re-identifying the midline.'",
+        "I limit corrections to two: maintenance of asepsis, and reassessing landmarks or using ultrasound pre-scan after a failed pass rather than repeating the same trajectory.",
+        "I check understanding by asking the resident to summarise, and we agree a plan: a session on the spine model this week and the next three epidurals directly observed with a DOPS form.",
+        "If asepsis was breached I would also have intervened at the time, because patient safety takes priority over the learning moment.",
+        "I document the DOPS with narrative comments and follow up on the agreed date."
+      ],
+      "pitfalls": ["Starting with criticism or a lecture", "Vague praise ('good job') and vague criticism ('be careful')", "No action plan", "Failing to say you would intervene for an asepsis breach"],
+      "followups": ["What are the drawbacks of the feedback sandwich?", "What is ALOBA?", "What if the resident becomes defensive or tearful?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A final-year resident is repeatedly late, has had two medication errors in three months, and the nurses say he has become irritable. You are his mentor. What do you do?",
+      "framework": "Patient safety first, then gather facts, private meeting to diagnose cause (learner, teacher, system; health), written remediation plan with review, support, escalation with due process.",
+      "answer": [
+        "My first duty is to patients: I would ensure he is directly supervised for drug administration and not rostered alone until I understand the problem, and confirm the two errors were reported through the incident system.",
+        "I gather objective information from more than one source: incident reports, attendance records, recent assessments, and discreet input from consultants and nursing staff.",
+        "I meet him early and privately, describe the specific observations without judgement and ask for his account.",
+        "I look for causes in three areas: the learner, especially health (sleep deprivation, depression, burnout, substance use), family or financial stress and examination or thesis pressure; the supervision he is getting; and system factors such as rota and workload.",
+        "A change in behaviour with errors and irritability makes me actively screen for depression and substance misuse, and I would arrange confidential occupational health or psychiatric assessment if indicated.",
+        "We agree a written plan with specific targets, adjusted duties, a review date in two to four weeks, and clarity about consequences.",
+        "I inform the Head of Department, as mentor confidentiality does not extend to patient-safety risk, and document every meeting.",
+        "If there is no improvement or there is a fitness-to-practise concern, it goes to the institute's academic or disciplinary mechanism with due process; throughout, I keep supporting him because the goal is a safe anaesthesiologist, not punishment."
+      ],
+      "pitfalls": ["Jumping to disciplinary action", "Ignoring health and substance-use possibilities in an anaesthesia trainee", "No documentation", "Keeping it secret from the HoD despite patient risk"],
+      "followups": ["What if he admits to using opioids from the theatre?", "How do you document such meetings?", "What wellbeing mechanisms should a department have?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should we introduce entrustable professional activities for our MD programme? How would you go about it?",
+      "framework": "Define EPA and supervision levels, state benefits and cautions, then a staged local implementation that sits inside the NMC framework.",
+      "answer": [
+        "An EPA is a defined unit of professional work that we entrust to a trainee to perform with a specified level of supervision once competence has been demonstrated.",
+        "The supervision scale runs from observing only, through direct and indirect supervision, to unsupervised practice and supervising others.",
+        "The attraction for anaesthesia is that it matches what we already do informally every day: deciding how far from the room the consultant can be.",
+        "It makes that decision explicit, evidence-based and documented, and it gives residents clear targets.",
+        "Cautions: EPAs are not mandated by NMC, they add documentation, and they fail without faculty training and an electronic platform.",
+        "I would start small: a faculty workshop, then eight to ten core EPAs such as pre-anaesthetic assessment of an ASA I-II patient, general anaesthesia for a routine laparoscopic case, spinal for caesarean delivery, and initial management of a peri-operative emergency.",
+        "Each EPA would be mapped to NMC competencies and assessed with existing tools, DOPS, mini-CEX and case-based discussion, using an entrustment scale, and a small competence committee would review each resident six-monthly.",
+        "After a year I would evaluate feasibility, resident and faculty acceptance and effect on supervision decisions before expanding."
+      ],
+      "pitfalls": ["Confusing EPAs with competencies", "Proposing a full framework overnight", "Claiming NMC mandates EPAs"],
+      "followups": ["How is an EPA different from a competency?", "Who should make the entrustment decision?", "What is a clinical competence committee?"]
+    }
+  ]
+}

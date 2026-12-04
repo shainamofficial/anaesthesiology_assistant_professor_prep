@@ -1,0 +1,271 @@
+{
+  "id": "academic-ot-management",
+  "domain": "academic",
+  "order": 11,
+  "title": "Operating theatre management",
+  "priority": "must",
+  "summary": "The panel wants to see that you can run a theatre complex as a system: measure it, schedule it fairly, protect emergency access, cut avoidable cancellations and handle surgeons without drama.",
+  "highYield": [
+    "An OT is the costliest and highest-revenue area of a hospital; the anaesthesiologist is the only clinician present across all specialties, which is why the OT in-charge or co-ordinator is usually from anaesthesia.",
+    "Core metrics: first-case on-time start, turnover (wheels-out to wheels-in), utilisation (touch time or patient-in-room time divided by scheduled session time), overrun and under-run, on-day cancellation rate, and emergency time-to-theatre.",
+    "Utilisation of about 85% of scheduled session time is the commonly quoted benchmark (NHS productivity programmes); pushing towards 100% simply produces overruns and cancellations.",
+    "NCEPOD Classification of Intervention: **Immediate** (minutes; resuscitation simultaneous with surgery), **Urgent** (hours), **Expedited** (days), **Elective** (planned). Urgency and type of list are independent variables.",
+    "Caesarean urgency (RCOG/NICE four-category system): Category 1 immediate threat to life of woman or fetus, Category 2 compromise not immediately life-threatening, Category 3 early delivery needed, Category 4 elective.",
+    "On-day cancellations are classified as patient-related, medical/work-up related, and facility/organisational (lack of OT time is usually the leading cause in teaching-hospital audits). A pre-anaesthetic clinic mainly attacks the middle group.",
+    "Scheduling rules that work: realistic booking using historical surgeon-specific durations, the high-risk or paediatric or latex-allergic or diabetic patient first, infected case last, a cut-off time for the last case, and a published list by the previous afternoon.",
+    "Staffing principle (Association of Anaesthetists, ISA standards): one anaesthesiologist dedicated to each anaesthetised patient, a trained assistant, and one-to-one recovery nursing until the patient controls the airway.",
+    "The OT committee (chair: Medical Superintendent or senior clinician; member-secretary: anaesthesia OT in-charge; surgical HODs, nursing, CSSD, biomedical, infection control) owns the allocation policy, so individual disputes are settled by policy, not personality.",
+    "With surgeons: separate the clinical decision (safety is not negotiable, documented, communicated to the patient) from the scheduling decision (negotiable, data-driven, escalated through the committee)."
+  ],
+  "deep": [
+    {
+      "h": "What 'managing an OT' actually means",
+      "p": [
+        "Theatre management has three layers. **Strategic**: how many sessions each specialty gets per week (block allocation), revised every six to twelve months from utilisation and waiting-list data. **Tactical**: building each day's list, sequencing cases, matching staff and equipment. **Operational**: running the day, absorbing emergencies, deciding at 3 pm whether the last case goes ahead.",
+        "The anaesthesiologist's legitimacy as co-ordinator comes from neutrality (no stake in one specialty's list), continuous presence, and ownership of the two commonest reasons a list fails: an unprepared patient and an unavailable recovery or ICU bed."
+      ],
+      "list": [
+        "Scheduling models: **block scheduling** (fixed sessions per unit; predictable, but wastes time if blocks are not released), **open scheduling** (first come first served; flexible, chaotic in teaching hospitals), **modified block** (blocks with a release rule, for example unused time released 24 to 48 hours ahead). Most Indian institutes run block scheduling by 'OT days' per unit.",
+        "A dedicated daytime emergency theatre, separate from elective lists, was a central recommendation of the NCEPOD reports on out-of-hours operating; it reduces both night-time operating and elective cancellations.",
+        "Day-care and short-stay lists need their own pathway (separate admission, discharge criteria, written instructions, a telephone contact)."
+      ]
+    },
+    {
+      "h": "Efficiency metrics: definitions an examiner will press on",
+      "table": {
+        "head": ["Metric", "Definition", "Reasonable target or comment"],
+        "rows": [
+          ["First-case on-time start", "Patient in theatre (or incision) at the scheduled time", "The single most improvable metric; late starts propagate through the day. Audit the cause chain: ward transfer, consent, surgeon arrival, anaesthesia set-up."],
+          ["Turnover time", "Previous patient out of room to next patient in room", "Report by specialty; parallel processing (induction room, block room, next patient in holding area) shortens it more than exhorting staff."],
+          ["Utilisation", "Time used for patients divided by scheduled session time; specify whether raw (in-room) or touch time (anaesthesia start to surgery end)", "About 85% is the usual benchmark; always quote alongside overruns."],
+          ["Overrun / under-run", "Session finishing after / before the scheduled end", "Overrun drives overtime, staff attrition and next-day fatigue; under-run is lost capacity."],
+          ["On-day cancellation rate", "Cases cancelled on the day of surgery divided by cases scheduled", "Classify by cause and by avoidability; lower single digits is a realistic institutional goal."],
+          ["Emergency access", "Decision-to-theatre time by NCEPOD category; proportion of emergency cases done after midnight", "Report against the category target, not as a single mean."],
+          ["Booking accuracy", "Estimated versus actual case duration", "Use surgeon- and procedure-specific historical means; surgeons systematically underestimate."]
+        ]
+      },
+      "p": [
+        "Efficiency is not the same as productivity. A list that starts on time, runs at 85% and finishes on time with no cancellations is efficient even if it does fewer cases than an overbooked list that overruns by two hours and cancels the last patient."
+      ]
+    },
+    {
+      "h": "Cancellations: causes and what actually reduces them",
+      "list": [
+        "**Patient-related**: did not attend, not fasted, acute illness (URTI, fever), withdrew consent, could not arrange funds or blood donors.",
+        "**Work-up related**: uncontrolled hypertension or diabetes, missing investigations or specialist clearance, anticoagulant not stopped, no blood cross-matched. These are the cancellations a functioning pre-anaesthetic clinic prevents.",
+        "**Organisational**: list overbooked or previous case overran, emergency took the theatre, no ICU or post-operative bed, equipment or implant or sterile set unavailable, staff shortage.",
+        "Interventions with evidence or strong face validity: pre-anaesthetic clinic with a protocol for which investigations are needed (avoid routine batteries), a telephone or SMS check 48 hours before, a standby patient policy, realistic booking, ring-fenced ICU or HDU booking for major cases, and a daily 2 pm 'huddle' to finalise the next day's list.",
+        "Blood pressure on the day: do not cancel elective surgery solely for a reading below 180/110 mmHg in a patient whose primary-care readings are controlled (Association of Anaesthetists and British Hypertension Society, 2016). Quote this; it prevents a common avoidable cancellation.",
+        "Every cancellation should be recorded with a coded reason and reviewed monthly; cancellation after the patient has entered the OT complex is a quality indicator in its own right."
+      ]
+    },
+    {
+      "h": "Emergency theatre prioritisation",
+      "table": {
+        "head": ["NCEPOD category", "Meaning", "Target time", "Where it should be done"],
+        "rows": [
+          ["1 Immediate", "Life, limb or organ-saving; resuscitation simultaneous with surgery (ruptured AAA, major haemorrhage, compartment syndrome)", "Within minutes of decision", "Next available theatre; break into an elective list if needed"],
+          ["2 Urgent", "Acute onset or deterioration threatening life, limb or organ; fixation of fractures; relief of distressing symptoms (perforation with peritonitis, open fracture)", "Within hours, normally once resuscitation is complete", "Daytime emergency list or out-of-hours emergency theatre"],
+          ["3 Expedited", "Stable patient needing early intervention, no immediate threat (tendon repair, developing obstruction)", "Within days", "Spare elective capacity or daytime emergency list; not at night"],
+          ["4 Elective", "Planned and booked in advance", "Planned", "Elective list"]
+        ]
+      },
+      "p": [
+        "When two emergencies compete, the anaesthesiologist co-ordinating the emergency theatre ranks them by physiological urgency, not by who booked first or which unit is more senior. Ask both surgeons for the NCEPOD category and the consequence of a one-hour delay, decide, document the time and the reason, open a second theatre if staff allow, and inform the consultant on call. Some centres use colour-coded time-to-surgery bands (for example the World Society of Emergency Surgery's timing-of-acute-care-surgery scheme) for the same purpose.",
+        "Non-urgent operating after midnight should be avoided; fatigue-related error and lack of senior support were recurring NCEPOD findings."
+      ]
+    },
+    {
+      "h": "Pre-anaesthetic clinic as the engine of list reliability",
+      "list": [
+        "Functions: risk assessment and stratification (ASA-PS, functional capacity, RCRI or NSQIP, frailty), optimisation (anaemia, glycaemia, blood pressure, smoking), medication plan (anticoagulants, antidiabetics including SGLT2 inhibitors and GLP-1 receptor agonists), airway and block planning, consent and information, booking of ICU or blood.",
+        "Design: nurse-led screening questionnaire with triage to anaesthesiologist review; investigation protocol by surgical grade and comorbidity; a validity period for the PAC (commonly three to six months for stable ASA 1-2 patients, institution-defined); a high-risk clinic day with cardiology or medicine cross-referral on the same visit.",
+        "Tele-PAC for low-risk patients from distant districts reduces travel; airway examination and auscultation remain the limitation, so the patient is re-examined on admission.",
+        "Measure the clinic: proportion of elective patients seen in clinic before admission, on-day cancellations for medical reasons, and number of patients first seen by an anaesthesiologist on the OT table (should be zero for elective work)."
+      ]
+    },
+    {
+      "h": "Staffing, safety floor and the OT committee",
+      "p": [
+        "State the principle rather than invent a ratio: every anaesthetised or sedated patient has a dedicated, appropriately trained anaesthesiologist present throughout, with a trained assistant, and a consultant is immediately available to residents. Recovery needs one nurse per patient until the patient is conscious and maintaining the airway. NMC minimum-standards documents set faculty and resident numbers by teaching load; ISA and the Association of Anaesthetists set the clinical floor."
+      ],
+      "list": [
+        "Roster design: fixed consultant per theatre with graded resident supervision, a floating senior for breaks and crises, protected post-call rest, and a named duty consultant for emergency and remote-site anaesthesia.",
+        "Non-operating-room anaesthesia (MRI, cath lab, endoscopy, radiotherapy) consumes staff invisibly; list it in the weekly template or it will be staffed by pulling people out of theatres.",
+        "OT committee terms of reference: session allocation and review, list rules (submission deadline, order, cut-off), emergency policy, infection control and maintenance shutdowns, incident review, equipment prioritisation. Minutes and a monthly dashboard give the co-ordinator authority."
+      ]
+    },
+    {
+      "h": "Conflict with surgeons",
+      "p": [
+        "Most conflict is about three things: a case you want postponed, a list that will overrun, and priority between two emergencies. The approach is the same: go and speak in person, state the specific risk and what would make the case acceptable, offer an alternative (optimise and reschedule on a named date, do it under regional, do it with an ICU bed), and never argue in front of the patient or juniors.",
+        "If the disagreement is clinical and unresolved, the patient's safety decides and you document your assessment, the discussion and the plan; involve your HOD early rather than after an incident. If the disagreement is about scheduling, it belongs to the committee and its written policy. Graded assertiveness tools (PACE: probe, alert, challenge, emergency) are worth naming."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked for 'one change' to improve theatre efficiency, choose first-case on-time start plus a pre-anaesthetic clinic; both are cheap, measurable and within anaesthesia's control.",
+    "Utilisation without the overrun and cancellation figures is a meaningless number; say so.",
+    "Never describe postponing a case as 'cancelling'. You are 'deferring to optimise X, with a new date of Y', and you tell the patient yourself.",
+    "Urgency category and type of list are separate things (NCEPOD): an 'urgent' case done on an elective list is still urgent.",
+    "Examiners like the phrase 'policy, not personality': allocation disputes go to the OT committee with data."
+  ],
+  "guidelines": [
+    { "name": "NCEPOD: Classification of Intervention", "year": "2004", "url": "https://www.ncepod.org.uk/classification.html" },
+    { "name": "NABH: Hospital Accreditation Standards, 6th edition (Care of Patients chapter covers surgical and anaesthesia care)", "year": "2025", "url": "https://www.scribd.com/document/1054618248/NABH-Hospital-Accreditation-Standard-6th-Edition-January-2025" }
+  ],
+  "videos": [
+    { "title": "Operating theatre efficiency and list management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=operating+theatre+efficiency+utilisation+list+management+anaesthesia", "kind": "search" },
+    { "title": "NCEPOD classification of intervention explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NCEPOD+classification+of+intervention+emergency+surgery", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on operating room management",
+    "Barash Clinical Anesthesia, chapter on operating room management and practice organisation",
+    "Association of Anaesthetists guideline: The measurement of adult blood pressure and management of hypertension before elective surgery (2016)",
+    "BJA Education articles on theatre efficiency and on preoperative assessment clinics",
+    "NCEPOD reports: Who Operates When? (1997 and 2003)"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Our elective lists start late and overrun, and patients get cancelled at 3 pm. If you were made OT in-charge, what would you do in the first three months?",
+      "framework": "Measure first, then fix the two or three largest causes, then institutionalise through the OT committee. Give numbers you would track.",
+      "answer": [
+        "I would start with four weeks of baseline data from the OT register: scheduled versus actual start, turnover, finish time, and every cancellation with a coded reason.",
+        "First-case on-time start is the first target: patient called from the ward at a fixed time, consent and marking completed the previous evening, anaesthesia set-up finished 15 minutes before, and the start time displayed for each theatre weekly.",
+        "Second, realistic booking: lists built from surgeon-specific historical durations with a hard rule that planned time must not exceed about 85 to 90% of the session; the list is frozen by 2 pm the previous day.",
+        "Third, the pre-anaesthetic clinic: no elective patient reaches the table without a clinic assessment; a protocol for investigations and medication instructions; a phone check 48 hours before.",
+        "Fourth, a last-case cut-off time agreed in the OT committee, with the co-ordinator authorised to enforce it and a standby short case to use under-runs.",
+        "Fifth, post-operative bed booking for major cases confirmed the day before, because lack of an ICU bed is a hidden cause of both late starts and cancellations.",
+        "I would present a one-page monthly dashboard to the committee and adjust block allocation from utilisation data after three to six months.",
+        "I would expect resistance, so I would begin with one or two willing surgical units as a pilot and publish their results."
+      ],
+      "pitfalls": [
+        "Blaming surgeons or nurses instead of describing a system.",
+        "Promising 100% utilisation.",
+        "Proposing new staff or equipment as the first step."
+      ],
+      "followups": [
+        "How do you define utilisation?",
+        "What is an acceptable cancellation rate?",
+        "A senior professor routinely overbooks his list. How do you handle him?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call at night with one emergency theatre. The general surgeon has a perforation peritonitis, the orthopaedic resident has an open tibial fracture, and the obstetrician rings about a Category 1 caesarean. How do you prioritise?",
+      "framework": "Classify each by urgency, state the order with reasons, then describe how you would create capacity rather than only queue.",
+      "answer": [
+        "The Category 1 caesarean is an immediate threat to mother or fetus and goes first, in the obstetric theatre if one exists, otherwise in the emergency theatre; I move there myself or send my most senior resident and follow.",
+        "The perforation with peritonitis is NCEPOD urgent: source control within hours after resuscitation. I start resuscitation, antibiotics and a nasogastric tube now so the waiting time is used.",
+        "The open fracture is also urgent but can wait a few hours with antibiotics, splintage, analgesia and tetanus cover, provided there is no vascular compromise or compartment syndrome, which would make it immediate.",
+        "I would try to open a second theatre: call the second on-call anaesthesiologist and nursing supervisor. Two urgent cases should not queue for hours if staff can be mobilised.",
+        "I tell each surgeon the order and the reason in person or by phone, document times of booking and decision, and reassess if anyone deteriorates.",
+        "Next morning I would report the episode to the OT committee if it exposed a recurring capacity problem."
+      ],
+      "pitfalls": [
+        "Ordering by time of booking or seniority of the surgeon.",
+        "Forgetting that resuscitation runs in parallel with the queue.",
+        "Not mentioning escalation for a second team."
+      ],
+      "followups": [
+        "What are the NCEPOD categories?",
+        "What decision-to-delivery interval is quoted for Category 1 caesarean?",
+        "The surgeon insists his case is more urgent. What now?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What are the causes of on-day cancellation of elective surgery and how can a department of anaesthesiology reduce them?",
+      "framework": "Classify into patient, work-up and organisational causes; then match one intervention to each.",
+      "answer": [
+        "I classify them as patient-related, medical or work-up related, and organisational.",
+        "Patient-related: non-attendance, not fasted, acute illness, refusal, financial or donor issues. Countered by clear written instructions in the patient's language and a call 48 hours before.",
+        "Work-up related: uncontrolled comorbidity, missing tests or clearances, drugs not stopped. Countered by a pre-anaesthetic clinic with protocols and a high-risk clinic.",
+        "Organisational: lack of theatre time from overbooking or overrun, emergencies, no ICU bed, equipment or staff. Countered by realistic booking, a dedicated emergency theatre, and bed booking.",
+        "Lack of operating time is usually the leading single cause in teaching hospitals, so scheduling discipline matters more than any clinical measure.",
+        "I would audit cancellations monthly with coded reasons and feed back to each unit."
+      ],
+      "pitfalls": [
+        "Listing only medical reasons.",
+        "Defending cancellation for mildly raised blood pressure on the day."
+      ],
+      "followups": [
+        "Would you cancel a patient with a blood pressure of 170/100 on the table?",
+        "Which investigations do you consider routine before minor surgery in an ASA 1 patient?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A senior surgeon insists on proceeding with an elective hernia repair in a patient you assessed this morning as having new-onset atrial fibrillation with a rate of 140. He says the patient has travelled 200 km. How do you handle it?",
+      "framework": "Safety decision first, then relationship, then a solution for the patient's real problem (distance and cost).",
+      "answer": [
+        "The clinical position is clear: new fast AF is an unstable, uninvestigated condition and this is elective surgery, so I would not proceed today.",
+        "I would speak to the surgeon directly and privately, give the specific risk (haemodynamic instability, thromboembolism, an undiagnosed cause such as thyrotoxicosis or ischaemia) and what I need: ECG, electrolytes, thyroid function, echocardiography and a cardiology opinion.",
+        "I acknowledge his concern about travel and offer a solution: admit under medicine or keep the patient in hospital, complete the work-up in 48 hours, and give a firm new slot on the next list.",
+        "I explain the same to the patient and family myself, so the deferral is not seen as the surgeon's failure.",
+        "I document my assessment and the discussion. If we still disagree I involve my HOD; I would not anaesthetise an elective patient against my own judgment.",
+        "Afterwards I would look at why the patient reached the table unassessed, since this is a pre-anaesthetic clinic failure."
+      ],
+      "pitfalls": [
+        "Appearing either submissive or combative.",
+        "Not offering a plan for the patient who has travelled.",
+        "Forgetting documentation."
+      ],
+      "followups": [
+        "What if the surgery were a strangulated hernia?",
+        "What graded-assertiveness tools do you teach residents?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up or strengthen a pre-anaesthetic check-up clinic in this institute?",
+      "framework": "Purpose, structure (space, staff, protocol), pathways for high-risk and distant patients, and how you will measure it.",
+      "answer": [
+        "Purpose: every elective patient risk-assessed, optimised and informed before admission, so the list is reliable.",
+        "Structure: daily clinic in the OPD block with a nurse-led screening questionnaire, vitals, and triage; ASA 1-2 minor surgery seen quickly, higher-risk patients seen by faculty.",
+        "Protocols: investigation matrix by surgical grade and comorbidity, medication instruction sheets, fasting instructions in English, Hindi and Khasi or Garo, defined validity of the assessment.",
+        "A weekly high-risk perioperative clinic with same-day access to cardiology, pulmonology and endocrinology, shared decision-making, and advance booking of ICU.",
+        "Tele-PAC through the institute's telemedicine platform for low-risk patients from distant districts and other states, with examination repeated on admission.",
+        "Residents rotate through it with a logbook; it is also a source of audit and research data.",
+        "Metrics: proportion of elective patients seen before admission, medical cancellations on the day, and patient waiting time in clinic."
+      ],
+      "pitfalls": [
+        "Describing only history and examination rather than a service.",
+        "Ordering routine investigation batteries for everyone."
+      ],
+      "followups": [
+        "For how long is a PAC valid?",
+        "What can and cannot be assessed by teleconsultation?",
+        "How would you staff it with your current faculty strength?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the role and composition of an operation theatre committee?",
+      "framework": "Composition, terms of reference, and why it matters to the anaesthesiologist.",
+      "answer": [
+        "It is the governance body for the theatre complex, usually chaired by the Medical Superintendent or a senior clinician, with the anaesthesia OT in-charge as member-secretary.",
+        "Members: heads or nominees of surgical departments, nursing superintendent and OT nursing in-charge, CSSD, biomedical engineering, infection control, stores, and hospital administration.",
+        "It allocates sessions to specialties and revises them from utilisation data.",
+        "It sets list rules: submission deadline, order of cases, last-case cut-off, emergency prioritisation policy.",
+        "It oversees infection control, fumigation or maintenance shutdowns, equipment prioritisation and condemnation proposals.",
+        "It reviews incidents, cancellations and the monthly dashboard.",
+        "For the co-ordinator it converts personal disputes into policy decisions with minutes."
+      ],
+      "pitfalls": [
+        "Describing it as a body that only meets after a problem."
+      ],
+      "followups": [
+        "How often should it meet?",
+        "Which data would you place before it every month?"
+      ]
+    }
+  ]
+}
