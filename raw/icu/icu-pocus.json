@@ -1,0 +1,231 @@
+{
+  "id": "icu-pocus",
+  "domain": "icu",
+  "order": 14,
+  "title": "Point-of-care ultrasound in anaesthesia and ICU",
+  "priority": "should",
+  "summary": "Use ultrasound to answer focused bedside questions (lung, heart, IVC, abdomen, optic nerve, veins, vascular access), know the BLUE protocol and the limits of each sign, and describe training, credentialing and Indian regulatory governance.",
+  "highYield": [
+    "POCUS is clinician-performed, focused, goal-directed and repeatable; it answers binary questions and complements, not replaces, comprehensive imaging.",
+    "Lung signs: **lung sliding** and **A-lines** (normal aeration); **B-lines** (3 or more per intercostal space = interstitial syndrome); **lung point** (specific for pneumothorax); consolidation (tissue-like pattern, shred sign, dynamic air bronchogram); effusion (anechoic space, quad and sinusoid signs).",
+    "M-mode: 'seashore' sign with sliding; 'barcode' or 'stratosphere' sign without it. Absent sliding is not specific (apnoea, endobronchial intubation, pleurodesis, severe ARDS); a **lung pulse** or B-lines exclude pneumothorax at that point.",
+    "**BLUE protocol** (Lichtenstein and Meziere, Chest 2008): profiles for acute dyspnoea with about 90% diagnostic accuracy: A + DVT = pulmonary embolism; A without DVT + posterolateral consolidation/effusion (PLAPS) = pneumonia; A without PLAPS = COPD or asthma; B = pulmonary oedema; B', A/B, C = pneumonia; A' with lung point = pneumothorax.",
+    "Focused echo views: parasternal long and short axis, apical four-chamber, subcostal four-chamber and IVC. Questions: LV function, RV size, pericardial effusion, volume status, gross valve lesion.",
+    "IVC: diameter below 2.1 cm collapsing more than 50% with a sniff suggests right atrial pressure about 3 mmHg; above 2.1 cm collapsing less than 50% about 15 mmHg (ASE). Respiratory variation predicts fluid responsiveness only moderately.",
+    "**eFAST**: right upper quadrant (Morison's pouch), left upper quadrant, pelvis, subxiphoid pericardium, plus both anterior chests. Good at ruling in free fluid in unstable trauma; a negative scan does not exclude injury.",
+    "**Optic nerve sheath diameter** measured 3 mm behind the globe: above about 5-6 mm suggests raised intracranial pressure; cut-offs vary by study.",
+    "DVT: two-region compression (common femoral and popliteal); a non-compressible vein is diagnostic.",
+    "Real-time ultrasound guidance for internal jugular cannulation reduces failure and arterial puncture and is the standard of care. In India every ultrasound machine must be registered under the **PC-PNDT Act**."
+  ],
+  "deep": [
+    {
+      "h": "Physics, probes and knobology in brief",
+      "table": {
+        "head": ["Probe", "Frequency", "Use"],
+        "rows": [
+          ["Linear", "High (about 6-13 MHz)", "Vessels, nerves, pleura, pneumothorax, airway, optic nerve"],
+          ["Curvilinear", "Low (about 2-5 MHz)", "Abdomen, FAST, lung bases and effusion, gastric antrum, deep blocks"],
+          ["Phased array", "Low (about 1-5 MHz)", "Heart through intercostal spaces; also lung and abdomen when only one probe is available"]
+        ]
+      },
+      "list": [
+        "Higher frequency gives better resolution and less penetration. Adjust depth, gain and focus; know the orientation marker convention (cardiac preset reverses it).",
+        "Artefacts used diagnostically: reverberation (A-lines), comet-tail and ring-down (B-lines), acoustic shadow (ribs, stones), posterior enhancement (fluid), mirror image (above the diaphragm; its loss suggests effusion).",
+        "Modes: 2-D, M-mode, colour, pulsed-wave and continuous-wave Doppler. Doppler angle should be under 60 degrees for velocity estimates.",
+        "Safety: ALARA principle; keep thermal and mechanical indices low, particularly for ocular scanning (use the ophthalmic preset) and obstetric use."
+      ]
+    },
+    {
+      "h": "Lung ultrasound and the BLUE protocol",
+      "list": [
+        "Technique: patient supine or semi-recumbent; examine anterior, lateral and posterolateral zones on each side. The BLUE points are upper and lower anterior points and the PLAPS point at the posterior axillary line.",
+        "Profiles: **A profile** (bilateral anterior A-lines with sliding); **A' profile** (A-lines without sliding); **B profile** (bilateral anterior B-lines with sliding); **B' profile** (B-lines without sliding); **A/B profile** (asymmetry); **C profile** (anterior consolidation).",
+        "Cardiogenic oedema versus ARDS: cardiogenic shows homogeneous, symmetrical B-lines with a thin smooth pleura and usually effusions; ARDS shows patchy B-lines with spared areas, thick irregular pleura, sub-pleural consolidations and reduced sliding.",
+        "Pneumothorax sequence: absent sliding, absent B-lines, absent lung pulse, then search for the lung point. Ultrasound is more sensitive than a supine chest radiograph.",
+        "Effusion: estimate volume (Balik: separation in mm at the base x 20 = mL, supine ventilated patient) and guide thoracocentesis; septations suggest exudate or empyema.",
+        "Other uses: confirming tracheal versus oesophageal intubation and excluding endobronchial placement (bilateral sliding), guiding PEEP and recruitment, lung ultrasound score (12 regions, each 0-3, total 0-36) to follow aeration and predict weaning failure, diaphragm excursion (below about 1 cm abnormal) and thickening fraction (below about 20-30%).",
+        "FALLS protocol applies lung ultrasound to shock: fluid is given until B-lines appear, after excluding obstructive and cardiogenic causes.",
+        "The 2012 international evidence-based recommendations for point-of-care lung ultrasound received a focused update published in Intensive Care Medicine in 2026.",
+        "Limits: subcutaneous emphysema, dressings, obesity; lesions not reaching the pleura are invisible; operator dependence."
+      ]
+    },
+    {
+      "h": "Focused cardiac ultrasound and IVC",
+      "list": [
+        "Protocols: FATE, FEEL (during CPR), FoCUS, FUSIC Heart (UK Intensive Care Society, replacing FICE), RUSH (pump, tank, pipes). All use the same basic views.",
+        "LV systolic function by eyeball (hyperdynamic, normal, moderately or severely reduced); supporting measures: E-point septal separation above about 7-10 mm suggests reduced ejection fraction; mitral annular plane systolic excursion below about 8-10 mm.",
+        "RV: RV:LV basal diameter ratio above 1 in the apical view, septal flattening (D-shape) in short axis, TAPSE below 17 mm, McConnell's sign (apical sparing) in acute pulmonary embolism.",
+        "Pericardium: effusion size and signs of tamponade: right atrial systolic collapse, right ventricular diastolic collapse, plethoric non-collapsing IVC, respiratory variation in mitral inflow. Tamponade remains a clinical diagnosis supported by echo.",
+        "Stroke volume: LVOT diameter (parasternal long axis) and velocity-time integral (apical five-chamber); normal VTI about 18-22 cm; track change with passive leg raise or fluid.",
+        "Left-sided filling: E/e' ratio and B-lines; advanced measures belong to a higher competence level.",
+        "IVC pitfalls: measure 1-2 cm from the right atrial junction in long axis, avoid mistaking the aorta, beware translational movement; values are unreliable with high PEEP, strong inspiratory effort, raised intra-abdominal pressure, RV failure and tricuspid regurgitation.",
+        "Venous congestion: VExUS grading combines IVC of 2 cm or more with hepatic vein, portal vein (pulsatility over 30% mild, 50% or more severe) and intrarenal venous Doppler patterns; associated with AKI after cardiac surgery.",
+        "Peri-arrest use: only during the 10-second rhythm check, with a pre-positioned probe and a dedicated operator; findings are tamponade, severe hypovolaemia, gross RV dilatation, cardiac standstill.",
+        "Transoesophageal echo in ICU and theatre gives better windows in ventilated, post-surgical and prone patients."
+      ]
+    },
+    {
+      "h": "Abdomen, neuro, vascular and anaesthetic applications",
+      "table": {
+        "head": ["Application", "Technique / threshold", "Caveats"],
+        "rows": [
+          ["FAST / eFAST", "Four abdominal-pericardial windows plus pleura; free fluid appears first in Morison's pouch or pelvis; roughly 200 mL or more needed for detection", "Poor for retroperitoneal, hollow viscus and solid organ injury without haemoperitoneum; repeat scans increase yield; does not replace CT in the stable patient"],
+          ["Optic nerve sheath diameter", "Linear probe on closed lid, ophthalmic preset; measure 3 mm behind the globe, average of two planes each eye", "Cut-offs 5.0-6.0 mm reported; good to rule out when small; not a substitute for invasive monitoring"],
+          ["Transcranial Doppler", "Middle cerebral artery velocities, pulsatility index; vasospasm (Lindegaard ratio above 3), circulatory arrest pattern", "Needs phased-array probe and acoustic window; skill intensive"],
+          ["DVT", "Compression at common femoral (including saphenous junction) and popliteal veins", "Calf and iliac thrombi missed; repeat in a week if suspicion persists"],
+          ["Vascular access", "Pre-scan for patency and anatomy; real-time in-plane or out-of-plane needle guidance; confirm wire in vein; post-procedure lung sliding", "Subclavian and femoral veins, arterial lines and difficult peripheral access also benefit"],
+          ["Gastric ultrasound", "Antrum in right lateral position: Perlas grade 0-2; cross-sectional area estimates volume; above about 1.5 mL/kg or solid content = high aspiration risk", "Unreliable after gastric surgery; needs practice"],
+          ["Airway", "Identify cricothyroid membrane before difficult airway management; confirm tracheal intubation (single air-mucosa interface); predict stridor; guide percutaneous tracheostomy", "Complements capnography, never replaces it"],
+          ["Renal and bladder", "Hydronephrosis, bladder volume, catheter position", "Mild pelvicalyceal dilatation is non-specific"]
+        ]
+      }
+    },
+    {
+      "h": "Integrating POCUS into clinical reasoning",
+      "list": [
+        "Use it to test a hypothesis generated at the bedside: pre-test probability matters. A B-profile in a febrile patient with focal consolidation elsewhere is not heart failure.",
+        "Whole-body protocols for the unstable patient combine heart, lungs, IVC, abdomen and veins in under 10 minutes; in peri-operative practice the same approach works for unexplained hypotension or hypoxaemia.",
+        "Document: indication, views obtained, findings, limitations, action taken; store images. A focused scan report must state that it is not a comprehensive study.",
+        "Sources of error: over-interpretation by novices, incidental findings, anchoring on one sign, poor image quality, and failure to repeat after intervention.",
+        "Evidence: POCUS improves diagnostic accuracy and speed, and procedural safety; evidence for mortality benefit from diagnostic POCUS is limited. Say this honestly."
+      ]
+    },
+    {
+      "h": "Training, credentialing and governance",
+      "list": [
+        "Competence levels: basic (focused, rule-in questions) and advanced (quantitative haemodynamics, comprehensive echo). International statements (ESICM, SCCM, ASE, WINFOCUS) and structured programmes (for example the UK Intensive Care Society FUSIC modules) share a pattern: theory course, hands-on workshop, supervised logbook, triggered assessment, and ongoing practice.",
+        "Typical logbook requirements are in the range of 25-50 supervised scans per module with a spread of pathology; quote your own programme's figures rather than guessing.",
+        "Departmental programme: named ultrasound lead; curriculum mapped to the NMC postgraduate competencies; simulators and volunteer models; weekly image-review meeting; image archiving with patient identifiers; periodic audit against formal imaging; credential renewal.",
+        "Equipment governance: probe decontamination after each patient (low-level disinfectant wipes for intact skin; high-level disinfection and sterile covers for mucosal or sterile-field use), sterile gel for procedures, machine cleaning between isolation rooms, maintenance contracts.",
+        "**PC-PNDT Act 1994** (India): any place using ultrasound capable of fetal sex determination must be registered with the Appropriate Authority; each machine is registered to the premises; users are listed; machines may not be moved outside the registered premises without permission; records and declarations are required for obstetric scans. Anaesthesia and ICU machines are not exempt, so the department must hold registration, display the certificate, and keep machines within the registered location.",
+        "Medicolegal: act within your level of competence, record limitations, and refer for comprehensive imaging when findings are unexpected or outside the focused question."
+      ]
+    }
+  ],
+  "pearls": [
+    "Absent lung sliding is not pneumothorax; the lung point is.",
+    "A single B-line or two can be normal at the bases; three or more per space in two or more zones bilaterally defines interstitial syndrome.",
+    "The BLUE protocol was derived in dyspnoeic patients admitted to ICU, before treatment; it is not a general screening tool.",
+    "A negative FAST in a hypotensive trauma patient does not exclude retroperitoneal or pelvic bleeding.",
+    "IVC collapsibility is a weak predictor of fluid responsiveness in spontaneously breathing patients; do not over-sell it.",
+    "Examiners at an Indian institute expect you to mention PC-PNDT registration when you talk about buying an ultrasound machine."
+  ],
+  "guidelines": [
+    { "name": "International evidence-based recommendations for point-of-care lung ultrasound: 2025 focused update of the 2012 recommendations (Intensive Care Medicine)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42257880/" },
+    { "name": "ISCCM Guidelines for Hemodynamic Monitoring in the Critically Ill (echo and ultrasound sections)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36896359/" },
+    { "name": "ESICM guidelines on circulatory shock and hemodynamic monitoring", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41236566/" }
+  ],
+  "videos": [
+    { "title": "Lung ultrasound and the BLUE protocol", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=lung+ultrasound+BLUE+protocol+Lichtenstein+tutorial", "kind": "search" },
+    { "title": "Focused cardiac ultrasound basic views", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=focused+cardiac+ultrasound+basic+views+FUSIC+heart+tutorial", "kind": "search" },
+    { "title": "Gastric ultrasound for aspiration risk (Perlas)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+aspiration+risk+Perlas+tutorial", "kind": "search" }
+  ],
+  "reading": [
+    "Lichtenstein DA, Meziere GA. Relevance of lung ultrasound in the diagnosis of acute respiratory failure: the BLUE protocol. Chest 2008",
+    "Volpicelli G et al. International evidence-based recommendations for point-of-care lung ultrasound. Intensive Care Medicine 2012",
+    "Perera P et al. The RUSH exam: rapid ultrasound in shock in the evaluation of the critically ill. Emergency Medicine Clinics of North America 2010",
+    "BJA Education: lung ultrasound in critical care; focused cardiac ultrasound in anaesthesia; gastric ultrasound",
+    "Miller's Anesthesia, chapters on perioperative echocardiography and point-of-care ultrasound"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the BLUE protocol.",
+      "framework": "Origin and purpose, scanning points, the profiles and their diagnoses, accuracy and limitations.",
+      "answer": [
+        "BLUE stands for Bedside Lung Ultrasound in Emergency; Lichtenstein and Meziere published it in Chest in 2008 for the immediate diagnosis of acute respiratory failure.",
+        "It examines standard points on each hemithorax, two anterior and the posterolateral PLAPS point, and adds a venous scan of the legs when needed.",
+        "It combines three things: lung sliding, the artefact pattern (A-lines or B-lines), and the presence of consolidation or effusion.",
+        "A B profile, bilateral anterior B-lines with sliding, indicates pulmonary oedema.",
+        "An A profile leads to a search for DVT: with DVT it suggests pulmonary embolism; without DVT but with posterolateral consolidation or effusion it suggests pneumonia; with nothing, COPD or asthma.",
+        "B-lines without sliding, asymmetry between sides, or anterior consolidation also indicate pneumonia.",
+        "A-lines without sliding plus a lung point indicate pneumothorax.",
+        "In the original study the overall accuracy was about 90%; it takes a few minutes, but it was validated in a selected ICU population, it does not cover rare or multiple diagnoses, and it depends on the operator."
+      ],
+      "pitfalls": [
+        "Saying absent sliding alone diagnoses pneumothorax.",
+        "Presenting it as replacing clinical assessment or CT pulmonary angiography."
+      ],
+      "followups": [
+        "How do you distinguish ARDS from cardiogenic oedema on ultrasound?",
+        "What is the lung ultrasound score?",
+        "What is the FALLS protocol?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Thirty minutes after a right subclavian line insertion in a ventilated patient, airway pressures rise and blood pressure falls. How can ultrasound help you, and what are its pitfalls?",
+      "framework": "Immediate clinical action, targeted scan sequence, interpretation with pitfalls, treatment and confirmation.",
+      "answer": [
+        "My first thought is tension pneumothorax; I increase oxygen, examine the chest and prepare for decompression while a colleague brings the ultrasound.",
+        "With a linear probe on the right anterior chest in the second to fourth spaces I look for lung sliding; I compare with the left.",
+        "If sliding and B-lines are present, pneumothorax is excluded at that point and I look elsewhere.",
+        "If sliding is absent with only A-lines and no lung pulse, pneumothorax is likely; a lung point confirms it but may be absent in a large tension pneumothorax, so I do not wait for it in an unstable patient.",
+        "Pitfalls: absent sliding also occurs with left main bronchus intubation, mucus plugging, severe ARDS, pleural adhesions and apnoea; subcutaneous emphysema blocks the view.",
+        "I then decompress and insert a chest drain, and confirm return of sliding.",
+        "With the same machine I check the heart for tamponade from a wire or dilator injury, the pleura for haemothorax, and the IVC.",
+        "Afterwards I reflect that ultrasound guidance for the insertion and a post-procedure scan would have detected this earlier."
+      ],
+      "pitfalls": [
+        "Delaying decompression for imaging in a peri-arrest patient.",
+        "Not considering haemothorax or tamponade."
+      ],
+      "followups": [
+        "What is the lung pulse?",
+        "How sensitive is a supine chest radiograph for pneumothorax?",
+        "How do you guide subclavian cannulation with ultrasound?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you set up a POCUS training and credentialing programme in this department?",
+      "framework": "Needs and scope, curriculum and levels, supervision and assessment, quality assurance, equipment and legal compliance.",
+      "answer": [
+        "I would start by defining scope: core modules for all residents and faculty in vascular access, lung, focused cardiac, eFAST, DVT, gastric and airway ultrasound, with advanced echo as an optional track.",
+        "Appoint an ultrasound lead and two or three faculty supervisors, with links to cardiology and radiology for mentoring and audit.",
+        "Structure for each module: online or classroom theory, a hands-on workshop on volunteers and simulators, then a supervised logbook with a defined minimum number of scans including abnormal cases, and a final observed assessment.",
+        "Weekly image-review meetings where stored clips are discussed, which also serves as quality assurance.",
+        "Documentation: a standard focused-scan report in the notes and archiving of images, ideally on the hospital PACS.",
+        "Equipment: at least one machine each for theatre complex, ICU and emergency, with linear, curvilinear and phased-array probes, a decontamination protocol and maintenance contract.",
+        "Legal compliance: registration of each machine and premises under the PC-PNDT Act, display of the certificate, a list of authorised users, and no movement of machines outside the registered area.",
+        "Credentials are recorded by the department, renewed with evidence of ongoing practice, and the programme is audited yearly against formal imaging and complication rates of guided procedures."
+      ],
+      "pitfalls": [
+        "A one-day workshop presented as sufficient training.",
+        "Omitting PC-PNDT compliance and image storage."
+      ],
+      "followups": [
+        "How would you assess competence objectively?",
+        "How do you handle an incidental finding outside the focused question?",
+        "How would you fund the machines?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Should gastric ultrasound be routine before anaesthesia?",
+      "framework": "What it measures and how well, where it changes decisions, limits and training, committed position.",
+      "answer": [
+        "Gastric ultrasound images the antrum to tell whether the stomach is empty, contains clear fluid or contains solid, and estimates fluid volume from the cross-sectional area in the right lateral position.",
+        "An empty antrum, or clear fluid below about 1.5 mL/kg, indicates low risk; solid content or larger volumes indicate a full stomach.",
+        "In trained hands it is accurate and reproducible, but there is a learning curve of several dozen scans and it is unreliable after gastric surgery or with a large hiatus hernia.",
+        "It should not be routine in fasted elective patients with no risk factors: pre-test probability of a full stomach is low and false positives would delay lists.",
+        "It is valuable when fasting status is uncertain or gastric emptying is unpredictable: urgent surgery, diabetes with gastroparesis, opioids, late pregnancy, trauma, and it has become especially relevant for patients on GLP-1 receptor agonists.",
+        "The result changes management: proceed, delay, or use a rapid-sequence technique with or without prior gastric drainage.",
+        "My position is selective use by trained anaesthetists, built into the departmental POCUS curriculum, with audit.",
+        "It supplements but does not replace fasting guidelines and clinical judgement."
+      ],
+      "pitfalls": [
+        "Claiming it replaces fasting history.",
+        "Not knowing the grading or threshold."
+      ],
+      "followups": [
+        "Describe the Perlas grading.",
+        "What do current guidelines say about GLP-1 agonists before anaesthesia?"
+      ]
+    }
+  ]
+}

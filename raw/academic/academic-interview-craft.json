@@ -1,0 +1,301 @@
+{
+  "id": "academic-interview-craft",
+  "domain": "academic",
+  "order": 23,
+  "title": "Interview craft for a faculty selection committee",
+  "priority": "must",
+  "summary": "Understand who sits on the committee and what each wants, present your CV and papers in two minutes, structure every answer, handle not knowing and disagreement gracefully, and arrive with the right documents and a rested mind.",
+  "highYield": [
+    "A central-institute Standing Selection Committee typically has a chairperson (the Director or an eminent nominee), two or more external subject experts, internal members such as the Dean and the head of the department, and representatives required by reservation rules (SC/ST, OBC, minority, woman), sometimes with a ministry nominee. Composition varies; do not assume.",
+    "Interviews are short, often 10 to 20 minutes. Expect one opening question, a few clinical or 'recent advances' questions from the experts, one or two on teaching, research or administration, and a closing personal question.",
+    "External experts test depth and currency; the HOD tests whether you are a safe, co-operative colleague; the Dean tests teaching and research; the Director tests vision, commitment and maturity.",
+    "The two-minute answer: **headline first** (your answer in one sentence), then three supporting points in a logical order, then a one-line close. Speak as you would to a senior colleague, not recite as to an examiner.",
+    "CV pitch: present role, training, two areas of depth with numbers, teaching, research (know every paper: your role, design, main result, limitation), and fit with this institute. Ninety seconds.",
+    "'I don't know': say so within five seconds, offer what you do know or how you would reason, and state how you would find out. Never bluff; experts wrote the papers.",
+    "Disagreeing safely: acknowledge, cite the source and year for your position, concede uncertainty, and offer to check. 'My understanding from the 2025 guideline is..., but I may not be up to date with newer data.'",
+    "Documents: call letter, application printout, photo ID, originals and self-attested copies of all certificates, medical council registration, experience certificates, **NOC from present employer** if in government or autonomous service, category or disability or EWS certificates in the prescribed format, publications, photographs.",
+    "NEIGRIHMS 2026 faculty advertisement: Assistant Professor requires a recognised MD/MS, three years of teaching or research experience after the degree, and medical council registration; read the general conditions of the current advertisement line by line.",
+    "Last 48 hours: revise your own CV, thesis and papers, the institute facts, and ten landmark trials; travel a day early; sleep."
+  ],
+  "deep": [
+    {
+      "h": "The committee: who they are and what each is looking for",
+      "table": {
+        "head": ["Member (typical)", "What they look for", "How to respond"],
+        "rows": [
+          ["Chairperson (Director or eminent academic)", "Maturity, commitment to the institute and region, vision, communication; whether you will stay and grow", "Clear, calm, institution-centred answers; know the institute's facts and plans"],
+          ["External subject experts (senior professors from other institutes)", "Depth in core anaesthesia, awareness of current guidelines and trials, honesty at the edge of knowledge, your thesis and publications", "Structured clinical answers with sources and years; admit limits; never argue for victory"],
+          ["Head of the department", "Reliability on the roster, attitude to hierarchy, skills that fill the department's gaps, whether you will be easy to work with", "Offer portfolios, not criticism; stress teamwork and clinical service"],
+          ["Dean or academic representative", "Teaching methods, assessment, curriculum (CBME), thesis guidance, research plans and ethics", "Give examples of teaching you have done; know the NMC framework and your research pipeline"],
+          ["Category, minority and women representatives; ministry or administrative nominee", "Fair process, eligibility, rule compliance; they may ask general or administrative questions", "Courtesy to every member; simple, accurate answers about documents, experience and service rules"]
+        ]
+      },
+      "list": [
+        "Marks are commonly distributed across academic record, experience, publications and interview performance according to the institute's recruitment rules; the weightings are in the rules or advertisement where disclosed. Eligibility and document scrutiny happen before or alongside the interview.",
+        "Experts are often chosen from other central institutes. Reading the recent work of likely experts is reasonable; flattering them by quoting it is not.",
+        "All members score you. Address the questioner, but include the others with eye contact when you conclude."
+      ]
+    },
+    {
+      "h": "Presenting your CV and publications",
+      "list": [
+        "**Prepare a 90-second and a 3-minute version.** Order: who I am now; training; clinical depth (two areas, with numbers from your logbook); teaching; research; why I fit this post.",
+        "**Know your thesis cold**: question, design, sample size calculation, primary outcome, result, limitation, and what you would do differently. It is the commonest source of expert questions for early-career candidates.",
+        "**For every publication**: your exact contribution (authorship criteria), the journal and its indexing, study design, main finding in one sentence, the weakest point, and whether it changed anything in practice. If you are a middle author on a paper you barely know, be ready to say what your role was.",
+        "**Numbers the panel may ask**: total publications, first or corresponding author papers, original articles versus case reports, indexing (PubMed, Scopus, Web of Science), citations or h-index if you know it accurately, ongoing projects, grants. Do not inflate; lists are verified against the application.",
+        "**Predatory journals and gift authorship** are sensitive: if any paper is in a doubtful journal, acknowledge it as a lesson rather than defend it.",
+        "**Gaps and moves**: one neutral sentence each.",
+        "**Carry**: a neat folder with reprints or first pages of key papers, the thesis summary, logbook summary, course certificates and any teaching feedback. Offer them only if asked.",
+        "**Teaching evidence**: classes taken, workshops as faculty, medical education training (for example NMC basic course or revised basic course workshop), simulation instructor experience, thesis co-guidance."
+      ]
+    },
+    {
+      "h": "Speaking structure for a two-minute answer",
+      "table": {
+        "head": ["Question type", "Structure", "Example opening"],
+        "rows": [
+          ["Clinical 'tell me about' or 'how do you manage'", "Headline; define or classify; assessment; management in priority order; what is new or controversial; close", "'The priorities are oxygenation, haemodynamic stability and source control. I would begin by...'"],
+          ["Case scenario", "Immediate safety action; call for help; simultaneous assessment and treatment; definitive plan; communication and documentation; follow-up", "'My first action is to declare the emergency and give 100% oxygen while I...'"],
+          ["Recent advance or trial", "What it is; evidence with one number; limitation; my practice; local relevance", "'The DAS 2025 guideline replaced the 2015 one; the main changes are...'"],
+          ["Opinion", "Take a position; two reasons; the strongest counter-argument; practical recommendation", "'My view is that we should, for two reasons...'"],
+          ["Administrative or set-up", "Need; people; place; equipment; protocol; training; audit", "'I would start with a baseline audit, then...'"],
+          ["Behavioural", "STAR plus learning", "'I will give you a specific example from last year...'"]
+        ]
+      },
+      "list": [
+        "**Headline first** (the 'bottom line up front' principle): if you are interrupted after fifteen seconds, the panel should already know your answer.",
+        "Signpost: 'There are three points', then deliver three. Classifications and numbered lists show an organised mind.",
+        "Commit, then qualify. 'I would use X; the alternative is Y if Z' is stronger than a survey of options.",
+        "Name sources with years; say 'I am not certain of the exact figure' rather than invent one.",
+        "Stop when you have answered. Silence after a complete answer is the panel's cue, not a gap for you to fill.",
+        "If you lose the thread, summarise what you have said so far; it buys time and looks deliberate."
+      ]
+    },
+    {
+      "h": "Handling 'I don't know', pressure and disagreement",
+      "list": [
+        "**Not knowing**: 'I am not sure about that, sir. What I do know is... and from first principles I would expect... I would check [the guideline or source] before acting.' One clean admission earns more than a minute of drift.",
+        "**Partly knowing**: say which part you are confident of and which you are reasoning.",
+        "**A run of unanswerable questions** usually means the expert is finding your ceiling, which happens to strong candidates. Stay composed; the next question is a fresh start.",
+        "**When the examiner states something you believe is outdated or wrong**: do not correct bluntly and do not capitulate. 'That was the recommendation in the earlier edition; my reading of the current one is..., though I would be glad to look at it again.' If they persist, 'I will certainly re-check that, thank you' and move on. You are being assessed on temperament as much as facts.",
+        "**When you are wrong and realise it**: 'May I correct what I said earlier?' and correct it. This is seen as a strength.",
+        "**Two experts disagree with each other**: lay out both positions with their evidence and say what you do in practice and why.",
+        "**Aggressive or interrupting style**: slow down, lower your voice, answer the question asked. Some panels deliberately test composure, which is, after all, an anaesthesiologist's core competency.",
+        "**Hypotheticals designed to trap** ('your HOD orders you to...'): patient safety, respectful dissent, documentation, escalation through proper channels.",
+        "Never say 'as I already said', never blame your training institute, never guess a dose."
+      ]
+    },
+    {
+      "h": "Presence: dress, body language, voice, and online or hybrid interviews",
+      "list": [
+        "**Dress**: formal and unremarkable. Dark suit or formal shirt and trousers with tie, or a formal sari or suit; polished shoes; neat hair; minimal fragrance and jewellery. Carry a plain folder and a pen.",
+        "**Entry and exit**: knock, greet the chairperson and the panel ('Good morning, sir, ma'am'), wait to be asked to sit, keep the folder on your lap or the table edge, thank the panel at the end, and leave without lingering.",
+        "**Posture and eyes**: sit upright and slightly forward, hands visible and still, look at the questioner while listening, widen to the panel when concluding. Nod to show you have heard the question; do not interrupt.",
+        "**Voice**: slower than feels natural, with full stops. Avoid fillers ('basically', 'actually', 'like'). English is the usual medium; switch to Hindi only if the panel does.",
+        "**Forms of address**: 'sir' or 'ma'am' is conventional in Indian committees; use it naturally, not in every sentence.",
+        "**Online or hybrid**: test the platform, camera, microphone and a backup device and connection the day before; wired or strong Wi-Fi with mobile hotspot as reserve; laptop on power; camera at eye level; light in front of you; plain background; headphones with microphone if the room echoes. Dress fully formally. Look at the camera when speaking, at the screen when listening. Keep scanned documents and your CV open in a folder for screen-sharing. Close notifications. Join 15 minutes early. If the connection drops, rejoin and apologise once, briefly; have the co-ordinator's phone number at hand. Do not read from notes; it is obvious.",
+        "**Hybrid** (some members remote): address the room, but glance at the camera when a remote member asks."
+      ]
+    },
+    {
+      "h": "Documents to carry",
+      "table": {
+        "head": ["Document", "Notes"],
+        "rows": [
+          ["Interview call letter and printout of the submitted application with fee receipt", "Two copies"],
+          ["Government photo identity (Aadhaar, passport or PAN) and recent passport photographs", "Same photograph as on the application if specified"],
+          ["Date-of-birth proof (Class 10 certificate)", "Original and self-attested copy"],
+          ["MBBS and MD degree certificates and mark sheets; internship completion; attempt certificates if asked", "Provisional certificates if the degree has not been issued, with university letter"],
+          ["Medical council registration, including additional qualification (MD) registration, valid and renewed", "State council or NMC; many candidates forget the additional-qualification entry"],
+          ["Experience certificates for senior residency or faculty service, with exact dates, designation, department and pay level, signed by the competent authority", "Eligibility (three years after MD for Assistant Professor in the 2026 NEIGRIHMS advertisement) is counted to the cut-off date in the advertisement"],
+          ["No Objection Certificate from the present employer", "Mandatory for candidates in government, semi-government or autonomous-body service; apply for it as soon as you submit the application, as it can take weeks. If it is delayed, carry proof of having applied and check the advertisement for whether it can be submitted later"],
+          ["Category certificates: SC, ST, OBC non-creamy layer (central format, current financial year), EWS (current year), PwBD", "Wrong format or expired certificates are a common reason for rejection at scrutiny"],
+          ["Publications: reprints or first pages with journal indexing proof; thesis certificate; conference presentations; awards; course and workshop certificates (BLS, ACLS, medical education technology)", "Arrange in the order listed in your application"],
+          ["Relieving or service certificate, vigilance clearance and last pay slip where applicable", "For those in regular government service"],
+          ["One complete set of self-attested photocopies in the same order, plus a spare set", "Index page on top"]
+        ]
+      },
+      "p": [
+        "Read the 'general conditions' of the specific advertisement: it states which originals are mandatory, the cut-off date for eligibility, whether travelling allowance is paid, and the consequences of missing documents. Requirements differ between recruitment cycles."
+      ]
+    },
+    {
+      "h": "The last 48 hours",
+      "list": [
+        "**T minus 48 to 24 hours**: travel to Shillong a day early (Guwahati to Shillong is about three hours by road and can be delayed by traffic, rain or landslides); locate the venue; check documents against the list; print spare copies.",
+        "**Revise only high-yield material**: your CV, thesis and every publication; the institute and department facts; your answers to 'introduce yourself', 'why here', 'what will you bring', strengths and weakness, a mistake, a conflict; ten landmark trials and the current editions of core guidelines (airway, sepsis, resuscitation, neuromuscular monitoring, fasting); three recent papers you can discuss.",
+        "**Rehearse aloud** twice with a colleague who interrupts; record one run on your phone and listen for speed and fillers.",
+        "**The evening before**: lay out clothes and folder, charge devices, eat lightly, no new topics after dinner, sleep seven hours.",
+        "**The morning**: light breakfast, arrive 45 to 60 minutes early for document verification, switch off the phone, be courteous to office staff and fellow candidates (people notice), avoid comparing notes in the waiting room.",
+        "**In the room**: breathe out slowly before entering; listen to the whole question; headline first; stop when done.",
+        "**Afterwards**: note the questions asked while they are fresh (useful for you and for colleagues), do not contact panel members, and wait for the official result."
+      ]
+    }
+  ],
+  "pearls": [
+    "The interview is a conversation between future colleagues; candidates who behave like examinees score lower than those who behave like junior consultants.",
+    "Headline first: the answer in the first sentence.",
+    "The NOC and the correct-format category certificate lose more candidates than any viva question.",
+    "Know your own papers better than any textbook topic; it is the one area where you should be the expert in the room.",
+    "One honest 'I don't know' is free; a bluff costs the whole interview.",
+    "Arrive in Shillong the day before; hill roads do not respect interview schedules."
+  ],
+  "guidelines": [
+    { "name": "NEIGRIHMS: Detailed advertisement for faculty posts 2026 (eligibility, experience and general conditions)", "year": "2026", "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Detailed%20Advertisment%20Faculty%20posts%20-%202026.pdf" },
+    { "name": "NEIGRIHMS: About the institute", "year": "2020", "url": "https://neigrihms.gov.in/readmore_Eng.html" }
+  ],
+  "videos": [
+    { "title": "Faculty interview tips for Assistant Professor posts at AIIMS-type institutes", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=assistant+professor+faculty+interview+AIIMS+selection+committee+tips+medical", "kind": "search" },
+    { "title": "How to structure interview answers and handle questions you cannot answer", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=how+to+structure+interview+answers+handle+questions+you+do+not+know+medical+consultant+interview", "kind": "search" }
+  ],
+  "reading": [
+    "The current NEIGRIHMS faculty recruitment advertisement and its general conditions (official website)",
+    "The institute's recruitment rules for faculty posts, where published, for marks distribution and experience counting",
+    "ICMJE Recommendations: defining the role of authors and contributors (to answer authorship questions)",
+    "Minto B. The Pyramid Principle (answer-first communication)",
+    "Your own application form, thesis and publications"
+  ],
+  "questions": [
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Take us through your CV in two minutes.",
+      "framework": "Present, past, future. Two areas of depth with numbers, teaching, research, fit. Do not read the document aloud.",
+      "answer": [
+        "I am currently [post] at [institute], where I work mainly in [areas] and share responsibility for [duty].",
+        "I completed MBBS at [X] and MD Anaesthesiology at [Y] in [year]; my thesis was on [topic] and showed [one-line result].",
+        "Since then I have had [N] years of senior residency or faculty experience, including [rotations], which meets the experience requirement for this post.",
+        "Clinically my strongest areas are [A], where I have [numbers], and [B], where I [ran or helped start a service].",
+        "In teaching, I take [classes] for residents and undergraduates, have been faculty at [workshops], and have completed [medical education training].",
+        "I have [N] publications, [n] as first author, in indexed journals; the most relevant is [paper], and I have [project] in progress.",
+        "These fit what this department does in [specific service], which is why I have applied here."
+      ],
+      "pitfalls": [
+        "Chronological recital from school.",
+        "Not knowing your own publication count or journal names.",
+        "Running to five minutes."
+      ],
+      "followups": [
+        "Tell us about your thesis. What was the sample size based on?",
+        "What exactly was your role in this paper?",
+        "Why is there a gap between these two posts?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell us about your most important publication.",
+      "framework": "Why the question mattered, design, main result with a number, limitation, your role, what followed from it.",
+      "answer": [
+        "My most important paper is [title] in [journal, year], on which I was [first or corresponding author].",
+        "The question arose from [clinical problem in our unit].",
+        "It was a [design] in [N] patients comparing [intervention] with [control]; the primary outcome was [outcome].",
+        "We found [result with absolute figures and confidence interval or p value].",
+        "The main limitations were [single centre, sample size, lack of blinding], which I would address by [improvement].",
+        "My role was [concept, protocol, data collection, analysis, drafting].",
+        "It led to [a change in departmental protocol / a follow-up study / a presentation], and it taught me [one research lesson]."
+      ],
+      "pitfalls": [
+        "Choosing a paper you did not really write.",
+        "No numbers.",
+        "Overstating the impact."
+      ],
+      "followups": [
+        "How did you calculate the sample size?",
+        "Which statistical test did you use and why?",
+        "Is that journal indexed?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "(An expert says:) I think you are wrong. Cricoid pressure is mandatory in every rapid sequence induction. Do you disagree with me?",
+      "framework": "Acknowledge, state your position with source and year, concede uncertainty, give your practice, defer gracefully if pressed.",
+      "answer": [
+        "Sir, I understand that position; it is how I was first taught, and it remains part of many departmental protocols.",
+        "My understanding of the current evidence is that the benefit is unproven: the IRIS trial in 2019 could not show that a sham procedure was non-inferior for aspiration, and laryngoscopy was more difficult with cricoid pressure.",
+        "Current airway guidance in the DAS tradition treats it as something that may be applied by a trained assistant and must be released if it impedes laryngoscopy or ventilation, rather than as an absolute requirement; I would check the exact wording of the 2025 edition before quoting it.",
+        "In my practice I apply it when a trained assistant is available in high-risk cases, and I have a low threshold to release it.",
+        "I accept that practice varies between institutions, and I would follow the department's protocol here.",
+        "If there is newer evidence I have missed, I would be glad to read it."
+      ],
+      "pitfalls": [
+        "Flatly saying 'Yes, I disagree, you are wrong'.",
+        "Immediately abandoning a correct position.",
+        "Quoting trial details you are not sure of."
+      ],
+      "followups": [
+        "So will you teach residents to apply it or not?",
+        "What force is recommended?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "(After three questions you could not answer:) You do not seem to know much about this. How will you teach postgraduates?",
+      "framework": "Stay calm, accept the gap without collapsing, show how you handle not knowing as a teacher, redirect to strengths.",
+      "answer": [
+        "Sir, I accept that I could not answer those questions fully, and I will read them up.",
+        "I would rather say I do not know than give you an unsafe guess; I hold the same standard in theatre.",
+        "As a teacher, I tell residents when I am unsure, look it up with them, and come back the next day; I think that models the right behaviour.",
+        "There are areas where I am confident and have taught regularly, for example [your areas], and I prepare thoroughly for any topic I am assigned.",
+        "A department also teaches as a team; my role would be to contribute my strengths and learn from seniors in the areas where I am weaker.",
+        "I would be grateful for the opportunity to do that here."
+      ],
+      "pitfalls": [
+        "Becoming defensive or visibly upset.",
+        "Excuses ('this was not in my syllabus').",
+        "Over-apologising."
+      ],
+      "followups": [
+        "Which topic would you choose to be examined on?",
+        "How do you keep yourself updated?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 1,
+      "q": "You are working in a government institute. Have you brought a No Objection Certificate? What is your notice period?",
+      "framework": "Factual, documented, no drama.",
+      "answer": [
+        "Yes, I applied through proper channel and I have the NOC from my present employer, dated [date]; here is the original and a copy.",
+        "[If not yet issued:] I applied for it on [date] and have the acknowledged copy of my request; I expect it by [date] and will submit it as the advertisement permits.",
+        "My notice period is [duration] under my present service rules, so I could join by [date].",
+        "I have no bond obligation [or: I have a bond until [date], and I have clarified the terms for release].",
+        "There is no vigilance or disciplinary case pending against me.",
+        "All my experience certificates carry exact dates and are signed by the competent authority."
+      ],
+      "pitfalls": [
+        "Not having applied through proper channel.",
+        "Vague answers about bonds or joining time."
+      ],
+      "followups": [
+        "Does your experience meet the three-year requirement on the cut-off date?",
+        "Is your additional qualification registered with the medical council?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Do you have any questions for us?",
+      "framework": "One or two questions about the work and the department's direction; nothing about pay or leave; a gracious close.",
+      "answer": [
+        "Thank you, I have two brief questions.",
+        "First, what would the department most like a new Assistant Professor to take responsibility for in the first year?",
+        "Second, as the cancer centre and the critical care block expand, are there plans for dedicated subspecialty rosters in anaesthesia, such as onco-anaesthesia or critical care?",
+        "[Alternative:] What support does the institute offer new faculty for intramural research grants and medical education training?",
+        "[If the panel is clearly short of time:] My questions about the department have been answered during the interview, thank you.",
+        "Thank you for the opportunity to be interviewed; I would be glad to serve this institute."
+      ],
+      "pitfalls": [
+        "Asking about salary, quarters, leave or private practice.",
+        "Asking something answered on the website.",
+        "A long question that becomes a speech."
+      ],
+      "followups": [
+        "When could you join?",
+        "Is there anything you wish we had asked you?"
+      ]
+    }
+  ]
+}

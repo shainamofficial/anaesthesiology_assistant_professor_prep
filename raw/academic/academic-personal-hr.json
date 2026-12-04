@@ -1,0 +1,296 @@
+{
+  "id": "academic-personal-hr",
+  "domain": "academic",
+  "order": 22,
+  "title": "Personal and behavioural questions",
+  "priority": "must",
+  "summary": "These questions test judgement, insight and whether colleagues could work with you for twenty years: answer with prepared, true, specific stories in a fixed structure, and finish each with what you learned.",
+  "highYield": [
+    "Prepare six to eight true stories from your own career (a conflict, a mistake, a difficult trainee, a leadership moment, a failure, an achievement, an ethical dilemma, a time you changed your mind). Each can answer several questions.",
+    "**STAR**: Situation (two sentences), Task (your responsibility), Action (what you did, in first person), Result (outcome with a number if possible) and add **L** for Learning or **R** for Reflection. Spend most of the time on Action and Learning.",
+    "'Introduce yourself' is a 90-second professional summary: present role, training path, two areas of depth with evidence, one line on teaching and research, and why you are here. No school marks, no family history unless asked.",
+    "Strengths: choose two that the job needs, each with evidence. Weakness: a real, non-fatal one with what you are doing about it. Never 'I work too hard' and never a clinical safety weakness.",
+    "'Why academics?': teaching multiplies your effect, complex cases, questions you want to answer, team practice. Do not denigrate private practice; the panel may have friends and family in it.",
+    "Conflict answers: separate the person from the problem, speak privately, listen first, focus on the patient's interest, find a workable option, escalate only if needed, and repair the relationship afterwards.",
+    "Mistake answers: choose a real error with a recoverable outcome; describe immediate patient care, disclosure, reporting, what you personally changed and what the system changed. Never blame a junior or a nurse.",
+    "Difficult resident: diagnose before you treat (knowledge, skill, attitude, health, personal circumstances), early private feedback, written plan, mentor, document, follow up, escalate through the HOD if patient safety or professionalism is at stake.",
+    "'If not selected?': I will ask for feedback, continue to strengthen [specific areas], and apply again; my commitment to academic anaesthesia does not depend on today's result.",
+    "Always have two questions for the panel, about the work, not about leave or pay."
+  ],
+  "deep": [
+    {
+      "h": "What the panel is assessing",
+      "list": [
+        "**Self-awareness**: can you describe yourself accurately, including limits?",
+        "**Judgement under pressure**: do you put patient safety first without wrecking relationships?",
+        "**Teamwork and hierarchy**: can you disagree with a senior respectfully and take direction from a head of department?",
+        "**Integrity**: do you own mistakes, disclose, and report?",
+        "**Stability and commitment**: will you stay, especially at an institute far from the metros?",
+        "**Communication**: can you answer in two minutes with a beginning, middle and end?",
+        "Behavioural questions ('tell us about a time when...') assume that past behaviour predicts future behaviour; situational questions ('what would you do if...') test reasoning. The same structure serves both.",
+        "Honesty matters practically: panel members talk to your previous HOD. A polished invented story that contradicts your referee is fatal."
+      ]
+    },
+    {
+      "h": "Answer frameworks",
+      "table": {
+        "head": ["Framework", "Steps", "Use for"],
+        "rows": [
+          ["STAR(L)", "Situation, Task, Action, Result, Learning", "Any 'tell us about a time' question"],
+          ["CAR", "Context, Action, Result", "Shorter version when time is tight"],
+          ["Present-Past-Future", "What I do now, how I got here, what I want to do here", "'Introduce yourself', 'take us through your CV'"],
+          ["SPIES", "Seek information, Patient safety, Initiative (what I can do myself), Escalate, Support", "Colleague-in-difficulty and professionalism dilemmas"],
+          ["Rule of three", "Three points, each one sentence plus an example", "Strengths, 'why this institute', 'why academics'"],
+          ["Feedback models: Pendleton, SBI (situation-behaviour-impact)", "Learner's view first; describe behaviour and its effect, not character", "Difficult resident, giving feedback"],
+          ["Interest-based negotiation", "Separate people from problem; interests, not positions; options; objective criteria", "Conflict with a surgeon or colleague"]
+        ]
+      },
+      "p": [
+        "Timing: a behavioural answer should take 90 to 120 seconds. Situation and Task together should take no more than 20 seconds; candidates commonly spend a minute on background and run out of time before the action."
+      ]
+    },
+    {
+      "h": "Sample answers to personalise: about you",
+      "list": [
+        "**Introduce yourself**: 'Good morning. I am Dr [Name], currently [Senior Resident / Assistant Professor] in anaesthesiology at [Institute]. I did my MBBS at [X] and MD at [Y] in [year], followed by [N] years of senior residency with rotations through [neuro, cardiac, ICU, pain]. My main clinical interests are [A] and [B]; for example I have [number] of [procedures], and I ran [service or workshop]. I enjoy teaching: I have [taught on courses / been thesis co-guide for N residents]. I have [N] publications, including [one line on the best one]. I am applying here because [one sentence specific to the institute], and I would like to contribute to [one thing].'",
+        "**Strengths**: 'Two that are relevant. First, I stay calm and organised in crises; during [incident] I [action], and the team asked me to lead our crisis-simulation sessions afterwards. Second, I finish what I start: [audit, thesis guidance or project] was completed and [published or implemented].'",
+        "**Weakness**: 'I tend to take on tasks myself rather than delegate, which worked as a resident but does not scale. Over the last year I have deliberately assigned parts of [project] to juniors with check-in dates, and the last audit was completed largely by them.' Other honest options: limited formal training in statistics (and the course you have enrolled in), limited administrative experience, discomfort with public speaking early on, not yet fluent in the local language.",
+        "**Why academics rather than private practice**: 'Three reasons. I like teaching, and a teacher's effect is multiplied through every resident. The cases that interest me, [complex airway, onco, critical care], come to institutes. And I have questions I want to answer through research, which needs an ethics committee, colleagues and protected time. Private practice has its own strengths, particularly efficiency, and I respect colleagues who choose it; it is simply not where I would be most useful.'",
+        "**Work-life balance**: 'Anaesthesia has unpredictable hours, and I accept that. I manage by being fully present at work and protecting specific things outside it: [exercise, family time, a hobby]. I have seen burnout in colleagues, so I take leave when it is due and I encourage residents to do the same; a rested anaesthesiologist is safer.' If you have young children or a spouse working elsewhere, say plainly how the arrangement will work in Shillong.",
+        "**Five and ten years**: 'In five years I hope to be an Associate Professor here who has established [service], has guided several theses, holds at least one extramural grant and runs a regional course. In ten years I would like to be leading a subspecialty unit or fellowship, contributing to national guidelines or society work, and mentoring younger faculty.' Keep it inside this institute.",
+        "**If not selected**: 'I would be disappointed, because I have prepared for this institute specifically. I would ask for feedback, continue building my [publications, subspecialty training], and apply again. My plan to work in academic anaesthesia does not change.'",
+        "**Leadership style**: 'Situational. In a crisis I am directive: clear roles, closed-loop communication. In routine work I prefer to set goals, give people autonomy and review progress. With residents I try to coach rather than instruct once they are safe. I lead best by example: being on time, doing my share of difficult duties.'"
+      ]
+    },
+    {
+      "h": "Sample answers to personalise: conflict, mistakes and difficult colleagues",
+      "list": [
+        "**Conflict with a surgeon (STAR)**: 'S: A surgeon wanted to proceed with an elective thyroidectomy in a patient whom I found to have stridor on lying flat and no recent imaging. T: I was the consultant responsible for the list. A: I asked to speak to him outside the theatre, explained my specific concern about losing the airway at induction, and proposed a CT and nasendoscopy that afternoon with the case first on the next list and an awake intubation plan. I spoke to the patient with him. R: Imaging showed significant tracheal narrowing; the case went ahead two days later uneventfully and he now refers such patients to the airway clinic beforehand. L: Disagreements go better when I bring a solution and a date, not only an objection, and when they happen in private.'",
+        "**Conflict with a senior in your own department**: emphasise that you first assumed the senior might know something you did not, asked for their reasoning, stated your concern with data, complied where safety was not at stake, and escalated to the HOD only when it was. Close with how the working relationship continued.",
+        "**A mistake**: 'Early in my senior residency I gave a larger dose of [drug] than intended because two syringes of the same size were unlabelled on my tray. The patient had transient [effect], which I recognised and treated, and recovered fully. I informed my consultant immediately, we explained to the patient, and I filed an incident report. Personally, I now label every syringe at the time of drawing up without exception. For the department, I presented it at M&M and we introduced pre-printed colour-coded labels in that theatre block. What I learned is that I am as error-prone as anyone and that systems, not vigilance alone, prevent repetition.' Use your own true event.",
+        "**A difficult resident**: 'A second-year resident was repeatedly late and unprepared. I met him privately, described the specific instances and their effect on the team, and asked what was happening. He was struggling after a family bereavement and was sleeping poorly. We agreed a written plan with clear expectations, I arranged a temporary lighter duty block through the HOD and suggested counselling, and I met him fortnightly. Within two months his attendance was normal. I learned to ask before I judge, and to document.' For a resident who is unsafe or dishonest, the answer must add: direct supervision immediately, formal reporting to the HOD and PG committee, remediation plan with defined review, and that patient safety outranks loyalty.",
+        "**An unethical request** (for example, to alter a record or to add your name to a paper you did not work on): decline politely and privately, explain why, offer an acceptable alternative, document, and escalate if pressed.",
+        "**Criticism from a senior in public**: 'I would not respond in the moment beyond acknowledging it; later I would ask privately for specifics, accept what is valid, and clarify what is not.'"
+      ]
+    },
+    {
+      "h": "Questions specific to this posting",
+      "list": [
+        "**'You are from outside the North-East; will you stay?'** Give concrete evidence: family agreement, spouse's work plan, children's schooling, previous hill or remote postings, a research interest tied to the region. Avoid 'I love the mountains'.",
+        "**'You are from this region; why should we not prefer an outside candidate with more exposure?'** Emphasise training received elsewhere, understanding of language and culture, long-term retention, and specific skills.",
+        "**'How will you communicate with patients who speak only Khasi or Garo?'** Interpreters, translated leaflets, learning key phrases, involving nursing colleagues, and respect for family decision-making structures.",
+        "**'You have applied to other institutes too?'** Answer truthfully: 'Yes, I have applied where there are openings in central institutes, and this is the one I would choose because...'",
+        "**'There is a gap in your CV / you changed jobs after a year.'** State the reason in one neutral sentence and what you did in that time.",
+        "**'Your publications are few.'** Agree, explain the clinical load of your previous post without excuse, and state what is submitted, under review and planned.",
+        "**'Would you accept a contractual or ad hoc appointment?'** Know your own answer beforehand."
+      ]
+    },
+    {
+      "h": "Questions to ask the panel, and what not to do",
+      "list": [
+        "Good questions (pick two): 'What would the department most like a new Assistant Professor to take on in the first year?'; 'Are there plans for subspecialty theatres or services as the cancer centre and critical care block expand?'; 'What support exists for new faculty to obtain intramural research funding?'; 'How is faculty development in medical education organised here?'",
+        "If everything has been covered: 'Thank you, my questions about the department's priorities have been answered during the interview.'",
+        "Do not ask about salary, leave, quarters, private practice, or transfer; these are in the rules or for the administration after selection.",
+        "Do not run down your present institute, HOD or colleagues, whatever the provocation.",
+        "Do not memorise answers word for word; memorise the structure and the facts. Rehearse aloud with a senior who will interrupt you.",
+        "Do not lie about numbers, authorship or experience. 'I have assisted but not done it independently' is a respectable answer.",
+        "If a question is inappropriate (marital plans, religion), answer briefly and neutrally and move to your professional commitment; this is not the moment to argue."
+      ]
+    }
+  ],
+  "pearls": [
+    "The best behavioural answers are small, specific and true; grand generalities sound rehearsed.",
+    "Use 'I' for actions and 'we' for results.",
+    "Every story needs a last sentence beginning 'What I learned was...'.",
+    "For any dilemma, say 'patient safety first' early, then show you can also protect the relationship.",
+    "Prepare your weakness and your mistake in advance; these are the two answers candidates improvise badly.",
+    "Silence for three seconds before answering reads as thoughtfulness, not ignorance."
+  ],
+  "guidelines": [
+    { "name": "NEIGRIHMS: Detailed advertisement for faculty posts 2026 (eligibility and general conditions)", "year": "2026", "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Detailed%20Advertisment%20Faculty%20posts%20-%202026.pdf" }
+  ],
+  "videos": [
+    { "title": "STAR method for behavioural interview questions", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=STAR+method+behavioural+interview+answers+examples", "kind": "search" },
+    { "title": "Medical consultant and faculty interview: personal questions", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=medical+consultant+interview+tell+me+about+yourself+strengths+weaknesses+conflict", "kind": "search" }
+  ],
+  "reading": [
+    "Fisher R, Ury W. Getting to Yes (interest-based negotiation)",
+    "Stone D, Patton B, Heen S. Difficult Conversations",
+    "BJA Education and Anaesthesia articles on human factors, feedback and the trainee in difficulty",
+    "Association of Anaesthetists guidance on fatigue, wellbeing and supporting colleagues after adverse events",
+    "Your own CV, logbook and last three years of appraisal or feedback forms: the source material for every story"
+  ],
+  "questions": [
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Please introduce yourself.",
+      "framework": "Present, past, future in 90 seconds: current role, training, two areas of depth with evidence, teaching and research in one line each, why here.",
+      "answer": [
+        "Good morning, I am Dr [Name], presently [post] in the Department of Anaesthesiology at [Institute].",
+        "I graduated from [college] and completed MD Anaesthesiology at [institute] in [year], followed by [N] years as senior resident with rotations in [areas].",
+        "My clinical interests are [A] and [B]; I have [specific evidence: numbers, a service you ran].",
+        "I have been involved in teaching [undergraduates, residents, nurses] and have been [co-guide, course instructor].",
+        "I have [N] publications, the most relevant being [one line], and I am currently working on [project].",
+        "I am applying to NEIGRIHMS because [one specific reason], and I hope to contribute to [one specific thing].",
+        "Outside work I [one human detail: trek, play football, sing], which keeps me balanced."
+      ],
+      "pitfalls": [
+        "Starting from school and running for four minutes.",
+        "Reciting the CV in chronological detail the panel can already read.",
+        "No mention of why this post."
+      ],
+      "followups": [
+        "Tell us more about [the interest you named].",
+        "Why did you leave your previous post?",
+        "Which of your publications are you most proud of?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "What are your strengths and your weaknesses?",
+      "framework": "Two job-relevant strengths with evidence; one genuine, improvable weakness with the remedy in progress.",
+      "answer": [
+        "Two strengths that matter for this post.",
+        "First, [clinical composure / teaching / organisation]: for example [20-second story with a result].",
+        "Second, [follow-through / teamwork / attention to detail]: for example [evidence].",
+        "My main weakness is [a real one: reluctance to delegate, limited statistics training, limited administrative exposure, hesitation in saying no].",
+        "It has affected me in [brief example].",
+        "I am addressing it by [specific action already begun: a course, a habit, a mentor], and [early result].",
+        "I expect an Assistant Professor's role to test exactly this, and I would welcome feedback on it."
+      ],
+      "pitfalls": [
+        "Disguised strengths ('perfectionist', 'workaholic').",
+        "A weakness that disqualifies you (unsafe, dishonest, cannot work in teams).",
+        "No evidence for strengths."
+      ],
+      "followups": [
+        "How would your present HOD describe you?",
+        "What do your residents say about you?",
+        "Tell us about a time that weakness caused a problem."
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "Tell us about a mistake you made and what you learned from it.",
+      "framework": "STAR plus learning. Real event, recoverable outcome, your responsibility owned, disclosure and reporting, personal and system change.",
+      "answer": [
+        "I will describe a medication error from my [year] of senior residency.",
+        "Situation: during a busy list I had two unlabelled syringes of the same size on my tray and gave [drug] instead of [drug].",
+        "I recognised it within a minute from [sign], treated [effect], called my consultant, and the patient recovered without lasting harm.",
+        "We explained to the patient and family what had happened, and I documented it and submitted an incident report.",
+        "Personally I changed my practice: every syringe labelled at the time of drawing up, a fixed tray layout, and reading the ampoule aloud.",
+        "I presented it at our M&M, and the department introduced pre-printed colour-coded labels in that block.",
+        "What I learned is that being careful is not a system; I now teach residents the same habits from their first week, and I am more understanding when a junior reports an error."
+      ],
+      "pitfalls": [
+        "Claiming you have never made a mistake.",
+        "Choosing a trivial non-mistake, or one with catastrophic harm.",
+        "Blaming workload, nurses or juniors."
+      ],
+      "followups": [
+        "Did you tell the patient?",
+        "Was any action taken against you?",
+        "What would you do if a resident hid a similar error?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "Tell us about a time you had a disagreement with a surgeon or a senior colleague. How did you handle it?",
+      "framework": "STAR. Private conversation, specific concern, proposed alternative, patient kept at the centre, relationship preserved.",
+      "answer": [
+        "Situation: [one sentence: who, what case, what the disagreement was].",
+        "My responsibility was the patient's safety under anaesthesia and the running of the list.",
+        "I asked to speak away from the patient and juniors, and first asked for his reasoning in case I had missed something.",
+        "I then stated my specific concern with the findings, and what I needed to be comfortable: [investigation, optimisation, different timing or technique].",
+        "I offered a practical alternative with a date, and we explained the plan to the patient together.",
+        "Result: [what happened], and our working relationship [continued or improved; example].",
+        "I learned that most conflicts dissolve when the other person sees that I am trying to get the operation done safely, not to stop it; and when it cannot be resolved, I involve my HOD early rather than argue."
+      ],
+      "pitfalls": [
+        "A story in which you were simply right and the other person a fool.",
+        "Public confrontation.",
+        "Giving in on a real safety issue to keep the peace."
+      ],
+      "followups": [
+        "What if he had refused and insisted you proceed?",
+        "Have you ever been wrong in such a disagreement?",
+        "How do you handle disagreement with your own HOD?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you deal with a postgraduate resident who is underperforming?",
+      "framework": "Diagnose, private feedback, plan, support, document, review, escalate if safety or professionalism is involved.",
+      "answer": [
+        "I would first gather facts from more than one source, because a single bad day or a personality clash is not underperformance.",
+        "I would meet the resident privately and early, describe specific observed behaviours and their impact, and ask for their view.",
+        "I try to identify the cause: knowledge gap, skill gap, attitude, health including sleep, depression or substance use, language or cultural adjustment, or personal difficulties.",
+        "We agree a written plan with clear, achievable targets, a named mentor, appropriate supervision and a review date.",
+        "I arrange support as needed: targeted teaching, simulation, adjusted duties, counselling.",
+        "I document meetings and inform the HOD; if patient safety or integrity is in question, direct supervision starts immediately and the matter goes formally to the HOD and postgraduate committee.",
+        "At review I acknowledge improvement or move to the next step; throughout I keep it confidential and fair, because most residents in difficulty recover with early help."
+      ],
+      "pitfalls": [
+        "Jumping to punishment or to extending the course.",
+        "Ignoring it until the final examination.",
+        "Discussing the resident with other residents."
+      ],
+      "followups": [
+        "What if the resident accuses you of bias?",
+        "What if you suspect the resident is depressed?",
+        "How do you give negative feedback?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Why do you want an academic career rather than private practice, where you would earn much more?",
+      "framework": "Rule of three, positive framing, no disparagement, evidence that you have already behaved like an academic.",
+      "answer": [
+        "For me it comes down to three things.",
+        "Teaching: I enjoy it and I have seen its effect; a resident I trained in [skill] now teaches it to others.",
+        "Case mix and teamwork: the complex patients I want to look after, [examples], come to institutes, and I like working in a department where difficult cases are discussed.",
+        "Enquiry: I have questions from my clinical work that I want to study properly, and an institute gives me an ethics committee, collaborators and residents to do it with.",
+        "I have already chosen this path through [senior residency at an institute, publications, courses taught].",
+        "I respect private practice and have learned efficiency from colleagues there, but income is not my main measure, and a central institute offers stability and purpose that suit me and my family."
+      ],
+      "pitfalls": [
+        "Criticising private practitioners as unethical.",
+        "Saying 'job security' as the first reason.",
+        "No evidence of academic activity so far."
+      ],
+      "followups": [
+        "Would you leave if a corporate hospital offered three times the pay?",
+        "What have you taught in the last month?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Where do you see yourself in five years and in ten years? And what will you do if you are not selected today?",
+      "framework": "Concrete, inside this institute, tied to service, teaching and research. Then a composed, non-defensive answer on rejection.",
+      "answer": [
+        "In five years I would like to be an Associate Professor here, having established [one service] with audit data to show it works.",
+        "I would hope to have guided several theses, to run an annual regional workshop, and to hold at least one extramural grant.",
+        "In ten years I see myself leading a subspecialty unit or fellowship programme in the department, mentoring younger faculty, and contributing to national society or guideline work from the North-East.",
+        "Throughout, I want to remain a hands-on clinician; that is where my credibility as a teacher comes from.",
+        "If I am not selected, I would be disappointed, but I would ask for feedback if that is possible, keep strengthening my [research output, subspecialty training], and apply again.",
+        "My decision to work in academic anaesthesia does not depend on a single interview."
+      ],
+      "pitfalls": [
+        "'In your chair, sir' as a joke.",
+        "Plans that involve leaving for abroad or another city.",
+        "Bitterness or pleading on the 'not selected' part."
+      ],
+      "followups": [
+        "What would stop you achieving that?",
+        "Do you have any questions for us?"
+      ]
+    }
+  ]
+}

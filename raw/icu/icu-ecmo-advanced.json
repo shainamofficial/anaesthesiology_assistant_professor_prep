@@ -1,0 +1,242 @@
+{
+  "id": "icu-ecmo-advanced",
+  "domain": "icu",
+  "order": 15,
+  "title": "ECMO and advanced extracorporeal support",
+  "priority": "should",
+  "summary": "Explain VV and VA ECMO (circuit, physiology, indications, contraindications, management and complications), quote CESAR, EOLIA and the cardiogenic shock and ECPR trials, and outline plasma exchange and other blood purification with their evidence.",
+  "highYield": [
+    "ECMO is support, not treatment: it buys time for recovery, decision, durable device or transplant. **VV** supports gas exchange only; **VA** supports heart and lungs.",
+    "Circuit: drainage cannula, centrifugal pump, membrane oxygenator (polymethylpentene hollow fibres) with heat exchanger, return cannula. **Blood flow determines oxygenation; sweep gas flow determines CO2 removal.**",
+    "VV-ECMO indications (EOLIA): PaO2/FiO2 below 50 for over 3 h, below 80 for over 6 h, or pH below 7.25 with PaCO2 60 mmHg or more for over 6 h, despite optimal ventilation including prone positioning.",
+    "**CESAR (Lancet 2009)**: referral to an ECMO centre improved 6-month survival without severe disability (63% versus 47%); only 75% of the referred group received ECMO.",
+    "**EOLIA (NEJM 2018)**: 60-day mortality 35% versus 46% (p 0.09), stopped early, 28% rescue crossover; Bayesian reanalysis indicates a high probability of benefit.",
+    "VA-ECMO: refractory cardiogenic shock, ECPR, massive pulmonary embolism, poisoning, post-cardiotomy failure, bridge to transplant or device. **ECLS-SHOCK (2023)**: routine early VA-ECMO in infarct-related shock did not reduce 30-day mortality.",
+    "Peripheral VA problems: increased LV afterload and distension, **differential hypoxia (Harlequin or North-South syndrome)** monitored at the right hand, and leg ischaemia prevented by a distal perfusion cannula.",
+    "Complications: bleeding (commonest), thrombosis, haemolysis, infection, neurological injury (intracranial haemorrhage, stroke), limb ischaemia, air embolism, circuit failure.",
+    "Anticoagulation: unfractionated heparin titrated to anti-Xa about 0.3-0.7 IU/mL or aPTT about 1.5-2.5 times baseline (ACT 180-220 s where used).",
+    "Plasma exchange removes large molecules (antibodies, immune complexes); ASFA 2023 category I indications include Guillain-Barre syndrome, myasthenic crisis, TTP and anti-GBM disease. SSC 2026 suggests against blood purification for sepsis."
+  ],
+  "deep": [
+    {
+      "h": "Configurations and physiology",
+      "table": {
+        "head": ["Feature", "Veno-venous", "Veno-arterial (peripheral femoro-femoral)"],
+        "rows": [
+          ["Drainage / return", "Femoral vein (tip in IVC) to internal jugular vein (tip at right atrium), or a dual-lumen jugular cannula", "Femoral vein (tip at right atrium) to femoral artery (retrograde aortic flow)"],
+          ["Supports", "Gas exchange; native heart provides circulation", "Circulation and gas exchange"],
+          ["Typical flow", "About 60-80 mL/kg/min (4-6 L/min) to exceed roughly 60% of cardiac output", "About 3-5 L/min to restore perfusion"],
+          ["Effect on heart", "Lowers pulmonary vascular resistance and RV afterload by correcting hypoxia and acidosis", "Unloads RV; **raises LV afterload**"],
+          ["Arterial saturation", "Typically 85-92% is acceptable because of mixing", "Depends on mixing point; upper body may receive deoxygenated native output"],
+          ["Specific problems", "Recirculation, refractory hypoxaemia with high cardiac output", "LV distension, differential hypoxia, limb ischaemia, arterial embolism"],
+          ["Monitoring", "Pre- and post-oxygenator gases, arterial saturation, recirculation fraction", "Right radial arterial line, pulsatility, echo for aortic valve opening, cerebral and limb NIRS, lactate"]
+        ]
+      },
+      "list": [
+        "Oxygen delivery from the membrane depends on blood flow, haemoglobin and membrane function; CO2 clearance is very efficient and depends on sweep flow, which is why low-flow devices can remove CO2 but not oxygenate.",
+        "Hybrid configurations: V-AV (adding a venous return limb for differential hypoxia), VV-A, and central cannulation (right atrium to aorta) after cardiac surgery.",
+        "Recirculation in VV: returned oxygenated blood is drained again; suspect when pre-oxygenator saturation is high and arterial saturation low; fix by repositioning cannulae and optimising flow.",
+        "Hypoxaemia on VV with adequate membrane function: increase flow, transfuse to a reasonable haemoglobin, reduce oxygen consumption (sedation, temperature control, paralysis), consider beta-blockade to reduce native cardiac output in selected cases, prone positioning on ECMO."
+      ]
+    },
+    {
+      "h": "Patient selection",
+      "list": [
+        "VV candidates: severe, potentially reversible respiratory failure: ARDS (pneumonia, influenza, COVID-19, aspiration, trauma, tropical infections), status asthmaticus with life-threatening hypercapnia, bridge to lung transplant, airway surgery or large airway obstruction, primary graft dysfunction. CESAR used a Murray lung injury score of 3 or more, or pH below 7.20.",
+        "VV relative contraindications: injurious ventilation for more than about 7 days (plateau above 30 cmH2O, FiO2 above 0.9), irreversible lung disease without transplant option, advanced malignancy, severe brain injury or intracranial haemorrhage, contraindication to anticoagulation (relative), advanced age and frailty, multi-organ failure with poor prognosis.",
+        "VA candidates: refractory cardiogenic shock (myocardial infarction, fulminant myocarditis, cardiomyopathy, post-cardiotomy, peripartum), high-risk pulmonary embolism, refractory arrhythmia, cardiotoxic poisoning (aluminium phosphide, calcium-channel blockers, local anaesthetics), profound accidental hypothermia, ECPR.",
+        "VA contraindications: unrecoverable heart without transplant or device option, severe aortic regurgitation, aortic dissection, unwitnessed or prolonged arrest, severe peripheral vascular disease (for peripheral cannulation).",
+        "Scores: RESP and PRESERVE (VV) and SAVE (VA) estimate survival and help counselling; they do not decide candidacy alone.",
+        "Timing matters more than the exact threshold: refer early, before multi-organ failure. Mobile retrieval teams cannulate at the referring hospital and transfer on ECMO.",
+        "ELSO guidance and the EOLIA criteria are the usual reference; both ESICM 2023 and ATS 2024 ARDS guidelines support VV-ECMO in selected severe ARDS at experienced centres."
+      ]
+    },
+    {
+      "h": "Evidence",
+      "table": {
+        "head": ["Trial", "Population and design", "Result"],
+        "rows": [
+          ["CESAR (2009)", "180 adults with severe respiratory failure; transfer to a single ECMO centre versus conventional care", "Survival without severe disability 63% versus 47%; criticised because the control arm had no protocolised lung-protective ventilation and not all referred patients had ECMO"],
+          ["EOLIA (2018)", "249 patients with very severe ARDS; early VV-ECMO versus conventional ventilation with rescue ECMO", "60-day mortality 35% versus 46%, relative risk 0.76, p 0.09; stopped for futility; treatment failure much lower with ECMO"],
+          ["REST (2021)", "Low-flow extracorporeal CO2 removal to allow lower tidal volumes", "No mortality benefit, fewer ventilator-free days, more serious adverse events"],
+          ["ECLS-SHOCK (2023)", "420 patients with infarct-related cardiogenic shock; early VA-ECMO versus usual care", "30-day mortality 47.8% versus 49.0%; more bleeding and vascular complications"],
+          ["ARREST (2020)", "Refractory VF out-of-hospital arrest; ECPR versus standard ACLS, single centre", "Survival to discharge 43% versus 7%"],
+          ["Prague OHCA (2022)", "Hyperinvasive approach including ECPR", "Primary outcome not significant (31.5% versus 22.0% neurologically favourable survival at 180 days)"],
+          ["INCEPTION (2023)", "Multicentre ECPR for refractory out-of-hospital arrest", "No difference in favourable neurological survival"]
+        ]
+      },
+      "p": [
+        "Reading for the viva: VV-ECMO for severe ARDS is supported by the totality of evidence (individual patient meta-analysis of CESAR and EOLIA shows lower 90-day mortality). VA-ECMO for cardiogenic shock is not supported as a routine early strategy and should be selective. ECPR works in expert systems and does not generalise automatically. Volume-outcome relationships are strong, which argues for regional centres."
+      ]
+    },
+    {
+      "h": "Daily management on ECMO",
+      "list": [
+        "Ventilation on VV ('lung rest'): EOLIA used plateau pressure 24 cmH2O or less, PEEP at least 10 cmH2O, respiratory rate 10-30/min and FiO2 0.3-0.5; the principle is to minimise driving pressure and rate while avoiding complete collapse. Prone positioning on ECMO is feasible.",
+        "Sedation: deep initially, then lighten; awake and mobilising ECMO is practised in transplant bridging.",
+        "Anticoagulation: heparin bolus at cannulation, then infusion; monitor anti-Xa or aPTT with platelets, fibrinogen (keep above about 1.5-2 g/L) and antithrombin where relevant; bivalirudin or argatroban for heparin-induced thrombocytopenia; anticoagulation can be paused for days in bleeding patients with modern coated circuits.",
+        "Transfusion: restrictive haemoglobin thresholds (about 7-8 g/dL) are increasingly used; platelets above about 50 x 10^9/L if bleeding.",
+        "Circuit checks each shift: flows and pressures (drainage pressure not more negative than about -100 mmHg; rising trans-membrane pressure suggests oxygenator clot), post-oxygenator PaO2, plasma free haemoglobin, clots at connectors, cannula sites, hand-crank and spare circuit availability.",
+        "Chatter or suck-down of the drainage line: hypovolaemia, malposition, tamponade or tension pneumothorax, coughing; reduce flow, give volume, find the cause.",
+        "Drug dosing: sequestration of lipophilic, protein-bound drugs (fentanyl, midazolam, propofol) in the circuit; use therapeutic drug monitoring for antimicrobials.",
+        "CRRT can be connected in line with the ECMO circuit (see renal topic).",
+        "VA specifics: keep the aortic valve opening and pulse pressure present; if the LV distends (pulmonary oedema, stasis, thrombus) unload with inotrope, vasodilator, intra-aortic balloon pump, microaxial pump, atrial septostomy or surgical vent; reperfuse the leg with a distal cannula and monitor with Doppler or NIRS.",
+        "Emergencies: accidental decannulation (clamp, compress, resuscitate), air entrainment (clamp, head-down, de-air), pump failure (hand-crank), oxygenator failure (change-out). On VV, pump failure means immediate return to full ventilation with 100% oxygen; on VA it is cardiac arrest."
+      ]
+    },
+    {
+      "h": "Weaning, outcomes and running a programme",
+      "list": [
+        "VV weaning: as lungs improve (compliance, radiograph, tidal volume at safe pressures), reduce sweep gas; a **sweep-off trial** with blood flow continuing for several hours on acceptable ventilator settings tests readiness; then decannulate.",
+        "VA weaning: reduce flow in steps to about 1-1.5 L/min under echo (ejection fraction, LVOT VTI above about 10-12 cm, RV function) and haemodynamic monitoring on modest inotrope doses; decannulate surgically or with closure devices.",
+        "Outcomes (ELSO registry, broadly): survival to discharge about 55-60% for adult respiratory ECMO, about 40-45% for cardiac, and about 30% for ECPR.",
+        "Long-term: survivors have neurocognitive, psychological and physical sequelae similar to other ARDS survivors; follow-up clinics are part of a programme.",
+        "Programme requirements: tertiary hospital with cardiac surgery or vascular back-up, 24-hour perfusion or ECMO specialist cover, trained intensivists and nurses at 1:1, blood bank, imaging, simulation training, written protocols, minimum annual volume (ELSO suggests at least about 6 cases a year for a centre; outcomes are better above about 20-30), ELSO registry reporting and regular morbidity review.",
+        "Indian context: ECMO is available mainly in metropolitan private and a few public centres; cost of consumables and daily ICU care is borne largely out of pocket; the ECMO Society of India and ISCCM run training. For a public institute, a hub-and-spoke referral model with clear criteria and state insurance coverage is more realistic than low-volume units everywhere.",
+        "Ethics: define goals and a time-limited trial before cannulation; plan what happens if there is no recovery and no exit ('bridge to nowhere'); involve the family and palliative care early."
+      ]
+    },
+    {
+      "h": "Plasma exchange and other blood purification",
+      "list": [
+        "Therapeutic plasma exchange (TPE) separates plasma by centrifugation or membrane filtration and replaces it. One plasma volume (roughly 40 mL/kg; estimated as 0.07 x weight x (1 - haematocrit) in litres) removes about 63% of an intravascular substance; 1-1.5 volumes per session is usual.",
+        "Replacement: 5% albumin for most; **plasma for TTP** (supplies ADAMTS13) and when coagulopathy or bleeding risk is present.",
+        "Access: dialysis catheter for membrane systems; large peripheral veins may suffice for centrifugal systems. Anticoagulation with citrate or heparin.",
+        "ASFA 2023 (ninth special issue) grades indications I-IV. Category I (first line) examples relevant to ICU: Guillain-Barre syndrome, acute myasthenia gravis, TTP, anti-GBM disease, hyperviscosity syndromes, NMDA-receptor encephalitis, acute liver failure (high-volume exchange), catastrophic antiphospholipid syndrome. Category II includes neuromyelitis optica attacks and some transplant indications. Sepsis with multi-organ failure is category III (role not established).",
+        "ANCA-associated vasculitis: the PEXIVAS trial (2020) showed no reduction in death or end-stage kidney disease, so routine use has declined.",
+        "Typical courses: GBS and myasthenia 5 exchanges over 7-14 days; TTP daily until platelets recover, with steroids, rituximab and caplacizumab.",
+        "Complications: citrate hypocalcaemia (paraesthesia, tetany, arrhythmia), hypotension, allergic reactions and TRALI with plasma, depletion coagulopathy and hypogammaglobulinaemia with albumin replacement, removal of protein-bound drugs and of IVIG or monoclonal antibodies (give them after the session), catheter complications; ACE-inhibitor-related flushing and hypotension with some systems.",
+        "Other techniques: haemoperfusion (charcoal or resin cartridges for some poisonings), cytokine adsorption (CytoSorb), polymyxin B haemoperfusion, high-volume haemofiltration, coupled plasma filtration adsorption: none has shown consistent survival benefit, and **SSC 2026 suggests against them** in sepsis. Albumin dialysis (MARS) improves biochemistry and encephalopathy without proven survival benefit.",
+        "Extracorporeal CO2 removal: not recommended outside trials after REST."
+      ]
+    }
+  ],
+  "pearls": [
+    "VV ECMO does nothing for the circulation directly; if the heart fails on VV, the patient needs conversion to a VA or hybrid configuration.",
+    "Flow for oxygen, sweep for CO2.",
+    "In femoral VA-ECMO take gases from the right radial artery; a normal sample from the femoral line can hide cerebral hypoxia.",
+    "EOLIA was 'negative' by p value but changed practice; be able to explain crossover and the Bayesian reanalysis.",
+    "ECLS-SHOCK is the reason routine VA-ECMO for infarct shock is no longer defensible.",
+    "Give IVIG after, not before, plasma exchange."
+  ],
+  "guidelines": [
+    { "name": "Extracorporeal Life Support Organization: ELSO Guidelines index", "year": "current", "url": "https://www.elso.org/ecmo-resources/elso-ecmo-guidelines.aspx" },
+    { "name": "ELSO: Management of Adult Patients Supported with Venovenous ECMO", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33965970/" },
+    { "name": "ESICM guidelines on ARDS (VV-ECMO and ECCO2R recommendations)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37326646/" },
+    { "name": "American Society for Apheresis: Guidelines on the Use of Therapeutic Apheresis in Clinical Practice, Ninth Special Issue", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37017433/" },
+    { "name": "Surviving Sepsis Campaign 2026 (blood purification and VV-ECMO statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "ECMO basics: VV versus VA, circuit and physiology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ECMO+basics+VV+vs+VA+circuit+physiology+lecture", "kind": "search" },
+    { "title": "Harlequin (North-South) syndrome on VA ECMO explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Harlequin+syndrome+north+south+VA+ECMO+explained", "kind": "search" }
+  ],
+  "reading": [
+    "Combes A et al. Extracorporeal membrane oxygenation for severe ARDS (EOLIA). NEJM 2018",
+    "Peek GJ et al. CESAR trial. Lancet 2009",
+    "Thiele H et al. Extracorporeal life support in infarct-related cardiogenic shock (ECLS-SHOCK). NEJM 2023",
+    "ELSO Red Book (Extracorporeal Life Support: The ELSO Red Book) and open ELSO guidelines",
+    "Kaplan's Cardiac Anesthesia, chapter on extracorporeal and mechanical circulatory support; BJA Education: ECMO in adults; therapeutic plasma exchange"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the difference between VV and VA ECMO, and what are the indications for each?",
+      "framework": "Circuit in one line, then compare what each supports, cannulation, indications, and the signature problems of each.",
+      "answer": [
+        "Both drain venous blood, pump it through a membrane oxygenator that adds oxygen and removes carbon dioxide, and return it; the difference is where it is returned.",
+        "In veno-venous ECMO blood returns to a central vein, so it supports gas exchange only and the patient's own heart must provide the circulation.",
+        "In veno-arterial ECMO blood returns to the arterial system, usually the femoral artery, so it supports both the circulation and gas exchange.",
+        "VV is indicated in severe reversible respiratory failure, typically ARDS meeting EOLIA criteria after optimal ventilation and proning, life-threatening asthma, and as a bridge to lung transplant.",
+        "VA is indicated in refractory cardiogenic shock, massive pulmonary embolism, cardiotoxic poisoning, hypothermic arrest and extracorporeal CPR, as a bridge to recovery, decision, device or transplant.",
+        "The characteristic problems of VV are recirculation and persistent hypoxaemia when cardiac output is high.",
+        "Those of peripheral VA are LV distension from increased afterload, differential hypoxia of the upper body, and leg ischaemia.",
+        "Both share bleeding, thrombosis, haemolysis, infection and neurological complications, and both require an experienced centre."
+      ],
+      "pitfalls": [
+        "Saying VV supports the heart.",
+        "Listing indications without the word 'reversible' or a bridging goal."
+      ],
+      "followups": [
+        "What are the EOLIA criteria?",
+        "What is Harlequin syndrome and how do you treat it?",
+        "How do you wean VV ECMO?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "EOLIA was a negative trial. Why do guidelines still recommend ECMO for severe ARDS?",
+      "framework": "State the result exactly, explain the design issues, bring in reanalysis and meta-analysis, then guideline positions and your conclusion.",
+      "answer": [
+        "EOLIA randomised 249 patients with very severe ARDS to early VV-ECMO or continued conventional ventilation; 60-day mortality was 35% versus 46%, a relative risk of 0.76 with a p value of 0.09.",
+        "It was stopped early for futility under a sequential design built to detect a 20% absolute difference, so it was underpowered for the 11% difference it found.",
+        "Twenty-eight per cent of control patients crossed over to rescue ECMO when they deteriorated; they were the sickest, and analysing them in the control arm dilutes the apparent effect.",
+        "Treatment failure, defined as death or crossover, was far lower with ECMO.",
+        "A Bayesian reanalysis showed a high posterior probability of mortality benefit under a range of priors, and an individual-patient meta-analysis with CESAR found lower 90-day mortality.",
+        "The control arm received excellent care with over 90% proned, so the comparison was fair.",
+        "On that totality ESICM 2023 recommends and ATS 2024 suggests VV-ECMO for selected severe ARDS in experienced centres, and SSC 2026 agrees.",
+        "My conclusion is that a trial can miss its p value and still be informative; ECMO is justified for patients meeting EOLIA criteria, referred early to a high-volume centre."
+      ],
+      "pitfalls": [
+        "Calling the trial positive.",
+        "Dismissing it without understanding crossover and early stopping."
+      ],
+      "followups": [
+        "What were the criticisms of CESAR?",
+        "What ventilator settings were used on ECMO in EOLIA?",
+        "Does the same reasoning apply to VA-ECMO in cardiogenic shock?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient on femoro-femoral VA ECMO for myocarditis has SpO2 99% on the left toe but 82% on the right hand, with a pulsatile arterial trace and bilateral lung infiltrates. What is happening and what will you do?",
+      "framework": "Name the phenomenon, explain the mechanism, confirm, then stepwise management.",
+      "answer": [
+        "This is differential hypoxia, also called Harlequin or North-South syndrome.",
+        "His heart is recovering and ejecting blood that has passed through diseased lungs, so it is poorly oxygenated; this native output supplies the coronaries, the right arm and the brain, while the retrograde ECMO flow oxygenates only the lower body. The two streams meet at a mixing point in the aorta.",
+        "I confirm with a right radial arterial gas, compare with post-oxygenator and femoral samples, and check cerebral oximetry.",
+        "First I improve native lung function: increase FiO2 and PEEP on the ventilator, treat pulmonary oedema with diuresis or ultrafiltration, bronchoscopy for plugs, and consider that LV distension may be the cause of the oedema and vent the LV if so.",
+        "Second I can increase ECMO flow to push the mixing point proximally, although this raises LV afterload.",
+        "If hypoxaemia persists I change the configuration: add a venous return cannula to the internal jugular to create V-AV ECMO, or convert to central cannulation or to VV if cardiac function has recovered enough.",
+        "Throughout I keep monitoring from the right arm and watch for cerebral and coronary hypoxia.",
+        "The fact that he is pulsatile is good news about the heart; this may be the moment to plan weaning from VA support."
+      ],
+      "pitfalls": [
+        "Relying on a femoral or left-sided sample.",
+        "Simply increasing ECMO flow without addressing LV distension and the lungs."
+      ],
+      "followups": [
+        "How do you recognise and manage LV distension?",
+        "How do you prevent limb ischaemia?",
+        "How do you assess readiness to wean VA ECMO?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about therapeutic plasma exchange in the ICU: principles, indications and complications.",
+      "framework": "Mechanism and kinetics, technique and replacement fluid, evidence-graded indications, complications and practical points.",
+      "answer": [
+        "Plasma exchange removes large-molecular-weight pathogenic substances such as autoantibodies, immune complexes, paraproteins and protein-bound toxins by separating and discarding plasma.",
+        "Separation is by centrifuge or by a membrane filter on a dialysis-type machine; one to one and a half plasma volumes are exchanged per session, about 40-60 mL/kg, removing roughly two-thirds of an intravascular substance each time.",
+        "Replacement is 5% albumin for most conditions and plasma for TTP or when there is coagulopathy.",
+        "The American Society for Apheresis 2023 guideline grades indications; first-line ICU examples are Guillain-Barre syndrome, myasthenic crisis, TTP, anti-GBM disease, hyperviscosity, and high-volume exchange in acute liver failure.",
+        "In Guillain-Barre it is equivalent to IVIG; five exchanges over one to two weeks is typical.",
+        "It is not established for sepsis, and the Surviving Sepsis Campaign 2026 suggests against it; in ANCA vasculitis PEXIVAS showed no benefit on death or renal failure.",
+        "Complications are citrate-induced hypocalcaemia, hypotension, allergic reactions and TRALI with plasma, depletion of clotting factors and immunoglobulins with albumin, catheter complications and removal of drugs.",
+        "Practical points: give IVIG and important protein-bound drugs after the session, monitor ionised calcium and fibrinogen, and coordinate with the transfusion medicine or nephrology team."
+      ],
+      "pitfalls": [
+        "Confusing plasma exchange with haemofiltration.",
+        "Using albumin replacement in TTP."
+      ],
+      "followups": [
+        "How do you calculate plasma volume?",
+        "Would you choose IVIG or plasma exchange for GBS in this hospital, and why?",
+        "What is the evidence for cytokine adsorption?"
+      ]
+    }
+  ]
+}

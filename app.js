@@ -269,7 +269,7 @@
   function linkList(items, isVideo) {
     return '<ul class="links">' + items.map(function (g) {
       var label = esc(g.name || g.title || g.url);
-      var extra = isVideo ? (g.source ? '<span class="muted">' + esc(g.source) + '</span>' : '') + (g.kind === 'search' ? '<span class="kind">YouTube search</span>' : '<span class="kind">Video</span>') : (g.year ? '<span class="muted mono">' + esc(g.year) + '</span>' : '');
+      var extra = isVideo ? (g.source ? '<span class="muted">' + esc(g.source) + '</span>' : '') + '<span class="kind">' + (/youtube\.com\/results/.test(g.url) ? 'YouTube search' : /youtu\.?be/.test(g.url) ? 'Video' : 'Web page') + '</span>' : (g.year ? '<span class="muted mono">' + esc(g.year) + '</span>' : '');
       return '<li>' + (g.url ? '<a href="' + esc(g.url) + '" target="_blank" rel="noopener">' + label + '</a>' : '<span>' + label + '</span>') + extra + '</li>';
     }).join('') + '</ul>';
   }

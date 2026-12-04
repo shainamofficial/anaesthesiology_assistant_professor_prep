@@ -1,0 +1,282 @@
+{
+  "id": "academic-department-vision",
+  "domain": "academic",
+  "order": 21,
+  "title": "Vision for the department",
+  "priority": "must",
+  "summary": "The panel is asking 'what will this institute have in five years because we hired you?'. Answer with one or two subspecialty services you can actually build, a dated plan, teaching and research that suit the region, and measures of success.",
+  "highYield": [
+    "Structure every vision answer as **service, teaching, research, outreach**, each with a year-1 action that needs no new money and a year-5 destination.",
+    "Anchor to what the institute already wants: the department's published vision (fellowships in critical care, cardiac and neuro-anaesthesia, pain and palliative care; simulation; more theatres; transplant anaesthesia), the 252-bed Regional Cancer Centre and the critical care block.",
+    "An Assistant Professor does not own the department's vision; say 'under the guidance of the HOD' and offer to lead one defined portfolio.",
+    "Pain and palliative care: the region's cancer burden justifies a tiered service (acute pain service, chronic and cancer pain clinic, interventional suite, palliative care with home or tele-follow-up) and training under the NDPS (Amendment) 2014 'essential narcotic drugs' framework.",
+    "Difficult airway: a head-and-neck-cancer population with areca-nut trismus justifies a formal airway service: standardised trolleys, videolaryngoscope in every location, awake tracheal intubation training, airway alert cards, a registry, and an annual regional workshop.",
+    "Fellowships: start as an institute post-doctoral fellowship or certificate course approved by the Academic Council (fastest), then seek NMC-recognised DM or NBEMS FNB or DrNB when faculty, beds and case numbers meet the norms. 'PDCC' is the name used by some institutes for one-year post-doctoral certificate courses.",
+    "Research suited to the region: airway and perioperative outcomes in oesophageal and head-neck cancer, opioid access and palliative outcomes, altitude and anaemia, obstetric critical illness, tele-PAC and tele-mentoring implementation, pharmacogenomics in tribal populations (with careful ethics).",
+    "Funding ladder: intramural seed grant, then ICMR (ad hoc, small or intermediate grants, and North-East-focused calls), DBT (which earmarks funds for the North-Eastern region), DST-ANRF, DHR, and multicentre trial participation.",
+    "Outreach: hub-and-spoke tele-mentoring (Project ECHO model) for district anaesthesiologists and nurses in airway, obstetric anaesthesia, pain and palliative care, and critical care.",
+    "Define success with numbers: procedures, residents trained, audit cycles closed, protocols implemented, grants won, papers, courses run, and one patient-outcome measure per service."
+  ],
+  "deep": [
+    {
+      "h": "How to answer 'what will you bring?'",
+      "list": [
+        "Use a three-part answer that takes ninety seconds: **who I am professionally** (training and the one or two areas where I have depth), **what I will add in the first year** (two concrete deliverables), and **where that leads in five years** (a service and a training programme).",
+        "Offer portfolios, not criticism. Examples: 'I would like to take responsibility for the difficult airway programme', 'the acute pain service audit', 'simulation teaching for residents', 'the departmental audit and M&M calendar'.",
+        "Be explicit about being a team member: clinical load first, reliability on the roster, respect for existing leads. Committees distrust candidates who want a kingdom on day one.",
+        "Quantify your past: number of awake intubations, blocks, interventional pain procedures, ICU months, workshops taught, residents supervised, audits completed. Bring the logbook.",
+        "Tailor to the institute: mention the cancer centre, the catchment and distance, the existing pain and palliative services, and the department's stated wish for fellowships and simulation.",
+        "Finish with what you need from the institute, kept modest: protected half-day a week, a small equipment list routed through normal procurement, and mentorship."
+      ]
+    },
+    {
+      "h": "Building a pain and palliative care service",
+      "table": {
+        "head": ["Tier", "Service", "Requirements", "Measure"],
+        "rows": [
+          ["Acute pain service", "Daily rounds on epidurals, nerve catheters, PCA and high-risk patients; protocols and order sets; nurse-led pain scoring as the fifth vital sign", "A rostered resident and consultant, a pain nurse, pumps, naloxone and lipid protocols", "Proportion of patients with pain score above 4 at 24 h; complications; satisfaction"],
+          ["Chronic and cancer pain clinic", "Multidisciplinary OPD: assessment, pharmacotherapy by WHO principles, physiotherapy and psychology referral", "OPD days, link with oncology, physiatry and psychiatry", "New and follow-up visits; pain and function scores"],
+          ["Interventional suite", "Fluoroscopy- and ultrasound-guided blocks: coeliac plexus and splanchnic neurolysis, superior hypogastric and ganglion impar blocks, epidural steroid, facet and sacroiliac procedures, radiofrequency ablation; intrathecal neurolysis and pumps for selected cancer patients", "C-arm time, ultrasound, RF generator, radiation safety compliance, day-care beds", "Procedure numbers; opioid dose reduction; complications"],
+          ["Palliative care", "In-patient consults, out-patient clinic, end-of-life care, family meetings, bereavement support; home-care or tele-follow-up for distant patients", "Trained doctor and nurse, social worker, essential medicines including oral morphine", "Morphine consumption; proportion of referred patients with documented goals of care; place of death"]
+        ]
+      },
+      "list": [
+        "**Opioid availability**: the NDPS (Amendment) Act 2014 created 'essential narcotic drugs' (including morphine, fentanyl, methadone, oxycodone, codeine, hydrocodone) with uniform national rules; an institution becomes a **Recognised Medical Institution** through the state drug controller and must keep prescribed records and returns. Ensuring uninterrupted oral morphine is the single most valuable palliative intervention.",
+        "**Training**: Indian Association of Palliative Care certificate courses, the National Fellowship in Palliative Medicine, ISSP fellowships in pain, and the MD Palliative Medicine pathway; an institute fellowship in pain and palliative care can follow once caseload is documented.",
+        "**Region-specific design**: late-stage oesophageal, head-neck and lung cancers; patients living a day's journey away; strong church and community networks that can support home care; language-appropriate education material.",
+        "National Programme for Palliative Care funds under the National Health Mission can support state-level training roles for the institute."
+      ]
+    },
+    {
+      "h": "Building a difficult airway service",
+      "list": [
+        "**Equipment standardisation**: identical difficult airway trolleys in every theatre block, ICU, emergency and remote site, laid out by plan A to D of the DAS 2025 and AIDAA algorithms; a videolaryngoscope at every anaesthetising location; flexible and single-use bronchoscopes; second-generation supraglottic devices; scalpel-bougie-tube front-of-neck sets; high-flow nasal oxygen.",
+        "**Clinical service**: a pre-operative airway clinic with ENT and head-neck surgery for tumours, trismus and post-radiation necks (nasendoscopy and imaging review, shared plan); a named airway consultant on call for anticipated difficult cases; awake tracheal intubation as a routine, well-rehearsed technique; planned extubation strategies with exchange catheters.",
+        "**Safety systems**: airway alert form, wrist band and letter to the patient and referring doctor; a prospective difficult airway registry; capnography wherever a tube is in place; tracheostomy and laryngectomy bedhead signs and emergency algorithms on wards.",
+        "**Training**: every resident achieves defined numbers of videolaryngoscopy, flexible bronchoscopic intubation (manikin, simulator, then patients), supraglottic rescue and front-of-neck access on models every six months; in-situ simulation for theatre teams; an annual regional airway workshop with AIDAA.",
+        "**Leadership**: a departmental airway lead, as recommended after NAP4, responsible for equipment, training and audit.",
+        "**Measures**: first-pass success, number of awake intubations, unplanned front-of-neck access, airway-related critical incidents, proportion of residents signed off."
+      ]
+    },
+    {
+      "h": "A five-year plan with milestones",
+      "table": {
+        "head": ["Time", "Service", "Teaching", "Research and outreach"],
+        "rows": [
+          ["First 100 days", "Learn the system; be dependable on the roster; baseline audit in the chosen portfolio (for example airway equipment survey, pain scores at 24 h)", "Join the teaching roster; start a monthly simulation or skills session", "Identify two thesis topics; register on grant portals; meet oncology, surgery and community medicine colleagues"],
+          ["Year 1", "Standardised airway trolleys and protocol; acute pain service protocol and re-audit; weekly high-risk or airway clinic", "Structured resident curriculum for the portfolio with logbook targets; first in-house workshop", "Intramural seed grant; ethics approval for a registry; first audit publication"],
+          ["Year 2", "Awake intubation and interventional cancer pain procedures as regular lists; tele-follow-up for palliative patients", "Regional workshop with a national society; faculty development in simulation debriefing", "Extramural grant application (ICMR or DBT North-East); tele-mentoring pilot with two district hospitals"],
+          ["Year 3", "Registry reporting annually; service data presented to the institute", "Proposal for an institute post-doctoral fellowship or certificate course through the Academic Council", "Multicentre collaboration; second grant; three to five papers"],
+          ["Years 4-5", "Recognised regional referral service; outcome measures showing improvement", "First fellows enrolled; application for NMC or NBEMS-recognised programme if norms are met", "Hub for a regional network; national guideline or society role; sustained funding"]
+        ]
+      },
+      "p": [
+        "Milestones should be SMART (specific, measurable, achievable, relevant, time-bound) and each tied to an owner and a measure. Say what you will stop or delegate to make time."
+      ]
+    },
+    {
+      "h": "Starting fellowships and courses",
+      "list": [
+        "**Routes**: (1) institute fellowship or post-doctoral certificate course approved by the Academic Council and Governing Body, with the institute's own certificate: fastest, common at central institutes; (2) NMC-recognised DM courses (for example critical care medicine, cardiac anaesthesia, neuro-anaesthesia, pain medicine, onco-anaesthesia where notified) needing prescribed faculty, beds and workload and a formal inspection; (3) NBEMS programmes (FNB, DrNB) through accreditation of the department; (4) society-accredited fellowships (ISCCM IDCCM and IFCCM, AIDAA, ISSP, IAPC, AORA).",
+        "**What a proposal contains**: need and justification with caseload data, objectives and competencies, curriculum and rotations, faculty and their credentials, infrastructure and equipment, intake and eligibility, selection method, assessment (formative logbook and workplace-based assessment, exit examination with external examiner), stipend and financial implication, and expected outcomes.",
+        "**Prerequisites to build first**: documented case numbers for two to three years, at least two trained faculty in the area, a functioning service with protocols, a logbook and assessment framework.",
+        "**Short courses** can begin immediately: BLS and ACLS provider courses, airway workshops, ultrasound-guided regional anaesthesia courses, critical care nursing certificate, OT technician training. These also build the department's regional reputation.",
+        "Verify current NMC and NBEMS lists of recognised super-speciality courses before naming one."
+      ]
+    },
+    {
+      "h": "Collaboration and a research agenda suited to the region",
+      "list": [
+        "**Oncology and surgical oncology**: ERAS pathways for oesophagectomy and head-neck surgery, prehabilitation, perioperative outcomes registry, cancer pain interventions, palliative care integration from diagnosis.",
+        "**Surgery, orthopaedics and trauma**: regional anaesthesia and trauma analgesia pathways, hip fracture pathway, damage control protocols for the planned trauma centre.",
+        "**Obstetrics**: labour analgesia uptake, obstetric HDU, enhanced recovery after caesarean, severe maternal morbidity audit.",
+        "**Community medicine**: tobacco and areca nut cessation at the pre-anaesthetic clinic, community palliative care, epidemiology and biostatistics support, implementation research on tele-PAC.",
+        "**Basic sciences**: pharmacogenomics or biomarker work with biochemistry and the molecular laboratory, with attention to community consent and data sovereignty in tribal populations.",
+        "**Research questions with local advantage**: airway findings and intubation outcomes in areca-nut-related trismus; predictors of pulmonary complications after oesophagectomy in this population; opioid access and pain outcomes in palliative patients living remotely; effect of residence at moderate altitude and endemic anaemia on perioperative oxygenation; delays and outcomes in referred obstetric emergencies; tele-mentoring effect on district anaesthesia safety.",
+        "**Grant plan**: year 1 intramural grant for pilot data; year 2 ICMR ad hoc or small extramural grant, or DBT North-Eastern Region programme; year 3 onwards multicentre or network grants and industry-independent trials; register trials with CTRI; budget for a research assistant and statistician time. Resident theses should feed the programme rather than be scattered topics.",
+        "**Outputs**: registries, protocols, guidelines for the region, and publications in indexed journals, with authorship that includes local collaborators and residents."
+      ]
+    },
+    {
+      "h": "Outreach, tele-mentoring and measuring success",
+      "list": [
+        "**Hub-and-spoke tele-mentoring** on the Project ECHO model: fortnightly video sessions where district teams present cases and the hub gives a short teaching point; topics such as obstetric anaesthesia, difficult airway, paediatric anaesthesia, sepsis and palliative care. It needs a co-ordinator, a schedule and attendance records, not expensive hardware.",
+        "**Skills outreach**: travelling workshops (airway, spinal anaesthesia safety, neonatal and adult resuscitation, ultrasound) at state medical colleges and district hospitals, in partnership with state health departments and ISA branches.",
+        "**Service outreach**: tele-PAC, tele-follow-up for pain and palliative patients, and referral and transfer protocols.",
+        "**Balanced scorecard for the department**: service (case numbers, cancellations, checklist compliance, pain scores, ICU outcomes), education (exam pass rates, logbook completion, resident feedback, courses run), research (projects, grants, publications, theses submitted on time), people (staff retention, wellbeing, faculty development), and community (outreach sessions, district staff trained).",
+        "Report annually against the plan, as the Helsinki Declaration's annual safety report does for safety. A vision without a dashboard is an essay."
+      ]
+    }
+  ],
+  "pearls": [
+    "Lead with service to patients; teaching and research follow from a service that exists.",
+    "Offer one portfolio you could run next month and one programme you could build in five years.",
+    "Say 'with the HOD's guidance' at least once; it is true, and it is what the HOD on the panel wants to hear.",
+    "Do not promise a DM course in two years; promise the caseload, protocols and data that make an application possible.",
+    "Every proposal should name its first no-cost step.",
+    "Know the difference between institute fellowships, NMC DM courses and NBEMS programmes; the Dean will ask."
+  ],
+  "guidelines": [
+    { "name": "NEIGRIHMS: Department of Anaesthesiology (services and stated vision)", "year": "2026", "url": "https://neigrihms.gov.in/anaesthesiology.html" },
+    { "name": "Difficult Airway Society: 2025 guidelines for management of unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India", "year": "2021", "url": "https://ncdirindia.org/All_Reports/NorthEast2021/resources/NE_Complete.pdf" }
+  ],
+  "videos": [
+    { "title": "Setting up a pain and palliative care service in India", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=setting+up+pain+and+palliative+care+service+India+Pallium+India+IAPC", "kind": "search" },
+    { "title": "Project ECHO tele-mentoring model explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Project+ECHO+India+tele-mentoring+model+explained", "kind": "search" }
+  ],
+  "reading": [
+    "NEIGRIHMS annual report and the Department of Anaesthesiology web page",
+    "Royal College of Anaesthetists: Guidelines for the Provision of Anaesthetic Services (chapters on airway leads, acute pain services and perioperative medicine) as a template for service standards",
+    "Cancer scenario in North-East India and need for an appropriate research agenda. Indian Journal of Medical Research 2021 (open access)",
+    "Indian Journal of Anaesthesia and Indian Journal of Palliative Care articles on NDPS amendment 2014 and opioid availability",
+    "Oxford Textbook of Palliative Medicine, chapters on service development; Bonica's Management of Pain, chapter on organising a pain service",
+    "ICMR extramural research programme guidelines and DBT North Eastern Region programme calls (official websites)"
+  ],
+  "questions": [
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "If we select you, what will you bring to this department?",
+      "framework": "Who I am, two first-year deliverables, a five-year destination, humility about the team. Ninety seconds.",
+      "answer": [
+        "I bring [X] years of post-MD experience at [institution], with particular depth in [area 1, for example difficult airway and head-neck anaesthesia] and [area 2, for example ultrasound-guided regional anaesthesia or pain].",
+        "My first commitment is to be a reliable clinician and teacher on the roster in theatres, ICU and emergency duties.",
+        "In the first year I would like to take one portfolio under the HOD's guidance: for example standardising difficult airway equipment and training, with a baseline audit and a resident skills programme.",
+        "Alongside, a monthly simulation-based teaching session and two resident theses built around a departmental registry.",
+        "Over five years I would aim to develop that into a regional referral and training service, with an annual workshop and, if caseload supports it, an institute fellowship.",
+        "I would link the research to the region's needs, such as head-neck and oesophageal cancer, and apply for intramural and then ICMR or DBT funding.",
+        "I have done [evidence: numbers, workshops, publications] in my present post, so these are things I know how to deliver."
+      ],
+      "pitfalls": [
+        "Listing adjectives ('hard-working, sincere') instead of deliverables.",
+        "Proposing to overhaul the department.",
+        "Promising things outside your competence."
+      ],
+      "followups": [
+        "Which of these will you do first and why?",
+        "What if the HOD wants you somewhere else?",
+        "What resources do you need?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Give us your five-year plan for developing pain and palliative care services here.",
+      "framework": "Start from what exists, tier the service, time-line with milestones, people and training, opioid access, measures.",
+      "answer": [
+        "The department already runs a pain clinic, an acute pain service and palliative care, so the plan is to deepen and connect them, in step with the Regional Cancer Centre.",
+        "Year 1: audit current activity; written acute pain protocols with nurse pain scoring; a joint cancer pain clinic day with oncology; confirm uninterrupted oral morphine supply and Recognised Medical Institution paperwork.",
+        "Year 2: regular interventional lists under fluoroscopy and ultrasound for coeliac, hypogastric and other blocks; a palliative in-patient consult service; tele-follow-up for distant patients; training of two nurses.",
+        "Year 3: a multidisciplinary team with physiotherapy, psychology and social work; community links through district hospitals and faith-based networks; a registry and first publications.",
+        "Years 4 and 5: an institute fellowship or certificate course in pain and palliative medicine; the centre acting as the state training hub under the national palliative care programme; extramural funding.",
+        "People: at least two faculty with formal training, which I would support through IAPC or ISSP courses, and a rostered resident.",
+        "Measures: pain scores, procedures, morphine consumption, proportion of cancer patients referred early, patient-reported outcomes, and trainees certified."
+      ],
+      "pitfalls": [
+        "Ignoring what already exists.",
+        "Only listing procedures and forgetting opioid access and palliative care.",
+        "No measures."
+      ],
+      "followups": [
+        "What does the NDPS amendment of 2014 change?",
+        "Who should run palliative care: anaesthesia or oncology?",
+        "How would you deliver home-based care in the hills?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a difficult airway programme in this department?",
+      "framework": "Equipment, service, safety systems, training, audit, leadership.",
+      "answer": [
+        "I would begin with a survey of every location where airways are managed: theatres, ICU, emergency, radiology, cath lab.",
+        "Standardise a difficult airway trolley for each, arranged by the steps of the DAS and AIDAA algorithms, with a videolaryngoscope, second-generation supraglottic device, bougie and front-of-neck kit, and a checklist.",
+        "Clinical service: a joint pre-operative airway review with ENT for head-neck tumours and trismus, and a rostered airway consultant for anticipated difficult cases, with awake tracheal intubation as a routine skill.",
+        "Safety: capnography everywhere, airway alert documentation for patients, and a prospective registry of difficult airways and incidents.",
+        "Training: logbook targets for residents, six-monthly front-of-neck access practice on models, in-situ simulation for theatre and ICU teams, and an annual regional workshop.",
+        "Audit first-pass success, complications and equipment readiness, and report annually.",
+        "I would ask to be the departmental airway lead for this, working with whoever currently looks after airway equipment."
+      ],
+      "pitfalls": [
+        "Starting with an equipment shopping list.",
+        "No mention of human factors or training of nurses and technicians."
+      ],
+      "followups": [
+        "What would you put on the trolley?",
+        "What did NAP4 recommend about airway leads?",
+        "How do you teach front-of-neck access?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "We want to start a fellowship in the department. How do we go about it?",
+      "framework": "Which type of course, prerequisites, proposal contents, approvals, assessment.",
+      "answer": [
+        "First decide the route: an institute fellowship or post-doctoral certificate course through our Academic Council is the quickest; NMC-recognised DM or NBEMS programmes need defined faculty, beds and workload and an inspection.",
+        "I would check that we have the prerequisites: two or three years of documented caseload in the area, at least two faculty with relevant training, and an established service with protocols.",
+        "The proposal would state the need with regional data, objectives and competencies, a rotation plan, faculty, infrastructure, intake of one or two a year, eligibility and selection.",
+        "It would include assessment: logbook, workplace-based assessments, a project, and an exit examination with an external examiner.",
+        "Financial implications such as stipends and any equipment go with it for the finance committee.",
+        "It moves from the department to the Dean, Academic Council and Governing Body for approval.",
+        "I would start with short certificate courses and workshops meanwhile, which build both the caseload record and our credibility for later NMC or NBEMS recognition."
+      ],
+      "pitfalls": [
+        "Not knowing the difference between institute, NMC and NBEMS routes.",
+        "Proposing a course without caseload data."
+      ],
+      "followups": [
+        "Which fellowship would you start first here and why?",
+        "Who will teach when you are on leave?",
+        "How would you select fellows?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What research would you do here that could not be done as well in Delhi?",
+      "framework": "Region-specific questions, feasibility, collaborators, funding, ethics.",
+      "answer": [
+        "I would choose questions where this population and geography give us an advantage.",
+        "One: airway characteristics and outcomes in patients with areca-nut-related trismus and head-neck or oesophageal cancer, built on a prospective registry with ENT and surgical oncology.",
+        "Two: perioperative outcomes after oesophagectomy in East Khasi Hills, which has the country's highest incidence, including prehabilitation and analgesia strategies.",
+        "Three: access to opioids and palliative outcomes for patients living far from the hospital, and whether tele-follow-up improves them, with community medicine.",
+        "Four: implementation research on tele-PAC and tele-mentoring of district anaesthesia providers.",
+        "I would start with an intramural grant for pilot data and then apply to ICMR and the DBT North-Eastern programme, registering trials with CTRI.",
+        "Research in tribal communities needs careful ethics: community engagement, consent in the local language, and fair authorship for local collaborators."
+      ],
+      "pitfalls": [
+        "Proposing a drug-comparison RCT that could be done anywhere.",
+        "No collaborators or funding plan."
+      ],
+      "followups": [
+        "What is your sample size approach for a registry?",
+        "Which funding agencies have North-East-specific schemes?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How will we know in five years whether your plans have succeeded?",
+      "framework": "A small scorecard across service, education, research and outreach, with baseline and targets.",
+      "answer": [
+        "I would set a baseline in the first three months and report annually against it.",
+        "Service: number of patients treated in the new service, one outcome measure such as first-pass intubation success or pain score at 24 hours, and adverse events.",
+        "Education: residents meeting logbook targets, examination results, courses and workshops conducted, and feedback scores.",
+        "Research: grants obtained, registered studies, theses completed on time and publications in indexed journals.",
+        "Outreach: tele-mentoring sessions held and district staff trained.",
+        "People: whether colleagues have been trained to run the service without me, which is the real test of sustainability.",
+        "And I would ask the HOD to review the scorecard with me each year and change direction where the data say so."
+      ],
+      "pitfalls": [
+        "Only counting publications.",
+        "No baseline."
+      ],
+      "followups": [
+        "Which one indicator matters most to you?",
+        "What would make you abandon a project?"
+      ]
+    }
+  ]
+}
