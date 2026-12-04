@@ -1,0 +1,277 @@
+{
+  "id": "icu-organisation-ethics",
+  "domain": "icu",
+  "order": 16,
+  "title": "ICU organisation, scoring, transport, communication and end-of-life law",
+  "priority": "must",
+  "summary": "Describe how an ICU, HDU and PACU are designed, staffed, measured and governed in India, how patients are triaged and transported, and how end-of-life decisions are made within the Supreme Court framework.",
+  "highYield": [
+    "ISCCM describes three levels of ICU: **Level I** (small hospital; monitoring, short-term ventilation, stabilisation and transfer), **Level II** (multi-specialty hospital; prolonged ventilation, invasive monitoring, intensivist-led), **Level III** (tertiary and teaching; all organ support including RRT and advanced monitoring, full-time intensivists, training and research).",
+    "A **closed** (intensivist-led) ICU model is associated with better outcomes and resource use than an open model; this is the recommended model for a teaching institute.",
+    "Nurse to patient ratio: 1:1 for ventilated or multi-organ failure patients, 1:2 for HDU-level patients; ICU beds are usually planned as a small percentage of hospital beds, higher in tertiary centres.",
+    "**APACHE II**: 12 acute physiological variables (worst in first 24 h) + age + chronic health; score 0-71; predicts hospital mortality for groups, not individuals.",
+    "**SOFA**: six organ systems (respiration, coagulation, liver, cardiovascular, CNS, renal), each 0-4, total 0-24; sequential; a rise of 2 or more defines organ dysfunction in Sepsis-3.",
+    "**Standardised mortality ratio** = observed / predicted deaths; the basic risk-adjusted outcome indicator.",
+    "Quality indicators are grouped as structure, process and outcome (Donabedian); ISCCM published an ICU quality indicator set in 2009.",
+    "Transport: the standard of monitoring and care during transfer must equal that in the ICU; stabilise before moving; carry twice the calculated oxygen requirement.",
+    "**Common Cause v Union of India (2018)**: Supreme Court recognised the right to die with dignity under Article 21, permitted withholding or withdrawal of life support (passive euthanasia) and validated advance directives; procedure simplified in **January 2023**. Active euthanasia remains illegal.",
+    "Brain-stem death is legally recognised in India only under the **Transplantation of Human Organs and Tissues Act 1994**; certification needs a four-doctor board and two sets of tests at least 6 hours apart."
+  ],
+  "deep": [
+    {
+      "h": "Levels, design and staffing",
+      "list": [
+        "Levels (ISCCM): see high-yield. Many documents also use Level 0-3 for patients (ward, enhanced ward, HDU single-organ support, ICU multi-organ or advanced respiratory support), which is the UK Intensive Care Society convention; state which you mean.",
+        "Location: close to emergency, theatres, imaging and blood bank, with separate routes for patients and supplies and controlled access.",
+        "Bed space: enough floor area for staff and equipment on all sides, with a proportion of single isolation rooms (negative and positive pressure) and good sight lines from the nursing station. ISCCM published a planning and designing consensus in 2020 and SCCM an adult ICU design guideline in 2024; quote exact area and outlet figures from the source document when writing a proposal rather than from memory.",
+        "Services per bed: multiple oxygen, air and vacuum outlets; many electrical sockets on UPS and generator back-up; pendant or head-wall systems; hand-wash basin or alcohol rub at every bed; natural light, noise control and a clock to reduce delirium.",
+        "Support areas: clean and dirty utility, equipment and drug stores, point-of-care laboratory (blood gas), counselling room, staff rest room, relatives' waiting area.",
+        "Medical staffing: director or in-charge with critical care training, 24-hour resident cover with airway skills, consultant available at all times; closed or semi-closed model with daily multidisciplinary rounds.",
+        "Nursing and allied staff: ratios as above, plus charge nurse, respiratory therapist or technician, physiotherapist, dietitian, clinical pharmacist, microbiologist and infection-control nurse, biomedical engineer, counsellor or medical social worker.",
+        "Processes: written admission, discharge and escalation policies; checklists and daily goals; care bundles; structured handover; morbidity and mortality meetings; registry participation."
+      ]
+    },
+    {
+      "h": "Scoring systems",
+      "table": {
+        "head": ["Score", "Components", "Use and limits"],
+        "rows": [
+          ["APACHE II (1985)", "Temperature, MAP, heart rate, respiratory rate, oxygenation, arterial pH, sodium, potassium, creatinine, haematocrit, white cell count, GCS; age points; chronic health points", "Most used in India; calculated once from worst values in first 24 h; old calibration, lead-time bias, not for individual decisions"],
+          ["APACHE III / IV", "More variables, diagnostic categories, pre-ICU location", "Better calibration; proprietary and complex"],
+          ["SAPS II / 3", "Physiology plus admission type and comorbidity; SAPS 3 uses data at admission", "International calibration; simpler data set"],
+          ["MPM", "Mortality probability model at admission and 24 h", "Few variables"],
+          ["SOFA", "PaO2/FiO2, platelets, bilirubin, MAP or vasopressor dose, GCS, creatinine or urine output", "Daily; describes organ dysfunction; trend predicts outcome; a SOFA-2 revision was published in 2025"],
+          ["qSOFA", "Respiratory rate 22 or more, altered mentation, systolic 100 mmHg or less", "Bedside risk flag; not recommended as a sole sepsis screen"],
+          ["NEWS2", "Respiratory rate, SpO2 (two scales), supplemental oxygen, systolic pressure, pulse, consciousness, temperature", "Ward track-and-trigger; drives outreach calls"],
+          ["Specific", "GCS and FOUR (coma), RASS and CAM-ICU, Murray (lung injury), Ranson and BISAP (pancreatitis), Child-Pugh and MELD (liver), TISS (nursing workload), Clinical Frailty Scale", "Disease- or task-specific"]
+        ]
+      },
+      "list": [
+        "Uses: case-mix description, risk-adjusted benchmarking (SMR), research stratification, resource planning, and informing (not dictating) prognosis discussions.",
+        "A model is judged by **discrimination** (area under the ROC curve) and **calibration** (agreement of predicted and observed across risk bands); calibration drifts with time and population, so Western models may over- or under-predict in Indian units."
+      ]
+    },
+    {
+      "h": "Quality and safety",
+      "list": [
+        "Structure indicators: intensivist cover, nurse ratios, isolation rooms, protocols, availability of equipment.",
+        "Process indicators: hand-hygiene compliance, bundle compliance (ventilator, central line, catheter), head-up position, sedation interruption and spontaneous breathing trials, thromboprophylaxis and stress-ulcer prophylaxis where indicated, glycaemic control, early enteral nutrition, time to antibiotics in sepsis, documentation of goals of care and family meetings, pain and delirium assessment.",
+        "Outcome indicators: SMR, length of stay, ventilator days, **device-associated infection rates per 1000 device-days** (VAP, CLABSI, CAUTI), unplanned extubation and reintubation within 48 h, readmission within 48-72 h, pressure injuries, falls, medication errors, family satisfaction.",
+        "Method: define, measure, feed back, change (PDSA cycles); incident reporting with a just culture; root-cause analysis; morbidity and mortality meetings.",
+        "External: NABH accreditation standards, state Clinical Establishments rules, the national Kayakalp and NQAS programmes in public hospitals, and voluntary registries.",
+        "Rapid response and outreach: track-and-trigger scoring, a defined escalation ladder and a responding team; SCCM issued guidance in 2023 on recognising and responding to deterioration outside the ICU.",
+        "Staff wellbeing: burnout and moral distress are measurable quality issues; rostering, debriefing and support matter."
+      ]
+    },
+    {
+      "h": "Admission, triage and discharge",
+      "list": [
+        "Principle: admit patients who are likely to benefit: reversible critical illness needing organ support or intensive monitoring. Not too well to need it, not too ill to benefit.",
+        "Prioritisation model (SCCM): priority 1 critically ill and unstable needing ICU-only treatment with no limits; priority 2 needing intensive monitoring and possibly immediate intervention; priority 3 critically ill with reduced likelihood of recovery, who may be admitted with limits on treatment; priority 4 generally inappropriate (too well, or terminal and irreversible).",
+        "The Directorate General of Health Services (MoHFW) issued national ICU admission and discharge guidelines at the end of 2023, prepared by a panel of critical care specialists; they list organ failure and need for organ support, anticipated deterioration, and major peri-operative risk as admission grounds, and state that patients should not be admitted against an informed refusal by the patient or next of kin or where an advance directive or treatment-limitation plan excludes ICU care.",
+        "When beds are short: decide on capacity to benefit, not first-come or social worth; consultant-to-consultant decision; consider step-down of the most stable patient, transfer, or holding and treating in theatre recovery or emergency with ICU input; document reasons.",
+        "Time-limited trial: admit with agreed goals and a review date (commonly 48-72 hours) when benefit is uncertain.",
+        "Discharge: physiological stability without organ support, needs within the capability of the receiving ward, written handover with plan and limits of care, avoid night-time discharge, outreach follow-up.",
+        "Post-ICU: post-intensive care syndrome (physical, cognitive, psychological) in patient and family; follow-up clinic where possible."
+      ]
+    },
+    {
+      "h": "Transport of the critically ill",
+      "list": [
+        "Types: intra-hospital (CT, theatre), inter-hospital (ground, air). Adverse events are common and mostly preventable: equipment failure, hypoxia, hypotension, line and tube displacement.",
+        "Decision: benefit of the test or transfer must exceed the risk; ask whether the result will change management and whether it can be done at the bedside.",
+        "Stabilise before moving: secure the airway if it is at risk, establish ventilation on the transport ventilator and check a blood gas, two reliable IV lines, haemodynamic stability on infusions, chest drain for pneumothorax, spine precautions, nasogastric tube and catheter, sedation and analgesia.",
+        "Team: a doctor competent in airway and resuscitation plus a trained nurse or technician; identified team leader; communication with the receiving area before departure.",
+        "Monitoring: the minimum is ECG, SpO2, non-invasive or invasive pressure, and **capnography for every intubated patient**; temperature for long transfers.",
+        "Equipment: transport ventilator with alarms, self-inflating bag with PEEP valve, portable suction, airway kit, defibrillator, infusion pumps with charged batteries, emergency drugs, spare batteries.",
+        "Oxygen calculation: (minute volume + ventilator driving-gas consumption) x journey time, then double it. A full D cylinder holds about 340 L and an E about 680 L.",
+        "Air transport: reduced barometric pressure lowers PaO2 and expands gas in closed spaces (pneumothorax, cuff, bowel, pneumocephalus): drain a pneumothorax, monitor cuff pressure or fill with saline; noise, vibration, cold and limited space.",
+        "MRI: MR-conditional ventilator, pumps and monitoring only; long lines; screening of patient and staff.",
+        "Documentation and handover in a structured format; audit of transfer incidents. For this region add terrain, distance and weather: stabilisation at the referring hospital and telephone advice matter more than speed."
+      ]
+    },
+    {
+      "h": "Family communication and end-of-life decisions in India",
+      "list": [
+        "Routine communication: a named consultant, a family meeting within 24-48 hours of admission and regularly after, one consistent message from the team, in a private room with the nurse present, in the family's language with an interpreter if needed, and documented.",
+        "Frameworks: **SPIKES** for breaking bad news (Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary) and **VALUE** for ICU family conferences (Value family statements, Acknowledge emotions, Listen, Understand the patient as a person, Elicit questions).",
+        "Definitions: withholding (not starting or not escalating), withdrawing (stopping) life-sustaining treatment, and DNAR (no CPR; all other care continues). Ethically withholding and withdrawing are equivalent. Palliative sedation relieves refractory symptoms without intending death (doctrine of double effect).",
+        "**Aruna Shanbaug v Union of India (2011)**: Supreme Court permitted passive euthanasia in principle, subject to High Court approval.",
+        "**Common Cause v Union of India (2018)**, Constitution Bench: right to die with dignity is part of Article 21; competent adults may refuse treatment; advance medical directives are valid; withdrawal for patients without capacity allowed through a defined procedure.",
+        "**January 2023 modification**: the directive is signed before two witnesses and attested by a notary or gazetted officer (no longer countersigned by a judicial magistrate); the treating hospital constitutes a **primary medical board** (treating doctor and two subject experts with at least 5 years' experience) and a **secondary medical board** (a registered practitioner nominated by the district Chief Medical Officer and two experts); each should preferably give its opinion within 48 hours; the hospital informs the jurisdictional magistrate before implementing; if the boards refuse, the family may approach the High Court.",
+        "Professional guidance: ISCCM and the Indian Association of Palliative Care published updated position statements on end-of-life and palliative care in the ICU in 2024; ICMR published DNAR guidelines in 2020; MoHFW circulated draft guidelines on withdrawal of life support in terminally ill patients in 2024 (draft status at the time of writing).",
+        "Process in practice: establish medical consensus on futility, assess capacity or identify surrogates, look for an advance directive, hold a family meeting and reach shared decision, document, complete board procedure, then withdraw with a written comfort-care plan (opioid and sedative titrated to symptoms, stop monitoring alarms and non-beneficial drugs, family presence, spiritual support).",
+        "'Discharge or leave against medical advice' of a dying patient on financial grounds is common in India and is a poor substitute for planned end-of-life care; say you would offer in-hospital palliation or supported transfer home.",
+        "Brain-stem death: certified under THOTA 1994 and its rules by a board of four doctors (hospital in-charge, an independent specialist, a neurologist or neurosurgeon or, where unavailable, an intensivist or anaesthetist as provided in the amended rules, and the treating doctor), with two examinations at least 6 hours apart including the apnoea test. Outside organ donation the law on discontinuing ventilation after brain-stem death is not uniform; a few states have issued orders, so follow institutional and state policy.",
+        "Detailed symptom control and hospice aspects are covered in the palliative care domain."
+      ]
+    },
+    {
+      "h": "Running a PACU and HDU from the anaesthesia department",
+      "list": [
+        "PACU location and size: adjacent to theatres; about 1.5-2 bays per operating theatre; each bay with oxygen, suction, monitor (ECG, SpO2, NIBP, capnography available), with a difficult-airway trolley, defibrillator, emergency drugs, dantrolene and lipid emulsion access, warming devices and point-of-care glucose and blood gas.",
+        "Staffing: nurses trained in airway support and resuscitation; 1:1 until the patient has airway control and is responsive, then 1:2; an anaesthesiologist immediately available and responsible until discharge.",
+        "Handover: structured (for example SBAR) covering patient, procedure, airway and anaesthetic, analgesia and antiemetics given, fluids and blood loss, concerns and plan.",
+        "Discharge criteria: modified Aldrete score of 9 or more (activity, respiration, circulation, consciousness, oxygen saturation) with pain and nausea controlled, normothermia, no surgical bleeding; PADSS for day-care discharge home; block regression criteria after neuraxial anaesthesia.",
+        "Protocols: pain and PONV, hypotension, hypoxia and airway obstruction, delayed emergence, shivering, emergence delirium, urinary retention, and escalation triggers.",
+        "HDU or enhanced peri-operative care unit: for high-risk surgical patients needing invasive monitoring, vasopressor at low dose, non-invasive ventilation or high-flow oxygen, epidural management; nurse ratio 1:2; clear admission criteria based on surgical risk scores and comorbidity; reduces ICU demand and cancellations.",
+        "Governance: named consultant lead, written policies, equipment checks, drug stock and controlled-drug register under NDPS rules, incident reporting, audit of unplanned ICU admission, reintubation, hypothermia on arrival, pain scores and length of PACU stay; training roster for residents and nurses.",
+        "Outreach: a peri-operative outreach or acute pain round linking ward, HDU and ICU closes the loop."
+      ]
+    }
+  ],
+  "pearls": [
+    "Scoring systems predict for populations; never tell a family 'the APACHE score says 80% mortality' as a verdict on their relative.",
+    "SMR depends on the model used; an SMR below 1 with an outdated model does not prove excellence.",
+    "Withholding and withdrawing are ethically equivalent; in India both now have a legal procedure, and DNAR alone does not mean withdrawal of other care.",
+    "Active euthanasia and physician-assisted suicide are illegal in India.",
+    "Every intubated patient being moved needs capnography; most transfer disasters are tube, oxygen or battery failures.",
+    "Brain-stem death in India is defined in transplant law, not as a general definition of death."
+  ],
+  "guidelines": [
+    { "name": "ISCCM ICU Planning and Designing in India: consensus statement", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32205956/" },
+    { "name": "ISCCM Quality indicators for ICU", "year": "2009", "url": "https://pubmed.ncbi.nlm.nih.gov/20436688/" },
+    { "name": "ISCCM and IAPC position statements: end-of-life and palliative care in the ICU", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "DGHS, MoHFW: draft Guidelines for Withdrawal of Life Support in Terminally Ill Patients", "year": "2024", "url": "https://dghs.mohfw.gov.in/uploads/assets/Ym7COsjGbBsOkMxYuLRUlrO3j3ZE0Bn7HTXpuyDV.pdf" },
+    { "name": "SCCM Guideline on Adult ICU Design", "year": "2024", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guideline-on-adult-icu-design-2024" }
+  ],
+  "videos": [
+    { "title": "Common Cause judgment and the 2023 modification: advance directives and withdrawal of life support in India", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Common+Cause+judgment+2023+advance+directive+withdrawal+of+life+support+India+ICU", "kind": "search" },
+    { "title": "ICU scoring systems: APACHE II and SOFA explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ICU+scoring+systems+APACHE+II+SOFA+explained", "kind": "search" },
+    { "title": "Transport of the critically ill patient", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=transport+of+critically+ill+patient+lecture+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Indian Journal of Medical Ethics commentary on the DGHS ICU admission and discharge guidelines (open access)",
+    "Knaus WA et al. APACHE II: a severity of disease classification system. Critical Care Medicine 1985; Vincent JL et al. The SOFA score. Intensive Care Medicine 1996",
+    "Oh's Intensive Care Manual, chapters on design and organisation of ICUs, severity scoring and outcome prediction, transport of critically ill patients, ethics and withdrawal of treatment",
+    "Supreme Court of India: Common Cause v Union of India (2018) and the January 2023 order modifying the advance directive procedure",
+    "BJA Education: transfer of the critically ill adult; scoring systems in intensive care; post-anaesthesia care unit organisation"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "The institute asks you to plan a new 12-bed ICU under the anaesthesia department. How will you go about it?",
+      "framework": "Needs assessment and level, space and services, equipment, people, processes and quality, budget and phasing.",
+      "answer": [
+        "I would begin with a needs assessment: case mix, current refusals and cancellations for want of a bed, and the level required, which for a teaching institute is an ISCCM Level III unit run on a closed model.",
+        "I would form a planning group with nursing, engineering, infection control, microbiology, biomedical and administration, and work from the ISCCM 2020 planning and design consensus and NABH standards for exact space and service norms.",
+        "Layout: location near theatres, emergency and imaging; adequately sized bed spaces with at least two isolation rooms with negative pressure; central station with sight lines; hand hygiene at each bed; clean and dirty flows separated; counselling room and relatives' area.",
+        "Services: multiple oxygen, air and vacuum outlets and UPS-backed sockets per bed, with generator back-up and a manifold alarm.",
+        "Equipment: a ventilator and multiparameter monitor for every bed, transport ventilator and monitor, infusion pumps, blood gas analyser, ultrasound with echo probe (registered under PC-PNDT), bronchoscope, defibrillator, dialysis capability, non-invasive ventilation and high-flow devices, warming and DVT pumps.",
+        "Staffing: faculty in charge with 24-hour resident cover, nurses at 1:1 for ventilated beds across three shifts with leave reserve, technicians, physiotherapist, dietitian, pharmacist and a counsellor.",
+        "Processes: admission and discharge policy, bundles and checklists, antibiotic policy with microbiology, end-of-life policy, family communication schedule, and a data set from day one: APACHE II, SMR, device-associated infections, readmissions.",
+        "I would phase commissioning, opening six beds first, and present a costed proposal including consumables and maintenance contracts."
+      ],
+      "pitfalls": [
+        "Listing equipment only and forgetting nurses and processes.",
+        "Quoting design numbers you cannot source."
+      ],
+      "followups": [
+        "Open or closed ICU: which and why?",
+        "Which quality indicators would you report monthly?",
+        "How would you staff it with the current shortage of nurses?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare APACHE II and SOFA. What are scoring systems good for and what are their limitations?",
+      "framework": "Purpose of each, components, timing, how performance is judged, limitations.",
+      "answer": [
+        "APACHE II is a severity-of-illness score that predicts hospital mortality; SOFA describes the degree of organ dysfunction and is followed over time.",
+        "APACHE II has an acute physiology score from 12 variables using the worst value in the first 24 hours, plus age points and chronic health points, total 0 to 71; with a diagnostic category weight it gives a predicted mortality.",
+        "SOFA scores six systems from 0 to 4: respiratory by PaO2/FiO2, coagulation by platelets, liver by bilirubin, cardiovascular by pressure and vasopressor dose, neurological by GCS, renal by creatinine or urine output; total 0 to 24.",
+        "APACHE II is calculated once; SOFA is repeated, and the change over the first days tracks outcome. An acute rise of 2 or more defines sepsis-related organ dysfunction.",
+        "Uses are describing case mix, benchmarking through the standardised mortality ratio, stratifying research populations and planning resources.",
+        "Performance is judged by discrimination and calibration.",
+        "Limitations: they apply to groups not individuals, APACHE II is calibrated on 1980s North American data, it is affected by lead-time bias and treatment before admission, data collection errors are common, and it performs poorly in some groups such as trauma, obstetric and cardiac surgical patients.",
+        "So I use them for audit and communication of risk, never as the sole basis to deny admission or withdraw treatment."
+      ],
+      "pitfalls": [
+        "Calling SOFA a mortality prediction model.",
+        "Not knowing discrimination versus calibration."
+      ],
+      "followups": [
+        "What is SMR and how do you interpret a value of 1.3?",
+        "What is qSOFA and why has it fallen out of favour as a screen?",
+        "Which score would you choose for your unit's registry?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 78-year-old man with metastatic carcinoma has been ventilated for 12 days with multi-organ failure. The family asks you to 'stop everything'. How do you proceed, and what is the legal position in India?",
+      "framework": "Clarify medical facts and consensus, patient's wishes and surrogates, communication, legal procedure, conduct of withdrawal, documentation.",
+      "answer": [
+        "First I confirm the medical position with the treating oncology and ICU teams: diagnosis, irreversibility and that further life-sustaining treatment only prolongs dying; I want consensus among the doctors before going back to the family.",
+        "I check whether he has capacity, which is unlikely, whether he made an advance directive or expressed wishes, and who the appropriate surrogates are.",
+        "I hold a family meeting in a private room with the nurse, using a structured approach: find out what they understand and what they mean by 'stop everything', explain the prognosis honestly, and explore what he would have wanted. I make clear that care never stops; the aim shifts to comfort.",
+        "Legally, the Supreme Court in Common Cause v Union of India 2018 recognised the right to die with dignity and allowed withdrawal of life-sustaining treatment; active euthanasia remains illegal.",
+        "Under the procedure as simplified in January 2023, the hospital constitutes a primary medical board of the treating doctor and two experienced specialists, and then a secondary board that includes a nominee of the district Chief Medical Officer; each should opine within about 48 hours, the family's consent is recorded in writing, and the magistrate is informed before implementation.",
+        "I follow the ISCCM and IAPC 2024 position statements and institutional policy for the process and documentation.",
+        "Withdrawal is then planned: DNAR documented, non-beneficial drugs, tests and monitoring stopped, opioid and sedative infusions titrated to dyspnoea and distress before reducing ventilatory support, secretions managed, family present, religious needs met.",
+        "I document every step, support the family in bereavement, and debrief the staff."
+      ],
+      "pitfalls": [
+        "Acting on the family's request without medical consensus or the board procedure.",
+        "Advising them to take the patient away against medical advice."
+      ],
+      "followups": [
+        "Is there a difference between withholding and withdrawing?",
+        "What if the family demands continued treatment you consider futile?",
+        "How does this differ from brain-stem death?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You have to transfer a ventilated patient with severe head injury by road ambulance to a neurosurgical centre four hours away. How will you prepare?",
+      "framework": "Decision and communication, stabilisation by ABCDE, team and equipment, oxygen and power calculation, conduct en route, handover.",
+      "answer": [
+        "I confirm that transfer is the right decision and speak directly to the receiving neurosurgeon and ICU; images and records go with the patient.",
+        "Airway and breathing: tube secured and position confirmed, cervical spine protected, settled on the transport ventilator for 10-15 minutes with a blood gas, aiming for PaO2 above about 13 kPa (100 mmHg) and PaCO2 4.5-5.0 kPa (35-38 mmHg), with capnography.",
+        "Circulation: two large cannulae, arterial line if available, other injuries excluded or controlled, systolic pressure kept at 100-110 mmHg or above with fluids and vasopressor as needed; catheter and gastric tube in place.",
+        "Brain: adequate sedation, analgesia and neuromuscular blockade, 30 degree head-up if the spine allows, tube ties not compressing neck veins, pupils recorded, hyperosmolar therapy and anticonvulsant ready, glucose and temperature normal.",
+        "Team: I go myself or send a doctor competent in airway management with a trained nurse or technician.",
+        "Equipment: monitor with ECG, SpO2, pressure and capnography; suction; airway kit and self-inflating bag; pumps and drugs; all batteries charged, with spares.",
+        "Oxygen: minute volume plus ventilator driving gas, multiplied by 240 minutes, and I carry at least double that; I confirm the ambulance cylinders and inverter work.",
+        "En route I monitor continuously, stop the vehicle for any intervention, record observations, and hand over in a structured format on arrival."
+      ],
+      "pitfalls": [
+        "'Scoop and run' without stabilising airway and blood pressure.",
+        "Forgetting the oxygen calculation and battery life."
+      ],
+      "followups": [
+        "How much oxygen does a D-type cylinder hold?",
+        "What changes for helicopter transfer?",
+        "The pupil dilates en route: what do you do?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "There is one ICU bed. The emergency has a 30-year-old with severe dengue shock and the theatre has a 70-year-old after emergency laparotomy needing ventilation. Who gets the bed?",
+      "framework": "Reframe from choosing between people to creating capacity, then principles for triage, process and documentation.",
+      "answer": [
+        "My first response is not to choose but to make capacity: both patients have reversible critical illness and both would benefit.",
+        "I review the unit for a patient fit for step-down to HDU or ward, or one for whom continued ICU care is no longer beneficial and goals of care need revisiting.",
+        "I use other monitored spaces: the post-operative patient can be ventilated in the PACU with an anaesthesia resident and nurse under ICU supervision for some hours.",
+        "If neither works, I explore transfer of the more transportable patient to another unit.",
+        "If I truly must prioritise, the criterion is likelihood and size of benefit from ICU care and urgency, judged clinically; not age alone, not who arrived first, not status or ability to pay.",
+        "The decision is taken by consultants jointly, in line with the unit's written admission policy and the national DGHS admission guidance, and reviewed as the situation changes.",
+        "The patient who waits still receives critical care where he is, with ICU outreach.",
+        "I document the reasoning and communicate honestly with both families, and I raise the recurrent shortage with the administration with data."
+      ],
+      "pitfalls": [
+        "Choosing purely on age.",
+        "Leaving the unsuccessful patient without a plan."
+      ],
+      "followups": [
+        "What are the SCCM admission priorities?",
+        "How would you handle pressure from a senior official for a bed?",
+        "What is a time-limited trial of ICU care?"
+      ]
+    }
+  ]
+}
