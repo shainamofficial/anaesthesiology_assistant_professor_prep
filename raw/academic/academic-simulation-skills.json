@@ -1,0 +1,272 @@
+{
+  "id": "academic-simulation-skills",
+  "domain": "academic",
+  "order": 5,
+  "title": "Simulation and skills training",
+  "priority": "should",
+  "summary": "Explain why simulation works (deliberate practice, feedback, safe failure), how to choose fidelity, how to debrief, how to teach crisis resource management, and how you would build a low-cost skills lab and run a workshop in this department.",
+  "highYield": [
+    "Simulation is a **technique, not a technology** (Gaba): it replaces or amplifies real experience with guided experience that evokes real practice in an interactive way.",
+    "**Fidelity has three dimensions**: physical (equipment), conceptual (the case makes clinical sense) and emotional or psychological. **Match fidelity to the objective**; high cost does not mean better learning.",
+    "The learning happens in the **debrief**. A common rule of thumb is debrief time at least equal to, and often twice, the scenario time.",
+    "Session structure: **pre-brief** (psychological safety, fiction contract, orientation, objectives), **scenario**, **debrief** (reactions, description, analysis, summary).",
+    "Debriefing models: **Debriefing with Good Judgment** (advocacy-inquiry), **PEARLS** (blended, scripted), **Plus-Delta**, **Diamond**, **Gather-Analyse-Summarise**, and **rapid-cycle deliberate practice** for algorithm drills.",
+    "**Crisis resource management** (Gaba, from aviation CRM): know the environment, anticipate and plan, call for help early, leadership and followership, distribute workload, mobilise resources, communicate effectively, use all information, prevent fixation errors, cross-check, use cognitive aids, re-evaluate, teamwork, allocate attention, set priorities dynamically.",
+    "**ANTS** (Anaesthetists' Non-Technical Skills): four categories: task management, team working, situation awareness, decision making.",
+    "**Mastery learning**: a fixed standard, variable time; the learner practises with feedback until the standard is reached. Best evidence of patient benefit is for central venous catheter insertion training (reduced complications and line infections).",
+    "Meta-analysis (Cook et al., JAMA 2011): technology-enhanced simulation has **large effects on knowledge, skills and behaviours** and moderate effects on patient outcomes compared with no intervention.",
+    "**In-situ simulation** tests the system as well as the team and reveals latent safety threats (missing drugs, wrong phone numbers, equipment that does not fit)."
+  ],
+  "deep": [
+    {
+      "h": "Why simulate, and the theory behind it",
+      "list": [
+        "**Patient safety and ethics**: the first attempt at a risky procedure should not be on a patient; rare catastrophes (malignant hyperthermia, cannot intubate cannot oxygenate, local anaesthetic toxicity, maternal collapse) cannot be learned by waiting for them.",
+        "**Deliberate practice** (Ericsson): repeated, focused practice of defined tasks with immediate feedback. Simulation supplies repetition on demand.",
+        "**Experiential learning** (Kolb): the scenario is the concrete experience; the debrief supplies reflection and conceptualisation; the next scenario or the next list is the experimentation.",
+        "**Mastery learning**: baseline test, clear objectives in units of increasing difficulty, practice with feedback, test against a minimum passing standard, advance only on passing. Outcomes are uniform; time varies.",
+        "**Reflective practice** (Schön): reflection-on-action in the debrief, aiming at better reflection-in-action at the bedside.",
+        "**Uses beyond teaching**: assessment (OSCE stations, high-stakes examinations in some countries), systems testing before opening a new theatre or ICU, protocol rehearsal, research on human factors, and team training with surgeons and nurses.",
+        "**Limits**: cost and faculty time, skill decay without refreshers (resuscitation skills decline within months), possible negative learning if the model behaves unrealistically, and performance anxiety if psychological safety is poor."
+      ]
+    },
+    {
+      "h": "Fidelity and modalities",
+      "table": {
+        "head": ["Modality", "Example in anaesthesia", "Best for", "Approximate resource need"],
+        "rows": [
+          ["Part-task trainer", "Airway head, cricothyroidotomy neck, spine model, IV arm, central line torso", "Individual psychomotor skills, mastery learning", "Low to moderate; can be home-made"],
+          ["Low-cost improvised model", "Gelatine or tofu phantom for ultrasound needling; sheep or goat trachea or a tubing-and-tape model for front-of-neck access; banana or fruit for epidural loss of resistance", "Needle-probe coordination, scalpel-bougie technique, feel of loss of resistance", "Very low"],
+          ["Standardised (simulated) patient", "Trained actor or staff member for consent, pre-anaesthetic assessment, breaking bad news", "Communication, history, professionalism", "Low; needs training and scripts"],
+          ["Screen-based and virtual", "Virtual anaesthesia machine, gas-flow simulators, ECG and ABG trainers, VR bronchoscopy", "Knowledge, algorithms, hand-eye skills for endoscopy", "Variable"],
+          ["Full-scale manikin simulator", "Computer-driven manikin with monitor in a mock theatre", "Crisis management, teamwork, decision-making", "High: equipment, room, technician, trained faculty"],
+          ["Hybrid", "Simulated patient with a strap-on task trainer (for example epidural pad on an actor)", "Procedure plus communication", "Moderate"],
+          ["In-situ simulation", "Scenario run in the real theatre, PACU or ICU with the real team", "Team training, systems testing, latent threats", "Low equipment cost; needs scheduling and safety rules"],
+          ["Cadaver and animal tissue", "Cadaveric workshops for regional anaesthesia and airway", "Anatomy, sonoanatomy, tissue feel", "High; ethics and institutional approvals"]
+        ]
+      },
+      "p": [
+        "Fidelity should be chosen from the objective. For a novice learning the steps of a supraglottic airway insertion, a simple head is ideal and a full-scale scenario adds only cognitive load. For teaching leadership in maternal cardiac arrest, a basic manikin with a realistic team, a real monitor display and a well-written scenario is enough; what matters is conceptual and emotional realism."
+      ]
+    },
+    {
+      "h": "Designing and running a scenario",
+      "list": [
+        "**Start with a needs assessment and two to four objectives**, at least one non-technical. Write the scenario backwards from them.",
+        "**Scenario script**: title and learners, objectives, patient brief and background, room set-up and equipment, initial state and monitor values, expected actions, state changes with triggers ('if no adrenaline by three minutes, progress to pulseless electrical activity'), lifesavers or cues if the team is stuck, confederate roles and scripts, end point, and debriefing points.",
+        "**Pre-brief**: welcome, objectives in general terms, confidentiality, the 'basic assumption' (everyone here is intelligent, capable, cares about doing their best and wants to improve), the fiction contract (we will make it as real as we can; you agree to act as if it is real), orientation to the manikin, monitor and room, how to call for help, and whether it is formative.",
+        "**Running**: assign roles, including observers with a specific task; one facilitator runs the manikin and a confederate nurse or surgeon steers; keep to 10 to 15 minutes; stop when objectives are met or the learners are overwhelmed.",
+        "**Death of the simulated patient**: generally avoided for novices unless it is an objective, and always debriefed carefully.",
+        "**Pilot** every new scenario with faculty before using it on learners.",
+        "**Evaluation**: learner reaction, knowledge or skill change, behaviour in practice and patient or system outcomes (Kirkpatrick's four levels)."
+      ]
+    },
+    {
+      "h": "Debriefing",
+      "p": [
+        "Debriefing is a facilitated, reflective conversation after the experience in which participants explore what happened, why they acted as they did, and what they will carry into practice. The facilitator's stance is curiosity and respect: 'good judgment' means holding learners to a high standard while assuming their actions made sense to them at the time."
+      ],
+      "table": {
+        "head": ["Model", "Structure", "When to use"],
+        "rows": [
+          ["Debriefing with Good Judgment (Rudolph and colleagues)", "Reactions, analysis, summary; uses advocacy-inquiry: 'I saw X, I was concerned because Y, I am curious what was going through your mind' to uncover the learner's frame", "Understanding the reasoning behind a performance gap; experienced facilitators"],
+          ["PEARLS (Eppich and Cheng, 2015)", "Reactions, description, analysis, summary; in analysis the facilitator chooses between learner self-assessment, focused facilitation (advocacy-inquiry) and directive feedback or teaching; comes with a scripted tool", "A flexible default; good for new debriefers because of the script"],
+          ["Plus-Delta", "What went well, what would you change", "Short of time, large groups, in-situ hot debriefs; risk of staying superficial"],
+          ["Diamond", "Description, analysis, application", "Simple three-phase structure for clinical educators"],
+          ["Gather-Analyse-Summarise (GAS)", "Listen to participants, facilitate analysis, summarise lessons", "Resuscitation courses"],
+          ["Rapid-cycle deliberate practice", "Pause the scenario at an error, give brief directive feedback, rewind and repeat until done correctly", "Algorithm and choreography training such as CPR, where the right actions are known"]
+        ]
+      },
+      "list": [
+        "**Phases in practice**: reactions ('how are you feeling?') to release emotion; a brief agreed description of the case; analysis of two or three priority topics linked to the objectives; summary in the learners' words with take-home points.",
+        "**Good habits**: sit in a circle, involve observers, ask open questions, tolerate silence, explore the frame before correcting the action, close performance gaps explicitly, and keep the debrief confidential.",
+        "**Avoid**: 'guess what I am thinking' questions, lecturing, shaming, debriefing every minor error, and skipping what went well.",
+        "**Video** can help with selected short clips but is not essential and has not been shown consistently to improve outcomes over good verbal debriefing.",
+        "**Clinical debriefing** after real events (hot debrief at the end of a list or after a cardiac arrest, using a simple tool) transfers the same skill to practice.",
+        "Debriefers need training and feedback themselves; tools such as DASH and OSAD exist to assess debriefing quality."
+      ]
+    },
+    {
+      "h": "Crisis resource management and non-technical skills",
+      "list": [
+        "**Origin**: adapted by David Gaba and colleagues from aviation crew resource management as Anesthesia Crisis Resource Management. The premise is that most adverse events involve failures of coordination, communication and decision-making rather than lack of knowledge.",
+        "**Key points to teach**: know your environment; anticipate and plan; call for help early; exercise leadership and followership with role clarity; distribute the workload; mobilise all available resources; communicate effectively (closed-loop, names, speaking up); use all available information; prevent and manage fixation errors; cross-check and double-check; use cognitive aids; re-evaluate repeatedly; use good teamwork; allocate attention wisely; set priorities dynamically.",
+        "**Fixation errors**: 'this and only this' (stuck on one diagnosis), 'everything but this' (avoiding the real problem), 'everything is OK' (denial). The remedy is deliberate re-evaluation and inviting a fresh view.",
+        "**Communication tools**: SBAR for handover, closed-loop commands, graded assertiveness for speaking up (for example the PACE or CUS ladders), briefing and debriefing, and declaring an emergency aloud.",
+        "**Cognitive aids**: emergency manuals and checklists kept at the point of care improve adherence to critical steps in simulated crises; a 'reader' role makes them usable.",
+        "**ANTS framework**: task management (planning, prioritising, using resources, standards), team working (coordinating, exchanging information, authority and assertiveness, assessing capabilities, supporting others), situation awareness (gathering information, recognising and understanding, anticipating), decision making (identifying options, balancing risks, re-evaluating). Rated on a four-point scale per element.",
+        "**Interprofessional training**: crises are managed by teams, so train surgeons, nurses, technicians and anaesthetists together where possible."
+      ]
+    },
+    {
+      "h": "Setting up a skills lab for airway, regional and resuscitation",
+      "p": [
+        "Start with curriculum, people and space before purchases. A functioning lab with trained faculty and improvised models teaches more than an expensive simulator in a locked room. Link the proposal to NMC requirements (skills training in CBME and PG curricula, BLS/ACLS for residents) and to the institute's regional role."
+      ],
+      "table": {
+        "head": ["Station", "Core equipment", "Low-cost alternatives", "Skills certified"],
+        "rows": [
+          ["Basic airway", "Adult and paediatric airway heads, bag-mask sets, oral and nasal airways, supraglottic devices, laryngoscopes, bougie", "Retired manikins refurbished; expired single-use devices from theatre", "Bag-mask ventilation, supraglottic airway insertion, direct laryngoscopy"],
+          ["Advanced airway", "Videolaryngoscope, flexible bronchoscope with training box or airway model, front-of-neck access trainer, difficult airway trolley replica", "Locally made bronchoscopy maze box; cricothyroidotomy trainer from tubing and tape or animal trachea from an approved source", "Videolaryngoscopy, awake tracheal intubation steps, scalpel-bougie-tube technique"],
+          ["Regional and vascular access", "Ultrasound machine, needling phantoms, spine and epidural models, volunteer for sonoanatomy scanning", "Gelatine, agar or tofu phantoms with embedded targets; fruit for loss of resistance", "Probe handling, in-plane needling, sonoanatomy of common blocks, neuraxial technique, ultrasound-guided vascular access"],
+          ["Resuscitation", "Adult, child and infant CPR manikins with feedback, AED trainer, manual defibrillator, rhythm simulator, emergency drugs box", "Shared with the institute's BLS/ACLS programme; metronome and feedback apps", "BLS, ACLS algorithms, defibrillation safety, team leadership"],
+          ["Scenario room", "Bed or OT table, anaesthesia machine (older model), monitor display driven by tablet software, basic manikin, audio-video capture, debrief room", "Tablet-based monitor emulators with an ordinary manikin; in-situ sessions in a free theatre", "Crisis management, CRM, handover"]
+        ]
+      },
+      "list": [
+        "**People**: a faculty lead, a core group of instructors trained in simulation teaching and debriefing, a technician or coordinator, and trained simulated patients. Protected time in duty rosters is the commonest missing ingredient.",
+        "**Governance**: a written curriculum by year of training, booking system, inventory and maintenance contract, consumables budget, infection control and sharps policy, and clear labelling of simulation drugs and equipment so they never enter clinical areas.",
+        "**Funding routes**: institute plan funds and procurement through the government e-marketplace process, intramural grants, course fees from regional workshops, and society or CSR support. Phase purchases: task trainers first, full-scale simulation later.",
+        "**Quality**: adopt recognised standards for simulation design, pre-briefing, facilitation and debriefing (for example the Healthcare Simulation Standards of Best Practice), collect attendance and outcome data, and audit a clinical indicator linked to each course."
+      ]
+    },
+    {
+      "h": "Running a workshop or CME",
+      "list": [
+        "**Needs and objectives**: who are the learners, what gap are you closing, what will they be able to do afterwards? This determines the format.",
+        "**Team and timeline**: organising chair, scientific lead, treasurer, logistics lead; start about three to six months ahead for a regional workshop.",
+        "**Programme design**: limit lectures to short framing talks; allot most time to hands-on stations with a faculty-to-participant ratio of about 1:4 to 1:6; rotate small groups on a timed grid; include a scenario and debrief; build in breaks.",
+        "**Approvals and credit**: institutional permission, budget sanction, state medical council credit hours where applicable, society endorsement (for example ISA branch, AIDAA, ISCCM, academy of regional anaesthesia), and ethics or anatomy department approval for cadaveric work.",
+        "**Finance**: transparent budget of registration fees, institutional support and sponsorship; comply with the institute's rules and with the conduct regulations on relationships with industry (no influence on content, declared in the programme).",
+        "**Logistics**: venue and station layout, equipment list per station with spares, consumables, audiovisual checks, pre-course reading and pre-test, faculty briefing the evening before, signage, registration desk, catering, certificates.",
+        "**On the day**: timekeeper, floating troubleshooter, attendance record, photo consent.",
+        "**After**: post-test, feedback forms, faculty debrief, accounts settled and audited, report to the institute, and a plan to measure practice change at three to six months."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked what the most important part of simulation is, the answer is the debrief, and before it, psychological safety set in the pre-brief.",
+    "Do not equate simulation with a costly manikin. Committees in resource-limited institutes want to hear about task trainers, improvised phantoms and in-situ drills.",
+    "Know one debriefing model in detail (PEARLS is the safest to describe) and be able to demonstrate an advocacy-inquiry question.",
+    "ANTS has four categories; CRM has about fifteen key points. Do not mix the two lists.",
+    "Evidence statement to use: strong for learner outcomes, growing but more limited for patient outcomes, best shown for central line insertion.",
+    "Simulation drugs and equipment must be segregated and labelled; mixing them into clinical stock is a recognised patient-safety hazard."
+  ],
+  "guidelines": [
+    { "name": "INACSL: Healthcare Simulation Standards of Best Practice", "year": "2021", "url": "https://www.inacsl.org/healthcare-simulation-standards-of-best-practice-" },
+    { "name": "Eppich W, Cheng A. Promoting Excellence and Reflective Learning in Simulation (PEARLS). Simulation in Healthcare (PubMed record)", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25710312/" },
+    { "name": "University of Aberdeen: Anaesthetists' Non-Technical Skills (ANTS) System Handbook v1.0 (copy hosted as journal supplement)", "year": "2012", "url": "https://www.jeehp.org/upload/media/jeehp-13-44-supple1.pdf" }
+  ],
+  "videos": [
+    { "title": "PEARLS debriefing framework demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PEARLS+debriefing+simulation+demonstration", "kind": "search" },
+    { "title": "Anaesthesia crisis resource management principles", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+crisis+resource+management+simulation", "kind": "search" },
+    { "title": "Low-cost ultrasound phantom and cricothyroidotomy trainer", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=low+cost+gelatin+ultrasound+phantom+cricothyroidotomy+trainer", "kind": "search" }
+  ],
+  "reading": [
+    "Gaba DM. The future vision of simulation in health care. Qual Saf Health Care 2004",
+    "Gaba DM, Fish KJ, Howard SK, Burden AR. Crisis Management in Anesthesiology (textbook): chapters on principles of ACRM",
+    "Cook DA et al. Technology-enhanced simulation for health professions education: a systematic review and meta-analysis. JAMA 2011",
+    "Barsuk JH et al. Simulation-based mastery learning reduces complications during central venous catheter insertion in a medical intensive care unit. Crit Care Med 2009",
+    "Rudolph JW et al. Debriefing with good judgment: combining rigorous feedback with genuine inquiry. Anesthesiol Clin 2007",
+    "Miller's Anesthesia: chapter on patient simulation; BJA Education articles on simulation and on non-technical skills"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "We have a room and a modest budget. How would you set up a skills laboratory for the department?",
+      "framework": "Needs and curriculum first, then people, space, phased equipment with low-cost options, governance, funding, and how you will measure value.",
+      "answer": [
+        "I would start with a needs assessment against the NMC curriculum: the skills every resident and intern must be certified in, and the crises we want every team to rehearse.",
+        "From that I would write a year-wise simulation curriculum, so equipment is bought for a purpose.",
+        "People come before purchases: a faculty lead, four to six instructors trained in simulation teaching and debriefing, a coordinator, and protected time in the roster.",
+        "The room would be zoned into task-trainer stations for airway, regional and vascular access, and resuscitation, with a corner that converts into a scenario area and a place to debrief.",
+        "Phase one purchases are task trainers: airway heads, CPR manikins with feedback, a front-of-neck access trainer, spine and needling models, sharing the department ultrasound; I would supplement with improvised phantoms and refurbished theatre equipment.",
+        "Phase two is scenario capability using a basic manikin with tablet-based monitor emulation and in-situ drills in theatre, and only later a high-fidelity simulator if utilisation justifies it.",
+        "Governance: booking, inventory, maintenance, consumables budget, and strict segregation and labelling of simulation drugs.",
+        "I would report utilisation, certification rates and one linked clinical indicator each year, and open the lab for regional workshops, which also generates revenue and fulfils the institute's regional mandate."
+      ],
+      "pitfalls": ["Beginning with a purchase list for a high-fidelity manikin", "No faculty training or protected time", "No plan for maintenance and consumables"],
+      "followups": ["What would you buy first with a limited sum?", "How will you make a low-cost ultrasound phantom?", "How do you justify the expenditure to the finance committee?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "You have just run a simulated anaphylaxis scenario in which the resident delayed adrenaline. How do you debrief?",
+      "framework": "Name the model, then walk through reactions, description, analysis using advocacy-inquiry on the key gap, and summary; emphasise psychological safety.",
+      "answer": [
+        "The debrief starts with what I set up in the pre-brief: confidentiality, the basic assumption that everyone is capable and trying their best, and that this is for learning.",
+        "I use the PEARLS structure. First reactions: 'How did that feel?', to let emotion out.",
+        "Then a brief description so we share the same understanding of the case: 'Can someone summarise what happened?'",
+        "In analysis I begin with self-assessment: what went well and what they would change; often they identify the delay themselves.",
+        "For the key gap I use advocacy-inquiry: 'I noticed adrenaline was given about six minutes after the blood pressure fell, after two doses of phenylephrine. I am concerned because early adrenaline is the priority in anaphylaxis. I am curious how you were seeing the situation.'",
+        "The answer reveals the frame, for example they were anchored on spinal-induced hypotension, and I address that frame: recognising anaphylaxis under anaesthesia, and avoiding fixation by re-evaluating when the first treatment fails.",
+        "I also explore a non-technical point such as declaring the emergency and calling for help, and reinforce what they did well.",
+        "We close with each participant stating one take-home point, and I give the anaphylaxis cognitive aid for reference."
+      ],
+      "pitfalls": ["Starting with 'you made a mistake'", "Lecturing for twenty minutes", "Asking guess-what-I-am-thinking questions", "Ignoring the pre-brief"],
+      "followups": ["What is the 'basic assumption'?", "When would you use plus-delta instead?", "Would you use video?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is crisis resource management? Give me its key principles.",
+      "framework": "Origin and premise, then the principles grouped (preparation, team, cognition), then tools and how it is taught and assessed.",
+      "answer": [
+        "Crisis resource management is a set of non-technical principles for managing emergencies, adapted for anaesthesia by Gaba from aviation crew resource management.",
+        "Its premise is that outcomes in a crisis depend on coordination, communication and decision-making as much as on technical knowledge.",
+        "Preparation principles: know your environment, anticipate and plan, and use cognitive aids.",
+        "Team principles: call for help early, establish leadership and followership with clear roles, distribute workload, mobilise all resources and communicate effectively with closed-loop communication.",
+        "Cognitive principles: use all available information, cross-check, prevent fixation errors, re-evaluate repeatedly, allocate attention wisely and set priorities dynamically.",
+        "Fixation errors are of three types: this and only this, everything but this, and everything is OK.",
+        "It is taught through simulation with debriefing and reinforced by briefings, checklists and emergency manuals in theatre.",
+        "It can be assessed with behavioural marker systems such as ANTS, which rates task management, team working, situation awareness and decision making."
+      ],
+      "pitfalls": ["Describing ACLS instead of CRM", "Confusing ANTS categories with CRM points", "No mention of fixation or calling for help"],
+      "followups": ["Give an example of a fixation error you have seen.", "How do you teach a junior to speak up to a senior?", "What is closed-loop communication?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Simulation is expensive. What is the evidence that it actually improves anything?",
+      "framework": "Levels of outcome (Kirkpatrick), strongest evidence, patient-level examples, honest gaps, and a cost-conscious position.",
+      "answer": [
+        "I would frame the evidence by level: reaction, learning, behaviour and patient outcome.",
+        "For learning and behaviour the evidence is strong: a large meta-analysis by Cook and colleagues in JAMA in 2011 found that technology-enhanced simulation, compared with no intervention, had large effects on knowledge, skills and behaviours and moderate effects on patient-related outcomes.",
+        "The features that predict benefit are feedback, repetitive deliberate practice, curriculum integration, a range of difficulty and mastery standards.",
+        "The best patient-level data are for procedural mastery learning: Barsuk and colleagues showed fewer complications and fewer catheter-related bloodstream infections after simulation-based central line training.",
+        "For crisis and team training, improvements in team behaviour and guideline adherence are consistently shown; proving reduced mortality is harder because the events are rare.",
+        "Evidence that high fidelity is superior to low fidelity is weak, which is good news for us: most benefit can be obtained with inexpensive task trainers and in-situ drills.",
+        "So my position is that simulation is justified where practice on patients is unsafe or impossible, provided it is integrated, repeated and debriefed, and that we should spend on faculty training before hardware."
+      ],
+      "pitfalls": ["Claiming simulation is proven to reduce mortality across the board", "Dismissing it as unproven", "Equating fidelity with effectiveness"],
+      "followups": ["What is mastery learning?", "How often should resuscitation skills be refreshed?", "How would you evaluate our own programme?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "The department wants to hold a regional difficult-airway workshop for the North-East. You are the organising secretary. Plan it.",
+      "framework": "Needs and objectives, team and timeline, programme design, approvals and budget, logistics, evaluation and follow-up.",
+      "answer": [
+        "I would define the audience, anaesthesia residents and district anaesthetists of the region, and three or four objectives centred on oxygenation, supraglottic rescue, videolaryngoscopy and front-of-neck access, following current DAS and AIDAA guidance.",
+        "A small committee is formed four to six months ahead: chair, scientific lead, treasurer and logistics, with institutional permission and a sanctioned budget.",
+        "The programme is mostly hands-on: two short framing talks, then six rotating stations of 30 to 40 minutes with groups of five or six, a human-factors scenario with debrief, and a closing summary.",
+        "Faculty are drawn from the department and the region, briefed the evening before with station guides so that teaching is uniform.",
+        "I would apply for medical council credit hours and society endorsement, and keep sponsorship transparent and without influence on content.",
+        "Logistics: equipment and spares for each station, task trainers and improvised cricothyroidotomy models, pre-course reading with a pre-test, registration capped by station capacity, and travel planning suited to the region.",
+        "On the day there is a timekeeper and a floating troubleshooter.",
+        "Afterwards: post-test, feedback, audited accounts, a report to the institute, and a three-month follow-up survey on changes such as whether participants' hospitals now stock a front-of-neck access kit."
+      ],
+      "pitfalls": ["A day of lectures called a workshop", "Too many participants per station", "Ignoring finance rules and industry-relationship propriety", "No evaluation"],
+      "followups": ["How many participants would you accept and why?", "How will you fund it?", "How would you reach anaesthetists in remote districts who cannot travel?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach ultrasound-guided regional anaesthesia to first-year residents before they touch a patient?",
+      "framework": "Staged curriculum: knowledge, scanning, needling on phantoms, mastery standard, then supervised clinical practice with assessment.",
+      "answer": [
+        "I would stage it: knowledge, image acquisition, needling skill, then supervised patients.",
+        "Knowledge by flipped learning: short modules on ultrasound physics, knobology, sonoanatomy and local anaesthetic safety with a quiz.",
+        "Scanning on volunteers in small groups to learn probe handling and to identify structures for a core set of blocks.",
+        "Needling on low-cost phantoms, gelatine or tofu with embedded targets, focusing on in-plane alignment and keeping the needle tip in view.",
+        "I would set a mastery standard, for example hitting the target on consecutive attempts without losing tip visualisation, assessed with a checklist, before clinical practice.",
+        "Teaching of each block follows Peyton's four steps, and I include a drill for local anaesthetic systemic toxicity and the stop-before-you-block check.",
+        "Clinical phase: observe, then perform under direct supervision with DOPS and a log of block numbers, with supervision reduced only after documented competence.",
+        "I would track block success and complications as programme outcomes."
+      ],
+      "pitfalls": ["Starting on patients with 'see one, do one'", "Only lectures on anatomy", "No defined competence standard before clinical practice"],
+      "followups": ["How do you make a gelatine phantom?", "Which blocks would you include as core?", "How many supervised blocks before independent practice?"]
+    }
+  ]
+}

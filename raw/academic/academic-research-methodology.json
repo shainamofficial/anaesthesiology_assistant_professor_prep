@@ -1,0 +1,271 @@
+{
+  "id": "academic-research-methodology",
+  "domain": "academic",
+  "order": 6,
+  "title": "Research methodology",
+  "priority": "must",
+  "summary": "Frame an answerable question, pick the design that fits it, and explain aloud the anatomy of a sound randomised trial (randomisation, concealment, blinding, sample size, analysis, reporting) along with bias, confounding, non-inferiority, pragmatic trials, registries, audit and qualitative methods.",
+  "highYield": [
+    "**PICO(T)** structures the question (Population, Intervention, Comparator, Outcome, Time); **FINER** judges it (Feasible, Interesting, Novel, Ethical, Relevant).",
+    "Design follows the question: therapy = RCT; prognosis = cohort; rare disease or long latency = case-control; prevalence or diagnostic accuracy = cross-sectional; experience and meaning = qualitative.",
+    "**Randomisation** balances known and unknown confounders; **allocation concealment** prevents selection bias at enrolment and is always possible; **blinding** prevents performance and detection bias after allocation and is not always possible.",
+    "Sample size needs: **alpha** (usually 0.05), **power** (80 to 90%), the **minimal clinically important difference**, **variability** (SD) or control event rate, allocation ratio, and an allowance for dropout.",
+    "**Intention-to-treat** preserves randomisation and is primary for superiority trials; per-protocol is reported alongside and matters particularly in non-inferiority trials.",
+    "**CONSORT 2025** is the current reporting standard for RCTs: a **30-item checklist** and flow diagram, with a new open-science section; **SPIRIT 2025** is the protocol counterpart.",
+    "Other reporting guidelines (EQUATOR Network): **STROBE** observational, **PRISMA 2020** systematic reviews, **STARD** diagnostic accuracy, **CARE** case reports, **SQUIRE** quality improvement, **COREQ/SRQR** qualitative, **TRIPOD** prediction models.",
+    "**Confounder**: associated with exposure, independently associated with outcome, not on the causal pathway. Controlled by randomisation, restriction, matching (design) or stratification, regression, propensity scores (analysis).",
+    "**Non-inferiority**: shows the new treatment is not worse than control by more than a pre-specified margin; conclude when the confidence interval lies wholly on the favourable side of the margin.",
+    "Interventional studies in India must be **prospectively registered with CTRI**; audit measures practice against a standard, research generates new generalisable knowledge."
+  ],
+  "deep": [
+    {
+      "h": "From idea to answerable question",
+      "list": [
+        "**Sources of questions**: a clinical problem on your own list, variation in practice, a gap stated in a guideline or systematic review, audit findings, local disease patterns. For a new faculty member the best first question is one the department's own caseload can answer.",
+        "**PICO(T)** example: in adults undergoing laparoscopic cholecystectomy (P), does an ultrasound-guided erector spinae plane block (I) compared with port-site infiltration (C) reduce 24-hour opioid consumption (O) in the first post-operative day (T)?",
+        "**FINER**: feasible (numbers, time, money, skills), interesting, novel (confirms, refutes or extends), ethical, relevant (to practice, policy or future research).",
+        "**Hypotheses**: the null hypothesis states no difference; the alternative states a difference (two-sided unless strongly justified). The primary outcome is single, pre-specified, clinically meaningful and drives the sample size; secondary outcomes are exploratory.",
+        "**Outcomes**: prefer patient-centred outcomes (pain, nausea, quality of recovery, days alive and at home, mortality) over surrogates (a haemodynamic number). Know the terms minimal clinically important difference and composite outcome, and the hazard that a composite is driven by its least important component.",
+        "**Protocol**: background and rationale, objectives, design, setting, eligibility, interventions, outcomes, sample size, randomisation and blinding, data collection, statistical plan, ethics, consent, data management, monitoring, dissemination. SPIRIT 2025 lists the items."
+      ]
+    },
+    {
+      "h": "Study designs and the hierarchy of evidence",
+      "table": {
+        "head": ["Design", "Direction and unit", "Measure of effect", "Strengths", "Weaknesses"],
+        "rows": [
+          ["Case report and case series", "Descriptive, no comparison", "None", "Hypothesis generation, rare events, new techniques", "No control group; cannot infer causation"],
+          ["Cross-sectional", "Exposure and outcome at one time", "Prevalence, prevalence ratio", "Quick, cheap; diagnostic accuracy studies", "No temporality"],
+          ["Case-control", "Outcome to exposure (retrospective)", "Odds ratio", "Rare outcomes, long latency, multiple exposures", "Recall and selection bias; cannot give incidence"],
+          ["Cohort (prospective or retrospective)", "Exposure to outcome", "Relative risk, hazard ratio, incidence", "Temporality, multiple outcomes, rare exposures", "Confounding, loss to follow-up, large and long"],
+          ["Randomised controlled trial", "Experimental; allocation by chance", "Risk ratio, risk difference, NNT, mean difference", "Controls known and unknown confounding", "Cost, selected populations, ethics, limited for rare harms"],
+          ["Systematic review and meta-analysis", "Study of studies", "Pooled estimate", "Precision, resolves conflict, shows gaps", "Only as good as included studies; heterogeneity; publication bias"]
+        ]
+      },
+      "list": [
+        "**Trial variants**: parallel group, crossover (each participant is own control; needs stable condition and washout), factorial (two interventions at once), cluster randomised (units such as wards or hospitals; needs inflation for intracluster correlation), stepped-wedge, adaptive and platform designs.",
+        "**The pyramid is a guide, not a law**: GRADE rates the certainty of a body of evidence, so a well-conducted cohort can outrank a flawed small RCT; for harms and rare events large observational data are often the best available.",
+        "**Before-and-after studies** without a control are vulnerable to secular trends and regression to the mean; interrupted time series is the stronger quasi-experimental design.",
+        "**Diagnostic accuracy studies** need a consecutive spectrum of patients, an independent blinded reference standard applied to all, and reporting by STARD."
+      ]
+    },
+    {
+      "h": "The essentials of a randomised trial",
+      "list": [
+        "**Sequence generation**: computer-generated. Simple randomisation can give unequal groups in small trials; **block randomisation** (preferably with randomly varying block sizes) balances numbers; **stratified randomisation** balances a few important prognostic factors (for example centre, ASA class); **minimisation** balances several factors in small trials.",
+        "**Allocation concealment**: the person enrolling cannot know or predict the next assignment. Methods: central web or telephone randomisation, pharmacy-controlled allocation, sequentially numbered opaque sealed envelopes opened after enrolment (the weakest acceptable method). Alternation, date of birth or hospital number are not random and not concealed.",
+        "**Blinding**: of participant, clinician, outcome assessor and analyst; state who was blinded rather than using 'double-blind'. In anaesthesia a common solution is an unblinded anaesthetist who performs the block or prepares the drug but takes no part in outcome assessment, with identical syringes prepared by a third person and a blinded assessor. Where blinding is impossible, use objective outcomes and blinded assessment.",
+        "**Control**: placebo, sham (ethical concerns for invasive sham blocks must be argued), or active standard care. Equipoise is the ethical basis.",
+        "**Sample size logic**: decide the smallest difference worth detecting, find the variability or control event rate from literature or a pilot, set alpha and power, compute, then inflate for attrition. Smaller effect, greater variability, lower alpha or higher power all increase the number. A trial too small to detect a worthwhile difference is uninformative and arguably unethical; so is one that is needlessly large.",
+        "**Analysis populations**: intention-to-treat analyses everyone as randomised; modified ITT excludes pre-specified groups (for example never received the intervention); per-protocol includes only adherent participants and loses the protection of randomisation.",
+        "**Missing data**: minimise by design; handle by multiple imputation with sensitivity analyses; last observation carried forward is discouraged.",
+        "**Interim analysis and stopping**: pre-specified, overseen by an independent data and safety monitoring board, with stopping boundaries (for example O'Brien-Fleming) that control overall type I error. Trials stopped early for benefit tend to overestimate effect.",
+        "**Subgroup analyses**: few, pre-specified, tested by interaction, and treated as hypothesis-generating.",
+        "**Registration and reporting**: register before the first participant (CTRI in India), publish or lodge the protocol and statistical analysis plan, and report by CONSORT 2025 with a participant flow diagram."
+      ]
+    },
+    {
+      "h": "Bias, confounding and chance",
+      "table": {
+        "head": ["Threat", "What it is", "Example in peri-operative research", "Control"],
+        "rows": [
+          ["Selection bias", "Systematic difference in who enters or is allocated", "Sicker patients steered away from the new block", "Random sequence, allocation concealment, consecutive enrolment"],
+          ["Performance bias", "Different care apart from the intervention", "Extra analgesia for patients known to be in the control arm", "Blinding of carers, standardised protocols"],
+          ["Detection (ascertainment) bias", "Outcome assessed differently between groups", "Pain scores recorded by the investigator who did the block", "Blinded outcome assessors, objective outcomes"],
+          ["Attrition bias", "Unequal or outcome-related loss", "Patients with complications drop out of follow-up", "Minimise loss, ITT, sensitivity analyses"],
+          ["Reporting bias", "Selective reporting of outcomes or studies", "Changing the primary outcome after seeing data; unpublished negative trials", "Prospective registration, published protocol"],
+          ["Recall and interviewer bias", "Differential memory or questioning", "Awareness questionnaires after a complication", "Standardised instruments, blinded interviewers"],
+          ["Confounding", "A third factor linked to exposure and outcome distorts the association", "Regional anaesthesia chosen for fitter patients, who then do better", "Randomisation, restriction, matching, stratification, multivariable adjustment, propensity scores"],
+          ["Chance", "Random error", "Small trial showing a large effect", "Adequate sample size, confidence intervals, replication"]
+        ]
+      },
+      "list": [
+        "**Confounding by indication** is the central weakness of observational comparisons of anaesthetic techniques; propensity scores address measured confounders only.",
+        "**Effect modification (interaction)** is not a bias: the effect genuinely differs across strata and should be reported, not adjusted away.",
+        "**Internal validity** (are the results true for the study population?) comes before **external validity** (do they apply to my patients?).",
+        "**Hawthorne effect**: behaviour changes because people know they are observed. **Regression to the mean**: extreme values move towards average on re-measurement.",
+        "**Causal inference**: Bradford Hill considerations (strength, consistency, temporality, biological gradient, plausibility, coherence, experiment, specificity, analogy); temporality is the only essential one.",
+        "Risk of bias in trials is formally assessed with the Cochrane **RoB 2** tool; non-randomised studies with **ROBINS-I**."
+      ]
+    },
+    {
+      "h": "Non-inferiority, equivalence and pragmatic trials",
+      "list": [
+        "**Why non-inferiority**: when a new treatment offers another advantage (cheaper, safer, easier, less invasive) and it would be enough to show that efficacy is not unacceptably worse than the standard.",
+        "**Margin (delta)**: pre-specified, clinically justified, and smaller than the established benefit of the active control over placebo so that some of that benefit is preserved.",
+        "**Interpretation**: non-inferiority is shown if the confidence-interval bound for the difference (new minus standard) does not cross the margin; usually a one-sided 2.5% test, equivalent to a two-sided 95% interval. If the interval also excludes zero in favour of the new treatment, superiority can be claimed if this was planned. An interval that includes both zero and the margin is inconclusive.",
+        "**Pitfalls**: a generous margin; poor adherence and crossovers bias towards 'no difference', so ITT is not conservative here and both ITT and per-protocol should agree; 'biocreep' when successive slightly worse treatments become the standard; lack of assay sensitivity; failure of a superiority trial does not prove non-inferiority or equivalence.",
+        "**Equivalence**: the whole interval must lie within plus and minus delta; used for bioequivalence and biosimilars.",
+        "**Explanatory versus pragmatic**: explanatory trials test efficacy under ideal conditions with selected patients and strict protocols; pragmatic trials test effectiveness in routine practice with broad eligibility, flexible delivery, usual-care comparators and patient-important outcomes. The **PRECIS-2** tool describes where a trial sits on nine domains.",
+        "Large pragmatic peri-operative trials (for example comparisons of regional and general anaesthesia for hip fracture, or of volatile and intravenous maintenance) are increasingly delivered through registries and trial networks; they give generalisable answers at the cost of less control over the intervention."
+      ]
+    },
+    {
+      "h": "Registries, big data, audit and quality improvement",
+      "table": {
+        "head": ["Feature", "Research", "Clinical audit", "Quality improvement"],
+        "rows": [
+          ["Purpose", "Generate new, generalisable knowledge", "Measure current practice against an explicit standard", "Improve a local process by iterative change"],
+          ["Question", "What should we do?", "Are we doing what we should?", "How do we do it better here?"],
+          ["Method", "Hypothesis, protocol, may randomise", "Criteria, data on consecutive cases, compare, change, re-audit (closing the loop)", "Plan-Do-Study-Act cycles, run charts"],
+          ["Ethics", "Ethics committee approval and consent required", "Usually registered with the institution; if results are to be published or data go beyond routine care, seek ethics committee review or a formal exemption", "As for audit; publication intent should prompt review"],
+          ["Reporting", "CONSORT, STROBE and others", "Local report; may be published", "SQUIRE 2.0"]
+        ]
+      },
+      "list": [
+        "**Registries** collect standardised data on a defined population prospectively: useful for incidence of rare complications, benchmarking, long-term outcomes and registry-based trials. Weaknesses: data quality, missingness, selection of participating centres and confounding.",
+        "**Clinical Trials Registry-India (CTRI)**, hosted by ICMR's National Institute of Medical Statistics, was launched in 2007; registration was made mandatory by the drug regulator for regulatory trials from 15 June 2009, Indian journal editors require it, and since April 2018 only prospective registration is accepted. It also accepts observational studies and PG theses.",
+        "**Administrative and electronic record data** allow very large samples but record what was billed or typed, not what was intended; statistical significance is easy to obtain and clinical significance must be judged separately.",
+        "**A good first departmental project** is an audit against a published standard (for example compliance with pre-induction checks or post-operative nausea prophylaxis) taken through re-audit; it builds data habits and often seeds a research question."
+      ]
+    },
+    {
+      "h": "Qualitative research basics",
+      "list": [
+        "**Purpose**: to understand experiences, meanings, behaviours and context: the 'why' and 'how' rather than 'how many'. Examples: why patients refuse regional anaesthesia, how theatre teams experience speaking up, barriers to palliative care referral in a tribal community.",
+        "**Approaches**: phenomenology (lived experience), grounded theory (building theory from data), ethnography (culture, by observation), case study, narrative inquiry.",
+        "**Sampling**: purposive, not random; the aim is information-rich participants and maximum variation. Sample size is decided by **saturation** (no new themes emerging), not by power calculation.",
+        "**Data collection**: in-depth interviews, focus group discussions (typically 6 to 10 participants), observation, documents; audio-recorded and transcribed verbatim; often in the local language with careful translation.",
+        "**Analysis**: coding, categories, themes (for example Braun and Clarke's thematic analysis), constant comparison; software such as NVivo or ATLAS.ti organises but does not analyse.",
+        "**Rigour (trustworthiness, Lincoln and Guba)**: credibility, transferability, dependability, confirmability; achieved through triangulation, member checking, an audit trail, thick description and **reflexivity** (the researcher examining their own influence).",
+        "**Mixed methods**: quantitative and qualitative components integrated; designs are convergent, explanatory sequential (numbers then interviews) or exploratory sequential (interviews then a survey).",
+        "**Reporting**: COREQ (32-item checklist for interviews and focus groups) or SRQR."
+      ]
+    }
+  ],
+  "pearls": [
+    "Allocation concealment and blinding are different things. Concealment happens before allocation and is always achievable; blinding happens after and sometimes is not.",
+    "The sample size depends on the difference you consider clinically important, not the difference you hope to find.",
+    "A non-significant superiority trial does not show equivalence: 'absence of evidence is not evidence of absence'.",
+    "In non-inferiority trials intention-to-treat is not the conservative analysis.",
+    "Quote CONSORT 2025 (30 items), not CONSORT 2010 (25 items).",
+    "If asked how you will start research here: one feasible prospective study registered with CTRI, one audit, and one systematic review, rather than a grand multicentre plan."
+  ],
+  "guidelines": [
+    { "name": "Hopewell S et al. CONSORT 2025 statement: updated guideline for reporting randomised trials (BMJ)", "year": "2025", "url": "https://www.bmj.com/content/389/bmj-2024-081123" },
+    { "name": "SPIRIT-CONSORT group: SPIRIT 2025 and CONSORT 2025 checklists and explanatory documents", "year": "2025", "url": "https://www.consort-spirit.org/" },
+    { "name": "EQUATOR Network: CONSORT 2025 entry and library of reporting guidelines", "year": "2025", "url": "https://equator-network.org/reporting-guidelines/consort/" },
+    { "name": "ICMR: National Ethical Guidelines for Biomedical and Health Research Involving Human Participants", "year": "2017", "url": "https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf" }
+  ],
+  "videos": [
+    { "title": "Randomisation, allocation concealment and blinding explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=randomisation+allocation+concealment+blinding+explained+clinical+trials", "kind": "search" },
+    { "title": "Non-inferiority trials: margin and interpretation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=non-inferiority+trial+margin+confidence+interval+interpretation", "kind": "search" },
+    { "title": "ICMR-NIE Basic Course in Biomedical Research lectures", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ICMR+NIE+basic+course+in+biomedical+research+NPTEL", "kind": "search" }
+  ],
+  "reading": [
+    "ICMR-NIE Basic Course in Biomedical Research (SWAYAM/NPTEL): the syllabus is a ready-made revision list for this topic",
+    "Hulley SB et al. Designing Clinical Research (textbook): chapters on research questions (FINER), designs and sample size",
+    "Indian Journal of Anaesthesia methodology supplement articles on study designs, sample size and randomisation (open access)",
+    "Cochrane Handbook for Systematic Reviews of Interventions: chapters on risk of bias (RoB 2)",
+    "Loudon K et al. The PRECIS-2 tool: designing trials that are fit for purpose. BMJ 2015",
+    "Piaggio G et al. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA 2012"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "You want to compare two nerve blocks for post-operative analgesia after knee replacement. Take me from the idea to the protocol.",
+      "framework": "PICO and FINER, primary outcome and hypothesis, design, randomisation, concealment and blinding, sample size inputs, analysis, ethics and registration.",
+      "answer": [
+        "I would frame it by PICO: adults having unilateral total knee replacement under spinal anaesthesia; block A versus block B; primary outcome 24-hour opioid consumption in morphine equivalents, with pain scores, quadriceps strength, time to ambulation and adverse events as secondary outcomes.",
+        "I check FINER: enough cases in our theatre, a real clinical uncertainty, ethical equipoise, and relevance to early mobilisation.",
+        "Design: a parallel-group, randomised, assessor- and patient-blinded superiority trial.",
+        "Randomisation by a computer-generated sequence in variable blocks; allocation concealed in sequentially numbered opaque sealed envelopes held by someone outside the study, or a web system.",
+        "The anaesthetist performing the block cannot be blinded, so takes no part in outcome assessment; the patient, ward staff and assessor are blinded.",
+        "Sample size from the minimal clinically important difference in opioid consumption, the standard deviation from published or pilot data, alpha 0.05 and power 80 or 90 percent, inflated for about 10 percent dropout.",
+        "Analysis by intention to treat with a pre-specified statistical plan.",
+        "Before starting: scientific committee and ethics committee approval, written informed consent, prospective CTRI registration, and reporting by CONSORT 2025."
+      ],
+      "pitfalls": ["Several primary outcomes", "Confusing concealment with blinding", "Sample size 'of 30 per group' without justification", "Forgetting CTRI"],
+      "followups": ["How would you choose the minimal clinically important difference?", "What if the surgeon infiltrates local anaesthetic in some patients?", "What is a block size and why vary it?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the difference between allocation concealment and blinding? Can you have one without the other?",
+      "framework": "Define each with the bias it prevents and timing, give methods, then examples of each without the other.",
+      "answer": [
+        "Allocation concealment means that the person recruiting a participant cannot know or predict the upcoming group assignment; it protects the randomisation sequence up to the moment of allocation and prevents selection bias.",
+        "Blinding means keeping participants, clinicians, outcome assessors or analysts unaware of the assigned group after allocation; it prevents performance and detection bias.",
+        "Concealment is always possible, even in a surgical trial: central or web-based randomisation, pharmacy allocation, or sequentially numbered opaque sealed envelopes.",
+        "Blinding is not always possible, for example general versus spinal anaesthesia cannot be blinded to the anaesthetist or patient.",
+        "So a trial can have perfect concealment and no blinding; then one uses objective outcomes and blinded assessors.",
+        "Conversely a 'double-blind' drug trial with identical syringes can still be biased if the recruiter could foresee the sequence, for instance fixed blocks of two in an open list.",
+        "Trials with inadequate concealment have been shown empirically to exaggerate treatment effects, which is why CONSORT asks for the mechanism to be described."
+      ],
+      "pitfalls": ["Saying they are the same", "Calling sealed envelopes 'blinding'", "Believing concealment is impossible in open trials"],
+      "followups": ["What is wrong with randomising by odd and even hospital numbers?", "Who should be blinded in a regional anaesthesia trial?", "How would you test whether blinding worked?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A resident asks you how many patients she needs for her thesis. What do you need to know before you can answer?",
+      "framework": "List the inputs, explain how each moves the number, show the logic for a continuous and a binary outcome, then practical advice.",
+      "answer": [
+        "First the primary outcome and its type, because the formula differs for means and proportions, and the design: superiority, non-inferiority or estimation.",
+        "Second, the minimal clinically important difference: the smallest difference that would change practice.",
+        "Third, variability: the standard deviation for a continuous outcome, or the event rate in the control group for a binary outcome, from good published studies or a pilot.",
+        "Fourth, the type I error, conventionally 0.05 two-sided, and power, 80 or 90 percent.",
+        "Then the allocation ratio, the number of groups, and an inflation for expected dropouts; cluster or repeated-measures designs need further adjustment.",
+        "The number rises as the difference gets smaller, the variability larger, alpha smaller or power higher; halving the detectable difference roughly quadruples the sample.",
+        "For a descriptive study the logic is precision instead: the expected proportion and the acceptable width of the confidence interval.",
+        "I would have her calculate it with software such as G*Power or OpenEpi, write the assumptions with references in the protocol, and check feasibility against our caseload, changing the question if the number is unattainable rather than shrinking the difference dishonestly."
+      ],
+      "pitfalls": ["Quoting a 'standard' 30 per group", "Using the difference expected rather than the difference that matters", "Back-calculating the effect size to fit the available patients without saying so"],
+      "followups": ["What is a pilot study for, and can it give the effect size?", "What is power?", "How does a non-inferiority margin affect sample size?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is a non-inferiority trial? When would you design one and how do you read its result?",
+      "framework": "Definition and rationale, margin, hypothesis and CI-based interpretation, analysis populations, pitfalls, one anaesthesia example.",
+      "answer": [
+        "A non-inferiority trial aims to show that a new treatment is not worse than an established one by more than a pre-specified, clinically acceptable margin.",
+        "I would use it when the new option has other advantages, such as lower cost, greater safety or ease, and placebo control would be unethical; for example a cheaper or simpler analgesic technique against an established block.",
+        "The margin must be set in advance on clinical and statistical grounds and should preserve a substantial fraction of the standard treatment's known benefit.",
+        "The null hypothesis is that the new treatment is inferior by at least the margin; we reject it if the confidence interval for the difference lies entirely on the acceptable side of the margin.",
+        "If the interval crosses the margin the result is inconclusive; if it also excludes zero in favour of the new treatment, superiority may be claimed when pre-planned.",
+        "Poor adherence, crossovers and sloppy outcome measurement all bias towards no difference, so intention-to-treat is not conservative; both ITT and per-protocol analyses should support the conclusion.",
+        "Other pitfalls are an over-generous margin and biocreep.",
+        "Reporting follows the CONSORT extension for non-inferiority trials, and the sample size is often larger than for superiority."
+      ],
+      "pitfalls": ["Interpreting a negative superiority trial as non-inferiority", "Choosing the margin after seeing the data", "Saying ITT is always the conservative analysis"],
+      "followups": ["How is equivalence different?", "Draw the possible confidence-interval positions relative to zero and the margin.", "Why one-sided 2.5 percent?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "A colleague says, 'It is only an audit, so I do not need ethics committee approval.' Do you agree?",
+      "framework": "Distinguish audit, QI and research; state when review is needed; give the safe practical rule for an academic institute in India.",
+      "answer": [
+        "Audit measures our practice against an explicit standard and aims to improve local care; research aims to generate new, generalisable knowledge.",
+        "A true audit uses data collected in routine care, involves no change in treatment and no extra burden or risk to patients.",
+        "Such audits are usually registered with the department or the quality cell rather than requiring full ethics review.",
+        "But the boundary is often crossed: if there is randomisation, any intervention or data collection beyond routine care, identifiable data leaving the clinical team, or an intention to publish or present as generalisable findings, it should go to the ethics committee.",
+        "The ICMR 2017 guidelines provide for exemption from review and expedited review for minimal-risk work, but it is the committee, not the investigator, that grants the exemption.",
+        "Journals increasingly ask for an approval or a formal waiver letter even for retrospective audits.",
+        "So my rule in this institute would be: register every audit, and if publication is intended, apply for exemption or expedited review in advance; it costs little and protects patients, the resident and the department."
+      ],
+      "pitfalls": ["Agreeing without qualification", "Self-declaring exemption", "Not knowing that exempt and expedited categories exist"],
+      "followups": ["What is closing the audit loop?", "What is a PDSA cycle?", "Does a retrospective chart review need consent?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Does qualitative research have any place in anaesthesiology? How is its rigour judged?",
+      "framework": "Purpose and example questions, approaches and methods, sampling and saturation, analysis, criteria of trustworthiness, reporting.",
+      "answer": [
+        "Yes: qualitative research answers 'why' and 'how' questions that numbers cannot, such as why patients decline regional anaesthesia, what stops juniors from speaking up in theatre, or how families in this region view end-of-life decisions in the ICU.",
+        "The common approaches are phenomenology, grounded theory and ethnography, using in-depth interviews, focus group discussions and observation.",
+        "Sampling is purposive, seeking information-rich and varied participants, and continues until saturation, when no new themes emerge.",
+        "Interviews are recorded, transcribed, coded and organised into themes, often by thematic analysis.",
+        "Rigour is judged by trustworthiness: credibility, transferability, dependability and confirmability.",
+        "These are achieved through triangulation of sources or researchers, member checking, an audit trail, thick description and reflexivity about the researcher's own position.",
+        "Reporting follows COREQ or SRQR.",
+        "It combines well with quantitative work in mixed-methods designs, for instance interviews to explain a survey finding, and it needs ethics approval and consent like any research."
+      ],
+      "pitfalls": ["Dismissing it as anecdote", "Asking for a power calculation", "Confusing a questionnaire survey with qualitative research"],
+      "followups": ["What is reflexivity?", "How many participants would you interview?", "What is a mixed-methods design?"]
+    }
+  ]
+}

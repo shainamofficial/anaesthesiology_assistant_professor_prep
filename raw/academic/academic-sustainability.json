@@ -1,0 +1,237 @@
+{
+  "id": "academic-sustainability",
+  "domain": "academic",
+  "order": 15,
+  "title": "Environmentally sustainable anaesthesia",
+  "priority": "should",
+  "summary": "Know the global warming potentials, why desflurane and piped nitrous oxide are being withdrawn elsewhere, and what a department in India can do tomorrow at no cost: low flow, agent choice, leak control and waste segregation.",
+  "highYield": [
+    "Health care contributes roughly 4 to 5% of global greenhouse gas emissions; in theatre, inhaled anaesthetics are the anaesthesiologist's directly controllable share.",
+    "GWP100 (relative to carbon dioxide = 1, IPCC AR6 values as used by the ASA): **desflurane about 2,540**, isoflurane 539, **nitrous oxide 273**, sevoflurane 144. Atmospheric lifetimes: desflurane about 14 years, isoflurane about 3, sevoflurane about 2, nitrous oxide about 114.",
+    "Clinical dose matters: desflurane has the highest GWP and the lowest potency (MAC about 6%), and nitrous oxide is used at 50 to 70%. Ranked by climate impact at equivalent clinical dose: desflurane > nitrous oxide > isoflurane > sevoflurane.",
+    "Nitrous oxide is also the dominant ozone-depleting emission today.",
+    "Desflurane: NHS Scotland stopped it in 2023, NHS England decommissioned it by early 2024 except in exceptional circumstances, and the EU F-gas regulation prohibits it from 1 January 2026 except where strictly required on medical grounds. It remains marketed in India with no regulatory restriction.",
+    "Piped nitrous oxide: audits found that most of what hospitals purchase leaks from manifolds and pipelines before reaching a patient; UK and Irish bodies (July 2024) and the ASA have advised decommissioning central supplies in favour of point-of-care cylinders.",
+    "Low-flow anaesthesia (fresh gas flow at or below 1 L/min; minimal flow 0.5 L/min) is the most effective no-cost measure and also conserves heat and humidity.",
+    "TIVA with propofol has a far smaller carbon footprint than volatiles but generates plastic and drug waste; unused propofol must be incinerated, not poured down the sink. VITAL (JAMA 2026) found no difference in days alive and at home between TIVA and volatile maintenance, so the choice can reasonably be made on environmental and patient-specific grounds.",
+    "Regional anaesthesia avoids volatile agents, but high-flow oxygen, single-use packs and sedation erode the advantage if used carelessly.",
+    "Guidance to cite: WFSA Global Consensus Statement on environmentally sustainable anaesthesia (2022), Association of Anaesthetists and ESAIC (Glasgow Declaration 2023) sustainability statements, ASA 'Greening the Operating Room'."
+  ],
+  "deep": [
+    {
+      "h": "The science in brief",
+      "p": [
+        "Volatile anaesthetics are halogenated ethers that absorb infrared radiation in the atmospheric 'window' where carbon dioxide and water do not. They undergo minimal metabolism (desflurane about 0.02%, sevoflurane a few per cent), so almost everything delivered is exhaled and vented through scavenging to the atmosphere unchanged.",
+        "Global warming potential over 100 years (GWP100) compares the heat trapped by 1 kg of a gas with 1 kg of carbon dioxide. Values are periodically revised by the IPCC, so different papers quote slightly different numbers (for example sevoflurane 130 in older sources, 144 in AR6); state the source rather than argue the digits."
+      ],
+      "table": {
+        "head": ["Agent", "GWP100", "Atmospheric lifetime", "Comment"],
+        "rows": [
+          ["Desflurane", "about 2,540", "about 14 years", "Highest GWP and highest concentration needed; said to account for most of the warming effect of volatile agents"],
+          ["Isoflurane", "539", "about 3 years", "Contains chlorine: small ozone-depleting potential"],
+          ["Sevoflurane", "144", "about 2 years", "Lowest impact among volatiles at equivalent dose and flow"],
+          ["Nitrous oxide", "273", "about 114 years", "Used in large volumes; ozone-depleting; long-lived"],
+          ["Halothane", "lower than isoflurane", "about 1 year", "Contains bromine and chlorine: ozone-depleting; largely obsolete"]
+        ]
+      }
+    },
+    {
+      "h": "Desflurane: the case for and against withdrawal",
+      "list": [
+        "**For withdrawal**: at equal fresh gas flow, an hour of desflurane has many times the carbon-equivalent emission of sevoflurane (the ASA quotes about 20 times at 1 L/min for both, more when desflurane is run at higher flows); its clinical advantages (faster wake-up by a few minutes, particularly after long cases and in the obese) have not translated into better patient-centred outcomes; it costs more.",
+        "**Regulatory position**: decommissioned by NHS Scotland (2023) and NHS England (early 2024) with a short list of exceptional uses; prohibited in the EU from 1 January 2026 except when strictly required on medical grounds.",
+        "**Against a blanket ban**: clinician autonomy, niche benefit in prolonged neurosurgery or morbid obesity, the argument that GWP100 overstates the effect of short-lived gases, and the small absolute share of anaesthetic gases in total emissions. These arguments have been published; acknowledge them.",
+        "**A committed position for an Indian department**: remove desflurane from routine use, keep it available on request with justification, and report agent consumption annually. This costs nothing and saves money."
+      ]
+    },
+    {
+      "h": "Nitrous oxide: leaks, not clinical use, are the problem",
+      "list": [
+        "Hospitals comparing nitrous oxide purchased with nitrous oxide clinically delivered (from anaesthesia machine logs) have found that the large majority is lost through manifold and pipeline leaks, expired or stolen cylinders and inefficient cylinder changeover.",
+        "Consensus statement (Association of Anaesthetists, Royal College of Anaesthetists and partner bodies in the UK and Ireland, July 2024): decommission piped nitrous oxide manifolds and supply by portable cylinders at the point of care where it is still needed. The ASA has issued a similar statement on deactivating central piped supplies.",
+        "Clinical drivers for using less anyway: PONV, bowel distension, expansion of air-filled spaces, methionine synthase inhibition, and no outcome advantage (ENIGMA-II showed it was safe in cardiac-risk patients, not that it was beneficial).",
+        "Remaining uses: labour analgesia as Entonox where neuraxial analgesia is unavailable, paediatric inhalational induction, dental and procedural sedation. Demand-valve delivery and, in some countries, catalytic destruction units reduce emissions.",
+        "For a new theatre block the practical point is: do not pipe nitrous oxide at all."
+      ]
+    },
+    {
+      "h": "Low-flow anaesthesia done properly",
+      "list": [
+        "Definitions commonly used: low flow at or below 1 L/min, minimal flow 0.5 L/min, metabolic flow about 0.25 L/min (closed circuit).",
+        "Method: high flow for wash-in (for example 4 to 6 L/min for a few minutes until end-tidal agent reaches target), then reduce to 0.5 to 1 L/min with the vaporiser dial raised to compensate; follow end-tidal agent and inspired oxygen, not the dial. Automated end-tidal control does this more efficiently where available.",
+        "Requirements: leak-free circle system, functioning carbon dioxide absorbent, inspired oxygen and agent analysis, capnography.",
+        "Pitfalls: hypoxic mixture if nitrous oxide or air is used with low oxygen flow (watch inspired oxygen), slow response to dial changes (raise flow briefly when changing depth), accumulation of carbon monoxide with desiccated strong-base absorbents, and sample-gas loss from side-stream analysers in small children.",
+        "Sevoflurane and compound A: the original label advised at least 1 L/min for exposures up to 2 MAC-hours and 2 L/min beyond that, based on rat nephrotoxicity. Human harm has not been demonstrated, and with modern absorbents that lack strong bases, professional bodies including the ASA consider lower flows acceptable. Know both the label and the current view.",
+        "Co-benefits: lower drug cost, preserved airway heat and humidity, less theatre pollution."
+      ]
+    },
+    {
+      "h": "TIVA, regional anaesthesia and everything else",
+      "list": [
+        "**TIVA**: life-cycle analyses put propofol's greenhouse footprint at orders of magnitude below volatile agents, mostly from pump electricity and plastics. Downsides are plastic waste, drug wastage (draw up what is needed; use smaller vials) and aquatic ecotoxicity of propofol if discarded into drains.",
+        "**Regional and neuraxial**: avoids volatiles; use minimal oxygen flows, avoid routine deep sedation with high-flow oxygen, and rationalise the sterile pack.",
+        "**Waste**: theatres generate a large share of hospital waste; much anaesthetic waste is clean packaging that can go to general or recyclable streams if separated before the patient arrives. Wrongly placing it in biomedical bags multiplies cost and incineration emissions.",
+        "**Reusable versus single-use**: reusable laryngoscope blades and handles, textile gowns and drapes, and reusable circuits with filters usually have lower life-cycle emissions than disposables when sterilisation is efficient; infection-control policy must agree.",
+        "**Energy**: HVAC setback (reduced air changes while maintaining pressure) when theatres are unoccupied, switching off anaesthetic gas scavenging and equipment out of hours, LED lighting.",
+        "**Drugs**: prefer oral to IV where equivalent (paracetamol), avoid drawing up emergency drugs 'just in case' when pre-filled syringes or a ready ampoule would do.",
+        "**Capture technology**: canisters that adsorb exhaled volatile agent exist, but real-world capture efficiency is incomplete and recycling pathways are limited; they do not make desflurane acceptable.",
+        "A useful framework is 'reduce, reuse, recycle, rethink, research'."
+      ]
+    },
+    {
+      "h": "Guidance and how to lead this in a department",
+      "list": [
+        "**WFSA Global Consensus Statement (Anaesthesia, 2022)**: patient safety is not compromised by sustainable practice; high-, middle- and low-income countries should all act and support each other; health-care systems should be mandated to reduce their contribution to global warming. It makes specific recommendations on agent choice, low flow, nitrous oxide and waste.",
+        "**Association of Anaesthetists / RCoA**: environmental sustainability guidance, the desflurane decommissioning statement and the 2024 nitrous oxide consensus.",
+        "**ESAIC Glasgow Declaration (2023)** on sustainability in anaesthesiology and intensive care, and **ASA Greening the Operating Room** resources.",
+        "India: no specialty-wide mandate yet; frame it as cost saving plus quality. The national commitment to net zero by 2070 and hospital 'green' accreditation initiatives give administrative cover.",
+        "A departmental plan: appoint a sustainability lead; baseline audit of agent purchase (bottles per year by agent, nitrous oxide cylinders) and fresh gas flows from machine logs; default low-flow settings on machines; remove desflurane vaporisers from routine theatres; leak test of the nitrous oxide manifold; waste segregation bins and teaching; annual report of carbon-equivalent saved and rupees saved.",
+        "Research and teaching opportunities: quality-improvement projects for residents, life-cycle costing, and inclusion in the PG curriculum."
+      ]
+    }
+  ],
+  "pearls": [
+    "The order to remember at clinical doses is desflurane > nitrous oxide > isoflurane > sevoflurane.",
+    "Sustainability arguments land best with a Director when expressed as money saved: low flow and no desflurane are budget measures.",
+    "Do not claim TIVA is 'better for patients'; VITAL did not show that. It is better for the atmosphere, and equivalent for recovery.",
+    "If asked 'is desflurane banned in India?', the answer is no; say what you would do voluntarily.",
+    "Nitrous oxide's main emission is from leaking infrastructure, so stopping clinical use without decommissioning the manifold achieves little.",
+    "Never trade patient safety for sustainability: the WFSA statement puts this first."
+  ],
+  "guidelines": [
+    { "name": "American Society of Anesthesiologists: Greening the Operating Room, The Environmental Impact of Inhaled Anesthetics", "year": "2024", "url": "https://www.asahq.org/about-asa/governance-and-committees/asa-committees/environmental-sustainability/greening-the-operating-room/inhaled-anesthetics" },
+    { "name": "American Society of Anesthesiologists: Statement on Deactivating Central Piped Nitrous Oxide to Mitigate Avoidable Health Care Pollution", "year": "2024", "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-deactivating-central-piped-nitrous-oxide-to-mitigate-avoidable-health-care-pollution" },
+    { "name": "Association of Anaesthetists, RCoA and partners: Consensus Statement on the Removal of Pipeline Nitrous Oxide in the United Kingdom and Republic of Ireland", "year": "2024", "url": "https://rcoa.ac.uk/media/43071" },
+    { "name": "Association of Anaesthetists (Anaesthesia): Consensus on decommissioning piped nitrous oxide from UK and Ireland operating theatre suites", "year": "2024", "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.16407" },
+    { "name": "WFSA news: Leading anaesthetic organisations call for removal of pipeline nitrous oxide", "year": "2024", "url": "https://wfsahq.org/news/leading-anaesthetic-organisations-call-for-removal-of-pipeline-nitrous-oxide-in-the-uk-and-ireland/" }
+  ],
+  "videos": [
+    { "title": "Environmentally sustainable anaesthesia: WFSA consensus and practical steps", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=environmentally+sustainable+anaesthesia+WFSA+consensus+desflurane+nitrous+oxide", "kind": "search" },
+    { "title": "Low flow anaesthesia explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=low+flow+anaesthesia+explained+practical", "kind": "search" }
+  ],
+  "reading": [
+    "White SM et al. Principles of environmentally-sustainable anaesthesia: a global consensus statement from the World Federation of Societies of Anaesthesiologists. Anaesthesia 2022 (open access)",
+    "ASA Greening the Operating Room and Perioperative Arena (online resource)",
+    "BJA Education articles on environmental sustainability in anaesthesia and on low-flow anaesthesia",
+    "VITAL trial: Total intravenous vs volatile inhalational anaesthesia for major noncardiac surgery, JAMA 2026",
+    "Miller's Anesthesia, chapter on environmental impact of anaesthesia (in recent editions)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do anaesthetic agents contribute to global warming, and which is the worst?",
+      "framework": "Mechanism, GWP numbers with source, effect of clinical dose, ranking, ozone.",
+      "answer": [
+        "Volatile agents and nitrous oxide are greenhouse gases: they absorb infrared radiation, are barely metabolised, and are vented from scavenging systems unchanged.",
+        "The measure is the 100-year global warming potential relative to carbon dioxide.",
+        "On current IPCC values quoted by the ASA, desflurane is about 2,540, isoflurane 539, nitrous oxide 273 and sevoflurane 144.",
+        "Desflurane is also the least potent, so we use about three times the concentration of sevoflurane; nitrous oxide is used at 50 to 70%.",
+        "At clinically equivalent doses the ranking is desflurane, then nitrous oxide, then isoflurane, then sevoflurane.",
+        "Nitrous oxide additionally depletes ozone and persists for over a century.",
+        "So desflurane is the worst per case, and nitrous oxide is the worst when pipeline leakage is counted."
+      ],
+      "pitfalls": [
+        "Quoting numbers with false precision or without acknowledging they are revised.",
+        "Forgetting potency and flow."
+      ],
+      "followups": [
+        "What has happened to desflurane in the UK and Europe?",
+        "Is halothane better for the environment?",
+        "What is GWP20 and why might it matter?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "If we asked you to make this department 'greener' within a year without extra budget, what would you do?",
+      "framework": "Baseline, three or four high-yield actions, measurement, culture. Tie each to cost.",
+      "answer": [
+        "Start with a baseline: annual purchase of each volatile agent and nitrous oxide from stores, and a snapshot audit of fresh gas flows in maintenance.",
+        "Make low flow the default: teaching, a target of 1 L/min or less in maintenance, machine default settings changed, and monthly feedback by theatre.",
+        "Agent policy: sevoflurane or isoflurane as default, desflurane off routine machines and available on justified request.",
+        "Nitrous oxide: stop routine use, ask engineering to leak-test the manifold and reconcile purchase against use, and plan cylinder-only supply for areas that need it.",
+        "Waste: separate clean packaging before the patient enters, correct colour-bin use, and no propofol down the drain.",
+        "Encourage regional anaesthesia and TIVA where clinically appropriate, with attention to drug wastage.",
+        "Report at one year in kilograms of carbon dioxide equivalent and in rupees saved, and make it a resident quality-improvement project."
+      ],
+      "pitfalls": [
+        "Proposing expensive capture technology first.",
+        "No measurement.",
+        "Compromising safety, for example low flow without gas monitoring."
+      ],
+      "followups": [
+        "What would you need to practise minimal-flow anaesthesia safely?",
+        "A senior colleague prefers desflurane for neurosurgery. How do you respond?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe how you conduct low-flow anaesthesia and its hazards.",
+      "framework": "Definition, prerequisites, conduct by phase, hazards and how you prevent each.",
+      "answer": [
+        "Low flow is a fresh gas flow of 1 L/min or less; minimal flow is 0.5 L/min.",
+        "I need a leak-tested circle system, fresh absorbent, and monitoring of inspired oxygen, end-tidal agent and carbon dioxide.",
+        "Wash-in at 4 to 6 L/min for a few minutes to denitrogenate and reach the target end-tidal concentration.",
+        "Then reduce flow to 0.5 to 1 L/min in oxygen-enriched air and raise the vaporiser setting, titrating to end-tidal agent.",
+        "For rapid changes in depth I increase flow temporarily; at the end I turn the vaporiser off early and raise flow for wash-out.",
+        "Hazards: hypoxic mixture, which I prevent by watching inspired oxygen; inadequate depth from slow equilibration; rebreathing if the absorbent is exhausted; carbon monoxide with dried strong-base absorbent; compound A with sevoflurane, which is a label caution without proven human harm.",
+        "Benefits are lower cost, less pollution and preserved heat and humidity."
+      ],
+      "pitfalls": [
+        "Confusing low flow with closed circuit.",
+        "Titrating to the dial rather than end-tidal values."
+      ],
+      "followups": [
+        "What minimum flow does the sevoflurane label recommend and why?",
+        "How does automated end-tidal control work?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should desflurane be banned in India?",
+      "framework": "Take a position, give both sides, end with a practical recommendation.",
+      "answer": [
+        "My position is that it should be removed from routine use by professional consensus and institutional policy rather than by statute at this stage.",
+        "The environmental case is strong: the highest global warming potential, the highest concentration needed, and a much larger footprint per hour than sevoflurane.",
+        "The clinical case for keeping it is weak: wake-up is faster by minutes, but large comparisons have not shown better recovery or outcomes.",
+        "It is also the most expensive agent, which matters in a public institute.",
+        "The counter-arguments are clinician autonomy, niche use in long neurosurgical or bariatric cases, and the fact that anaesthetic gases are a small share of national emissions.",
+        "The UK and EU experience shows withdrawal is feasible with a narrow exception list.",
+        "So I would support an ISA position statement, stop routine purchase here, and allow use only with a recorded indication."
+      ],
+      "pitfalls": [
+        "Sitting on the fence.",
+        "Claiming desflurane harms patients."
+      ],
+      "followups": [
+        "What exceptions would you allow?",
+        "Is TIVA the answer then? What did the VITAL trial show?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is the current thinking on nitrous oxide and hospital pipelines?",
+      "framework": "The finding, the guidance, the clinical context, what to do locally.",
+      "answer": [
+        "Audits comparing nitrous oxide purchased with the amount actually delivered to patients showed that most of it is lost from manifolds and pipelines.",
+        "In July 2024 the Association of Anaesthetists, the Royal College and partner bodies in the UK and Ireland published a consensus to decommission piped nitrous oxide and supply it by cylinders at the point of care; the ASA has issued a similar statement.",
+        "Nitrous oxide has a global warming potential of about 273, lasts over a century and depletes ozone.",
+        "Clinically it is used less because of PONV and the lack of outcome benefit.",
+        "Residual uses are labour analgesia, paediatric induction and procedural sedation.",
+        "Here I would reconcile purchase against use, leak-test the manifold, and advise that new theatres are not piped for nitrous oxide."
+      ],
+      "pitfalls": [
+        "Saying nitrous oxide is 'banned'.",
+        "Ignoring labour analgesia needs."
+      ],
+      "followups": [
+        "What did ENIGMA-II show?",
+        "How would you provide labour analgesia without piped Entonox?"
+      ]
+    }
+  ]
+}

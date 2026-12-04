@@ -1,0 +1,235 @@
+{
+  "id": "icu-sedation-analgesia-delirium",
+  "domain": "icu",
+  "order": 8,
+  "title": "Analgesia, sedation, delirium, neuromuscular blockade and ICU-acquired weakness",
+  "priority": "must",
+  "summary": "Apply an analgesia-first, light-sedation, delirium-screening approach (PADIS 2018 and its 2025 focused update, eCASH, ABCDEF bundle), know the drugs and scales, and explain the place of neuromuscular blockers and the prevention of ICU-acquired weakness.",
+  "highYield": [
+    "**PADIS 2018** (SCCM): Pain, Agitation/sedation, Delirium, Immobility, Sleep. Assess pain first and treat it before sedating (analgosedation); target **light sedation**; prefer propofol or dexmedetomidine to benzodiazepines.",
+    "**PADIS 2025 focused update** (Crit Care Med 2025): conditionally suggests **dexmedetomidine over propofol** when light sedation or delirium reduction is the priority; suggests **enhanced mobilisation/rehabilitation**; suggests **melatonin**; makes **no recommendation** for or against benzodiazepines for anxiety or antipsychotics for treating delirium.",
+    "Pain scales in patients who cannot self-report: **CPOT** (0-8; 3 or more is significant) and **BPS** (3-12; above 5). Vital signs alone are not valid pain measures.",
+    "Sedation scales: **RASS** (-5 unrousable to +4 combative; target about -2 to +1, usually -1 to 0) and SAS (1-7; target 3-4).",
+    "Delirium screening every shift: **CAM-ICU** (acute change or fluctuation + inattention + either altered level of consciousness or disorganised thinking) or ICDSC (4 or more of 8). Hypoactive delirium is the commonest and most missed form.",
+    "**eCASH** (Vincent 2016): early Comfort using Analgesia, minimal Sedatives and maximal Humane care. **ABCDEF bundle**: Assess and treat pain; Both awakening and breathing trials; Choice of sedation; Delirium assess, prevent, manage; Early mobility; Family engagement.",
+    "Key trials: Kress 2000 (daily sedation interruption), **ABC 2008** (paired awakening and breathing trials reduced 1-year mortality), SPICE III 2019 (early dexmedetomidine: no mortality benefit overall), MENDS2 2021 (dexmedetomidine equals propofol in sepsis), MIND-USA 2018 and AID-ICU 2022 (haloperidol does not shorten delirium).",
+    "Propofol infusion syndrome: risk rises above **4 mg/kg/h for more than 48 h**; metabolic acidosis, rhabdomyolysis, hyperkalaemia, lipaemia, Brugada-like ECG, cardiac failure.",
+    "Neuromuscular blockade in ICU: for severe ARDS with dyssynchrony, proning, raised ICP, shivering during temperature control, tetanus, abdominal compartment syndrome; **cisatracurium** preferred (Hofmann elimination); ensure deep sedation first.",
+    "**ICU-acquired weakness**: MRC sum score below 48/60; critical illness polyneuropathy, myopathy or both; risk factors are sepsis, multi-organ failure, immobility, hyperglycaemia, and probably steroids and prolonged relaxants; prevention is early mobilisation and minimal sedation."
+  ],
+  "deep": [
+    {
+      "h": "Principles: analgesia first, sedation light, protocols",
+      "list": [
+        "Deep early sedation is independently associated with delayed extubation and higher mortality (SPICE cohort). Light sedation means the patient is calm, comfortable and rousable to voice.",
+        "Two equivalent strategies to achieve it: nurse-protocolised targeted sedation, or daily sedation interruption. No added benefit from combining them (SLEAP 2012).",
+        "'No sedation' with morphine boluses shortened ventilation in a Danish single-centre trial (Strom 2010), but the multicentre NONSEDA trial (2020) showed no mortality difference against light sedation.",
+        "Deep sedation is still indicated for: severe ARDS with dyssynchrony, neuromuscular blockade, raised intracranial pressure, refractory status epilepticus, and palliative sedation.",
+        "Non-drug measures are part of treatment: reorientation, glasses and hearing aids, day-night lighting, noise reduction, clustering care at night, family presence, removal of unnecessary lines and restraints.",
+        "Pain sources are often procedural: suctioning, turning, drain removal, wound care; give pre-emptive analgesia.",
+        "PADIS 2018 multimodal suggestions: paracetamol as an opioid-sparing adjunct; low-dose ketamine in post-surgical patients; neuropathic agents (gabapentin, pregabalin, carbamazepine) for neuropathic pain; avoid routine IV lidocaine and NSAIDs. Regional techniques (epidural, fascial plane catheters for rib fractures) are highly effective where feasible."
+      ]
+    },
+    {
+      "h": "Drugs",
+      "table": {
+        "head": ["Drug", "Typical adult ICU dose", "Advantages", "Problems"],
+        "rows": [
+          ["Fentanyl", "Bolus 25-100 micrograms; infusion 25-200 micrograms/h", "Haemodynamically stable; cheap; no active metabolite", "Accumulates (context-sensitive half-time rises steeply), chest wall rigidity, ileus"],
+          ["Morphine", "Bolus 2-5 mg; infusion 1-10 mg/h", "Cheap, familiar", "Histamine release; morphine-6-glucuronide accumulates in renal failure"],
+          ["Remifentanil", "0.05-0.2 microgram/kg/min (no bolus)", "Organ-independent esterase metabolism; rapid offset for neurological assessment", "Cost, hyperalgesia and tolerance, abrupt loss of analgesia"],
+          ["Propofol", "0.5-4 mg/kg/h", "Rapid titration and offset; lowers ICP", "Hypotension, hypertriglyceridaemia, pancreatitis, infusion syndrome; 1.1 kcal/mL lipid load"],
+          ["Dexmedetomidine", "0.2-0.7 microgram/kg/h (up to 1.5); avoid loading dose in unstable patients", "Rousable sedation, no respiratory depression, opioid sparing, less delirium than benzodiazepines", "Bradycardia, hypotension; cannot achieve deep sedation; cost"],
+          ["Midazolam", "Bolus 1-2 mg; infusion 0.02-0.1 mg/kg/h", "Amnesia, anticonvulsant, haemodynamic stability, cheap", "Accumulation (active metabolite in renal failure), delirium, prolonged ventilation"],
+          ["Ketamine", "0.1-0.5 mg/kg/h as adjunct", "Analgesic, bronchodilator, preserves blood pressure", "Secretions, emergence phenomena, tachycardia"],
+          ["Haloperidol", "2.5-5 mg IV/IM for severe agitation", "Controls dangerous agitation", "QT prolongation, extrapyramidal effects; does not shorten delirium"]
+        ]
+      },
+      "list": [
+        "Benzodiazepine versus non-benzodiazepine sedation: MIDEX/PRODEX and SEDCOM showed shorter ventilation and less delirium with dexmedetomidine than midazolam.",
+        "Dexmedetomidine versus propofol: equivalent outcomes in MENDS2; SPICE III showed more bradycardia and hypotension and a signal of benefit in older and harm in younger patients. The 2025 update's conditional preference for dexmedetomidine applies when light sedation or delirium reduction is the goal.",
+        "Inhaled sedation through a reflector device: isoflurane was non-inferior to propofol for sedation (SED-001, 2021); however the SESAR trial (JAMA 2025) found worse outcomes with inhaled sevoflurane than propofol in ARDS, so it is not a default strategy.",
+        "Withdrawal: after more than about a week of opioids or benzodiazepines, taper and consider enteral substitutes (methadone, clonidine, lorazepam)."
+      ]
+    },
+    {
+      "h": "Delirium",
+      "list": [
+        "Definition: acute, fluctuating disturbance of attention and awareness with another cognitive deficit, due to a medical cause. Subtypes: hyperactive, hypoactive, mixed. Incidence up to 50-80% in ventilated patients.",
+        "Consequences: longer ventilation and stay, higher mortality, long-term cognitive impairment resembling dementia (BRAIN-ICU cohort).",
+        "Risk factors: predisposing (age, dementia, alcohol, frailty, severity of illness) and precipitating (benzodiazepines, deep sedation, sepsis, hypoxia, metabolic derangement, pain, sleep loss, immobility, restraints, urinary catheter).",
+        "CAM-ICU steps: RASS -3 or lighter; feature 1 acute change or fluctuation; feature 2 inattention (letters test 'SAVEAHAART', more than 2 errors); feature 3 altered level of consciousness (RASS not 0); feature 4 disorganised thinking. Positive = 1 + 2 + (3 or 4).",
+        "Work-up mnemonic 'THINK': Toxic situations (shock, organ failure, drugs), Hypoxaemia, Infection and Immobility, Non-pharmacological interventions, K+ and other electrolytes.",
+        "Prevention is multicomponent and non-pharmacological; PADIS 2018 recommends against drug prophylaxis (REDUCE trial: prophylactic haloperidol no benefit).",
+        "Treatment: correct causes; antipsychotics only for distressing symptoms or dangerous agitation (MIND-USA: haloperidol and ziprasidone did not change delirium duration; AID-ICU: haloperidol did not significantly increase days alive out of hospital). Dexmedetomidine for agitated delirium that prevents extubation (DahLIA trial). Alcohol withdrawal is the exception where benzodiazepines are first line.",
+        "Sleep: PADIS 2018 suggests a multicomponent sleep protocol; the 2025 update adds a conditional suggestion for melatonin."
+      ]
+    },
+    {
+      "h": "Neuromuscular blocking agents in ICU",
+      "list": [
+        "Indications: intubation; severe ARDS with dyssynchrony or injurious effort and during proning; raised intracranial or intra-abdominal pressure; shivering during temperature control; tetanus; status asthmaticus with dynamic hyperinflation; transport of unstable ventilated patients.",
+        "Choice: **cisatracurium** 0.15-0.2 mg/kg bolus then 1-3 micrograms/kg/min, or atracurium 0.5 mg/kg then 5-10 micrograms/kg/min, are independent of renal and hepatic function (Hofmann elimination and ester hydrolysis; laudanosine is of theoretical concern only). Rocuronium and vecuronium accumulate in organ failure; vecuronium has an active 3-desacetyl metabolite.",
+        "Rocuronium 1.0-1.2 mg/kg is an alternative to suxamethonium for rapid-sequence intubation; suxamethonium is avoided after about 48-72 h of immobility, burns, denervation, crush injury or hyperkalaemia.",
+        "Before paralysis: deep sedation and analgesia (RASS -4 to -5; processed EEG is reasonable because clinical scales are invalid), eye lubrication and closure, pressure-area care, thromboprophylaxis.",
+        "Monitoring: clinical goal first (synchrony, pressures), with peripheral nerve stimulation to 1-2 twitches of train-of-four to avoid overdose; daily assessment of continued need; stop within 48 h where possible.",
+        "Interactions that potentiate block: aminoglycosides, magnesium, hypokalaemia, hypothermia, acidosis. Critical illness produces resistance (receptor up-regulation) with prolonged use.",
+        "Risks: awareness, ICU-acquired weakness (association strongest with concurrent steroids and long infusions), corneal injury, DVT, masking of seizures, anaphylaxis."
+      ]
+    },
+    {
+      "h": "ICU-acquired weakness and early mobilisation",
+      "table": {
+        "head": ["Feature", "Critical illness polyneuropathy", "Critical illness myopathy"],
+        "rows": [
+          ["Pathology", "Axonal sensorimotor neuropathy", "Loss of thick (myosin) filaments, muscle membrane inexcitability"],
+          ["Clinical", "Symmetrical flaccid weakness, distal more than proximal, reduced reflexes, sensory loss; face spared", "Proximal weakness, reflexes often preserved, sensation normal"],
+          ["Electrophysiology", "Reduced motor and sensory action potential amplitudes, normal velocity", "Reduced motor amplitudes with normal sensory potentials; reduced direct muscle excitability"],
+          ["Creatine kinase", "Normal", "Normal or mildly raised"],
+          ["Recovery", "Slower, may be incomplete", "Usually better"]
+        ]
+      },
+      "list": [
+        "Diagnosis at the bedside: awake cooperative patient with **MRC sum score below 48** (six muscle groups bilaterally, each 0-5); handgrip dynamometry; often first noticed as failure to wean. Exclude Guillain-Barre syndrome, myasthenia, spinal cord lesion, electrolyte disorders, prolonged relaxant effect.",
+        "Prevention: treat sepsis, minimise sedation and relaxants, avoid hyperglycaemia, early mobilisation, adequate but not excessive early nutrition (early parenteral nutrition was associated with more weakness in EPaNIC).",
+        "Early mobilisation: Schweickert (Lancet 2009) showed more functional independence at discharge and less delirium with physiotherapy and occupational therapy during sedation interruption. The TEAM trial (NEJM 2022) found no benefit and more adverse events from a higher 'dose' of early active mobilisation than usual care that already included mobilisation. Conclusion: mobilise early and safely; more intensity is not automatically better. The PADIS 2025 update suggests enhanced mobilisation or rehabilitation over usual care.",
+        "Safety criteria to start: FiO2 0.6 or less, PEEP 10 or less, stable on low-dose vasopressor, no active ischaemia or bleeding, secure airway.",
+        "Post-intensive care syndrome: physical, cognitive and psychological impairment in survivors, and PICS-F in families; follow-up clinics and ICU diaries address it."
+      ]
+    },
+    {
+      "h": "Implementation in an Indian ICU",
+      "list": [
+        "Constraints: nurse-to-patient ratios below 1:1, midazolam and fentanyl being the cheapest agents, limited physiotherapy, restricted family visiting, and frequent use of physical restraints.",
+        "Workable protocol: pain and RASS charted four-hourly, CAM-ICU each shift, bolus-first fentanyl, propofol or dexmedetomidine for short-term sedation, midazolam reserved for seizures, alcohol withdrawal, deep sedation with paralysis and haemodynamic instability, and a daily SAT-SBT checklist on the round.",
+        "Audit measures: proportion of RASS readings in target range, delirium-screening compliance, benzodiazepine days, ventilator days, unplanned extubation, restraint use.",
+        "The ABCDEF bundle has dose-dependent associations with survival, less delirium and less coma in large implementation cohorts (Pun 2019), which is the argument for doing all of it rather than parts."
+      ]
+    }
+  ],
+  "pearls": [
+    "The 2025 PADIS update is 'focused': five questions only. Dexmedetomidine over propofol is conditional and context-specific, not a blanket rule.",
+    "Haloperidol treats agitation, not delirium; no trial shows it shortens delirium.",
+    "A calm, quiet patient may have hypoactive delirium; you only find it by screening.",
+    "Never paralyse without first ensuring unconsciousness and analgesia; clinical sedation scales do not work under paralysis.",
+    "Propofol infusion syndrome: check triglycerides, creatine kinase and lactate in prolonged high-dose infusions.",
+    "ICU-acquired weakness spares the face; facial weakness or ophthalmoplegia points to Guillain-Barre syndrome or myasthenia."
+  ],
+  "guidelines": [
+    { "name": "SCCM: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39982143/" },
+    { "name": "SCCM: Executive Summary of the 2025 PADIS focused update", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39982138/" },
+    { "name": "Surviving Sepsis Campaign 2026 (neuromuscular blockade statement in ARDS)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "PADIS guidelines and the 2025 focused update", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PADIS+guidelines+2025+focused+update+ICU+sedation+delirium", "kind": "search" },
+    { "title": "CAM-ICU demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CAM-ICU+demonstration+delirium+assessment", "kind": "search" }
+  ],
+  "reading": [
+    "Devlin JW et al. PADIS clinical practice guidelines. Critical Care Medicine 2018",
+    "Vincent JL et al. Comfort and patient-centred care without excessive sedation: the eCASH concept. Intensive Care Medicine 2016",
+    "ICU Delirium website (icudelirium.org): CAM-ICU manual and ABCDEF bundle resources",
+    "Miller's Anesthesia, chapter on critical care sedation and analgesia; Stoelting's Pharmacology and Physiology in Anesthetic Practice, chapters on sedatives and neuromuscular blockers",
+    "BJA Education: sedation in the intensive care unit; ICU-acquired weakness"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you sedate a mechanically ventilated patient in your ICU?",
+      "framework": "Principles (assess, analgesia first, light target), drug choice with reasons, daily routine, exceptions.",
+      "answer": [
+        "I start by asking whether the patient needs sedation at all; many ventilated patients need analgesia and reassurance only.",
+        "I assess pain with a numerical scale or CPOT and treat it first, with fentanyl boluses or a low-dose infusion plus paracetamol and regional techniques where possible.",
+        "If still agitated I look for a cause: tube discomfort, asynchrony, full bladder, delirium, withdrawal.",
+        "For sedation I target RASS -1 to 0 using propofol or dexmedetomidine rather than a benzodiazepine, because these shorten ventilation and reduce delirium.",
+        "I choose dexmedetomidine when I want a cooperative patient close to extubation or with delirium, and propofol when I need more reliable or deeper sedation; I avoid both in profound shock or bradycardia and use small doses of midazolam or ketamine there.",
+        "Each morning there is a spontaneous awakening trial paired with a spontaneous breathing trial, delirium is screened every shift, and mobilisation starts as soon as safe.",
+        "Exceptions that need deep sedation are severe ARDS with paralysis, raised intracranial pressure and status epilepticus.",
+        "This is the PADIS and eCASH approach, delivered through the ABCDEF bundle."
+      ],
+      "pitfalls": [
+        "Starting with 'midazolam and fentanyl infusion' as a routine.",
+        "No sedation target or scale mentioned."
+      ],
+      "followups": [
+        "What did the 2025 PADIS update change?",
+        "What are the features of propofol infusion syndrome?",
+        "How do you sedate a patient with haemodynamic instability?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old man, day 3 after emergency laparotomy and extubated yesterday, is pulling at his lines at 2 am and the nurse asks for sedation. What do you do?",
+      "framework": "Safety, diagnose delirium formally, find the cause, non-drug measures, minimal drug treatment, prevention plan.",
+      "answer": [
+        "I go and see him; I make him safe without restraints if possible, with a nurse or relative at the bedside.",
+        "I check airway, oxygen saturation, blood pressure, glucose, temperature and pain, because hypoxia, sepsis, hypoglycaemia and pain present this way.",
+        "I confirm delirium with CAM-ICU and note the hyperactive subtype.",
+        "I look for precipitants: anastomotic leak or other sepsis, urinary retention, constipation, electrolyte disturbance, alcohol or benzodiazepine withdrawal, and deliriogenic drugs such as tramadol, antihistamines or benzodiazepines.",
+        "Non-drug measures first: reorientation, lights low, spectacles and hearing aid, remove unnecessary lines and the catheter, treat pain with paracetamol and regional or low-dose opioid.",
+        "If he remains a danger to himself I give a small dose of haloperidol, 1-2.5 mg in the elderly, after checking the QT interval, or start dexmedetomidine if he is in a monitored bed; I avoid benzodiazepines unless this is alcohol withdrawal.",
+        "I explain to the family that delirium is common, usually reversible, and that their presence helps.",
+        "In the morning I review the cause again, protect sleep the next night and mobilise him early."
+      ],
+      "pitfalls": [
+        "Prescribing midazolam over the phone.",
+        "Missing sepsis or hypoxia as the cause.",
+        "Applying restraints as the first measure."
+      ],
+      "followups": [
+        "What is the evidence for haloperidol in ICU delirium?",
+        "How do you manage alcohol withdrawal in ICU?",
+        "What long-term consequences does delirium have?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What does the 2025 focused update of the PADIS guideline say?",
+      "framework": "State that it is a focused update answering five questions, list each with the direction and strength, then comment on how it changes practice.",
+      "answer": [
+        "The Society of Critical Care Medicine published a focused update in Critical Care Medicine in 2025; it addresses five questions rather than rewriting the 2018 guideline, and adds anxiety to the title.",
+        "Benzodiazepines for anxiety: the panel could not make a recommendation for or against.",
+        "Sedative choice: a conditional suggestion to use dexmedetomidine over propofol where light sedation or reduction of delirium is the priority.",
+        "Antipsychotics for treating delirium: no recommendation for or against, reflecting neutral trials such as MIND-USA and AID-ICU.",
+        "Immobility: a conditional suggestion for enhanced mobilisation or rehabilitation over usual care.",
+        "Sleep: a conditional suggestion to give melatonin.",
+        "All are conditional or absent recommendations, so local resources matter: in our unit I would keep propofol as a valid choice, widen access to dexmedetomidine for weaning and delirium, and invest in physiotherapy rather than drugs.",
+        "The core 2018 messages are unchanged: analgesia first, light sedation, avoid benzodiazepines, screen for delirium."
+      ],
+      "pitfalls": [
+        "Saying the update recommends haloperidol or mandates dexmedetomidine.",
+        "Not knowing the update exists."
+      ],
+      "followups": [
+        "What did SPICE III show about dexmedetomidine?",
+        "How do you reconcile the TEAM trial with a suggestion for enhanced mobilisation?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you implement the ABCDEF bundle in a busy government ICU with a 1:3 nurse ratio?",
+      "framework": "Start small, embed in existing rounds, use checklists, engage nurses and families, measure.",
+      "answer": [
+        "I would begin with a baseline audit of sedation depth, benzodiazepine use, delirium screening and ventilator days to show the gap.",
+        "Form a small team: an intensivist, a senior nurse, a physiotherapist and a pharmacist or resident champion.",
+        "Introduce the elements in stages: first pain and RASS charting with a target written daily; next the paired awakening and breathing trial as a fixed 8 am checklist item; then CAM-ICU once per shift.",
+        "A simple printed sedation protocol that lets nurses titrate to target and use boluses before infusions.",
+        "Change default prescribing: remove routine midazolam infusions from the order set.",
+        "Mobility: a four-level mobility chart that nurses and relatives can follow, from passive movements to sitting out, with physiotherapy focused on the ventilated patients.",
+        "Family engagement costs nothing: structured visiting, involvement in reorientation and mobilisation, and a daily update.",
+        "Display monthly run charts of the audit measures at the nursing station and adjust."
+      ],
+      "pitfalls": [
+        "Launching all six elements at once without training.",
+        "Treating the bundle as a doctors' project."
+      ],
+      "followups": [
+        "What outcome data support the bundle?",
+        "How do you reduce restraint use?"
+      ]
+    }
+  ]
+}

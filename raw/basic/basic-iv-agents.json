@@ -1,0 +1,251 @@
+{
+  "id": "basic-iv-agents",
+  "domain": "basic",
+  "order": 7,
+  "title": "Intravenous induction agents and sedatives",
+  "priority": "must",
+  "summary": "Compare the intravenous hypnotics by mechanism, kinetics and haemodynamic profile, choose rationally in the shocked, neurosurgical and day-care patient, and describe safe TIVA practice with prevention of awareness.",
+  "highYield": [
+    "**Propofol** 1.5-2.5 mg/kg IV for induction in healthy adults (much less in the elderly and shocked): GABA-A potentiation, antiemetic, reduces CMRO2 and ICP; causes vasodilatation, apnoea and pain on injection. The emulsion (soybean oil, egg lecithin, glycerol) supports bacterial growth.",
+    "**Propofol infusion syndrome**: classically with more than 4 mg/kg/h for more than 48 hours; metabolic (lactic) acidosis, rhabdomyolysis, hyperkalaemia, hypertriglyceridaemia, renal failure, Brugada-like ECG changes and refractory cardiac failure. Risk factors: critical illness, children, catecholamine or steroid infusions, low carbohydrate intake, mitochondrial or fatty acid oxidation disorders.",
+    "**Etomidate** 0.2-0.3 mg/kg IV: least haemodynamic change; reversibly inhibits 11-beta-hydroxylase after a single dose for roughly 24 hours or more; myoclonus, PONV, pain on injection.",
+    "**Ketamine** 1-2 mg/kg IV or 4-6 mg/kg IM: NMDA antagonist producing dissociative anaesthesia with analgesia, preserved airway reflexes and respiratory drive, bronchodilatation and sympathetic stimulation; emergence phenomena and salivation. S-ketamine is about twice as potent as the racemate.",
+    "**Thiopentone** 3-5 mg/kg IV: pKa 7.6, rapid onset, recovery by redistribution, zero-order kinetics with infusion; contraindicated in porphyria; intra-arterial injection causes ischaemia. Availability in India is now inconsistent.",
+    "**Dexmedetomidine**: selective alpha-2 agonist (alpha-2:alpha-1 about 1,600:1 versus about 200:1 for clonidine) acting at the locus coeruleus; rousable sedation with minimal respiratory depression; loading 0.5-1 microgram/kg over 10 minutes then 0.2-0.7 microgram/kg/h; bradycardia and hypotension.",
+    "**Midazolam**: water-soluble at pH below 4 through opening of its imidazole ring, lipid-soluble at body pH; active metabolite alpha-hydroxymidazolam accumulates in renal failure; reversed by flumazenil.",
+    "**Remimazolam**: ester-linked benzodiazepine hydrolysed by tissue carboxylesterase to an inactive metabolite; rapid, predictable offset, less hypotension and no injection pain compared with propofol, reversible with flumazenil; re-sedation and slower-than-expected emergence are reported.",
+    "NAP5: accidental awareness about 1 in 19,000 general anaesthetics overall, about 1 in 8,000 with neuromuscular blockade and about 1 in 136,000 without; over-represented with TIVA outside theatre, rapid sequence induction, obstetric and cardiothoracic anaesthesia.",
+    "Association of Anaesthetists and SIVA 2018: with TIVA, use a visible cannula where practical, Luer-lock connectors, anti-siphon and anti-reflux valves, and processed EEG whenever a neuromuscular blocker is used."
+  ],
+  "deep": [
+    {
+      "h": "Comparative table",
+      "table": {
+        "head": ["", "Propofol", "Thiopentone", "Etomidate", "Ketamine", "Midazolam"],
+        "rows": [
+          ["Mechanism", "GABA-A (beta subunit)", "GABA-A (increases duration of channel opening)", "GABA-A (beta-2/3 selective)", "NMDA antagonist (also opioid, monoaminergic, HCN1 effects)", "GABA-A benzodiazepine site (increases frequency of opening)"],
+          ["Adult IV induction dose", "1.5-2.5 mg/kg", "3-5 mg/kg", "0.2-0.3 mg/kg", "1-2 mg/kg", "0.1-0.3 mg/kg (slow onset; rarely used alone)"],
+          ["Blood pressure", "Marked fall", "Moderate fall", "Minimal change", "Rise (indirect); may fall in catecholamine depletion", "Mild fall"],
+          ["Respiration", "Apnoea common", "Apnoea", "Brief apnoea", "Maintained; bronchodilator", "Dose-dependent depression, synergistic with opioids"],
+          ["CMRO2 and ICP", "Reduced", "Reduced", "Reduced", "Not raised when ventilation controlled", "Slightly reduced"],
+          ["Special concerns", "Injection pain, PRIS, lipid load, contamination", "Porphyria, tissue necrosis, histamine release", "Adrenal suppression, myoclonus, PONV", "Emergence phenomena, secretions, raised intraocular pressure (modest), abuse", "Paradoxical agitation, delirium in the elderly and ICU"],
+          ["Elimination", "Hepatic and extrahepatic glucuronidation; clearance exceeds liver blood flow", "Hepatic oxidation; long terminal half-life", "Ester hydrolysis (hepatic and plasma)", "Hepatic CYP3A4 and 2B6 to norketamine (active)", "CYP3A4 to alpha-hydroxymidazolam"]
+        ]
+      }
+    },
+    {
+      "h": "Propofol in depth, including PRIS",
+      "list": [
+        "Formulation: 1% or 2% in lipid emulsion; allergy to egg, soya or peanut is not a contraindication according to current allergy and anaesthetic society guidance, since the emulsion contains refined oil and lecithin rather than the allergenic proteins.",
+        "Asepsis: draw up immediately before use, discard syringes and lines after 12 hours (6 hours for decanted drug per manufacturers' guidance), single-patient use; outbreaks of sepsis have followed lapses.",
+        "Pain on injection: reduced by a large antecubital vein, lignocaine 20-40 mg pre-treatment with brief venous occlusion or mixed with the drug, or prior opioid.",
+        "Other effects: antiemetic at sub-hypnotic doses, anticonvulsant though excitatory movements occur, antipruritic, green urine (phenolic metabolites), hypertriglyceridaemia and pancreatitis with long infusions.",
+        "**PRIS mechanism**: impaired mitochondrial fatty acid oxidation and uncoupling of the respiratory chain, producing energy failure in cardiac and skeletal muscle in patients dependent on fat metabolism.",
+        "PRIS prevention: keep ICU infusions at or below 4 mg/kg/h, review after 48 hours, provide adequate carbohydrate, and monitor creatine kinase, triglycerides, lactate and ECG during prolonged or high-dose use; avoid for long-term sedation in children.",
+        "PRIS management: stop propofol at the first suspicion (unexplained lactic acidosis, new right bundle branch block with coved ST elevation in V1-V3, rising creatine kinase), switch sedative, support the circulation, treat hyperkalaemia, and consider renal replacement therapy and extracorporeal support in refractory cases.",
+        "Fospropofol (a water-soluble prodrug) and ciprofol (a newer analogue with less injection pain, used in China) are worth one sentence if asked about what is new."
+      ]
+    },
+    {
+      "h": "Etomidate and ketamine: the haemodynamically unstable patient",
+      "p": [
+        "Etomidate's adrenal suppression is undisputed biochemically; whether a single dose worsens outcome has been debated for two decades. Ketamine's sympathomimetic action depends on catecholamine reserve, and its direct negative inotropy can be unmasked in prolonged shock.",
+        "Randomised evidence in critically ill adults: a French trial (Jabre, Lancet 2009) found no difference in organ dysfunction or mortality between etomidate and ketamine for emergency intubation. The single-centre EvK trial (2022) reported lower 7-day survival with etomidate but no difference at 28 days. A large multicentre trial published in 2025 (the RSI trial) found no significant difference in 28-day mortality between ketamine and etomidate, with cardiovascular collapse during intubation somewhat more frequent with ketamine. The reasonable conclusion is that the choice between the two matters less than dose reduction, pre-induction resuscitation and a vasopressor ready to hand."
+      ],
+      "list": [
+        "Practical approach to induction in shock: resuscitate first where time allows, arterial line before induction if feasible, vasopressor drawn up or running, reduced dose of whichever agent is chosen (for example ketamine 0.5-1 mg/kg), and anticipate the fall in venous return with positive pressure ventilation.",
+        "Etomidate is not consistently available in India; ketamine is cheap, on the national essential medicines list, and is the mainstay in resource-limited practice.",
+        "Other ketamine uses: analgesic infusions and boluses at sub-dissociative doses (0.1-0.3 mg/kg IV), procedural sedation in children, status asthmaticus, burns dressings, field anaesthesia, and treatment-resistant depression (esketamine nasal spray).",
+        "Ketamine cautions: uncontrolled hypertension, ischaemic heart disease, psychosis, raised intraocular pressure in open globe injury (effect modest), and chronic use causing ulcerative cystitis and biliary dilatation.",
+        "Emergence phenomena are reduced by a benzodiazepine or propofol and a quiet recovery."
+      ]
+    },
+    {
+      "h": "Sedatives: dexmedetomidine, midazolam and remimazolam",
+      "list": [
+        "**Dexmedetomidine**: sedation resembling natural non-REM sleep, analgesic-sparing, anxiolytic, antisialagogue and anti-shivering. Uses: awake fibreoptic intubation, awake craniotomy, procedural and MRI sedation in children (intranasal 2-3 micrograms/kg is widely used), ICU sedation, reduction of emergence delirium, perineural and intrathecal adjuvant (off-label).",
+        "Haemodynamics: rapid loading causes transient hypertension through peripheral alpha-2B vasoconstriction, followed by bradycardia and hypotension from central sympatholysis; avoid in heart block and hypovolaemia; omit or halve the load in the elderly.",
+        "ICU evidence: SPICE III (NEJM 2019) found no mortality difference with early dexmedetomidine versus usual care, with more bradycardia and hypotension, and a signal of benefit in older and harm in younger patients; MENDS2 (2021) found no difference from propofol in sepsis. For postoperative delirium, DECADE (Lancet 2020) in cardiac surgery showed no reduction and more hypotension, whereas trials of low-dose infusion after non-cardiac surgery in the elderly have been positive: the evidence is mixed.",
+        "**Midazolam**: premedication (oral 0.5 mg/kg in children, maximum about 15-20 mg), anxiolysis, anticonvulsant; context-sensitive half-time lengthens and metabolite accumulates in renal failure; benzodiazepines are associated with ICU delirium, so guidelines prefer non-benzodiazepine sedation.",
+        "**Flumazenil**: competitive antagonist, 0.2 mg IV increments to about 1 mg; shorter-acting than most benzodiazepines (re-sedation); can precipitate seizures in dependent patients and mixed overdoses.",
+        "**Remimazolam**: for procedural sedation the licensed adult regimen is 5 mg IV followed by 2.5 mg top-ups (reduced in the frail); for general anaesthesia, regimens used in licensing studies are 6-12 mg/kg/h until loss of consciousness then about 1-2 mg/kg/h. Advantages: haemodynamic stability, no injection pain, organ-independent metabolism, an antagonist. Limitations: no validated effect-site TCI in routine pumps, less reliable processed EEG values (tend to read higher than with propofol), re-sedation after flumazenil, cost, and reports of anaphylaxis (some formulations contain dextran). Check local licensing and formulary before quoting it as available."
+      ]
+    },
+    {
+      "h": "TIVA practice",
+      "p": [
+        "Indications where TIVA has a clear rationale: malignant hyperthermia susceptibility, high risk of PONV, neurosurgery with raised ICP and neurophysiological monitoring, airway surgery with a shared or interrupted airway (jet ventilation, bronchoscopy), transfer and remote-site anaesthesia, and patient or environmental preference. Claims of improved cancer survival with propofol TIVA come from retrospective data; randomised trials are in progress and no recommendation can be made on that basis."
+      ],
+      "list": [
+        "Equipment (Association of Anaesthetists and SIVA 2018): purpose-designed TCI pumps, programmed after the syringe is loaded; one concentration of propofol per department where possible; Luer-lock syringes; a dedicated multi-lumen connector with anti-siphon valves on drug lines and an anti-reflux valve on the fluid line; minimal dead space; the cannula visible throughout where practical and inspected regularly.",
+        "Conduct: start the infusion and confirm delivery before giving a neuromuscular blocker; if the infusion is interrupted or the cannula tissues, treat as potential awareness; continue the hypnotic until the end of surgery and reversal.",
+        "Monitoring: processed EEG recommended when TIVA is combined with neuromuscular blockade, applied before induction; no end-tidal equivalent exists for propofol in routine practice.",
+        "Analgesia: remifentanil provides intraoperative analgesia only; give a longer-acting opioid, regional technique or multimodal analgesia before the end.",
+        "Manual schemes and simple syringe drivers are acceptable when TCI is unavailable, with the same line safety precautions.",
+        "Training: all anaesthetists should be trained and competent in TIVA, which makes it a departmental teaching responsibility."
+      ]
+    },
+    {
+      "h": "Awareness and depth-of-anaesthesia evidence",
+      "list": [
+        "Risk factors from NAP5: neuromuscular blockade (present in the great majority of reports), TIVA delivered by non-TCI methods or during transfer, rapid sequence induction with thiopentone, obstetric general anaesthesia (about 1 in 670), cardiothoracic surgery, obesity, difficult airway, junior anaesthetist, out-of-hours work and drug errors (syringe swaps).",
+        "Most episodes occur at induction and emergence, not during surgery; the gap between an intravenous induction dose wearing off and adequate volatile or infusion levels is a typical cause, as is extubation with residual paralysis.",
+        "Prevention: checklist before induction (NAP5 suggested adding it to the WHO check), adequate dosing, end-tidal agent alarms at 0.7 age-adjusted MAC, processed EEG with TIVA plus paralysis, nerve stimulator use so that paralysis is no deeper than needed and fully reversed, and labelled syringes.",
+        "Trials: B-Aware (2004) showed BIS reduced awareness in high-risk patients compared with routine care; B-Unaware (2008) and BAG-RECALL (2011) showed BIS was not superior to an end-tidal anaesthetic concentration protocol with alarms. For TIVA there is no end-tidal alternative, which is why EEG monitoring is recommended.",
+        "Depth and outcome: the BALANCED trial (Lancet 2019) found no difference in one-year mortality between BIS targets of 50 and 35; ENGAGES (JAMA 2019) and ENGAGES-Canada (2024) found EEG-guided anaesthesia did not reduce postoperative delirium, so the 'triple low' and delirium-prevention claims for EEG titration are unproven.",
+        "After a report of awareness: see the patient with a senior colleague, listen, acknowledge and apologise, document, analyse the cause, offer follow-up and psychological referral because post-traumatic stress disorder is a recognised sequel, and report through the incident system."
+      ]
+    }
+  ],
+  "pearls": [
+    "The induction dose is the examiner's favourite trap: give a range, then immediately qualify it for age, frailty and shock; 'titrated to effect' is the consultant answer.",
+    "Etomidate: one dose suppresses cortisol synthesis; never use it by infusion.",
+    "Ketamine is not contraindicated in head injury when ventilation is controlled; say so and you will not be faulted.",
+    "Dexmedetomidine does not provide reliable amnesia or immobility: it is a sedative adjunct, not a sole anaesthetic.",
+    "Brugada-like ECG changes with unexplained lactic acidosis on a propofol infusion is PRIS until proved otherwise.",
+    "Awareness reports are dominated by paralysed patients: the two most effective preventive tools are a nerve stimulator and attention to the drug delivery line."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists and Society for Intravenous Anaesthesia: Guidelines for the safe practice of total intravenous anaesthesia (TIVA)", "year": "2018", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Safe-practice-of-total-intravenous-anaesthesia-TIVA-2018" },
+    { "name": "Association of Anaesthetists: Recommendations for standards of monitoring during anaesthesia and recovery", "year": "2021", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021" }
+  ],
+  "videos": [
+    { "title": "Search: intravenous induction agents compared (propofol, ketamine, etomidate, thiopentone)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intravenous+induction+agents+propofol+ketamine+etomidate+thiopentone+anaesthesia+pharmacology", "kind": "search" },
+    { "title": "Search: safe practice of TIVA (Association of Anaesthetists / SIVA)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=safe+practice+total+intravenous+anaesthesia+TIVA+SIVA+guidelines", "kind": "search" },
+    { "title": "Search: remimazolam in anaesthesia and sedation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=remimazolam+anaesthesia+sedation+pharmacology+review", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on intravenous anaesthetics",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: intravenous sedatives and hypnotics",
+    "Pandit JJ, Cook TM (eds). NAP5: Accidental Awareness during General Anaesthesia in the United Kingdom and Ireland. Royal College of Anaesthetists and Association of Anaesthetists, 2014 (open access report)",
+    "Nimmo AF et al. Guidelines for the safe practice of total intravenous anaesthesia (TIVA). Anaesthesia 2019 (open access)",
+    "BJA Education articles on propofol infusion syndrome, dexmedetomidine, ketamine and remimazolam (open access)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call. A 55-year-old man with perforated duodenal ulcer, heart rate 126, blood pressure 84/50 and lactate 5 needs a laparotomy. Which induction agent will you use and how?",
+      "framework": "Pre-induction optimisation, then the choice with reasons and dose, then how you mitigate the predictable fall in pressure; cite the evidence briefly.",
+      "answer": [
+        "The agent matters less than preparation and dose. I resuscitate while theatre is prepared: balanced crystalloid, early noradrenaline through a good peripheral line, antibiotics, and an arterial line before induction if it does not delay surgery.",
+        "I plan a modified rapid sequence induction with the patient head-up, thorough preoxygenation, suction on, and a vasopressor infusion running.",
+        "My choice is ketamine in a reduced dose of about 0.5-1 mg/kg, because it is available, familiar, analgesic and tends to maintain sympathetic tone, with fentanyl in small dose and rocuronium 1.2 mg/kg.",
+        "I accept that in a catecholamine-depleted patient ketamine can still cause hypotension, so the vasopressor is essential rather than optional.",
+        "Etomidate 0.2 mg/kg is a reasonable alternative where available; randomised trials, including a large 2025 multicentre trial, show no significant difference in mortality between ketamine and etomidate.",
+        "Propofol in standard doses is the wrong choice here; if it were the only agent available, I would give 0.5 mg/kg increments with vasopressor cover.",
+        "After intubation I start with low tidal volume and low PEEP, since positive pressure reduces venous return further, and maintain anaesthesia with low-dose volatile or ketamine while resuscitation continues.",
+        "I consider hydrocortisone if vasopressor requirements escalate, regardless of induction agent."
+      ],
+      "pitfalls": [
+        "Giving a full induction dose of any agent.",
+        "Stating that ketamine never drops the pressure.",
+        "Delaying source control for prolonged optimisation."
+      ],
+      "followups": [
+        "What is the mechanism and duration of adrenal suppression with etomidate?",
+        "Can you give noradrenaline peripherally?",
+        "How would you maintain anaesthesia in this patient?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is propofol infusion syndrome? How do you recognise, prevent and manage it?",
+      "framework": "Definition, risk factors, mechanism, clinical features in order of appearance, prevention, management.",
+      "answer": [
+        "It is a rare, often fatal syndrome of metabolic acidosis, rhabdomyolysis, hyperkalaemia, lipaemia, renal failure and cardiac failure associated with propofol infusion.",
+        "Classically it follows doses above 4 mg/kg/h for more than 48 hours, but it has been described at lower doses and shorter durations, including during long anaesthetics.",
+        "Risk factors: critical illness, especially severe head injury and sepsis; children; concomitant catecholamines and steroids; inadequate carbohydrate intake; inborn errors of fatty acid oxidation and mitochondrial disease.",
+        "Mechanism: propofol impairs mitochondrial fatty acid transport and beta-oxidation and inhibits the electron transport chain, causing energy failure in myocardium and skeletal muscle.",
+        "Early signs: unexplained lactic acidosis, rising triglycerides and creatine kinase, and a Brugada-like pattern with right bundle branch block and coved ST elevation in V1 to V3, which precedes malignant arrhythmia.",
+        "Prevention: dose limit of 4 mg/kg/h in ICU, daily review with alternative sedatives, adequate glucose, monitoring of lactate, creatine kinase, triglycerides and ECG in prolonged infusions.",
+        "Management: stop propofol immediately, change sedation, support the circulation with pacing and inotropes as needed, treat hyperkalaemia, start renal replacement therapy, and consider extracorporeal membrane oxygenation for refractory cardiac failure."
+      ],
+      "pitfalls": [
+        "Believing it occurs only in children.",
+        "Continuing propofol while investigating."
+      ],
+      "followups": [
+        "What would you use instead for sedation in a head-injured patient?",
+        "Is propofol safe in mitochondrial disease?",
+        "What is the lipid load of a propofol infusion?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is remimazolam and where does it fit in your practice?",
+      "framework": "Pharmacology, advantages, evidence compared with propofol, limitations, and a measured view on adoption.",
+      "answer": [
+        "Remimazolam is an ultra-short-acting benzodiazepine with an ester side chain, acting at the GABA-A benzodiazepine site.",
+        "It is hydrolysed by tissue carboxylesterases, mainly in the liver, to an inactive metabolite, so its offset is rapid and largely independent of infusion duration and of renal function.",
+        "Compared with propofol, trials for procedural sedation and for induction and maintenance of general anaesthesia show less hypotension and no injection pain, with non-inferior efficacy.",
+        "It can be reversed with flumazenil, which is a unique feature among general anaesthetic hypnotics.",
+        "Limitations: emergence may be slower than propofol unless flumazenil is used, and re-sedation can follow; processed EEG values run higher than with propofol at comparable clinical depth; there is no widely implemented TCI model; anaphylaxis has been reported; and it is costly.",
+        "Evidence of improved patient-centred outcomes, such as less myocardial injury or delirium, is not yet established.",
+        "I see a role in endoscopy and bronchoscopy sedation, and for induction in elderly or haemodynamically fragile patients, subject to local licensing, availability and cost; I would introduce it through a departmental protocol and audit rather than ad hoc use."
+      ],
+      "pitfalls": [
+        "Presenting it as a proven superior replacement for propofol.",
+        "Forgetting re-sedation after flumazenil."
+      ],
+      "followups": [
+        "How does its metabolism differ from midazolam?",
+        "Why might BIS be unreliable with remimazolam?",
+        "What other new intravenous agents do you know of?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "A patient reports recalling voices and being unable to move during a laparotomy done under TIVA last night. How do you handle this as the faculty in charge?",
+      "framework": "Patient first, then the anaesthetist and the record, then root-cause analysis and system changes; show openness and structure.",
+      "answer": [
+        "I see the patient the same day with the anaesthetist involved, in a quiet setting, and let them describe the experience without interruption; I accept the account, express regret and explain that we will find out what happened.",
+        "I use a structured tool such as the Brice questions and classify the experience, and I document the conversation in the notes.",
+        "I arrange follow-up: review before discharge, contact at two weeks, and early referral to psychiatry or psychology, since post-traumatic stress symptoms are common after awareness with paralysis.",
+        "I review the anaesthetic record, pump logs, drug concentrations, cannula site, infusion line set-up, use of neuromuscular monitoring and EEG, and speak to the team without blame.",
+        "Typical causes I look for: tissued or disconnected cannula, wrong pump programming or drug concentration, delayed start of infusion after a bolus, absent anti-siphon valves, deep paralysis without EEG monitoring, an under-dosed unstable patient.",
+        "I report through the hospital incident system, inform the head of department, and support the anaesthetist concerned.",
+        "System response: adopt the 2018 TIVA guideline as departmental policy, with standard line sets, visible cannulae, mandatory processed EEG when TIVA is combined with paralysis, quantitative neuromuscular monitoring, a TIVA checklist and training with sign-off.",
+        "I present the case at the departmental audit meeting and re-audit compliance."
+      ],
+      "pitfalls": [
+        "Dismissing or doubting the patient's account.",
+        "Focusing on individual blame rather than system causes.",
+        "No psychological follow-up."
+      ],
+      "followups": [
+        "What did NAP5 find about the incidence and risk factors for awareness?",
+        "Is there a medicolegal duty of disclosure in India?",
+        "Would you buy EEG monitors for every theatre? Justify the cost."
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the pharmacology of dexmedetomidine and its perioperative uses.",
+      "framework": "Receptor pharmacology, kinetics, effects by system, dosing, uses, adverse effects and evidence.",
+      "answer": [
+        "It is the dextro-isomer of medetomidine, a highly selective alpha-2 adrenoceptor agonist, about eight times more selective than clonidine.",
+        "Sedation arises from the locus coeruleus, reducing noradrenergic output and recruiting natural sleep pathways, so patients are rousable; analgesia is spinal and supraspinal.",
+        "Kinetics: distribution half-life about 6 minutes, elimination half-life about 2 hours, hepatic metabolism, and a context-sensitive half-time that lengthens with infusion duration.",
+        "Dose: 0.5-1 microgram/kg over 10 minutes then 0.2-0.7 microgram/kg/h, omitting or reducing the load in the elderly; intranasal 2-3 micrograms/kg in children.",
+        "Effects: minimal respiratory depression with preserved airway patency in most, reduced opioid and anaesthetic requirement, reduced shivering and salivation; biphasic blood pressure response and bradycardia.",
+        "Uses: awake fibreoptic intubation, awake craniotomy, sedation for regional anaesthesia and imaging, ICU sedation, attenuation of emergence delirium in children, and as an adjuvant to blocks, which is off-label.",
+        "Evidence is mixed for hard outcomes: SPICE III showed no mortality benefit in ventilated ICU patients, and DECADE showed no reduction in delirium or atrial fibrillation after cardiac surgery with more hypotension.",
+        "I avoid it in heart block, severe ventricular dysfunction and hypovolaemia, and I do not rely on it for amnesia."
+      ],
+      "pitfalls": [
+        "Calling it free of respiratory effects in all patients.",
+        "Giving the loading dose as a bolus."
+      ],
+      "followups": [
+        "How does it compare with clonidine?",
+        "What dose would you use as a perineural adjuvant and what is the evidence?",
+        "How would you use it for an awake fibreoptic intubation?"
+      ]
+    }
+  ]
+}

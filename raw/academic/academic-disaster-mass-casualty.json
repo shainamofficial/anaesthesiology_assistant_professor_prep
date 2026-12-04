@@ -1,0 +1,264 @@
+{
+  "id": "academic-disaster-mass-casualty",
+  "domain": "academic",
+  "order": 16,
+  "title": "Disaster and mass-casualty preparedness",
+  "priority": "should",
+  "summary": "For an institute in the highest seismic-hazard region of India, the panel expects a working knowledge of triage, the hospital disaster plan, the anaesthesiologist's roles, crush injury, and the oxygen and ICU surge lessons of COVID-19.",
+  "highYield": [
+    "A disaster is an event in which needs exceed available resources; a mass-casualty incident (MCI) is defined by the mismatch, not by a number. The ethical shift is from 'best for each' to 'greatest good for the greatest number'.",
+    "Legal and policy frame: Disaster Management Act 2005; NDMA (chaired by the Prime Minister), State and District Disaster Management Authorities; NDRF; NDMA National Disaster Management Guidelines on **Hospital Safety (February 2016)** require every hospital to have a disaster management plan and conduct drills.",
+    "The whole North-East, including Shillong, lay in **Zone V** (highest) under IS 1893:2016. The 2025 revision of the code (IS 1893:2025) introduced a new highest **Zone VI** covering the Himalayan arc and the north-eastern states; check the current status of its implementation before quoting.",
+    "Regional history: the great Shillong (Assam) earthquake of 12 June 1897 and the 1950 Assam-Tibet earthquake were both of magnitude 8 or more.",
+    "**START** triage (adults): can walk = green; not breathing after airway opening = black; then RPM: Respiratory rate above 30, Perfusion (capillary refill above 2 seconds or no radial pulse), Mental status (cannot obey commands) = red; otherwise yellow. Re-triage repeatedly.",
+    "Colour code: red immediate, yellow delayed, green minor, black dead or expectant. JumpSTART adapts this for children; SALT (sort, assess, life-saving interventions, treatment or transport) is the US all-hazards scheme.",
+    "Surge capacity has four S's: staff, stuff, space (structure) and systems. Reverse triage (early discharge of stable in-patients) creates beds within hours.",
+    "Crush syndrome: start isotonic saline before or during extrication (about 1 L/h), avoid potassium-containing fluids, anticipate hyperkalaemia on release, avoid suxamethonium, target a urine output of 200 to 300 mL/h, and plan for dialysis.",
+    "Ketamine and regional anaesthesia are the mainstays of austere anaesthesia; draw-over systems and oxygen concentrators work without compressed gas.",
+    "Oxygen planning arithmetic: beds x litres per minute x 1,440 = litres per day; 1 litre of liquid oxygen gives roughly 850 litres of gas; a jumbo (D-type) cylinder holds about 7,000 litres."
+  ],
+  "deep": [
+    {
+      "h": "Concepts, phases and the Indian framework",
+      "list": [
+        "Types: natural (earthquake, landslide, flood, cyclone), man-made (road and rail crashes, fire, building collapse, mining accidents, blasts, stampede, chemical and radiological), and biological (epidemics). Hospitals also face **internal disasters** (fire, oxygen failure, power loss, structural damage) in which the hospital itself is a victim.",
+        "Disaster cycle: mitigation, preparedness, response, recovery.",
+        "National structure under the Disaster Management Act 2005: NDMA at the centre, SDMA in each state, DDMA in each district under the District Collector or Deputy Commissioner; NDRF battalions for specialised response; the health response is co-ordinated through MoHFW and state health departments.",
+        "NDMA Hospital Safety guidelines (2016) cover structural and non-structural safety (anchoring of equipment, cylinders and shelves), functional preparedness, a hospital disaster management plan, training and mock drills, and fire safety.",
+        "Hospital Incident Command System (HICS): an incident commander (usually the Medical Superintendent or Director) with operations, planning, logistics and finance sections; job-action sheets tell each person what to do without waiting for instructions."
+      ]
+    },
+    {
+      "h": "Why the North-East is special",
+      "list": [
+        "**Seismicity**: the region sits at the junction of the Himalayan arc and the Indo-Burmese arc with the Shillong plateau between them. All eight north-eastern states were in the highest hazard zone of the previous code; the 2025 revision places the Himalayan arc and the North-East in a new Zone VI.",
+        "**Landslides and floods**: very high monsoon rainfall on the southern Meghalaya plateau, steep terrain and road cuttings cause recurrent landslides that both generate casualties and cut the highways on which referral and oxygen supply depend; the Brahmaputra and Barak valleys flood annually.",
+        "**Other regional risks**: hill-road traffic crashes, mining accidents (for example in coal-mining areas of the Jaintia Hills), and episodes of civil unrest.",
+        "**Consequences for planning**: road access to Shillong can be interrupted, so the institute must plan for 48 to 72 hours of self-sufficiency in oxygen, blood, fuel, water and essential drugs; air evacuation capacity is limited by weather; casualties arrive late and often in private vehicles; neighbouring district hospitals have little surgical or ICU capacity, so NEIGRIHMS functions as the regional receiving and co-ordinating centre.",
+        "**Structural point**: non-structural mitigation in theatres and ICU (strapped cylinders, anchored monitors, braked beds, emergency lighting, battery-backed ventilators) is cheap and within a department's control."
+      ]
+    },
+    {
+      "h": "Triage systems",
+      "table": {
+        "head": ["System", "Used for", "Core logic"],
+        "rows": [
+          ["START (Simple Triage and Rapid Treatment)", "Adults, field and emergency entrance", "Walking = green. Open airway: no breathing = black. RR above 30, capillary refill above 2 s or absent radial pulse, or unable to obey commands = red. All others = yellow. Only two interventions allowed: open airway, control external bleeding."],
+          ["JumpSTART", "Children 1 to 8 years", "As START with paediatric rates (below 15 or above 45 = red); five rescue breaths for an apnoeic child with a pulse; AVPU for mental status"],
+          ["Triage sieve and sort (MIMMS)", "UK and Commonwealth", "Sieve is a quick physiological primary triage; sort uses the Triage Revised Trauma Score at the casualty clearing station"],
+          ["SALT", "US all-hazards", "Global sorting by voice commands, individual assessment, life-saving interventions (haemorrhage control, airway opening, chest decompression, antidote), then treatment or transport; includes an explicit 'expectant' category"],
+          ["Reverse triage", "In-patients", "Identify those who can be discharged or transferred safely to create surge capacity"]
+        ]
+      },
+      "p": [
+        "Triage is dynamic: it is repeated at the scene, at the hospital gate and before theatre. The most experienced clinician should do hospital triage, and that person does not treat. Over-triage (too many reds) is as dangerous to the system as under-triage because it consumes the critical resource.",
+        "The 'expectant' category (unsurvivable injury given resources, for example extensive full-thickness burns in an elderly patient during an overwhelming incident) is ethically the hardest; such patients receive analgesia and comfort and are re-triaged when resources allow."
+      ]
+    },
+    {
+      "h": "The hospital disaster plan",
+      "list": [
+        "**Activation**: who can declare (casualty medical officer on receiving information, confirmed by the incident commander), levels of alert, and a call-in cascade that does not rely on one telephone network.",
+        "**Areas**: triage at the entrance with one-way flow; red, yellow and green treatment areas; a separate area for the dead and for relatives; a media and information point; decontamination outside the building for chemical incidents.",
+        "**Capacity**: stop elective surgery, clear theatres, reverse triage, open pre-identified surge wards, convert PACU and HDU to ICU overflow.",
+        "**Resources**: disaster cupboards with pre-packed kits (airway, chest drain, IV access, tourniquets), blood centre activation with group O stock and donor call-up, oxygen and cylinder stock, CSSD rapid turnover, pharmacy emergency stock.",
+        "**Documentation**: pre-numbered disaster tags and files, simple tracking of each casualty, liaison with police for identification and medico-legal formalities.",
+        "**Communication**: command post, runners, radio, liaison with district administration and other hospitals.",
+        "**Staff welfare**: shifts, food, rest, psychological first aid and debriefing.",
+        "**Drills**: table-top exercises and full mock drills at least annually, with a written after-action review. A plan that has not been drilled does not exist."
+      ]
+    },
+    {
+      "h": "Role of the anaesthesiologist",
+      "list": [
+        "**At triage and resuscitation**: airway management, vascular and intra-osseous access, haemorrhage control with the trauma team, analgesia; a senior anaesthesiologist is a natural triage officer for the red area.",
+        "**Theatre co-ordination**: with the senior surgeon, rank cases for theatre; **damage control surgery and resuscitation** (abbreviated surgery, permissive hypotension in the absence of head injury, balanced blood products, tranexamic acid within 3 hours, prevention of hypothermia, acidosis and coagulopathy) so that theatres turn over quickly.",
+        "**Anaesthesia choices**: ketamine-based induction and maintenance, regional blocks for limb injuries (reducing the load on recovery and ICU), rapid sequence induction for full stomachs; assume cervical spine injury, hypovolaemia and hypothermia.",
+        "**Critical care surge**: additional ventilated beds using anaesthesia machines and transport ventilators, tiered staffing with one intensivist or anaesthesiologist supervising non-ICU staff, protocolised sedation and ventilation.",
+        "**Pain and palliation**: including for expectant patients.",
+        "**Planning and training**: member of the hospital disaster committee, organiser of drills, trainer in BLS, ATLS-type and airway skills for non-anaesthesiologists.",
+        "**Field or outreach deployment**: draw-over vaporisers, oxygen concentrators, total intravenous techniques, and portable ultrasound."
+      ]
+    },
+    {
+      "h": "Earthquake and landslide casualties: crush injury and crush syndrome",
+      "list": [
+        "Pattern: limb fractures and crush injuries dominate among survivors; head, chest and spinal injuries; hypothermia; dust inhalation; delayed presentation with infected wounds, renal failure and compartment syndrome.",
+        "Crush syndrome is systemic rhabdomyolysis after reperfusion of compressed muscle: hypovolaemia from third-space loss, hyperkalaemia, metabolic acidosis, hypocalcaemia, myoglobinuric acute kidney injury and arrhythmia; sudden death can occur at the moment of release.",
+        "Before and during extrication: secure IV or intra-osseous access in a free limb and start isotonic saline at about 1 L/h (10 to 15 mL/kg/h); avoid Ringer's lactate and other potassium-containing fluids; monitor ECG if possible.",
+        "After rescue: continue fluids to achieve urine output of 200 to 300 mL/h while myoglobinuria persists; alkalinisation with bicarbonate and mannitol are used in some protocols but the evidence is weak; treat hyperkalaemia conventionally (calcium, insulin-dextrose, salbutamol, bicarbonate, dialysis); measure creatine kinase and potassium.",
+        "Anaesthetic points: avoid suxamethonium after the first day or with established crush or burn or denervation injury; expect a full stomach, hypovolaemia and hypothermia; fasciotomy decisions are made with surgeons and are not harmless in delayed presentations; early renal replacement therapy capacity is a planning item, as the experience of the International Society of Nephrology's renal disaster relief work shows.",
+        "Field amputation for entrapment is done under ketamine."
+      ]
+    },
+    {
+      "h": "Pandemic preparedness and lessons from COVID-19",
+      "list": [
+        "**Clinical lessons**: aerosol precautions and intubation by the most experienced operator with a checklist and videolaryngoscope; conservative oxygen targets (roughly 92 to 96%); awake proning and high-flow nasal oxygen delaying intubation in selected patients; dexamethasone 6 mg daily for those needing oxygen (RECOVERY); lung-protective ventilation and prone ventilation for ARDS; thromboprophylaxis; avoidance of unproven therapies; and vigilance for steroid-related complications including mucormycosis in diabetics.",
+        "**System lessons**: zoning and separate pathways so that essential surgery continues; staff cohorting and PPE training; redeployment of anaesthesiologists as the core of ICU expansion; tele-ICU support to peripheral hospitals; transparent triage criteria when ICU beds are short; staff fatigue and moral injury.",
+        "**Oxygen lessons from the 2021 second wave**: supply chain rather than national production was the failure point; hospitals need daily consumption monitoring, an oxygen audit committee, buffer storage, more than one source (liquid oxygen tank, PSA plant, cylinder manifold), leak control and rational-use protocols. PSA plants installed under PM-CARES need maintenance contracts and purity checks to remain usable.",
+        "**Infrastructure follow-through**: critical care blocks under PM-ABHIM (a 150-bed block was announced for NEIGRIHMS in 2023), viral diagnostic laboratories, and stockpiles.",
+        "**Education and research**: simulation-based refreshers in donning, doffing and airway management; maintaining ventilator competencies among non-ICU staff; registries."
+      ]
+    },
+    {
+      "h": "Oxygen surge planning: the arithmetic",
+      "list": [
+        "Demand per day (litres) = sum over bed types of (number of beds x average flow in L/min x 1,440). MoHFW's COVID-era planning norms used roughly 10 L/min for oxygen-supported ward beds and about 24 L/min for ICU beds; high-flow nasal oxygen at 40 to 60 L/min distorts any average and should be counted separately.",
+        "Worked example: 100 ward beds at 10 L/min and 30 ICU beds at 24 L/min = (1,000 + 720) x 1,440, about 2.5 million litres (2,500 cubic metres) a day.",
+        "Conversions: 1 litre of liquid oxygen yields roughly 850 litres of gas; one tonne of liquid oxygen is of the order of 750 cubic metres of gas; a jumbo D-type cylinder holds about 7 cubic metres (7,000 litres); an E-type cylinder about 680 litres.",
+        "So the example hospital needs roughly 3,000 litres of liquid oxygen a day, or about 350 jumbo cylinders a day if the tank fails, which shows why cylinder back-up alone is not a plan.",
+        "Supply side: tank capacity and refill interval given road conditions, PSA plant output (litres per minute, at about 93% purity), manifold size, pipeline diameter and pressure drop at peak flow (vaporiser icing and low terminal pressure appear when demand exceeds design).",
+        "Demand reduction: target saturations rather than maximum flow, turn off flowmeters when masks are removed, fix leaks, prefer reservoir masks and ventilators with low bias flow over continuous high-flow devices when supply is critical.",
+        "Trigger points: defined stock levels (for example less than 24 hours) at which administration is alerted, elective work stops and transfers are arranged."
+      ]
+    }
+  ],
+  "pearls": [
+    "Define disaster by the mismatch between need and resources; do not give a casualty number.",
+    "In START, only two interventions are allowed during triage: open the airway and control bleeding.",
+    "The triage officer does not treat.",
+    "Fluids before release, no potassium, no suxamethonium: the three crush-injury reflexes.",
+    "For this institute, say explicitly that roads may be cut: plan for 72 hours of self-sufficiency.",
+    "When quoting the seismic zone, mention both the long-standing Zone V classification and the 2025 code's Zone VI; it shows you have checked."
+  ],
+  "guidelines": [
+    { "name": "NDMA: National Disaster Management Guidelines, Hospital Safety", "year": "2016", "url": "https://ndma.gov.in/sites/default/files/PDF/Guidelines/Guidelines-Hospital-Safety.pdf" },
+    { "name": "NDMA: list of national guidelines", "year": "2016", "url": "https://ndma.gov.in/en/ndma-guidelines" },
+    { "name": "Press report: BIS revised seismic hazard map places the North-East in Zone VI (IS 1893:2025)", "year": "2025", "url": "https://eastmojo.com/free-digest/2025/11/30/northeast-designated-zone-vi-as-bis-releases-new-seismic-hazard-map/" }
+  ],
+  "videos": [
+    { "title": "START triage in mass-casualty incidents", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=START+triage+mass+casualty+incident+explained", "kind": "search" },
+    { "title": "Role of the anaesthesiologist in disaster management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=role+of+anaesthesiologist+in+disaster+management+mass+casualty+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapters on anaesthesia for trauma and on emergency preparedness, disaster and austere conditions",
+    "NDMA National Disaster Management Guidelines: Hospital Safety (2016)",
+    "WFSA Anaesthesia Tutorial of the Week and Update in Anaesthesia articles on mass casualty and on crush syndrome",
+    "StatPearls (NCBI Bookshelf): EMS mass casualty triage; Crush syndrome",
+    "Indian Journal of Anaesthesia review articles on disaster management and the anaesthesiologist, and on COVID-19 airway management",
+    "Sever MS, Vanholder R. Management of crush victims in mass disasters (renal disaster relief recommendations)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "It is 3 pm. The casualty medical officer informs you that a bus has fallen into a gorge on the highway and about 40 injured are being brought in. You are the senior anaesthesiologist in the hospital. What do you do?",
+      "framework": "Activate the plan, create capacity, organise people, then clinical priorities. Speak in the order you would act.",
+      "answer": [
+        "I confirm the information, ask for activation of the hospital disaster plan through the Medical Superintendent, and inform my HOD.",
+        "I stop elective inductions: cases under way are finished at a safe point, no new elective case starts, and I identify how many theatres and teams will be free in 30 minutes.",
+        "I trigger the departmental call-in list and assign roles: one senior to the triage and red area for airway and resuscitation, teams to theatres, one person to ICU and PACU to create beds by reverse triage.",
+        "I ask the blood centre to activate, check oxygen and cylinder stock, and have disaster airway and chest-drain kits brought to the emergency area.",
+        "Casualties are triaged at the entrance by the most experienced clinician using a START-type system; reds go to resuscitation, and I work with the senior surgeon to order cases for theatre using damage-control principles.",
+        "Anaesthetic approach: assume full stomach, hypovolaemia and cervical spine injury; ketamine-based RSI for the unstable; blocks for isolated limb injuries to spare recovery beds; early tranexamic acid.",
+        "I keep a log of patients and decisions, rotate staff, and after the event hold a debrief and contribute to the after-action report."
+      ],
+      "pitfalls": [
+        "Rushing to treat the first patient and losing the overview.",
+        "Forgetting to stop elective work and call in help.",
+        "No mention of the hospital plan or command structure."
+      ],
+      "followups": [
+        "How does START triage work?",
+        "Who should be the triage officer?",
+        "How would you manage if ICU beds run out?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A man has been pulled out after eight hours under rubble with both legs trapped. What is crush syndrome and how will you manage him?",
+      "framework": "Definition and pathophysiology, pre-release, post-release, anaesthetic implications.",
+      "answer": [
+        "Crush syndrome is the systemic consequence of reperfusion of crushed muscle: rhabdomyolysis with hypovolaemia, hyperkalaemia, acidosis, hypocalcaemia and myoglobinuric kidney injury.",
+        "Ideally treatment begins before release: IV or intra-osseous access and isotonic saline at about a litre an hour, because death from hyperkalaemia or hypovolaemia can follow extrication.",
+        "I avoid potassium-containing fluids and monitor the ECG.",
+        "After rescue: continued saline titrated to a urine output of 200 to 300 mL an hour, urinary catheter, potassium, creatine kinase, gases, calcium only for symptomatic hypocalcaemia or hyperkalaemia.",
+        "Hyperkalaemia is treated with calcium, insulin-dextrose, salbutamol and bicarbonate, with early nephrology involvement for dialysis. Bicarbonate and mannitol for alkaline diuresis are used in some protocols with limited evidence.",
+        "I examine for compartment syndrome and discuss fasciotomy with the surgeons, and look for associated injuries.",
+        "For anaesthesia I avoid suxamethonium, anticipate hypovolaemia and arrhythmia, and prefer ketamine with careful titration."
+      ],
+      "pitfalls": [
+        "Giving Ringer's lactate.",
+        "Using suxamethonium.",
+        "Starting treatment only after arrival in hospital."
+      ],
+      "followups": [
+        "Why is suxamethonium dangerous and from when?",
+        "What is the evidence for bicarbonate and mannitol?",
+        "When would you dialyse?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Shillong is in a very high seismic zone. How would you prepare the Department of Anaesthesiology and the OT complex for a major earthquake?",
+      "framework": "Mitigation, preparedness (people, stuff, space, systems), drills, link to the hospital plan.",
+      "answer": [
+        "I would begin by placing the department inside the hospital disaster plan required by the NDMA 2016 guidelines, with a named departmental disaster co-ordinator.",
+        "Non-structural mitigation: strap cylinders, anchor monitors, pendants and cupboards, brake trolleys, emergency lighting and torches in every theatre, battery checks on ventilators and pumps.",
+        "Internal-disaster drills: what to do if shaking starts during surgery (protect the patient and airway, cover the wound, stay away from pendants, manual ventilation if power or gas fails), and theatre evacuation routes.",
+        "Self-sufficiency for 72 hours because roads may be cut: oxygen buffer and cylinders, a stock of ketamine, local anaesthetics, fluids, airway and regional kits, draw-over capability, and oxygen concentrators.",
+        "People: a call-in tree that works without mobile networks, role cards, and training of non-anaesthesiologists in basic airway and ventilation.",
+        "Space and systems: pre-identified surge ICU areas, extra ventilators mapped, crush-injury and damage-control protocols displayed, link with nephrology for dialysis.",
+        "An annual mock drill with the emergency, surgery and orthopaedic departments and a written review; and outreach training for district hospitals, who will be first receivers."
+      ],
+      "pitfalls": [
+        "Talking only about receiving casualties and forgetting that the hospital itself may be damaged.",
+        "No mention of drills."
+      ],
+      "followups": [
+        "Which seismic zone is Shillong in?",
+        "What would you do if an earthquake occurs while your patient is intubated and the surgeon is mid-laparotomy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "During a surge the hospital has 80 oxygen-supported ward beds and 20 ventilated ICU beds. How would you estimate daily oxygen requirement and make sure you do not run out?",
+      "framework": "Formula, calculation, conversion to liquid oxygen and cylinders, supply checks, demand reduction, triggers.",
+      "answer": [
+        "Requirement per day is beds times flow in litres per minute times 1,440 minutes.",
+        "Using planning figures of about 10 L/min for ward beds and 24 L/min for ICU beds: 80 times 10 is 800, 20 times 24 is 480, total 1,280 L/min, about 1.84 million litres or 1,840 cubic metres a day.",
+        "One litre of liquid oxygen gives about 850 litres of gas, so that is a little over 2,000 litres of liquid a day; in cylinders it is about 260 jumbo cylinders a day.",
+        "I compare that with tank capacity, refill interval, PSA plant output and manifold stock, and check that the pipeline can deliver the peak flow without pressure drop.",
+        "I reduce demand: saturation targets of 92 to 96%, turning off unused flowmeters, leak rounds, and careful use of high-flow nasal oxygen, which can use 40 to 60 L/min per patient.",
+        "An oxygen committee reviews stock and consumption every shift, with a defined trigger, for example less than 24 hours of stock, to escalate to administration and the district authority.",
+        "Given our road access, I would hold a larger buffer than a plains hospital."
+      ],
+      "pitfalls": [
+        "No numbers.",
+        "Forgetting high-flow devices and leaks.",
+        "Assuming cylinders alone can back up a failed tank."
+      ],
+      "followups": [
+        "How does a PSA plant work and what purity does it give?",
+        "How long will an E cylinder last at 10 L/min?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What did COVID-19 teach anaesthesiologists, and what should we retain?",
+      "framework": "Clinical, system, people. End with what you would institutionalise here.",
+      "answer": [
+        "Clinically: structured airway management for infectious patients with the most experienced operator, checklists and videolaryngoscopy; conservative oxygen targets; awake proning and high-flow oxygen; steroids for those on oxygen; lung-protective and prone ventilation.",
+        "It reminded us to resist unproven therapies and to rely on large pragmatic trials such as RECOVERY.",
+        "System: oxygen is a supply-chain problem; hospitals need audit, buffer and multiple sources.",
+        "Anaesthesiologists were the backbone of ICU expansion, which argues for maintaining critical care competencies in every anaesthesiologist.",
+        "Tele-ICU and teleconsultation worked and are especially relevant for hill states.",
+        "People: fatigue, infection risk and moral injury were real; wellbeing and rostering are safety issues.",
+        "I would retain periodic PPE and airway simulation, an oxygen committee, a surge-ICU plan, and tele-mentoring links with district hospitals."
+      ],
+      "pitfalls": [
+        "A list of drugs without system lessons.",
+        "Quoting discredited therapies."
+      ],
+      "followups": [
+        "What was the evidence for dexamethasone?",
+        "How would you triage ICU beds if demand exceeded supply?"
+      ]
+    }
+  ]
+}

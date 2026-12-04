@@ -1,0 +1,245 @@
+{
+  "id": "icu-shock-haemodynamics",
+  "domain": "icu",
+  "order": 6,
+  "title": "Shock and haemodynamic monitoring",
+  "priority": "must",
+  "summary": "Classify shock by mechanism, use bedside perfusion markers and echocardiography to find the type, test fluid responsiveness with dynamic methods, choose a cardiac output monitor rationally, and manage cardiogenic shock including the trial evidence for mechanical support.",
+  "highYield": [
+    "Shock is acute circulatory failure with inadequate cellular oxygen utilisation; hypotension is not required. Four types: **hypovolaemic, cardiogenic, obstructive, distributive**; mixed forms are common.",
+    "Three windows of perfusion: skin (capillary refill time above 3 s, mottling), kidney (urine below 0.5 mL/kg/h), brain (confusion). Lactate above 2 mmol/L, ScvO2 below 70% and a **venous-arterial CO2 gap above 6 mmHg** indicate inadequate flow.",
+    "Only about half of unstable patients are fluid responsive. Static pressures (CVP, wedge) do not predict response.",
+    "**Passive leg raise**: stroke volume or cardiac output rise of 10% or more predicts response; works in spontaneous breathing and arrhythmia; needs real-time flow measurement.",
+    "**Pulse pressure variation above about 13%** predicts response only with controlled ventilation, tidal volume 8 mL/kg or more, sinus rhythm, closed chest and normal abdominal pressure; grey zone 9-13%.",
+    "Alternatives when PPV is invalid: tidal volume challenge (6 to 8 mL/kg), end-expiratory occlusion test (15 s; cardiac output rise 5% or more), mini fluid challenge (100 mL).",
+    "Echo first to type the shock; LVOT VTI (normal about 18-22 cm) tracks stroke volume. **RUSH** = pump, tank, pipes.",
+    "Monitors: pulmonary artery catheter (reference thermodilution, PA pressures, SvO2), transpulmonary thermodilution (PiCCO: GEDV, extravascular lung water), calibrated and uncalibrated pulse contour, oesophageal Doppler, bioreactance.",
+    "Cardiogenic shock: **SCAI stages A-E**; early revascularisation of the culprit artery only (SHOCK, CULPRIT-SHOCK); **IABP** no benefit (IABP-SHOCK II); **routine VA-ECMO** no benefit (ECLS-SHOCK 2023); **microaxial pump** reduced 180-day mortality in selected STEMI shock (DanGer Shock 2024) with more complications.",
+    "Guidelines: **ESICM 2025** guidelines on circulatory shock and haemodynamic monitoring (update of the 2014 consensus); ISCCM 2022 haemodynamic monitoring guideline."
+  ],
+  "deep": [
+    {
+      "h": "Classification and bedside recognition",
+      "table": {
+        "head": ["Type", "Cardiac output", "Filling pressures", "SVR", "Echo", "Examples"],
+        "rows": [
+          ["Hypovolaemic", "Low", "Low", "High", "Small hyperdynamic ventricles, collapsed IVC", "Haemorrhage, gastrointestinal loss, burns"],
+          ["Cardiogenic", "Low", "High", "High", "Poor LV or RV function, valve lesion", "Myocardial infarction, myocarditis, arrhythmia, acute valve failure"],
+          ["Obstructive", "Low", "High (right-sided)", "High", "Dilated RV with septal shift; tamponade; absent lung sliding", "Pulmonary embolism, tamponade, tension pneumothorax, dynamic hyperinflation"],
+          ["Distributive", "High or normal (may be low with septic cardiomyopathy)", "Low or normal", "Low", "Hyperdynamic LV", "Sepsis, anaphylaxis, neurogenic, adrenal crisis, post-bypass vasoplegia"]
+        ]
+      },
+      "list": [
+        "Haemorrhage classes (ATLS) are a teaching scheme; shock index (heart rate / systolic pressure above 0.9-1.0) and base deficit are more useful triggers for massive transfusion.",
+        "Lactate: type A (hypoperfusion) versus type B (adrenaline, metformin, liver failure, thiamine deficiency, seizures). Failure of lactate to fall is prognostic.",
+        "ScvO2 can be normal or high in sepsis despite tissue hypoxia; combine with the CO2 gap (Pv-aCO2 above 6 mmHg suggests flow is inadequate for metabolic demand).",
+        "The ESICM 2025 guideline keeps the 2014 principles: define shock clinically with lactate, individualise blood pressure targets, type the shock with echocardiography first, do not use static filling pressures alone to guide fluid, and reserve advanced monitoring for those who do not respond to initial therapy."
+      ]
+    },
+    {
+      "h": "Fluid responsiveness",
+      "p": [
+        "Fluid responsiveness means stroke volume rises by 10-15% after a fluid challenge, that is both ventricles are on the steep part of the Frank-Starling curve. Being responsive is not an indication for fluid; the patient must also have hypoperfusion and tolerate fluid (check lung ultrasound, oxygenation, venous congestion)."
+      ],
+      "table": {
+        "head": ["Test", "Threshold", "Conditions / limitations"],
+        "rows": [
+          ["Passive leg raise (semi-recumbent 45 degrees to legs up 45 degrees)", "Stroke volume or cardiac output up 10% or more within 60-90 s", "Needs a fast-response flow monitor (VTI, pulse contour, Doppler); unreliable with intra-abdominal hypertension; avoid pain-induced sympathetic response"],
+          ["Pulse pressure / stroke volume variation", "Above about 12-13%", "Controlled ventilation, tidal volume 8 mL/kg or more, sinus rhythm, no spontaneous effort, closed chest, heart rate to respiratory rate ratio above 3.6, no RV failure"],
+          ["Tidal volume challenge", "PPV rises by 3.5% or more when tidal volume goes from 6 to 8 mL/kg for 1 min", "Rescues PPV during low tidal volume ventilation"],
+          ["End-expiratory occlusion", "Cardiac output up 5% or more during a 15 s hold", "Ventilated patient who tolerates the hold"],
+          ["IVC variation", "Distensibility above about 18% (ventilated); collapsibility above 40-50% (spontaneous)", "Moderate accuracy only; affected by effort, abdominal pressure, RV function"],
+          ["Mini fluid challenge", "VTI up 10% after 100 mL over 1 min", "Needs precise measurement"],
+          ["Standard fluid challenge", "250-500 mL (about 4 mL/kg) over 5-10 min with stroke volume measured", "It is treatment as well as test; cannot be taken back"]
+        ]
+      },
+      "list": [
+        "CVP: a low value does not predict response; a rapid rise during a challenge or a high value signals limited tolerance and impaired venous return for organs such as the kidney.",
+        "Venous congestion can be graded by ultrasound (VExUS: IVC, hepatic, portal and intrarenal venous Doppler) to decide when to stop fluid and start removal."
+      ]
+    },
+    {
+      "h": "Cardiac output monitors",
+      "table": {
+        "head": ["Device", "Principle", "Extra information", "Limitations"],
+        "rows": [
+          ["Pulmonary artery catheter", "Bolus or continuous thermodilution (Stewart-Hamilton)", "PA and wedge pressures, SvO2, PVR; best for RV failure, pulmonary hypertension, mixed shock, cardiac surgery", "Invasive; arrhythmia, PA rupture; no outcome benefit when used routinely (PAC-Man, ESCAPE)"],
+          ["Transpulmonary thermodilution (PiCCO, VolumeView)", "Cold bolus via central line, femoral or axillary arterial thermistor; calibrates pulse contour", "Global end-diastolic volume, **extravascular lung water** (above 10 mL/kg abnormal), pulmonary vascular permeability index", "Needs central and large arterial access; recalibrate after haemodynamic change"],
+          ["Lithium dilution (LiDCO)", "Lithium indicator calibrating pulse power analysis", "Continuous output", "Interference from muscle relaxants; lithium therapy"],
+          ["Uncalibrated pulse contour (FloTrac and similar)", "Arterial waveform analysis with demographic nomogram", "SVV, trend", "Unreliable with changing vascular tone, high-dose vasopressors, arrhythmia, aortic regurgitation, IABP"],
+          ["Oesophageal Doppler", "Descending aortic velocity", "Corrected flow time (about 330-360 ms), peak velocity", "Sedated patients; operator dependent; assumes fixed flow distribution"],
+          ["Echocardiography", "LVOT area x VTI", "Structure, valves, RV, pericardium, filling", "Intermittent; skill dependent"],
+          ["Bioreactance / bioimpedance", "Thoracic electrical phase shift", "Non-invasive trend", "Less accurate in critical illness; SSC 2026 finds insufficient evidence for routine use"]
+        ]
+      },
+      "p": [
+        "No monitor improves outcome by itself; benefit comes from a sensible protocol attached to it. The ISCCM 2022 guideline and ESICM 2025 both place echocardiography first and advanced monitors for complex or refractory shock."
+      ]
+    },
+    {
+      "h": "Echo and POCUS in shock: RUSH",
+      "list": [
+        "**Pump**: parasternal and subcostal views for pericardial effusion and tamponade (right atrial systolic and right ventricular diastolic collapse with a plethoric IVC), LV contractility (hyperdynamic, normal, reduced), RV size (RV:LV ratio above 1, septal flattening 'D-sign', McConnell's sign).",
+        "**Tank**: IVC size and variation, internal jugular, then eFAST for free fluid in Morison's pouch, splenorenal space, pelvis and thorax; lung for B-lines (tank overload) and pneumothorax (tank compromise).",
+        "**Pipes**: abdominal aorta for aneurysm above 3 cm and dissection flap; femoral and popliteal compression for DVT.",
+        "Patterns: tamponade or tension pneumothorax (obstructive), dilated poorly contracting LV with B-lines (cardiogenic), small hyperdynamic heart with flat IVC (hypovolaemic or distributive), dilated RV with DVT (pulmonary embolism).",
+        "LVOT VTI is the most useful single number: below about 15 cm suggests low stroke volume; repeat after each intervention."
+      ]
+    },
+    {
+      "h": "Vasoactive drugs",
+      "table": {
+        "head": ["Drug", "Receptors / mechanism", "Usual adult dose", "Notes"],
+        "rows": [
+          ["Noradrenaline", "Alpha-1 with some beta-1", "0.05-1 microgram/kg/min", "First line in septic, and in most cardiogenic and undifferentiated shock"],
+          ["Adrenaline", "Beta at low dose, alpha at high dose", "0.05-1 microgram/kg/min", "Raises lactate and glucose, tachyarrhythmia; anaphylaxis drug of choice"],
+          ["Vasopressin", "V1 vasoconstriction", "0.01-0.03 units/min", "Catecholamine sparing; no pulmonary vasoconstriction; caution in mesenteric ischaemia"],
+          ["Phenylephrine", "Pure alpha-1", "Bolus 50-100 micrograms; infusion 0.5-5 micrograms/kg/min", "Reflex bradycardia; reduces cardiac output in a failing heart"],
+          ["Dobutamine", "Beta-1 and beta-2", "2.5-20 micrograms/kg/min", "Inotrope with vasodilatation; tachycardia, arrhythmia"],
+          ["Milrinone", "Phosphodiesterase-3 inhibitor", "0.25-0.75 microgram/kg/min", "Inodilator, lowers pulmonary pressures; accumulates in renal failure; DOREMI: no difference from dobutamine"],
+          ["Levosimendan", "Calcium sensitiser, K-ATP opener", "0.05-0.2 microgram/kg/min for 24 h", "Useful with beta-blockade; hypotension; no survival benefit in sepsis or cardiac surgery trials"],
+          ["Dopamine", "Dose-dependent dopaminergic, beta, alpha", "2-20 micrograms/kg/min", "More arrhythmias than noradrenaline (SOAP II); no renal protection"]
+        ]
+      }
+    },
+    {
+      "h": "Cardiogenic shock and mechanical circulatory support",
+      "list": [
+        "Definition: systolic pressure below 90 mmHg for 30 min or more (or support needed) with hypoperfusion, cardiac index below about 2.2 L/min/m2 and raised filling pressures.",
+        "**SCAI stages** (2019, updated 2022): A at risk, B beginning (hypotension or tachycardia without hypoperfusion), C classic (hypoperfusion needing intervention), D deteriorating, E extremis; a cardiac arrest modifier is added.",
+        "Infarct-related shock: immediate angiography and **PCI of the culprit lesion only** (CULPRIT-SHOCK 2017); early revascularisation improved long-term survival in SHOCK (1999).",
+        "Medical: noradrenaline for pressure, dobutamine or milrinone for output, cautious diuresis, treat arrhythmia, ventilate early (positive pressure offloads the LV but can harm a failing RV).",
+        "RV failure: maintain coronary perfusion pressure with noradrenaline or vasopressin, avoid over-filling, lower pulmonary vascular resistance (oxygen, avoid acidosis and high airway pressure, inhaled vasodilators), maintain sinus rhythm.",
+        "Device evidence: IABP-SHOCK II (2012) no mortality benefit; **ECLS-SHOCK** (NEJM 2023) routine early VA-ECMO did not reduce 30-day mortality and increased bleeding and limb ischaemia; **DanGer Shock** (NEJM 2024) a microaxial flow pump with standard care reduced 180-day mortality (about 46% versus 59%) in STEMI with cardiogenic shock, excluding comatose arrest survivors, at the cost of more bleeding, limb ischaemia and renal replacement.",
+        "Practical position: mechanical support is for selected patients in stage C-D who are failing drugs, chosen by a shock team, as a bridge to recovery, decision, durable device or transplant.",
+        "Obstructive shock is treated by relieving the obstruction: thrombolysis or embolectomy for high-risk pulmonary embolism, pericardial drainage, chest decompression."
+      ]
+    }
+  ],
+  "pearls": [
+    "Fluid responsive does not mean fluid needed; say this before the examiner does.",
+    "List the conditions under which PPV is valid; most ICU patients on 6 mL/kg do not meet them.",
+    "A normal or high ScvO2 does not exclude shock in sepsis.",
+    "Uncalibrated pulse contour devices are least reliable exactly when you need them: high-dose vasopressors and rapidly changing tone.",
+    "Know the three mechanical-support trials by name and result: IABP-SHOCK II, ECLS-SHOCK, DanGer Shock.",
+    "In RV failure, intubation and high PEEP can precipitate arrest; prepare vasopressor first."
+  ],
+  "guidelines": [
+    { "name": "ESICM guidelines on circulatory shock and hemodynamic monitoring", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41236566/" },
+    { "name": "ISCCM Guidelines for Hemodynamic Monitoring in the Critically Ill", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36896359/" },
+    { "name": "SCAI SHOCK Stage Classification Expert Consensus Update", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35115207/" },
+    { "name": "Surviving Sepsis Campaign 2026 (haemodynamic statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "RUSH exam: rapid ultrasound in shock and hypotension", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=RUSH+exam+rapid+ultrasound+shock+hypotension", "kind": "search" },
+    { "title": "Fluid responsiveness: passive leg raise and pulse pressure variation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=fluid+responsiveness+passive+leg+raise+pulse+pressure+variation+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Vincent JL, De Backer D. Circulatory shock. NEJM 2013 (review)",
+    "Miller's Anesthesia, chapters on cardiovascular monitoring and on critical care of shock",
+    "Kaplan's Cardiac Anesthesia, chapters on haemodynamic monitoring and mechanical circulatory support",
+    "Deranged Physiology (open access): cardiac output measurement and fluid responsiveness",
+    "BJA Education: cardiac output monitoring; cardiogenic shock"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you decide whether a hypotensive ICU patient needs more fluid?",
+      "framework": "Three questions: is there hypoperfusion, is the patient fluid responsive, will the patient tolerate fluid; then the tests with thresholds and limitations.",
+      "answer": [
+        "I ask three questions in order: is there a problem that fluid might fix, is the heart preload responsive, and can the patient tolerate it.",
+        "Hypoperfusion: capillary refill, mottling, urine output, mentation, lactate, and where a central line is present ScvO2 and the CO2 gap.",
+        "I do not use CVP or wedge pressure to predict response; they do not.",
+        "My preferred test is the passive leg raise with real-time stroke volume, by LVOT VTI or pulse contour; a rise of 10% or more is positive.",
+        "In a fully ventilated patient in sinus rhythm with a tidal volume of at least 8 mL/kg I use pulse pressure variation above about 13%; on 6 mL/kg I use a tidal volume challenge or an end-expiratory occlusion test.",
+        "Tolerance: lung ultrasound for B-lines, oxygenation, RV function and signs of venous congestion.",
+        "If responsive and hypoperfused, I give 250 mL of balanced crystalloid over 5-10 minutes and measure the effect on stroke volume, stopping when there is no response.",
+        "If not responsive, the treatment is a vasopressor or inotrope, not more fluid."
+      ],
+      "pitfalls": [
+        "Quoting CVP 8-12 mmHg as a target.",
+        "Applying PPV to a spontaneously breathing patient or one in atrial fibrillation."
+      ],
+      "followups": [
+        "Why does PPV fail at low tidal volumes?",
+        "How do you perform a passive leg raise correctly?",
+        "What is the venous-arterial CO2 gap?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 60-year-old man is brought to your ICU two hours after primary PCI for anterior STEMI with BP 78/50 on noradrenaline, cold peripheries, lactate 6 mmol/L and bilateral crepitations. How do you manage him?",
+      "framework": "Stage the shock, confirm mechanism with echo, stabilise with drugs and ventilation, look for mechanical complications, then decide on device support with a shock team.",
+      "answer": [
+        "This is cardiogenic shock, SCAI stage C moving to D because he is hypoperfused despite a vasopressor.",
+        "Immediate echo: LV function, RV involvement, and mechanical complications such as acute mitral regurgitation, septal rupture or tamponade; ECG for re-infarction or stent thrombosis; discuss with the cardiologist about re-look angiography.",
+        "Arterial line and central access; noradrenaline to MAP about 65 mmHg and add dobutamine for output, watching for arrhythmia.",
+        "He has pulmonary oedema, so I give oxygen and CPAP or intubate early with a cardiostable technique; positive pressure reduces LV afterload.",
+        "Cautious diuresis once pressure allows; correct potassium and magnesium; treat arrhythmia; avoid fluid loading.",
+        "I track lactate, urine output, ScvO2 and repeated VTI; a pulmonary artery catheter is reasonable if the picture is mixed or he is being considered for a device.",
+        "If he worsens on two agents I activate the shock team: based on DanGer Shock a microaxial pump is the device with trial support in STEMI shock without coma; VA-ECMO is for combined cardiorespiratory failure or arrest, accepting that routine use did not help in ECLS-SHOCK; an IABP has no proven survival benefit.",
+        "I discuss prognosis with the family early; mortality is around 40-50%."
+      ],
+      "pitfalls": [
+        "Fluid boluses in a patient with pulmonary oedema.",
+        "Offering IABP as evidence-based rescue.",
+        "Missing a mechanical complication."
+      ],
+      "followups": [
+        "What are the complications of an Impella device?",
+        "How does VA-ECMO affect the left ventricle?",
+        "How would management differ for an inferior MI with RV infarction?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Which cardiac output monitor would you buy for a 12-bed mixed ICU with a limited budget, and why?",
+      "framework": "Start from clinical need and skills, compare options on accuracy, invasiveness and consumable cost, commit to a choice with a training plan.",
+      "answer": [
+        "The decision should follow the questions we most often need answered: what type of shock is this, is the patient fluid responsive, and is the heart failing.",
+        "For those questions the best value is a good ultrasound machine with a phased-array probe, because echo gives diagnosis as well as stroke volume by VTI, and the same machine serves lung, vascular access and procedural needs.",
+        "So my first purchase is ultrasound plus structured training and credentialing for all consultants and senior residents.",
+        "My second is one calibrated system, transpulmonary thermodilution, for the minority with complex shock and ARDS where extravascular lung water and continuous output change management.",
+        "I would not rely on uncalibrated pulse contour devices in patients on high-dose vasopressors, and the consumable cost per patient is high for limited accuracy.",
+        "Pulmonary artery catheters remain appropriate for cardiac surgical and pulmonary hypertension patients and I would keep a small stock.",
+        "Whatever is bought, I would attach a simple protocol and audit its use, because no monitor improves outcome unless it changes decisions.",
+        "I would also account for annual maintenance and disposables, not just the capital price."
+      ],
+      "pitfalls": [
+        "Choosing a device without mentioning training or consumables.",
+        "Claiming any monitor reduces mortality."
+      ],
+      "followups": [
+        "How do you validate one cardiac output monitor against another?",
+        "What are percentage error and the Bland-Altman method?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach a junior resident a five-minute ultrasound approach to undifferentiated hypotension?",
+      "framework": "Pump, tank, pipes; one question per view; pattern recognition; supervised practice and logbook.",
+      "answer": [
+        "I teach the RUSH sequence as three questions: is the pump working, is the tank full, are the pipes intact.",
+        "Pump: one subcostal or parasternal view answering three things only: is there pericardial fluid, is the LV squeezing well or badly, is the RV bigger than the LV.",
+        "Tank: IVC size and respiratory change, then the FAST windows and both lungs for sliding and B-lines.",
+        "Pipes: a sweep down the aorta and two-point compression of the femoral and popliteal veins.",
+        "Then I link patterns to diagnoses with four classic clips: tamponade, massive pulmonary embolism, a kissing hyperdynamic ventricle, and a poorly contracting dilated LV with B-lines.",
+        "I demonstrate on a volunteer, then they scan five normal subjects and at least 25 supervised patients with saved clips reviewed weekly.",
+        "I stress limitations: it is a rule-in tool, it must not delay treatment, and findings are documented with a statement of limited focused scope.",
+        "Competence is signed off by direct observation before independent use."
+      ],
+      "pitfalls": [
+        "Teaching full echocardiography instead of binary questions.",
+        "No quality assurance of saved images."
+      ],
+      "followups": [
+        "What are the echo signs of tamponade?",
+        "How does the PCPNDT Act affect ultrasound use in an Indian ICU?"
+      ]
+    }
+  ]
+}

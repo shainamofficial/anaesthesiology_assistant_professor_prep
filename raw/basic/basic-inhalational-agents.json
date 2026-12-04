@@ -1,0 +1,236 @@
+{
+  "id": "basic-inhalational-agents",
+  "domain": "basic",
+  "order": 6,
+  "title": "Inhalational anaesthetics",
+  "priority": "must",
+  "summary": "Explain uptake and distribution from first principles, compare the agents with their key physical constants, and hold an informed position on toxicity, nitrous oxide and the environmental impact of volatile agents.",
+  "highYield": [
+    "The rate of rise of **FA/FI** determines speed of induction: it is faster with low blood:gas solubility, high alveolar ventilation, small FRC, high inspired concentration and low cardiac output.",
+    "**Blood:gas partition coefficients**: xenon 0.115, desflurane 0.42, nitrous oxide 0.47, sevoflurane 0.65, isoflurane 1.4, halothane 2.4.",
+    "**Oil:gas coefficients** track potency: halothane 224, isoflurane 98, sevoflurane about 50, desflurane 19, nitrous oxide 1.4.",
+    "**Concentration effect**: the higher the inspired concentration, the faster FA/FI rises (relevant only to nitrous oxide and xenon); **second gas effect**: rapid uptake of a high-concentration first gas accelerates the rise of a co-administered volatile agent, and augments arterial oxygen tension.",
+    "**Diffusion hypoxia** (Fink effect): nitrous oxide leaving the blood dilutes alveolar oxygen and carbon dioxide at the end of anaesthesia; give 100% oxygen for several minutes.",
+    "**Metabolism**: halothane about 20%, sevoflurane 2-5%, isoflurane 0.2%, desflurane 0.02%; severity of immune hepatitis from trifluoroacetylated proteins follows this order (sevoflurane does not form trifluoroacetic acid).",
+    "**Desflurane** boils at about 23 degrees Celsius with a saturated vapour pressure of about 670 mmHg at 20 degrees: it needs a heated, pressurised vaporizer; it is pungent and causes sympathetic stimulation with rapid increases above 1 MAC.",
+    "**Nitrous oxide** inactivates methionine synthase by oxidising cobalamin; ENIGMA-II (2014) found no increase in death or cardiovascular events but more severe nausea and vomiting without prophylaxis.",
+    "All volatile agents and suxamethonium trigger malignant hyperthermia; nitrous oxide and xenon do not.",
+    "Global warming potential over 100 years (CO2 = 1): desflurane about 2,500, isoflurane about 500, nitrous oxide about 270-300 (atmospheric lifetime over 100 years, and ozone-depleting), sevoflurane about 130-200. Desflurane has been withdrawn from routine use in NHS England and Scotland and is restricted in the European Union from 2026."
+  ],
+  "deep": [
+    {
+      "h": "Uptake and distribution",
+      "p": [
+        "The aim is a partial pressure of agent in the brain; at equilibrium, alveolar partial pressure equals arterial equals brain partial pressure, which is why end-tidal concentration is monitored. The alveolar concentration is the balance between delivery (inspired concentration and alveolar ventilation) and uptake into blood. Uptake = solubility (blood:gas coefficient) x cardiac output x alveolar-to-venous partial pressure difference, divided by barometric pressure.",
+        "A soluble agent is taken up avidly, so alveolar partial pressure rises slowly: induction and recovery are slow. An insoluble agent reaches a high FA/FI quickly. Tissue groups then load at different rates: the vessel-rich group (about 10% of body mass, 75% of cardiac output) equilibrates in minutes, muscle over 1-4 hours and fat over many hours to days, which matters for recovery after long anaesthetics with soluble agents."
+      ],
+      "table": {
+        "head": ["Factor", "Effect on rate of rise of FA/FI", "Clinical illustration"],
+        "rows": [
+          ["Higher inspired concentration (overpressure)", "Faster", "8% sevoflurane for inhalational induction"],
+          ["Higher alveolar ventilation", "Faster, especially for soluble agents", "Hyperventilation speeds halothane more than desflurane"],
+          ["Smaller FRC", "Faster wash-in", "Children, pregnancy, obesity"],
+          ["Lower blood:gas solubility", "Faster", "Desflurane and sevoflurane versus isoflurane"],
+          ["Lower cardiac output", "Faster rise (less uptake); dangerous positive feedback with a depressant agent in shock", "Hypovolaemic patient deepens rapidly"],
+          ["Right-to-left shunt", "Slows arterial rise, most for insoluble agents", "Cyanotic heart disease; endobronchial intubation"],
+          ["Left-to-right shunt", "Little effect unless combined with right-to-left shunt", "Recirculation offsets"],
+          ["Circuit volume and fresh gas flow", "Low flow slows wash-in; time constant = volume / flow", "Use high flow initially, then reduce"]
+        ]
+      },
+      "list": [
+        "Children: faster inhalational induction because of higher alveolar ventilation relative to FRC, a greater proportion of output to the vessel-rich group and lower blood:gas solubility in infants.",
+        "Recovery is not the mirror image of induction: there is no 'overpressure' on emergence, tissue stores depend on duration (context-sensitive decrement), and some elimination is by metabolism for halothane."
+      ]
+    },
+    {
+      "h": "Concentration effect, second gas effect and diffusion hypoxia",
+      "p": [
+        "**Concentration effect**: when a gas is given at high concentration, its uptake shrinks alveolar volume, concentrating the remaining gas, and draws in more fresh gas to replace the absorbed volume (augmented inflow). Both raise FA/FI faster than at low inspired concentration. It is clinically relevant only to agents given in high percentages: nitrous oxide and xenon.",
+        "**Second gas effect**: the same two mechanisms raise the alveolar concentration of a companion gas given at the same time (a volatile agent, and oxygen). Work by Peyton and colleagues showed the effect is larger on arterial than on end-tidal partial pressure because of V/Q scatter, and that it persists well beyond the first few minutes, especially with low-flow anaesthesia.",
+        "**Diffusion hypoxia**: on discontinuation, the large volume of nitrous oxide diffusing out of blood dilutes alveolar oxygen and carbon dioxide (reducing drive), for roughly the first 5-10 minutes. The reverse second gas effect also speeds elimination of the volatile agent."
+      ]
+    },
+    {
+      "h": "Comparative properties",
+      "table": {
+        "head": ["Property", "Halothane", "Isoflurane", "Sevoflurane", "Desflurane", "Nitrous oxide", "Xenon"],
+        "rows": [
+          ["MAC at about 40 years (%)", "0.75", "1.15", "2.0", "6.0", "104", "About 63-71"],
+          ["Blood:gas", "2.4", "1.4", "0.65", "0.42", "0.47", "0.115"],
+          ["Oil:gas", "224", "98", "About 50", "19", "1.4", "1.9"],
+          ["Boiling point (degrees C)", "50", "48.5", "58.5", "About 23", "-88", "-108"],
+          ["SVP at 20 degrees C (mmHg)", "243", "238", "157", "About 670", "Stored as liquid at about 51 bar (44 bar gauge)", "Gas"],
+          ["Metabolism (%)", "About 20", "0.2", "2-5", "0.02", "Negligible", "None"],
+          ["Airway irritation", "Low", "Pungent", "Least", "Most pungent", "None", "None"],
+          ["Notable features", "Arrhythmogenic with catecholamines; immune hepatitis; preservative thymol", "Cheap; coronary vasodilator; still widely used in India", "Agent for inhalational induction; compound A with absorbents; emergence delirium in children", "Fastest emergence, including in the obese; needs Tec 6-type vaporizer; sympathetic stimulation", "Analgesic; expands air spaces; PONV", "NMDA antagonist; cardiostable; very costly; needs closed circuit"]
+        ]
+      },
+      "list": [
+        "Structure: isoflurane, sevoflurane and desflurane are halogenated ethers; desflurane differs from isoflurane by one fluorine replacing chlorine, which lowers solubility and potency and raises vapour pressure.",
+        "Shared systemic effects: dose-dependent fall in SVR and blood pressure, reduced tidal volume with raised rate, bronchodilatation (irritant agents excepted), reduced CMRO2 with cerebral vasodilatation above about 1 MAC, uterine relaxation, potentiation of neuromuscular blockers, and depression of evoked potentials (motor more than somatosensory).",
+        "Choice in practice: sevoflurane for inhalational induction and reactive airways; isoflurane as an economical maintenance agent at low flows; desflurane has no outcome advantage that justifies its cost and climate impact for routine cases."
+      ]
+    },
+    {
+      "h": "Nitrous oxide and xenon",
+      "list": [
+        "**Nitrous oxide**: analgesic and weak anaesthetic acting mainly by NMDA antagonism; reduces volatile requirement and speeds induction and emergence through second gas effects.",
+        "It is 34 times more soluble in blood than nitrogen, so it enters closed gas spaces faster than nitrogen leaves: compliant spaces expand (bowel, pneumothorax, air embolus, pneumoperitoneum bubbles) and non-compliant spaces rise in pressure (middle ear, eye with intravitreal sulphur hexafluoride or perfluoropropane gas, tracheal tube and laryngeal mask cuffs). Avoid for weeks after intraocular gas (about 10 days for SF6 and longer, up to several weeks, for C3F8).",
+        "Oxidises the cobalt of vitamin B12, irreversibly inhibiting methionine synthase: megaloblastic change after prolonged exposure, subacute combined degeneration in B12-deficient or recreational users, raised homocysteine. Caution in early pregnancy is traditional, though human teratogenicity is unproven.",
+        "Trials: ENIGMA (2007) suggested more complications with 70% nitrous oxide; ENIGMA-II (Lancet 2014; about 7,000 patients with or at risk of coronary disease) found no difference in death or cardiovascular complications and no increase in wound infection; severe PONV was more frequent. Earlier concerns about cardiovascular outcome are therefore not supported, and the main arguments against routine use are now PONV and the environment.",
+        "Entonox (50:50 with oxygen) for labour and procedures: much of the environmental burden comes from leaking piped manifolds, so professional bodies advise decommissioning manifolds in favour of point-of-use cylinders.",
+        "**Xenon**: noble gas, MAC about 63-71%, the lowest blood:gas coefficient, haemodynamically stable, not a malignant hyperthermia trigger and not a greenhouse gas, but energy-intensive to produce and extremely expensive; increases PONV; experimental neuroprotection has not translated into proven outcome benefit."
+      ]
+    },
+    {
+      "h": "Toxicity",
+      "table": {
+        "head": ["Problem", "Agents", "Key points"],
+        "rows": [
+          ["Immune-mediated hepatitis", "Halothane (about 1 in 10,000-35,000 adults after repeated exposure), rarely isoflurane and desflurane", "Oxidative metabolism to trifluoroacetyl chloride forming neo-antigens; risk factors: repeated exposure, female sex, obesity, middle age. Avoid re-exposure within 3 months. Sevoflurane is metabolised to hexafluoroisopropanol, which is not antigenic"],
+          ["Fluoride nephrotoxicity", "Methoxyflurane historically; sevoflurane raises serum fluoride without clinical renal injury", "Intrarenal metabolism, not plasma level, explains the difference"],
+          ["Compound A", "Sevoflurane with strong-base absorbents", "Nephrotoxic in rats via renal beta-lyase; no clinically significant injury shown in humans; older US labelling advised limits on very low flows"],
+          ["Carbon monoxide", "Desflurane > enflurane > isoflurane with desiccated absorbent", "Classically the first case on a Monday; prevented by not leaving gas flowing through absorbers and by absorbents free of strong bases"],
+          ["Malignant hyperthermia", "All volatile agents", "Dantrolene 2.5 mg/kg IV, repeated as needed, with active cooling and treatment of hyperkalaemia; in India dantrolene availability is limited and should be mapped in advance"],
+          ["Emergence delirium", "Sevoflurane and desflurane in pre-school children", "Reduced by dexmedetomidine, propofol at the end of the case, opioids and a calm awakening"],
+          ["Developmental neurotoxicity", "All GABAergic and NMDA-antagonist anaesthetics in animal models", "GAS (Lancet 2019), PANDA (2016) and MASK (2018) found no measurable effect on global cognition after a single short exposure in infancy; multiple or prolonged exposures remain uncertain"],
+          ["QT prolongation, arrhythmia", "All; halothane sensitises the myocardium to adrenaline", "Limit infiltrated adrenaline with halothane"],
+          ["Occupational exposure", "All; nitrous oxide especially", "Scavenging, low flows, avoid mask leaks; evidence of reproductive harm at modern exposure levels is weak"]
+        ]
+      }
+    },
+    {
+      "h": "Environmental impact and sustainable practice",
+      "p": [
+        "Volatile anaesthetics are halogenated greenhouse gases that are vented largely unmetabolised. Their climate effect is expressed as global warming potential over 100 years (GWP100) relative to carbon dioxide, and depends on infrared absorption and atmospheric lifetime: desflurane about 14 years, isoflurane about 3 years, sevoflurane about 1-2 years, nitrous oxide over 100 years. Published GWP100 values vary by source and assessment year (desflurane roughly 2,500, isoflurane roughly 500, sevoflurane roughly 130-200, nitrous oxide roughly 270-300). Because desflurane is also used at about three times the concentration of sevoflurane, an hour of desflurane at 1 MAC has a carbon dioxide equivalent many times (of the order of 20-50 times) that of sevoflurane at the same flow. Nitrous oxide and the chlorine-containing isoflurane and halothane also deplete ozone.",
+        "The WFSA global consensus statement (Anaesthesia 2022) sets the principles: patient safety is not compromised for sustainability; high-, middle- and low-income countries should all act; and providers should minimise the environmental impact of their practice through choice of drugs and equipment, minimising waste and overuse of resources, and addressing the environmental resilience of services."
+      ],
+      "list": [
+        "Practical measures: avoid desflurane and nitrous oxide unless there is a specific indication; use the lowest safe fresh gas flow (below 1 L/min in maintenance, with gas monitoring); prefer regional anaesthesia or TIVA where clinically equivalent, recognising that propofol has its own footprint in plastics and drug waste, which is far smaller in carbon terms; fix nitrous oxide manifold leaks or decommission manifolds.",
+        "Policy context: desflurane was removed from routine use in Scotland in 2023 and in NHS England from 2024, and the revised European Union fluorinated gas regulation prohibits its use from January 2026 except where medically required. India has no equivalent regulation at present; a faculty candidate can propose a departmental policy and audit.",
+        "Vapour capture and recycling technologies exist but capture efficiency in real use is incomplete and they are not yet a substitute for reducing use.",
+        "Low-flow anaesthesia also saves money: a point that carries weight with hospital administrators."
+      ]
+    }
+  ],
+  "pearls": [
+    "Low cardiac output speeds inhalational induction; right-to-left shunt slows it, and more so for insoluble agents. Examiners test both together.",
+    "Potency follows oil:gas solubility; speed follows blood:gas solubility. Do not mix them up.",
+    "Desflurane's problem is not that it boils at room temperature per se, but that its vapour pressure changes steeply near 20 degrees Celsius, making a variable-bypass vaporizer uncontrollable.",
+    "Sevoflurane is the only modern volatile agent not metabolised to trifluoroacetic acid.",
+    "When asked about nitrous oxide, quote ENIGMA-II accurately: safe for cardiovascular outcomes, more PONV; then give the environmental argument.",
+    "Carbon monoxide comes from desiccated absorbent and is worst with desflurane; compound A comes from sevoflurane with strong bases. Keep the two stories separate."
+  ],
+  "guidelines": [
+    { "name": "World Federation of Societies of Anaesthesiologists: Principles of environmentally-sustainable anaesthesia, a global consensus statement (Anaesthesia)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34724710/" }
+  ],
+  "videos": [
+    { "title": "Search: uptake and distribution of inhalational anaesthetics (FA/FI curves)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=uptake+and+distribution+inhalational+anaesthetics+FA%2FFI+second+gas+effect", "kind": "search" },
+    { "title": "Search: environmental impact of anaesthetic gases and low-flow anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=environmental+impact+anaesthetic+gases+desflurane+nitrous+oxide+sustainable+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on inhaled anaesthetic uptake, distribution, metabolism and toxicity, and on inhaled anaesthetic mechanisms",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: inhaled anaesthetics",
+    "Myles PS et al. The safety of addition of nitrous oxide to general anaesthesia in at-risk patients having major non-cardiac surgery (ENIGMA-II). Lancet 2014",
+    "White SM et al. Principles of environmentally-sustainable anaesthesia: a global consensus statement from the WFSA. Anaesthesia 2022 (open access)",
+    "BJA Education articles on inhalational anaesthetic agents, the second gas effect and environmental sustainability in anaesthesia (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What factors determine the speed of an inhalational induction?",
+      "framework": "Frame it as the rate of rise of FA/FI: delivery to the alveolus versus uptake by blood, then special situations (children, shunts, shock).",
+      "answer": [
+        "Speed depends on how quickly alveolar partial pressure approaches inspired, the FA/FI ratio, since brain follows alveolar partial pressure.",
+        "Delivery factors: inspired concentration, including overpressure; alveolar ventilation; FRC, which is the volume to be washed in; and circuit factors such as fresh gas flow and circuit volume.",
+        "Uptake factors: blood:gas solubility, cardiac output and the alveolar-to-venous partial pressure gradient.",
+        "Low solubility, as with sevoflurane and desflurane, means little uptake and a rapid rise; a low cardiac output also means less uptake and a faster rise, with risk of overdose in shock.",
+        "The concentration and second gas effects of nitrous oxide accelerate the rise further.",
+        "Children induce faster because of high alveolar ventilation relative to FRC and a larger vessel-rich group.",
+        "A right-to-left shunt slows the rise in arterial partial pressure, more so for insoluble agents; airway irritation limits desflurane and isoflurane, which is why sevoflurane is the agent of choice."
+      ],
+      "pitfalls": [
+        "Saying a high cardiac output speeds induction.",
+        "Confusing blood:gas with oil:gas coefficients."
+      ],
+      "followups": [
+        "Draw the FA/FI curves for the common agents.",
+        "How does an endobronchial intubation affect uptake?",
+        "Why is emergence from isoflurane slower after a long case?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Does nitrous oxide still have a place in modern anaesthetic practice?",
+      "framework": "Advantages, established harms and contraindications, trial evidence, environmental argument, then a clear personal stance.",
+      "answer": [
+        "Its advantages are analgesia, MAC-sparing, rapid onset and offset, haemodynamic stability, low cost and wide availability, which matter in resource-limited settings.",
+        "Its harms are expansion of gas-filled spaces, PONV, methionine synthase inhibition with B12-dependent toxicity, and pulmonary vasoconstriction.",
+        "Absolute contraindications in my practice: pneumothorax, bowel obstruction, recent intraocular gas, middle ear and some neurosurgery, pulmonary hypertension, known B12 deficiency.",
+        "ENIGMA-II showed that in at-risk patients it did not increase death, myocardial infarction or wound infection, so the old cardiovascular concern is not supported; PONV was increased and is manageable with prophylaxis.",
+        "The decisive argument now is environmental: a potent, long-lived greenhouse gas that also depletes ozone, with large losses from piped manifolds.",
+        "My position: I do not use it routinely for maintenance. I retain it for specific uses, such as inhalational induction in children when it helps acceptance, labour analgesia and procedural analgesia where alternatives are limited, delivered from cylinders rather than leaking manifolds.",
+        "At departmental level I would audit purchase versus clinical use to quantify leakage before deciding on the manifold."
+      ],
+      "pitfalls": [
+        "Quoting ENIGMA-I conclusions as current.",
+        "Ignoring the resource-limited perspective."
+      ],
+      "followups": [
+        "How does nitrous oxide affect vitamin B12 metabolism?",
+        "How long after vitreoretinal surgery with gas must it be avoided?",
+        "What is the pin index and cylinder pressure of nitrous oxide?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is the environmental impact of inhalational anaesthetics, and what would you change in this department?",
+      "framework": "Science in three sentences, relative impact of each agent, international policy, then a practical, costed departmental plan.",
+      "answer": [
+        "Volatile agents and nitrous oxide are greenhouse gases exhaled almost unchanged and vented to atmosphere; nitrous oxide and chlorinated agents also deplete ozone.",
+        "Desflurane is the worst by a wide margin, with a GWP100 of about 2,500 and a higher required concentration; nitrous oxide has a lower GWP but a lifetime over a century and is used in large volumes; sevoflurane has the lowest impact of the volatile agents.",
+        "The WFSA 2022 consensus asks all providers to reduce impact without compromising safety; the United Kingdom has removed desflurane from routine use and the European Union restricts it from 2026.",
+        "In the department I would first measure: annual purchase of each agent and of nitrous oxide, converted to carbon dioxide equivalents.",
+        "Then act: remove desflurane from routine stock, stop routine nitrous oxide and check the manifold for leaks, make low-flow anaesthesia with end-tidal monitoring the default and teach it formally, and expand regional anaesthesia and TIVA where appropriate.",
+        "I would add waste segregation and rational use of single-use items, and present the cost saving from low-flow practice to the administration.",
+        "I would re-audit at six and twelve months and make it a resident quality-improvement project, which also generates publishable data from an Indian institute."
+      ],
+      "pitfalls": [
+        "Giving precise GWP figures as though they were undisputed.",
+        "Proposing changes with no measurement or cost argument."
+      ],
+      "followups": [
+        "Is TIVA truly greener than volatile anaesthesia?",
+        "What are the safety requirements for low-flow anaesthesia?",
+        "Are there any patients in whom you would still justify desflurane?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the hepatic and renal toxicity of volatile anaesthetics.",
+      "framework": "Hepatic first (two types of halothane injury, mechanism, risk factors, other agents), then renal (fluoride, compound A), with the bottom line for current practice.",
+      "answer": [
+        "Halothane causes two forms of liver injury: a common, mild, transient rise in transaminases from reductive metabolism, and rare fulminant immune hepatitis.",
+        "The immune form follows oxidative metabolism by CYP2E1 to trifluoroacetyl chloride, which binds liver proteins to form neo-antigens; risk rises with repeated exposure, female sex, obesity and middle age.",
+        "Isoflurane and desflurane produce the same metabolite in far smaller amounts, in proportion to their metabolism of 0.2% and 0.02%, so cross-sensitisation is possible but very rare; sevoflurane does not form it.",
+        "Renal: methoxyflurane caused high-output renal failure from fluoride generated within the kidney. Sevoflurane raises serum fluoride transiently but has not caused clinical nephrotoxicity.",
+        "Compound A forms when sevoflurane reacts with strong-base absorbents, more at low flows, high temperatures and with dry absorbent; it is nephrotoxic in rats through the beta-lyase pathway but studies in volunteers and patients, including those with renal impairment, have not shown clinically significant injury.",
+        "Modern absorbents without sodium or potassium hydroxide produce negligible compound A.",
+        "Bottom line: with current agents, organ toxicity is rare; I avoid repeat halothane within three months, and I am comfortable using low-flow sevoflurane with a modern absorbent and gas monitoring."
+      ],
+      "pitfalls": [
+        "Saying sevoflurane is contraindicated in renal disease.",
+        "Attributing compound A to desflurane or carbon monoxide to sevoflurane."
+      ],
+      "followups": [
+        "How is carbon monoxide produced in the breathing system?",
+        "Halothane is still used in parts of India: when would you accept it?",
+        "What is the evidence on anaesthetic neurotoxicity in children?"
+      ]
+    }
+  ]
+}

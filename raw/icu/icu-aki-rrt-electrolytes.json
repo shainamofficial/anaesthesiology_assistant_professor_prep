@@ -1,0 +1,254 @@
+{
+  "id": "icu-aki-rrt-electrolytes",
+  "domain": "icu",
+  "order": 7,
+  "title": "AKI, renal replacement therapy, sodium and potassium disorders, DKA and HHS",
+  "priority": "must",
+  "summary": "Stage AKI by KDIGO, justify when and how you start renal replacement therapy using the timing trials, and manage hyponatraemia, hyperkalaemia and hyperglycaemic crises with correct limits and doses.",
+  "highYield": [
+    "**KDIGO 2012 AKI**: creatinine rise of 0.3 mg/dL or more within 48 h, or to 1.5 times baseline within 7 days, or urine below 0.5 mL/kg/h for 6 h. Stage 1: 1.5-1.9x or +0.3; stage 2: 2.0-2.9x or urine below 0.5 for 12 h; stage 3: 3x or more, creatinine 4.0 mg/dL or more, RRT, urine below 0.3 mL/kg/h for 24 h or anuria 12 h.",
+    "KDIGO 2012 remains the published guideline; a **KDIGO 2026 AKI/AKD guideline was released as a public-review draft in March 2026** and is being finalised: say so if asked what is new.",
+    "RRT timing: AKIKI (2016), IDEAL-ICU (2018) and **STARRT-AKI (2020)** show no survival benefit from early or accelerated initiation without an emergency indication; accelerated start caused more RRT dependence at 90 days. AKIKI-2 (2021): delaying too long is also harmful.",
+    "Emergency indications (AEIOU): refractory Acidosis, Electrolytes (hyperkalaemia), Intoxication, fluid Overload, Uraemic complications (pericarditis, encephalopathy, bleeding).",
+    "Dose: deliver effluent **20-25 mL/kg/h** for CRRT (ATN and RENAL trials showed no benefit from higher intensity); prescribe 25-30 to allow for downtime.",
+    "Modality: CRRT, intermittent haemodialysis and SLED give similar survival; CRRT preferred in haemodynamic instability, raised intracranial pressure and acute liver failure. SSC 2026: either continuous or intermittent.",
+    "Anticoagulation: **regional citrate** first line for CRRT (KDIGO 2012; RICH trial 2020 showed longer filter life and less bleeding than heparin). Watch for citrate accumulation: total-to-ionised calcium ratio above 2.5.",
+    "Hyponatraemia: severe symptoms get **150 mL of 3% saline over 20 min**, repeated to raise sodium by 5 mmol/L; correction limit **10 mmol/L in the first 24 h and 8 mmol/L per 24 h thereafter** to avoid osmotic demyelination.",
+    "Hyperkalaemia with ECG changes: **10 mL of 10% calcium gluconate IV**, then **10 units soluble insulin with 25 g glucose**, salbutamol 10-20 mg nebulised, then removal (dialysis, diuretic, binder).",
+    "DKA (ADA/EASD 2024 consensus): glucose 200 mg/dL or more **or known diabetes**, beta-hydroxybutyrate 3.0 mmol/L or more, pH below 7.30 and/or bicarbonate below 18 mmol/L. Fluids, insulin 0.1 units/kg/h, potassium replacement; hold insulin if potassium is below 3.5 mmol/L."
+  ],
+  "deep": [
+    {
+      "h": "AKI: definition, causes and prevention",
+      "list": [
+        "Earlier schemes: RIFLE (2004) and AKIN (2007); KDIGO merged them. Acute kidney disease (AKD) covers kidney damage or dysfunction lasting up to 3 months, bridging AKI and CKD.",
+        "Limitations of creatinine: late rise, affected by muscle mass and fluid dilution. Biomarkers (NGAL, cystatin C, urinary TIMP-2 x IGFBP7) identify stress and damage earlier; their use in a KDIGO care bundle after cardiac surgery (PrevAKI) reduced AKI.",
+        "Causes by site: pre-renal (hypovolaemia, low output, hepatorenal), intrinsic (acute tubular injury from sepsis, ischaemia, nephrotoxins, pigment; glomerulonephritis; interstitial nephritis), post-renal (obstruction). In Indian ICUs add tropical causes: malaria, leptospirosis, scrub typhus, snake envenomation, acute gastroenteritis, obstetric AKI.",
+        "Sepsis-associated AKI is not simply low flow: microcirculatory dysfunction, inflammation and venous congestion contribute, which is why more fluid often does not help.",
+        "KDIGO bundle for high-risk patients: stop nephrotoxins, ensure volume and perfusion pressure, consider functional haemodynamic monitoring, monitor creatinine and urine output, avoid hyperglycaemia, consider alternatives to contrast.",
+        "What does not work: low-dose dopamine, furosemide to prevent or treat AKI (use only for fluid overload), N-acetylcysteine and bicarbonate for contrast (PRESERVE), starch (harm).",
+        "Balanced crystalloids rather than large volumes of saline (SMART, SALT-ED); MAP individualised, with higher targets considered in chronic hypertension (SEPSISPAM subgroup).",
+        "Furosemide stress test: 1 mg/kg (1.5 mg/kg if previously exposed) in stage 1-2 AKI; urine below 200 mL in 2 h predicts progression to stage 3.",
+        "Drug dosing: adjust for estimated clearance and for RRT modality; load normally."
+      ]
+    },
+    {
+      "h": "Renal replacement therapy: when to start",
+      "table": {
+        "head": ["Trial", "Design", "Finding"],
+        "rows": [
+          ["ELAIN (JAMA 2016)", "Single centre, surgical; early (stage 2) versus delayed", "Lower 90-day mortality with early; not replicated"],
+          ["AKIKI (NEJM 2016)", "Multicentre; stage 3; early versus delayed until an indication", "No mortality difference; about half of the delayed arm never needed RRT"],
+          ["IDEAL-ICU (NEJM 2018)", "Septic shock with AKI", "No difference; stopped for futility"],
+          ["STARRT-AKI (NEJM 2020)", "About 3000 patients, 15 countries; accelerated versus standard", "90-day mortality 43.9% versus 43.7%; more RRT dependence (10.4% versus 6.0%) and adverse events with accelerated"],
+          ["AKIKI-2 (Lancet 2021)", "Delayed versus more-delayed (urea above 140 mg/dL or oliguria over 72 h)", "No benefit from waiting longer; possible harm"]
+        ]
+      },
+      "p": [
+        "The practical reading: in the absence of a life-threatening indication, watchful waiting with daily reassessment is safe and avoids dialysis in many patients, but do not let oliguria persist beyond about 72 hours or urea climb very high. SSC 2026 suggests against RRT in sepsis-associated AKI without a definitive indication. The ISCCM 2022 AKI and RRT guideline gives the same advice."
+      ]
+    },
+    {
+      "h": "RRT: modality, prescription and anticoagulation",
+      "table": {
+        "head": ["Modality", "Mechanism", "Advantages", "Disadvantages"],
+        "rows": [
+          ["Intermittent haemodialysis", "Diffusion, 3-4 h", "Rapid solute and potassium removal; cheap; no anticoagulation needed for short sessions", "Hypotension, disequilibrium, fluid swings"],
+          ["SLED / PIRRT", "Slow diffusion over 6-12 h with a standard machine", "Haemodynamic tolerance near CRRT at lower cost; practical in Indian ICUs", "Less evidence; drug dosing uncertain"],
+          ["CVVH", "Convection (solvent drag) with replacement fluid pre- or post-filter", "Better middle-molecule clearance", "Filter clotting with high filtration fraction (keep below 20-25%)"],
+          ["CVVHD / CVVHDF", "Diffusion, or diffusion plus convection", "Steady control of solutes and fluid; preferred in instability, brain injury, liver failure", "Cost, immobilisation, hypothermia, phosphate and drug loss"],
+          ["Peritoneal dialysis", "Diffusion across peritoneum", "No machine or anticoagulation; useful in children and low-resource settings", "Slow, peritonitis, splints diaphragm"]
+        ]
+      },
+      "list": [
+        "Access: ultrasound-guided right internal jugular first, then femoral, then left internal jugular; avoid subclavian (stenosis). Catheter tip at the cavo-atrial junction; 15 cm right IJV, 20 cm left IJV, 25 cm femoral as a guide.",
+        "Prescription: blood flow 150-250 mL/min; effluent dose 25-30 mL/kg/h prescribed; net ultrafiltration individualised (observational data suggest harm at both extremes, roughly outside 1.0-1.75 mL/kg/h).",
+        "Citrate: infused pre-filter to chelate calcium (circuit ionised calcium 0.25-0.35 mmol/L), calcium replaced systemically (target ionised calcium about 1.1-1.3 mmol/L). Complications: hypocalcaemia, metabolic alkalosis (each citrate yields three bicarbonate), hypernatraemia with trisodium citrate, and accumulation in liver failure or shock (rising anion gap, falling ionised calcium, ratio above 2.5).",
+        "Heparin: unfractionated 5-10 units/kg/h aiming for a modest aPTT prolongation; no anticoagulation is acceptable in coagulopathy with pre-dilution and higher blood flow.",
+        "Complications of CRRT: hypotension at start, hypothermia, hypophosphataemia, hypokalaemia, hypomagnesaemia, under-dosing of antimicrobials, bleeding, line infection, air embolism.",
+        "Stopping: urine output recovering (above about 400-500 mL/day without diuretic) and falling creatinine on a stable dose; trial off."
+      ]
+    },
+    {
+      "h": "Sodium disorders",
+      "list": [
+        "Approach to hyponatraemia: confirm hypotonic (measured osmolality below 275), check urine osmolality (below 100 means water excess such as polydipsia), then volume status with urine sodium: hypovolaemic (urine sodium below 30 extra-renal loss; above 30 diuretics, salt wasting, adrenal insufficiency), euvolaemic (SIADH, hypothyroidism, glucocorticoid deficiency), hypervolaemic (heart failure, cirrhosis, nephrosis).",
+        "Severe symptoms (seizure, coma, respiratory arrest) regardless of chronicity: 150 mL of 3% saline over 20 min, check sodium, repeat up to twice, aiming for a 5 mmol/L rise in the first hour (European guideline 2014). Then stop hypertonic saline and treat the cause.",
+        "Limits: 10 mmol/L in the first 24 h and 8 mmol/L in each subsequent 24 h; in high-risk patients (sodium below 105, alcoholism, malnutrition, hypokalaemia, liver disease) aim for 4-6 and do not exceed 8.",
+        "Over-correction, usually from a water diuresis once the cause is removed: re-lower with 5% dextrose 3 mL/kg/h and desmopressin 2 micrograms IV.",
+        "SIADH: fluid restriction, salt and loop diuretic, urea, vaptans with specialist advice. Cerebral salt wasting (subarachnoid haemorrhage): volume-deplete, needs saline and sometimes fludrocortisone.",
+        "Hypernatraemia: water deficit = total body water x (sodium/140 - 1). Chronic or unknown duration: lower by no more than about 10-12 mmol/L per day; acute (under 48 h): faster correction is safe. Causes in ICU: diabetes insipidus (urine osmolality below 300 with polyuria; desmopressin 1-2 micrograms), osmotic diuresis, insensible loss, sodium loading."
+      ]
+    },
+    {
+      "h": "Potassium disorders",
+      "table": {
+        "head": ["Step in hyperkalaemia", "Treatment (adult)", "Onset / comment"],
+        "rows": [
+          ["Stabilise membrane (ECG changes or K 6.5 mmol/L or more)", "10% calcium gluconate 10 mL IV over 5-10 min, repeat if ECG unchanged (or 10% calcium chloride 10 mL centrally)", "1-3 min, lasts 30-60 min; does not lower potassium"],
+          ["Shift into cells", "Soluble insulin 10 units with 25 g glucose (50 mL of 50% or 250 mL of 10% dextrose) IV; salbutamol 10-20 mg nebulised", "15-30 min; monitor glucose hourly for 6 h"],
+          ["Bicarbonate", "Sodium bicarbonate only if acidotic", "Modest effect"],
+          ["Remove", "Haemodialysis (definitive), loop diuretic if urine, potassium binders (sodium zirconium cyclosilicate, patiromer, calcium polystyrene)", "Hours"],
+          ["Treat cause", "Stop ACE inhibitors, potassium-sparing drugs, trimethoprim, suxamethonium in at-risk patients", ""]
+        ]
+      },
+      "list": [
+        "ECG sequence: peaked T waves, flattened P and prolonged PR, wide QRS, sine wave, VF or asystole. The ECG can be normal at dangerous levels.",
+        "Anaesthetic relevance: suxamethonium raises potassium by about 0.5 mmol/L normally and far more after burns, denervation, prolonged immobility and critical illness myopathy.",
+        "Hypokalaemia: causes are losses (gut, diuretics, magnesium depletion), shift (insulin, beta-agonists, alkalosis) and poor intake. Replace orally when possible; IV at up to 10 mmol/h peripherally, 20 mmol/h through a central line with ECG monitoring; correct magnesium first or it will not hold."
+      ]
+    },
+    {
+      "h": "DKA and HHS (ADA/EASD/JBDS/AACE/DTS consensus 2024)",
+      "table": {
+        "head": ["Feature", "DKA", "HHS"],
+        "rows": [
+          ["Glucose", "200 mg/dL or more, or known diabetes (euglycaemic DKA recognised)", "600 mg/dL or more"],
+          ["Ketones", "Beta-hydroxybutyrate 3.0 mmol/L or more (or urine ketones 2+ or more)", "Below 3.0 mmol/L"],
+          ["Acidosis", "pH below 7.30 and/or bicarbonate below 18 mmol/L", "pH 7.30 or more and bicarbonate 15 mmol/L or more"],
+          ["Osmolality", "Variable", "Effective osmolality above 300 mOsm/kg (total above 320)"],
+          ["Severe form", "pH below 7.00, bicarbonate below 10, stupor or coma", "Profound dehydration, coma, thrombosis risk"]
+        ]
+      },
+      "list": [
+        "Fluids first: isotonic saline or balanced crystalloid 500-1000 mL/h for the first 2-4 h in adults without cardiac or renal compromise, then according to deficit; add dextrose when glucose falls below 250 mg/dL in DKA (300 in HHS) so insulin can continue until ketosis clears.",
+        "Insulin: fixed-rate IV soluble insulin **0.1 units/kg/h**; mild and uncomplicated moderate DKA can be managed with subcutaneous rapid-acting insulin outside ICU (new emphasis in 2024). Continue basal insulin.",
+        "Potassium: if below 3.5 mmol/L, delay insulin and replace; between 3.5 and 5.0, add 10-20 mmol to each litre; above 5.0, withhold and recheck. Total body potassium is always depleted.",
+        "Bicarbonate only if pH is below 7.0. Phosphate only if below 1.0 mg/dL with weakness.",
+        "Resolution of DKA: beta-hydroxybutyrate below 0.6 mmol/L with pH 7.3 or more or bicarbonate 18 mmol/L or more. Overlap subcutaneous basal insulin by 1-2 h before stopping the infusion.",
+        "HHS: slower correction; glucose fall no more than 90-120 mg/dL per hour, sodium fall no more than 10 mmol/L in 24 h, osmolality fall 3-8 mOsm/kg/h; lower insulin rates (0.05 units/kg/h) once fluids are running; thromboprophylaxis.",
+        "Find the precipitant: infection, missed insulin, myocardial infarction, pancreatitis, drugs. **SGLT2 inhibitors** cause euglycaemic DKA, including after surgery and fasting; stop them 3 days before elective surgery (4 days for ertugliflozin).",
+        "Complications: hypokalaemia, hypoglycaemia, cerebral oedema (mainly children and young adults), hyperchloraemic acidosis from saline which can mimic persistent DKA.",
+        "Emergency anaesthesia in DKA: resuscitate for a few hours if surgery can wait; rapid-sequence induction with gastric stasis in mind; maintain the patient's compensatory hyperventilation on the ventilator; continue insulin, dextrose and potassium with hourly monitoring."
+      ]
+    }
+  ],
+  "pearls": [
+    "For 'when do you start dialysis', quote STARRT-AKI and AKIKI-2 together: do not rush, do not wait too long.",
+    "CRRT dose is effluent 20-25 mL/kg/h delivered; higher is not better.",
+    "Calcium protects the heart but does not lower potassium; insulin without glucose monitoring causes hypoglycaemia hours later.",
+    "A sodium rising faster than planned usually means a water diuresis; check urine output and osmolality and be ready with desmopressin.",
+    "DKA is now diagnosed with glucose of 200 mg/dL or even normal glucose in a known diabetic on an SGLT2 inhibitor; measure blood ketones.",
+    "In DKA the anion gap closes before bicarbonate normalises; a residual hyperchloraemic acidosis is not a reason to continue IV insulin."
+  ],
+  "guidelines": [
+    { "name": "KDIGO Acute Kidney Injury and Acute Kidney Disease guideline page (2012 guideline; 2026 update in public-review/finalisation stage)", "year": "2012/2026 draft", "url": "https://kdigo.org/guidelines/acute-kidney-injury/" },
+    { "name": "ISCCM Guidelines on Acute Kidney Injury and Renal Replacement Therapy", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/36896356/" },
+    { "name": "ADA/EASD/JBDS/AACE/DTS consensus report: Hyperglycemic Crises in Adults With Diabetes", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39052901/" },
+    { "name": "Surviving Sepsis Campaign 2026 (RRT and bicarbonate statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "CRRT basics: modes, dose and citrate anticoagulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CRRT+basics+modes+dose+citrate+anticoagulation+lecture", "kind": "search" },
+    { "title": "DKA and HHS 2024 consensus update", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DKA+HHS+2024+consensus+report+ADA+EASD+management", "kind": "search" }
+  ],
+  "reading": [
+    "KDIGO Clinical Practice Guideline for Acute Kidney Injury 2012 (open access at kdigo.org)",
+    "STARRT-AKI Investigators. Timing of initiation of renal-replacement therapy in acute kidney injury. NEJM 2020",
+    "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia (European guideline 2014)",
+    "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report, Diabetes Care 2024 (free full text)",
+    "Miller's Anesthesia, chapters on renal physiology and on fluid and electrolyte management; BJA Education articles on renal replacement therapy in critical care"
+  ],
+  "questions": [
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "When would you start renal replacement therapy in a septic patient with stage 3 AKI but no emergency indication?",
+      "framework": "Absolute indications, then the trials in sequence, then a committed watchful-waiting plan with stop-waiting triggers.",
+      "answer": [
+        "If there is refractory hyperkalaemia, severe acidosis, fluid overload causing respiratory failure, uraemic complications or a dialysable toxin, I start immediately.",
+        "Without those, the trials say early initiation does not save lives. AKIKI and IDEAL-ICU showed no mortality difference and about half of patients in the delayed arms never needed RRT.",
+        "STARRT-AKI, the largest, found identical 90-day mortality of about 44% and more dialysis dependence and adverse events with accelerated initiation.",
+        "ELAIN was positive but single-centre and has not been reproduced.",
+        "AKIKI-2 sets the other boundary: waiting beyond 72 hours of oliguria or until urea is very high brought no benefit and a signal of harm.",
+        "So my practice is watchful waiting with a plan: optimise perfusion, stop nephrotoxins, review drug doses, track potassium, pH, fluid balance and urine output every few hours.",
+        "I start if an indication appears, if oliguria persists for about 72 hours, or if the trajectory is clearly worsening with rising fluid balance.",
+        "This agrees with the Surviving Sepsis Campaign 2026 and ISCCM guidance, and it saves a scarce resource in our setting."
+      ],
+      "pitfalls": [
+        "Giving a creatinine number as the trigger.",
+        "Quoting only ELAIN."
+      ],
+      "followups": [
+        "Which modality would you choose and why?",
+        "What dose would you prescribe?",
+        "How do you decide when to stop RRT?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me how citrate anticoagulation works in CRRT and how you recognise citrate toxicity.",
+      "framework": "Mechanism, monitoring targets, metabolic consequences, accumulation and its management.",
+      "answer": [
+        "Citrate is infused into the access limb and chelates ionised calcium, which is a cofactor in the coagulation cascade, so blood in the circuit does not clot.",
+        "The target circuit ionised calcium is about 0.25-0.35 mmol/L, measured post-filter.",
+        "Part of the citrate-calcium complex is removed in the effluent; the rest returns to the patient and is metabolised in liver, muscle and kidney to bicarbonate, releasing calcium.",
+        "Calcium is replaced through a separate infusion to keep systemic ionised calcium around 1.1-1.3 mmol/L, so the patient is not anticoagulated.",
+        "Advantages shown in the RICH trial are longer filter life and less bleeding than heparin, and KDIGO recommends it first line.",
+        "Metabolic effects are alkalosis from the bicarbonate load, hypernatraemia with concentrated solutions, and hypomagnesaemia.",
+        "Accumulation occurs when metabolism fails, in liver failure or severe shock: total calcium rises while ionised calcium falls, giving a total-to-ionised ratio above 2.5, with a widening anion-gap acidosis and increasing calcium requirement.",
+        "I respond by reducing blood flow and citrate dose, increasing dialysate flow, or switching to heparin or no anticoagulation."
+      ],
+      "pitfalls": [
+        "Confusing citrate overload (alkalosis) with accumulation (acidosis, high calcium ratio).",
+        "Saying citrate anticoagulates the patient."
+      ],
+      "followups": [
+        "Is liver failure an absolute contraindication?",
+        "What are your options in a bleeding patient?",
+        "How does filtration fraction affect filter life?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 70-year-old woman on thiazides is admitted drowsy after a seizure with serum sodium 108 mmol/L. How do you manage her over the first 48 hours?",
+      "framework": "Emergency treatment for severe symptoms, then controlled correction with explicit limits, cause, and plan for over-correction.",
+      "answer": [
+        "She has severely symptomatic hyponatraemia, which is a medical emergency regardless of duration.",
+        "After airway and seizure control I give 150 mL of 3% saline over 20 minutes and recheck sodium; I repeat up to twice aiming for a rise of about 5 mmol/L and clinical improvement.",
+        "Then I stop hypertonic saline. The total rise must not exceed 10 mmol/L in the first 24 hours and 8 mmol/L per day after that; because she is high risk with sodium below 110 I aim for 6-8.",
+        "I monitor sodium every 2 hours initially and urine output hourly, in ICU.",
+        "I look for the cause: thiazide, volume status, urine osmolality and sodium, cortisol and thyroid function, drugs, chest and brain imaging.",
+        "Stopping the thiazide and restoring volume removes the ADH stimulus and she may pass large volumes of dilute urine; that is how over-correction happens.",
+        "If sodium is rising too fast I give desmopressin 2 micrograms IV and 5% dextrose to re-lower it into the safe range.",
+        "I correct potassium carefully because it also raises sodium, and I document the targets for the team."
+      ],
+      "pitfalls": [
+        "Calculating a sodium deficit and infusing it over 24 hours without monitoring.",
+        "Normal saline infusion in SIADH worsening the sodium.",
+        "No plan for over-correction."
+      ],
+      "followups": [
+        "What is osmotic demyelination syndrome and when does it appear?",
+        "How do you distinguish SIADH from cerebral salt wasting?",
+        "How would you anaesthetise a patient with sodium of 122 for urgent surgery?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What changed in the 2024 consensus on DKA and HHS?",
+      "framework": "Diagnostic criteria, treatment setting and insulin route, resolution criteria, and prevention themes.",
+      "answer": [
+        "It is a joint report from the ADA, EASD, JBDS, AACE and the Diabetes Technology Society, the first update since 2009.",
+        "The glucose criterion for DKA fell from 250 to 200 mg/dL, and a history of diabetes alone satisfies it, which formally includes euglycaemic DKA.",
+        "Ketosis is defined by blood beta-hydroxybutyrate of 3.0 mmol/L or more, preferred over urine ketones, and it is also used to judge severity and resolution.",
+        "The bicarbonate threshold is below 18 mmol/L with pH below 7.30.",
+        "Mild and uncomplicated moderate DKA can be treated with subcutaneous rapid-acting insulin outside critical care.",
+        "Either saline or balanced crystalloid is acceptable, with a lean towards balanced solutions for faster resolution.",
+        "HHS now has four explicit criteria and, for the first time, resolution criteria, with limits on the rate of fall of glucose, sodium and osmolality.",
+        "There is emphasis on SGLT2-inhibitor-associated DKA, on overlap with basal insulin, and on discharge planning to prevent recurrence."
+      ],
+      "pitfalls": [
+        "Using the old 250 mg/dL threshold.",
+        "Relying on urine ketones to declare resolution."
+      ],
+      "followups": [
+        "How do SGLT2 inhibitors cause euglycaemic DKA?",
+        "What is the peri-operative advice for SGLT2 inhibitors?",
+        "Why can saline delay apparent resolution of DKA?"
+      ]
+    }
+  ]
+}
