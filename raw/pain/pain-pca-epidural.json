@@ -1,0 +1,295 @@
+{
+  "id": "pain-pca-epidural",
+  "domain": "pain",
+  "order": 7,
+  "title": "Patient-controlled analgesia and epidural analgesia on the ward",
+  "priority": "must",
+  "summary": "Run PCA and epidural analgesia safely outside theatre: standard prescriptions, monitoring charts, troubleshooting an inadequate block, recognising vertebral canal haematoma and abscess, and timing catheters around anticoagulants.",
+  "highYield": [
+    "PCA works because the patient titrates to their own minimum effective analgesic concentration; the built-in safety is that a sedated patient stops pressing. **PCA by proxy** defeats it.",
+    "Standard adult opioid-naive PCA (per ANZCA and most hospital protocols): morphine 1 mg bolus, lockout 5-6 minutes, **no background infusion**; fentanyl 10-20 micrograms bolus is the usual alternative in renal impairment.",
+    "PCA versus nurse-given opioid (Cochrane, McNicol et al., 2015): slightly better pain scores and higher satisfaction, with somewhat higher opioid use and more pruritus; no difference in other adverse events.",
+    "Ward epidural solution: **bupivacaine 0.1-0.125% or ropivacaine 0.1-0.2% with fentanyl 2 micrograms/mL**; catheter sited at the dermatomal centre of the incision.",
+    "**Programmed intermittent epidural bolus (PIEB)** with patient-controlled boluses gives better spread and less local anaesthetic use and motor block than continuous infusion; best evidence is in labour.",
+    "Monitoring set: pain at rest and movement, **sedation score**, respiratory rate, blood pressure, heart rate, sensory level, **motor block (Bromage)**, catheter site, temperature.",
+    "**Leg weakness that is dense, progressive, or not recovering within 4 hours of stopping the infusion is a vertebral canal haematoma or abscess until proven otherwise**: urgent MRI; decompression ideally within 8-12 hours of symptom onset.",
+    "NAP3 (RCoA 2009): permanent harm after central neuraxial block 2.0-4.2 per 100,000 overall; perioperative epidurals accounted for a disproportionate share.",
+    "Catheter removal is as risky as insertion. Typical intervals: prophylactic LMWH 12 hours before removal and next dose at least 4 hours after; subcutaneous heparin 4-6 hours before; warfarin only when INR is below 1.5.",
+    "Current anticoagulant guidance: **ASRA 5th edition (2025)** and **ESAIC/ESRA (2022)**; both now frame recommendations by low versus high dose of the anticoagulant."
+  ],
+  "deep": [
+    {
+      "h": "PCA: principles and prescription",
+      "p": [
+        "Analgesic requirement varies several-fold between patients and correlates poorly with weight in adults (age is a better predictor). PCA lets the patient maintain the plasma concentration within their own analgesic corridor with small frequent doses. Analgesia must first be established with a clinician-titrated loading dose in recovery; PCA maintains, it does not rescue."
+      ],
+      "table": {
+        "head": ["Variable", "Usual setting (opioid-naive adult)", "Comment"],
+        "rows": [
+          ["Drug and concentration", "Morphine 1 mg/mL; fentanyl 10 micrograms/mL", "One standard concentration per drug across the hospital"],
+          ["Bolus (demand) dose", "Morphine 1 mg; fentanyl 10-20 micrograms", "Halve in the elderly or frail; increase if pain persists with frequent successful demands"],
+          ["Lockout interval", "5-6 minutes (range 5-10)", "Long enough for the peak effect of the previous dose"],
+          ["Background infusion", "None", "Increases respiratory depression without better analgesia in opioid-naive adults; use only to replace baseline opioid in tolerant patients"],
+          ["Dose limit", "Optional 4-hour limit", "Gives false reassurance; does not replace monitoring"],
+          ["Loading dose", "Titrated by clinician before starting", "Not programmed on the ward"]
+        ]
+      }
+    },
+    {
+      "h": "PCA: safety, monitoring and troubleshooting",
+      "list": [
+        "Equipment: lockable pump, dedicated line or anti-reflux valve on the maintenance fluid line and anti-siphon valve on the PCA line; pump at or below patient level.",
+        "Hourly observations for the first hours then 2-4 hourly: sedation score, respiratory rate, oxygen saturation, pain score, nausea; total dose and number of good and bad demands.",
+        "Sedation scoring (for example 0 awake, 1 easy to rouse, 2 constantly drowsy and easy to rouse but unable to stay awake, 3 difficult to rouse): a score of 2 mandates stopping the PCA and review; 3 is an emergency.",
+        "Supplemental oxygen makes the pulse oximeter insensitive to hypoventilation; continuous capnography or respiratory monitoring is preferable in high-risk patients (sleep apnoea, obesity, elderly, concurrent sedatives, renal impairment). The PRODIGY study (Khanna et al., 2020) derived a risk score for opioid-induced respiratory depression from age, male sex, opioid naivety, sleep-disordered breathing and chronic heart failure.",
+        "Common errors: programming and concentration mistakes, wrong syringe, PCA by proxy (relatives or staff pressing), concurrent sedatives, continuing a background infusion.",
+        "Inadequate analgesia: check the cannula and pump, check that the patient understands and is using it, give a clinician bolus and then increase the demand dose; optimise non-opioids; look for a surgical complication.",
+        "Naloxone and a written protocol for respiratory depression must be on every ward that runs PCA.",
+        "Stop when oral intake is established and requirements are low; convert to oral immediate-release opioid based on the last 24 hours' use."
+      ]
+    },
+    {
+      "h": "Epidural analgesia: physiology, benefits and limits",
+      "p": [
+        "Segmental block of thoracic nociceptive afferents and sympathetic efferents gives excellent dynamic analgesia, less ileus and better respiratory function after open thoracic and upper abdominal surgery. The MASTER trial (Rigg et al., Lancet 2002) found no reduction in mortality or major morbidity overall except less respiratory failure. Later meta-analyses suggest fewer respiratory complications and less ileus at the price of hypotension, urinary retention, pruritus and technical failure.",
+        "Failure, defined as inadequate analgesia or premature catheter removal, occurs in a substantial proportion of ward epidurals (often quoted up to about a third). A failed epidural is worse than a planned alternative, so selection and an agreed fall-back matter."
+      ],
+      "list": [
+        "Catheter level: thoracotomy T5-T7; upper abdominal T7-T9; lower abdominal T9-T11; lower limb L2-L4. A lumbar catheter for abdominal surgery gives leg weakness without wound analgesia.",
+        "Leave 4-5 cm of catheter in the space; fix securely with a transparent dressing so the site can be inspected.",
+        "Label the line and the pump as epidural, use dedicated yellow-coded lines and NRFit (ISO 80369-6) connectors where available to prevent wrong-route errors."
+      ]
+    },
+    {
+      "h": "Epidural solutions and delivery modes",
+      "table": {
+        "head": ["Element", "Typical", "Notes"],
+        "rows": [
+          ["Local anaesthetic", "Bupivacaine or levobupivacaine 0.1-0.125%; ropivacaine 0.1-0.2%", "Lower concentrations reduce motor block and hypotension"],
+          ["Opioid additive", "Fentanyl 2 micrograms/mL (range 2-4)", "Synergy allows lower local anaesthetic concentration; adds pruritus and nausea; omit in high-risk respiratory patients if a ward cannot monitor"],
+          ["Continuous infusion", "About 4-10 mL/h thoracic; titrate to effect", "Simple; segmental spread may regress with time"],
+          ["PCEA", "Bolus 2-4 mL, lockout 10-20 minutes, with or without background", "Reduces total dose and interventions"],
+          ["PIEB", "For example 4-8 mL every 30-60 minutes with patient boluses", "High-pressure bolus spreads more uniformly; needs a capable pump"],
+          ["Other adjuvants", "Clonidine, adrenaline", "Not routine on wards"]
+        ]
+      },
+      "p": [
+        "Pre-mixed, pharmacy-prepared or commercially prepared bags are a safety standard in UK guidance (Faculty of Pain Medicine 'Best practice in the management of epidural analgesia in the hospital setting'); in most Indian hospitals solutions are mixed at the bedside, so a written recipe, double checking and labelling are essential."
+      ]
+    },
+    {
+      "h": "Monitoring chart and ward requirements",
+      "list": [
+        "Frequency: every 15 minutes for the first hour or after a bolus or rate change, hourly for 4 hours, then every 2-4 hours.",
+        "Pain at rest and on coughing; sedation score and respiratory rate (opioid in the mixture).",
+        "Blood pressure and heart rate with defined triggers.",
+        "Sensory level to cold bilaterally at least once per shift: upper and lower limit.",
+        "**Motor block every 4 hours** with the Bromage scale (0 no block, full flexion of knees and feet; 1 just able to flex knees; 2 able to move feet only; 3 unable to move feet or knees). Some charts use the reversed numbering; state the definition.",
+        "Catheter site daily for redness, tenderness, pus, leakage and depth marking; temperature.",
+        "Ward conditions set out in UK best-practice guidance: trained nurses, 24-hour access to an anaesthesiologist, daily review by the pain team, resuscitation equipment, ephedrine or equivalent and naloxone available, IV access maintained, written protocols for hypotension, high block, motor block and catheter disconnection.",
+        "Typical duration 2-4 days; infection risk rises with duration."
+      ]
+    },
+    {
+      "h": "Troubleshooting an inadequate epidural",
+      "table": {
+        "head": ["Finding", "Likely cause", "Action"],
+        "rows": [
+          ["No block at all", "Catheter not in the epidural space or migrated out", "Check depth at skin, connections and filter; test bolus; if no block after an adequate bolus, remove and replace or change technique"],
+          ["Unilateral block", "Catheter too far in (lateral or transforaminal)", "Withdraw 1-2 cm leaving at least 3 cm in the space; bolus with the unblocked side dependent"],
+          ["Block too low or too narrow", "Insufficient volume or wrong level", "Volume bolus (for example 5-8 mL of the infusion mixture in increments), then increase rate"],
+          ["Missed segment", "Anatomical", "Bolus of more concentrated solution; add opioid if not present"],
+          ["Adequate level but still pain", "Pain outside the block (shoulder tip, drain site), surgical complication, or opioid-tolerant patient", "Add systemic analgesics; surgical review"],
+          ["Hypotension", "Sympathetic block; exclude bleeding and sepsis first", "Assess volume, vasopressor, reduce rate; do not simply pour in fluid"],
+          ["Dense motor block", "Excess local anaesthetic, intrathecal migration, or a compressive lesion", "Stop infusion; reassess hourly; if no recovery by 4 hours, urgent MRI"],
+          ["Blood or CSF in catheter", "Intravascular or intrathecal migration", "Stop; aspirate; manage as high block or toxicity risk; replace"]
+        ]
+      },
+      "p": [
+        "After any clinician bolus the patient is monitored as after initiation. If two interventions fail, abandon the catheter early and move to the agreed alternative (PCA with fascial plane catheters or blocks)."
+      ]
+    },
+    {
+      "h": "Vertebral canal haematoma and epidural abscess",
+      "table": {
+        "head": ["", "Haematoma", "Abscess"],
+        "rows": [
+          ["Timing", "Hours to days after insertion or removal", "Usually days (often after day 3), sometimes weeks"],
+          ["Risk factors", "Anticoagulants and antiplatelets, coagulopathy, traumatic or multiple attempts, elderly women, spinal stenosis, renal impairment", "Diabetes, immunosuppression, prolonged catheterisation, sepsis elsewhere, poor asepsis"],
+          ["Presentation", "New or increasing motor block, back pain (may be absent), sensory change, bladder or bowel dysfunction", "Back pain and tenderness, fever, raised inflammatory markers; neurological deficit is late"],
+          ["Investigation", "Immediate MRI; do not wait for coagulation results", "MRI with gadolinium; blood cultures; catheter tip culture"],
+          ["Treatment", "Surgical decompression, best outcome within 8-12 hours of onset", "Antibiotics covering Staphylococcus aureus; surgical drainage if neurological deficit or large collection"]
+        ]
+      },
+      "p": [
+        "System requirements: every hospital that offers epidurals needs a written pathway for 24-hour access to MRI and spinal surgery, or to transfer. The single most useful rule for nurses is the **4-hour rule**: if the infusion has been stopped for 4 hours and the legs are still weak, call the anaesthesiologist."
+      ]
+    },
+    {
+      "h": "Anticoagulants and epidural catheters",
+      "p": [
+        "Quote the two current documents: ASRA Pain Medicine evidence-based guidelines, fifth edition (2025), and the joint ESAIC/ESRA guideline (2022). The fifth ASRA edition is reorganised around **low-dose versus high-dose** regimens instead of 'prophylactic versus therapeutic', and gives a role to drug levels (anti-Xa or specific assays) when intervals cannot be met. ASRA remains the more conservative of the two. Intervals below are the commonly applied ones; verify against the current table or app before quoting a number for an individual drug."
+      ],
+      "table": {
+        "head": ["Drug", "Before insertion or removal", "Next dose after insertion or removal"],
+        "rows": [
+          ["Unfractionated heparin SC, low dose", "4-6 hours", "1 hour"],
+          ["Unfractionated heparin IV", "4-6 hours and normal coagulation tests", "1 hour"],
+          ["LMWH low (prophylactic) dose", "12 hours", "At least 4 hours; first postoperative dose 12 hours after needle placement in ASRA"],
+          ["LMWH high (therapeutic) dose", "24 hours; do not maintain an indwelling catheter on twice-daily therapeutic dosing", "At least 4 hours after removal and 24 hours after insertion"],
+          ["Warfarin", "Stop about 5 days, INR normalised for insertion; remove catheter when INR is below 1.5", "Per indication"],
+          ["Rivaroxaban, apixaban, edoxaban (high dose)", "72 hours (longer in renal impairment), or a drug level below threshold", "6 hours after removal; avoid with a catheter in place"],
+          ["Dabigatran", "72-120 hours according to renal function", "6 hours"],
+          ["Aspirin and NSAIDs alone", "No restriction", "No restriction"],
+          ["Clopidogrel", "5-7 days", "Immediately if no loading dose; 6 hours with a loading dose"],
+          ["Ticagrelor / prasugrel", "5-7 days / 7-10 days", "6 hours"],
+          ["Fondaparinux low dose", "About 36-42 hours (ESAIC/ESRA); ASRA advises single-pass atraumatic technique only and avoiding catheters", "6-12 hours"]
+        ]
+      },
+      "list": [
+        "Renal impairment prolongs LMWH, fondaparinux and DOAC effect; lengthen intervals.",
+        "Combinations (for example aspirin plus LMWH) increase risk even when each is within limits.",
+        "Coordinate the surgical thromboprophylaxis prescription with the pain team: write the planned catheter removal time on the drug chart.",
+        "Platelet count: no absolute threshold; many use 70-80 x 10^9/L and stable for neuraxial procedures in the absence of other risk factors."
+      ]
+    }
+  ],
+  "pearls": [
+    "No background infusion for opioid-naive adults on PCA; this is a classic trap.",
+    "Sedation score is the early warning; respiratory rate and saturation on oxygen are late.",
+    "Motor block is the single most important epidural observation. Teach the 4-hour rule.",
+    "Back pain is not reliable in haematoma; fever is not reliable in abscess.",
+    "Catheter removal must be timed against anticoagulants exactly as insertion is.",
+    "When an epidural fails twice, change plan instead of continuing to top up.",
+    "Name both ASRA 2025 (5th edition) and ESAIC/ESRA 2022 and say that ASRA is more conservative."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, evidence-based guidelines (fifth edition)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" },
+    { "name": "ESAIC/ESRA: Regional anaesthesia in patients on antithrombotic drugs, joint guidelines", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34980845/" },
+    { "name": "Faculty of Pain Medicine (RCoA) and partners: Best practice in the management of epidural analgesia in the hospital setting", "year": "2020", "url": "https://fpm.ac.uk/documents/104-managing-epidural-analgesia/best-practice" },
+    { "name": "ANZCA PS41(G): Position statement on acute pain management", "year": "2023", "url": "https://www.anzca.edu.au/getContentAsset/136f5a83-d1d0-4f34-be72-87b62b721d14/80feb437-d24d-46b8-a858-4a2a28b9b970/PS41(G)-Acute-pain-2023.pdf?language=en" },
+    { "name": "ANZCA and FPM: Acute Pain Management: Scientific Evidence, 5th edition (PCA and epidural chapters)", "year": "2020", "url": "https://www.anzca.edu.au/safety-and-advocacy/advocacy/college-publications/acute-pain-management-scientific-evidence" }
+  ],
+  "videos": [
+    { "title": "Troubleshooting the failing epidural", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=troubleshooting+epidural+analgesia+ward+inadequate+block+anaesthesia", "kind": "search" },
+    { "title": "ASRA anticoagulation guidelines fifth edition overview", "source": "YouTube search (ASRA Pain Medicine)", "url": "https://www.youtube.com/results?search_query=ASRA+anticoagulation+guidelines+fifth+edition+2025+regional+anesthesia", "kind": "search" },
+    { "title": "Patient-controlled analgesia: set-up and safety", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=patient+controlled+analgesia+PCA+settings+safety+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Royal College of Anaesthetists NAP3: Major complications of central neuraxial block in the United Kingdom (free report)",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapters on PCA and on epidural analgesia",
+    "Miller's Anesthesia: chapters on acute postoperative pain and on spinal, epidural and caudal anaesthesia",
+    "Macintyre and Schug: Acute Pain Management: A Practical Guide",
+    "ASRA Coags app and the ESAIC/ESRA 2022 tables for individual drug intervals",
+    "BJA Education articles on failed epidural and on PCA (open access)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant on call. The ward nurse reports that a 70-year-old man, day 2 after open gastrectomy with a thoracic epidural, cannot move his legs. What do you do?",
+      "framework": "Treat as haematoma or abscess until excluded: stop, examine, time-limited reassessment, MRI, surgeon, anticoagulant history, documentation.",
+      "answer": [
+        "I would go to see him immediately; dense motor block with a low-dose thoracic epidural is abnormal.",
+        "I would stop the epidural infusion and note the time.",
+        "I would examine: power by Bromage and myotome, sensory level, reflexes, perianal sensation, back tenderness, catheter site and depth, temperature, and check for hypotension.",
+        "I would review the chart: when weakness started, recent boluses or rate changes, the solution concentration, and all anticoagulant and antiplatelet doses and timings, platelet count and renal function.",
+        "I would aspirate the catheter to exclude intrathecal migration.",
+        "If there are any red flags, such as back pain, sphincter disturbance, recent anticoagulant, or progression, I would request an urgent MRI now; otherwise I would reassess hourly and scan if there is no clear recovery within 4 hours of stopping.",
+        "I would alert the spinal or neurosurgical team early and withhold further anticoagulant; the catheter stays in place until imaging and coagulation are reviewed.",
+        "If a haematoma is confirmed, decompression within 8 to 12 hours gives the best chance of recovery.",
+        "I would document, inform the patient and family, and report the event for departmental review."
+      ],
+      "pitfalls": ["Attributing weakness to the epidural drug and waiting until morning", "Pulling the catheter while anticoagulated", "No knowledge of how to get an MRI out of hours"],
+      "followups": ["What if MRI is not available in the hospital at night?", "When was his last LMWH dose relevant to catheter removal?", "What did NAP3 show?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How would you prescribe and monitor a PCA for an opioid-naive adult after laparotomy?",
+      "framework": "Loading, settings, co-analgesia, monitoring, triggers, stopping.",
+      "answer": [
+        "I would first make the patient comfortable in recovery with clinician-titrated increments, because PCA maintains analgesia and does not establish it.",
+        "Standard settings: morphine 1 mg per demand with a lockout of 5 to 6 minutes and no background infusion; smaller boluses in the elderly; fentanyl instead in renal impairment.",
+        "I would prescribe regular paracetamol and an NSAID if appropriate, an antiemetic, and naloxone as required, and avoid other sedatives.",
+        "Equipment: lockable pump, anti-reflux and anti-siphon valves, standard concentration.",
+        "Monitoring hourly at first then 2 to 4 hourly: sedation score, respiratory rate, saturation, pain at rest and on movement, nausea, and demands.",
+        "Triggers: a sedation score of 2 or a respiratory rate under 8 means stop the PCA, give oxygen, call for review, and give naloxone in small titrated increments if needed.",
+        "The patient is taught to use it before surgery and relatives are told not to press the button.",
+        "I would stop it when oral intake is established and convert to oral analgesia."
+      ],
+      "pitfalls": ["Adding a background infusion", "No sedation scoring", "Not loading first"],
+      "followups": ["Why is a background infusion discouraged?", "How would you change this for an opioid-tolerant patient?", "What does the evidence say about PCA versus nurse-administered opioid?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "On your pain round a patient with a thoracic epidural after open colectomy has severe pain on the right side of the wound. Sensory block to cold is T6-T10 on the left only. How do you manage?",
+      "framework": "Systematic check, reposition, bolus, reassess, decide early to replace or switch.",
+      "answer": [
+        "This is a unilateral block, most likely because the catheter tip lies laterally.",
+        "I would check the catheter marking at the skin against the insertion record, the connections, the filter and the pump.",
+        "If more than about 5 cm is in the space I would withdraw the catheter by 1 to 2 cm under aseptic conditions, leaving at least 3 cm in.",
+        "I would give a bolus of 5 to 8 mL of the infusion solution in divided doses with the patient right side down, monitoring blood pressure every 5 minutes for 20 minutes.",
+        "I would reassess the block and pain at 20 to 30 minutes.",
+        "If it becomes bilateral I would continue, possibly with a programmed bolus mode.",
+        "If not, I would not persist: I would either re-site the epidural if the indication is strong and anticoagulant timing allows, or convert to PCA with rectus sheath or TAP catheters.",
+        "Meanwhile I would give systemic analgesia so the patient is not left in pain during troubleshooting."
+      ],
+      "pitfalls": ["Repeated large boluses through a misplaced catheter", "Forgetting anticoagulant timing before re-siting", "Leaving the patient in pain"],
+      "followups": ["How much catheter do you leave in the space and why?", "What is PIEB?", "How would you manage hypotension after your bolus?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A patient with an epidural catheter is on enoxaparin 40 mg once daily. The surgeon wants to switch to rivaroxaban. How do you manage the catheter and what do current guidelines say?",
+      "framework": "Principle, timing for LMWH removal, DOAC start, renal function, guideline sources.",
+      "answer": [
+        "The principle is that the catheter must be removed at the trough of anticoagulant effect and the next agent started only after a safe interval; removal carries the same risk as insertion.",
+        "For prophylactic enoxaparin I would remove the catheter at least 12 hours after the last dose, longer if renal function is impaired, and check the platelet count if he has had heparin for several days.",
+        "Rivaroxaban should not be given while an epidural catheter is in place.",
+        "After removal, the first rivaroxaban dose should be delayed by at least 6 hours.",
+        "I would write the removal time and the earliest anticoagulant time on the drug chart and continue neurological observations for at least 24 hours after removal.",
+        "The references are the ASRA fifth edition of 2025 and the ESAIC/ESRA joint guideline of 2022; both now classify by low and high dose and allow drug-level-guided decisions, with ASRA generally more conservative.",
+        "If a DOAC had inadvertently been given with the catheter in place, I would follow the guideline interval or a drug level before removing it."
+      ],
+      "pitfalls": ["Removing the catheter 2 hours after LMWH", "Starting a DOAC with the catheter in place", "Ignoring renal function"],
+      "followups": ["What if he were on therapeutic enoxaparin twice daily?", "What about clopidogrel?", "How do the ASRA and European guidelines differ in philosophy?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "What minimum standards would you insist on before allowing epidural infusions on a general surgical ward in our hospital?",
+      "framework": "People, equipment, protocols, monitoring, escalation, audit.",
+      "answer": [
+        "Trained nurses on every shift who have completed an epidural competency module, with a workable nurse-to-patient ratio.",
+        "24-hour availability of an anaesthesiology resident with consultant back-up, and a daily pain round.",
+        "Dedicated, labelled epidural pumps and lines, ideally with neuraxial-specific connectors, and a standard pre-defined solution.",
+        "A monitoring chart with sedation, respiratory rate, blood pressure, sensory level and four-hourly motor score, with printed triggers.",
+        "Written protocols for hypotension, high block, respiratory depression, motor block with the 4-hour rule, disconnection, and anticoagulant timing.",
+        "Emergency drugs and equipment on the ward: oxygen, suction, vasopressor, naloxone, lipid emulsion, and a working IV line in every patient.",
+        "An agreed pathway to urgent MRI and spinal surgery.",
+        "Audit of failure rate, complications and incidents, reported to the department quarterly."
+      ],
+      "pitfalls": ["Assuming ICU is the only place for epidurals", "No mention of nurse training or MRI pathway"],
+      "followups": ["What would you do if nursing ratios are 1 to 20 at night?", "How would you train the nurses?", "Which audit indicators would you track?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the advantages of programmed intermittent epidural boluses over continuous infusion?",
+      "framework": "Mechanism, evidence, practical requirements, limitations.",
+      "answer": [
+        "With a continuous infusion the solution leaves the catheter at low pressure, mainly from the proximal hole, and spreads over few segments.",
+        "A programmed bolus is delivered at higher pressure and flow, so it exits all orifices and spreads more uniformly.",
+        "In labour, trials and meta-analyses show less local anaesthetic consumption, less breakthrough pain needing clinician top-up, less motor block and higher satisfaction, without a change in caesarean rate.",
+        "Evidence in postoperative thoracic epidurals is smaller and less consistent, but the principle is the same and it is useful when a block has regressed.",
+        "It is combined with patient-controlled boluses for individual titration.",
+        "It needs a pump that can deliver boluses at a high flow rate and staff trained to programme it.",
+        "Hypotension can follow each bolus, and settings must be standardised to avoid programming errors."
+      ],
+      "pitfalls": ["Claiming it reduces caesarean section rate", "Not explaining the mechanism"],
+      "followups": ["What settings would you use in labour?", "Does catheter design matter?", "What is dural puncture epidural?"]
+    }
+  ]
+}

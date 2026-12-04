@@ -1,0 +1,314 @@
+{
+  "id": "airway-awake-intubation",
+  "domain": "airway",
+  "order": 7,
+  "title": "Awake tracheal intubation (DAS 2019)",
+  "priority": "must",
+  "summary": "Describe awake tracheal intubation as a structured, reproducible procedure using the DAS 2019 'sTOP' framework, with exact lidocaine limits, a sedation plan, device choice and a pre-agreed plan for failure.",
+  "highYield": [
+    "DAS guidelines for awake tracheal intubation in adults (Ahmad I et al., Anaesthesia 2020; 75: 509-528) remain the current reference; mnemonic **sTOP**: **s**edation (lower case because optional), **T**opicalisation, **O**xygenation, **P**erformance.",
+    "ATI success is high (about 88 to 100% in series) with a failure rate of about 1 to 2%; it is under-used, as NAP4 showed.",
+    "**Lidocaine maximum 9 mg/kg lean body weight** by any route combined. 10% spray gives 10 mg per puff; 2% is 20 mg/mL; 4% is 40 mg/mL.",
+    "**Oxygen throughout**, ideally high-flow nasal oxygen, started on arrival.",
+    "**Sedation is optional and minimal**; a single agent is safer. Remifentanil target-controlled infusion at effect-site 1 to 3 ng/mL, or dexmedetomidine; midazolam 0.5 to 1 mg increments if an amnesic is wanted. Sedation must never substitute for poor topicalisation.",
+    "Flexible bronchoscopy and videolaryngoscopy have comparable success and safety for awake intubation; choose by anatomy and operator skill.",
+    "**Two-point check before induction**: visual (tracheal lumen with a flexible scope, or tube through the cords with a videolaryngoscope) **and** capnography.",
+    "Maximum **3 + 1 attempts**. If ATI fails: stop, oxygenate, call for help; options are postponement, awake front-of-neck airway, or high-risk general anaesthesia only if essential.",
+    "Only absolute contraindication: **patient refusal**. Relative: local anaesthetic allergy, airway bleeding, inability to cooperate, impending complete obstruction.",
+    "Use a cognitive aid and a checklist; ergonomics (operator facing the patient who is sitting up, screen in line of sight) are part of the DAS recommendations."
+  ],
+  "deep": [
+    {
+      "h": "Indications, contraindications and consent",
+      "list": [
+        "**Indications**: predicted difficult intubation together with predicted difficult mask or supraglottic ventilation, high aspiration risk, poor tolerance of apnoea or difficult front-of-neck access (ASA 2022 decision tree); head and neck pathology or radiotherapy; limited mouth opening; fixed cervical spine; unstable cervical spine where neurological assessment after intubation is wanted; morbid obesity with other predictors; previous failed intubation.",
+        "DAS 2019: ATI must be considered in the presence of predictors of difficult airway management. DAS 2025: consider it when difficulty is anticipated in any of Plans A to D.",
+        "**Absolute contraindication**: refusal by a patient with capacity.",
+        "**Relative contraindications**: local anaesthetic allergy; bleeding in the airway that obscures the view; uncooperative patients (children, delirium, intellectual disability); critical airway obstruction where instrumentation may precipitate complete obstruction ('cork in a bottle'), in which case awake tracheostomy is usually safer.",
+        "**Consent**: explain why, what will be felt (numbness, coughing, the scope), that they will be sedated but awake until the tube is confirmed, and the risks: discomfort, epistaxis with the nasal route, sore throat, failure and the alternative. A well-prepared patient is the best sedative."
+      ]
+    },
+    {
+      "h": "Preparation, team and ergonomics",
+      "list": [
+        "Perform in theatre whenever possible, with a trained assistant, full monitoring including capnography, and a second anaesthetist for higher-risk cases (DAS suggests a dedicated person for sedation where used).",
+        "**Checklist and cognitive aid** read aloud: plan, roles, drugs and total lidocaine dose calculated and written up, equipment, plan for failure.",
+        "**Position**: sitting up. This improves airway patency, functional residual capacity and patient comfort.",
+        "**Ergonomics**: for flexible bronchoscopy the operator faces the patient with the screen directly beyond the patient in the line of sight, or stands behind a semi-recumbent patient; bed height adjusted so the scope is held straight.",
+        "**Antisialagogue**: glycopyrrolate 0.2 mg (about 4 micrograms/kg) IV or IM, ideally 15 to 30 minutes before, improves the view and mucosal contact of local anaesthetic; avoid in significant tachyarrhythmia. DAS regards it as optional.",
+        "**Tube**: smaller than usual, for example 6.0 to 6.5 mm for oral or nasal use; a flexible reinforced tube, an intubating LMA tube or a soft-tipped (Parker Flex-Tip) tube reduces hold-up at the arytenoids. Load it on the scope and lubricate.",
+        "**Route**: oral is the DAS default with a bite block or a Berman or Ovassapian airway; nasal when mouth opening is limited or for surgical access.",
+        "Front-of-neck plan: mark the cricothyroid membrane (ultrasound if impalpable) before starting in high-risk patients."
+      ]
+    },
+    {
+      "h": "Oxygenation",
+      "p": [
+        "DAS 2019 recommends supplemental oxygen for the whole procedure, started on arrival, because desaturation occurs in a substantial minority with low-flow or no oxygen and is reduced with high-flow nasal oxygen. HFNO at 30 to 70 L/min is recommended where available; it also provides some positive pressure and tolerates the mouth being open."
+      ],
+      "list": [
+        "Where HFNO is not available: nasal cannula at the highest tolerated flow, oxygen through the working channel is not recommended (gastric insufflation and barotrauma reports), or a facemask with a port.",
+        "Continue oxygen through topicalisation, scope passage, tube railroading and induction.",
+        "Monitor ventilation with capnography sampling at the nose or mouth during sedation."
+      ]
+    },
+    {
+      "h": "Topicalisation",
+      "p": [
+        "Effective topical anaesthesia is the main determinant of success. DAS 2019 recommends **lidocaine**, with a vasoconstrictor for the nose, and gives a simple reproducible recipe. Cocaine is not recommended because of cardiovascular toxicity."
+      ],
+      "table": {
+        "head": ["Site", "DAS 2019 example", "Common Indian alternatives"],
+        "rows": [
+          ["Nose", "Co-phenylcaine (lidocaine 5% with phenylephrine 0.5%) spray, about 2.5 mL", "Xylometazoline 0.1% drops followed by lidocaine 2% jelly or 4% solution on soaked pledgets; lidocaine 10% spray"],
+          ["Oropharynx and tongue base", "Lidocaine 10% metered spray, 20 to 30 sprays (200 to 300 mg) in stages during inspiration, working backwards", "Lidocaine viscous 2% gargle; nebulised lidocaine 4%"],
+          ["Larynx and trachea", "Lidocaine 2% in 2 mL aliquots sprayed above, at and below the cords through the working channel, an epidural catheter passed through it, or a mucosal atomiser", "Translaryngeal injection; nebulisation"],
+          ["Testing", "Atraumatic test with a soft suction catheter or Yankauer before instrumenting", "Same"]
+        ]
+      },
+      "list": [
+        "**Dose ceiling 9 mg/kg lean body weight**. For a 60 kg lean patient that is 540 mg. Count every source and have the assistant keep a running total. In practice most successful topicalisation uses well under this.",
+        "Absorption varies by site: fastest from alveoli and tracheobronchial mucosa, slower from the oropharynx; some is swallowed and undergoes first-pass metabolism. Peak plasma levels occur 20 to 60 minutes after application, so toxicity may appear after the tube is in.",
+        "**Nebulised lidocaine** (for example 4 to 5 mL of 4%) is simple and comfortable but delivers a variable dose, causes coughing and gives denser block of the lower than the upper airway; DAS notes higher and more variable plasma levels.",
+        "**Nerve blocks** (glossopharyngeal, superior laryngeal, translaryngeal) give dense anaesthesia quickly and are useful when mucosal contact is poor, but are invasive, need normal landmarks and raise plasma levels faster. DAS 2019 favours topical techniques as first choice. Technique details are in the anatomy topic.",
+        "Early signs of toxicity: perioral tingling, tinnitus, metallic taste, agitation, then seizures and arrhythmia. Have 20% lipid emulsion available: 1.5 mL/kg bolus then infusion, per local anaesthetic toxicity guidelines.",
+        "Aspiration risk: a topicalised larynx is unprotected. In full-stomach patients keep the patient sitting, limit sedation, and minimise the interval between topicalisation and intubation; some omit subglottic anaesthesia until the scope is at the cords."
+      ]
+    },
+    {
+      "h": "Sedation",
+      "table": {
+        "head": ["Agent", "Typical regimen", "Advantages", "Cautions"],
+        "rows": [
+          ["Remifentanil", "Target-controlled infusion (Minto), effect-site 1.0 to 3.0 ng/mL, titrated", "Suppresses cough and gag, good haemodynamic control, rapid offset; DAS first choice if a single agent is used", "Apnoea and chest rigidity if overdosed; no amnesia; recall is common but usually not distressing"],
+          ["Dexmedetomidine", "Loading 0.5 to 1 microgram/kg over 10 minutes, then 0.3 to 0.7 microgram/kg/h", "Cooperative sedation with preserved ventilation and airway tone, antisialagogue effect", "Bradycardia, hypotension, slow onset; widely available and popular in India"],
+          ["Midazolam", "0.5 to 1 mg increments", "Anxiolysis and amnesia; can be added to remifentanil", "Synergistic respiratory depression with opioids; loss of cooperation"],
+          ["Propofol", "Target-controlled infusion at low effect-site concentration (about 0.5 to 1 microgram/mL)", "Familiar", "Higher risk of over-sedation, airway obstruction and coughing than remifentanil; DAS advises against combining with remifentanil unless a second anaesthetist manages sedation"],
+          ["Ketamine", "Small boluses in selected cases", "Preserves ventilation", "Secretions, dysphoria; limited evidence in ATI"]
+        ]
+      },
+      "list": [
+        "Aim for a patient who is calm, responsive to voice and breathing regularly (Ramsay 2 to 3).",
+        "Over-sedation is the commonest cause of complications in ATI series: obstruction, hypoxia, loss of cooperation.",
+        "In critical airway obstruction, avoid sedation altogether.",
+        "Naloxone and flumazenil should be immediately available."
+      ]
+    },
+    {
+      "h": "Performance: flexible bronchoscope versus awake videolaryngoscopy",
+      "table": {
+        "head": ["Aspect", "Flexible bronchoscope (ATI:FB)", "Videolaryngoscope (ATI:VL)"],
+        "rows": [
+          ["Evidence", "Long-established standard", "Meta-analysis (Alhomary et al. 2018) found shorter intubation time with similar success and complication rates"],
+          ["Best suited to", "Limited mouth opening, fixed flexion deformity, large tongue or base-of-tongue lesions, nasal route, distorted anatomy", "Adequate mouth opening; operators more practised with VL; blood or secretions that defeat a flexible scope's lens"],
+          ["Stimulation", "Minimal tongue-base pressure", "More pressure on the tongue base; needs denser oropharyngeal topicalisation"],
+          ["Tube delivery", "Railroading may hang up on the right arytenoid: rotate the tube 90 degrees anticlockwise so the bevel faces posteriorly, use a smaller or soft-tipped tube, minimise the gap between scope and tube", "Tube passed under vision with a stylet shaped to the blade"],
+          ["Confirmation", "See carina beyond the tube tip (2 to 3 rings above) then capnography", "See tube pass the cords then capnography"],
+          ["Combined technique", "VL to open the airway and show the glottis while the flexible scope acts as a steerable introducer; useful when either alone is failing", ""]
+        ]
+      },
+      "list": [
+        "Scope handling: keep the insertion cord straight, centre the target, advance only when you can see lumen, identify structures in sequence (turbinates or uvula, epiglottis, cords, tracheal rings, carina).",
+        "After visual and capnographic confirmation (the two-point check), induce anaesthesia, then inflate the cuff; DAS advises inflating the cuff gently before or with induction according to aspiration risk and tolerance.",
+        "Limit attempts to three, with a fourth by a more experienced operator; each attempt should address the reason for failure (more topical anaesthesia, sedation adjustment, different tube, different device, different route).",
+        "Other awake options: intubation through a supraglottic airway placed under topical anaesthesia, optical stylets, awake tracheostomy or cricothyroidotomy under local anaesthesia."
+      ]
+    },
+    {
+      "h": "Complications and management of failure",
+      "list": [
+        "Overall complication rates up to about 18% are reported, mostly minor: over-sedation, desaturation, coughing, epistaxis, multiple attempts. Serious events: complete obstruction in critical stenosis, laryngospasm, aspiration, local anaesthetic toxicity.",
+        "**Unsuccessful ATI** (DAS 2019): stop, give 100% oxygen, **stop or reverse sedation**, call for help.",
+        "Then decide with the team: **postpone** if surgery is not urgent; **awake front-of-neck airway** (tracheostomy or cricothyroidotomy under local anaesthesia) if the airway must be secured; **high-risk general anaesthesia** only when surgery is immediately necessary and front-of-neck access is not feasible, entered with a full Plan A to D strategy, optimal pre-oxygenation and the most experienced operator.",
+        "This decision should be made and stated before the procedure starts, not after failure.",
+        "Afterwards: extubation planning (the airway is still difficult), documentation of what worked, and an airway alert."
+      ]
+    },
+    {
+      "h": "Training and service provision",
+      "list": [
+        "DAS 2019 recommends that all anaesthetists be trained and maintain skills in ATI, that departments provide equipment and opportunities, and that ATI be considered for training in suitable consenting patients as well as for clinical need.",
+        "A training ladder: scope dexterity on low-fidelity boxes and manikins; asleep flexible intubation through a supraglottic airway or oral airway in normal patients; topicalisation practice on colleagues in workshops; supervised ATI in straightforward cases; then difficult anatomy.",
+        "Indian context: single-use flexible scopes reduce repair and reprocessing costs and are increasingly available; where no flexible scope exists, awake videolaryngoscopy with good topicalisation is a legitimate primary technique.",
+        "Keep an 'ATI pack' with a printed checklist, lidocaine preparations, atomiser, tubes and the dose table, so the procedure is quick to set up and therefore actually used.",
+        "Audit: number performed per anaesthetist per year, success, complications, total lidocaine dose."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say 'awake tracheal intubation' rather than 'awake fibreoptic'; the device is a choice within the procedure.",
+    "The lower-case s in sTOP is deliberate: sedation is optional, topicalisation is not.",
+    "State the lidocaine dose in mg/kg of lean body weight and do the arithmetic aloud for the patient described.",
+    "Failure plan before you start. The wrong answer after failed ATI is 'induce and try a videolaryngoscope' as a default.",
+    "Hold-up of the tube at the arytenoids is the classic practical problem; know the anticlockwise rotation manoeuvre.",
+    "In stridor at rest with a narrow laryngeal lumen, ATI may be the wrong procedure; discuss awake tracheostomy."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults (Anaesthesia 2020; 75: 509-528)", "year": "2019", "url": "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/" },
+    { "name": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway (awake decision tree)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
+    { "name": "Canadian Airway Focus Group recommendations, Part 2: the anticipated difficult airway", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/" },
+    { "name": "Difficult Airway Society 2025 guidelines (when to consider ATI)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "Awake tracheal intubation DAS guideline technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=awake+tracheal+intubation+DAS+guidelines+sTOP+technique", "kind": "search" },
+    { "title": "Awake fibreoptic intubation topicalisation spray as you go (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=awake+fibreoptic+intubation+topicalisation+spray+as+you+go", "kind": "search" },
+    { "title": "Awake videolaryngoscopy intubation (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=awake+videolaryngoscopy+intubation+technique", "kind": "search" }
+  ],
+  "reading": [
+    "Ahmad I, El-Boghdadly K, Bhagrath R, et al. Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults. Anaesthesia 2020; 75: 509-528 (open access)",
+    "Alhomary M, Ramadan E, Curran E, Walsh SR. Videolaryngoscopy vs. fibreoptic bronchoscopy for awake tracheal intubation: a systematic review and meta-analysis. Anaesthesia 2018",
+    "Hagberg and Benumof's Airway Management, chapters on preparation of the patient for awake intubation and flexible scope intubation",
+    "NYSORA: Regional and topical anaesthesia for awake endotracheal intubation (open access)",
+    "BJA Education: Awake tracheal intubation; and articles on fibreoptic intubation technique",
+    "WFSA Anaesthesia Tutorial of the Week: awake fibreoptic intubation"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you perform an awake tracheal intubation?",
+      "framework": "Preparation, then sTOP in order, confirmation, induction; end with failure plan.",
+      "answer": [
+        "I explain the procedure to the patient and obtain consent, brief the team with a checklist, and agree the plan for failure. I do it in theatre with a trained assistant and full monitoring.",
+        "The patient sits up. I start high-flow nasal oxygen on arrival and give glycopyrrolate if there is time.",
+        "Sedation is minimal and optional: usually remifentanil by target-controlled infusion at an effect-site concentration of 1 to 3 ng/mL, keeping the patient responsive.",
+        "Topicalisation with lidocaine to a ceiling of 9 mg/kg lean body weight: vasoconstrictor and lidocaine to the nose if going nasally, 10% spray to the oropharynx in stages, then 2% in 2 mL aliquots above, at and below the cords through the scope. I test with a suction catheter.",
+        "Performance: tube loaded on a flexible bronchoscope, or an awake videolaryngoscope if mouth opening allows. I identify structures in sequence, pass the cords at end-inspiration and advance to see the carina.",
+        "I railroad a small soft-tipped tube, rotating anticlockwise if it holds up.",
+        "Two-point check: carina seen beyond the tube and a capnograph trace. Only then do I induce anaesthesia and inflate the cuff.",
+        "Maximum three attempts plus one by a senior colleague. If it fails I stop sedation, oxygenate and follow the pre-agreed plan: postpone, or awake front-of-neck airway."
+      ],
+      "pitfalls": [
+        "Starting with sedation and treating topicalisation as an afterthought.",
+        "Inducing before capnographic confirmation."
+      ],
+      "followups": [
+        "What is the maximum lidocaine dose for a 70 kg patient?",
+        "What if the tube will not pass over the scope?",
+        "How would you modify the technique for a full stomach?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which sedation would you choose for awake intubation and why?",
+      "framework": "Goal of sedation, single agent principle, compare remifentanil and dexmedetomidine, when to use none.",
+      "answer": [
+        "The goal is anxiolysis and tolerance with preserved airway tone, ventilation and cooperation. Sedation supplements good topical anaesthesia; it does not replace it.",
+        "DAS 2019 recommends minimal sedation, preferably a single agent, with a separate person managing it if more than one drug is used.",
+        "My first choice is remifentanil by target-controlled infusion, effect-site 1 to 3 ng/mL. It suppresses cough, is titratable and wears off in minutes. The trade-off is respiratory depression and recall.",
+        "Dexmedetomidine is a good alternative, particularly here where it is widely available and when pumps with remifentanil models are not: 0.5 to 1 microgram/kg over ten minutes then an infusion. It preserves ventilation and dries secretions; it is slower and can cause bradycardia and hypotension.",
+        "A small dose of midazolam, 0.5 to 1 mg, adds amnesia if the patient is very anxious.",
+        "I avoid propofol with remifentanil as a single-handed technique because of over-sedation.",
+        "In critical obstruction or a patient who obstructs when drowsy, I use no sedation at all."
+      ],
+      "pitfalls": [
+        "Polypharmacy.",
+        "Quoting bolus doses of remifentanil."
+      ],
+      "followups": [
+        "How do you recognise over-sedation and what do you do?",
+        "Does remifentanil cause amnesia?",
+        "What evidence compares dexmedetomidine with remifentanil?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During an awake nasal fibreoptic intubation for a patient with trismus, brisk epistaxis obscures your view and the patient starts coughing and becomes agitated. Saturation is 94%. What do you do?",
+      "framework": "Stop and stabilise, diagnose why it is failing, change something, know when to abandon.",
+      "answer": [
+        "I withdraw the scope into the nasopharynx or out, keep high-flow oxygen running, sit the patient forward and reassure them. I ask the assistant to pause or reduce sedation; agitation is more often hypoxia or over-sedation than under-sedation.",
+        "I suction the pharynx gently and apply more vasoconstrictor and pressure to the bleeding nostril. I call for a second anaesthetist.",
+        "I reassess: is the bleeding stopping, is the patient cooperative, is topical anaesthesia adequate. Coughing means the larynx is not anaesthetised, and blood dilutes the local anaesthetic.",
+        "For the next attempt I change the conditions: the other nostril if patent, a smaller softened tube used as a conduit to the nasopharynx to protect the scope from blood, suction through the working channel, and further lidocaine within my calculated limit, or a translaryngeal injection if the membrane is accessible.",
+        "With trismus I cannot convert to oral videolaryngoscopy, so my options are narrower.",
+        "I limit myself to three attempts and one by the most experienced colleague. If the view cannot be recovered or the patient deteriorates, I stop.",
+        "Then the pre-agreed plan: if surgery is elective, postpone and re-plan with ENT; if the airway must be secured, awake tracheostomy under local anaesthesia. I do not induce general anaesthesia in a bleeding airway with trismus.",
+        "I document, debrief and tell the patient what happened."
+      ],
+      "pitfalls": [
+        "Increasing sedation to control agitation.",
+        "Inducing anaesthesia to 'get control'."
+      ],
+      "followups": [
+        "How could the epistaxis have been prevented?",
+        "When would you choose awake tracheostomy as the first plan?",
+        "What are the early signs of lidocaine toxicity?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "With videolaryngoscopes now everywhere, is awake fibreoptic intubation becoming obsolete?",
+      "framework": "Separate the procedure (awake intubation) from the device; evidence; where each device wins; training implications; conclusion.",
+      "answer": [
+        "The procedure is not obsolete; the device mix is changing. The reason to keep the patient awake, namely preserving ventilation, tone and reflexes when rescue would be difficult, is independent of the device.",
+        "Videolaryngoscopy has reduced the number of patients in whom asleep intubation is predicted to be difficult, so the absolute number of awake intubations has fallen in many centres. That is a training problem.",
+        "For awake intubation itself, meta-analysis shows videolaryngoscopy is faster with similar success and safety when mouth opening is adequate.",
+        "The flexible scope remains essential when the mouth does not open, with fixed flexion, with large base-of-tongue or supraglottic lesions, for nasal intubation, and for intubation through a supraglottic airway, tube exchange, double-lumen tube positioning and tracheostomy assessment.",
+        "NAP4 showed harm when awake intubation was indicated but avoided, partly through lack of confidence.",
+        "So my position: every anaesthesiologist should be competent in awake intubation by both devices, departments should create training opportunities with consenting patients as DAS 2019 suggests, and single-use scopes make that affordable.",
+        "As faculty I would track each resident's numbers and run a regular workshop."
+      ],
+      "pitfalls": [
+        "Agreeing that it is obsolete.",
+        "Ignoring the training implication of falling case numbers."
+      ],
+      "followups": [
+        "Is it ethical to do an awake intubation purely for training?",
+        "How many are needed to become competent?",
+        "What is a combined videolaryngoscope and flexible scope technique?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you set up training in awake tracheal intubation for residents in this department?",
+      "framework": "Curriculum stages, resources, supervision and assessment, patient safety and consent, audit.",
+      "answer": [
+        "Stage one, knowledge: a seminar on the DAS 2019 guideline, anatomy and lidocaine pharmacology, with the dose calculation practised for different weights.",
+        "Stage two, dexterity: scope-handling on a box trainer or bronchial tree model until they can navigate without touching walls, signed off before patient contact.",
+        "Stage three, asleep flexible intubation in normal patients, through an oral airway or a supraglottic device, to learn anatomy and railroading.",
+        "Stage four, topicalisation: a workshop where residents topicalise each other or volunteers and experience it themselves.",
+        "Stage five, supervised awake intubations: first in straightforward cooperative patients where there is a clinical or agreed training indication with explicit consent, then in progressively difficult anatomy.",
+        "Resources: an ATI pack and checklist in every theatre complex, at least one reliable scope or a stock of single-use scopes, and a named faculty lead.",
+        "Assessment: direct observation with a procedure-specific checklist and a logbook target; I would also teach awake videolaryngoscopy as a parallel skill.",
+        "Audit of numbers, success and complications, fed back annually."
+      ],
+      "pitfalls": [
+        "Letting residents learn only on genuinely difficult airways.",
+        "No mention of consent for training cases."
+      ],
+      "followups": [
+        "How would you justify the cost of single-use scopes to administration?",
+        "How do you maintain your own skills?",
+        "What would your procedure checklist contain?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Discuss lidocaine dosing and toxicity in airway topicalisation.",
+      "framework": "Guideline limit and its basis, pharmacokinetics by route, practical dose accounting, recognition and treatment of toxicity.",
+      "answer": [
+        "DAS 2019 sets a maximum of 9 mg/kg lean body weight for topical lidocaine during awake intubation. This is higher than the 3 mg/kg quoted for infiltration because mucosal bioavailability is incomplete: a proportion is swallowed and metabolised first-pass, suctioned or coughed out.",
+        "The limit is conservative; studies with doses near this produced plasma levels below the toxic threshold of about 5 micrograms/mL in most patients, but with wide variability, and toxicity has been reported at lower doses.",
+        "Absorption is fastest from the lower airway and alveoli, so nebulised and transtracheal doses give earlier and higher peaks than oropharyngeal spray. Peaks may be delayed 20 to 60 minutes.",
+        "Risk is increased by hepatic impairment, low cardiac output, the elderly and frail, and low body weight; I reduce the dose in these.",
+        "Practically I write the ceiling in mg on the checklist, convert each preparation to mg (10 mg per puff of 10% spray, 20 mg/mL for 2%, 40 mg/mL for 4%) and have the assistant keep a running total.",
+        "Features of toxicity: perioral numbness, tinnitus, light-headedness, agitation, then seizures, coma and cardiovascular collapse. Sedation can mask early signs.",
+        "Treatment: stop the drug, call for help, oxygenate and secure the airway, treat seizures with a benzodiazepine, give 20% lipid emulsion 1.5 mL/kg bolus followed by infusion, and manage arrhythmias and arrest with standard resuscitation, prolonged if necessary."
+      ],
+      "pitfalls": [
+        "Quoting 3 mg/kg or 7 mg/kg as the topical limit without explanation.",
+        "Using total rather than lean body weight in obesity."
+      ],
+      "followups": [
+        "How do you estimate lean body weight?",
+        "Why is cocaine no longer recommended?",
+        "Does adding a vasoconstrictor change the maximum dose for topical use?"
+      ]
+    }
+  ]
+}

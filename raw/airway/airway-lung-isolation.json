@@ -1,0 +1,263 @@
+{
+  "id": "airway-lung-isolation",
+  "domain": "airway",
+  "order": 20,
+  "title": "Lung isolation in the difficult airway",
+  "priority": "should",
+  "summary": "Compare double-lumen tubes, bronchial blockers and the Univent tube, explain placement and bronchoscopic confirmation, and give a safe strategy for lung isolation when the airway is difficult or the patient has a tracheostomy, using whole-lung lavage as a worked example.",
+  "highYield": [
+    "**Indications**: protective isolation is absolute (massive haemoptysis, unilateral infection/pus, bronchopleural fistula, whole-lung lavage, giant unilateral bulla); surgical exposure is relative but now routine (VATS, oesophagectomy, thoracic spine, minimally invasive cardiac surgery).",
+    "**Left double-lumen tube (DLT)** is the default for either side of surgery: the left main bronchus is about 4.5 to 5 cm long versus about 2 cm on the right before the upper lobe orifice. Right DLT is needed when the left main bronchus is diseased, distorted or to be resected.",
+    "**DLT size**: commonly 35 to 37 Fr for women and 39 to 41 Fr for men; guided by height and by tracheal/left bronchial diameter on CT. Depth at the teeth about 29 cm for a 170 cm patient, plus or minus 1 cm for each 10 cm of height.",
+    "**Bronchoscopic confirmation is the standard**: via the tracheal lumen see the carina and the **blue bronchial cuff just below the carina in the left main bronchus**; via the bronchial lumen see the left upper and lower lobe bifurcation (and for a right DLT the right upper lobe orifice through the side slot). Re-check after lateral positioning.",
+    "**Bronchial blockers** (Arndt wire-guided, Cohen tip-deflecting, Fuji Uniblocker, EZ-blocker Y-shaped) go through or alongside a single-lumen tube: best for the difficult airway, nasal intubation, tracheostomy, need for post-operative ventilation, small patients and selective lobar blockade.",
+    "**Blocker drawbacks**: slower and less complete collapse, more dislodgement (especially right side with its short bronchus), small lumen so poor suction and no independent ventilation of the blocked lung, no easy conversion between one- and two-lung ventilation.",
+    "**Univent**: single-lumen tube with an integral channel housing a movable blocker; large external diameter for its lumen; largely superseded by independent blockers.",
+    "**Difficult airway strategy**: secure the airway first with a single-lumen tube by the safest method (awake bronchoscopic or videolaryngoscope), then either use a **bronchial blocker** or **exchange to a DLT over an airway exchange catheter under videolaryngoscopy**. Do not attempt primary DLT placement in a difficult airway unless there is an absolute need and a good view.",
+    "**Exchange catheter rules**: at least 83 cm long for DLT exchange, 11 Fr for 35 to 37 Fr DLT and 14 Fr for 39 to 41 Fr, never advanced beyond about 24 to 26 cm at the teeth, soft tip, lubricated, tube railroaded under videolaryngoscopic vision.",
+    "**Whole-lung lavage** for pulmonary alveolar proteinosis: left DLT with meticulous isolation, lavage the worse lung first with warmed saline aliquots until the effluent clears, track volumes in and out, expect hypoxaemia during drainage rather than filling."
+  ],
+  "deep": [
+    {
+      "h": "Devices compared",
+      "table": {
+        "head": ["Feature", "Double-lumen tube", "Bronchial blocker via single-lumen tube", "Univent"],
+        "rows": [
+          ["Placement speed, ease in normal airway", "Fast", "Slower, needs bronchoscope", "Intermediate"],
+          ["Difficult airway", "Hard: large (35 Fr OD about 11.7 mm; 39 Fr about 13 mm), rigid, preformed curve", "Best option", "Large OD; less favoured"],
+          ["Quality and speed of lung collapse", "Best", "Slower; improved by apnoea before inflation and suction on the lumen", "Similar to blocker"],
+          ["Suction/bronchoscopy of operative lung", "Yes", "Minimal (1.4 mm channel)", "Limited"],
+          ["CPAP or independent ventilation of operative lung", "Yes", "CPAP only via lumen, no ventilation", "CPAP only"],
+          ["Stability", "Stable once placed", "Dislodges with surgical manipulation and position change", "Intermediate"],
+          ["Protection against contamination (pus, blood)", "Best", "Less reliable: low-volume high-pressure cuff, seal may fail", "Less reliable"],
+          ["Post-operative ventilation", "Needs exchange to single-lumen tube", "Simply remove blocker", "Withdraw blocker, leave tube"],
+          ["Selective lobar blockade", "No", "Yes", "Possible"],
+          ["Airway trauma, sore throat, hoarseness", "More frequent", "Less", "Intermediate"]
+        ]
+      },
+      "p": [
+        "Randomised comparisons (for example Narayanaswamy 2009) show equivalent surgical exposure once collapse is achieved, but blockers take longer to position and need repositioning more often. The modern view is that a thoracic anaesthetist should be competent with both and choose by airway and indication."
+      ]
+    },
+    {
+      "h": "Double-lumen tube: design, sizing and insertion",
+      "list": [
+        "**Design**: Robertshaw-type disposable PVC tube with two D-shaped lumens, tracheal and bronchial cuffs (bronchial cuff blue, 1 to 3 mL), preformed curves. Carlens (left) and White (right) tubes have a carinal hook, now rare. Right DLTs have a slotted bronchial cuff or side opening for the right upper lobe. Camera-embedded DLTs (VivaSight-DL) give a continuous view of the carina.",
+        "**Sizing**: the largest tube that passes atraumatically gives lower resistance and seals with less cuff volume; too small migrates distally and needs high cuff pressures. Use height and sex as a guide and check CT tracheal and bronchial diameters; Asian and small-statured patients often need 32 to 35 Fr.",
+        "**Insertion**: stylet in the bronchial lumen; pass the tip through the cords with the distal curve concave anteriorly; remove the stylet; rotate 90 degrees towards the side to be intubated and advance to the predicted depth or under bronchoscopic guidance. Videolaryngoscopy helps the view but hyperangulated blades make DLT delivery harder; a Macintosh-type video blade is preferable.",
+        "**Clinical check** (unreliable alone; malposition in a third or more of blind placements): inflate tracheal cuff, confirm bilateral ventilation; inflate bronchial cuff 1 to 2 mL; clamp each side in turn and auscultate.",
+        "**Bronchoscopic check** (scope 3.5 to 4.2 mm for 35 to 41 Fr tubes): tracheal lumen view: carina in view, bronchial limb entering the left main bronchus, upper edge of blue cuff just visible below the carina, no herniation; right main bronchus and right upper lobe orifice (three segmental openings, the only lobe with three) identified. Bronchial lumen view: clear view of left upper and lower lobe orifices with at least 1 cm margin.",
+        "**Cuff pressures**: bronchial cuff the minimum volume that seals (under 3 mL); pressure kept below about 30 cmH2O; deflate when isolation is not needed.",
+        "**Complications**: malposition (too deep: upper lobe obstruction, hypoxaemia; too shallow: cuff herniation across carina; wrong side), airway trauma, tracheobronchial rupture (overinflated bronchial cuff, stylet left in, nitrous oxide diffusion, undersized tube), hoarseness, arytenoid injury, tube sutured into the staple line."
+      ]
+    },
+    {
+      "h": "Bronchial blockers: types and tips",
+      "table": {
+        "head": ["Blocker", "Design", "Sizes / minimum tube", "Notes"],
+        "rows": [
+          ["Arndt (wire-guided)", "Nylon loop snared over the bronchoscope guides blocker into bronchus; multiport adaptor", "5, 7, 9 Fr; needs roughly 4.5 mm, 7.0 mm and 8.0 mm ID tubes respectively", "Loop removal converts channel to suction/CPAP lumen; once removed, repositioning is harder"],
+          ["Cohen (tip-deflecting)", "Wheel at proximal end flexes the tip", "9 Fr; 8.0 mm tube for adult scope", "Torque control helps left-sided placement"],
+          ["Fuji Uniblocker", "Fixed angled tip (hockey-stick), torque-controlled shaft", "5 and 9 Fr", "Simple; stiff shaft"],
+          ["EZ-blocker", "Y-shaped bifurcated tip with two cuffs straddling the carina", "7 Fr; 7.0 mm tube or larger", "More stable; either lung can be blocked without repositioning"],
+          ["Fogarty embolectomy catheter", "Improvised, no lumen", "Various", "Historical/low-resource; high-pressure balloon, no deflation channel"]
+        ]
+      },
+      "list": [
+        "Use the largest single-lumen tube practical (8.0 mm) so scope and blocker fit together; lubricate both.",
+        "Position under vision with the cuff just below the carina in the target bronchus; inflate under vision (5 to 8 mL for adult main bronchus) until it just seals.",
+        "For faster collapse: ventilate with 100% oxygen beforehand, disconnect for a period of apnoea with the cuff deflated, then inflate; apply low suction to the channel.",
+        "Right-sided blockade often occludes the upper lobe orifice incompletely or herniates into the trachea: check after positioning; a herniated cuff in the trachea causes complete obstruction: deflate immediately if ventilation suddenly fails.",
+        "Tell the surgeon before stapling so the blocker is withdrawn."
+      ]
+    },
+    {
+      "h": "The difficult airway needing lung isolation: a strategy",
+      "p": [
+        "Difficult upper airway (limited mouth opening, cervical fixation, previous head and neck surgery or radiotherapy, distorted larynx) and difficult lower airway (tracheal deviation or compression, previous lobectomy, endobronchial tumour, descending aortic aneurysm compressing the left bronchus) both occur in thoracic patients. The first decision is how strong the indication for a DLT really is."
+      ],
+      "list": [
+        "**Step 1: assess both levels**: bedside airway assessment plus review of CT and any bronchoscopy for tracheobronchial anatomy and diameters.",
+        "**Step 2: secure the airway first** with a single-lumen tube using the safest technique: awake bronchoscopic or videolaryngoscopic intubation for anticipated difficulty; videolaryngoscopy asleep if mask ventilation is assured.",
+        "**Step 3a (preferred): bronchial blocker** through the single-lumen tube (oral, nasal or tracheostomy). No exchange needed at the end.",
+        "**Step 3b: exchange to DLT** when a DLT is strongly indicated (lavage, pus, bleeding, fistula, sleeve resection): deepen and paralyse, pre-oxygenate, pass a lubricated long exchange catheter through the tube to a measured depth, remove the tube, railroad the DLT over the catheter through its bronchial lumen under videolaryngoscopic vision with the tongue lifted, rotating if it holds up at the arytenoids, then confirm with capnography and bronchoscope. Oxygen can be insufflated through a hollow catheter but jetting is dangerous.",
+        "**Alternative: awake DLT** over a bronchoscope after topicalisation is described but technically demanding; a camera DLT or a DLT loaded on a long thin scope may help.",
+        "**Single-lumen tube advanced endobronchially** over the bronchoscope (or a purpose-made long endobronchial tube) is a simple rescue, especially for left-sided surgery needing right bronchial intubation in an emergency such as massive haemoptysis.",
+        "**SGA plus blocker** has been described for short procedures in patients where intubation is undesirable.",
+        "**At the end**: if post-operative ventilation is needed after a DLT in a difficult airway, either withdraw the DLT so the bronchial tip lies in the trachea and ventilate through both lumens (with ICU staff informed), or exchange to a single-lumen tube over an exchange catheter under videolaryngoscopy with the same precautions; airway oedema after long lateral surgery makes this exchange higher risk than the first."
+      ]
+    },
+    {
+      "h": "Tracheostomy and laryngectomy patients",
+      "list": [
+        "**Fresh tracheostomy (under 7 to 10 days)**: the tract is not mature; removing the tube risks losing the airway. Prefer oral intubation with tracheostomy tube removal under vision, or a blocker through the existing cuffed tube if it is large enough.",
+        "**Mature stoma**: options are (1) a bronchial blocker passed through a cuffed tracheostomy tube or a reinforced single-lumen tube placed in the stoma (blocker may also be passed alongside the tube); (2) a small or short DLT through the stoma (conventional DLTs are too long and curved the wrong way; purpose-made tracheostomy DLTs such as the Naruke design exist); (3) oral DLT or tube after temporarily removing the tracheostomy tube if the upper airway is patent; (4) endobronchial advancement of a single-lumen tube through the stoma.",
+        "**Laryngectomy**: stoma route only; blocker through a reinforced tube is the usual answer.",
+        "The trachea below a stoma is short: endobronchial placement and cuff herniation at the stoma are common; fix tubes securely and re-check with the bronchoscope after positioning."
+      ]
+    },
+    {
+      "h": "Physiology and management of hypoxaemia during one-lung ventilation (brief)",
+      "list": [
+        "Shunt through the non-ventilated lung is limited by hypoxic pulmonary vasoconstriction, gravity in the lateral position, surgical compression and ligation; typical shunt 20 to 30%.",
+        "Protective one-lung ventilation: tidal volume 4 to 6 mL/kg predicted body weight, PEEP 5 to 10 cmH2O, recruitment, FiO2 titrated, permissive hypercapnia, plateau pressure limited.",
+        "**Hypoxaemia algorithm**: FiO2 1.0; check tube position with bronchoscope; suction; recruitment and PEEP to dependent lung; CPAP 2 to 5 cmH2O or oxygen insufflation to the non-dependent lung (possible with a DLT, limited with a blocker); intermittent two-lung ventilation; ask the surgeon to clamp the pulmonary artery in pneumonectomy; optimise cardiac output and haemoglobin.",
+        "Predictors of desaturation: right-sided surgery, normal pre-operative spirometry (less auto-PEEP), low PaO2 on two-lung ventilation, supine position, high perfusion to the operative lung."
+      ]
+    },
+    {
+      "h": "Whole-lung lavage as a worked example",
+      "p": [
+        "Pulmonary alveolar proteinosis is accumulation of surfactant lipoprotein in alveoli, most often autoimmune (anti-GM-CSF antibodies impairing macrophage clearance). Whole-lung lavage under general anaesthesia remains the standard treatment for symptomatic disease; inhaled GM-CSF is an emerging alternative. It is the purest test of lung isolation: litres of saline are instilled into one lung while the other, itself diseased, sustains the patient."
+      ],
+      "list": [
+        "**Pre-operative**: severity (resting PaO2, exercise desaturation, CT 'crazy paving'), which lung is worse (lavage that first; the second lung 1 to 2 weeks later, though bilateral sequential lavage is done in some centres), echocardiography, ICU bed, discuss ECMO for those unable to tolerate one-lung ventilation.",
+        "**Airway**: left DLT of the largest appropriate size, position confirmed bronchoscopically supine and again after positioning; cuff seal tested (for example by sustained pressure with the other lumen under water or by absence of bubbles); the bronchial cuff is the only barrier to drowning the ventilated lung.",
+        "**Position**: supine, or lateral with the lavaged lung dependent (protects the ventilated lung from spill but worsens V/Q) or non-dependent (better oxygenation, greater spill risk); many use supine or slight tilt.",
+        "**Anaesthesia**: TIVA, relaxant, arterial line, temperature monitoring, FiO2 1.0; degas the lung to be lavaged with oxygen so the saline reaches alveoli.",
+        "**Lavage**: warmed (37 degrees C) isotonic saline run in by gravity from about 30 cm above the mid-axillary line in aliquots of about 500 to 1,000 mL, then drained by gravity with chest percussion or physiotherapy; repeat until effluent changes from milky to clear, typically 10 to 20 L or more in total; chart volume in and out for every cycle (retained volume should be small and stable).",
+        "**Physiology during cycles**: during **filling**, alveolar pressure in the lavaged lung compresses its vessels and diverts blood to the ventilated lung, so oxygenation improves; during **drainage**, perfusion returns to the non-ventilated lung and shunt and hypoxaemia peak.",
+        "**Leak past the cuff**: bubbles in the lavage effluent, fluid in the ventilated lumen, rising airway pressure, falling saturation and compliance: stop instillation, put the lavaged lung dependent and head-down, drain and suction both sides, re-check the tube with the bronchoscope, re-establish isolation or abandon.",
+        "**End**: suction thoroughly, re-expand with recruitment, two-lung ventilation; most patients can be extubated after a period of ventilation in theatre or ICU; hypothermia, hydropneumothorax and pulmonary oedema are recognised complications.",
+        "**Difficult airway variant**: if a DLT cannot be placed, lavage through a bronchial blocker with segmental lavage by bronchoscope, or under VV-ECMO."
+      ]
+    },
+    {
+      "h": "Indian context and service points",
+      "list": [
+        "Tuberculosis sequelae (destroyed lung, bronchiectasis, aspergilloma with haemoptysis) and empyema make protective isolation a commoner indication than in Western series; distorted bronchial anatomy is frequent, so review imaging and have a paediatric bronchoscope.",
+        "Many centres lack small-diameter bronchoscopes; a 4 mm scope fits 37 Fr and above; single-use scopes of 3.8 mm or less are an affordable solution.",
+        "Blockers are single-use and costly; DLTs are cheaper and more familiar: this influences the realistic strategy for a difficult airway and should be stated.",
+        "Train residents on a bronchial tree model or simulator to recognise the carina, right upper lobe and left bifurcation before clinical use."
+      ]
+    }
+  ],
+  "pearls": [
+    "Right upper lobe has three segmental orifices: the bronchoscopic landmark that tells you which side you are on.",
+    "In a difficult airway the default is single-lumen tube plus bronchial blocker; say why a DLT would be worth an exchange (lavage, pus, blood).",
+    "Exchange catheters: long enough (83 cm), not too deep (about 25 cm), tube railroaded under videolaryngoscopy; perforation and barotrauma are the feared complications.",
+    "In whole-lung lavage hypoxaemia is worst during drainage, best during filling: a classic 'explain why' question.",
+    "Sudden total inability to ventilate with a blocker in situ: the cuff has herniated into the trachea; deflate it."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults (general principles applied to DLT placement)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "DAS guidelines for awake tracheal intubation in adults", "year": "2020", "url": "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/" },
+    { "name": "DAS extubation guidelines (airway exchange catheter use)", "year": "2012", "url": "https://das.uk.com/guidelines/das-extubation-guidelines1/" }
+  ],
+  "videos": [
+    { "title": "Double lumen tube placement and fibreoptic confirmation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=double+lumen+tube+placement+fibreoptic+bronchoscopy+confirmation", "kind": "search" },
+    { "title": "Bronchial blocker placement (Arndt, EZ-blocker)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=bronchial+blocker+placement+Arndt+EZ-blocker+one+lung+ventilation", "kind": "search" }
+  ],
+  "reading": [
+    "Campos JH. Lung isolation techniques for patients with difficult airway. Curr Opin Anaesthesiol 2010",
+    "Slinger P (ed). Principles and Practice of Anesthesia for Thoracic Surgery: chapters on lung isolation and on the difficult airway",
+    "Miller's Anesthesia: chapter on anesthesia for thoracic surgery",
+    "Narayanaswamy M et al. Choosing a lung isolation device for thoracic surgery: a randomized trial of three bronchial blockers versus double-lumen tubes. Anesth Analg 2009",
+    "BJA Education articles on one-lung ventilation and on whole lung lavage; thoracic-anesthesia.com online bronchoscopy simulator"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare a double-lumen tube with a bronchial blocker for lung isolation. When would you prefer each?",
+      "framework": "Describe each, then compare on placement, quality of isolation, access to lung, stability, post-op, then give indications.",
+      "answer": [
+        "A double-lumen tube has tracheal and bronchial lumens with two cuffs, allowing each lung to be ventilated, collapsed, suctioned or given CPAP independently. A bronchial blocker is a balloon-tipped catheter passed through or beside a single-lumen tube and positioned bronchoscopically.",
+        "Placement: the DLT is quicker in a normal airway; blockers take longer and depend on a bronchoscope.",
+        "Isolation: the DLT gives faster, more reliable collapse and better protection from pus or blood; the blocker's small channel deflates the lung slowly and its seal is less dependable.",
+        "Access: only the DLT allows suction, bronchoscopy and ventilation of the operative lung and easy switching between one- and two-lung ventilation.",
+        "Stability: blockers dislodge more often, especially on the right.",
+        "Trauma and post-operative course: DLTs cause more sore throat and hoarseness and must be exchanged if ventilation continues; with a blocker the single tube simply stays.",
+        "I prefer a DLT for absolute indications such as lavage, haemoptysis, empyema or fistula, and for most elective lung resection in a normal airway.",
+        "I prefer a blocker in a difficult airway, nasal intubation or tracheostomy, small patients and children, when post-operative ventilation is planned, when an already intubated patient needs isolation, and for selective lobar blockade in those who cannot tolerate one-lung ventilation."
+      ],
+      "pitfalls": ["Saying blockers are 'inferior' without context", "Not mentioning bronchoscopic confirmation"],
+      "followups": ["Why a left DLT for right-sided surgery?", "How do you speed lung collapse with a blocker?", "Describe the EZ-blocker"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you confirm correct placement of a left-sided double-lumen tube?",
+      "framework": "Clinical sequence, then bronchoscopic views through each lumen, then when to re-check and common malpositions.",
+      "answer": [
+        "Clinical: inflate the tracheal cuff and confirm bilateral ventilation and capnography; inflate the bronchial cuff with 1 to 2 mL; clamp the tracheal limb and confirm left-sided ventilation only, then clamp the bronchial limb and confirm right-sided only. Auscultation alone misses a substantial proportion of malpositions.",
+        "Bronchoscopy through the tracheal lumen: I identify the carina, see the bronchial limb entering the left main bronchus with the proximal edge of the blue cuff just below the carina and not herniating, and look down the right main bronchus to identify the right upper lobe orifice with its three segments, confirming sides.",
+        "Bronchoscopy through the bronchial lumen: I see the left upper and lower lobe division with the tip clear of it, so the upper lobe is not obstructed.",
+        "I note the depth at the teeth, secure the tube, and repeat the bronchoscopy after lateral positioning because the tube commonly moves outward by about a centimetre with head and neck movement.",
+        "Malpositions: too deep (tracheal lumen opens in the left bronchus or bronchial tip beyond the upper lobe), too shallow (cuff herniating over the carina, high pressures), or in the right main bronchus.",
+        "Intra-operatively I re-check if airway pressure rises, saturation falls, or the lung fails to collapse."
+      ],
+      "pitfalls": ["Relying on auscultation", "Not re-checking after positioning"],
+      "followups": ["What scope size fits a 35 Fr DLT?", "How is a right DLT confirmed?", "What bronchial cuff volume is acceptable?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 60-year-old man who had radiotherapy for oral cancer, with mouth opening of 2 cm and a stiff neck, is listed for right upper lobectomy by VATS. How will you provide lung isolation?",
+      "framework": "Assess upper and lower airway, secure airway awake, choose blocker versus exchange, describe conduct and end-of-case plan.",
+      "answer": [
+        "He has an anticipated difficult upper airway from post-radiation fibrosis and trismus; a DLT of 39 Fr is unlikely to pass a 2 cm opening safely. I would review the CT for tracheobronchial anatomy and discuss requirements with the surgeon.",
+        "Airway first: awake tracheal intubation, by flexible bronchoscope via the nose or mouth, with a single-lumen tube of 7.5 to 8.0 mm if the nasal passage allows (oral preferred for size), following the DAS awake intubation approach of oxygenation, topicalisation, minimal sedation and a two-point check.",
+        "Lung isolation: a bronchial blocker through the single-lumen tube. For right-sided surgery I would choose an EZ-blocker or an Arndt blocker positioned bronchoscopically in the right main bronchus, aware that the right upper lobe orifice is close to the carina and that blocker stability on the right is poorer.",
+        "To aid collapse: ventilate with 100% oxygen, apnoea before cuff inflation, suction on the blocker channel, and ask the surgeon for patience and gentle CO2 insufflation if they use it.",
+        "I keep a bronchoscope in theatre throughout, re-check after lateral positioning, and warn the surgeon before stapling the bronchus so the blocker is withdrawn.",
+        "If collapse is inadequate and a DLT becomes essential, the fallback is exchange to a 35 Fr DLT over a long exchange catheter under videolaryngoscopy, which in this patient is hazardous and I would rather accept intermittent apnoea or lobar techniques.",
+        "At the end I deflate and remove the blocker and extubate awake when fully reversed, following the DAS at-risk extubation approach, since re-intubation would be difficult."
+      ],
+      "pitfalls": ["Planning a primary DLT asleep", "Forgetting the extubation plan", "No discussion with surgeon about collapse quality"],
+      "followups": ["Which blocker would fit a nasal 7.0 tube?", "What if he had a tracheostomy?", "How would you manage hypoxaemia on one-lung ventilation with a blocker?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "You have intubated with a single-lumen tube after a difficult laryngoscopy and now need a double-lumen tube. Describe how you would exchange the tube safely.",
+      "framework": "Reconsider need, preparation, steps, precautions and complications, failure plan.",
+      "answer": [
+        "First I reconsider whether a blocker would serve, because tube exchange in a known difficult airway carries risk of losing the airway.",
+        "If a DLT is essential: ensure deep anaesthesia and full neuromuscular blockade, pre-oxygenate with FiO2 1.0, suction the pharynx, have a second anaesthetist, videolaryngoscope, smaller DLT and the original tube ready.",
+        "Choose an exchange catheter long enough for a DLT (at least 83 cm), 11 Fr for a 35 or 37 Fr tube or 14 Fr for 39 or 41 Fr, with a soft tip, and check that it slides through the bronchial lumen beforehand.",
+        "Insert the lubricated catheter through the existing tube matching the centimetre markings, to no more than about 24 to 26 cm at the teeth, never against resistance.",
+        "Insert the videolaryngoscope to lift the tongue and view the glottis, withdraw the single-lumen tube over the catheter, and railroad the DLT over the catheter via its bronchial lumen, rotating it if it catches at the arytenoids.",
+        "Remove the catheter once the bronchial tip is through the cords, advance and rotate the DLT, inflate the tracheal cuff, confirm capnography, then position with the bronchoscope.",
+        "Complications: failure to pass with loss of the airway, perforation of the tracheobronchial tree by the catheter, barotrauma if oxygen is jetted through it, aspiration and hypoxia.",
+        "If the DLT will not pass: re-insert the single-lumen tube over the catheter and use a blocker."
+      ],
+      "pitfalls": ["Blind exchange without laryngoscopy", "Catheter too deep", "Jet ventilation through the catheter"],
+      "followups": ["What depth is safe and why?", "Would you exchange back at the end of surgery?", "What are camera double-lumen tubes?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "Our pulmonologists have asked you to anaesthetise a patient with pulmonary alveolar proteinosis for whole-lung lavage. How would you conduct it?",
+      "framework": "Disease and indication, pre-op, isolation, lavage cycles with physiology, complications especially leak, recovery.",
+      "answer": [
+        "Alveolar proteinosis fills alveoli with surfactant material because of impaired macrophage clearance, usually autoimmune; lavage physically washes it out and is indicated for symptomatic hypoxaemia.",
+        "Pre-operatively I assess resting and exertional oxygenation, CT, echo, and decide with the physician which lung is worse; that lung is lavaged first so the better lung supports the patient. I book ICU and discuss ECMO back-up if resting hypoxaemia is severe.",
+        "Standard monitoring plus arterial line and temperature probe; TIVA with relaxant; pre-oxygenation.",
+        "A left double-lumen tube of generous size is placed and its position and seal confirmed with the bronchoscope supine and after final positioning; I keep the scope in theatre.",
+        "The lung to be lavaged is denitrogenated with 100% oxygen, then disconnected to a Y-system: warmed saline runs in by gravity in aliquots of about 500 to 1,000 mL, then drains to a collection bottle with chest physiotherapy; cycles are repeated until the milky effluent runs clear, often 10 to 20 litres, with a running balance of volumes.",
+        "I anticipate oxygenation to improve during filling, as raised alveolar pressure diverts blood to the ventilated lung, and to fall during drainage as perfusion returns to the non-ventilated lung; I manage this with FiO2 1.0, PEEP to the ventilated lung and by shortening the drain phase if needed.",
+        "The critical complication is spill past the bronchial cuff: bubbles in the effluent, fluid appearing in the ventilated side, falling compliance and saturation. I stop, position lavaged lung down with head-down tilt, drain and suction both lungs, and re-check the tube.",
+        "At the end I suction, recruit and resume two-lung ventilation, warm the patient, and either extubate after a period of ventilation or exchange to a single-lumen tube for a few hours in ICU; the other lung is done at a later sitting."
+      ],
+      "pitfalls": ["Not explaining why oxygenation changes with fill and drain", "Inadequate confirmation of cuff seal", "Cold saline"],
+      "followups": ["Which position would you choose and why?", "What if he cannot tolerate one-lung ventilation at all?", "How would you do this if a DLT could not be placed?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A ventilated ICU patient with a tracheostomy develops massive haemoptysis from the left lung. How can you protect the right lung?",
+      "framework": "Immediate measures, then isolation options through a tracheostomy, then definitive treatment.",
+      "answer": [
+        "Immediate: FiO2 1.0, position bleeding (left) side down, suction, call for help, resuscitate and correct coagulopathy, alert interventional radiology and thoracic surgery.",
+        "Isolation options through the tracheostomy: the quickest is to pass a bronchoscope and guide a bronchial blocker (Arndt or Fogarty catheter if nothing else) into the left main bronchus through or alongside the tracheostomy tube and inflate it to tamponade and isolate.",
+        "Alternatively replace the tracheostomy tube with a cuffed reinforced tracheal tube through the stoma, if the tract is mature, and advance it into the right main bronchus under bronchoscopic guidance to ventilate the good lung, accepting possible right upper lobe occlusion.",
+        "A double-lumen tube via the stoma is difficult with standard tubes; a short tracheostomy DLT is rarely available; an oral DLT after removing the tracheostomy tube is an option only if the upper airway is normal and blood allows a view.",
+        "Blood obscures flexible bronchoscopy; rigid bronchoscopy by a surgeon with iced saline or topical vasoconstrictor may be needed.",
+        "Definitive control: bronchial artery embolisation, or surgery; tranexamic acid as adjunct."
+      ],
+      "pitfalls": ["Bleeding side up", "Trying a standard DLT through the stoma", "Forgetting definitive treatment"],
+      "followups": ["How does a patient die from haemoptysis?", "How would you manage if the tracheostomy were two days old?", "What size scope passes with a 7 Fr blocker in an 8.0 tube?"]
+    }
+  ]
+}

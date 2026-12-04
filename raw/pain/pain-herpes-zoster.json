@@ -1,0 +1,243 @@
+{
+  "id": "pain-herpes-zoster",
+  "domain": "pain",
+  "order": 20,
+  "title": "Herpes zoster and post-herpetic neuralgia",
+  "priority": "should",
+  "summary": "Treat acute zoster with antivirals within 72 hours and effective analgesia, know what does and does not prevent post-herpetic neuralgia (vaccination does; antivirals and steroids do not reliably), and manage established PHN with first-line neuropathic agents, topicals and selected interventions.",
+  "highYield": [
+    "Herpes zoster = reactivation of latent varicella-zoster virus in a dorsal root or cranial nerve ganglion as cell-mediated immunity wanes. Lifetime risk about 1 in 3. Thoracic dermatomes are commonest, then ophthalmic (V1).",
+    "**PHN** = pain persisting **3 months or more** after rash onset (ICD-11). Zoster-associated pain is a continuum: acute herpetic neuralgia (first 30 days), subacute (30-90 days), PHN.",
+    "**Risk factors for PHN**: older age (the dominant factor), severe prodromal or acute pain, severe rash, ophthalmic involvement, immunosuppression, diabetes.",
+    "**Antivirals within 72 hours of rash**: aciclovir 800 mg five times daily, **valaciclovir 1 g three times daily**, or famciclovir 500 mg three times daily, each for 7 days. They hasten healing and reduce acute pain; a Cochrane review found they do **not** significantly reduce PHN incidence.",
+    "**Corticosteroids** do not prevent PHN (Cochrane). **Zoster ophthalmicus** (Hutchinson's sign: vesicles on the tip of the nose, nasociliary nerve) needs urgent ophthalmology; **Ramsay Hunt syndrome** = facial palsy with ear vesicles.",
+    "**Recombinant zoster vaccine (Shingrix)**: non-live gE subunit with AS01B adjuvant, 2 intramuscular doses 2-6 months apart; efficacy about 97% (ZOE-50) and about 90% in those 70 and over (ZOE-70); also prevents PHN. **Launched in India in April 2023** for adults 50 and over; not in the national programme.",
+    "The live vaccine (Zostavax; Shingles Prevention Study: zoster reduced by about 51%, PHN by about 67%) is contraindicated in immunosuppression and has been superseded.",
+    "**PHN treatment**: gabapentinoids, TCAs, SNRIs first line; **lidocaine 5% plaster and capsaicin 8% patch** are particularly suited to the elderly with localised allodynia; opioids and tramadol third line (NeuPSIG 2025).",
+    "**Interventions**: a single epidural steroid injection gives only brief benefit (PINE study, Lancet 2006); repeated paravertebral or epidural blocks in the acute phase reduced PHN in two RCTs; pulsed RF of the DRG or intercostal nerves and SCS for refractory PHN; intrathecal methylprednisolone is **not** recommended."
+  ],
+  "deep": [
+    {
+      "h": "Pathology and clinical course",
+      "list": [
+        "After primary varicella the virus lies latent in sensory ganglia. Reactivation produces haemorrhagic inflammation and necrosis of the ganglion, with neuronal loss extending into the dorsal horn and along the peripheral nerve; this structural damage is the substrate of PHN.",
+        "**Prodrome** of dermatomal pain, itch or paraesthesia for 2-4 days (may mimic myocardial infarction, cholecystitis, renal colic), then grouped vesicles on an erythematous base, unilateral, not crossing the midline; crusting by 7-10 days; healing in 2-4 weeks.",
+        "**Zoster sine herpete**: dermatomal pain without rash.",
+        "**Complications**: PHN, secondary bacterial infection, ophthalmic (keratitis, uveitis, acute retinal necrosis), Ramsay Hunt syndrome, motor neuropathy (segmental paresis, including phrenic), myelitis, encephalitis, vasculopathy and stroke, disseminated zoster in the immunosuppressed.",
+        "Zoster in a young adult should prompt HIV testing and a search for immunosuppression."
+      ]
+    },
+    {
+      "h": "Acute management",
+      "table": {
+        "head": ["Aim", "Treatment", "Notes"],
+        "rows": [
+          ["Antiviral", "Valaciclovir 1 g 8-hourly, famciclovir 500 mg 8-hourly, or aciclovir 800 mg five times daily for 7 days", "Start within 72 h of rash; still start later if new vesicles are forming, in ophthalmic zoster, or in the immunosuppressed. Reduce dose in renal impairment. IV aciclovir 10 mg/kg 8-hourly for disseminated, CNS or severe ophthalmic disease."],
+          ["Analgesia", "Paracetamol, NSAID; short course of opioid (tramadol, morphine) for severe pain", "Good acute pain control is humane; whether it prevents PHN is unproven"],
+          ["Neuropathic agents", "Gabapentin or pregabalin, or low-dose amitriptyline or nortriptyline", "One small trial (Bowsher 1997) found amitriptyline 25 mg for 90 days from onset halved pain prevalence at 6 months; a single-dose gabapentin study reduced acute pain; neither is definitive"],
+          ["Topical", "Calamine, cool compresses; lidocaine plaster only on intact skin after healing", "No topical antivirals"],
+          ["Corticosteroid", "Prednisolone short course in selected immunocompetent patients with severe pain; Ramsay Hunt syndrome", "Modest acute benefit; no effect on PHN"],
+          ["Nerve blocks", "Paravertebral, epidural, intercostal, stellate (face) with local anaesthetic, with or without steroid", "Excellent acute relief; evidence for PHN prevention only with repeated or continuous techniques"]
+        ]
+      },
+      "p": [
+        "Infection control: lesions are infectious to non-immune contacts (causing varicella) until crusted; cover the rash; non-immune pregnant staff and immunosuppressed patients should avoid contact; disseminated zoster needs airborne and contact precautions."
+      ]
+    },
+    {
+      "h": "Preventing PHN: what the evidence says",
+      "list": [
+        "**Vaccination** is the only intervention with strong evidence.",
+        "**Antivirals**: Cochrane review (Chen et al. 2014) found oral aciclovir did not significantly reduce the incidence of PHN; data for valaciclovir and famciclovir were insufficient. They are still given for acute benefit.",
+        "**Corticosteroids**: Cochrane review found no reduction in PHN.",
+        "**Single epidural steroid plus local anaesthetic** (PINE study, van Wijck et al., Lancet 2006, 598 patients over 50): modest reduction in pain at 1 month, no effect on PHN at 3 or 6 months.",
+        "**Repeated or continuous blocks**: Pasqualucci et al. (2000) found repeated epidural bupivacaine plus methylprednisolone over 7-21 days superior to IV aciclovir plus prednisolone for pain at 1 year; Ji et al. (Anesth Analg 2009) found four paravertebral injections over a week reduced PHN at 3, 6 and 12 months. Both are single-centre and not blinded to the standard now expected; resource-intensive.",
+        "Reasonable position: offer early neuraxial or paravertebral block to older patients with severe acute pain not controlled by drugs, primarily for acute relief."
+      ]
+    },
+    {
+      "h": "Vaccination",
+      "table": {
+        "head": ["Feature", "Recombinant zoster vaccine (RZV, Shingrix)", "Live zoster vaccine (ZVL, Zostavax)"],
+        "rows": [
+          ["Type", "Glycoprotein E subunit plus AS01B adjuvant, non-live", "Live attenuated Oka strain, high titre"],
+          ["Schedule", "2 doses IM, 2-6 months apart", "Single SC dose"],
+          ["Efficacy against zoster", "About 97% in adults 50 and over (ZOE-50, NEJM 2015); about 90% in those 70 and over (ZOE-70, NEJM 2016)", "About 51% (Shingles Prevention Study, Oxman, NEJM 2005); wanes with age and time"],
+          ["Efficacy against PHN", "About 90%", "About 67%"],
+          ["Immunosuppressed", "Can be given; recommended from age 18-19 in immunocompromised adults in several countries", "Contraindicated"],
+          ["Reactogenicity", "Injection-site pain, myalgia, fatigue, fever for 1-3 days are common", "Mild"],
+          ["Durability", "Protection demonstrated for at least 10 years in follow-up studies", "Wanes substantially by 5-8 years"]
+        ]
+      },
+      "list": [
+        "India: Shingrix was launched by GSK in April 2023 for adults aged 50 and over; it is available privately, is costly, and is not part of the Universal Immunisation Programme. An Indian phase 3 immunogenicity and safety study in adults 50 and over has been published (Vaccine 2025).",
+        "Give it to patients who have already had zoster (after the acute episode has resolved) and to those previously given the live vaccine.",
+        "Pain clinic relevance: advise vaccination to older and immunosuppressed patients, and before starting planned immunosuppression where possible.",
+        "Childhood varicella vaccination reduces later zoster in vaccinees."
+      ]
+    },
+    {
+      "h": "Established PHN: features and drug treatment",
+      "list": [
+        "Three components: constant burning or aching, paroxysmal lancinating pain, and **allodynia** (often the most disabling: patients cannot tolerate clothing). Itch may predominate, especially on the face.",
+        "Two broad phenotypes (Fields, Rowbotham): 'irritable nociceptor' with preserved sensation and marked allodynia (responds to topical lidocaine and capsaicin), and 'deafferentation' with profound sensory loss.",
+        "**First line** (NeuPSIG 2025): gabapentin 1200-3600 mg/day, pregabalin 150-600 mg/day, amitriptyline or nortriptyline 10-75 mg at night in the elderly, duloxetine. Start low and titrate slowly: falls, confusion and anticholinergic effects are the limiting problems in this age group; adjust gabapentinoids for renal function.",
+        "**Topical**: lidocaine 5% plaster, up to three plasters for 12 hours on, 12 hours off, on intact skin; capsaicin 8% patch applied by trained staff for 60 minutes after topical anaesthesia, repeated at about 3 months; low-concentration capsaicin cream.",
+        "**Third line**: tramadol, tapentadol, strong opioids with careful selection; subcutaneous botulinum toxin A in the painful area has small positive RCTs.",
+        "Combination (gabapentin plus nortriptyline; gabapentin plus morphine, Gilron NEJM 2005) is more effective than either alone at lower doses.",
+        "Address sleep, mood and social isolation; TENS is harmless and sometimes helpful."
+      ]
+    },
+    {
+      "h": "Interventions for refractory PHN",
+      "list": [
+        "**Peripheral and neuraxial blocks** (intercostal, paravertebral, erector spinae plane, epidural) with local anaesthetic and steroid: short-term relief; evidence low quality.",
+        "**Pulsed radiofrequency** of the DRG or intercostal nerves: several RCTs, mostly from China, show reductions in pain and analgesic use for up to 6 months; non-destructive and repeatable.",
+        "**Sympathetic blocks** (stellate for face, thoracic or lumbar): more useful in acute zoster than established PHN.",
+        "**Spinal cord stimulation and DRG stimulation**: case series support use in refractory thoracic PHN; short-term (temporary) SCS in subacute zoster pain is reported.",
+        "**Subcutaneous or peripheral nerve field stimulation** for trigeminal and thoracic PHN.",
+        "**Intrathecal methylprednisolone**: Kotani et al. (NEJM 2000) reported dramatic benefit; this was never replicated, and a later replication attempt (Rijsdijk et al. 2013) was stopped early for lack of efficacy and safety concerns. Methylprednisolone acetate contains preservatives and risks arachnoiditis. Not recommended.",
+        "**Neuroablation** (conventional RF of DRG, DREZ lesioning, alcohol or phenol neurolysis) is generally avoided because the nerve is already deafferented and pain may worsen.",
+        "A systematic review of interventional treatments (Aggarwal et al. 2020) concluded that evidence is mostly low quality, with the most support for pulsed RF and for early nerve blocks."
+      ]
+    },
+    {
+      "h": "Special sites",
+      "list": [
+        "**Herpes zoster ophthalmicus**: V1; Hutchinson's sign predicts ocular involvement; antivirals, urgent ophthalmology, topical steroids only under ophthalmic supervision. Trigeminal PHN is among the most refractory; supraorbital nerve blocks, pulsed RF and stimulation are options.",
+        "**Ramsay Hunt syndrome**: geniculate ganglion; facial palsy, ear pain and vesicles, vertigo, hearing loss; antiviral plus prednisolone; poorer recovery than Bell's palsy.",
+        "**Sacral zoster**: urinary retention and constipation.",
+        "**Motor zoster**: limb weakness or abdominal wall pseudohernia; usually recovers.",
+        "**Immunosuppressed patients**: prolonged, disseminated or visceral disease; IV aciclovir; aciclovir-resistant strains need foscarnet."
+      ]
+    }
+  ],
+  "pearls": [
+    "The honest summary: antivirals treat the rash and acute pain; only vaccination reliably prevents PHN.",
+    "Never offer intrathecal methylprednisolone for PHN: an unreplicated trial and a real risk of arachnoiditis.",
+    "In an 80-year-old with PHN and allodynia, a lidocaine plaster is a better first step than amitriptyline.",
+    "Prodromal thoracic zoster is a classic cause of unexplained unilateral chest or abdominal pain: look at the skin again in 48 hours.",
+    "Adjust aciclovir, valaciclovir and gabapentinoid doses for renal function; aciclovir neurotoxicity in the elderly with renal impairment mimics encephalitis.",
+    "Shingrix is non-live, so it can be given to immunosuppressed patients; the old live vaccine cannot."
+  ],
+  "guidelines": [
+    { "name": "NeuPSIG revised recommendations for neuropathic pain pharmacotherapy and non-invasive neuromodulation (Lancet Neurology)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40252663/" },
+    { "name": "GSK India press release: launch of Shingrix in India for adults aged 50 years and above", "year": "2023", "url": "https://india-pharma.gsk.com/en-in/media/press-releases/gsk-launches-shingrix-in-india-a-vaccine-for-the-prevention-of-shingles-in-adults-aged-50-years-and-above/" },
+    { "name": "IASP classification of chronic neuropathic pain for ICD-11 (defines post-herpetic neuralgia as pain 3 months or more after zoster)", "year": "2019", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6310153/" }
+  ],
+  "videos": [
+    { "title": "Herpes zoster and post-herpetic neuralgia management lecture (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=post+herpetic+neuralgia+management+lecture+pain+medicine", "kind": "search" },
+    { "title": "Ultrasound-guided thoracic paravertebral and erector spinae block for zoster pain (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+thoracic+paravertebral+block+herpes+zoster+pain", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Postherpetic Neuralgia",
+    "Aggarwal A et al. Post-herpetic neuralgia: a systematic review of current interventional pain management strategies (open access on PMC, 2020)",
+    "Johnson RW, Rice ASC. Postherpetic neuralgia. N Engl J Med 2014",
+    "Wall and Melzack's Textbook of Pain: chapter on herpes zoster and post-herpetic neuralgia",
+    "BJA Education or WFSA Anaesthesia Tutorial of the Week articles on post-herpetic neuralgia"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 1,
+      "q": "A 72-year-old diabetic man presents on day 2 of a right T5 vesicular rash with severe burning pain. How will you manage him?",
+      "framework": "Confirm, antiviral, analgesic ladder with neuropathic agent, consider block, complications and counselling, follow-up.",
+      "answer": [
+        "This is acute herpes zoster in a patient at high risk of post-herpetic neuralgia: older age, diabetes, severe acute pain.",
+        "Start valaciclovir 1 g three times daily for 7 days, adjusted to renal function, as he is within 72 hours.",
+        "Analgesia: regular paracetamol, cautious NSAID given diabetes and renal function, and a short course of tramadol or low-dose morphine for severe pain.",
+        "Add a neuropathic agent early: gabapentin or pregabalin titrated slowly, or nortriptyline 10 mg at night.",
+        "If pain remains severe, I would offer an ultrasound-guided thoracic paravertebral or erector spinae plane block or a thoracic epidural with local anaesthetic and steroid, repeated over a week if helpful.",
+        "Skin care, cover lesions, avoid contact with non-immune pregnant women and immunosuppressed people until crusted; check glucose if steroids are used.",
+        "Review at 1-2 weeks and 3 months; I would be honest that none of these reliably prevents PHN and advise recombinant zoster vaccination after recovery."
+      ],
+      "pitfalls": ["Claiming antivirals or steroids prevent PHN", "Full-dose amitriptyline in an elderly diabetic", "Forgetting renal dose adjustment"],
+      "followups": ["What if he presents on day 6?", "What did the PINE study show?", "Is he infectious?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the evidence for preventing post-herpetic neuralgia?",
+      "framework": "Go through vaccine, antivirals, steroids, neuropathic drugs, blocks; give a bottom line.",
+      "answer": [
+        "Vaccination is the only strongly evidence-based measure. The recombinant vaccine showed about 97% efficacy against zoster in ZOE-50 and about 90% in those over 70 in ZOE-70, with a corresponding fall in PHN; the older live vaccine reduced PHN by about two thirds.",
+        "Antivirals shorten the rash and reduce acute pain, but the Cochrane review found no significant reduction in PHN incidence.",
+        "Corticosteroids do not prevent PHN.",
+        "Early amitriptyline halved pain at 6 months in one small trial; gabapentinoids have not been shown to prevent PHN.",
+        "A single epidural steroid injection in the PINE trial reduced pain at one month only.",
+        "Repeated epidural or paravertebral blocks during the acute phase reduced PHN in two randomised trials, but these were single-centre and unblinded.",
+        "So I vaccinate where possible, treat acute zoster energetically for its own sake, and offer repeated blocks to high-risk patients with severe acute pain."
+      ],
+      "pitfalls": ["Presenting repeated nerve blocks as proven prevention", "Not knowing the vaccine trial names"],
+      "followups": ["Who should receive Shingrix?", "Can a patient who has had zoster be vaccinated?", "Why is Zostavax contraindicated in immunosuppression?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An 80-year-old woman has had left T8 post-herpetic neuralgia for 8 months. She cannot bear her blouse touching the area. Amitriptyline made her confused and pregabalin caused falls. What next?",
+      "framework": "Characterise phenotype, move to topical agents, cautious alternatives, interventions, non-drug measures.",
+      "answer": [
+        "She has allodynia-dominant PHN with intolerance to two first-line systemic drugs, common at her age.",
+        "Topical therapy is the logical next step: lidocaine 5% plaster over the area, up to three plasters for 12 hours on and 12 off; NeuPSIG 2025 supports topicals early in frail patients.",
+        "If inadequate, capsaicin 8% patch in clinic for 60 minutes after topical anaesthesia, with cooling and short-acting analgesia for application pain.",
+        "Systemic alternatives at very low doses: nortriptyline 10 mg, duloxetine 30 mg, or gabapentin 100 mg at night with slow titration and renal dosing.",
+        "Interventions: ultrasound-guided intercostal or erector spinae block as a trial, then pulsed radiofrequency of the intercostal nerves or DRG; subcutaneous botulinum toxin is another option.",
+        "I would avoid neurolysis and intrathecal steroid.",
+        "Support: protective clothing layers, TENS, sleep and mood assessment, falls review with the physician."
+      ],
+      "pitfalls": ["Escalating to opioids first in a frail patient with falls", "Offering alcohol neurolysis of intercostal nerves"],
+      "followups": ["How does high-concentration capsaicin work?", "What is the evidence for pulsed RF in PHN?", "Would you consider spinal cord stimulation?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Tell me about zoster vaccines. Would you recommend one to your pain clinic patients in India?",
+      "framework": "Two vaccines, trial data, schedule and eligibility, Indian availability and constraints, your policy.",
+      "answer": [
+        "There are two vaccines. The live attenuated vaccine reduced zoster by about half and PHN by about two thirds in the Shingles Prevention Study but wanes and is contraindicated in immunosuppression.",
+        "The recombinant adjuvanted subunit vaccine, Shingrix, is non-live, given as two intramuscular doses 2-6 months apart.",
+        "ZOE-50 showed about 97% efficacy in adults over 50 and ZOE-70 about 90% in those over 70, with protection sustained for at least a decade in follow-up.",
+        "It can be given to immunocompromised adults and to those with previous zoster.",
+        "It has been available in India since April 2023 for adults aged 50 and over, privately; cost is the main barrier and it is not in the national programme.",
+        "Side effects are local pain, myalgia and fever for a day or two.",
+        "Yes, I would recommend it to patients over 50, especially diabetics, those with cancer or on immunosuppressants, and patients who have recovered from zoster, after discussing cost."
+      ],
+      "pitfalls": ["Saying the recombinant vaccine is live", "Not knowing it is available in India"],
+      "followups": ["How long after an episode of zoster would you vaccinate?", "Does childhood varicella vaccination affect zoster incidence?", "What is the adjuvant?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A colleague suggests intrathecal methylprednisolone for a patient with intractable PHN, citing a New England Journal paper. What is your view?",
+      "framework": "State the paper, the replication failure, the safety problem, and your alternative.",
+      "answer": [
+        "The paper is Kotani and colleagues, NEJM 2000, which reported about 90% good or excellent relief with four weekly intrathecal injections of methylprednisolone with lidocaine.",
+        "The result has not been replicated in two decades; a Dutch replication trial was stopped early because pain was not improved and there were safety concerns.",
+        "Methylprednisolone acetate is a particulate depot preparation with preservatives, not licensed for intrathecal use, and is associated with adhesive arachnoiditis and chemical meningitis.",
+        "Major reviews and guidelines do not recommend it.",
+        "I would decline, and explain why to the patient and colleague.",
+        "Instead I would review adequacy of drug trials and combinations, use topical agents, consider pulsed RF of the DRG, and for truly refractory cases a trial of spinal cord or DRG stimulation.",
+        "This is a good example of why a single striking trial should not change practice without replication."
+      ],
+      "pitfalls": ["Agreeing because the journal is prestigious", "Not knowing the arachnoiditis risk"],
+      "followups": ["What is arachnoiditis and how does it present?", "Which steroids are preservative-free?", "What other unreplicated trials in pain medicine do you know?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60-year-old man has vesicles on the right forehead and the tip of the nose with a red eye. What is the significance and what do you do?",
+      "framework": "Name the condition and sign, urgent actions, pain management options, complications.",
+      "answer": [
+        "This is herpes zoster ophthalmicus; vesicles on the tip of the nose, Hutchinson's sign, indicate nasociliary nerve involvement and a high risk of ocular disease.",
+        "It is sight-threatening: keratitis, uveitis, raised pressure and retinal necrosis can follow.",
+        "Start oral valaciclovir or famciclovir immediately even beyond 72 hours; IV aciclovir if immunosuppressed or with retinal involvement.",
+        "Same-day ophthalmology review; topical steroids and cycloplegics only on their advice.",
+        "Analgesia with paracetamol, a gabapentinoid or low-dose tricyclic, and opioids short term.",
+        "For severe pain, supraorbital and supratrochlear nerve blocks or a stellate ganglion block can help in the acute phase.",
+        "Warn about trigeminal PHN, which is often refractory, check for immunosuppression including HIV and diabetes, and follow up."
+      ],
+      "pitfalls": ["Delaying ophthalmology referral", "Applying lidocaine plaster or capsaicin near the eye or on vesicles"],
+      "followups": ["Which nerve supplies the tip of the nose?", "What is Ramsay Hunt syndrome?", "How would you treat trigeminal PHN at one year?"]
+    }
+  ]
+}

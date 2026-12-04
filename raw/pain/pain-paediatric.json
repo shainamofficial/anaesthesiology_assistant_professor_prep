@@ -1,0 +1,271 @@
+{
+  "id": "pain-paediatric",
+  "domain": "pain",
+  "order": 12,
+  "title": "Paediatric acute pain",
+  "priority": "must",
+  "summary": "Apply developmental pharmacology to dosing, know the codeine and tramadol restrictions, use caudal and regional techniques with safe local anaesthetic doses and adjuncts, set up nurse-controlled analgesia, and use non-pharmacological methods.",
+  "highYield": [
+    "Neonates feel pain; nociceptive pathways are functional from the second trimester while descending inhibition is immature, so responses are exaggerated and untreated pain has lasting effects on later pain behaviour.",
+    "Developmental pharmacokinetics: immature glucuronidation and renal function, higher total body water, lower albumin and alpha-1 acid glycoprotein (more free local anaesthetic), immature blood-brain barrier. Clearance of most drugs approaches adult values (per kg) during the first year.",
+    "Paracetamol (paediatric): oral 15 mg/kg every 6 hours, maximum 60 mg/kg/day; IV 15 mg/kg per dose for children 10 kg and over (maximum 60 mg/kg/day) and 7.5 mg/kg per dose under 10 kg (maximum 30 mg/kg/day). Lower limits in neonates.",
+    "Ibuprofen (paediatric): 5-10 mg/kg every 6-8 hours, maximum 30-40 mg/kg/day, generally from 3 months of age.",
+    "**Codeine**: contraindicated under 12 years and after adenotonsillectomy under 18 years (FDA 2013 and 2017; EMA 2013). **Tramadol**: FDA 2017 contraindicates under 12 years and under 18 after adenotonsillectomy. The reason is CYP2D6 ultra-rapid metabolism.",
+    "**Caudal block** (Armitage): 0.5 mL/kg for sacral, 1 mL/kg for lumbar and low thoracic, 1.25 mL/kg for mid-thoracic dermatomes, using bupivacaine or levobupivacaine 0.25% or ropivacaine 0.2%; do not exceed the maximum dose.",
+    "Maximum local anaesthetic doses (ESRA/ASRA 2018 and standard texts): bupivacaine and levobupivacaine about 2-2.5 mg/kg single shot, ropivacaine about 3 mg/kg; infusion of bupivacaine not above 0.2 mg/kg/h in neonates and young infants and 0.4 mg/kg/h in older children.",
+    "Adjuncts to caudal or peripheral blocks: preservative-free **clonidine 1-2 micrograms/kg**; dexmedetomidine about 1 microgram/kg; IV dexamethasone. Avoid neuraxial ketamine and avoid clonidine in neonates (apnoea).",
+    "**Nurse-controlled analgesia** for children too young or unable to use PCA (generally under about 5-6 years): smaller bolus, longer lockout, optional low background; same monitoring as PCA.",
+    "Non-pharmacological: breastfeeding, skin-to-skin, oral sucrose and non-nutritive sucking in infants; distraction, parental presence, topical anaesthesia for procedures at any age."
+  ],
+  "deep": [
+    {
+      "h": "Developmental neurobiology and why it matters",
+      "list": [
+        "Peripheral nociceptors and spinal reflex arcs are present early in gestation; thalamocortical connections form in the late second trimester.",
+        "Receptive fields are large and overlapping, thresholds are low and descending inhibitory pathways mature after birth, so the neonatal response to injury is diffuse and exaggerated.",
+        "Repeated untreated procedural pain in neonatal intensive care is associated with altered pain sensitivity and stress responses later; the classic circumcision study (Taddio et al., Lancet 1997) showed stronger pain responses to later vaccination in boys circumcised without analgesia.",
+        "The landmark work of Anand and colleagues in the 1980s showed that neonates having surgery with inadequate anaesthesia had greater stress responses and worse outcomes, ending the practice of minimal anaesthesia in neonates.",
+        "Under-treatment persists because of difficulty in assessment, fear of opioid side effects and dosing uncertainty: an APS with paediatric protocols addresses all three."
+      ]
+    },
+    {
+      "h": "Developmental pharmacology",
+      "table": {
+        "head": ["Aspect", "Neonate and young infant", "Consequence"],
+        "rows": [
+          ["Body composition", "Total body water about 75-80%; little fat and muscle", "Larger volume of distribution for water-soluble drugs; larger loading dose per kg, longer effect"],
+          ["Protein binding", "Low albumin and alpha-1 acid glycoprotein", "Higher free fraction of local anaesthetics and opioids; toxicity at lower total dose"],
+          ["Hepatic metabolism", "Phase I enzymes immature (CYP3A4, CYP2D6 develop over months); glucuronidation very low at birth, sulphation relatively preserved", "Reduced clearance of morphine and amide local anaesthetics; paracetamol handled mainly by sulphation"],
+          ["Renal function", "GFR low at birth, reaching adult values indexed to surface area by about 1-2 years", "Accumulation of morphine metabolites"],
+          ["Blood-brain barrier and respiratory control", "More permeable; immature ventilatory responses", "Greater sensitivity to opioid respiratory depression; apnoea in ex-premature infants"],
+          ["Toddlers and young children", "Clearance per kg often exceeds adult values", "Relatively higher doses per kg and shorter intervals may be needed"]
+        ]
+      },
+      "p": [
+        "Dosing principles: dose by weight (ideal weight in obese children), use age-banded maximums, extend intervals in neonates, titrate IV opioids in small increments, prescribe in milligrams and millilitres with double checks, and never exceed the adult dose."
+      ]
+    },
+    {
+      "h": "Systemic analgesics and doses (paediatric)",
+      "table": {
+        "head": ["Drug", "Standard paediatric dose", "Notes"],
+        "rows": [
+          ["Paracetamol oral", "15 mg/kg every 6 hours; maximum 60 mg/kg/day (not above the adult maximum)", "Term neonates: lower daily maximum and longer interval; rectal absorption is slow and erratic"],
+          ["Paracetamol IV", "10 kg and over: 15 mg/kg every 6 hours, maximum 60 mg/kg/day; under 10 kg: 7.5 mg/kg, maximum 30 mg/kg/day", "Tenfold errors with the 10 mg/mL solution are a recognised hazard: prescribe in mg and mL"],
+          ["Ibuprofen", "5-10 mg/kg every 6-8 hours; maximum 30-40 mg/kg/day", "From 3 months (and above 5 kg); avoid in dehydration, renal impairment, bleeding risk"],
+          ["Diclofenac", "1 mg/kg every 8 hours; maximum 150 mg/day", "Generally above 6-12 months by formulation"],
+          ["Morphine IV", "Titrated increments of 0.02-0.05 mg/kg to a usual total of about 0.1 mg/kg in children; lower in neonates", "Monitoring mandatory; infants under 3-6 months in a high-dependency setting"],
+          ["Morphine oral", "0.1-0.2 mg/kg every 4 hours (infants over 6 months and children)", "Preferred oral rescue opioid where available"],
+          ["Fentanyl IV", "0.5-1 microgram/kg titrated", "Intranasal 1.5 micrograms/kg is widely used in emergency departments"],
+          ["Ketamine", "0.1-0.3 mg/kg IV as analgesic adjunct", "Useful for burns dressings and trauma"],
+          ["Dexamethasone", "0.15 mg/kg IV (maximum 8 mg)", "Analgesic and antiemetic; prolongs caudal and peripheral blocks"]
+        ]
+      },
+      "p": [
+        "These are standard published doses; local formularies (for example the BNF for Children or institutional protocols) take precedence. In India, oral morphine solution is not universally stocked; this is a supply issue an APS should address."
+      ]
+    },
+    {
+      "h": "Codeine and tramadol: the restrictions",
+      "list": [
+        "Codeine is a prodrug converted to morphine by CYP2D6. Poor metabolisers get no analgesia; **ultra-rapid metabolisers** produce high morphine concentrations. Deaths and life-threatening respiratory depression were reported in children after adenotonsillectomy for obstructive sleep apnoea.",
+        "US FDA 2013: boxed warning and contraindication for codeine after tonsillectomy or adenoidectomy in children. FDA 2017: codeine contraindicated for pain or cough under 12 years; tramadol contraindicated under 12 years and under 18 years after tonsillectomy or adenoidectomy; warning against both in adolescents 12-18 who are obese or have sleep apnoea or severe lung disease; and a recommendation against use in breastfeeding mothers.",
+        "European and UK regulators (2013) restricted codeine to children over 12 for acute moderate pain when other analgesics fail, and contraindicated it under 18 after adenotonsillectomy for sleep apnoea.",
+        "Tramadol's active metabolite is also formed by CYP2D6. Outside the United States tramadol is still used in children in many countries, with caution; this regulatory difference is a fair viva point.",
+        "Indian context: tramadol and codeine-containing preparations are widely available and commonly given to children. A department should have an explicit policy: no codeine in children; avoid tramadol under 12 and after adenotonsillectomy; use paracetamol, ibuprofen and, where needed, oral morphine.",
+        "Tonsillectomy analgesia per PROSPECT 2021: paracetamol and NSAID with intraoperative dexamethasone; opioids for rescue only. Meta-analyses have not shown a clear increase in bleeding with ibuprofen."
+      ]
+    },
+    {
+      "h": "Regional analgesia: caudal and beyond",
+      "p": [
+        "Regional techniques are placed under general anaesthesia in children; large registry data (the Pediatric Regional Anesthesia Network) show a very low rate of serious complications when blocks are placed asleep. Ultrasound has shifted practice from landmark caudal and ilioinguinal blocks toward peripheral and fascial plane blocks, but the single-shot caudal remains the commonest block."
+      ],
+      "table": {
+        "head": ["Topic", "Key facts"],
+        "rows": [
+          ["Caudal anatomy in infants", "Dural sac ends at about S3-S4 at birth (S2 by about one year); spinal cord at about L3 at birth; sacral hiatus easily palpable; risk of dural puncture if the needle is advanced"],
+          ["Caudal volumes (Armitage)", "0.5 mL/kg sacral; 1 mL/kg to about T10; 1.25 mL/kg mid-thoracic; keep within maximum mg/kg, diluting if necessary"],
+          ["Drugs", "Levobupivacaine or bupivacaine 0.25%, ropivacaine 0.2%; duration about 4-6 hours plain"],
+          ["Adjuncts", "Preservative-free clonidine 1-2 micrograms/kg roughly doubles duration (sedation, avoid in neonates and ex-premature infants because of apnoea); dexmedetomidine about 1 microgram/kg similar; preservative-free morphine prolongs analgesia but needs inpatient monitoring; IV dexamethasone prolongs caudal analgesia; neuraxial ketamine is discouraged because of neurotoxicity concerns; adrenaline as a marker of intravascular injection is unreliable under anaesthesia but T-wave and heart rate changes are sought"],
+          ["Contraindications and complications", "Sacral dimple or dysraphism, infection, coagulopathy; failure, intravascular or intraosseous injection, dural puncture, motor block and urinary retention"],
+          ["Alternatives", "Ilioinguinal or TAP block for groin surgery; dorsal penile block for circumcision (no adrenaline); rectus sheath for umbilical hernia; quadratus lumborum and erector spinae blocks with or without catheters for larger surgery; peripheral limb blocks"],
+          ["Epidural infusion", "Bupivacaine or levobupivacaine not above 0.2 mg/kg/h in neonates and infants under about 3-6 months (and limited to about 48 hours) and 0.4 mg/kg/h in older children"],
+          ["Local anaesthetic toxicity", "Higher risk in infants; 20% lipid emulsion 1.5 mL/kg bolus then infusion; keep it where blocks are done"]
+        ]
+      }
+    },
+    {
+      "h": "PCA and nurse-controlled analgesia",
+      "list": [
+        "PCA is suitable for children who can understand the concept, usually from about 5-6 years.",
+        "A commonly used paediatric PCA recipe: morphine 1 mg/kg (maximum 50 mg) made up to 50 mL, giving 20 micrograms/kg per mL; bolus 10-20 micrograms/kg; lockout 5 minutes; optional low background (about 4 micrograms/kg/h), which some units use at night to improve sleep.",
+        "**Nurse-controlled analgesia (NCA)**: the same pump, operated by a trained nurse after assessing pain and sedation; bolus 10-20 micrograms/kg; lockout 20-30 minutes; background 0-20 micrograms/kg/h depending on age and setting. Used in infants, young children and those with cognitive or physical disability.",
+        "Neonates and infants under about 3 months, or ex-premature infants: no or minimal background, smaller boluses, and nursing in a high-dependency area with apnoea monitoring.",
+        "Parent-controlled analgesia is generally not recommended outside palliative care with specific training.",
+        "Monitoring: hourly sedation score, respiratory rate with age-specific limits, oxygen saturation (continuous in infants and with background infusions), pain score, nausea and pruritus.",
+        "Pre-printed prescriptions with age bands, an anti-syphon and anti-reflux set-up, and naloxone doses printed on the chart."
+      ]
+    },
+    {
+      "h": "Non-pharmacological and procedural pain",
+      "list": [
+        "Neonates and infants: breastfeeding or expressed milk during the procedure, skin-to-skin (kangaroo) care, swaddling or facilitated tucking, non-nutritive sucking, and oral sucrose (commonly 24% solution in small volumes given about 2 minutes before a brief procedure); effect is on behavioural responses to short procedures.",
+        "Topical anaesthesia: lidocaine-prilocaine cream under occlusion for about 60 minutes, or tetracaine gel for about 30-45 minutes, before venepuncture and cannulation; vapocoolant spray in older children.",
+        "Children: preparation with age-appropriate explanation, parental presence, distraction (bubbles, toys, tablets, virtual reality), guided imagery, play therapy; avoid restraint and false reassurance.",
+        "Environment: child-friendly procedure rooms, 'one voice' approach, not performing painful procedures in the child's own bed space where possible.",
+        "Procedural sedation and analgesia when needed: intranasal fentanyl, nitrous oxide 50%, ketamine by trained staff with monitoring and fasting policy.",
+        "These measures are low cost and highly applicable in Indian wards; they need training more than equipment."
+      ]
+    },
+    {
+      "h": "Organisation: the ESPA Pain Management Ladder and a departmental approach",
+      "p": [
+        "The European Society for Paediatric Anaesthesiology Pain Management Ladder Initiative (Vittinghoff et al., 2018; part II, 2024) gives procedure-specific suggestions at three levels (basic, intermediate, advanced) according to the resources of the institution, for common operations such as hernia repair, circumcision, tonsillectomy, appendicectomy and limb surgery. Its premise is that every hospital can deliver a basic level: intraoperative regional or local anaesthetic, paracetamol and NSAID, and a rescue plan. The APAGBI 'Good Practice in Postoperative and Procedural Pain Management' (2nd edition, 2012) remains a useful evidence summary."
+      ],
+      "list": [
+        "Age-banded standing orders and pre-calculated dose charts by weight.",
+        "A validated scale for each age group on the observation chart (see pain assessment).",
+        "Discharge advice for parents: regular paracetamol and ibuprofen for a defined number of days, when to seek help; under-dosing at home is the commonest failure after day surgery.",
+        "Audit: pain scores in recovery and at home (telephone follow-up), PONV, unplanned admission, prescribing errors."
+      ]
+    }
+  ],
+  "pearls": [
+    "State doses with units and 'per kg', the interval and the daily maximum; mark them as paediatric.",
+    "IV paracetamol tenfold overdose in infants is a classic safety question.",
+    "Codeine: prodrug, CYP2D6, ultra-rapid metabolisers, adenotonsillectomy deaths. Know the FDA 2013 and 2017 actions.",
+    "In neonates the free fraction of bupivacaine is higher and clearance lower: halve infusion rates and limit duration.",
+    "Clonidine prolongs caudal analgesia but causes apnoea in neonates and ex-premature infants.",
+    "Blocks are placed under general anaesthesia in children, and registry data support the safety of that practice.",
+    "Ask what the parents will give at home; that is where paediatric analgesia most often fails."
+  ],
+  "guidelines": [
+    { "name": "ESPA Pain Management Ladder Initiative: postoperative pain management in children (Vittinghoff et al., Paediatric Anaesthesia)", "year": "2018", "url": "https://onlinelibrary.wiley.com/doi/10.1111/pan.13373" },
+    { "name": "ESPA Pain Management Ladder Initiative, Part II", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39299468/" },
+    { "name": "ESRA/ASRA recommendations on local anaesthetics and adjuvants dosage in paediatric regional anaesthesia (Suresh et al.)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29319604/" },
+    { "name": "APAGBI: Good practice in postoperative and procedural pain management, 2nd edition", "year": "2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22817132/" },
+    { "name": "FDA Drug Safety Communication (via ASA): codeine and tramadol, restricting use in children", "year": "2017", "url": "https://www.asahq.org/advocacy-and-asapac/fda-and-washington-alerts/fda-alerts/2017/04/codeine-and-tramadol-medicines-restricting-use-in-children-against-use-in-breastfeeding-women" },
+    { "name": "ESRA PROSPECT: tonsillectomy recommendations", "year": "2021", "url": "https://esraeurope.org/prospect/" }
+  ],
+  "videos": [
+    { "title": "Paediatric caudal block: technique and dosing", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=paediatric+caudal+block+technique+ultrasound+dosing+anaesthesia", "kind": "search" },
+    { "title": "Paediatric acute pain management lecture", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=paediatric+acute+pain+management+anaesthesia+lecture+nurse+controlled+analgesia", "kind": "search" }
+  ],
+  "reading": [
+    "Smith's Anesthesia for Infants and Children: chapters on pain management and on regional anaesthesia",
+    "Cote, Lerman and Anderson: A Practice of Anesthesia for Infants and Children: chapters on acute pain and on developmental pharmacology",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapter on the paediatric patient",
+    "Suresh S et al. ESRA/ASRA recommendations on local anesthetics and adjuvants dosage in pediatric regional anesthesia. RAPM 2018",
+    "WFSA Anaesthesia Tutorial of the Week: paediatric pain management and caudal anaesthesia tutorials (open access)",
+    "BJA Education articles on paediatric analgesia and on developmental pharmacology (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Why are codeine and tramadol restricted in children?",
+      "framework": "Pharmacogenetics, the clinical events, the regulatory actions with years, what you use instead.",
+      "answer": [
+        "Codeine is a prodrug: its analgesic effect depends on conversion to morphine by CYP2D6, which is genetically polymorphic.",
+        "Poor metabolisers get little analgesia; ultra-rapid metabolisers generate high morphine levels from standard doses.",
+        "Deaths and severe respiratory depression were reported in children given codeine after adenotonsillectomy for sleep apnoea, a group already sensitive to opioids.",
+        "The FDA added a contraindication after tonsillectomy in 2013 and in 2017 contraindicated codeine under 12 years altogether; European regulators took similar steps in 2013.",
+        "Tramadol's active metabolite is also produced by CYP2D6, and in 2017 the FDA contraindicated it under 12 and under 18 after adenotonsillectomy, and advised against both drugs in breastfeeding mothers.",
+        "Some countries still use tramadol in children with caution, so practice differs internationally.",
+        "My practice is regular paracetamol and ibuprofen, dexamethasone and a local or regional technique, with small doses of oral morphine if an opioid is needed, and monitoring for children with sleep apnoea."
+      ],
+      "pitfalls": ["Saying codeine is simply 'too strong'", "Not knowing it is a prodrug", "Substituting tramadol after tonsillectomy"],
+      "followups": ["What proportion of people are ultra-rapid metabolisers?", "What would you give after tonsillectomy in a child with severe sleep apnoea?", "Is ibuprofen safe after tonsillectomy?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 2-year-old, 12 kg boy is listed for day-case orchidopexy. Plan his perioperative analgesia.",
+      "framework": "Preoperative, block choice with dose calculation, systemic drugs with doses, recovery, discharge advice.",
+      "answer": [
+        "I would explain the plan to the parents, apply topical anaesthetic cream for cannulation and allow a parent at induction.",
+        "After induction I would perform either a caudal block or an ultrasound-guided ilioinguinal or TAP block with surgical infiltration of the scrotal incision.",
+        "For a caudal I would use about 1 mL/kg of 0.2% ropivacaine or 0.25% levobupivacaine, so 12 mL, which is 24 to 30 mg and within his maximum dose.",
+        "To prolong it I could add preservative-free clonidine 1 microgram/kg or give IV dexamethasone 0.15 mg/kg, accepting that clonidine may delay discharge slightly.",
+        "Systemic: IV paracetamol 15 mg/kg, that is 180 mg, and an NSAID, for example ibuprofen 10 mg/kg orally when awake.",
+        "In recovery I would assess with FLACC and give rescue with small titrated IV opioid doses if needed.",
+        "Before discharge I check that he has passed urine if a caudal was used and has leg movement.",
+        "Parents go home with written instructions for regular paracetamol and ibuprofen by the clock for 48 to 72 hours, with doses in millilitres, and a contact number."
+      ],
+      "pitfalls": ["Exceeding the local anaesthetic maximum", "No discharge analgesia plan", "Prescribing codeine or tramadol"],
+      "followups": ["Where does the dural sac end at this age?", "How would you detect intravascular injection during a caudal?", "What are the disadvantages of caudal clonidine?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "How does the pharmacology of analgesics differ in the neonate, and how does that change your practice?",
+      "framework": "Kinetics by ADME, dynamics, then drug-by-drug consequences.",
+      "answer": [
+        "Distribution: neonates have more body water and less fat, so water-soluble drugs have a larger volume of distribution; protein binding is lower, so the free fraction of local anaesthetics and opioids is higher.",
+        "Metabolism: glucuronidation is very limited at birth and matures over months; several cytochrome enzymes are immature.",
+        "Elimination: glomerular filtration is low and matures over the first year or two.",
+        "Dynamics: the blood-brain barrier is more permeable and ventilatory control is immature, so sensitivity to opioid respiratory depression is greater, particularly in ex-premature infants.",
+        "Morphine: clearance is a fraction of the older child's, so I use lower doses and longer intervals, no or minimal background infusion, and high-dependency monitoring.",
+        "Paracetamol: handled mainly by sulphation; safe at reduced daily maximum with longer intervals.",
+        "NSAIDs: generally avoided under 3 months.",
+        "Amide local anaesthetics: lower maximum doses, infusion rates halved and limited to about 48 hours, because of reduced clearance and higher free fraction.",
+        "Beyond infancy clearance per kilogram exceeds adult values, so toddlers may need relatively larger, more frequent doses."
+      ],
+      "pitfalls": ["Treating a neonate as a small child", "Saying neonates do not need opioids"],
+      "followups": ["When does morphine clearance reach adult values?", "Why is bupivacaine toxicity more likely in infants?", "Do neonates feel pain?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you introduce nurse-controlled analgesia for children in our hospital?",
+      "framework": "Indication, protocol, training, monitoring and location, safety, audit.",
+      "answer": [
+        "I would define the indication: children having major surgery who are too young or unable to use PCA, where intermittent dosing is inadequate.",
+        "I would write an age-banded protocol with a single standard syringe recipe based on weight, fixed bolus per kilogram, a lockout of 20 to 30 minutes and background limits by age, with pre-printed prescriptions.",
+        "Neonates and young infants would have it only in a high-dependency area.",
+        "Nurses would complete training and competency sign-off in pain and sedation assessment, pump operation and management of over-sedation.",
+        "Monitoring: hourly sedation, respiratory rate against age-specific limits, pain score and continuous oximetry.",
+        "Safety features: lockable pumps, anti-reflux valves, naloxone dose by weight on the chart, no parent or proxy use, and daily review by the pain team.",
+        "I would pilot it in the paediatric surgical ward and audit pain scores, sedation events, naloxone use and errors before extending."
+      ],
+      "pitfalls": ["Allowing parents to press the button", "No age-specific limits", "Starting on a ward without trained nurses"],
+      "followups": ["What background infusion would you use in a 6-month-old?", "How does NCA differ from PCA settings?", "What respiratory rate would trigger a call in a 2-year-old?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach interns to reduce pain from venepuncture and other minor procedures in children?",
+      "framework": "Principles, age-specific non-drug measures, topical agents, behaviour of staff, practice.",
+      "answer": [
+        "I start with the principle that procedural pain is predictable and therefore preventable, and that bad early experiences make later procedures harder.",
+        "For neonates and infants: breastfeeding or skin-to-skin during the procedure, swaddling, a pacifier and oral sucrose two minutes beforehand.",
+        "For all ages: topical anaesthetic cream applied in good time, which means planning ahead.",
+        "For toddlers and older children: honest age-appropriate explanation, a parent holding the child comfortably, and active distraction.",
+        "Staff behaviour: one calm voice, no restraint beyond comfort holding, no 'this will not hurt', and the most experienced person for the difficult cannulation.",
+        "Use a treatment room, not the child's bed, and batch blood tests.",
+        "I would demonstrate at the bedside, let them practise with supervision, and audit use of topical anaesthesia on the ward."
+      ],
+      "pitfalls": ["Dismissing it as trivial", "Only pharmacological answers"],
+      "followups": ["How does sucrose work?", "How long before the procedure should the cream be applied?", "What would you do for a needle-phobic 8-year-old?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 5-year-old, 18 kg child is in severe pain in recovery after laparoscopic appendicectomy for a perforated appendix; no block was done. What do you do?",
+      "framework": "Assess, exclude other causes, titrate IV opioid with doses, add non-opioids and a rescue block, plan ward analgesia.",
+      "answer": [
+        "I assess with FLACC or a faces scale and check for other causes of distress: emergence delirium, full bladder, hypoxia, nausea, parental absence.",
+        "I bring a parent in.",
+        "I check what has been given; if not already given, IV paracetamol 15 mg/kg, about 270 mg.",
+        "I titrate IV morphine in increments of about 0.02 to 0.05 mg/kg every few minutes up to roughly 0.1 mg/kg, or fentanyl 0.5 to 1 microgram/kg, with monitoring.",
+        "I give an NSAID if renal function and hydration are adequate, which may be deferred in a septic, dehydrated child.",
+        "If pain persists I offer ultrasound-guided bilateral TAP or rectus sheath blocks in recovery with ropivacaine 0.2% within 3 mg/kg, or ask whether port sites were infiltrated.",
+        "A small dose of ketamine is another option.",
+        "For the ward I prescribe regular paracetamol, an NSAID when appropriate, and either PCA, which a co-operative 5-year-old may manage, or nurse-controlled analgesia, with sedation scoring and antiemetic."
+      ],
+      "pitfalls": ["Large single opioid bolus", "Mistaking emergence delirium for pain or the reverse without assessment", "No ward plan"],
+      "followups": ["How do you distinguish emergence delirium from pain?", "What is the maximum ropivacaine dose for this child?", "When would you avoid NSAIDs?"]
+    }
+  ]
+}

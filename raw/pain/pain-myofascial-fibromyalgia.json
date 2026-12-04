@@ -1,0 +1,277 @@
+{
+  "id": "pain-myofascial-fibromyalgia",
+  "domain": "pain",
+  "order": 26,
+  "title": "Myofascial pain syndrome, fibromyalgia and chronic widespread pain",
+  "priority": "should",
+  "summary": "Distinguish regional myofascial pain with trigger points from fibromyalgia (a nociplastic chronic widespread pain disorder), apply the ACR 2016 criteria, and manage both with exercise and psychological therapy first, using trigger point injection, dry needling and a small set of drugs as adjuncts.",
+  "highYield": [
+    "**Myofascial pain syndrome (MPS)**: regional muscle pain from **myofascial trigger points**: a hyperirritable spot in a **taut band** of skeletal muscle that is tender, reproduces the patient's **referred pain** in a characteristic pattern, may give a **local twitch response** and 'jump sign', and restricts range of movement.",
+    "**Active** trigger points cause spontaneous pain; **latent** ones are painful only on palpation.",
+    "**Fibromyalgia** = chronic widespread pain with fatigue, unrefreshing sleep and cognitive symptoms; prevalence about 2-4%, women more than men; classified in ICD-11 as **chronic primary (widespread) pain**; mechanism **nociplastic**.",
+    "**ACR 1990**: widespread pain for 3 months plus 11 of 18 tender points. **ACR 2010/2011**: tender points dropped; Widespread Pain Index (WPI, 0-19) and Symptom Severity scale (SSS, 0-12).",
+    "**ACR 2016 revision**: (1) **WPI 7 or more and SSS 5 or more, OR WPI 4-6 and SSS 9 or more**; (2) **generalised pain in at least 4 of 5 regions**; (3) symptoms for at least 3 months; (4) diagnosis is valid irrespective of other diagnoses.",
+    "**EULAR 2017**: the only 'strong for' recommendation is **exercise** (aerobic and strengthening). Weak for: CBT, multicomponent therapy, acupuncture, hydrotherapy, meditative movement (yoga, tai chi), mindfulness; drugs: low-dose amitriptyline, duloxetine or milnacipran, pregabalin, cyclobenzaprine, tramadol. Against: NSAIDs, SSRIs, MAOIs; strongly against strong opioids, corticosteroids, growth hormone, sodium oxybate.",
+    "Drugs commonly used: **amitriptyline 10-50 mg at night**, **duloxetine 60 mg/day**, **pregabalin 300-450 mg/day**, milnacipran 100 mg/day; effect sizes are modest and only a minority achieve 50% relief.",
+    "**Trigger point injection**: the needling matters more than the injectate; lidocaine reduces post-injection soreness; steroid adds nothing; botulinum toxin evidence is inconclusive (Cochrane 2014). Pneumothorax is the serious risk in trapezius, rhomboids and chest wall.",
+    "Low-dose naltrexone 6 mg did not reduce fibromyalgia pain in the FINAL RCT (Lancet Rheumatology 2024).",
+    "Exclude mimics: hypothyroidism, vitamin D deficiency and osteomalacia (common in India), inflammatory arthritis and spondyloarthritis, polymyalgia rheumatica, statin myopathy, hypermobility, depression, sleep apnoea."
+  ],
+  "deep": [
+    {
+      "h": "Myofascial pain syndrome: features and proposed mechanism",
+      "list": [
+        "Common muscles: upper trapezius, levator scapulae, sternocleidomastoid, infraspinatus, quadratus lumborum, gluteus medius and minimus, piriformis; each has a mapped referral pattern (Travell and Simons). Trapezius trigger points refer to the temple (tension-type headache pattern); gluteus minimus mimics sciatica.",
+        "**Diagnostic features** (no universally agreed criteria; an international Delphi consensus by Fernandez-de-las-Penas and Dommerholt in 2018 proposed at least two of: taut band, hypersensitive spot, referred pain): palpable taut band, spot tenderness, patient recognises the pain, referred sensation, local twitch response on snapping palpation or needling, limited stretch range, weakness without atrophy. Inter-rater reliability of trigger point examination is only moderate, a legitimate criticism.",
+        "**Integrated hypothesis** (Simons): excessive acetylcholine release at dysfunctional motor endplates causes sustained sarcomere contraction (the contraction knot), local ischaemia and an 'energy crisis', with release of sensitising substances. Microdialysis studies (Shah et al.) found lower pH and higher bradykinin, substance P, CGRP and cytokines near active trigger points. Spontaneous electrical activity (endplate noise) is recorded at trigger points.",
+        "Persistent nociceptive input produces central sensitisation and referred pain. Critics (Quintner and Cohen) argue the trigger point construct is unproven and that the phenomena reflect peripheral nerve or central sensitisation.",
+        "**Perpetuating factors**: posture and ergonomics, repetitive overload, leg-length discrepancy, poor sleep, psychological stress, nutritional deficiencies (iron, B12, vitamin D), hypothyroidism, and an underlying joint or nerve source (facet pain, radiculopathy): always look for the primary driver."
+      ]
+    },
+    {
+      "h": "Treatment of myofascial pain",
+      "table": {
+        "head": ["Modality", "Details", "Evidence and comment"],
+        "rows": [
+          ["Education and correction of perpetuating factors", "Posture, workstation, activity pacing, sleep, treat deficiencies", "Essential; recurrence is the rule without it"],
+          ["Physiotherapy", "Stretching, strengthening, ischaemic compression, spray-and-stretch, myofascial release, heat, ultrasound, TENS", "Low to moderate quality; exercise most consistent"],
+          ["Dry needling", "Fine solid needle repeatedly inserted to elicit local twitch responses", "Short-term pain reduction similar to wet needling; more post-needling soreness"],
+          ["Trigger point injection", "25-27G needle; 0.5-1 mL of lidocaine 0.5-1% per point with fanning; stretch afterwards", "Injectate type matters little; avoid bupivacaine in volume (more myotoxic) and steroid (atrophy, no benefit)"],
+          ["Botulinum toxin A", "Injected into the muscle for refractory cases", "Cochrane (Soares 2014): inconclusive; expensive"],
+          ["Drugs", "Short NSAID course, topical NSAID or lidocaine, low-dose TCA, tizanidine or cyclobenzaprine short term", "Limited evidence; avoid opioids and long-term benzodiazepines"],
+          ["Interfascial plane hydrodissection, ultrasound guidance", "Ultrasound improves safety near pleura and vessels and can show the twitch", "Emerging; no proof of better efficacy"]
+        ]
+      },
+      "list": [
+        "**Technique of injection**: locate and fix the taut band between two fingers; needle at a shallow angle away from pleura or neurovascular structures (pincer grip lifting trapezius off the chest wall); aspirate; inject small volumes while redirecting; apply pressure, then passive stretch; warn about soreness for 1-2 days.",
+        "**Complications**: pneumothorax, vasovagal syncope, haematoma (check anticoagulants; low-risk category in ASRA pain guidance), infection, nerve injury, local anaesthetic toxicity with many injections, muscle necrosis with repeated injections.",
+        "NICE NG193 advises against local anaesthetic or steroid trigger point injections for chronic primary pain; MPS secondary to an identifiable driver is a different situation, but the evidence base is thin either way: use needling as a short-term adjunct to an exercise programme, not as serial monotherapy."
+      ]
+    },
+    {
+      "h": "Fibromyalgia: diagnosis",
+      "table": {
+        "head": ["Criteria", "Core requirement", "Notes"],
+        "rows": [
+          ["ACR 1990 (classification)", "Widespread pain (both sides, above and below waist, axial) for 3 months or more plus tenderness at 11 or more of 18 specified points with about 4 kg pressure", "Ignored fatigue, sleep and cognition; tender point counts poorly performed in primary care; strongly female-biased"],
+          ["ACR 2010 preliminary (clinician) and 2011 (self-report)", "WPI 7 or more and SSS 5 or more, or WPI 3-6 and SSS 9 or more; 3 months; no other disorder explaining pain", "Introduced the fibromyalgia severity (FS) score = WPI + SSS (0-31)"],
+          ["ACR 2016 revision", "WPI 7 or more and SSS 5 or more, or WPI 4-6 and SSS 9 or more; generalised pain in 4 of 5 regions (jaw, chest and abdomen excluded); 3 months", "Fibromyalgia can coexist with other diagnoses; removes the exclusion clause"],
+          ["AAPT 2019", "Multisite pain in 6 or more of 9 sites, plus moderate to severe sleep problems or fatigue, for 3 months", "Simpler; designed for clinical and research use"]
+        ]
+      },
+      "list": [
+        "**SSS**: fatigue, waking unrefreshed and cognitive symptoms each scored 0-3 (0-9), plus one point each for headache, lower abdominal pain or cramps, and depression in the last 6 months (0-3).",
+        "**Clinical picture**: widespread pain and tenderness, allodynia, fatigue, non-restorative sleep, 'fibro-fog', mood disturbance; associated irritable bowel, tension-type headache and migraine, temporomandibular disorder, bladder pain, restless legs: the 'chronic overlapping pain conditions'.",
+        "**Investigations** are to exclude mimics and should be limited: full blood count, ESR/CRP, TSH, creatine kinase, vitamin D, calcium, glucose; autoantibodies only if clinically indicated (low-titre ANA is common and misleading).",
+        "Fibromyalgia coexists in a substantial minority of patients with rheumatoid arthritis, lupus, spondyloarthritis and osteoarthritis; recognising it prevents needless escalation of immunosuppression.",
+        "Severity and outcome: Fibromyalgia Impact Questionnaire (revised, FIQR)."
+      ]
+    },
+    {
+      "h": "Pathophysiology of fibromyalgia",
+      "list": [
+        "**Central sensitisation and augmented pain processing**: lower pressure pain thresholds, enhanced temporal summation, impaired conditioned pain modulation; functional MRI shows activation of pain-processing regions at lower stimulus intensities (Gracely 2002).",
+        "**Neurochemistry**: raised CSF substance P and glutamate (insular glutamate on MR spectroscopy), reduced serotonin and noradrenaline metabolites, altered opioid receptor availability: consistent with benefit from SNRIs, gabapentinoids and poor response to opioids.",
+        "**Small-fibre pathology**: reduced intra-epidermal nerve fibre density in a sizeable subgroup (of the order of 40-50% in some series); its causal significance is debated.",
+        "**Neuroendocrine and autonomic**: blunted HPA axis responses, reduced heart-rate variability.",
+        "**Sleep**: alpha-wave intrusion into slow-wave sleep; sleep deprivation reproduces symptoms in healthy volunteers.",
+        "**Immune**: passive transfer of patient IgG produced pain behaviour in mice (Goebel 2021), a hypothesis-generating finding.",
+        "**Predisposition and triggers**: familial aggregation, female sex, early-life adversity, physical trauma, infection (including post-COVID presentations), psychological stress, chronic peripheral pain generators."
+      ]
+    },
+    {
+      "h": "Management of fibromyalgia",
+      "p": [
+        "EULAR 2017 (Macfarlane et al.) sets out a stepped approach: prompt diagnosis and **patient education**, then non-pharmacological therapy first, with drugs or specific psychological therapy added according to the dominant problem (pain, sleep, mood, disability)."
+      ],
+      "table": {
+        "head": ["Intervention", "EULAR 2017 strength", "Practical notes"],
+        "rows": [
+          ["Aerobic and strengthening exercise", "Strong for", "Start low, progress slowly (graded); flares are expected early; supervised group programmes improve adherence"],
+          ["CBT; multicomponent therapy", "Weak for", "Particularly with mood disorder or unhelpful coping; ACT and online CBT are alternatives"],
+          ["Acupuncture, hydrotherapy, yoga, tai chi, qigong, mindfulness-based stress reduction", "Weak for", "Yoga is culturally acceptable and accessible in India"],
+          ["Amitriptyline (low dose)", "Weak for", "10 mg at night, titrate to 25-50 mg; helps sleep and pain"],
+          ["Duloxetine, milnacipran", "Weak for", "Duloxetine 30 then 60 mg; milnacipran 50 mg twice daily; useful with depression or fatigue"],
+          ["Pregabalin", "Weak for", "Titrate to 150-225 mg twice daily; helps sleep; dizziness, weight gain; Schedule H1 in India"],
+          ["Cyclobenzaprine", "Weak for", "Structurally a tricyclic; night dose for sleep"],
+          ["Tramadol", "Weak for", "Second-line, short term; dependence and serotonin syndrome with SNRIs"],
+          ["NSAIDs, SSRIs, MAOIs", "Weak against", "NSAIDs only for coexistent nociceptive pain"],
+          ["Strong opioids, corticosteroids, growth hormone, sodium oxybate", "Strong against", "Opioids worsen outcomes"],
+          ["Biofeedback, capsaicin, hypnotherapy, massage, SAMe, chiropractic", "Against (weak or strong)", "Insufficient benefit or safety concerns"]
+        ]
+      },
+      "list": [
+        "Typical drug effect: about 10-15 more patients per 100 achieve 30-50% pain relief than with placebo (NNT of the order of 7-12 for 50% relief with duloxetine and pregabalin in Cochrane reviews). Stop drugs that have not helped after an adequate trial.",
+        "Other agents with some evidence: gabapentin, low-dose cyclobenzaprine, nabilone (sleep), quetiapine (not recommended routinely). **Low-dose naltrexone** was popular after small positive studies, but the FINAL randomised trial (Due Bruun et al., Lancet Rheumatology 2024) found 6 mg no better than placebo for pain.",
+        "Neuromodulation: rTMS and transcranial direct current stimulation have small positive trials.",
+        "Interventional procedures have no role in fibromyalgia itself; treat coexisting peripheral generators (for example knee OA) on their merits, expecting poorer response."
+      ]
+    },
+    {
+      "h": "Myofascial pain versus fibromyalgia",
+      "table": {
+        "head": ["Feature", "Myofascial pain syndrome", "Fibromyalgia"],
+        "rows": [
+          ["Distribution", "Regional, often unilateral", "Widespread, bilateral, axial"],
+          ["Key finding", "Trigger points in taut bands with referred pain and twitch response", "Diffuse tenderness and allodynia; tender points (no taut band, no referral)"],
+          ["Systemic symptoms", "Usually absent", "Fatigue, unrefreshing sleep, cognitive and mood symptoms, IBS, headache"],
+          ["Sex ratio", "Roughly equal", "Female predominance (less marked with 2016 criteria)"],
+          ["Mechanism", "Peripheral muscle nociception with secondary sensitisation", "Nociplastic: central augmentation"],
+          ["Needling or injection", "Helpful adjunct", "Not indicated"],
+          ["Prognosis", "Good if perpetuating factors corrected", "Chronic, fluctuating; goal is function"]
+        ]
+      },
+      "p": [
+        "The two frequently coexist, and long-standing regional myofascial pain may evolve into widespread pain."
+      ]
+    },
+    {
+      "h": "Chronic widespread pain: the broader frame",
+      "list": [
+        "ICD-11 **chronic widespread pain** (a subtype of chronic primary pain): diffuse pain in at least 4 of 5 body regions, with emotional distress or functional disability; fibromyalgia is the prototypical form.",
+        "Population prevalence of chronic widespread pain is roughly 10%; fibromyalgia by criteria about 2-4%.",
+        "Assessment mirrors the general chronic pain approach: biopsychosocial formulation, screen sleep (including sleep apnoea), mood, trauma history and medications (statins, aromatase inhibitors, opioids causing hyperalgesia).",
+        "**Vitamin D deficiency and osteomalacia** are common in India and cause diffuse bone and muscle pain with proximal weakness: check 25-OH vitamin D, calcium, phosphate and alkaline phosphatase before labelling fibromyalgia.",
+        "Communication: validate the pain, give a positive diagnosis, explain pain amplification with a 'volume control' analogy, avoid repeated investigations, agree functional goals.",
+        "Pain management programmes are the most appropriate specialist intervention."
+      ]
+    },
+    {
+      "h": "Anaesthetic and perioperative relevance",
+      "list": [
+        "Patients with fibromyalgia report higher post-operative pain and opioid consumption and are at higher risk of chronic postsurgical pain; a pre-operative fibromyalgia survey score predicts opioid requirement after arthroplasty (Brummett et al.).",
+        "Plan multimodal and regional analgesia, continue TCAs, SNRIs and gabapentinoids, anticipate serotonin syndrome risk with tramadol, pethidine or methylene blue, and position carefully.",
+        "Set expectations pre-operatively and arrange follow-up."
+      ]
+    }
+  ],
+  "pearls": [
+    "Trigger point (taut band, referred pain, twitch) is not the same as tender point (diffuse tenderness at defined sites): the classic viva trap.",
+    "Tender point counting has not been part of the diagnostic criteria since 2010.",
+    "The 2016 criteria removed the exclusion clause: fibromyalgia can be diagnosed alongside rheumatoid arthritis or any other disease.",
+    "Exercise is the only strongly recommended treatment in EULAR 2017. Lead with it.",
+    "Strong opioids and steroids are strongly not recommended in fibromyalgia.",
+    "In an Indian woman with widespread aches, check vitamin D, TSH and haemoglobin first.",
+    "For trigger point injection the needle is the treatment; local anaesthetic only reduces soreness."
+  ],
+  "guidelines": [
+    { "name": "EULAR revised recommendations for the management of fibromyalgia (Macfarlane et al., Ann Rheum Dis)", "year": "2017", "url": "https://pubmed.ncbi.nlm.nih.gov/27377815/" },
+    { "name": "NICE NG193: Chronic pain (primary and secondary) in over 16s", "year": "2021", "url": "https://www.nice.org.uk/guidance/ng193" },
+    { "name": "ASRA Pain Medicine / AAPM: Use of corticosteroids for adult chronic pain interventions, sympathetic and peripheral nerve blocks, trigger point injections", "year": "2024", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2024/12/12/use-of-corticosteroids-for-adult-chronic-pain-interventions-sympathetic-and-peripheral-nerve-blocks-trigger-point-injections---guidelines-from-the-american-society-of-regional-anesthesia-and-pain-medicine-the-american-academy-of-pain-medicine" }
+  ],
+  "videos": [
+    { "title": "Fibromyalgia ACR 2016 criteria and management lecture (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=fibromyalgia+ACR+2016+criteria+EULAR+management+lecture", "kind": "search" },
+    { "title": "Trigger point injection and dry needling technique, trapezius (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=trigger+point+injection+trapezius+technique+ultrasound+guided+dry+needling", "kind": "search" }
+  ],
+  "reading": [
+    "Wolfe F et al. 2016 revisions to the 2010/2011 fibromyalgia diagnostic criteria. Semin Arthritis Rheum 2016",
+    "Macfarlane GJ et al. EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis 2017",
+    "Clauw DJ. Fibromyalgia: a clinical review. JAMA 2014",
+    "Travell, Simons and Simons' Myofascial Pain and Dysfunction: The Trigger Point Manual (referral patterns)",
+    "Bonica's Management of Pain: chapters on myofascial pain and fibromyalgia; StatPearls articles on myofascial pain syndrome and fibromyalgia"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is a myofascial trigger point, and how does it differ from the tender points of fibromyalgia?",
+      "framework": "Define trigger point with its features, active versus latent, then contrast with tender points and with the current fibromyalgia criteria.",
+      "answer": [
+        "A myofascial trigger point is a hyperirritable spot within a palpable taut band of skeletal muscle.",
+        "Pressure on it is locally tender, reproduces the patient's familiar pain, and refers pain in a pattern characteristic of that muscle; snapping palpation or needling may produce a local twitch response and the patient may flinch, the jump sign.",
+        "Active trigger points cause spontaneous pain; latent ones are painful only when pressed but still restrict movement.",
+        "Tender points were 18 anatomically defined sites used in the 1990 ACR fibromyalgia classification; they are simply areas of low pressure-pain threshold with no taut band, no twitch and no referral.",
+        "They reflect generalised hyperalgesia from central sensitisation, not a local muscle abnormality.",
+        "Tender point counts are no longer required: the 2016 criteria use the Widespread Pain Index and Symptom Severity scale.",
+        "The distinction matters because trigger points may respond to needling and stretching, while tender points do not."
+      ],
+      "pitfalls": ["Using the terms interchangeably", "Stating that 11 of 18 tender points are still required for diagnosis"],
+      "followups": ["What is the integrated trigger point hypothesis?", "How reliable is trigger point examination?", "Which muscles refer pain to the head?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the current diagnostic criteria for fibromyalgia?",
+      "framework": "Evolution 1990 to 2016 briefly, then the 2016 criteria precisely, then what investigations you do.",
+      "answer": [
+        "The 1990 ACR classification required widespread pain for three months and 11 of 18 tender points.",
+        "The 2010 criteria removed tender points and introduced the Widespread Pain Index, 0-19 painful areas, and the Symptom Severity scale, 0-12, covering fatigue, unrefreshing sleep, cognitive symptoms and somatic symptoms.",
+        "The 2016 revision requires all of the following: WPI at least 7 with SSS at least 5, or WPI 4-6 with SSS at least 9.",
+        "Generalised pain, defined as pain in at least four of five regions.",
+        "Symptoms present at a similar level for at least three months.",
+        "And the diagnosis is valid irrespective of other diagnoses; it does not exclude other illnesses.",
+        "I confirm clinically and do limited tests to find mimics and comorbidity: blood count, ESR or CRP, TSH, CK, vitamin D and calcium."
+      ],
+      "pitfalls": ["Quoting WPI 3-6 (2010) instead of 4-6 (2016)", "Describing fibromyalgia as a diagnosis of exclusion"],
+      "followups": ["What is the fibromyalgia severity score?", "What are the AAPT criteria?", "Why were tender points abandoned?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 40-year-old woman with pain 'everywhere' for 2 years, exhaustion and poor sleep has seen many doctors and is taking diclofenac, tramadol and alprazolam. Examination shows diffuse tenderness only. How will you manage her?",
+      "framework": "Confirm diagnosis and exclude mimics, explain, non-drug first, rationalise drugs, follow-up.",
+      "answer": [
+        "I apply the 2016 criteria, screen for depression, anxiety, sleep apnoea and past trauma, and check blood count, ESR, TSH, CK, vitamin D and calcium.",
+        "If confirmed, I give a positive diagnosis of fibromyalgia, validate her pain and explain it as an over-sensitive pain system rather than damage.",
+        "First-line treatment is a graded aerobic and strengthening exercise programme, starting very low and increasing slowly, with sleep hygiene and pacing; yoga or tai chi are acceptable alternatives.",
+        "I add psychological therapy, CBT-based, particularly if mood or coping are problems.",
+        "Drugs: stop diclofenac, which does not help; taper tramadol and alprazolam gradually; start amitriptyline 10 mg at night, or duloxetine if depression or fatigue dominate, or pregabalin if sleep is the main issue.",
+        "I set functional goals and tell her that drugs help a minority and modestly.",
+        "Review in 4-6 weeks with FIQR and PGIC; refer to a pain management programme if progress is poor."
+      ],
+      "pitfalls": ["Adding more drugs without deprescribing", "Ordering extensive autoimmune panels and imaging", "Offering injections"],
+      "followups": ["How would you taper alprazolam?", "She asks about low-dose naltrexone; what do you say?", "Vitamin D comes back at 8 ng/mL; does that change the diagnosis?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you perform a trigger point injection in the upper trapezius, and what are the complications?",
+      "framework": "Indication, preparation, technique, injectate, after-care, complications, evidence caveat.",
+      "answer": [
+        "I use it for an active trigger point that limits rehabilitation despite stretching and correction of perpetuating factors.",
+        "Consent, check anticoagulants and infection; patient lying prone or on the side, not sitting, because of vasovagal risk.",
+        "I locate the taut band and lift the upper trapezius between thumb and fingers in a pincer grip so the needle path is away from the lung apex.",
+        "A 25-27G needle is inserted at a shallow angle into the band; a twitch response confirms position; after aspiration I inject 0.5-1 mL of 1% lidocaine while fanning through the band.",
+        "No steroid: it adds no benefit and risks muscle atrophy.",
+        "Afterwards compression, passive stretching and a home stretching programme; soreness for a day or two is expected.",
+        "Complications: pneumothorax, bleeding, infection, vasovagal syncope, nerve injury, local anaesthetic toxicity with multiple sites. I tell the patient the evidence is modest and that needling is an adjunct to exercise; dry needling is an equivalent alternative."
+      ],
+      "pitfalls": ["Perpendicular needle towards the chest wall", "Adding steroid routinely", "Repeating injections indefinitely without rehabilitation"],
+      "followups": ["How would ultrasound help?", "What is the evidence for botulinum toxin?", "How would you recognise and manage a pneumothorax in the clinic?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Some clinicians say fibromyalgia is not a real disease. What is your view?",
+      "framework": "State position, give the biological evidence, acknowledge the valid criticisms, conclude with the practical consequence.",
+      "answer": [
+        "It is a real and well-characterised condition; ICD-11 classifies it as chronic widespread pain, a chronic primary pain disorder.",
+        "There is objective evidence of altered pain processing: lower pain thresholds, enhanced temporal summation, impaired descending inhibition, and functional imaging showing amplified cortical responses.",
+        "Neurochemical findings include raised CSF substance P and glutamate, and many patients have reduced small-fibre density.",
+        "The scepticism has reasons: there is no diagnostic test, criteria have changed repeatedly, symptoms overlap with depression and other functional syndromes, and the label can medicalise distress.",
+        "But denying the diagnosis leads to repeated investigation, inappropriate opioids and steroids, and loss of trust.",
+        "A positive diagnosis with a clear explanation reduces health-care use and allows evidence-based treatment, mainly exercise and psychological therapy.",
+        "So I treat it as a disorder of pain regulation, like migraine: real, without a structural lesion, and manageable."
+      ],
+      "pitfalls": ["Calling it psychogenic", "Claiming a single proven cause"],
+      "followups": ["What does 'nociplastic' mean?", "Is fibromyalgia an autoimmune disease?", "How would you explain the diagnosis to a sceptical orthopaedic colleague?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "A third of patients in a general pain clinic have chronic widespread or myofascial pain and do not need procedures. How would you organise care for them here?",
+      "framework": "Triage, group-based programme, staff, low-cost resources, drug stewardship, outcomes.",
+      "answer": [
+        "I would triage at first visit with a body chart, the fibromyalgia survey criteria and a yellow-flag screen, so these patients are directed to a non-interventional pathway.",
+        "The core would be a group education and exercise programme run by a physiotherapist with input from a psychologist or trained nurse counsellor, once a week for 6-8 weeks.",
+        "Content: pain explanation, graded exercise, pacing, sleep, relaxation and yoga-based movement, which is locally acceptable and inexpensive.",
+        "A simple drug protocol: one of amitriptyline, duloxetine or pregabalin with review and stopping rules, and a tramadol and benzodiazepine tapering policy.",
+        "Trigger point needling in a nurse-assisted procedure session for selected regional myofascial pain.",
+        "Link with rheumatology and psychiatry for overlap cases, and with the AYUSH or yoga unit of the institute if available.",
+        "Measure BPI interference, FIQR, PGIC and drug use at baseline, 3 and 6 months, and use the data for a departmental audit and postgraduate dissertations."
+      ],
+      "pitfalls": ["Building the service around injections", "No plan for psychological input"],
+      "followups": ["Who would deliver CBT if no psychologist is appointed?", "How would you adapt the programme for patients who travel long distances?", "What would you do about patients already on long-term tramadol?"]
+    }
+  ]
+}

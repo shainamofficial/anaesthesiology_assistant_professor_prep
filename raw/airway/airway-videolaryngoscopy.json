@@ -1,0 +1,294 @@
+{
+  "id": "airway-videolaryngoscopy",
+  "domain": "airway",
+  "order": 8,
+  "title": "Videolaryngoscopy",
+  "priority": "must",
+  "summary": "Classify videolaryngoscopes by blade geometry, explain how technique differs between them, quote the Cochrane 2022 and DEVICE evidence, and take a position on universal videolaryngoscopy while knowing its limitations.",
+  "highYield": [
+    "Three designs: **Macintosh-type** (direct and indirect view; C-MAC, McGrath MAC, GlideScope Mac-style blades), **hyperangulated** (indirect only; GlideScope LoPro, C-MAC D-Blade, McGrath X-blade) and **channelled** (tube guide built in; Airtraq, King Vision, Pentax AWS).",
+    "**Cochrane 2022** (Hansel et al.): 222 studies, about 26,000 adults. All three designs reduced failed intubation and improved glottic view; hyperangulated blades reduced oesophageal intubation; Macintosh-type and channelled designs reduced hypoxaemia; first-attempt success improved.",
+    "**DEVICE trial** (Prekker et al., NEJM 2023): 1,417 critically ill adults in emergency departments and ICUs; first-attempt success **85.1% with VL versus 70.8% with direct laryngoscopy**; stopped early for efficacy.",
+    "**DAS 2025**: a videolaryngoscope should be used for tracheal intubation whenever possible. **AIDAA 2025**: recommended as primary or rescue device where expertise is available (class 1, level A).",
+    "**Hyperangulated blades need a stylet, bougie or flexible scope** (DAS 2025). The problem shifts from seeing the glottis to delivering the tube: 'can see, cannot intubate'.",
+    "Hyperangulated technique: midline insertion, minimal lifting force, accept a deliberately restricted view (larynx in the upper half of the screen), stylet shaped to the blade curve, withdraw the stylet a few centimetres once the tip is through the cords.",
+    "Safe tube insertion is a four-step 'mouth, screen, mouth, screen' sequence to prevent palatal and tonsillar pillar injury.",
+    "Cormack-Lehane grading is not valid for indirect views; record percentage of glottic opening (POGO) and ease of tube passage, or a VL-specific score.",
+    "Limitations: blood, vomit and secretions on the lens; fogging; limited mouth opening; screen fixation; device and battery failure; cost and reprocessing; different blades need different skills.",
+    "A Macintosh-type VL allows teaching of direct laryngoscopy with a shared view, which answers the de-skilling argument."
+  ],
+  "deep": [
+    {
+      "h": "Classification and how each design works",
+      "table": {
+        "head": ["Design", "Examples", "How the view is obtained", "Tube delivery", "Best use"],
+        "rows": [
+          ["Macintosh-type (standard geometry)", "C-MAC with Macintosh blade, McGrath MAC, GlideScope with Mac-style blade, several low-cost Indian and imported devices", "Tongue displaced to the left and tissues lifted as in direct laryngoscopy; camera near the tip adds a wider angle of view. Both a direct line of sight and a screen view are available", "As for direct laryngoscopy; bougie or stylet optional", "Routine first-line use; teaching; first choice when blood or secretions threaten the camera because a direct view remains"],
+          ["Hyperangulated (acute-angle)", "GlideScope LoPro, C-MAC D-Blade, McGrath X-blade", "Blade follows the curve of the tongue with a distal angulation of about 60 degrees; the camera looks 'around the corner'. No direct line of sight", "Requires a stylet shaped to the blade, a bougie or a flexible scope", "Predicted or encountered difficult laryngoscopy: limited neck extension, anterior larynx, cervical spine immobilisation"],
+          ["Channelled", "Airtraq (optical, with optional camera), King Vision channelled blade, Pentax Airway Scope", "Anatomically shaped blade placed in the midline; the glottis is centred on the target", "Tube preloaded in a guiding channel and advanced towards the centred glottis", "Limited neck movement; operators with less experience; needs more mouth opening because of blade bulk"],
+          ["Optical and video stylets (related devices)", "Bonfils, Shikani, C-MAC video stylet", "Rigid or semi-rigid stylet with the tube loaded over it, passed in the midline or retromolar", "Tube railroaded off the stylet", "Limited mouth opening; adjunct to a videolaryngoscope"]
+        ]
+      },
+      "list": [
+        "Other features to compare when buying: reusable or single-use blades, separate monitor or handle-mounted screen, anti-fog mechanism, paediatric blade range, recording facility, battery life, and cost per use."
+      ]
+    },
+    {
+      "h": "Technique differences",
+      "list": [
+        "**Macintosh-type**: position and insert as for direct laryngoscopy; use the screen to refine the view and to let the assistant apply external laryngeal manipulation accurately. If the screen fails or is soiled, look directly.",
+        "**Hyperangulated, insertion**: midline over the tongue with no tongue sweep; rotate the blade around the tongue rather than lifting; stop when the glottis appears.",
+        "**Hyperangulated, view**: do not chase a full view. Advancing and lifting to get a 100% view tilts the larynx anteriorly and steepens the angle the tube must negotiate. Aim for the glottis in the upper half or third of the screen (a deliberately restricted view) with the tip in the vallecula.",
+        "**Hyperangulated, tube**: styletted tube shaped to match the blade (a 60 to 70 degree 'hockey stick' or the manufacturer's rigid stylet). Insert it from the right corner of the mouth **under direct vision** until the tip disappears behind the blade, then look at the screen.",
+        "**Four steps**: look in the mouth to insert the blade; look at the screen to obtain the view; look in the mouth to insert the tube; look at the screen to pass it through the cords. This prevents the tube being pushed blindly into the palate or tonsillar pillar.",
+        "**Passing the cords**: once the tip is through, have the assistant withdraw the stylet 3 to 5 cm while you advance, so the tube straightens and does not impact the anterior tracheal wall. Rotating the tube clockwise or withdrawing the blade slightly helps if it catches.",
+        "**Channelled**: lubricate and preload the tube, insert in the midline, centre the glottis using the device's target, advance the tube; if it goes posterior to the arytenoids, withdraw the device slightly and lift. A bougie through the channel helps.",
+        "**With cricoid force**: DAS 2025 notes first-attempt success with VL is not hampered by cricoid force, though tube advancement may be harder; the shared screen allows the assistant to adjust.",
+        "**Confirmation**: seeing the tube pass the cords on the screen provides the visual half of the DAS 2025 two-point check."
+      ]
+    },
+    {
+      "h": "The evidence",
+      "table": {
+        "head": ["Study", "Population", "Main result"],
+        "rows": [
+          ["Cochrane review, Hansel et al. 2022 (update of Lewis 2016)", "222 randomised and quasi-randomised studies, adults in any setting, about 26,000 participants", "Compared with direct laryngoscopy, Macintosh-type, hyperangulated and channelled VL each reduced failed intubation (relative risks of roughly 0.4 to 0.5) and improved glottic view; hyperangulated reduced oesophageal intubation; Macintosh-type and channelled reduced hypoxaemia; first-attempt success was higher. Conclusion: VL likely provides a safer risk profile for all adults undergoing intubation"],
+          ["DEVICE, Prekker et al., NEJM 2023", "1,417 critically ill adults, 17 emergency departments and ICUs in the USA; mostly Macintosh-type and hyperangulated VL", "First-attempt success 85.1% versus 70.8%; benefit greatest in less experienced operators; not powered for complications"],
+          ["MACMAN, Lascarrou et al., JAMA 2017", "371 ICU patients in France; McGrath MAC versus Macintosh; mostly non-expert operators", "No difference in first-pass success (about 68% versus 70%); more severe life-threatening complications with VL in a post-hoc analysis. Shows that a better view without tube-delivery skill does not help"],
+          ["Ruetzler et al., JAMA 2024", "Cluster-randomised crossover in operating theatres at one US centre; hyperangulated VL versus direct laryngoscopy for elective surgery", "Fewer patients needed more than one attempt with VL (about 1.7% versus 7.6%)"],
+          ["Garcia-Marcinkiewicz et al., Lancet 2020", "Infants in theatre; standard-blade VL versus direct laryngoscopy", "Higher first-attempt success with VL (about 93% versus 88%) and fewer oesophageal intubations. Cross-refer to paediatric airway"]
+        ]
+      },
+      "p": [
+        "Reading the evidence critically: most trials are unblinded, in manikin-trained or mixed operators, with heterogeneous devices; outcomes are process measures (view, attempts) rather than mortality. The direction of effect is nevertheless consistent across settings, and the largest benefit is in novices and in difficult airways."
+      ]
+    },
+    {
+      "h": "The universal videolaryngoscopy debate",
+      "table": {
+        "head": ["For universal VL", "Against, or cautions"],
+        "rows": [
+          ["Consistent reduction in failed intubation and oesophageal intubation; most difficult airways are unanticipated, so selective use misses them", "Number needed to treat is large in elective low-risk patients; cost per intubation is higher"],
+          ["Shared view improves teaching, supervision and assistant performance", "Risk of losing direct laryngoscopy skill for when the device fails or is unavailable"],
+          ["Familiarity from daily use makes the device effective when it is really needed; occasional use performs poorly (MACMAN)", "Hyperangulated blades as routine may prolong tube delivery and cause palatal injury if technique is poor"],
+          ["Supports the two-point check and documentation by image capture", "Reprocessing, battery, screen and supply-chain dependence; environmental cost of single-use blades"],
+          ["Hospitals that adopted universal VL report fewer difficult airway escalations", "Observational, before-and-after data with confounding"],
+          ["Guideline support: DAS 2025, AIDAA 2025; ASA 2022 and CAFG 2021 favour VL when difficulty is predicted", "Guidelines acknowledge resource limits; 'whenever possible' and 'where expertise is available'"]
+        ]
+      },
+      "p": [
+        "A defensible position for an Indian teaching hospital: Macintosh-type videolaryngoscope as the default device in every theatre, used with direct-first or screen-first technique according to the learner's stage; a hyperangulated blade on every difficult airway trolley; direct laryngoscopes retained and practised as a back-up; phased procurement starting with emergency, obstetric and ICU areas where the benefit is largest."
+      ]
+    },
+    {
+      "h": "Limitations, failures and complications",
+      "list": [
+        "**Soiled airway**: blood, vomit or secretions obscure the camera. Use suction first (large-bore, or the SALAD approach of leading with suction), a Macintosh-type blade with direct view as fall-back, and avoid dipping the tip into pooled fluid.",
+        "**Fogging**: use devices with heated lenses or anti-fog, warm the blade, switch on early.",
+        "**Limited mouth opening**: most blades need about 2 cm or more; channelled devices need more. Trismus that does not relax needs a flexible scope.",
+        "**Tube delivery failure**: the commonest failure with hyperangulated blades. Solutions: restricted view, correct stylet shape, bougie with a coude tip, flexible scope as a steerable stylet.",
+        "**Predictors of difficult VL**: neck pathology or radiation, limited mandibular protrusion, very limited neck extension, large tongue, blood in the airway, and operator inexperience. Scores such as VIDIAC (Kohse et al. 2022) grade difficulty of videolaryngoscopic intubation; Cormack-Lehane does not apply.",
+        "**Injuries**: perforation of the soft palate, palatoglossal arch and tonsillar pillar from a rigid styletted tube advanced while watching the screen; dental and mucosal trauma from blade bulk.",
+        "**Human factors**: fixation on a good view while saturation falls; reluctance to abandon because 'I can see the cords'. The attempt limits apply regardless of view.",
+        "**Equipment failure**: flat battery, broken cable, no clean blade of the right size. Daily checks and a spare direct laryngoscope on every machine.",
+        "**Infection control**: reusable blades require high-level disinfection or sterilisation according to manufacturer instructions; handles and screens need wiping between cases."
+      ]
+    },
+    {
+      "h": "Special situations",
+      "list": [
+        "**Cervical spine immobilisation**: VL improves view and first-pass success with manual in-line stabilisation; DAS and partner societies' 2024 cervical spine guideline recommends videolaryngoscopy where possible. Cross-refer to the trauma airway topic.",
+        "**Obstetrics and obesity**: first-line VL is recommended in recent guidance; ramped position still required.",
+        "**ICU and emergency department**: DEVICE supports VL first; pair with a bougie or stylet and a checklist.",
+        "**Awake videolaryngoscopy**: comparable to flexible bronchoscopy when mouth opening is adequate (see awake intubation topic).",
+        "**Double-lumen tubes**: VL improves the view, but the bulk and curve of the tube make delivery harder, especially with hyperangulated blades; a Macintosh-type VL is usually preferable.",
+        "**Nasotracheal intubation**: VL reduces the need for Magill forceps; cuff inflation or head flexion can direct the tip anteriorly.",
+        "**Combined techniques**: VL plus flexible scope; VL-guided bougie; VL-assisted tube exchange and nasogastric tube or transoesophageal probe placement."
+      ]
+    },
+    {
+      "h": "Documentation and training",
+      "list": [
+        "Record the device and blade type and size, the view as POGO or a description ('full glottis on screen, no direct view'), adjuncts used, number of attempts and ease of tube passage. 'Grade 1 with C-MAC D-Blade' tells the next anaesthetist little about direct laryngoscopy and should be written explicitly as an indirect view.",
+        "Training requirements from DAS 2025: airway managers should know the differences between blade types and attain and maintain competence with the devices available in their department.",
+        "Learning curves are short for obtaining a view but longer for reliable first-pass tube delivery with hyperangulated blades; manikin practice of the four-step sequence and stylet withdrawal is worthwhile.",
+        "Teach direct laryngoscopy using a Macintosh-type VL: the learner looks directly while the supervisor watches the screen and coaches."
+      ]
+    }
+  ],
+  "pearls": [
+    "Classify by blade geometry first; brand names second.",
+    "The key sentence for hyperangulated blades: an easy view does not mean an easy intubation; use a stylet and a restricted view.",
+    "Quote DEVICE as 85% versus 71% first-attempt success and Cochrane 2022 as 222 studies.",
+    "Know one negative trial (MACMAN) and explain it by operator inexperience with tube delivery.",
+    "Never grade an indirect view with Cormack-Lehane without saying which device was used.",
+    "For the de-skilling question, the answer is a Macintosh-type videolaryngoscope used to teach direct laryngoscopy."
+  ],
+  "guidelines": [
+    { "name": "Cochrane review: Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation (Hansel et al.), PubMed record", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35373840/" },
+    { "name": "DEVICE trial: Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (NEJM)", "year": "2023", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2301601" },
+    { "name": "Difficult Airway Society 2025 guidelines (videolaryngoscope first-line; stylet or bougie with hyperangulated blades)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (videolaryngoscopy: class 1, level A)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
+    { "name": "DAS and partner societies: airway management in patients with suspected or confirmed cervical spine injury", "year": "2024", "url": "https://das.uk.com/guidelines/cervical-spine-injury/" }
+  ],
+  "videos": [
+    { "title": "Hyperangulated videolaryngoscopy technique and stylet shaping (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=hyperangulated+videolaryngoscopy+technique+stylet+tube+delivery", "kind": "search" },
+    { "title": "Videolaryngoscope types Macintosh hyperangulated channelled explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=videolaryngoscope+types+Macintosh+hyperangulated+channelled+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Hansel J, Rogers AM, Lewis SR, Cook TM, Smith AF. Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation. Cochrane Database Syst Rev 2022; summary also in Br J Anaesth 2022",
+    "Prekker ME, Driver BE, Trent SA, et al. Video versus direct laryngoscopy for tracheal intubation of critically ill adults (DEVICE). N Engl J Med 2023",
+    "Lascarrou JB, et al. Video laryngoscopy vs direct laryngoscopy on successful first-pass orotracheal intubation among ICU patients (MACMAN). JAMA 2017",
+    "Kohse EK, et al. A model to predict difficult airway alerts after videolaryngoscopy in adults with anticipated difficult airways: the VIDIAC score. Anaesthesia 2022",
+    "BJA Education: Videolaryngoscopy (review article)",
+    "Hagberg and Benumof's Airway Management, chapter on video laryngoscopes"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Classify videolaryngoscopes and explain how the technique differs between the types.",
+      "framework": "Three designs with examples, then insertion, view and tube delivery for each.",
+      "answer": [
+        "By blade geometry there are three groups: Macintosh-type, hyperangulated and channelled.",
+        "Macintosh-type blades, such as the C-MAC Macintosh or McGrath MAC, are used exactly like a direct laryngoscope with a tongue sweep and lift; the camera adds a wider view, and I retain a direct line of sight if the screen is soiled.",
+        "Hyperangulated blades, such as the GlideScope or D-Blade, are inserted in the midline and rotated around the tongue with minimal lift. There is no direct view. The tube must be on a stylet shaped to the blade, or I use a bougie.",
+        "With these I accept a restricted view, with the glottis in the upper part of the screen, because a full view makes the tube path steeper.",
+        "I insert the tube looking in the mouth until it passes the blade, then look at the screen, and have the stylet withdrawn a few centimetres once the tip is through the cords.",
+        "Channelled devices, such as the Airtraq or King Vision, have a guide that holds a preloaded tube; I centre the glottis and advance the tube. They need more mouth opening.",
+        "Whatever the device, I record which blade gave the view."
+      ],
+      "pitfalls": [
+        "Classifying only by brand.",
+        "Describing a tongue sweep and forceful lift with a hyperangulated blade."
+      ],
+      "followups": [
+        "Why can you see the cords and yet fail to intubate?",
+        "How do you shape the stylet?",
+        "Which type would you buy for a district hospital?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is the evidence that videolaryngoscopy is better than direct laryngoscopy?",
+      "framework": "Systematic review first, then the key trials for and against, critique, guideline uptake.",
+      "answer": [
+        "The Cochrane review updated in 2022 included 222 studies and about 26,000 adults. All three videolaryngoscope designs reduced failed intubation by roughly half and improved the glottic view; hyperangulated blades reduced oesophageal intubation; Macintosh-type and channelled blades reduced hypoxaemia.",
+        "In critical care, the DEVICE trial in the New England Journal in 2023 randomised 1,417 emergency department and ICU patients and was stopped early: first-attempt success was 85.1% with videolaryngoscopy against 70.8%.",
+        "In theatres, a large cluster-crossover trial from the Cleveland Clinic in JAMA 2024 found far fewer patients needing more than one attempt with a hyperangulated videolaryngoscope.",
+        "In infants, a Lancet 2020 trial showed higher first-attempt success with a standard-blade videolaryngoscope.",
+        "The main negative trial is MACMAN in French ICUs in 2017: no improvement in first-pass success and more severe complications, attributed to inexperienced operators who gained a view but could not deliver the tube.",
+        "Limitations: unblinded trials, process outcomes, device heterogeneity. But the direction is consistent.",
+        "This is why DAS 2025 recommends a videolaryngoscope whenever possible and AIDAA 2025 gives it a class 1, level A recommendation."
+      ],
+      "pitfalls": [
+        "Claiming a mortality benefit.",
+        "Not knowing any contrary evidence."
+      ],
+      "followups": [
+        "Why did DEVICE and MACMAN differ?",
+        "Does the benefit apply to experienced anaesthetists in elective cases?",
+        "Which blade type has the best evidence?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should videolaryngoscopy replace direct laryngoscopy for every intubation in this hospital?",
+      "framework": "State a position, support it, address cost and de-skilling, give an implementation plan.",
+      "answer": [
+        "My position is yes as the default device, with direct laryngoscopy retained as a taught back-up skill.",
+        "The argument: failed and oesophageal intubation are reduced, most difficult airways are unanticipated so selective use will miss them, and devices used every day work when they are needed.",
+        "The shared view transforms supervision and lets the assistant help effectively.",
+        "De-skilling is avoidable: with a Macintosh-type blade the resident performs direct laryngoscopy while I watch the screen, so both skills are taught on the same device.",
+        "Cost is real. I would not ask for a premium device in every theatre on day one. I would prioritise emergency theatre, obstetrics, ICU and the emergency department, then expand, choosing one robust device family with reusable blades and a reliable reprocessing pathway, and compare cost against the consequences of failed intubation.",
+        "Safeguards: a direct laryngoscope on every machine, daily device checks, hyperangulated blades on the difficult airway trolley with stylets, and training in tube delivery.",
+        "I would audit first-pass success and complications before and after, which is also a publishable departmental project."
+      ],
+      "pitfalls": [
+        "Answering 'only for difficult cases' without addressing unanticipated difficulty.",
+        "Ignoring procurement and maintenance realities."
+      ],
+      "followups": [
+        "How would you choose between available devices?",
+        "What would you do when the only videolaryngoscope is in use elsewhere?",
+        "What audit standard would you set for first-pass success?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A resident using a hyperangulated videolaryngoscope has a perfect view of the cords but has failed twice to pass the tube. The saturation is 95%. How do you help?",
+      "framework": "Oxygenate, diagnose the tube-delivery problem, apply specific fixes, respect attempt limits.",
+      "answer": [
+        "First I have them stop and mask ventilate; a good view tempts people to persist while saturation drifts.",
+        "I check the basics: is the tube on a stylet shaped to the blade curve, and is the tube size appropriate.",
+        "On the next attempt, which I may take over, I withdraw the blade a little to get a deliberately restricted view with the larynx higher on the screen; that flattens the approach angle.",
+        "I insert the tube from the right corner under direct vision until it passes the blade tip, then look at the screen.",
+        "If the tip reaches the glottis but will not advance, it is usually impacting the anterior tracheal wall: I have the assistant pull the stylet back 3 to 5 cm while I advance, and rotate the tube clockwise.",
+        "If the tip cannot be directed to the glottis, I switch to a bougie with a coude tip, or a Macintosh-type blade, or use a flexible scope through the tube as a steerable guide.",
+        "This counts within the 3 + 1 attempts. If it fails, I declare failed intubation and insert a second-generation supraglottic device.",
+        "Afterwards I debrief the resident on the technique and inspect the palate and pharynx for injury."
+      ],
+      "pitfalls": [
+        "Allowing repeated attempts because the view is good.",
+        "Pushing harder against resistance."
+      ],
+      "followups": [
+        "What injuries are associated with styletted tubes and videolaryngoscopes?",
+        "Why does a full view make intubation harder?",
+        "How would you document this laryngoscopy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the limitations and complications of videolaryngoscopy?",
+      "framework": "Group as patient, device, operator and system; give a mitigation for each.",
+      "answer": [
+        "Patient factors: blood, vomit or secretions obscure the lens; limited mouth opening prevents blade insertion; neck masses or radiotherapy can defeat any rigid device.",
+        "Mitigation: suction first, a Macintosh-type blade that preserves a direct view, and a flexible scope for trismus.",
+        "Device factors: fogging, battery or screen failure, lack of the right blade size, no direct view with hyperangulated blades.",
+        "Mitigation: daily checks, anti-fog, spare direct laryngoscope.",
+        "Operator factors: tube delivery difficulty, prolonged attempts, screen fixation with loss of awareness of saturation, and palatal or tonsillar pillar perforation from a styletted tube advanced blindly.",
+        "Mitigation: the four-step mouth-screen-mouth-screen technique, attempt limits, an assistant who calls out the saturation.",
+        "System factors: cost, reprocessing, variable devices between areas so that skills do not transfer, and possible loss of direct laryngoscopy skill.",
+        "Finally, documentation problems: a good videolaryngoscopic view may be mis-recorded as an easy airway."
+      ],
+      "pitfalls": [
+        "Listing only 'cost'.",
+        "No mention of palatal injury."
+      ],
+      "followups": [
+        "How would you manage a massively soiled airway?",
+        "What is the minimum mouth opening for your device?",
+        "How do you clean a reusable blade?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach laryngoscopy to a first-year resident in the videolaryngoscope era?",
+      "framework": "Staged skills on one device family, deliberate practice, feedback using the shared view, assessment.",
+      "answer": [
+        "I start on a manikin with a Macintosh-type videolaryngoscope so the resident learns positioning, blade insertion, tongue control and vallecular placement while I see exactly what they see.",
+        "In patients, the resident first performs direct laryngoscopy while I watch the screen and coach in real time; this is faster learning than traditional teaching where I cannot see their view.",
+        "Next they learn screen-based intubation with the same blade, then the hyperangulated blade with a stylet, practising the four-step sequence and stylet withdrawal on a manikin before patients.",
+        "From the first day I teach the non-device elements: positioning, pre-oxygenation, external laryngeal manipulation, bougie use, attempt limits and saying aloud when to stop.",
+        "They keep a log of device, view, attempts and adjuncts; I review recorded images where the device allows.",
+        "Assessment is by direct observation with a checklist, and a target first-pass success rate before independent practice.",
+        "They also practise with a plain direct laryngoscope regularly, because they may work where no videolaryngoscope exists."
+      ],
+      "pitfalls": [
+        "Teaching hyperangulated blades first.",
+        "Abandoning direct laryngoscopy teaching entirely."
+      ],
+      "followups": [
+        "How many intubations before independent practice?",
+        "How do you give feedback after a failed attempt?",
+        "What role do simulators play?"
+      ]
+    }
+  ]
+}

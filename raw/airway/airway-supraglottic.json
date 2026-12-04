@@ -1,0 +1,359 @@
+{
+  "id": "airway-supraglottic",
+  "domain": "airway",
+  "order": 9,
+  "title": "Supraglottic airway devices",
+  "priority": "must",
+  "summary": "Classify supraglottic airways, describe the ProSeal LMA's design, insertion techniques and position tests in detail, define and measure oropharyngeal leak pressure, and explain the device's roles as primary airway, rescue device and intubation conduit.",
+  "highYield": [
+    "**Generations** (Cook 2011): first = simple airway tube (classic LMA, LMA Unique, flexible LMA); second = design features to reduce aspiration risk, typically a **gastric drain** and higher seal (ProSeal, Supreme, i-gel, Protector, AuraGain, LTS-D).",
+    "**ProSeal LMA** (Brain, 2000): softer bowl with a **dorsal cuff**, **drain tube** opening at the tip, **double-tube integral bite block**, wire-reinforced airway tube, no aperture bars, introducer strap. Seal about 10 cmH2O higher than the classic LMA (typically around 30 cmH2O).",
+    "ProSeal insertion techniques: **digital**, **introducer tool** (no fingers in the mouth, works in neutral head position), and **bougie-guided** (Brimacombe: bougie placed in the oesophagus, device railroaded over the drain tube; highest first-attempt success); also gastric tube or suction catheter guided and stylet variants.",
+    "Position tests for a drain-tube device: bite block depth, **gel displacement / bubble test**, **suprasternal notch tap test**, easy **gastric tube passage**, leak pressure, capnography and tidal volumes; fibreoptic check if in doubt.",
+    "**Brimacombe fibreoptic score**: 4 = only cords seen; 3 = cords plus posterior epiglottis; 2 = cords plus anterior epiglottis; 1 = cords not seen.",
+    "**Oropharyngeal leak pressure (OLP)**: airway pressure at which gas leaks around the cuff; measured with the expiratory valve closed at a fresh gas flow of 3 L/min, stopping at 40 cmH2O. Typical values: classic LMA 16 to 20, i-gel and Supreme mid-20s, ProSeal around 30 cmH2O.",
+    "Cuff pressure should not exceed **60 cmH2O**; nitrous oxide raises it in silicone cuffs.",
+    "**i-gel**: non-inflatable thermoplastic elastomer cuff, gastric channel, epiglottic rest, bite block; a good intubation conduit. **LMA Supreme**: single-use, fixed curve, drain tube, poor conduit. **Intubating LMA (Fastrach)**: rigid curved tube with handle, designed for neutral head position and blind or fibreoptic intubation.",
+    "As rescue: DAS 2025 Plan B uses a **second-generation device, maximum three attempts**; then stop, think and communicate. Intubation through the device only under vision (flexible scope, with or without an Aintree catheter); blind techniques are not recommended.",
+    "NAP4: aspiration with first-generation devices in obese or at-risk patients was a recurring cause of death; device and patient selection matter."
+  ],
+  "deep": [
+    {
+      "h": "Classification",
+      "table": {
+        "head": ["System", "Categories", "Examples"],
+        "rows": [
+          ["Generation (Cook)", "First: simple airway tubes. Second: incorporate features to reduce aspiration (drain tube, improved seal, bite block)", "First: classic LMA, LMA Unique, flexible LMA, Ambu Aura range, laryngeal tube. Second: ProSeal, Supreme, i-gel, LMA Protector, Ambu AuraGain, LTS-D, Baska mask"],
+          ["Sealing mechanism (Miller)", "Cuffed perilaryngeal sealers; cuffed pharyngeal sealers; cuffless anatomically pre-shaped sealers", "LMA family; laryngeal tube and Combitube; i-gel, SLIPA"],
+          ["Function", "Routine airway; with gastric access; flexible for shared airway; intubation conduits", "Classic; ProSeal, Supreme, i-gel; flexible LMA; intubating LMA, i-gel, AuraGain, air-Q, Protector"],
+          ["Use", "Reusable or single-use", "ProSeal and classic LMA are reusable (manufacturer limit 40 uses); most others single-use"]
+        ]
+      },
+      "p": [
+        "'Third generation' has been used commercially for self-energising seals (for example the Baska mask) but has no agreed definition; avoid the term or qualify it. The preferred term in DAS documents is supraglottic airway device (SAD); ASA uses supraglottic airway (SGA)."
+      ]
+    },
+    {
+      "h": "ProSeal LMA: design and what each feature is for",
+      "table": {
+        "head": ["Feature", "Purpose"],
+        "rows": [
+          ["Larger, deeper, softer silicone bowl without aperture bars", "Conforms to the hypopharynx; bars omitted because the drain tube prevents epiglottic obstruction of the airway tube"],
+          ["Dorsal (posterior) cuff, in sizes 3 and above", "Pushes the ventral cuff forward into the periglottic tissues, raising the seal by roughly 10 cmH2O over the classic LMA at the same mucosal pressure"],
+          ["Drain tube running lateral to the airway tube, through the bowl, opening at the tip", "Lies at the upper oesophageal sphincter: vents regurgitated fluid and gas, allows a gastric tube, and provides tests of position"],
+          ["Double-tube arrangement with integral bite block", "Prevents biting and rotation, stabilises the device"],
+          ["Wire-reinforced, narrower airway tube", "Flexible and kink-resistant; too narrow to be a good intubation conduit"],
+          ["Introducer strap on the back of the bowl", "Accepts the fingertip or the metal introducer"],
+          ["Accessory vent under the drain tube in the bowl", "Prevents pooling of secretions"]
+        ]
+      },
+      "list": [
+        "Sizes 1 to 5 (paediatric sizes lack the dorsal cuff). Adult selection by weight: size 3 for 30 to 50 kg, size 4 for 50 to 70 kg, size 5 for 70 to 100 kg; many choose 4 for women and 5 for men.",
+        "Maximum cuff inflation volumes: size 3, 20 mL; size 4, 30 mL; size 5, 40 mL. Inflate to an intracuff pressure of no more than 60 cmH2O rather than to a volume.",
+        "Gastric tube sizes accepted: 16 Fr for sizes 3 and 4, 18 Fr for size 5.",
+        "It forms two seals: with the airway (ventilation) and with the upper oesophageal sphincter (protection). The second depends on the tip being correctly placed, which is why position testing is mandatory."
+      ]
+    },
+    {
+      "h": "ProSeal insertion techniques",
+      "table": {
+        "head": ["Technique", "Steps", "Notes"],
+        "rows": [
+          ["Digital (index finger)", "Cuff fully deflated into a flat wedge, back lubricated; sniffing position; index finger in the strap; press the tip against the hard palate and slide along the palatopharyngeal curve until resistance; inflate; fix with the bite block between the teeth", "Standard LMA technique; lower first-attempt success than the classic LMA because of the larger, softer cuff, which can fold"],
+          ["Thumb", "Thumb in the strap, operator in front or when access from behind is limited", "Useful with the patient on a trolley or in confined space"],
+          ["Introducer tool", "Tip of the curved metal introducer in the strap, tubes clipped into it; device rotated in along the palate in one movement like the intubating LMA; introducer removed", "No finger in the mouth; can be done with the head and neck in the **neutral position**, so suited to cervical spine precautions; needs less mouth opening"],
+          ["Bougie-guided (Howath 2002; Brimacombe 2004)", "Under gentle laryngoscopy, a lubricated gum-elastic bougie is passed, straight end first, 5 to 10 cm into the oesophagus; the ProSeal drain tube is threaded over it; device advanced digitally while the assistant holds the bougie; bougie removed", "Guides the tip to the upper oesophageal sphincter, preventing fold-over and glottic entry. In Brimacombe's randomised comparison first-attempt success was highest with the bougie (about 100%) compared with digital and introducer techniques (in the mid-80s%). More invasive: needs laryngoscopy"],
+          ["Gastric tube or suction catheter guided", "A gastric tube or soft suction catheter is preloaded through the drain tube and passed first into the oesophagus, then the device is railroaded", "Less traumatic variant of the same principle; popular in Indian practice"],
+          ["Stylet-assisted", "A malleable stylet in the drain tube shapes the device like an intubating LMA", "Small trials show success comparable to the introducer"],
+          ["Rotational or lateral approaches, jaw thrust, laryngoscope-assisted", "Device inserted with a 90 degree rotation or from the side and straightened in the hypopharynx; assistant jaw thrust opens the space", "Rescue manoeuvres when standard insertion fails"]
+        ]
+      },
+      "list": [
+        "Adequate depth of anaesthesia (or neuromuscular block) is the commonest determinant of success; propofol obtunds pharyngeal reflexes better than thiopentone.",
+        "After insertion: inflate to 60 cmH2O, attach the circuit, and run through the position tests before surgical draping.",
+        "If it will not ventilate: check depth, reposition (advance, withdraw, jaw thrust, re-insert), change size, change technique. No more than three attempts as a rescue device (DAS 2025)."
+      ]
+    },
+    {
+      "h": "Confirmation tests and malposition",
+      "table": {
+        "head": ["Test", "How", "Interpretation"],
+        "rows": [
+          ["Depth: bite block position", "Look at the teeth", "More than half of the bite block should be within the mouth. Too much visible means the device is too proximal"],
+          ["Ventilation", "Capnograph waveform, chest movement, expired tidal volume, airway pressure", "Square-wave capnogram and adequate tidal volume at modest pressure. Obstruction suggests glottic entry of the tip, epiglottic downfolding or laryngospasm"],
+          ["Gel displacement or bubble test", "A small plug of lubricant gel or a soap film is placed over the drain tube port; ventilate", "The gel should stay or move only slightly. Ejection or bubbling with positive pressure means gas is leaking into the drain tube: tip not sealing the oesophagus (too proximal) or in the laryngeal inlet"],
+          ["Suprasternal notch tap test", "Tap the suprasternal notch or cricoid while watching the gel or film in the drain tube", "Synchronous movement shows the tip is behind the cricoid cartilage"],
+          ["Gastric tube passage", "Pass a lubricated tube down the drain tube", "Easy passage excludes a folded tip. Failure to pass suggests the tip is folded back; aspirate and remove or leave on drainage"],
+          ["Leak pressure", "Measure OLP", "At least 8 to 10 cmH2O above peak airway pressure needed; a low value suggests wrong size, malposition or inadequate depth"],
+          ["Fibreoptic inspection", "Scope down the airway tube, and down the drain tube if needed", "Brimacombe score for the airway tube; the drain tube should show oesophageal mucosa"]
+        ]
+      },
+      "list": [
+        "**Malpositions of the ProSeal**: (1) too proximal, in the hypopharynx: leak up the drain tube, low seal; (2) **tip in the glottis**: obstructed ventilation that worsens on advancing, drain tube leak; (3) **folded-over tip**: ventilation may be normal but the drain tube is blocked, so there is no protection; detected only by failed gastric tube passage or absent gel movement; (4) severe epiglottic downfolding; (5) cuff compressing the glottis from over-inflation or too large a size.",
+        "**Brimacombe and Berry fibreoptic score** (1993): 4 = only vocal cords visible; 3 = cords plus posterior (laryngeal) surface of the epiglottis; 2 = cords plus anterior (lingual) surface of the epiglottis; 1 = cords not visible. Function may be clinically adequate even at scores of 1 to 2, so the score describes anatomical position rather than adequacy; it matters most when the device will be used as an intubation conduit."
+      ]
+    },
+    {
+      "h": "Oropharyngeal leak pressure",
+      "p": [
+        "OLP (airway sealing pressure) is the pressure at which gas escapes between the cuff and the periglottic tissues. It indicates how much positive pressure ventilation the device will support and, indirectly, the degree of airway protection. It is the standard efficacy outcome in device comparison trials."
+      ],
+      "list": [
+        "**Measurement** (Keller et al. 1999 compared four methods): close the adjustable pressure-limiting valve with a fresh gas flow of 3 L/min and watch the airway pressure rise to a plateau (**manometric stability**); alternatively note the pressure at which a leak is heard at the mouth, heard with a stethoscope lateral to the thyroid cartilage, or detected as carbon dioxide at the mouth. All are reproducible; manometric stability is the usual research method. Do not exceed 40 cmH2O.",
+        "**Determinants**: device design and size, cuff pressure or volume, head and neck position (flexion raises OLP, extension lowers it), depth of anaesthesia and neuromuscular block, and anatomy.",
+        "**Typical values**: classic LMA about 16 to 20 cmH2O; i-gel and LMA Supreme about 24 to 28; ProSeal about 27 to 32; Protector and AuraGain high 20s to 30s. Values vary between studies.",
+        "**Clinical use**: keep peak airway pressure below OLP; a leak pressure above about 25 cmH2O is desirable for laparoscopy or obese patients; gastric insufflation begins at pressures near 20 cmH2O with first-generation devices.",
+        "Mucosal pressure rises with cuff pressure; above 60 cmH2O intracuff, sore throat and nerve injury (lingual, hypoglossal, recurrent laryngeal) become more likely."
+      ]
+    },
+    {
+      "h": "Other devices worth knowing",
+      "table": {
+        "head": ["Device", "Key features", "As intubation conduit"],
+        "rows": [
+          ["i-gel", "Non-inflatable cuff of medical-grade thermoplastic elastomer shaped to the perilaryngeal anatomy; gastric channel; epiglottic rest; integral bite block and flattened stem that resists rotation. Sizes 1 to 5 by weight (3: 30 to 60 kg; 4: 50 to 90 kg; 5: over 90 kg). Very quick insertion; widely used in resuscitation", "Wide, short airway channel; takes a 6.0 mm tube in size 3, 7.0 in size 4 and 8.0 in size 5; fibreoptic-guided recommended"],
+          ["LMA Supreme", "Single-use PVC; fixed anatomical curve with an elliptical airway tube; central drain tube; bite block; fixation tab. Easier first-time insertion than ProSeal; slightly lower seal", "Poor: narrow airway channels divided by the drain tube; use an Aintree catheter if necessary"],
+          ["LMA Protector", "Silicone, fixed curve, dual gastric channel, cuff pressure indicator", "Designed to accept a tracheal tube under fibreoptic guidance"],
+          ["Ambu AuraGain", "PVC, anatomical curve, gastric channel, wide airway tube", "Designed as a conduit; fibreoptic guidance advised"],
+          ["Intubating LMA (Fastrach)", "Rigid, anatomically curved stainless-steel airway tube of 13 mm internal diameter with a handle; epiglottic elevating bar; ramp that directs the tube centrally; sizes 3 to 5; dedicated straight, soft-tipped, wire-reinforced silicone tube up to 8.0 mm", "Purpose-built. Blind success in the mid-90s% in large series of difficult airways (Ferson et al. 2001) and close to 100% with a flexible scope. Remove after intubation using the stabilising rod because pharyngeal mucosal pressures are high"],
+          ["Flexible (reinforced) LMA", "Narrow wire-reinforced tube that can be moved out of the surgical field", "Not suitable"],
+          ["Laryngeal tube (LT, LTS-D)", "Single lumen with pharyngeal and oesophageal cuffs inflated through one line; LTS has a drain", "Limited; mainly a prehospital rescue device"],
+          ["air-Q", "Wide, short airway tube with removable connector", "Designed as a conduit, including paediatric sizes"]
+        ]
+      },
+      "list": [
+        "**Neutral head position**: the intubating LMA was designed to be inserted with the head neutral using its handle; the ProSeal with its introducer and the i-gel can also be placed without neck movement. Manual in-line stabilisation reduces mouth opening and may make insertion harder but success remains high. Cricoid pressure impedes insertion and should be released (DAS 2025).",
+        "**Chandy manoeuvre** for the intubating LMA: first, rotate the device in the sagittal plane with the handle to find the position of best ventilation; second, lift the handle slightly away from the posterior pharyngeal wall just before passing the tube to align the aperture with the glottis."
+      ]
+    },
+    {
+      "h": "Rescue device and intubation conduit",
+      "list": [
+        "**Rescue after failed intubation**: every major guideline places a supraglottic device in the rescue pathway. DAS 2025: second-generation device, up to three attempts, oxygenating by facemask in between; it quotes rescue success of about 60 to 65% and notes under-use. AIDAA 2025 allows it in any order with the tube and mask.",
+        "**Why second generation for rescue**: higher seal for the higher pressures often needed, gastric drainage in a patient who has been mask ventilated, bite block, and in several designs a better conduit.",
+        "**Once it works**: stop, think and communicate. Options are to wake (default), proceed, intubate through it, or a controlled front-of-neck airway.",
+        "**Intubating through a non-dedicated device**: the **Aintree intubation catheter** (hollow, 56 cm long, internal diameter 4.7 mm, external 6.5 mm) is loaded on a flexible bronchoscope, passed through the device into the trachea; the scope and then the supraglottic device are removed leaving the catheter; a tube of 7.0 mm or larger is railroaded over it; confirm with capnography. Oxygen can be given through the device with a swivel connector during the procedure.",
+        "**Direct tube passage** through wide-bore devices (i-gel, AuraGain, air-Q, Protector) over a flexible scope is simpler; check that the tube's pilot balloon passes and have a plan to remove the device over the tube (a second tube or stabiliser as a pusher) or leave it in place with its cuff deflated.",
+        "**Blind intubation** through devices other than the intubating LMA has low success and risks trauma; DAS 2025 states blind intubation through a supraglottic device is not recommended.",
+        "**Other rescue roles**: oxygenation during front-of-neck access, conduit for bronchoscopy, bridge at extubation (Bailey manoeuvre), neonatal and adult resuscitation.",
+        "**Low-skill fibreoptic intubation**: placing a supraglottic device first converts a difficult bronchoscopy into an easy one because the device holds the airway open and aims the scope at the glottis."
+      ]
+    },
+    {
+      "h": "Patient selection, complications and controversies",
+      "list": [
+        "**Conventional contraindications**: unfasted or high aspiration risk, bowel obstruction, symptomatic hiatus hernia, very limited mouth opening, pharyngeal pathology, high airway pressures required. These are relative when the device is a rescue.",
+        "**Extended uses** with second-generation devices: laparoscopic surgery, obese patients, prone position, caesarean section in fasted low-risk women, and prolonged surgery are reported in large series with low complication rates, but selection, experience and a seal well above peak pressure are needed. NAP4 cautioned specifically against first-generation devices in obese and at-risk patients.",
+        "**Aspiration**: about 2 per 10,000 with the classic LMA in fasted elective patients in Brimacombe and Berry's meta-analysis, similar to tracheal intubation in comparable patients; a drain tube reduces but does not remove risk.",
+        "**Other complications**: sore throat, dysphagia, hoarseness; lingual, hypoglossal and recurrent laryngeal nerve palsies (related to cuff pressure, nitrous oxide, duration and malposition); laryngospasm and bronchospasm at light planes; displacement; gastric insufflation; pressure injury to the tongue.",
+        "**Cuff pressure monitoring** with a manometer should be routine; without one, inflate with the minimum volume for a seal.",
+        "**Removal**: awake or deep according to patient; awake removal with the bite block in place is usual for the ProSeal; do not suction or stimulate during emergence.",
+        "**Indian practice**: the reusable ProSeal is cost-effective where sterilisation is reliable; count uses; inspect the cuff and drain tube for herniation and damage before each use."
+      ]
+    }
+  ],
+  "pearls": [
+    "For the ProSeal, name three insertion techniques (digital, introducer, bougie-guided) and say which has the best first-time success and why (the bougie guides the tip to the oesophagus).",
+    "A normally ventilating ProSeal can still have a folded tip; only the drain tube tests detect it.",
+    "Brimacombe score 4 is the best view (only cords); candidates often invert the scale.",
+    "OLP is measured at 3 L/min with the valve closed and capped at 40 cmH2O; cuff pressure limit is 60 cmH2O. Do not confuse the two numbers.",
+    "The ProSeal and Supreme are poor intubation conduits; use an Aintree catheter. The i-gel, AuraGain and intubating LMA are good ones.",
+    "Blind intubation through a supraglottic device is no longer recommended by DAS; say 'under vision'."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines (Plan B: second-generation supraglottic airway device, attempts, intubation through the device)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (supraglottic airway as primary plan and rescue)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
+    { "name": "NAP4: Major complications of airway management in the UK (supraglottic airway chapter and recommendations)", "year": "2011", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap4-major-complications-airway-management" },
+    { "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (supraglottic airway in non-emergency and emergency pathways)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" }
+  ],
+  "videos": [
+    { "title": "ProSeal LMA insertion techniques: introducer and bougie-guided (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ProSeal+LMA+insertion+technique+introducer+bougie+guided", "kind": "search" },
+    { "title": "ProSeal LMA position tests: gel displacement and suprasternal notch test (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ProSeal+LMA+confirmation+tests+gel+displacement+suprasternal+notch", "kind": "search" },
+    { "title": "Fibreoptic intubation through a supraglottic airway with Aintree catheter (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Aintree+intubation+catheter+fibreoptic+intubation+through+supraglottic+airway", "kind": "search" }
+  ],
+  "reading": [
+    "Brain AIJ, Verghese C, Strube PJ. The LMA 'ProSeal': a laryngeal mask with an oesophageal vent. Br J Anaesth 2000",
+    "Brimacombe J, Keller C, Judd DV. Gum elastic bougie-guided insertion of the ProSeal laryngeal mask airway is superior to the digital and introducer tool techniques. Anesthesiology 2004",
+    "Cook TM, Lee G, Nolan JP. The ProSeal laryngeal mask airway: a review of the literature. Can J Anesth 2005",
+    "Keller C, Brimacombe JR, Keller K, Morris R. Comparison of four methods for assessing airway sealing pressure with the laryngeal mask airway in adult patients. Br J Anaesth 1999",
+    "Cook TM, Howes B. Supraglottic airway devices: recent advances. Contin Educ Anaesth Crit Care Pain (BJA Education) 2011",
+    "Ferson DZ, et al. Use of the intubating LMA-Fastrach in 254 patients with difficult-to-manage airways. Anesthesiology 2001",
+    "Miller's Anesthesia, chapter on Airway Management in the Adult (supraglottic airways); Hagberg and Benumof's Airway Management, chapters on supraglottic airway devices"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe the ProSeal LMA. How does it differ from the classic LMA?",
+      "framework": "Design features each paired with a purpose, sizes and limits, performance difference, limitations.",
+      "answer": [
+        "The ProSeal was introduced by Archie Brain in 2000 as a laryngeal mask modified for higher seal and separation of the respiratory and gastrointestinal tracts.",
+        "It has a larger, softer silicone bowl with an additional dorsal cuff that pushes the mask forwards, giving a seal about 10 cmH2O higher than the classic LMA, typically around 30.",
+        "A drain tube runs beside the airway tube and opens at the tip, which sits at the upper oesophageal sphincter. It vents regurgitant, accepts a gastric tube and lets me test position.",
+        "The two tubes are bonded with an integral bite block; the airway tube is wire-reinforced; there are no aperture bars; and there is a strap for the finger or metal introducer.",
+        "Sizes 1 to 5. In adults I use 4 for most women and 5 for most men, inflated to no more than 60 cmH2O; maximum volumes are 20, 30 and 40 mL for sizes 3, 4 and 5.",
+        "It is reusable up to 40 times.",
+        "Disadvantages: more difficult first-time insertion than the classic LMA, possibility of a folded tip, a narrow airway tube that is a poor intubation conduit, and cost."
+      ],
+      "pitfalls": [
+        "Forgetting the dorsal cuff or its purpose.",
+        "Saying aperture bars are present."
+      ],
+      "followups": [
+        "How do you insert it?",
+        "How do you confirm it is correctly placed?",
+        "Would you use it for laparoscopic cholecystectomy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What techniques are available for inserting a ProSeal LMA, and which do you prefer?",
+      "framework": "Three main techniques with steps, evidence, then variants and your choice by situation.",
+      "answer": [
+        "Digital: fully deflated and lubricated on its back, index finger in the strap, tip pressed along the hard palate into the hypopharynx. It is the simplest but the soft tip can fold.",
+        "Introducer tool: the curved metal introducer fits in the strap and holds the tubes; the device is rotated into place in one arc like an intubating LMA. No finger enters the mouth and the head can stay neutral, so I use it with cervical spine precautions or small mouths.",
+        "Bougie-guided: under gentle laryngoscopy I place a lubricated bougie, straight end first, a few centimetres into the oesophagus, thread the drain tube over it and railroad the mask. In Brimacombe's randomised trial this gave the highest first-attempt success, essentially 100%, against the mid-80s for the other two, because the tip is guided to the oesophagus and cannot fold or enter the glottis.",
+        "Variants on the guided principle use a gastric tube or soft suction catheter preloaded through the drain tube, which avoids a rigid bougie in the oesophagus.",
+        "A stylet in the drain tube, a 90-degree rotational insertion and assistant jaw thrust are other options.",
+        "My routine is digital or introducer insertion at adequate depth; if the first attempt fails or correct placement is critical, such as laparoscopy or an obese patient, I use a gastric-tube or bougie-guided technique.",
+        "Whatever the technique, I run the position tests afterwards."
+      ],
+      "pitfalls": [
+        "Knowing only the digital technique.",
+        "Passing the bougie coude-tip first into the oesophagus."
+      ],
+      "followups": [
+        "What are the risks of the bougie-guided technique?",
+        "What depth of anaesthesia do you need?",
+        "How does insertion differ with manual in-line stabilisation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You have inserted a ProSeal LMA. How do you confirm it is correctly positioned?",
+      "framework": "Depth, ventilation, drain tube tests, leak pressure, fibreoptic; then interpret typical malpositions.",
+      "answer": [
+        "Depth: at least half the bite block lies within the mouth.",
+        "Ventilation: a square capnogram, good chest movement and expired tidal volumes at acceptable pressures.",
+        "Drain tube patency and separation: I place a little gel over the drain port. With positive pressure it should not be blown off; if it bubbles or is ejected, gas is entering the drain tube and the tip is not sealing the oesophagus.",
+        "Suprasternal notch test: tapping the notch makes the gel pulsate, showing the tip is behind the cricoid.",
+        "I pass a lubricated gastric tube; easy passage excludes a folded tip and lets me empty the stomach.",
+        "I measure the oropharyngeal leak pressure and want it comfortably above my peak airway pressure.",
+        "If any test fails or ventilation is obstructed, I reposition or re-insert with a guided technique, and I can inspect with a flexible scope.",
+        "Interpretation: a leak up the drain tube means too proximal or glottic placement; obstruction that worsens on pushing in means the tip is in the glottis; normal ventilation with a blocked drain tube means a folded tip."
+      ],
+      "pitfalls": [
+        "Relying on ventilation alone.",
+        "Not being able to explain what a positive bubble test means."
+      ],
+      "followups": [
+        "What is the Brimacombe fibreoptic score?",
+        "How do you measure leak pressure?",
+        "What would you do if the gastric tube will not pass?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is oropharyngeal leak pressure, how is it measured and why does it matter?",
+      "framework": "Definition, methods, typical values by device, determinants, clinical relevance and safety limits.",
+      "answer": [
+        "It is the airway pressure at which gas leaks around the mask into the pharynx; it reflects the quality of the seal.",
+        "The standard method is manometric stability: with the patient apnoeic I close the expiratory valve at a fresh gas flow of 3 L/min and read the pressure at which the gauge plateaus, not letting it exceed 40 cmH2O.",
+        "Alternatives are the pressure at which a leak is heard at the mouth, heard by stethoscope beside the thyroid cartilage, or detected by a capnograph at the mouth. Keller showed the four agree well.",
+        "Typical values are 16 to 20 cmH2O for the classic LMA, mid-20s for the i-gel and Supreme and around 30 for the ProSeal.",
+        "It depends on device and size, cuff pressure, head position, depth of anaesthesia and muscle tone.",
+        "It matters because peak inspiratory pressure must stay below it to avoid hypoventilation, theatre pollution and gastric insufflation; for laparoscopy or obese patients I want a clear margin.",
+        "It is not a direct measure of protection against aspiration; that depends on the oesophageal seal and drain tube position.",
+        "It is distinct from intracuff pressure, which I limit to 60 cmH2O to protect the mucosa and nerves."
+      ],
+      "pitfalls": [
+        "Confusing OLP with intracuff pressure.",
+        "Letting the pressure rise without a limit when measuring."
+      ],
+      "followups": [
+        "Which nerves can be injured by supraglottic devices?",
+        "How does nitrous oxide affect cuff pressure?",
+        "How does neck flexion change the seal?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "After failed intubation in a 70 kg man for emergency laparotomy you have an i-gel in place with good ventilation, and the team agrees the trachea must be intubated. Describe exactly how you will intubate through the device.",
+      "framework": "Preconditions, equipment check, steps, confirmation, device removal, bail-out.",
+      "answer": [
+        "Preconditions from DAS 2025: the patient is stable and well oxygenated, I and my assistant are trained in the technique, and it is a single attempt under vision.",
+        "I maintain anaesthesia and neuromuscular block, decompress the stomach through the gastric channel, and continue ventilation through a swivel bronchoscopy connector.",
+        "Equipment check before starting: a size 4 i-gel accepts a 7.0 tube; I confirm outside the patient that the lubricated tube and its pilot balloon pass through the device, and load the tube on a flexible bronchoscope.",
+        "I pass the scope through the i-gel, identify the cords and advance to see the carina.",
+        "I railroad the tube over the scope through the device into the trachea, confirm the tip two to three rings above the carina, withdraw the scope and connect to the circuit.",
+        "Two-point confirmation: visual from the scope and sustained exhaled carbon dioxide.",
+        "For this laparotomy I would then remove the i-gel over the tube, using a second smaller tube or a stabiliser as a pusher to hold the tracheal tube in place, re-confirm with capnography, or leave the device in place if removal looks risky.",
+        "If I only had a ProSeal or Supreme, I would use an Aintree catheter over the scope and railroad a 7.0 tube over the catheter after removing the device.",
+        "If the attempt fails, I do not repeat it: we continue ventilating through the i-gel while the surgeon performs a controlled tracheostomy."
+      ],
+      "pitfalls": [
+        "Blind passage of the tube.",
+        "Not checking tube and pilot balloon fit beforehand.",
+        "Accidental extubation while removing the device."
+      ],
+      "followups": [
+        "Describe the Aintree catheter.",
+        "What if the scope shows the epiglottis folded down over the inlet?",
+        "Would your answer differ if the device were an intubating LMA?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Would you use a supraglottic airway for laparoscopic cholecystectomy, or in an obese patient?",
+      "framework": "Evidence and guideline cautions, conditions under which it is acceptable, your default practice and how you would teach it.",
+      "answer": [
+        "There are large observational series and randomised trials showing second-generation devices, particularly the ProSeal, provide adequate ventilation for laparoscopy with low complication rates in selected fasted patients.",
+        "Against that, NAP4 found aspiration with supraglottic devices to be a leading cause of anaesthetic airway death, with obesity, lithotomy or head-down position and inappropriate first-generation devices as recurring factors.",
+        "So it is acceptable only with conditions: a fasted patient without reflux or delayed emptying, a second-generation device with a confirmed position and drain tube, a leak pressure well above peak airway pressure with pneumoperitoneum, a gastric tube passed, an experienced anaesthetist, and a short procedure.",
+        "In obesity, mask ventilation and rescue are harder and oxygen reserve is smaller, so my threshold is higher; DAS 2025 does, however, support early second-generation device use to rescue poor mask ventilation in obese patients.",
+        "My default for laparoscopic cholecystectomy in a teaching hospital is a tracheal tube, because residents are operating and anaesthetising, durations are unpredictable and conversion to open surgery happens.",
+        "I would teach residents the extended-use evidence and let them use a ProSeal for selected short laparoscopic procedures under supervision once they are reliable with position testing.",
+        "The principle I teach is that the question is not whether the device can ventilate, but what my margin is if it fails mid-procedure."
+      ],
+      "pitfalls": [
+        "A blanket 'never' or 'always'.",
+        "Not citing NAP4 or the need for position confirmation."
+      ],
+      "followups": [
+        "What leak pressure would you accept?",
+        "How would you manage regurgitation seen in the drain tube during surgery?",
+        "Is a supraglottic airway acceptable for caesarean section?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the intubating laryngeal mask airway.",
+      "framework": "Design, insertion in neutral position, ventilation and Chandy manoeuvre, intubation, removal, performance and limitations.",
+      "answer": [
+        "The intubating LMA, or Fastrach, was designed by Brain specifically as a conduit for tracheal intubation, including blind intubation, without moving the head and neck.",
+        "It has a short, rigid, anatomically curved steel airway tube of 13 mm internal diameter with a metal handle, a single movable epiglottic elevating bar instead of aperture bars, and a ramp that directs the tube centrally and anteriorly.",
+        "It comes in sizes 3 to 5 with a dedicated straight, soft-tipped, reinforced silicone tube up to 8.0 mm.",
+        "Insertion is by a one-handed rotation along the palate with the head in the neutral position, which is why it is valued in cervical spine injury and in patients in awkward positions.",
+        "After inflation I optimise ventilation by the first step of the Chandy manoeuvre, rotating the handle in the sagittal plane; just before passing the tube I lift the handle away from the posterior pharyngeal wall, the second step.",
+        "The tube is advanced with its longitudinal line facing the handle; resistance at particular depths indicates epiglottic downfolding or the wrong size. Position is confirmed by capnography, and I prefer to pass the tube under flexible bronchoscopic vision.",
+        "The mask is then removed over the tube using the stabilising rod, because the rigid device exerts high pressure on the pharyngeal mucosa.",
+        "In Ferson's series of 254 difficult airways blind intubation succeeded in about 97% and fibreoptic-guided in all. Limitations are the need for about 2 cm of mouth opening, cost, and that current DAS guidance discourages blind attempts."
+      ],
+      "pitfalls": [
+        "Describing it as a ProSeal with a handle.",
+        "Leaving the device in for the duration of surgery."
+      ],
+      "followups": [
+        "Where does it fit in the current DAS algorithm?",
+        "How does a standard PVC tube behave through it?",
+        "Can it be used awake?"
+      ]
+    }
+  ]
+}

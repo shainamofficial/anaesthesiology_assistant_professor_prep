@@ -1,0 +1,288 @@
+{
+  "id": "pain-cancer-interventions",
+  "domain": "pain",
+  "order": 22,
+  "title": "Interventional management of cancer pain",
+  "priority": "must",
+  "summary": "Match the cancer pain syndrome to the target (coeliac or splanchnic for upper abdominal viscera, superior hypogastric for pelvis, ganglion impar for perineum, neuraxial or intercostal neurolysis for somatic pain, intrathecal delivery or cordotomy for refractory pain) and describe approach, agent, complications and evidence for each.",
+  "highYield": [
+    "**Coeliac plexus**: preaortic at T12-L1 around the coeliac trunk; relays visceral afferents from **distal oesophagus to mid-transverse colon**, pancreas, liver, biliary tree, adrenals, kidneys. Preganglionic input is the **greater (T5-T9), lesser (T10-T11) and least (T12) splanchnic nerves**, which lie retrocrural.",
+    "**Approaches**: posterior retrocrural (really a splanchnic block), posterior antecrural or **transaortic**, anterior percutaneous (CT or ultrasound), **endoscopic ultrasound-guided**, intraoperative; splanchnic nerve neurolysis or RF at T11-T12 when the plexus is encased by tumour.",
+    "**Agents**: alcohol 50-100% (commonly 20-40 mL total of 50-70% after local anaesthetic) or phenol 6-10%.",
+    "**Complications** (Eisenberg 1995 meta-analysis): local pain about 96%, **diarrhoea about 44%, hypotension about 38%**, all usually transient; rare paraplegia (about 1 in 700, Davies 1993) from anterior spinal artery spasm or injury; also pneumothorax, retroperitoneal bleed, aortic injury, renal puncture.",
+    "**Evidence**: Wong et al. (JAMA 2004) and Cochrane (Arcidiacono 2011): neurolytic coeliac plexus block gives better pain relief and lower opioid use than analgesics alone in pancreatic cancer, without consistent effect on quality of life or survival.",
+    "**Superior hypogastric plexus** (Plancarte 1990): retroperitoneal, anterior to L5-S1 below the aortic bifurcation; pelvic visceral pain (cervix, uterus, bladder, prostate, rectum). Classic bilateral posterior approach or transdiscal L5-S1.",
+    "**Ganglion impar (Walther)**: single terminal sympathetic ganglion anterior to the sacrococcygeal junction; perineal, anal and coccygeal pain; **trans-sacrococcygeal** approach.",
+    "**Intrathecal neurolysis**: **alcohol is hypobaric** (painful side up, tilted 45 degrees forward to bring dorsal roots uppermost); **phenol in glycerine is hyperbaric** (painful side down, tilted 45 degrees backward). Saddle phenol block for perineal pain in patients who already have a colostomy and urinary diversion or catheter.",
+    "**Intrathecal drug delivery**: oral to intrathecal morphine about **300:1**. Smith et al. (J Clin Oncol 2002): implanted pump plus medical management gave better pain control and less toxicity than medical management alone. Implanted pump if prognosis exceeds about 3 months; externalised tunnelled catheter or port if shorter.",
+    "**Percutaneous cervical cordotomy**: RF lesion of the lateral spinothalamic tract at C1-C2, **contralateral** to unilateral pain below about C4-C5 (mesothelioma, Pancoast, unilateral lower limb). Risks: respiratory failure (sleep apnoea, 'Ondine's curse') especially if bilateral, weakness, mirror pain."
+  ],
+  "deep": [
+    {
+      "h": "Principles and patient selection",
+      "list": [
+        "Indications: inadequate analgesia or intolerable side effects with optimised systemic therapy; a pain distribution that matches a blockable target; reasonable performance status; informed patient and family.",
+        "Check: coagulation and platelets (most of these are intermediate to high bleeding-risk procedures), infection, neutropenia, tumour anatomy on recent CT or MRI (encasement, distorted anatomy, ascites), raised intracranial pressure before neuraxial puncture, prognosis and goals of care.",
+        "A **diagnostic or prognostic local anaesthetic block** is desirable before neurolysis but may be omitted in very ill patients when imaging and clinical picture are clear; its predictive value is imperfect.",
+        "**Visceral versus somatic**: sympathetic plexus neurolysis relieves visceral pain only. Once tumour invades the retroperitoneum, body wall or lumbosacral plexus, pain becomes somatic and neuropathic and the block is less effective: the argument for early intervention.",
+        "Neurolysis lasts about 2-6 months; pain may return with nerve regeneration or disease progression; blocks can be repeated.",
+        "After a successful block, reduce opioids promptly (by about a quarter to a half) to avoid respiratory depression once the pain stimulus is removed."
+      ]
+    },
+    {
+      "h": "Coeliac plexus and splanchnic nerve block",
+      "table": {
+        "head": ["Approach", "Needle path and end point", "Advantages", "Drawbacks"],
+        "rows": [
+          ["Posterior retrocrural (classic, bilateral)", "Entry about 7 cm from midline below the 12th rib, needle to the anterolateral body of L1 (or T12); solution spreads cephalad behind the crura onto the splanchnic nerves", "Familiar, fluoroscopic; works when preaortic tumour is bulky", "Larger volumes; risk of spread to somatic roots, pneumothorax, hypotension"],
+          ["Posterior antecrural / transcrural", "Needle advanced further anterior to the crus beside the aorta", "True plexus block; smaller volumes", "CT guidance preferable"],
+          ["Transaortic (Ischia)", "Single left-sided needle deliberately through the aorta to its anterior wall", "One needle, reliable preaortic spread", "Aortic wall injury or dissection, retroperitoneal haematoma; avoid with aneurysm, mural thrombus, calcification, coagulopathy"],
+          ["Anterior percutaneous", "Supine; CT or ultrasound guided through liver, stomach or pancreas with a fine needle", "Comfortable for patients who cannot lie prone; less risk to neuraxis", "Visceral puncture, infection, fistula"],
+          ["Endoscopic ultrasound-guided", "Transgastric injection at the coeliac take-off or directly into ganglia", "Combines with biopsy; avoids posterior structures; RCT support for early neurolysis", "Needs endoscopist; sedation"],
+          ["Splanchnic nerves (T11-T12)", "Needle on the anterolateral vertebral body at T11 or T12, retrocrural; neurolysis with 5-8 mL per side or RF lesions", "Useful when coeliac axis is encased; small volume; RF option avoids spread", "Pneumothorax, thoracic duct injury (chylothorax)"]
+        ]
+      },
+      "list": [
+        "**Technique essentials**: IV access and fluid preload, prone with pillow under abdomen, fluoroscopy or CT, contrast to confirm preaortic or retrocrural spread and exclude vascular, intradiscal or psoas spread, test dose of local anaesthetic, then neurolytic with local anaesthetic to reduce injection pain. Flush needles before withdrawal to avoid tracking alcohol.",
+        "**Alcohol versus phenol**: alcohol 50-100% is the usual choice (more profound and durable); it is painful on injection and can cause a disulfiram-like or intoxication effect; phenol 6-10% is painless, more viscous, can be mixed with contrast.",
+        "**Post-procedure**: supine for several hours, monitor blood pressure (orthostatic hypotension for up to several days from splanchnic vasodilation), treat diarrhoea supportively (it may relieve opioid constipation), reduce opioids.",
+        "**Neurological injury**: paraplegia attributed to spasm or injury of lumbar segmental arteries feeding the artery of Adamkiewicz, or direct cord or root injection; image guidance and contrast have made it rare.",
+        "**Indications**: pancreatic, gastric, hepatobiliary, small bowel and retroperitoneal malignancy; chronic pancreatitis is a poor indication for neurolysis (short-lived benefit).",
+        "**Evidence**: Lillemoe et al. (Ann Surg 1993) intraoperative chemical splanchnicectomy reduced pain and, in those with pre-existing pain, appeared to improve survival; Wong et al. (JAMA 2004) confirmed pain benefit but not survival or quality of life; Wyse et al. (J Clin Oncol 2011) showed benefit of early EUS-guided neurolysis at diagnosis; Cochrane 2011: statistically significant but modest reduction in pain scores and opioid consumption with less constipation. Some later observational and trial data suggest no survival advantage or even shorter survival, so do not claim survival benefit."
+      ]
+    },
+    {
+      "h": "Superior hypogastric plexus and ganglion impar",
+      "list": [
+        "**Superior hypogastric plexus**: continuation of the aortic plexus, bilateral retroperitoneal structure anterior to the lower L5 body and sacral promontory, close to the common iliac vessels. Carries afferents from bladder, uterus, cervix, upper vagina, prostate, seminal vesicles, rectum and descending and sigmoid colon.",
+        "**Approaches**: classic posterior bilateral (Plancarte): needles from about 5-7 cm lateral at L4-L5, angled caudad and medial past the L5 transverse process and iliac crest to the anterolateral L5-S1 margin; **transdiscal** through the L5-S1 disc (single needle; give antibiotic prophylaxis for discitis risk); anterior ultrasound- or CT-guided; transvaginal described.",
+        "Contrast should hug the anterior L5-S1 surface in a smooth paramedian line. Neurolysis with about 5-8 mL of 10% phenol or 50-100% alcohol per side.",
+        "**Results**: Plancarte et al. (1997) reported about 70% of patients with pelvic cancer pain achieved satisfactory relief; a randomised study (de Oliveira 2004) showed neurolytic sympathectomy reduced pain and opioid use compared with pharmacotherapy alone.",
+        "**Complications**: iliac vessel puncture and haematoma, L5 root injury, discitis, ureteric injury, bladder or bowel dysfunction (uncommon), retrograde ejaculation.",
+        "**Ganglion impar**: retroperitoneal, at the sacrococcygeal junction in the midline. Indications: perineal, anal, distal rectal, vulval and distal urethral pain, often burning with urgency; coccydynia. Approaches: **trans-sacrococcygeal** (needle straight through the ligament under lateral fluoroscopy; a 'comma' of contrast in the retrorectal space), anococcygeal bent-needle (older), intercoccygeal, ultrasound-assisted. Neurolysis with 4-6 mL of phenol or alcohol, or RF. Complications: rectal perforation, infection, periosteal injection, spread to sacral roots.",
+        "For pain from both pelvic viscera and perineum, combine superior hypogastric and impar blocks."
+      ]
+    },
+    {
+      "h": "Intrathecal and epidural neurolysis; intercostal neurolysis",
+      "table": {
+        "head": ["Feature", "Alcohol (absolute)", "Phenol in glycerine (5-10%)"],
+        "rows": [
+          ["Baricity relative to CSF", "Hypobaric: rises", "Hyperbaric: sinks"],
+          ["Patient position", "Painful side uppermost, rolled about 45 degrees anteriorly (semi-prone) so the dorsal roots are highest", "Painful side dependent, rolled about 45 degrees posteriorly so the dorsal roots are lowest"],
+          ["Injection", "Burning pain in the target dermatome confirms level", "Painless warmth; viscous, needs a wider needle and warming"],
+          ["Increment", "0.1 mL aliquots to a total usually under 1 mL per level", "Similar"],
+          ["Onset and assessment", "Rapid; maintain position about 20-30 minutes", "Slower; maintain position about 30 minutes or more"],
+          ["Density and duration", "More dense, longer", "Less dense, somewhat shorter"]
+        ]
+      },
+      "list": [
+        "Needle is placed at the interspace where the **target rootlets leave the cord**, which is higher than the vertebral exit level in the thoracic and lumbar regions.",
+        "Best for well-localised, unilateral, truncal somatic pain over few dermatomes; limb and sacral targets risk motor weakness and sphincter loss. **Saddle block with hyperbaric phenol** (sitting, leaning back) for perineal pain where bladder and bowel function are already lost or diverted.",
+        "Complications: motor weakness, bladder and bowel dysfunction, dysaesthesia, post-dural puncture headache, meningitis. Relief typically lasts weeks to a few months.",
+        "**Epidural neurolysis** through a catheter allows incremental dosing but is less predictable; rarely used.",
+        "**Intercostal neurolysis** for rib metastases and chest wall invasion: after a positive local anaesthetic block, 1-2 mL of 6% phenol or alcohol per nerve under ultrasound or fluoroscopy; risks are pneumothorax, neuritis, and rare spinal cord injury from spread via a dural cuff. Cryoablation and RF are alternatives; thoracic paravertebral neurolysis for multiple levels.",
+        "Other peripheral neurolysis: trigeminal branches and Gasserian ganglion for head and neck cancer; brachial plexus neurolysis only for a functionless limb."
+      ]
+    },
+    {
+      "h": "Neuraxial infusions and intrathecal drug delivery systems",
+      "list": [
+        "**Rationale**: delivering opioid near the dorsal horn receptors gives analgesia at a fraction of the systemic dose. Approximate potency chain for morphine: oral 300 = IV 100 = epidural 10 = intrathecal 1.",
+        "**Systems**: (1) percutaneous or tunnelled epidural or intrathecal catheter to an external pump (days to weeks; cheap; infection risk rises with time), (2) tunnelled catheter with subcutaneous port, (3) fully implanted programmable or fixed-rate pump (for prognosis beyond about 3 months, where it becomes cost-effective).",
+        "**Trial**: single-shot or short catheter infusion to confirm benefit; in advanced cancer many proceed without a formal trial.",
+        "**Drugs**: morphine and ziconotide have regulatory approval for intrathecal analgesia; the Polyanalgesic Consensus Conference (PACC) guidance also supports hydromorphone, fentanyl, bupivacaine and clonidine alone or in combination; local anaesthetic is added for neuropathic and incident pain. PACC published separate updated guidance for non-cancer pain (2024) and for cancer pain (2025).",
+        "**Evidence**: Smith et al. (J Clin Oncol 2002), 202 patients: implantable intrathecal delivery plus comprehensive medical management gave greater pain reduction, significantly less drug toxicity and a trend to improved 6-month survival versus medical management alone.",
+        "**Complications**: infection (pocket, meningitis), CSF leak and headache, catheter kink, migration or disconnection, pump failure, programming or refill error (pocket fill causes massive overdose), respiratory depression, urinary retention, pruritus, peripheral oedema, hypogonadism, **catheter-tip granuloma** (inflammatory mass with high-concentration morphine or hydromorphone: new neurology or loss of effect; MRI), withdrawal on interruption.",
+        "Epidural route is preferred for short-term use and when local anaesthetic volume is the goal; intrathecal for long-term use (lower dose, less catheter fibrosis).",
+        "India: implanted pumps are costly and available in few centres; tunnelled epidural or intrathecal catheters with elastomeric or syringe pumps and port systems are the pragmatic option, with home-care nursing support."
+      ]
+    },
+    {
+      "h": "Cordotomy and other neurosurgical options",
+      "list": [
+        "**Percutaneous cervical cordotomy**: under fluoroscopy or CT at C1-C2 from the side opposite the pain; contrast outlines the dentate ligament; electrode enters the **anterolateral quadrant** anterior to the ligament; impedance rises on entering cord; sensory stimulation produces contralateral thermal sensation; RF lesions create contralateral loss of pain and temperature.",
+        "Somatotopy: sacral fibres are posterolateral and superficial, cervical fibres anteromedial, so leg pain is easier to cover than arm pain.",
+        "Best indication: unilateral, nociceptive or incident pain below the shoulder with limited prognosis, classically **mesothelioma** chest wall pain; UK series report good relief in the majority at early follow-up.",
+        "Complications: ipsilateral weakness (corticospinal tract), respiratory impairment from damage to reticulospinal fibres (avoid if the lung on the side of the lesion is the only good lung; bilateral high cordotomy risks sleep-induced apnoea), Horner's syndrome, urinary dysfunction, hypotension, **mirror pain** on the opposite side, dysaesthesia; analgesia fades over months to a year or two.",
+        "Others: midline myelotomy for visceral pelvic and abdominal pain (interrupts the dorsal column visceral pathway), DREZ lesioning for plexus avulsion or invasion, cingulotomy rarely."
+      ]
+    },
+    {
+      "h": "Vertebral augmentation and tumour ablation",
+      "list": [
+        "**Vertebroplasty**: percutaneous transpedicular injection of polymethylmethacrylate cement into the vertebral body; **kyphoplasty** first creates a cavity with a balloon, allowing lower-pressure fill and some height restoration.",
+        "Indications in cancer: painful osteolytic metastasis or myeloma with pathological compression fracture, mechanical pain on loading, no epidural cord compression or posterior wall breach requiring surgery.",
+        "Evidence: the **CAFE trial** (Berenson et al., Lancet Oncol 2011) randomised cancer patients with vertebral compression fractures to kyphoplasty or non-surgical care: disability improved markedly at 1 month with kyphoplasty. In osteoporotic fractures, two sham-controlled NEJM trials in 2009 (Buchbinder; Kallmes) found vertebroplasty no better than sham, while VAPOUR (2016) found benefit in acute fractures under 6 weeks: know that the osteoporosis evidence is contested and that the cancer evidence is separate.",
+        "Complications: cement leak into epidural space or foramen (cord or root compression), venous leak with pulmonary cement embolism, fat embolism and hypotension during injection, infection, adjacent fracture.",
+        "Contraindications: infection, uncorrected coagulopathy, cord compression from retropulsed bone or epidural tumour, allergy to cement.",
+        "RF ablation, cryoablation and MR-guided focused ultrasound treat painful bone metastases not suitable for or refractory to radiotherapy, often combined with cementoplasty.",
+        "Anaesthesia: usually sedation or GA in the prone position; watch for hypotension and desaturation at cement injection."
+      ]
+    },
+    {
+      "h": "Choosing the procedure: a syndrome-based summary",
+      "table": {
+        "head": ["Pain syndrome", "First-choice intervention", "Alternatives"],
+        "rows": [
+          ["Upper abdominal visceral pain (pancreas, stomach, liver)", "Coeliac plexus neurolysis", "Splanchnic neurolysis or RF; thoracic epidural or intrathecal infusion"],
+          ["Pelvic visceral pain (cervix, bladder, rectum)", "Superior hypogastric plexus neurolysis", "Intrathecal infusion; midline myelotomy"],
+          ["Perineal and anal pain", "Ganglion impar neurolysis", "Saddle phenol block if sphincters already lost; S4 block"],
+          ["Unilateral chest wall pain, few dermatomes", "Intercostal or paravertebral neurolysis", "Intrathecal neurolysis; cordotomy; intrathecal infusion"],
+          ["Unilateral pain below the shoulder, short prognosis", "Percutaneous cervical cordotomy", "Intrathecal infusion with local anaesthetic"],
+          ["Vertebral body fracture pain", "Vertebroplasty or kyphoplasty with or without ablation", "Radiotherapy; surgical stabilisation"],
+          ["Diffuse, bilateral or multifocal pain; opioid toxicity", "Intrathecal or epidural drug delivery", "Opioid rotation, methadone, ketamine"],
+          ["Head and neck cancer pain", "Trigeminal branch, Gasserian, glossopharyngeal or sphenopalatine procedures", "Intraventricular or cervical intrathecal opioid (rare)"]
+        ]
+      }
+    }
+  ],
+  "pearls": [
+    "The classic 'retrocrural coeliac plexus block' is anatomically a splanchnic nerve block; say so.",
+    "Diarrhoea and hypotension after coeliac neurolysis are signs of successful sympathectomy, not complications to be feared; paraplegia is the one to consent for.",
+    "Alcohol floats, phenol in glycerine sinks: the patient is positioned so that the dorsal (sensory) roots are bathed and the ventral roots spared.",
+    "Cordotomy is done on the side opposite the pain; coverage is contralateral and begins a few segments below the lesion.",
+    "Cut the opioid dose after a successful neurolytic block or the patient may become narcotised.",
+    "Intrathecal granuloma: think of it when a pump patient has rising dose requirement and new neurological signs.",
+    "In India, absolute alcohol is easy to obtain while phenol preparations usually have to be compounded by the pharmacy; know your local supply."
+  ],
+  "guidelines": [
+    { "name": "Indian Society for Study of Pain, Cancer Pain SIG: Guidelines on interventional management for cancer pain (Indian J Palliative Care)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444568/" },
+    { "name": "Polyanalgesic Consensus Conference (PACC): Updates on clinical pharmacology and comorbidity management in intrathecal drug delivery for cancer pain (Neuromodulation)", "year": "2025", "url": "https://www.neuromodulationjournal.org/article/S1094-7159(24)00670-6/abstract" },
+    { "name": "Polyanalgesic Consensus Conference (PACC): Intrathecal drug delivery guidance on safety and therapy optimization when treating chronic noncancer pain", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38752946/" },
+    { "name": "ASRA and partner societies: Interventional spine and pain procedures in patients on antiplatelet and anticoagulant medications, second edition", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29278603/" }
+  ],
+  "videos": [
+    { "title": "Splanchnic nerve radiofrequency ablation, step-by-step", "source": "YouTube", "url": "https://www.youtube.com/watch?v=narpx5rgN1Q", "kind": "video" },
+    { "title": "Coeliac plexus neurolysis fluoroscopic and CT-guided technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=celiac+plexus+neurolysis+fluoroscopy+CT+guided+technique", "kind": "search" },
+    { "title": "Superior hypogastric plexus block and ganglion impar block technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=superior+hypogastric+plexus+block+ganglion+impar+block+fluoroscopic+technique", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Celiac Plexus Block",
+    "Chambers WA. Nerve blocks in palliative care. Br J Anaesth 2008 (open access)",
+    "ISSP Cancer Pain SIG guidelines on interventional management for cancer pain (open access on PMC)",
+    "Bonica's Management of Pain: chapters on neurolytic blocks and on neurosurgical procedures for pain",
+    "Atlas of Image-Guided Intervention in Regional Anesthesia and Pain Medicine (Rathmell): chapters on coeliac plexus, superior hypogastric plexus and implanted drug delivery",
+    "Oxford Textbook of Palliative Medicine: chapter on interventional approaches to pain"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60-year-old man with unresectable carcinoma of the head of pancreas has epigastric pain boring through to the back, on morphine 180 mg/day with severe constipation and drowsiness. The oncologist asks if you can help. Describe what you would do.",
+      "framework": "Confirm indication, pre-procedure checks, choose approach, technique with safety steps, after-care, expected outcome and evidence.",
+      "answer": [
+        "This is visceral pain in the coeliac territory with opioid toxicity: a clear indication for neurolytic coeliac plexus block, ideally done early.",
+        "I review the CT for coeliac axis encasement and anatomy, check platelet count, INR and antithrombotics, exclude sepsis, and take consent including hypotension, diarrhoea, pain, failure, and rare paraplegia.",
+        "With fluoroscopy I would use the bilateral posterior approach at L1 (or a CT-guided antecrural approach if available); if the plexus is encased, bilateral splanchnic neurolysis at T12.",
+        "IV access and 500 mL fluid preload, prone position, monitoring; after negative aspiration, contrast in AP and lateral views to confirm spread and exclude vascular or intrapsoas placement.",
+        "Test with local anaesthetic, then inject about 15-20 mL of 50-70% alcohol per side; flush needles before withdrawal.",
+        "Afterwards: supine for several hours, blood pressure monitoring, treat orthostatic hypotension with fluids, reduce morphine by a third to a half and keep rescue doses.",
+        "I tell him to expect substantial relief for roughly 3 months in most patients, with lower opioid needs; trials show better pain control but no proven survival benefit."
+      ],
+      "pitfalls": ["Not reducing the opioid after the block", "Omitting contrast confirmation", "Promising improved survival"],
+      "followups": ["What if he cannot lie prone because of ascites?", "Why does diarrhoea occur?", "Pain returns at 3 months with back pain radiating to the flank; why might a repeat block fail?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare alcohol and phenol as neurolytic agents for subarachnoid block and tell me how you position the patient.",
+      "framework": "Baricity, positioning, injection characteristics, dose, outcome, complications.",
+      "answer": [
+        "Absolute alcohol is hypobaric relative to CSF, so it rises; the patient lies with the painful side uppermost and is rolled about 45 degrees forward so the dorsal roots are the highest point.",
+        "Phenol 5-10% in glycerine is hyperbaric, so it sinks; the patient lies with the painful side down and is tilted about 45 degrees backward so the dorsal roots are lowest.",
+        "Alcohol causes burning dysaesthesia in the dermatome on injection, which helps confirm the level; phenol is painless with a local anaesthetic effect, and is viscous.",
+        "Both are given in 0.1 mL increments through a needle placed at the level where the target rootlets leave the cord, to a total usually under 1 mL per level, and the position is held for 20-30 minutes.",
+        "Alcohol gives a denser, longer block; phenol is less dense but easier to control.",
+        "Complications are motor weakness, bladder and bowel dysfunction, dysaesthesia and headache.",
+        "Ideal cases are unilateral thoracic wall pain over a few dermatomes, or a saddle phenol block for perineal pain where sphincter function is already lost."
+      ],
+      "pitfalls": ["Reversing the baricity and positions", "Placing the needle at the vertebral exit level rather than the cord segment level"],
+      "followups": ["What concentration of phenol is neurolytic?", "How do alcohol and phenol destroy nerve?", "Why is cervical and lumbar intrathecal neurolysis avoided?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Describe the anatomy of the superior hypogastric plexus and how you would block it.",
+      "framework": "Anatomy and afferents, indications, approaches, technique, agents, complications, evidence.",
+      "answer": [
+        "The superior hypogastric plexus is a retroperitoneal sympathetic plexus lying anterior to the lower third of L5 and the sacral promontory, just below the aortic bifurcation between the common iliac vessels.",
+        "It carries visceral afferents from bladder, uterus, cervix, upper vagina, prostate, rectum and distal colon; it is indicated for pelvic visceral cancer pain.",
+        "Plancarte's classic approach is bilateral, prone: needles enter at L4-L5 about 5-7 cm from the midline and are angled medially and caudally to the anterolateral L5-S1 junction, avoiding the L5 transverse process and iliac crest.",
+        "The transdiscal approach passes a single needle through the L5-S1 disc and is easier when the iliac crest is high; I would give antibiotic prophylaxis.",
+        "Contrast should layer smoothly anterior to L5-S1 on lateral view and stay paramedian on AP view.",
+        "After a diagnostic local anaesthetic block, neurolysis uses about 5-8 mL of 10% phenol or alcohol per side.",
+        "Complications: iliac vessel puncture, L5 root injury, discitis, bladder or bowel disturbance; about 70% of patients obtained good relief in Plancarte's series."
+      ],
+      "pitfalls": ["Confusing it with the lumbar sympathetic chain", "Expecting it to relieve somatic sacral plexus pain"],
+      "followups": ["How does it differ from the inferior hypogastric plexus?", "When would you add a ganglion impar block?", "What approach would you use in a patient with a colostomy who cannot lie prone?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What are the indications for intrathecal drug delivery in cancer pain, and what are the complications?",
+      "framework": "Indications, system choice by prognosis, drugs and dose logic, evidence, complications, Indian practicality.",
+      "answer": [
+        "Indications: pain refractory to optimised systemic therapy or intolerable opioid side effects, particularly diffuse, bilateral or neuropathic pain not suited to a single neurolytic block.",
+        "System choice depends on prognosis: an implanted programmable pump if survival is expected beyond about three months; otherwise a tunnelled intrathecal or epidural catheter with an external pump or a subcutaneous port.",
+        "Intrathecal morphine is about 300 times as potent as oral; I would start conservatively and titrate, adding bupivacaine for neuropathic or incident pain and clonidine if needed, in line with PACC guidance. Ziconotide is an approved non-opioid option with a narrow therapeutic window.",
+        "Evidence: the Smith 2002 randomised trial showed better pain control, less toxicity and a survival trend versus comprehensive medical management.",
+        "Complications: infection including meningitis, CSF leak and headache, catheter migration, kinking or fracture, pump or refill errors causing overdose or withdrawal, respiratory depression, urinary retention, and catheter-tip granuloma with long-term high-concentration opioid.",
+        "In our setting implanted pumps are rarely affordable, so I would establish a tunnelled catheter service with strict asepsis, a filter, a written home-care protocol and nurse follow-up."
+      ],
+      "pitfalls": ["Getting the conversion ratios wrong", "Not mentioning infection control and after-care arrangements"],
+      "followups": ["How would you recognise and investigate a granuloma?", "Epidural or intrathecal catheter: which and why?", "What is ziconotide and its main adverse effect?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 55-year-old man with right-sided mesothelioma has severe right chest wall pain uncontrolled by high-dose opioids and adjuvants, with a prognosis of a few months. What interventional options exist?",
+      "framework": "List options from least to most invasive, then discuss cordotomy in detail as the classic indication.",
+      "answer": [
+        "The pain is unilateral, somatic and neuropathic from chest wall invasion; options are intercostal or paravertebral neurolysis, thoracic intrathecal neurolysis, neuraxial infusion, and percutaneous cervical cordotomy.",
+        "Intercostal or paravertebral phenol suits pain limited to a few segments; mesothelioma usually exceeds this.",
+        "A tunnelled thoracic epidural or intrathecal infusion with local anaesthetic and opioid is effective but needs ongoing care.",
+        "Percutaneous cervical cordotomy is the classic procedure here: an RF lesion at C1-C2 on the left, the side opposite the pain, in the anterolateral quadrant where the spinothalamic tract runs.",
+        "It is done awake under local anaesthesia with fluoroscopy or CT, using impedance and stimulation to confirm position; it produces contralateral loss of pain and temperature.",
+        "I would check that the left lung, on the side of the lesion, is not his only functioning lung, because ipsilateral respiratory drive fibres may be damaged.",
+        "Risks to consent for: weakness, Horner's syndrome, urinary dysfunction, mirror pain and fading effect over months; I would refer to a centre that performs it if we do not."
+      ],
+      "pitfalls": ["Lesioning on the same side as the pain", "Ignoring respiratory function", "Offering cordotomy for bilateral or midline pain"],
+      "followups": ["Why is arm pain harder to cover than leg pain?", "What is Ondine's curse?", "What is mirror pain?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the role of vertebroplasty and kyphoplasty in cancer pain?",
+      "framework": "Definitions, indications and contraindications, evidence separated for cancer and osteoporosis, complications, anaesthetic issues.",
+      "answer": [
+        "Vertebroplasty is percutaneous injection of bone cement into a fractured vertebral body; kyphoplasty adds balloon cavity creation.",
+        "In cancer they are indicated for painful pathological compression fractures from osteolytic metastases or myeloma with mechanical pain, when there is no cord compression or instability needing surgery.",
+        "The CAFE randomised trial showed rapid improvement in disability and pain with kyphoplasty compared with non-surgical care in cancer patients.",
+        "The osteoporotic fracture literature is mixed: two sham-controlled trials in 2009 were negative, a later trial in acute fractures was positive; I keep the two evidence bases separate.",
+        "They can be combined with RF ablation and should be coordinated with radiotherapy.",
+        "Complications: cement leak to the canal or foramen, pulmonary cement embolism, hypotension at injection, infection, adjacent-level fracture.",
+        "Contraindications are infection, uncorrected coagulopathy and epidural tumour with cord compression; I provide sedation or GA prone with full monitoring."
+      ],
+      "pitfalls": ["Citing the negative osteoporosis sham trials as evidence against use in cancer", "Forgetting cord compression as a contraindication"],
+      "followups": ["How does cement relieve pain?", "What would you do if the patient desaturates during cement injection?", "What is the Mirels score?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Our regional cancer centre sees many advanced oesophageal, stomach and cervical cancers. Which interventional cancer pain procedures would you prioritise starting here, and why?",
+      "framework": "Match local disease burden to high-yield, low-cost procedures; resources; safety; phased introduction; audit.",
+      "answer": [
+        "I would start with procedures that need only a C-arm, basic needles and alcohol or phenol, and that match our case mix.",
+        "First, coeliac plexus and splanchnic neurolysis for gastric, pancreatic and hepatobiliary cancers.",
+        "Second, superior hypogastric plexus and ganglion impar neurolysis for cervical and rectal cancers.",
+        "Third, intercostal and paravertebral neurolysis, and tunnelled epidural or intrathecal catheters with external pumps for refractory pain, with a home-care protocol.",
+        "I would set up a weekly joint pain-oncology-palliative clinic for selection, a standard checklist for coagulation and consent, and day-care recovery with monitoring.",
+        "Later phases: RF generator for splanchnic RF, vertebroplasty with orthopaedics or radiology, and referral links for cordotomy and implanted pumps.",
+        "Every case enters a registry with pain scores, opioid dose and complications at baseline, 2 weeks and 3 months; results support training and research."
+      ],
+      "pitfalls": ["Proposing expensive implantables first", "No selection clinic or audit"],
+      "followups": ["How will you source phenol?", "Who will follow patients living far from the hospital?", "What training would the nursing staff need?"]
+    }
+  ]
+}

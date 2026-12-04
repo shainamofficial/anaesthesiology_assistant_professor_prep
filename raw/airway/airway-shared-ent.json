@@ -1,0 +1,260 @@
+{
+  "id": "airway-shared-ent",
+  "domain": "airway",
+  "order": 19,
+  "title": "Shared-airway and laryngeal surgery",
+  "priority": "should",
+  "summary": "Describe the options for ventilation during laryngeal surgery (small tube, intermittent apnoea, spontaneous, jet, HFNO), their hazards, laser physics and the airway fire drill, and how to manage patients with a tracheostomy or laryngectomy stoma.",
+  "highYield": [
+    "**Aims in microlaryngeal surgery**: immobile cords, clear surgical view, protection from soiling, adequate oxygenation and CO2 control, haemodynamic stability during suspension laryngoscopy, rapid awakening with intact reflexes.",
+    "**Options**: (1) microlaryngeal tube (MLT 4.0 to 6.0 mm ID, adult length, large-volume cuff); (2) laser-resistant tube; (3) tubeless: intermittent apnoea, spontaneous ventilation, jet ventilation (supraglottic, subglottic, transtracheal), or HFNO apnoeic oxygenation.",
+    "**Jet ventilation**: gas entrainment (Venturi) with passive expiration; **barotrauma** if the expiratory path is obstructed. Low-frequency manual (Sanders/Manujet) or high-frequency (HFJV, typically 100 to 150/min) with automatic pause-pressure cut-off.",
+    "**Laser**: CO2 laser 10,600 nm (absorbed by water, superficial, needs line of sight/micromanipulator); Nd:YAG 1,064 nm (deep penetration, fibre-delivered); KTP 532 nm (absorbed by haemoglobin). Hazards: airway fire, eye injury, plume, misdirected beam.",
+    "**Fire triad**: oxidiser (O2, N2O), fuel (tube, swabs, tissue), ignition (laser, diathermy). Keep **FiO2 at or below 0.3** if tolerated, **no nitrous oxide**, laser-resistant tube with **saline-filled cuffs** (methylene blue marker), wet pledgets over the cuff, saline syringes ready.",
+    "**Airway fire drill** (ASA OR fire advisory 2013): stop laser; **remove the tracheal tube**; stop all airway gases; remove burning material; pour saline into the airway; then re-establish ventilation by mask avoiding oxygen-enriched gas if possible, re-intubate, bronchoscopy to assess and clear debris, ICU.",
+    "**HFNO for apnoeic laryngeal surgery**: tubeless field for short procedures (commonly up to 20 to 30 minutes); CO2 rises (about 0.15 kPa/min in THRIVE series, more in others); **stop or reduce oxygen before laser/diathermy** per local fire protocol; not suitable for obese, hypoxaemic or high-aspiration-risk patients or bleeding surgery.",
+    "**Tracheostomy vs laryngectomy**: a laryngectomy patient is an obligate neck breather with no connection between upper airway and lungs: oxygen and ventilation go to the **stoma only**. NTSP uses green bedhead signs/algorithm for tracheostomy and red for laryngectomy.",
+    "**Tonsil bleed and other shared-airway emergencies**: hypovolaemia, full stomach of blood, difficult view; resuscitate first, RSI with two suctions and a smaller tube.",
+    "TIVA (propofol with remifentanil) is preferred for tubeless techniques: independent of ventilation, no theatre pollution, smooth emergence."
+  ],
+  "deep": [
+    {
+      "h": "The problem and the pre-operative discussion",
+      "list": [
+        "Surgeon and anaesthetist compete for the same few millimetres; the lesion may itself threaten the airway; procedures are short, intensely stimulating (suspension laryngoscopy gives hypertension, tachycardia, arrhythmias and myocardial ischaemia in a population of smokers) and require rapid recovery of reflexes.",
+        "**Pre-operative**: nasendoscopy findings and CT with the surgeon; site and size of lesion (anterior commissure lesions are hidden by a tube; posterior lesions by a tube lying posteriorly); stridor; previous radiotherapy; dentition; cardiorespiratory disease; reflux.",
+        "**Agree a plan**: tube or tubeless; laser or cold steel; who manages the airway at each phase; rescue plan (tube sizes, rigid bronchoscope, tracheostomy).",
+        "**Anaesthetic**: TIVA with propofol and remifentanil TCI; short-acting relaxant (suxamethonium infusion is historical; rocuronium with sugammadex or mivacurium where available) with quantitative monitoring; topical lidocaine to cords (within 3 to 4 mg/kg) reduces laryngospasm at emergence; dexamethasone; antisialagogue; beta-blocker or remifentanil bolus for suspension.",
+        "**Emergence**: suction under vision, deflate and remove packs, patient lateral or head-up, awake extubation or exchange to SGA (Bailey manoeuvre) for smooth emergence; watch for laryngospasm, bleeding and oedema."
+      ]
+    },
+    {
+      "h": "Tube-based techniques",
+      "table": {
+        "head": ["Tube", "Features", "Use", "Limitations"],
+        "rows": [
+          ["Microlaryngeal tube (MLT)", "ID 4.0, 5.0, 6.0 mm with adult length (about 31 to 33 cm) and high-volume low-pressure cuff", "Most non-laser microlaryngoscopy; protects airway; conventional ventilation and capnography", "Obscures posterior glottis; high resistance (long I:E, check for gas trapping); PVC is flammable"],
+          ["Laser-resistant tubes", "Stainless-steel spiral (Laser-Flex) with double saline cuffs; aluminium/silicone wrapped; cuffed or uncuffed", "CO2 or KTP laser surgery", "Bulky outer diameter for a given ID; cuff remains vulnerable; resistance to specific wavelengths only (check labelling)"],
+          ["Reinforced (armoured) tube", "Wire spiral, kink resistant", "Tonsillectomy with gag, head and neck surgery", "Not laser-proof; bites cause permanent occlusion"],
+          ["RAE (south/north preformed)", "Preformed bend, fixed length", "Tonsil, dental, nasal and cleft surgery", "Endobronchial placement in short patients; suction difficult"],
+          ["Nasal tube / nasotracheal", "Softened, lubricated; vasoconstrictor", "Oral surgery", "Epistaxis; avoid in coagulopathy"],
+          ["Laryngectomy (Montandon) tube / reinforced tube via stoma", "J-shaped to keep circuit off the field", "Laryngectomy after trachea transected; stoma patients", "Endobronchial placement easy: short trachea"]
+        ]
+      },
+      "p": [
+        "Flexible reinforced LMA for tonsillectomy and nasal surgery is established practice in many centres: it protects the lower airway from blood as well as or better than an uncuffed tube and gives a smoother emergence, but can be displaced by the Boyle-Davis gag and needs surgical cooperation."
+      ]
+    },
+    {
+      "h": "Tubeless techniques",
+      "list": [
+        "**Intermittent apnoea**: ventilate by tube or mask, remove tube, operate during apnoea until SpO2 begins to fall (or a time limit of a few minutes), repeat. Simple and fire-safe during apnoea; repeated instrumentation, no airway protection, interrupted surgery.",
+        "**Spontaneous ventilation**: sevoflurane insufflation via nasopharyngeal airway or laryngoscope side-port, or TIVA with HFNO (STRIVE-Hi). Ideal for dynamic assessment (laryngomalacia, vocal cord movement, tracheomalacia) and paediatric airway endoscopy; depth is hard to hold with volatile, pollution, coughing and laryngospasm if light.",
+        "**Jet ventilation**: see below.",
+        "**HFNO apnoeic oxygenation (THRIVE)**: after pre-oxygenation and induction with relaxant, 70 L/min continued with jaw thrust then suspension laryngoscopy keeping the airway patent. Gives an immobile, unobstructed field. Limits: rising CO2 and acidosis; desaturation earlier in obesity and lung disease; no protection from blood; fire risk with laser. Have a small MLT and jet/mask ready, and agree a time or SpO2/CO2 trigger to convert.",
+        "**Choosing**: short benign lesions in slim patients suit HFNO or intermittent apnoea; long laser cases suit a laser tube or HFJV; obstructing lesions need individual planning; aspiration risk or bleeding surgery needs a cuffed tube."
+      ]
+    },
+    {
+      "h": "Jet ventilation: physics, modes, settings and complications",
+      "p": [
+        "A high-pressure gas source is released through a narrow cannula; the jet entrains ambient gas (Venturi effect) so delivered tidal volume and FiO2 depend on driving pressure, cannula size and position, inspiratory time and the compliance and resistance of the patient. Expiration is passive through the open airway around the catheter or scope; any obstruction to outflow (tight stenosis, laryngospasm, scope withdrawn, glottic closure) turns each jet into cumulative breath stacking."
+      ],
+      "table": {
+        "head": ["Route", "How", "Advantages", "Problems"],
+        "rows": [
+          ["Supraglottic", "Jet needle attached to the suspension laryngoscope, aligned with the trachea", "Clear field, no subglottic catheter, lower barotrauma risk as outflow is wide open", "Cord movement, blows blood/debris/viral particles distally, gastric distension if misaligned, variable FiO2, unreliable EtCO2"],
+          ["Subglottic (transglottic)", "Thin catheter (for example Hunsaker Mon-Jet, self-centring, with gas sampling lumen) through the cords", "Efficient ventilation, less cord movement, laser-resistant catheters available", "Barotrauma if outflow obstructs; catheter in the field; mucosal drying"],
+          ["Transtracheal", "Cannula through cricothyroid membrane or trachea (for example Ravussin) placed awake or after induction", "Completely clear larynx; can be placed awake in the difficult airway", "Highest barotrauma and surgical emphysema risk: misplacement, kinking, obstructed upper airway outflow"]
+        ]
+      },
+      "list": [
+        "**Low-frequency (manual) jet**: hand-triggered injector with adjustable driving pressure (up to about 4 bar); rate 8 to 12/min with long expiratory time; watch the chest rise and fall completely before the next breath; start at low driving pressure and titrate; paediatric pressures are much lower.",
+        "**High-frequency jet ventilation**: rates commonly 100 to 150/min, small tidal volumes, adjustable driving pressure, inspiratory time and FiO2; automated ventilators measure pause (end-expiratory) pressure and cut off above a set limit: an essential safety feature. Produces auto-PEEP and continuous outward flow that limits soiling.",
+        "**Monitoring**: chest movement, SpO2, intermittent EtCO2 from a sampling lumen during a pause or by brief conventional breaths, transcutaneous CO2 for long cases, airway pressure alarm. TIVA mandatory.",
+        "**Complications**: barotrauma (pneumothorax, pneumomediastinum, surgical emphysema), hypercapnia, hypoxaemia, gastric distension, mucosal drying and necrotising tracheobronchitis without humidification in prolonged use, distal seeding of papilloma or tumour (theoretical), airway fire with laser if FiO2 is high.",
+        "**Relative contraindications**: severe obesity and reduced chest compliance (ineffective ventilation), severe COPD with bullae, upper airway obstruction limiting outflow, full stomach."
+      ]
+    },
+    {
+      "h": "Laser physics and safety",
+      "list": [
+        "**LASER**: light amplification by stimulated emission of radiation: monochromatic, coherent, collimated. Tissue effect depends on wavelength, power density, exposure time and tissue absorption.",
+        "**CO2 (10,600 nm, far infrared)**: absorbed by water in the first 0.1 to 0.2 mm: precise cutting and vaporisation with little deep damage; classical laryngeal laser; invisible so aiming beam (helium-neon) is used; any clear glass or plastic lens blocks it.",
+        "**Nd:YAG (1,064 nm)**: poorly absorbed by water, penetrates several millimetres: coagulation and debulking of tracheobronchial tumour via flexible fibre; delayed perforation and haemorrhage; retinal hazard.",
+        "**KTP (532 nm, green)** and pulsed dye: absorbed by haemoglobin: vascular lesions, papilloma, office-based laryngology.",
+        "**Laser classes 1 to 4**: surgical lasers are class 4 (hazard from direct and scattered beam, fire).",
+        "**Organisational controls**: laser safety officer and local rules, controlled area with warning signs and covered windows, key control, trained operator, matte instruments.",
+        "**Eye protection**: wavelength-specific goggles with stated optical density for staff; patient's eyes taped and covered with wet saline pads; CO2 damages cornea, Nd:YAG and KTP damage retina.",
+        "**Plume**: contains viral DNA (HPV) and toxic particulates: smoke evacuation and appropriate masks.",
+        "**Skin and drapes**: wet towels around the field; avoid alcohol preps; water-based lubricant only."
+      ]
+    },
+    {
+      "h": "Airway fire: prevention and drill",
+      "list": [
+        "**Incidence** is low but outcomes can be devastating: thermal and chemical burns from burning PVC (hydrochloric acid), blow-torch effect down the trachea with continued oxygen flow.",
+        "**Prevention, oxidiser**: FiO2 the lowest that maintains saturation (aim 0.3 or below, air-oxygen mix), no nitrous oxide; with open systems (HFNO, nasal cannula, jet) stop or minimise oxygen and allow wash-out before activating laser or diathermy; scavenge the oropharynx with suction.",
+        "**Prevention, fuel**: laser-resistant tube appropriate for the wavelength; cuff(s) filled with saline, coloured with methylene blue so rupture is seen; saline-soaked pledgets over the cuff kept wet; tubeless techniques remove the fuel but tissue and swabs still burn.",
+        "**Prevention, ignition**: laser in standby when not in use, activated only by the operator with tip in view, pulsed rather than continuous mode, lowest effective power; bipolar rather than monopolar diathermy near the airway; during tracheostomy use scalpel, not diathermy, to enter the trachea.",
+        "**Team**: fire risk assessment at the time-out; roles rehearsed; 50 mL syringes of saline on the surgical trolley.",
+        "**Drill for airway fire** (ASA 2013 advisory): simultaneously the surgeon removes the tube and the anaesthetist stops gas flow (disconnect the circuit); remove all flammable material from the airway; flood with saline; then mask ventilate, re-intubate (ideally avoiding high FiO2 initially unless hypoxic), examine with rigid and flexible bronchoscopy, remove debris, lavage.",
+        "**Aftercare**: assess severity; consider tracheostomy for severe injury; ventilate with humidified gas; short course of steroid is commonly given though evidence is weak; antibiotics if indicated; chest imaging; ICU; inspect the removed tube for missing fragments; report and investigate.",
+        "**Non-airway surgical fires** (head and neck under sedation): stop gases, remove drapes and burning material, saline or CO2 extinguisher, care for the patient."
+      ]
+    },
+    {
+      "h": "Patients with a tracheostomy or laryngectomy stoma",
+      "list": [
+        "**Establish first**: tracheostomy or laryngectomy? Why and when was it done? Is the upper airway patent? Type and size of tube (cuffed, fenestrated, inner cannula), date of last change, speaking valve, any tracheo-oesophageal voice prosthesis.",
+        "**Tracheostomy with potentially patent upper airway**: two routes for oxygenation and intubation (mouth and stoma). For anaesthesia: exchange an uncuffed or fenestrated tube for a cuffed tracheostomy tube or a reinforced tracheal tube through the stoma (over a bougie or exchange catheter if the tract is under 7 to 10 days old); confirm with capnography; beware endobronchial placement.",
+        "**Total laryngectomy**: the trachea ends at the skin; there is no connection to the mouth. Oxygen by mask over the mouth is useless; apply oxygen to the stoma; ventilate with a paediatric facemask or an LMA applied to the stoma; intubate the stoma with a small cuffed tracheostomy or 6.0 tracheal tube. Many patients have no tube in situ, only a stoma button or HME.",
+        "**Voice prosthesis (TEP valve, for example Provox)**: sits in the posterior tracheal wall; do not mistake it for a tube or pull it out; if dislodged it can be aspirated and the fistula allows aspiration of oesophageal contents.",
+        "**NTSP bedhead signs and algorithms**: green for tracheostomy (records upper airway status and tube details), red for laryngectomy ('cannot be oxygenated or intubated via the mouth'). Emergency steps: call for help, assess breathing at face and stoma, capnography, high-flow oxygen to face and stoma (stoma only for laryngectomy, though the algorithm advises applying to both if unsure), remove speaking valve/cap and inner tube, pass a suction catheter, deflate cuff, and if still obstructed remove the tube and oxygenate via stoma (and via mouth with stoma covered if a tracheostomy).",
+        "**During laryngectomy surgery**: start with an oral tube; when the trachea is divided, withdraw the oral tube and the surgeon places a sterile reinforced or J-shaped tube in the distal trachea, connected to a sterile circuit; check bilateral ventilation; at the end exchange for a cuffed tracheostomy tube.",
+        "**Humidification** and secretion care after surgery; communication aids; staff education on wards."
+      ]
+    },
+    {
+      "h": "Other shared-airway scenarios worth a sentence",
+      "list": [
+        "**Bleeding tonsil**: resuscitate before induction; blood in stomach; experienced anaesthetist; RSI with two suction units and smaller tube, or head-down lateral inhalational induction (now rarely preferred); empty stomach before extubation; extubate awake lateral.",
+        "**Rigid bronchoscopy**: ventilating bronchoscope with side-arm (intermittent positive pressure, leaks) or jet; TIVA; relaxant with monitoring; complications: dental and airway trauma, bleeding, hypoxia, arrhythmia.",
+        "**Tracheal resection**: cross-field ventilation with sterile tube into the distal trachea, HFJV catheters, or ECMO; neck flexed with chin stitch post-operatively; early extubation.",
+        "**Recurrent respiratory papillomatosis**: repeated procedures, avoid seeding (tubeless spontaneous or apnoeic techniques preferred by many), avoid tracheostomy if possible.",
+        "**Dental/maxillofacial**: throat pack: documented insertion and removal with a visible label and inclusion in the swab count (a recognised never event)."
+      ]
+    }
+  ],
+  "pearls": [
+    "First step in an airway fire is to pull the tube and stop the gas flow, together: do not say 'pour saline' first.",
+    "Jet ventilation kills by obstructed expiration: always state how the gas gets out.",
+    "Laryngectomy = stoma only. Saying 'bag-mask via the mouth' for a laryngectomee fails the question.",
+    "CO2 laser 10,600 nm absorbed by water; Nd:YAG 1,064 nm penetrates deeply; examiners ask the numbers.",
+    "With HFNO and laser, the fuel may be gone but the oxidiser is at its maximum: agree an oxygen-off protocol before firing."
+  ],
+  "guidelines": [
+    { "name": "ASA Practice advisory for the prevention and management of operating room fires: updated report (Anesthesiology)", "year": "2013", "url": "https://pubmed.ncbi.nlm.nih.gov/23287706/" },
+    { "name": "National Tracheostomy Safety Project: Multidisciplinary guidelines for the management of tracheostomy and laryngectomy airway emergencies (McGrath et al, Anaesthesia)", "year": "2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22731935/" },
+    { "name": "NTSP emergency algorithm and bedhead signs (tracheostomy.org.uk)", "year": "2012", "url": "https://tracheostomy.org.uk/healthcare-staff/emergency-care/emergency-algorithm-tracheostomy" },
+    { "name": "Difficult Airway Society 2025 guidelines (peroxygenation and HFNO cautions)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "Tracheostomy Emergency Algorithm", "source": "National Tracheostomy Safety Project", "url": "https://www.youtube.com/watch?v=Qu7M-LPAufI", "kind": "video" },
+    { "title": "Jet ventilation for laryngeal surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=jet+ventilation+laryngeal+surgery+anaesthesia", "kind": "search" },
+    { "title": "Airway fire drill and laser safety in the operating room", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+fire+drill+operating+room+laser+safety+anesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for ear, nose and throat surgery and on laser surgery",
+    "BJA Education / CEACCP articles on anaesthesia for laryngeal surgery, jet ventilation, and lasers in anaesthesia",
+    "Patel A, Nouraei SAR. THRIVE. Anaesthesia 2015 (open access)",
+    "Booth AWG et al. STRIVE Hi. Br J Anaesth 2017",
+    "National Tracheostomy Safety Project manual and e-learning (tracheostomy.org.uk)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are your options for airway management and ventilation during microlaryngeal surgery? What are the merits of each?",
+      "framework": "State goals, then closed (tube) versus open (tubeless) systems with pros and cons, then how you choose.",
+      "answer": [
+        "Goals are a still, unobstructed surgical field, oxygenation and CO2 control, airway protection, cardiovascular stability during suspension, and rapid recovery of reflexes.",
+        "Closed system: a microlaryngeal tube, 5.0 mm for most adults, gives a protected airway, conventional ventilation and capnography; it hides posterior lesions and is flammable. For laser, a laser-resistant tube with saline-filled cuffs.",
+        "Open systems: intermittent apnoea with repeated tube removal; spontaneous ventilation under TIVA or volatile insufflation, best for dynamic assessment and in children; jet ventilation, supraglottic, subglottic or transtracheal, giving a clear field but with barotrauma risk and poor CO2 monitoring; and HFNO apnoeic oxygenation for short procedures.",
+        "For all open techniques I use propofol-remifentanil TIVA, relaxant with neuromuscular monitoring when immobility is needed, and topical lidocaine to the cords.",
+        "Choice depends on the lesion (site, size, obstruction), surgical technique (laser or not), duration, patient factors (obesity, lung disease, reflux) and equipment and expertise available.",
+        "My default for a non-obstructing lesion without laser is a 5.0 MLT; for a short posterior lesion in a slim patient, HFNO apnoea with an MLT ready; for long laser work, a laser tube with FiO2 0.3 or HFJV.",
+        "Whatever is chosen, the back-up (tube sizes, rigid bronchoscope, tracheostomy) is agreed with the surgeon beforehand."
+      ],
+      "pitfalls": ["Listing devices without matching to lesion", "Forgetting TIVA for open techniques", "No rescue plan"],
+      "followups": ["What is the resistance problem with a 5.0 MLT?", "How do you monitor CO2 during jet ventilation?", "How long would you allow apnoea under HFNO?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During CO2 laser excision of a vocal cord lesion the surgeon shouts that there is a flame in the airway. What do you do?",
+      "framework": "Immediate drill in order, then re-establish airway, assess, aftercare, then prevention.",
+      "answer": [
+        "I shout 'airway fire', the surgeon stops the laser and removes the tracheal tube while I simultaneously stop ventilation and disconnect the circuit to cut off the oxidiser.",
+        "Remove any other burning material such as pledgets, and flood the airway with saline from the syringes kept ready.",
+        "Once the fire is out, ventilate by facemask, with air if saturation allows and oxygen as needed, and re-intubate with a fresh tube, usually smaller; if the airway is swollen, the surgeon may need rigid bronchoscopy or tracheostomy.",
+        "Rigid then flexible bronchoscopy to assess the extent of thermal injury, remove tube fragments and debris, and lavage.",
+        "Examine the extubated tube to see that it is complete.",
+        "Aftercare: keep intubated and ventilated with humidified gases in ICU if injury is more than trivial; chest radiograph; consider steroids and antibiotics according to findings; serial bronchoscopy; tracheostomy for severe injury; later surveillance for stenosis.",
+        "Inform the family honestly, document, quarantine the equipment, and report as a serious incident.",
+        "Prevention I would have had in place: laser tube with saline and methylene blue in the cuffs, wet pledgets, FiO2 0.3 or less with no nitrous oxide, laser on standby when not firing, saline ready and the drill rehearsed at the time-out."
+      ],
+      "pitfalls": ["Pouring saline before removing the tube and stopping gas", "Continuing 100% oxygen ventilation through a burning tube", "No bronchoscopy afterwards"],
+      "followups": ["Why is nitrous oxide a problem?", "What are the products of burning PVC?", "How would HFNO change your fire precautions?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Describe jet ventilation. How does it work, how do you set it, and how do you avoid harming the patient?",
+      "framework": "Principle, routes, low versus high frequency, monitoring, complications and prevention.",
+      "answer": [
+        "Jet ventilation delivers pulses of gas from a high-pressure source through a narrow cannula into an open airway; the jet entrains surrounding gas by the Venturi effect and expiration is passive through the airway around the cannula.",
+        "Routes are supraglottic through the suspension laryngoscope, subglottic through a transglottic catheter such as the Hunsaker tube, and transtracheal through a cricothyroid cannula.",
+        "Low-frequency manual jetting uses a hand-triggered injector at 8 to 12 breaths a minute; I start with a low driving pressure and increase until the chest rises, and I wait for full chest fall before the next breath.",
+        "High-frequency jet ventilation uses an automated ventilator at around 100 to 150 a minute with small tidal volumes, set driving pressure, inspiratory time and FiO2, and crucially an end-expiratory pressure cut-off.",
+        "Monitoring is by chest movement, oximetry, airway pressure alarms and intermittent or transcutaneous CO2; anaesthesia is TIVA with muscle relaxation.",
+        "The main danger is barotrauma from obstructed expiration: pneumothorax, pneumomediastinum and surgical emphysema; others are hypercapnia, gastric distension, mucosal drying and fire risk with laser.",
+        "Prevention: confirm an open outflow path at all times, tell the surgeon never to close the laryngoscope or withdraw it during jetting, use the lowest effective pressure, use a ventilator with a pause-pressure limit, avoid in tight stenosis and in the very obese, and keep FiO2 low for laser."
+      ],
+      "pitfalls": ["Not mentioning passive expiration and outflow", "Using it in a critical upper airway obstruction without thought"],
+      "followups": ["Why is EtCO2 unreliable?", "Which route has the highest barotrauma risk?", "Can you use a jet through an airway exchange catheter?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A nurse calls you urgently to the ward: a patient with a neck stoma is cyanosed and not breathing well. How do you approach this?",
+      "framework": "Identify tracheostomy versus laryngectomy, follow NTSP algorithm steps in order.",
+      "answer": [
+        "I call for help and the airway/tracheostomy emergency box, and immediately look at the bedhead sign and ask: is this a tracheostomy or a laryngectomy? If unknown I treat as possible laryngectomy and apply oxygen to both face and stoma.",
+        "Assess breathing: look, listen and feel at the mouth and the stoma; attach capnography and a Mapleson C or self-inflating bag to the tube if present.",
+        "If not breathing and no pulse, start CPR and continue the airway steps.",
+        "Assess patency: remove any speaking valve or cap, remove the inner cannula, and pass a suction catheter; if it passes easily the tube is patent and I ventilate through it.",
+        "If it does not pass, deflate the cuff; if the patient improves they are breathing around a displaced or blocked tube.",
+        "If there is no improvement, remove the tracheostomy tube and reassess; give oxygen to face and stoma.",
+        "Primary emergency oxygenation: for a tracheostomy, standard oral airway manoeuvres with the stoma covered, or ventilation at the stoma with a paediatric facemask or LMA; for a laryngectomy, stoma only.",
+        "Secondary: oral intubation with an uncut tube advanced beyond the stoma (tracheostomy only, anticipating difficulty), or intubation of the stoma with a small tracheostomy tube or 6.0 tracheal tube over a bougie or bronchoscope; then find the cause and arrange specialist review."
+      ],
+      "pitfalls": ["Bag-mask ventilation by mouth in a laryngectomy patient", "Forcing a tube into a fresh tract", "Not removing the inner cannula"],
+      "followups": ["How old must a tracheostomy tract be before blind re-insertion is reasonable?", "What is on the bedhead sign?", "What is a tracheo-oesophageal voice prosthesis?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Our ENT surgeons want to do more laryngeal surgery under apnoeic high-flow nasal oxygen. What are your views and what safeguards would you insist on?",
+      "framework": "Benefits, physiology and limits, patient selection, fire safety, conversion criteria, governance.",
+      "answer": [
+        "I am supportive for selected cases: it gives the surgeon an immobile, tubeless field and avoids jet ventilation barotrauma, and the case-series evidence from THRIVE onwards shows it is feasible for short procedures.",
+        "Physiologically it is apnoeic oxygenation with partial CO2 clearance: oxygenation usually holds for 15 to 30 minutes in slim patients, but CO2 rises progressively and desaturation comes much sooner with obesity, lung disease or when the airway is not held patent.",
+        "Selection: short procedures on non-bleeding lesions in patients with BMI under about 30 to 35, good cardiorespiratory reserve, no significant reflux or aspiration risk, no raised intracranial pressure or pulmonary hypertension.",
+        "Conduct: head-up pre-oxygenation with HFNO, TIVA with relaxant and quantitative monitoring, continuous jaw thrust until suspension, transcutaneous or intermittent CO2 where possible, and a timer.",
+        "Conversion criteria agreed in advance: SpO2 below about 92 to 94%, or a time limit, at which point the surgeon pauses and I ventilate by mask or insert the pre-prepared small MLT or jet catheter.",
+        "Fire safety when laser or diathermy is used: a written protocol to stop or reduce oxygen and allow wash-out before activation, suction of the pharynx, saline ready; some units avoid HFNO with laser altogether.",
+        "Governance: a departmental standard operating procedure, training for both teams, and a prospective audit of duration, lowest SpO2, peak CO2 and conversions."
+      ],
+      "pitfalls": ["Calling it 'ventilation'", "Ignoring fire risk", "No conversion trigger"],
+      "followups": ["What CO2 rise would you expect after 20 minutes?", "Does it work in children?", "What would you do if SpO2 falls and you cannot see the cords for blood?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the lasers used in airway surgery and the safety precautions required of the anaesthetist.",
+      "framework": "Types with wavelength and tissue effect, then hazards grouped as patient, staff, environment.",
+      "answer": [
+        "Laser light is monochromatic, coherent and collimated; its tissue effect depends on wavelength and absorption.",
+        "CO2 laser at 10,600 nm is absorbed by water within a fraction of a millimetre, giving precise superficial cutting; it is delivered by micromanipulator or hollow waveguide and is the standard laryngeal laser.",
+        "Nd:YAG at 1,064 nm penetrates several millimetres and coagulates; it is fibre-delivered through bronchoscopes for tumour debulking. KTP at 532 nm is absorbed by haemoglobin and suits vascular lesions and papilloma.",
+        "Patient hazards: airway fire, burns to adjacent tissue and face, eye injury, perforation and bleeding, gas embolism with gas-cooled fibres.",
+        "Precautions for the patient: laser-resistant tube or tubeless technique, saline-filled cuff with dye, wet pledgets, FiO2 0.3 or below and no nitrous oxide, eyes taped and covered with wet pads, wet drapes around the field, water-based lubricant.",
+        "Staff and environment: designated laser-controlled area with signs, wavelength-specific goggles, laser safety officer and local rules, smoke evacuation, non-reflective instruments, laser on standby when not in use.",
+        "I confirm at the time-out that saline is ready and everyone knows the airway fire drill."
+      ],
+      "pitfalls": ["Wrong wavelengths", "Forgetting eye protection is wavelength-specific"],
+      "followups": ["Why are laser tube cuffs filled with saline?", "Which laser damages the retina?", "What is a class 4 laser?"]
+    }
+  ]
+}

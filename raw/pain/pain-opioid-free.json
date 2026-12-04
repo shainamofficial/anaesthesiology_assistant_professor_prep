@@ -1,0 +1,241 @@
+{
+  "id": "pain-opioid-free",
+  "domain": "pain",
+  "order": 6,
+  "title": "Opioid-sparing and opioid-free anaesthesia",
+  "priority": "should",
+  "summary": "Give a balanced, evidence-based position: opioid-sparing is established good practice; strict opioid-free anaesthesia reduces PONV but has not been shown to improve pain or long-term opioid outcomes and carries its own harms, as the POFA trial showed.",
+  "highYield": [
+    "**Opioid-sparing**: multimodal and regional techniques to minimise opioid dose. **Opioid-free anaesthesia (OFA)**: no intraoperative opioid at all. **Opioid-free analgesia**: no opioid postoperatively either; much harder after major surgery.",
+    "Rationale: fewer opioid-related adverse effects (PONV, sedation, ileus, respiratory depression, hyperalgesia) and a response to the opioid epidemic.",
+    "Typical OFA recipe: dexmedetomidine, ketamine, lidocaine and magnesium infusions with dexamethasone, paracetamol, NSAID and a regional block.",
+    "**POFA trial** (Beloeil et al., Anesthesiology 2021): dexmedetomidine-based OFA versus remifentanil, both with lidocaine and ketamine; stopped early after **five cases of severe bradycardia** in the dexmedetomidine group; the composite of opioid-related adverse events was **more** frequent with OFA (78% versus 67%), with more hypoxaemia, delayed extubation and longer PACU stay, though less morphine use and PONV.",
+    "Meta-analysis (Frauenknecht et al., Anaesthesia 2019): intraoperative opioid-free versus opioid-inclusive anaesthesia gave no difference in postoperative pain or opioid use and less PONV.",
+    "Critique (Shanthanna, Ladha, Kehlet and Joshi, Anesthesiology 2021): intraoperative opioid is not what drives persistent postoperative opioid use; discharge prescribing and patient factors are. OFA substitutes several drugs with their own risks for one drug with a known profile.",
+    "Haemodynamic 'nociception' under anaesthesia is not pain; treating it with sympatholytics is not analgesia.",
+    "Reasonable niches: severe PONV history, bariatric surgery and sleep apnoea, patients in recovery from opioid use disorder who request it, and surgery fully covered by a regional block.",
+    "In India the problem is more often inadequate access to opioids than excess; the stewardship message is rational use, not avoidance."
+  ],
+  "deep": [
+    {
+      "h": "Definitions and rationale",
+      "p": [
+        "Opioids have been the backbone of balanced anaesthesia because they blunt autonomic responses, reduce hypnotic requirement and provide analgesia that carries into recovery. Their dose-dependent harms are well known. Opioid-sparing strategies are uncontroversial. OFA goes further and removes intraoperative opioids entirely, replacing them with a combination of sympatholytic, anti-hyperalgesic and anti-inflammatory drugs and regional anaesthesia.",
+        "Arguments advanced for OFA: less PONV; avoidance of acute tolerance and opioid-induced hyperalgesia, particularly from high-dose remifentanil; less respiratory depression in obese and sleep apnoea patients; faster return of bowel function; avoiding a first exposure that might lead to persistent use; and speculative benefits for cancer recurrence and immune function, which are not supported by clinical trials."
+      ]
+    },
+    {
+      "h": "Typical regimens",
+      "table": {
+        "head": ["Component", "Typical dose range in published protocols", "Main concern"],
+        "rows": [
+          ["Dexmedetomidine", "0.5-1 microgram/kg load then 0.2-1 microgram/kg/h", "Bradycardia, hypotension, delayed emergence"],
+          ["Ketamine", "0.25-0.5 mg/kg bolus then 0.1-0.25 mg/kg/h", "Psychomimetic effects, interference with processed EEG"],
+          ["Lidocaine", "1-1.5 mg/kg bolus then 1-1.5 mg/kg/h (ideal body weight)", "Systemic toxicity; incompatible with large-volume blocks"],
+          ["Magnesium", "30-50 mg/kg bolus then 10-15 mg/kg/h", "Potentiation of neuromuscular block, hypotension"],
+          ["Esmolol or other beta-blocker (some protocols)", "Titrated infusion", "Not an analgesic; masks haemodynamic signs"],
+          ["Basic analgesia", "Paracetamol, NSAID, dexamethasone", "Usual contraindications"],
+          ["Regional or infiltration", "Procedure specific", "Dose stacking with lidocaine infusion"]
+        ]
+      },
+      "p": [
+        "Protocols differ widely, which makes trials hard to compare. Pre-mixed combinations in one syringe have been described but remove the ability to titrate individual drugs and raise compatibility and error concerns."
+      ]
+    },
+    {
+      "h": "The evidence",
+      "list": [
+        "**POFA** (multicentre, France; major or intermediate non-cardiac surgery): all patients received propofol, desflurane, lidocaine, ketamine and dexamethasone, and were randomised to dexmedetomidine or remifentanil. The primary outcome was a composite of hypoxaemia, ileus and cognitive dysfunction within 48 hours. The trial was stopped at 314 of a planned 400 patients because of severe bradycardia in the dexmedetomidine arm. The primary outcome occurred in 78% versus 67%; hypoxaemia was more frequent, extubation later and PACU stay longer with OFA. Postoperative morphine consumption and PONV were lower with OFA. Criticism of the trial: relatively high dexmedetomidine doses; the comparator was remifentanil, not a longer-acting opioid.",
+        "**Frauenknecht et al. 2019** (23 trials): no clinically relevant difference in pain at 2 hours or opioid consumption; PONV reduced with opioid-free anaesthesia.",
+        "Later meta-analyses (for example Salome et al., 2021) broadly confirm less PONV and report small reductions in early pain and opioid use, with more bradycardia and heterogeneous, low-certainty evidence.",
+        "Bariatric and laparoscopic gynaecological surgery have the most supportive small trials, mainly for PONV and quality of recovery.",
+        "No trial has shown that OFA reduces chronic post-surgical pain or persistent postoperative opioid use.",
+        "No good evidence supports an effect on cancer outcomes."
+      ]
+    },
+    {
+      "h": "Criticisms",
+      "list": [
+        "It solves the wrong problem: persistent opioid use after surgery relates to preoperative use, psychosocial factors and discharge prescribing, not to the intraoperative fentanyl dose.",
+        "Polypharmacy: four or five infusions with interacting haemodynamic and sedative effects replace one class with a well-understood profile and a specific antagonist.",
+        "Under general anaesthesia there is no pain, only nociception; suppressing heart rate and blood pressure with alpha-2 agonists and beta-blockers does not guarantee that nociceptive input is blocked.",
+        "Depth monitoring is confounded by ketamine and dexmedetomidine; awareness risk is unquantified.",
+        "Emergence can be slow; PACU stay may be longer.",
+        "Some patients then need opioid in recovery, at which point titration starts from zero in a patient with unknown sensitivity.",
+        "Cost and availability: dexmedetomidine infusions and additional pumps add cost per case in Indian public hospitals.",
+        "Dogma risk: denying opioids to patients in severe pain is poor care."
+      ]
+    },
+    {
+      "h": "Where it fits: a pragmatic position",
+      "p": [
+        "The defensible position is **opioid-sparing by default, opioid-free by indication**. Use regional anaesthesia and basic analgesics for everyone; use short-acting opioids in the smallest effective dose guided by clinical need; reserve strict OFA for patients likely to benefit and operations in which nociception can be controlled by a block."
+      ],
+      "list": [
+        "Good candidates: high PONV risk with previous failure of prophylaxis; morbid obesity with sleep apnoea; patients in recovery from opioid use disorder who request avoidance (with a relapse prevention plan and a rescue plan agreed in advance); previous severe opioid adverse reactions; surgery under a reliable neuraxial or plexus block.",
+        "Poor candidates: heart block or significant bradycardia, hypovolaemia or shock, severe left ventricular dysfunction, elderly frail patients (delirium with ketamine, hypotension with dexmedetomidine), surgery with large nociceptive load not amenable to regional techniques.",
+        "Always define the postoperative plan: opioid-free anaesthesia with unplanned opioid-heavy recovery is the worst of both."
+      ]
+    },
+    {
+      "h": "Opioid stewardship: the part that matters more",
+      "list": [
+        "Screen for preoperative opioid use and risk factors for persistent use (benzodiazepines, depression, substance use, chronic pain).",
+        "Set expectations: pain will be controlled enough to function, not abolished.",
+        "Use immediate-release oral opioids for rescue; avoid modified-release opioids and transdermal patches for acute pain.",
+        "Avoid routine co-prescription of sedatives and gabapentinoids with opioids.",
+        "Discharge: prescribe by the last 24-hour inpatient requirement, for a few days only, with a de-escalation plan and disposal advice (FPM 'Surgery and Opioids' 2021; CDC 2022).",
+        "Audit discharge prescriptions; this is where anaesthesiology-led pain services can show measurable benefit.",
+        "Indian context: persistent postoperative opioid use is poorly studied here; tramadol and tapentadol are the opioids most often prescribed at discharge, and both now have regulatory controls or misuse concerns."
+      ]
+    },
+    {
+      "h": "Monitoring nociception",
+      "p": [
+        "Interest in OFA has run alongside nociception monitors (analgesia nociception index, surgical pleth index, nociception level index, pupillometry). They can reduce intraoperative opioid dose in trials, but consistent improvement in postoperative outcomes has not been shown, and most are confounded by the very drugs used in OFA (alpha-2 agonists, beta-blockers, anticholinergics). They are a reasonable research topic for a teaching department but not a requirement."
+      ]
+    },
+    {
+      "h": "How to present this in an interview",
+      "list": [
+        "Define the three terms.",
+        "Acknowledge the goals and the one consistent benefit (PONV).",
+        "Quote POFA and one meta-analysis accurately.",
+        "State your own practice: opioid-sparing with regional anaesthesia; OFA for selected indications with monitoring.",
+        "Finish on stewardship at discharge and on access to opioids in India for those who need them."
+      ]
+    }
+  ],
+  "pearls": [
+    "Know why POFA stopped early (severe bradycardia with dexmedetomidine) and that its primary outcome favoured the opioid arm.",
+    "Nociception under anaesthesia is not pain; do not call esmolol an analgesic.",
+    "The consistent benefit of OFA is less PONV, not less pain.",
+    "Persistent postoperative opioid use is driven by discharge prescribing and patient factors.",
+    "A balanced answer beats an enthusiastic or dismissive one; the panel may include an enthusiast.",
+    "Do not combine IV lidocaine with large-volume fascial plane blocks in an OFA protocol."
+  ],
+  "guidelines": [
+    { "name": "POFA randomised trial: Balanced Opioid-free Anesthesia with Dexmedetomidine versus Balanced Anesthesia with Remifentanil (Beloeil et al., Anesthesiology)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33630043/" },
+    { "name": "Faculty of Pain Medicine, RCoA and partners: Surgery and Opioids, Best Practice Guidelines", "year": "2021", "url": "https://fpm.ac.uk/surgery-and-opioids-best-practice-guidelines-2021" },
+    { "name": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain", "year": "2022", "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+    { "name": "Association of Anaesthetists and British Pain Society: Peri-operative pain management in adults", "year": "2024", "url": "https://doi.org/10.1111/anae.16391" }
+  ],
+  "videos": [
+    { "title": "Opioid-free anaesthesia: pro and con debate", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opioid+free+anaesthesia+pro+con+debate+POFA+trial", "kind": "search" },
+    { "title": "Opioid-free anesthesia featured article podcast (Anesthesiology journal)", "source": "Anesthesiology journal podcast", "url": "https://anesthesiology.libsyn.com/featured-article-podcast-opioid-free-anesthesia", "kind": "video" }
+  ],
+  "reading": [
+    "Beloeil H et al. POFA trial. Anesthesiology 2021 and the accompanying editorial",
+    "Shanthanna H, Ladha KS, Kehlet H, Joshi GP. Perioperative opioid administration: a critical review of opioid-free versus opioid-sparing approaches. Anesthesiology 2021",
+    "Frauenknecht J et al. Analgesic impact of intra-operative opioids vs. opioid-free anaesthesia: a systematic review and meta-analysis. Anaesthesia 2019",
+    "Miller's Anesthesia: chapters on opioids and on acute postoperative pain",
+    "BJA Education article on opioid-free anaesthesia (open access)"
+  ],
+  "questions": [
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What is your view on opioid-free anaesthesia?",
+      "framework": "Define, give the rationale, the evidence, the criticisms, then commit to a position.",
+      "answer": [
+        "Opioid-free anaesthesia means giving no intraoperative opioid and using combinations of dexmedetomidine, ketamine, lidocaine, magnesium, basic analgesics and regional blocks instead.",
+        "The aims are fewer opioid side effects and less contribution to opioid misuse.",
+        "The consistent benefit in trials and meta-analyses is less postoperative nausea and vomiting.",
+        "Pain scores and opioid consumption are little different, and no study shows less chronic pain or persistent opioid use.",
+        "The POFA trial was stopped early for severe bradycardia with dexmedetomidine and found more hypoxaemia and slower recovery in the opioid-free arm.",
+        "I therefore practise opioid-sparing anaesthesia as routine: regional technique, basic analgesics and small doses of short-acting opioid as needed.",
+        "I use a strictly opioid-free technique for specific indications such as severe PONV, bariatric patients with sleep apnoea, or a patient in recovery who asks for it, with a clear rescue plan.",
+        "The larger gain is in rational postoperative and discharge prescribing."
+      ],
+      "pitfalls": ["Evangelism or dismissal without data", "Not knowing POFA"],
+      "followups": ["Why was POFA stopped?", "What exactly would you give for a laparoscopic sleeve gastrectomy?", "Does intraoperative fentanyl cause addiction?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Describe the POFA trial and its implications.",
+      "framework": "Population, intervention, comparator, outcome, result, limitations, implication.",
+      "answer": [
+        "It was a French multicentre randomised blinded trial in adults having major or intermediate non-cardiac surgery, published in Anesthesiology in 2021.",
+        "Both groups had a balanced anaesthetic with lidocaine, ketamine and dexamethasone; the intervention group received dexmedetomidine and the control group remifentanil, with morphine given postoperatively as needed.",
+        "The primary outcome was a composite of hypoxaemia, ileus and cognitive dysfunction in the first 48 hours.",
+        "Recruitment stopped at 314 patients after five severe bradycardias in the dexmedetomidine group.",
+        "The composite outcome was more frequent with the opioid-free technique, 78% against 67%, driven by hypoxaemia; extubation and PACU discharge were delayed.",
+        "Postoperative morphine use and nausea and vomiting were lower in the opioid-free group.",
+        "Limitations: high dexmedetomidine doses, remifentanil as comparator, and a composite outcome of debatable clinical weight.",
+        "Implication: opioid-free is not automatically safer; the substitutes have their own serious adverse effects, so the technique should be selective and carefully dosed."
+      ],
+      "pitfalls": ["Saying POFA showed OFA was better", "Not knowing the comparator"],
+      "followups": ["What dose of dexmedetomidine would you use?", "How would you design a better trial?", "What outcome should such trials use?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 34-year-old man, two years in recovery from opioid dependence and not on any maintenance therapy, is listed for laparoscopic appendicectomy and asks that no opioids be used. How do you proceed?",
+      "framework": "Respect autonomy, assess, plan opioid-free with a pre-agreed rescue, relapse prevention, document.",
+      "answer": [
+        "I would take the request seriously: relapse is a real risk, but so is under-treated pain, which is itself a relapse trigger.",
+        "I would take a history of his recovery, supports, other substances and any maintenance or antagonist therapy, and confirm he is not taking naltrexone.",
+        "I would explain that this operation is well suited to an opioid-free plan and agree in advance what we will do if pain is severe, documenting his consent.",
+        "Intraoperatively: propofol-based or volatile anaesthesia with paracetamol, an NSAID, dexamethasone, a ketamine bolus, dexmedetomidine or magnesium if haemodynamics allow, and port-site infiltration with or without TAP blocks within dose limits.",
+        "I would avoid premedication with benzodiazepines.",
+        "Postoperatively: regular paracetamol and NSAID; rescue with small doses of ketamine or a repeat block; and, only if agreed and needed, a short supervised course of immediate-release opioid.",
+        "Discharge with non-opioid analgesics, no take-home opioids, and communication with his support service or physician."
+      ],
+      "pitfalls": ["Refusing any opioid even if he is in severe pain and consents", "Not asking about naltrexone", "Sending him home with tramadol"],
+      "followups": ["How would it change if he were on buprenorphine?", "What if he needed a laparotomy?", "Is tramadol safer in this patient?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the arguments against opioid-free anaesthesia?",
+      "framework": "Group into wrong target, pharmacology, evidence and practicality.",
+      "answer": [
+        "Wrong target: persistent opioid use after surgery is linked to preoperative use and discharge prescribing, not to intraoperative dosing.",
+        "Pharmacology: several infusions with additive hypotension, bradycardia and sedation, some without reversal agents, replace a single class with an antagonist.",
+        "Conceptual: under anaesthesia we treat nociception, and blunting heart rate and blood pressure with sympatholytics does not prove that nociceptive input is controlled.",
+        "Evidence: no reduction in clinically meaningful pain outcomes; the only consistent gain is PONV, which we can treat in other ways.",
+        "Safety signals: POFA showed more hypoxaemia and severe bradycardia.",
+        "Practical: more pumps, more cost, slower emergence, interference with depth monitoring, and potential for drug errors.",
+        "Ethical: an ideology of avoidance can lead to withholding effective analgesia."
+      ],
+      "pitfalls": ["Listing only one category", "Forgetting to acknowledge any benefit"],
+      "followups": ["What then is good opioid stewardship?", "Is remifentanil a problem?", "How do you manage PONV risk without OFA?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "A colleague wants the department to adopt an opioid-free protocol for all laparoscopic surgery. As a faculty member, how would you respond?",
+      "framework": "Engage constructively, review evidence together, propose a pilot with safeguards and audit.",
+      "answer": [
+        "I would welcome the interest in reducing opioid harm and suggest we look at the evidence together in a journal club.",
+        "I would point out that the evidence supports less PONV but not better pain outcomes, and that POFA raises safety questions.",
+        "A blanket protocol for all patients is not justified; a selective pathway with defined inclusion and exclusion criteria is.",
+        "I would propose a pilot in one list with a written protocol, standard concentrations, dose limits by ideal body weight and mandatory monitoring.",
+        "We would audit against our current opioid-sparing practice: PONV, pain on movement, PACU time, bradycardia and hypotension, rescue opioid, and patient-reported recovery.",
+        "It could be a resident dissertation or a registered trial with ethics approval.",
+        "We would then decide as a department on the data."
+      ],
+      "pitfalls": ["Flat refusal", "Adopting it without evaluation"],
+      "followups": ["What outcome measure would you choose as primary?", "How do you handle disagreement between faculty?", "Would this need ethics committee approval?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How would you provide opioid-sparing analgesia for a laparoscopic sleeve gastrectomy in a patient with obstructive sleep apnoea?",
+      "framework": "Risk, basic analgesia, adjuncts with ideal-weight dosing, local techniques, postoperative monitoring.",
+      "answer": [
+        "The risk is postoperative opioid-induced ventilatory impairment, so the plan minimises opioids and sedatives and provides monitoring.",
+        "No sedative premedication; patient brings CPAP.",
+        "Basic: IV paracetamol, an NSAID if not contraindicated by the surgeon, and dexamethasone.",
+        "Adjuncts dosed on ideal or lean weight: ketamine bolus, dexmedetomidine infusion at a modest rate, with or without magnesium.",
+        "Local: port-site infiltration with or without TAP blocks, staying within local anaesthetic limits.",
+        "Short-acting opioid only if needed, in small titrated doses.",
+        "Postoperatively: semi-recumbent, CPAP, continuous oximetry with sedation scoring, regular non-opioids, and oral immediate-release opioid only as rescue with no basal infusion.",
+        "Triple antiemetic prophylaxis, since PONV is the main recovery problem in this group."
+      ],
+      "pitfalls": ["Dosing on actual body weight", "No postoperative monitoring plan"],
+      "followups": ["What is STOP-Bang?", "Why not rely on supplemental oxygen and a pulse oximeter?", "What does PROSPECT say for sleeve gastrectomy?"]
+    }
+  ]
+}

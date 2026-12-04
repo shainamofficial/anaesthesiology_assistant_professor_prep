@@ -1,0 +1,318 @@
+{
+  "id": "airway-human-factors",
+  "domain": "airway",
+  "order": 6,
+  "title": "Human factors in airway management: NAP4, Vortex, cognitive aids and PUMA",
+  "priority": "must",
+  "summary": "Explain why airway disasters are mostly failures of judgement, planning and teamwork rather than of technical skill, and describe the tools (briefing, cognitive aids, critical language, the Vortex, universal guidelines) that address them.",
+  "highYield": [
+    "**NAP4** (RCoA and DAS, 2011): one year of major airway complications in all UK NHS hospitals; **184 reports, 38 deaths**; 133 during anaesthesia, 36 in ICU, 15 in the emergency department. Airway management was judged good in only 19% of anaesthesia cases.",
+    "NAP4 themes: **poor judgement and planning**, failure to plan for failure, **aspiration** as the commonest cause of anaesthetic airway death, **obesity** over-represented, misuse of supraglottic airways, problems at **emergence and recovery** (about a third of anaesthesia events), and a high failure rate (about 60%) of cannula cricothyroidotomy.",
+    "In ICU, absence or misinterpretation of **capnography** contributed to about three-quarters of deaths and brain injuries; hence 'no trace = wrong place'.",
+    "Human factors were identified in about 40% of NAP4 reports by reviewers, but a follow-up interview study (Flin et al. 2013) found them in every case examined, with a median of about four contributory factors per case.",
+    "The **Elaine Bromiley** case (2005): cannot intubate, cannot ventilate during elective sinus surgery; fixation on intubation, loss of time awareness, nurses who recognised the problem but were not heard. It led to the Clinical Human Factors Group.",
+    "**Vortex approach** (Chrimes): three upper-airway 'lifelines' (facemask, supraglottic airway, tracheal tube), a maximum of **three optimised attempts at each** with at least one by the most experienced clinician; failure of a best effort at all three mandates **CICO rescue**; any success puts you in the **Green Zone**.",
+    "Vortex **five optimisations**: manipulations (head and neck, larynx, device), adjuncts, size or type, suction and oxygen flow, muscle tone.",
+    "**DAS 2025** adds **priming** (prepare for eFONA in parallel) and **transitioning** (declare failure and move on), and empowers the airway assistant to prompt transition.",
+    "**AIDAA 2025** proposes **Code D**, a timekeeper, and critical language ('complete ventilation failure', 'emergency cricothyroidotomy').",
+    "**PUMA** (Project for Universal Management of Airways): an international, multi-specialty project to produce guidelines independent of discipline, patient type and geography; concept paper 2020, consensus on preventing unrecognised oesophageal intubation 2022 ('sustained exhaled carbon dioxide'), and further guideline papers in Anaesthesia in 2026."
+  ],
+  "deep": [
+    {
+      "h": "What human factors means in anaesthesia",
+      "p": [
+        "Human factors (ergonomics) is the science of how people interact with tasks, equipment, environment and each other, applied to make systems safe. It is not a synonym for 'human error' or 'non-technical skills'. Non-technical skills (situation awareness, decision-making, task management, teamwork, as in the ANTS framework) are one part; equipment design, layout, staffing, culture and organisational policy are the rest.",
+        "The hierarchy of controls is a useful structure for an interview answer: the most effective interventions remove or design out the hazard (standardised trolleys, forcing functions, capnography that cannot be silenced); the least effective rely on people remembering to do the right thing (education, policies). DAS 2025 states explicitly that education and training are the weakest control, while still recommending them."
+      ],
+      "list": [
+        "**Cognitive failure modes under stress**: fixation (anchoring on intubation), loss of time perception, tunnel vision and auditory exclusion, confirmation bias (believing a flat capnograph is bronchospasm), sunk-cost continuation, and deference to hierarchy.",
+        "**Team failure modes**: no shared plan, unclear leadership, unassertive followers, no one allocated to call for help or watch the clock.",
+        "**System failure modes**: missing or unfamiliar equipment, remote location, out-of-hours staffing, production pressure."
+      ]
+    },
+    {
+      "h": "NAP4 in detail",
+      "table": {
+        "head": ["Finding", "Lesson"],
+        "rows": [
+          ["Estimated one major airway complication per 22,000 general anaesthetics and death or brain damage in about 1 per 180,000 (likely underestimates)", "Events are rare for an individual, so experience cannot be the safety mechanism; systems and rehearsal must be"],
+          ["Poor airway assessment, or assessment not acted upon", "A positive assessment must change the plan"],
+          ["Failure to plan for failure; repeated attempts with the same technique", "A strategy is a sequence of plans with triggers, agreed in advance"],
+          ["Aspiration caused about half of anaesthesia airway deaths; often with a first-generation supraglottic airway in an at-risk or obese patient", "Risk-assess for aspiration; use tracheal tubes or second-generation devices appropriately; rapid sequence induction when indicated"],
+          ["Obesity over-represented in all areas", "Obese patients need specific planning, positioning and early senior help"],
+          ["About a third of anaesthesia events occurred at emergence or in recovery", "Extubation is a planned, high-risk phase"],
+          ["Awake fibreoptic intubation was indicated but not used in several cases", "Maintain the skill and the willingness to use it"],
+          ["Cannula cricothyroidotomy failed in about 60% of anaesthetic attempts; surgical technique almost always succeeded", "Scalpel technique became the default (DAS 2015, 2025)"],
+          ["ICU and emergency department events were proportionally more frequent and more often fatal; capnography was not used or was misread", "Capnography for all intubations and for all ventilated patients; trained staff and equipment out of theatre"],
+          ["Tracheostomy displacement, particularly in obese ICU patients", "Bedside algorithms and equipment; led to the National Tracheostomy Safety Project"]
+        ]
+      },
+      "p": [
+        "The report made 168 recommendations. Those most quoted: every department should have a difficult airway policy and an airway lead; capnography wherever a patient is intubated; an explicit extubation plan; and training in emergency front-of-neck access. NAP7 (2023, perioperative cardiac arrest) showed that airway and breathing causes remain important, which is cited in DAS 2025 as part of the case for an update."
+      ]
+    },
+    {
+      "h": "The Vortex approach",
+      "p": [
+        "Devised by Nicholas Chrimes in Melbourne, the Vortex is a 'high-acuity implementation tool': a cognitive aid designed to be used during the crisis, in contrast to algorithms, which are learning and planning tools. It is deliberately context-independent and compatible with any major guideline."
+      ],
+      "list": [
+        "The graphic is a funnel viewed from above. Circulating round the rim are the three lifelines: **facemask, supraglottic airway, tracheal tube**, in any order.",
+        "Each lifeline gets a **maximum of three attempts**, each of which must be different and optimised, and at least one must be by the most experienced available clinician. Fewer than three are acceptable if the best effort has been made.",
+        "**Five categories of optimisation** apply to all lifelines: manipulations (head and neck position, laryngeal manipulation, device manipulation), adjuncts (oral or nasal airway, bougie, stylet), size or type of device, suction and oxygen flow, and muscle tone (neuromuscular block).",
+        "Failure of best efforts at all three lifelines spirals to the centre: **CICO rescue** (front-of-neck access).",
+        "Confirmed alveolar oxygen delivery by any lifeline places the team in the **Green Zone**: a prompt to stop, recognise that there is now time, and choose deliberately between maintaining that lifeline, converting to a better one, or replacing it (including waking the patient).",
+        "**CICO status** escalates in parallel: 'ready' (kit present) after one lifeline fails, 'set' (kit open, operator identified) after two, 'go' after three. DAS 2025's 'priming' is the same idea.",
+        "A falling saturation at any stage can itself be a trigger to accelerate.",
+        "AIDAA 2025 explicitly adopted the Vortex's non-hierarchical interchange between three devices."
+      ]
+    },
+    {
+      "h": "Briefing, checklists and cognitive aids",
+      "list": [
+        "**Team brief** before the list (WHO Surgical Safety Checklist sign-in): state the airway plan and the back-up plans, who will be called for help and how, where the difficult airway trolley and eFONA kit are. DAS 2025 recommends airway management be part of the theatre brief and communicated specifically to the anaesthetic assistant.",
+        "**Pre-intubation checklist** for emergency and out-of-theatre intubation (DAS 2025 says consider one; the 2018 DAS/ICS critically ill guideline provides one): patient (position, pre-oxygenation, haemodynamics), equipment (capnography on, suction, two laryngoscopes, bougie, supraglottic device, eFONA kit), team (roles: intubator, assistant, drugs, monitor and timekeeper, runner), plan for difficulty spoken aloud.",
+        "**Role allocation**: leader ideally hands-off in a crisis; one person tasked to call for help who is not the airway assistant; a timekeeper who announces elapsed time and saturation (AIDAA 2025).",
+        "**Cognitive aids**: the displayed algorithm, Vortex card, emergency manuals. They work only if staff have trained with them and a reader is designated.",
+        "**Standardised trolley**: drawers laid out in algorithm order, identical in every location, checked daily and sealed.",
+        "**Capnography discipline**: checked before induction, continuous, alarms audible; everyone in the team trained to recognise sustained exhaled carbon dioxide (DAS 2025)."
+      ]
+    },
+    {
+      "h": "Critical language and declaring failure",
+      "p": [
+        "Chrimes and Cook argued in 'Critical airways, critical language' (BJA 2017) that ambiguous words delay action. A declaration should be standard, unambiguous and linked to an action. Examples now embedded in guidelines:"
+      ],
+      "list": [
+        "'**This is a failed intubation**' (DAS): triggers help, Plan B and bringing the eFONA kit.",
+        "'**This is a can't intubate, can't oxygenate situation**' or '**complete ventilation failure**' (AIDAA): triggers front-of-neck access.",
+        "'**Code D**' (AIDAA 2025): hospital-wide difficult airway call.",
+        "'**We are in the Green Zone**' (Vortex): triggers a pause and a decision.",
+        "**Stop, think and communicate** (DAS 2025) after rescue ventilation succeeds.",
+        "**Graded assertiveness** for juniors and assistants: PACE (Probe, Alert, Challenge, Emergency) or CUS ('I am Concerned, I am Uncomfortable, this is a Safety issue'). DAS 2025 says the assistant should be trained and empowered to prompt transition after the maximum attempts.",
+        "**Closed-loop communication**, use of names, and structured calls for help (SBAR).",
+        "Senior clinicians should explicitly invite challenge at the brief: 'if I have had three attempts, tell me to stop'."
+      ]
+    },
+    {
+      "h": "PUMA and unrecognised oesophageal intubation",
+      "p": [
+        "The Project for Universal Management of Airways (Chrimes, Higgs, Law and colleagues) starts from the observation that existing guidelines largely agree and that differences between specialties and countries are barriers rather than necessities. Its aim is a single set of principles applicable to anaesthetists, intensivists, emergency physicians and prehospital clinicians, for adults and children. The concept and methods were published in Anaesthesia in 2020, with planned outputs covering evaluation, strategy, rescue and communication. Guideline papers on providing a foundation for airway management and on tracheal extubation appeared in Anaesthesia in 2026.",
+        "The first clinical output, with international society endorsement, was the 2022 consensus guideline on preventing unrecognised oesophageal intubation (Chrimes et al., Anaesthesia 2022)."
+      ],
+      "list": [
+        "Exhaled carbon dioxide monitoring and pulse oximetry for every intubation; videolaryngoscopy whenever feasible.",
+        "The intubator and the assistant each verbalise their view and the capnograph ('two-person check'); DAS 2025 calls the combination of seeing the tube pass the cords and sustained exhaled CO2 a two-point check.",
+        "**Sustained exhaled carbon dioxide** has defined criteria: amplitude rises with exhalation and falls with inspiration; consistent or increasing amplitude over at least seven breaths; peak clearly above baseline (more than 1 kPa or 7.5 mmHg); and a clinically appropriate reading.",
+        "If these criteria are not met, the default is to **remove the tube** and oxygenate by another means, unless oesophageal placement can be actively excluded (repeat laryngoscopy, flexible bronchoscopy, ultrasound, oesophageal detector).",
+        "Clinical examination (auscultation, chest movement, misting) is unreliable and must not be used to exclude oesophageal intubation.",
+        "A capnograph trace is present during effective CPR; a flat trace in cardiac arrest still means oesophageal intubation until proven otherwise.",
+        "The background was the death of Glenda Logsdail (UK, 2020) and the earlier 'No Trace = Wrong Place' campaign."
+      ]
+    },
+    {
+      "h": "After the event: learning and looking after the team",
+      "list": [
+        "**Hot debrief** immediately: are the patient and team safe, what happened, what is needed now.",
+        "**Cold debrief** and structured review later, using a systems framework rather than individual blame; present at the morbidity and mortality meeting (DAS 2025 recommends this for every failed intubation and eFONA).",
+        "**Second victim**: clinicians involved in airway catastrophes have high rates of distress; DAS 2025 makes psychological support a formal recommendation and AIDAA 2025 includes team support in its post-procedure plan.",
+        "**Open disclosure** to the patient and family, with documentation and an airway alert.",
+        "**Reporting**: institutional incident systems and, where available, national registries; in India, departmental registers and AIDAA initiatives.",
+        "**Feeding back into design**: equipment changes, trolley layout, call systems, staffing out of hours."
+      ]
+    },
+    {
+      "h": "Building a human-factors programme in a department",
+      "list": [
+        "Appoint an **airway lead** with protected time (recommended by NAP4, CAFG 2021 and DAS 2025).",
+        "Standardise equipment and its location across theatres, ICU, emergency and remote sites.",
+        "Multidisciplinary **in-situ simulation** two to four times a year, including technicians and nurses, with learning objectives about declarations, role allocation and transition rather than device skills.",
+        "Short, frequent skills refreshers ('tea-trolley training') for eFONA and second-generation supraglottic devices.",
+        "A culture in which calling for help early is normal and juniors can challenge; seniors model it.",
+        "Audit process measures: capnography use, documented airway plan at brief, trolley checks, time to help arriving for a difficult airway call."
+      ]
+    }
+  ],
+  "pearls": [
+    "When asked about NAP4, give two numbers (184 events, 38 deaths) and four themes (judgement and planning, aspiration, obesity, emergence), then ICU capnography and cannula cricothyroidotomy failure.",
+    "Distinguish an algorithm (for learning and planning) from an implementation tool such as the Vortex (for use in the crisis).",
+    "Human factors is about system design first; do not reduce it to 'better communication'.",
+    "The declaration is an intervention. Practise saying 'this is a failed intubation' aloud in simulation.",
+    "'Sustained exhaled carbon dioxide' has specific criteria; quote the seven breaths.",
+    "Mention care of the team after a critical event; DAS 2025 made it a recommendation."
+  ],
+  "guidelines": [
+    { "name": "NAP4: Major complications of airway management in the United Kingdom (RCoA and DAS)", "year": "2011", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap4-major-complications-airway-management" },
+    { "name": "NAP4 Part 1: anaesthesia (Cook, Woodall, Frerk; Br J Anaesth 2011), PubMed record", "year": "2011", "url": "https://pubmed.ncbi.nlm.nih.gov/21447488/" },
+    { "name": "Project for Universal Management of Airways, part 1: concept and methods (Anaesthesia)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7756721/" },
+    { "name": "Project for Universal Management of Airways: guidelines for providing a foundation for airway management (Anaesthesia), PubMed record", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42660812/" },
+    { "name": "Difficult Airway Society 2025 guidelines (human factors, priming, transitioning, education)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (critical language, Code D, team dynamics)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" }
+  ],
+  "videos": [
+    { "title": "Just a Routine Operation: the Elaine Bromiley case (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Just+a+routine+operation+Elaine+Bromiley+human+factors", "kind": "search" },
+    { "title": "The Vortex Approach to airway management explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Vortex+approach+airway+management+Chrimes", "kind": "search" },
+    { "title": "Preventing unrecognised oesophageal intubation: sustained exhaled CO2 (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=preventing+unrecognised+oesophageal+intubation+sustained+exhaled+carbon+dioxide", "kind": "search" }
+  ],
+  "reading": [
+    "Cook TM, Woodall N, Frerk C. Major complications of airway management in the UK: results of NAP4. Part 1: anaesthesia. Br J Anaesth 2011; and Part 2: intensive care and emergency departments",
+    "Flin R, Fioratou E, Frerk C, Trotter C, Cook TM. Human factors in the development of complications of airway management: preliminary evaluation of an interview tool. Anaesthesia 2013",
+    "Chrimes N. The Vortex: a universal 'high-acuity implementation tool' for emergency airway management. Br J Anaesth 2016",
+    "Chrimes N, Cook TM. Critical airways, critical language. Br J Anaesth 2017",
+    "Chrimes N, Higgs A, Hagberg CA, et al. Preventing unrecognised oesophageal intubation: a consensus guideline from the Project for Universal Management of Airways and international airway societies. Anaesthesia 2022 (open access)",
+    "Chrimes N, Higgs A, Law JA, et al. Project for Universal Management of Airways, part 1: concept and methods. Anaesthesia 2020 (open access)",
+    "Association of Anaesthetists / Kelly FE et al. Implementing human factors in anaesthesia: guidance for clinicians, departments and hospitals. Anaesthesia 2023"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What was NAP4 and what did it teach us?",
+      "framework": "What it was (design, numbers), main findings by theme, what changed in practice because of it.",
+      "answer": [
+        "The Fourth National Audit Project of the Royal College of Anaesthetists and the Difficult Airway Society: a one-year prospective collection in 2008 to 2009 of major airway complications (death, brain damage, emergency surgical airway, unplanned ICU admission) from all UK NHS hospitals, with a parallel census to give a denominator.",
+        "184 events were reported with 38 deaths: 133 in anaesthesia, 36 in ICU and 15 in emergency departments.",
+        "The dominant theme was poor judgement and planning: difficulty was predicted and ignored, there was no back-up plan, and the same technique was repeated.",
+        "Aspiration was the commonest cause of death in anaesthesia cases, often with inappropriate use of a supraglottic airway. Obesity was over-represented.",
+        "About a third of anaesthesia events occurred at emergence or in recovery.",
+        "Cannula cricothyroidotomy by anaesthetists failed in about 60%; surgical airways nearly always succeeded.",
+        "In ICU and the emergency department events were more often fatal, and failure to use or interpret capnography contributed to most ICU deaths.",
+        "Consequences: DAS 2015 with scalpel cricothyroidotomy and second-generation devices, the DAS extubation guideline, universal capnography, airway leads, and a focus on human factors."
+      ],
+      "pitfalls": [
+        "Describing it as a study of difficult intubation incidence.",
+        "No numbers at all."
+      ],
+      "followups": [
+        "What are the limitations of NAP4?",
+        "What has NAP7 added?",
+        "Do we have equivalent Indian data?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the Vortex approach. How is it different from an algorithm like DAS?",
+      "framework": "Purpose, the three lifelines and limits, optimisations, Green Zone, CICO status; then contrast and complementarity.",
+      "answer": [
+        "The Vortex is a cognitive aid designed for use in real time by the whole team in any setting, which Chrimes calls a high-acuity implementation tool.",
+        "It has three upper-airway lifelines: facemask, supraglottic airway and tracheal tube, attempted in whatever order suits the situation.",
+        "Each gets at most three attempts, each optimised differently, at least one by the most experienced person.",
+        "Optimisation is prompted by five categories: manipulations, adjuncts, size or type, suction and oxygen flow, and muscle tone.",
+        "If best efforts at all three fail, the team proceeds to CICO rescue. CICO status is escalated from ready, to set, to go as lifelines fail, so the kit and the operator are prepared in parallel.",
+        "Success with any lifeline puts the team in the Green Zone, which is a cue to stop and plan rather than rush on.",
+        "Differences from DAS: it is non-linear and context-free, contains almost no clinical detail, and is meant to be glanced at, not studied. DAS specifies a sequence, devices and techniques.",
+        "They are complementary: the algorithm is how I plan and teach; the Vortex is how the team keeps track during the event. AIDAA 2025 has built the Vortex's interchangeability into its algorithm."
+      ],
+      "pitfalls": [
+        "Calling the Vortex a guideline that competes with DAS.",
+        "Forgetting the Green Zone."
+      ],
+      "followups": [
+        "What does 'best effort' mean?",
+        "Is there outcome evidence for the Vortex?",
+        "Would you display the Vortex or the AIDAA algorithm in our theatres?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You walk into theatre to help. A senior colleague is on a fifth laryngoscopy attempt, the saturation is 82% and falling, and the technician looks frightened. What do you do?",
+      "framework": "Immediate patient action, then how you take control without conflict: language, roles, transition; then aftermath.",
+      "answer": [
+        "My priority is oxygenation, so my first words are specific and directed: 'Saturation is 82. Please stop and let us oxygenate.' I use the colleague's name.",
+        "I make myself useful rather than confrontational: I take the mask with a two-handed grip and ask the technician for an oral airway and a second-generation supraglottic device, with nasal oxygen on.",
+        "I state the situation aloud for everyone: 'This is a failed intubation. We have had more than three attempts.' That is the declaration the algorithm requires and it depersonalises the decision.",
+        "If my colleague continues, I escalate using graded assertiveness: 'I am concerned; we need to stop intubating and oxygenate. I will take over the airway.'",
+        "I allocate roles: one person to call for further help and bring the eFONA kit, the technician to assist me, a nurse to keep time and call out saturations, my colleague to prepare for front-of-neck access or manage drugs, including confirming full neuromuscular block.",
+        "If the supraglottic device and a four-handed mask attempt fail, I declare CICO and proceed to scalpel-bougie-tube without further laryngoscopy.",
+        "If oxygenation is restored, we stop, think and communicate, and in most cases wake the patient.",
+        "Afterwards: a hot debrief that includes the technician, support for my colleague, documentation, disclosure to the family and a systems-based review."
+      ],
+      "pitfalls": [
+        "Standing back out of deference.",
+        "Taking over to have 'one more look' yourself.",
+        "Blaming the colleague in front of the team."
+      ],
+      "followups": [
+        "What if you were the junior and the person intubating was your head of department?",
+        "How do you build a culture where the technician speaks up?",
+        "How would you support your colleague afterwards?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is PUMA, and what is meant by 'sustained exhaled carbon dioxide'?",
+      "framework": "Define the project and its outputs, then the oesophageal intubation guideline criteria and default action.",
+      "answer": [
+        "PUMA is the Project for Universal Management of Airways, an international collaboration across anaesthesia, intensive care, emergency and prehospital medicine aiming for one set of airway principles that apply regardless of specialty, patient group or geography.",
+        "The concept and methods were published in Anaesthesia in 2020. It plans guidance on evaluation, strategy, rescue and communication; papers on a foundation for airway management and on tracheal extubation were published in 2026.",
+        "Its best-known output is the 2022 consensus guideline on preventing unrecognised oesophageal intubation, endorsed by many airway societies.",
+        "It recommends capnography and oximetry for all intubations, routine videolaryngoscopy where possible, and that the operator and assistant both verbalise the view and the capnograph.",
+        "Sustained exhaled carbon dioxide requires all of: a waveform that rises on exhalation and falls on inspiration, consistent or increasing amplitude over at least seven breaths, a peak more than about 1 kPa above baseline, and a value that is clinically appropriate.",
+        "If the criteria are not met, the default is to remove the tube and oxygenate another way, unless oesophageal placement can be actively excluded by repeat laryngoscopy, bronchoscopy or ultrasound.",
+        "Clinical signs are unreliable, and a flat trace during cardiac arrest still indicates a misplaced tube.",
+        "DAS 2025 has incorporated this as the two-point check."
+      ],
+      "pitfalls": [
+        "Saying a few low-amplitude waves confirm placement.",
+        "Attributing a flat trace to bronchospasm."
+      ],
+      "followups": [
+        "Why can a few CO2 waveforms appear after oesophageal intubation?",
+        "How would you confirm tube position if capnography is unavailable?",
+        "What are causes of a flat capnograph with the tube in the trachea?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you introduce a pre-list team briefing and an intubation checklist in this department?",
+      "framework": "Case for change, design with users, pilot, training, audit, sustaining; anticipate resistance.",
+      "answer": [
+        "I start with the case: NAP4, the WHO checklist evidence, and one or two of our own near misses, presented at a department meeting.",
+        "I design it with the users: anaesthesiologists, surgeons, OT nurses and technicians. A briefing that takes under two minutes and fits on one card.",
+        "Airway content of the brief: plan A and the back-up plans, anticipated difficulty, who will be called and how, location of the difficult airway trolley and front-of-neck kit.",
+        "The intubation checklist is for emergency and out-of-theatre intubations: patient, equipment, team roles, plan for difficulty, with capnography checked before induction.",
+        "Pilot in two theatres and the ICU for a month, collect feedback and revise.",
+        "Train through in-situ simulation so the checklist is practised, not merely displayed; nominate champions among nurses and technicians.",
+        "Audit compliance and quality monthly at first, report back, and build it into resident induction so it becomes how we work.",
+        "For colleagues who see it as a burden, I emphasise that it is brief, that it protects them, and I ask senior faculty to lead it visibly."
+      ],
+      "pitfalls": [
+        "Imposing a long form by circular.",
+        "Treating laminated posters as implementation."
+      ],
+      "followups": [
+        "What would you measure to show it works?",
+        "How do you prevent checklist fatigue?",
+        "Who should lead the brief?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "DAS 2025 says education and training are the least effective way to improve safety. As a teacher, how do you respond to that?",
+      "framework": "Explain the hierarchy of controls, agree with the principle, then show how a teacher uses design and training together.",
+      "answer": [
+        "The statement comes from the hierarchy of controls in safety science: eliminating or designing out a hazard is more reliable than asking people to behave differently under stress.",
+        "I agree with it. Telling residents to 'remember capnography' is weaker than a monitor that alarms when there is no trace, and teaching the algorithm is weaker than a trolley whose drawers follow it.",
+        "It does not mean training is useless; DAS 2025 still makes eight recommendations on education. It means training cannot be the only defence.",
+        "So as faculty my first job is design: standard equipment in every location, eFONA kits pre-packed, a single device family for videolaryngoscopy, a defined emergency call.",
+        "My second is training that matches how failures happen: team simulation of transitions and declarations, graded assertiveness for juniors and technicians, and frequent short refreshers for rare skills.",
+        "My third is feedback: incident review that looks for system fixes rather than retraining an individual.",
+        "A new assistant professor is well placed to do this because we work across theatres and see the variation."
+      ],
+      "pitfalls": [
+        "Becoming defensive about teaching.",
+        "Giving only examples of teaching and none of design."
+      ],
+      "followups": [
+        "Give an example of a forcing function in anaesthesia.",
+        "How would you evaluate a simulation programme?",
+        "What is psychological safety and how do you create it?"
+      ]
+    }
+  ]
+}

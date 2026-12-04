@@ -1,0 +1,263 @@
+{
+  "id": "pain-radiofrequency-neurolysis",
+  "domain": "pain",
+  "order": 24,
+  "title": "Radiofrequency, cryoablation and chemical neurolysis",
+  "priority": "must",
+  "summary": "Explain how conventional, pulsed and cooled radiofrequency lesions are formed and what determines their size, how cryoablation and chemical neurolytics differ, and apply this to genicular nerve ablation for knee osteoarthritis.",
+  "highYield": [
+    "**Conventional (continuous, thermal) RF**: alternating current at about **500 kHz** passes from the active tip to a dispersive pad; ionic oscillation in tissue generates heat, and the **tissue heats the electrode**, not the reverse. Target tip temperature **80-90 degrees C for 60-90 seconds or more**; irreversible neural damage begins above about 45 degrees C.",
+    "The lesion is an **oblate spheroid around the shaft of the active tip**, with little projection beyond the tip: place the cannula **parallel** to the nerve.",
+    "**Lesion size determinants**: tip temperature, duration (most growth in the first 60-90 s, continuing up to 2-3 min), active tip length, cannula gauge, tissue conductivity and heat-sink (blood vessels, CSF), pre-injected fluid (saline or local anaesthetic enlarges the lesion), and configuration (bipolar, multi-tined, cooled).",
+    "**Stimulation testing**: sensory at 50 Hz (concordant paraesthesia below about 0.5 V suggests proximity); motor at 2 Hz up to at least 1.5-2 V or twice sensory threshold with no limb myotomal contraction. Impedance confirms tissue contact and circuit integrity.",
+    "**Pulsed RF** (Sluijter, 1998): 20 ms bursts at 2 Hz (480 ms silent phase lets heat dissipate), about 45 V, tip **not above 42 degrees C**, for 120-360 s. Non-destructive neuromodulation by the electric field, strongest at the **tip**: place the needle perpendicular or pointing at the target. Used for DRG, suprascapular, occipital and peripheral nerves where a motor or deafferentation deficit is unacceptable.",
+    "**Cooled RF**: water circulating inside the probe keeps the tip about 60 degrees C while surrounding tissue reaches over 80 degrees C, giving a **larger, more spherical lesion that projects beyond the tip**, less dependent on approach angle. Used for sacroiliac lateral branches and genicular nerves.",
+    "**Cryoablation**: Joule-Thomson expansion of N2O or CO2 at the probe tip, about **-70 degrees C**, forms an ice ball; causes axonotmesis (Sunderland grade 2) with **intact endoneurium, perineurium and epineurium**, so the nerve regenerates at about 1-2 mm/day with low risk of neuroma or neuritis.",
+    "**Alcohol** (50-100%): hypobaric, painful on injection, extracts membrane lipids and precipitates proteins, risk of neuritis. **Phenol** (5-10%; in glycerine or water): hyperbaric in glycerine, painless (local anaesthetic effect), protein coagulation, greater vascular affinity and systemic toxicity, slightly less dense and durable.",
+    "**Genicular RFA** (Choi et al., Pain 2011): superomedial, superolateral and inferomedial genicular nerves at the junctions of the femoral and tibial shafts with the condyles; the **inferolateral is avoided** (common peroneal nerve). For Kellgren-Lawrence grade 3-4 knee OA unfit for or declining arthroplasty, and persistent post-arthroplasty pain.",
+    "Nerves regrow after RF: relief typically lasts 6-12 months and the procedure can be repeated."
+  ],
+  "deep": [
+    {
+      "h": "Physics of conventional radiofrequency",
+      "list": [
+        "The generator delivers a continuous sinusoidal current, typically 350-500 kHz (high enough to avoid neuromuscular stimulation and electrocution, low enough to avoid microwave-type radiation). The circuit is generator, insulated cannula with exposed **active tip**, patient, large **dispersive (grounding) pad**, and back to the generator.",
+        "Current density is highest at the small active tip. The alternating field makes tissue ions oscillate; friction produces heat in a thin shell of tissue adjacent to the tip. Heat then conducts outward and back to the electrode, whose **thermocouple** reports temperature.",
+        "Heat generation falls very steeply with distance from the tip (current density falls with the square of distance and heating with roughly its fourth power), so the lesion is small and sharply bounded.",
+        "**Tissue effects by temperature**: 42-45 degrees C reversible conduction block; above 45-50 degrees C irreversible protein denaturation over time; 60-90 degrees C coagulative necrosis; above 95-100 degrees C boiling, gas formation, charring and a sudden rise in impedance that limits lesion size. Hence lesions are made at 80-90 degrees C.",
+        "Histology: non-selective destruction of all fibre types (the old idea that small fibres are selectively destroyed is not supported), followed by **Wallerian degeneration**; the cell body in the DRG survives when a distal nerve is lesioned, so the axon regenerates.",
+        "**Monopolar** lesions use one probe and a pad; **bipolar** lesions pass current between two probes (no pad), creating a strip lesion if tips are close enough (about 10 mm or less apart for standard cannulae): used for sacroiliac lateral branches.",
+        "**Impedance**: typical soft-tissue values are a few hundred ohms; very high impedance suggests a broken circuit, bone or scar, or charring; very low suggests fluid or blood."
+      ]
+    },
+    {
+      "h": "What determines lesion size",
+      "table": {
+        "head": ["Factor", "Effect", "Practical implication"],
+        "rows": [
+          ["Tip temperature", "Higher set temperature gives larger lesion up to about 90 degrees C", "80-90 degrees C standard; 60-70 degrees C for trigeminal ganglion to preserve touch"],
+          ["Duration", "Rapid growth in first 60 s, near-maximal by 90-120 s, small gains to 3 min", "At least 90 s per lesion"],
+          ["Active tip length", "Longer tip gives longer lesion along the shaft", "10 mm tip for lumbar medial branches; 5 mm for cervical"],
+          ["Cannula gauge", "Larger diameter gives wider lesion", "18G or 16G for lumbar; consensus favours larger gauge"],
+          ["Orientation", "Lesion surrounds the shaft, minimal beyond the tip", "Parallel placement along the nerve for thermal RF"],
+          ["Fluid pre-injection", "Saline or local anaesthetic increases conductivity and lesion volume; hypertonic saline more so", "Inject local anaesthetic before lesioning: comfort and bigger lesion"],
+          ["Heat sink", "Adjacent vessels or CSF carry heat away", "Smaller lesions near large vessels"],
+          ["Technology", "Cooled, bipolar, multi-tined or protruding-electrode probes enlarge lesions", "Choose for targets with variable nerve position"]
+        ]
+      },
+      "p": [
+        "Multiple overlapping lesions compensate for anatomical variation of the target nerve; this is why two or three lesions per medial branch are common practice."
+      ]
+    },
+    {
+      "h": "Conventional versus pulsed versus cooled RF",
+      "table": {
+        "head": ["Feature", "Conventional", "Pulsed", "Cooled"],
+        "rows": [
+          ["Current delivery", "Continuous", "20 ms pulses at 2 Hz", "Continuous with internal water cooling"],
+          ["Electrode temperature", "80-90 degrees C", "42 degrees C or below", "About 60 degrees C at the tip; tissue 80 degrees C or more at a distance"],
+          ["Mechanism", "Thermal coagulation, Wallerian degeneration", "Electric-field neuromodulation: altered gene expression (c-fos, ATF3), synaptic signalling, microscopic ultrastructural change in C and A-delta fibres", "Thermal coagulation over a larger volume"],
+          ["Lesion geometry", "Ellipsoid around shaft", "No macroscopic lesion; field maximal at tip", "Larger, spherical, extends beyond tip"],
+          ["Needle orientation", "Parallel to nerve", "Perpendicular or tip-on", "Less critical"],
+          ["Typical targets", "Medial branches (cervical, lumbar), sacral lateral branches, genicular, splanchnic, lumbar sympathetic, trigeminal ganglion", "DRG for radicular pain, suprascapular, occipital, intercostal, pudendal, ilioinguinal", "Sacroiliac lateral branches, genicular, hip articular branches, thoracic medial branches"],
+          ["Sensory or motor deficit", "Expected in the distribution", "None expected", "As conventional"],
+          ["Evidence", "Strongest for cervical and lumbar facet pain in well-selected patients", "Small RCTs: cervical radicular pain (Van Zundert 2007 positive); shoulder pain; overall weaker and heterogeneous", "RCTs for SI joint (versus sham) and genicular (versus intra-articular steroid and hyaluronate)"]
+        ]
+      }
+    },
+    {
+      "h": "Safety and practical conduct of RF",
+      "list": [
+        "**Before**: positive prognostic block; consent including neuritis, numbness, motor weakness, burns, failure and recurrence; antithrombotic review (lumbar facet RF is low risk and cervical facet RF intermediate in ASRA pain guidance); check for implanted devices.",
+        "**Cardiac implantable devices**: involve cardiology or the device clinic; place the dispersive pad so the current path avoids the generator and leads; use short bursts or bipolar RF where possible; continuous ECG and pulse monitoring; magnet or reprogramming of ICD tachytherapy as advised; check the device afterwards. Spinal cord stimulators should be switched off.",
+        "**Skin burns**: from a poorly applied dispersive pad, insulation defects along the cannula, or superficial lesions in thin patients (genicular). Use a full-contact pad on well-perfused muscle, inspect cannulae, and avoid lesioning with the active tip near skin.",
+        "**Motor testing** protects against lesioning ventral rami or motor nerves; do not rely on it once local anaesthetic has been injected.",
+        "**Post-procedure neuritis** (burning, hypersensitivity for 1-3 weeks) occurs in a minority; a small dose of steroid through the cannula after lesioning is commonly used to reduce it; treat with NSAIDs or a short gabapentinoid course.",
+        "Sedation should be light enough to report radicular symptoms."
+      ]
+    },
+    {
+      "h": "Cryoablation (cryoneurolysis)",
+      "list": [
+        "**Physics**: high-pressure gas (N2O or CO2) expands through a fine aperture into the closed probe tip; the Joule-Thomson effect cools the tip to about -70 degrees C (N2O boils at -88 degrees C), forming an ice ball a few millimetres across. Gas is vented back through the probe, not into tissue.",
+        "**Nerve effect**: intra- and extracellular ice crystals, vasa nervorum damage and endoneurial oedema cause axonal and myelin disruption with **Wallerian degeneration distal to the lesion while the endoneurial tubes, perineurium and epineurium remain intact**. Regeneration follows the scaffold at about 1-2 mm/day; duration of analgesia depends on the distance to the end organ, typically weeks to a few months.",
+        "Technique: built-in nerve stimulator in many probes; two or three freeze cycles of 2-3 minutes separated by short thaws; allow the ice ball to thaw before withdrawing the probe to avoid avulsion; protect skin from frostbite with superficial targets.",
+        "**Advantages**: low incidence of neuritis and neuroma compared with heat or chemical lesions. **Disadvantages**: larger probes, shorter duration, cost of consumables and gas.",
+        "**Uses**: intercostal nerves (thoracotomy, rib fractures, pectus repair), genicular and infrapatellar saphenous branches before and after knee arthroplasty, occipital, ilioinguinal, neuromas, facet medial branches. Intraoperative intercostal cryoanalgesia after thoracotomy was associated with more late neuropathic pain in some older studies, so opinions differ."
+      ]
+    },
+    {
+      "h": "Chemical neurolysis: alcohol versus phenol",
+      "table": {
+        "head": ["Property", "Ethyl alcohol", "Phenol"],
+        "rows": [
+          ["Concentration used", "50-100% (peripheral and plexus); absolute for intrathecal", "5-10%; aqueous up to about 6.7% soluble; in glycerine for higher concentration and slower release"],
+          ["Baricity", "Hypobaric", "Hyperbaric in glycerine"],
+          ["Injection", "Intense burning pain; give local anaesthetic first", "Painless, initial local anaesthetic action (so early relief overestimates final effect)"],
+          ["Mechanism", "Dehydration, extraction of cholesterol and phospholipid, precipitation of lipoprotein and mucoprotein; non-selective Wallerian degeneration", "Protein coagulation and denaturation at 5% and above; non-selective; lower concentrations act as local anaesthetic"],
+          ["Onset and duration", "Full effect within days; about 3-6 months", "Biphasic; about 2-4 months; generally regarded as less intense"],
+          ["Particular hazards", "Alcoholic neuritis after peripheral nerve injection; tissue necrosis; vasospasm; disulfiram-type reaction; intoxication with large coeliac doses", "Affinity for vascular tissue; systemic toxicity (CNS excitation then depression, arrhythmia, renal and hepatic injury) with large doses; keep total dose well under 1 g"],
+          ["Handling", "Thin, easy to inject through fine needles, mixes with contrast poorly visible", "Viscous in glycerine; warm it and use a larger needle; can be mixed with contrast"],
+          ["Typical uses", "Coeliac plexus, intrathecal neurolysis, trigeminal branches, lumbar sympathetic", "Lumbar sympathetic, superior hypogastric, ganglion impar, intrathecal saddle block, intercostal, spasticity (motor point blocks)"]
+        ]
+      },
+      "list": [
+        "Other agents: **glycerol** (trigeminal cistern), **hypertonic saline** (epidural adhesiolysis), ammonium salts and chlorocresol (historical), high-concentration capsaicin (defunctionalisation of TRPV1 fibres).",
+        "Neither agent spares motor fibres; both carry risk of **deafferentation pain** and neuritis when used on mixed peripheral nerves, so chemical neurolysis is largely reserved for cancer pain with limited prognosis and for sympathetic or visceral targets.",
+        "Always confirm needle position with imaging and contrast, perform a prognostic local anaesthetic block where possible, inject slowly in small aliquots, and flush the needle before withdrawal."
+      ]
+    },
+    {
+      "h": "Genicular nerve radiofrequency ablation for knee osteoarthritis",
+      "list": [
+        "**Anatomy**: the knee capsule is supplied by articular branches of the femoral (nerves to vastus medialis, intermedius and lateralis, saphenous), obturator, tibial and common peroneal nerves. The classic three targets lie on periosteum with their arteries: **superomedial** (junction of medial femoral condyle and shaft), **superolateral** (lateral femoral condyle and shaft), **inferomedial** (medial tibial condyle and shaft), at about mid-depth of the bone on the lateral view.",
+        "The **inferolateral genicular nerve** runs near the fibular head and common peroneal nerve and is not lesioned. Anatomical studies (Tran, Fonkoue and colleagues) show the classic targets miss several branches and propose additional targets (nerve to vastus intermedius or suprapatellar, recurrent fibular, infrapatellar branch of saphenous).",
+        "**Selection**: chronic knee pain with radiological OA (Kellgren-Lawrence 2-4), failed conservative care, not a candidate for or declining arthroplasty, or persistent pain after arthroplasty. Diagnostic block with about 1 mL (or less) local anaesthetic per site, 50% or more relief; one observational comparison (McCormick 2018) found outcomes similar with or without a prognostic block, so its value is debated.",
+        "**Technique**: fluoroscopy (AP and lateral) or ultrasound (bony cortex with the genicular artery on colour Doppler); sensory and motor testing; 10 mm active tip, 80 degrees C for 90 s conventional, or cooled RF at 60 degrees C for 150 s.",
+        "**Evidence**: Choi et al. (Pain 2011) sham-controlled RCT showed significant improvement at 12 weeks; cooled RF was superior to intra-articular steroid at 6 months (Davis et al. 2018) and to a hyaluronic acid injection (Chen et al. 2020), with benefit maintained at 12 months or longer in extensions. Trials are small to moderate, partly industry-funded, and long-term safety data are limited.",
+        "**Complications**: skin burn (thin subcutaneous tissue), haemarthrosis or genicular artery pseudoaneurysm, pes anserine or patellar tendon injury, numbness, neuritis, infection; theoretical concern about accelerated joint damage (Charcot-type) is unproven.",
+        "The same articular-branch approach is used for hip (obturator and femoral articular branches) and shoulder (suprascapular, axillary, lateral pectoral)."
+      ]
+    },
+    {
+      "h": "Choosing a neurodestructive modality",
+      "list": [
+        "Small sensory nerve with consistent bony landmark, benign pain, repeatable: **conventional or cooled RF**.",
+        "Mixed nerve or DRG where a deficit is unacceptable: **pulsed RF**.",
+        "Peripheral sensory nerve where neuroma or neuritis must be avoided, or temporary analgesia is wanted (peri-operative): **cryoneurolysis**.",
+        "Diffuse plexus or sympathetic chain in cancer: **chemical neurolysis** (spreads to cover variable anatomy).",
+        "Any ablation should follow a prognostic block, be explained as temporary, and sit within a rehabilitation plan."
+      ]
+    }
+  ],
+  "pearls": [
+    "In RF, the tissue heats the probe: the thermocouple reads the temperature of the hottest tissue next to the tip.",
+    "Thermal RF: parallel to the nerve. Pulsed RF: point at the nerve. This single contrast answers many viva questions.",
+    "Pulsed RF duty cycle is 20 ms on, 480 ms off: 4% of the time.",
+    "Cryoablation preserves the nerve's connective tissue scaffold, which is why neuroma is rare and regeneration predictable.",
+    "Phenol feels painless and gives immediate relief from its local anaesthetic action; judge the result after a few days.",
+    "Do not lesion the inferolateral genicular nerve.",
+    "Motor stimulation at 2 Hz is meaningless after local anaesthetic has been injected: test first."
+  ],
+  "guidelines": [
+    { "name": "ASRA-led multispecialty working group: Consensus practice guidelines on interventions for lumbar facet joint pain (RF technique recommendations)", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/04/01/consensus-practice-guidelines-on-interventions-for-lumbar-facet-joint-pain-from-a-multispecialty-international-working-group" },
+    { "name": "Multispecialty working group: Consensus practice guidelines on sacroiliac joint complex pain (RAPM)", "year": "2025", "url": "https://rapm.bmj.com/content/early/2025/11/28/rapm-2025-107387" },
+    { "name": "ASRA Pain Medicine guideline: Use and safety of corticosteroid injections in joints and musculoskeletal soft tissue", "year": "2025", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2025/03/22/use-and-safety-of-corticosteroid-injections-in-joints-and-musculoskeletal-soft-tissue" }
+  ],
+  "videos": [
+    { "title": "Ultrasound guided genicular blocks (2024 update)", "source": "YouTube", "url": "https://www.youtube.com/watch?v=DGv0I9ZPpOE", "kind": "video" },
+    { "title": "Radiofrequency ablation physics: conventional, pulsed and cooled (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=radiofrequency+ablation+physics+conventional+pulsed+cooled+pain+medicine+lecture", "kind": "search" },
+    { "title": "Genicular nerve radiofrequency ablation fluoroscopic technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=genicular+nerve+radiofrequency+ablation+fluoroscopy+technique+knee+osteoarthritis", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Radiofrequency Ablation",
+    "Cosman ER Jr, Cosman ER Sr. Electric and thermal field effects in tissue around radiofrequency electrodes. Pain Med 2005",
+    "Choi WJ et al. Radiofrequency treatment relieves chronic knee osteoarthritis pain: a double-blind randomized controlled trial. Pain 2011",
+    "Bonica's Management of Pain: chapters on neurolytic blockade and on radiofrequency treatment",
+    "BJA Education: articles on radiofrequency denervation and on neurolytic agents; NYSORA and ASRA resources on cryoneurolysis"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Explain the physics of a radiofrequency lesion. What determines its size?",
+      "framework": "Circuit, mechanism of heating, temperature-effect relationship, lesion shape, list of determinants.",
+      "answer": [
+        "A radiofrequency generator delivers continuous alternating current at about 500 kHz through an insulated cannula with an exposed active tip; the circuit is completed by a large dispersive pad.",
+        "Current density is high at the tip, and the oscillating field agitates tissue ions; friction heats the tissue, and the heated tissue warms the electrode, whose thermocouple measures it.",
+        "Neural tissue is irreversibly damaged above about 45 degrees; we lesion at 80-90 degrees to produce coagulation without boiling, which occurs near 100 degrees and causes charring and impedance rise.",
+        "The lesion is an ellipsoid around the shaft of the active tip with little extension beyond the tip, so the cannula must lie parallel to the nerve.",
+        "Size increases with temperature, with duration up to about 90-120 seconds, with active tip length and with cannula diameter.",
+        "It is enlarged by fluid pre-injection, bipolar or cooled configurations, and reduced by heat-sink from adjacent vessels.",
+        "The result is non-selective axonal destruction with Wallerian degeneration; the nerve regenerates over 6-12 months."
+      ],
+      "pitfalls": ["Saying the probe heats the tissue like a soldering iron", "Claiming RF selectively destroys C fibres", "Perpendicular placement for thermal RF"],
+      "followups": ["Why 500 kHz?", "What does a sudden rise in impedance mean?", "How does the dispersive pad avoid burning the skin?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is pulsed radiofrequency and how does it differ from conventional and cooled radiofrequency?",
+      "framework": "Parameters, mechanism, placement, indications, evidence; then cooled RF in two lines.",
+      "answer": [
+        "Pulsed RF, introduced by Sluijter in 1998, delivers the same current in 20 ms bursts at 2 Hz, usually at 45 V, so that heat dissipates in the 480 ms pauses and the tip stays at or below 42 degrees.",
+        "It does not produce a thermal lesion; the effect is attributed to the electric field, with changes in gene expression such as c-fos, altered synaptic transmission and subtle ultrastructural change in small fibres.",
+        "Because the field is densest at the tip, the needle is placed pointing at or perpendicular to the target, the opposite of conventional RF.",
+        "It is used where a deficit is unacceptable: the dorsal root ganglion for radicular pain, suprascapular, occipital, intercostal and pudendal nerves.",
+        "Evidence is weaker than for thermal RF: a small positive sham-controlled trial for cervical radicular pain and mixed results elsewhere.",
+        "Cooled RF circulates water inside the probe to keep the tip near 60 degrees, allowing more energy delivery; the hottest tissue lies a few millimetres away, producing a larger spherical lesion extending beyond the tip.",
+        "Cooled RF suits targets with variable nerve position such as sacral lateral branches and genicular nerves."
+      ],
+      "pitfalls": ["Describing pulsed RF as a 'low temperature lesion'", "Not knowing the 20 ms / 2 Hz / 42 degrees parameters"],
+      "followups": ["What is the duty cycle of pulsed RF?", "Would you use pulsed RF for lumbar facet pain?", "Why does cooling the probe make the lesion bigger?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare alcohol and phenol as neurolytic agents.",
+      "framework": "Concentration, baricity, pain on injection, mechanism, duration, complications, typical uses.",
+      "answer": [
+        "Alcohol is used at 50-100%; phenol at 5-10%, in water or in glycerine.",
+        "Alcohol is hypobaric and causes severe burning on injection, so local anaesthetic is given first; phenol in glycerine is hyperbaric, viscous and painless because it has local anaesthetic action.",
+        "Alcohol extracts membrane lipids and precipitates proteins; phenol coagulates proteins. Both cause non-selective Wallerian degeneration.",
+        "Alcohol gives a denser block lasting about 3-6 months; phenol is somewhat less intense and shorter.",
+        "Alcohol can cause neuritis after peripheral nerve injection, tissue necrosis and, in large coeliac doses, intoxication or a disulfiram-like reaction.",
+        "Phenol has affinity for vessels and systemic toxicity at high dose: convulsions, cardiovascular collapse, renal injury.",
+        "I use alcohol for coeliac plexus and hypobaric intrathecal neurolysis, and phenol for lumbar sympathetic, hypogastric, impar and saddle blocks."
+      ],
+      "pitfalls": ["Mixing up baricity", "Judging phenol's success by immediate relief"],
+      "followups": ["What is the maximum safe dose of phenol?", "Why is chemical neurolysis avoided on peripheral mixed nerves in non-cancer pain?", "How is glycerol used?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 74-year-old woman with severe bilateral knee osteoarthritis, heart failure and a BMI of 38 has been declined for knee replacement. Can you offer her anything?",
+      "framework": "Confirm conservative care, explain genicular RFA, selection and diagnostic block, technique, evidence and expectations, alternatives.",
+      "answer": [
+        "First I confirm that core treatments are in place: education, weight management, quadriceps strengthening, topical NSAID, walking aid, and that oral NSAIDs are unsafe for her.",
+        "Genicular nerve radiofrequency ablation is a reasonable option: it denervates the sensory supply of the capsule without affecting motor function.",
+        "I would do a diagnostic block of the superomedial, superolateral and inferomedial genicular nerves with about 1 mL of local anaesthetic each under ultrasound or fluoroscopy, looking for at least 50% relief with walking.",
+        "If positive, ablation at the same three sites at 80 degrees for 90 seconds, or cooled RF, after sensory and motor testing; one knee at a time.",
+        "The inferolateral nerve is left alone because of the common peroneal nerve.",
+        "I would tell her that trials show meaningful pain and function improvement in about two thirds of patients for 6-12 months, better than steroid injection, and that it can be repeated; long-term data are limited.",
+        "Risks are skin burn, bleeding, numbness and neuritis; alternatives are intra-articular steroid for flares and genicular cryoneurolysis; I would continue physiotherapy afterwards."
+      ],
+      "pitfalls": ["Offering RFA without conservative management", "Lesioning the inferolateral site", "Not checking anticoagulants in a heart failure patient"],
+      "followups": ["Where exactly are the targets on fluoroscopy?", "Is the diagnostic block necessary?", "She has a pacemaker; how does that change your plan?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "How does cryoneurolysis work, and when would you prefer it to radiofrequency?",
+      "framework": "Physics, nerve injury grade, regeneration, technique, pros and cons, indications.",
+      "answer": [
+        "A cryoprobe uses the Joule-Thomson effect: pressurised nitrous oxide or carbon dioxide expands at the closed tip, cooling it to about minus 70 degrees and forming an ice ball.",
+        "Freezing causes axonal and myelin disruption with Wallerian degeneration distal to the lesion, but the endoneurium, perineurium and epineurium remain intact: a second-degree injury.",
+        "Axons regenerate along the preserved scaffold at about 1-2 mm a day, so the effect lasts weeks to months and neuroma formation is unlikely.",
+        "Technique: locate the nerve with ultrasound and the built-in stimulator, apply two or three freeze cycles of 2-3 minutes with thaws, and let the probe thaw before removal.",
+        "Advantages over heat or chemicals are the low risk of neuritis and deafferentation pain; disadvantages are shorter duration, bulkier probes and gas logistics.",
+        "I would prefer it for intercostal nerves in rib fractures or thoracic surgery, peri-operative knee arthroplasty analgesia, and painful peripheral neuromas.",
+        "I would choose RF for facet medial branches and other targets where longer denervation is wanted."
+      ],
+      "pitfalls": ["Saying the gas is injected into tissue", "Claiming it permanently destroys the nerve"],
+      "followups": ["What is the Sunderland classification?", "At what temperature does permanent nerve injury occur with cold?", "What is the evidence for intercostal cryoanalgesia in rib fractures?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You plan cervical medial branch radiofrequency ablation in a patient who has an implanted cardioverter-defibrillator. What precautions will you take?",
+      "framework": "Risk, pre-procedure liaison, intra-procedure technique and monitoring, post-procedure check.",
+      "answer": [
+        "RF current can be sensed by the device as cardiac activity, inhibiting pacing or triggering inappropriate shocks, and can rarely damage the generator or leads.",
+        "Before the procedure I contact the cardiologist or device clinic to establish pacing dependence, device type and recommendations.",
+        "Tachyarrhythmia therapies are usually suspended by reprogramming or a magnet, with external defibrillator pads applied; pacing-dependent patients may need an asynchronous mode.",
+        "I place the dispersive pad so the current path between active tip and pad is as far as possible from the generator and leads, for example on the ipsilateral shoulder or upper arm away from the device, or use a bipolar technique which confines current between two probes.",
+        "Deliver energy in short bursts with continuous ECG and pulse oximetry plethysmography, watching for inhibition.",
+        "Have resuscitation equipment and a magnet immediately available.",
+        "Afterwards the device is interrogated and therapies re-enabled before the patient leaves the monitored area."
+      ],
+      "pitfalls": ["Proceeding without device clinic input", "Placing the pad so the current crosses the chest"],
+      "followups": ["How does bipolar RF reduce risk?", "What about a patient with a spinal cord stimulator?", "Is pulsed RF safer in this context?"]
+    }
+  ]
+}

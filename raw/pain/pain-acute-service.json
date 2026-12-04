@@ -1,0 +1,280 @@
+{
+  "id": "pain-acute-service",
+  "domain": "pain",
+  "order": 10,
+  "title": "Setting up and running an Acute Pain Service in a teaching hospital",
+  "priority": "must",
+  "summary": "Present a realistic, phased plan for an anaesthesiology-led, nurse-based Acute Pain Service at a central institute: model, staffing, protocols, monitoring, education, opioid stewardship, documentation and audit.",
+  "highYield": [
+    "Two classic models: **anaesthesiologist-led, physician-based** (Ready et al., Seattle, 1988) and **nurse-based, anaesthesiologist-supervised** (Rawal and Berggren, Sweden, 1994). The second is cheaper, reaches every surgical patient and is the practical model for India.",
+    "An APS is an **organisation, not a technique**: its benefit comes from assessment, protocols, education and follow-up more than from pumps and catheters.",
+    "Core functions: daily rounds on patients with PCA, epidurals, perineural and fascial plane catheters and neuraxial morphine; 24-hour cover; consults for difficult pain; protocols; education; audit; link to chronic pain and palliative services.",
+    "Minimum team: a consultant lead with protected sessions, a rota of residents, **one or more dedicated pain nurses**, ward link nurses, a pharmacist, and surgical champions.",
+    "Standard documents: assessment tool on the observation chart, standing analgesic orders by procedure, PCA and epidural prescription and monitoring charts, sedation score with triggers, protocols for respiratory depression, hypotension, motor block and local anaesthetic toxicity.",
+    "Audit indicators: pain documented with observations; moderate-to-severe pain on movement at 24 hours; sedation score 2 or more; naloxone use; epidural failure and early removal; PONV; catheter-days and infections; satisfaction; opioid prescribed at discharge.",
+    "Published surveys show that formal APS provision in Indian teaching hospitals is limited (for example Khatib et al., Indian Journal of Anaesthesia 2017, Maharashtra); this is a gap a new faculty member can credibly offer to fill.",
+    "Levers in India: **NABH** standards on pain assessment and management, NMC competency-based postgraduate training, and institutional Recognised Medical Institution status for essential narcotic drugs.",
+    "Modern extension: a **transitional pain service** following high-risk patients after discharge to prevent chronic post-surgical pain and persistent opioid use."
+  ],
+  "deep": [
+    {
+      "h": "Why an APS: the case to put to the administration",
+      "list": [
+        "Burden: large cohort studies show that a substantial proportion of surgical patients report moderate-to-severe pain on the first postoperative day, and pain intensity is often highest after supposedly minor operations where no technique is planned.",
+        "Consequences of poor analgesia: respiratory complications, delayed mobilisation and discharge, patient dissatisfaction, and chronic post-surgical pain.",
+        "Safety: analgesic techniques cause harm when unsupervised (over-sedation with opioids, missed epidural haematoma, local anaesthetic toxicity). An APS is primarily a safety system.",
+        "Evidence: systematic reviews of APS (for example Werner et al., 2002) found lower pain scores and suggested fewer side effects, but studies were observational and heterogeneous; cost-effectiveness is plausible through shorter stay and fewer complications but not proven by trials. Be honest about this.",
+        "Accreditation and reputation: NABH requires pain screening, assessment and management policies; a teaching institute is expected to model them.",
+        "Training and research: an APS gives residents structured exposure to pain medicine and creates a registry for dissertations and publications."
+      ]
+    },
+    {
+      "h": "Models of service",
+      "table": {
+        "head": ["Model", "Description", "Strengths", "Weaknesses"],
+        "rows": [
+          ["Anaesthesiologist-based (Ready 1988)", "Consultants and residents manage only patients with advanced techniques", "High expertise; good for complex techniques", "Expensive; covers a minority of patients; ward staff de-skilled"],
+          ["Nurse-based, anaesthesiologist-supervised (Rawal 1994)", "Ward nurses assess pain in every surgical patient and give analgesia by protocol; pain nurses round daily; anaesthesiologist on call", "Low cost; whole-hospital coverage; builds ward competence", "Needs sustained nurse training and stable staffing"],
+          ["Nurse-led with consultant oversight", "Specialist nurses run rounds and adjust within protocols", "Continuity", "Depends on cadre and prescribing rights, limited in India"],
+          ["Integrated or transitional pain service", "APS plus pre-admission clinic for high-risk patients and post-discharge follow-up", "Addresses chronic pain and opioid tapering", "Needs outpatient time, psychology and physiotherapy"]
+        ]
+      },
+      "p": [
+        "For a central institute such as NEIGRIHMS I would propose the nurse-based, anaesthesiologist-supervised model, started in a few surgical units and expanded."
+      ]
+    },
+    {
+      "h": "A phased implementation plan",
+      "table": {
+        "head": ["Phase", "Time", "Actions"],
+        "rows": [
+          ["0. Mandate and baseline", "Months 0-2", "Proposal to head of department and medical superintendent; steering group (anaesthesia, surgery, orthopaedics, obstetrics, nursing, pharmacy, administration); baseline audit of pain scores, techniques in use, adverse events, drug availability and pumps"],
+          ["1. Foundations", "Months 2-4", "Adopt one adult and one paediatric scale; add pain and sedation score to observation charts; write standing orders for five high-volume operations; write PCA, epidural and neuraxial opioid protocols; secure drugs and naloxone on wards"],
+          ["2. Pilot", "Months 4-8", "Two or three wards; train nurses and residents; daily APS round; on-call rota; start register"],
+          ["3. Expansion", "Months 8-18", "All surgical wards, obstetrics, trauma and ICU step-down; catheter-based regional techniques; patient information leaflets in local languages"],
+          ["4. Consolidation", "After 18 months", "Pre-admission identification of high-risk patients; transitional follow-up clinic; link with chronic pain and palliative care; annual report; research output"]
+        ]
+      }
+    },
+    {
+      "h": "Staffing, roles and resources",
+      "list": [
+        "**Consultant lead**: protected time (for example two to three sessions per week), responsible for protocols, governance, training and audit; a deputy to cover leave.",
+        "**Residents**: senior resident on a monthly APS posting doing the daily round; duty anaesthesia resident covers nights with consultant back-up. This doubles as structured training in acute pain.",
+        "**Pain nurses**: at least one full-time to start; the continuity figure who rounds, teaches ward staff, checks pumps and collects data. This is the single most important post to argue for.",
+        "**Link nurses** on each ward and shift.",
+        "**Pharmacist**: standard concentrations, pre-filled syringes where feasible, narcotic supply and records.",
+        "**Physiotherapist and psychologist**: by referral initially.",
+        "Equipment: a small pool of lockable PCA and epidural pumps with standard libraries, dedicated coloured lines, ultrasound access, catheter kits, pulse oximeters, and one or two capnography or continuous monitors for high-risk patients.",
+        "Space and communication: a duty phone number, a register or electronic list, and a place on the surgical handover.",
+        "Budget: capital for pumps, recurring for consumables; offset against reduced complications and length of stay. Where pumps are scarce, well-run protocolised oral and intermittent analgesia with neuraxial morphine and single-shot blocks still delivers most of the benefit."
+      ]
+    },
+    {
+      "h": "Protocols and documentation",
+      "list": [
+        "Pain assessment policy: who, how often, which scale, and what each score triggers.",
+        "Procedure-specific analgesic order sets based on PROSPECT and local formulary, with contraindication checks.",
+        "PCA: standard drug concentrations and settings, monitoring frequency, sedation score triggers, management of inadequate analgesia and of side effects.",
+        "Epidural and perineural infusions: standard solutions, monitoring including four-hourly motor score, the 4-hour rule for persistent weakness, anticoagulant timing table, catheter removal checklist.",
+        "Neuraxial morphine: alert label, monitoring schedule by dose and risk (ASA/ASRA 2016; SOAP 2019), restriction of other sedatives.",
+        "Emergency protocols: opioid-induced ventilatory impairment with naloxone, hypotension, high block, local anaesthetic toxicity with lipid emulsion location.",
+        "Special populations: opioid-tolerant patients, renal and hepatic impairment, elderly, children, pregnancy and breastfeeding.",
+        "Documentation: APS referral and daily review form (technique, scores at rest and movement, function, side effects, catheter site, plan), consent for regional catheters, and a discharge analgesia plan.",
+        "Escalation criteria and contact numbers printed on every chart.",
+        "Document control: version, review date, approval by the hospital drugs and therapeutics committee."
+      ]
+    },
+    {
+      "h": "Education",
+      "list": [
+        "Nurses: induction module and annual refresher covering assessment, sedation scoring, pumps, epidural observations and emergencies; short ward-based sessions work better than lectures; competency sign-off for PCA and epidural care.",
+        "Residents: APS posting with defined objectives, logbook of consults and catheter techniques, simulation of over-sedation and local anaesthetic toxicity, and workplace-based assessments.",
+        "Surgeons and surgical residents: joint meetings to agree standing orders, NSAID policy and discharge prescribing.",
+        "Patients and families: preoperative information on what to expect, how to report pain, how to use PCA, and not to press the button for the patient; leaflets and audiovisual material in Khasi, Garo, Hindi, Assamese, Bengali and English for a hospital in Meghalaya.",
+        "Undergraduates: pain assessment and basic analgesic prescribing in the competency-based MBBS curriculum; an APS provides the clinical setting.",
+        "Regular morbidity and audit meetings as the main ongoing educational tool."
+      ]
+    },
+    {
+      "h": "Opioid stewardship and regulation in India",
+      "list": [
+        "Supply: the NDPS (Amendment) Act 2014 created a category of essential narcotic drugs with uniform rules across states; hospitals register as Recognised Medical Institutions, designate a responsible medical officer, estimate annual requirement and maintain prescribed records. The APS lead should know who holds this responsibility and work with pharmacy so that morphine and fentanyl are reliably available.",
+        "Storage and accounting: double-locked cupboard, stock and patient-issue registers, witnessed discard of unused drug, reconciliation each shift; ketamine has its own schedule requirements.",
+        "Rational use: non-opioid baseline for all; immediate-release opioid titrated to function; no routine background infusions in opioid-naive patients; no modified-release opioids for acute pain; avoid co-prescribing sedatives.",
+        "Discharge: prescribe for a few days against a de-escalation plan; record what was given; advise on storage and disposal; communicate with the referring doctor.",
+        "The Indian imbalance: under-treatment from restricted access coexists with unregulated use of tramadol, tapentadol and other drugs; stewardship means both access and control.",
+        "Monitor diversion risk without creating barriers that deny patients analgesia."
+      ]
+    },
+    {
+      "h": "Audit, quality improvement and research",
+      "table": {
+        "head": ["Domain", "Indicator", "Suggested target or use"],
+        "rows": [
+          ["Process", "Pain score recorded with every set of observations", "Above 90%"],
+          ["Process", "Sedation score recorded for every patient receiving opioid or neuraxial technique", "100%"],
+          ["Outcome", "Moderate-to-severe pain on movement at 24 hours", "Trend down by procedure"],
+          ["Outcome", "Functional goals met (cough, mobilise day 1)", "By ERAS pathway"],
+          ["Safety", "Sedation score 2 or more; naloxone administration; respiratory events", "Every case reviewed"],
+          ["Safety", "Epidural: failure or premature removal, hypotension needing treatment, motor block, infection, neurological complication", "Register and annual report"],
+          ["Safety", "Catheter-days and site infections; local anaesthetic toxicity", "Register"],
+          ["Experience", "Patient satisfaction; interference with sleep and activity", "Sample survey quarterly"],
+          ["Stewardship", "Opioid on discharge: proportion, duration, de-escalation advice documented", "Reduce unnecessary prescriptions"]
+        ]
+      },
+      "p": [
+        "Use plan-do-study-act cycles and present data at departmental and hospital quality meetings. Consider joining an international registry such as PAIN OUT for benchmarking. A prospective APS database supports postgraduate dissertations, multicentre collaboration through ISA or the Indian Society for Study of Pain, and extramural funding applications."
+      ]
+    },
+    {
+      "h": "Anticipated obstacles and answers",
+      "list": [
+        "'We have no nurses to spare': start with one pain nurse and link nurses; show early data on reduced calls and adverse events.",
+        "'Surgeons will not agree to NSAIDs or epidurals': agree procedure-specific exclusions jointly; start with willing units.",
+        "'No pumps': the service is about assessment and protocols; begin with oral and intermittent regimens, neuraxial morphine and single-shot blocks; add pumps as data accumulate.",
+        "'Opioids are dangerous on the ward': the answer is monitoring and protocols, which is what the APS provides.",
+        "'Who pays?': institutional budget lines, equipment through departmental procurement and research or quality grants.",
+        "Sustainability: written protocols, a deputy lead, rotating residents and an annual report so the service does not depend on one enthusiast.",
+        "Medicolegal protection: documented consent, standardised monitoring and incident reporting."
+      ]
+    }
+  ],
+  "pearls": [
+    "Frame the answer in phases with a baseline audit first; committees like candidates who measure before they change.",
+    "Say 'nurse-based, anaesthesiologist-supervised' and name Rawal; contrast with Ready's model.",
+    "The pain nurse is the key appointment; pumps are secondary.",
+    "Mention NABH, NMC training and the NDPS essential narcotic drug framework to show Indian awareness.",
+    "Do not overclaim outcome evidence for APS; emphasise safety, education and governance.",
+    "End with sustainability and a transitional pain service as the next step."
+  ],
+  "guidelines": [
+    { "name": "Faculty of Pain Medicine (RCoA): Core Standards for Pain Management Services in the UK, second edition", "year": "2021", "url": "https://fpm.ac.uk/standards-guidelines/core-standards" },
+    { "name": "ANZCA PS41(G): Position statement on acute pain management", "year": "2023", "url": "https://www.anzca.edu.au/getContentAsset/136f5a83-d1d0-4f34-be72-87b62b721d14/80feb437-d24d-46b8-a858-4a2a28b9b970/PS41(G)-Acute-pain-2023.pdf?language=en" },
+    { "name": "Multisociety consensus: guiding principles for acute perioperative pain management (Mariano et al.)", "year": "2022", "url": "https://doi.org/10.1136/rapm-2021-103083" },
+    { "name": "Faculty of Pain Medicine and partners: Surgery and Opioids, Best Practice Guidelines", "year": "2021", "url": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2021-03/surgery-and-opioids-2021.pdf" },
+    { "name": "Khatib SK et al.: Multicentre survey of acute postoperative pain management practices in tertiary care teaching hospitals in Maharashtra (Indian Journal of Anaesthesia)", "year": "2017", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5372401/" },
+    { "name": "Faculty of Pain Medicine: Best practice in the management of epidural analgesia in the hospital setting", "year": "2020", "url": "https://fpm.ac.uk/documents/104-managing-epidural-analgesia/best-practice" }
+  ],
+  "videos": [
+    { "title": "Setting up an acute pain service", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=setting+up+acute+pain+service+hospital+anaesthesia", "kind": "search" },
+    { "title": "Transitional pain service model (Toronto General Hospital)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=transitional+pain+service+Toronto+General+Hospital", "kind": "search" }
+  ],
+  "reading": [
+    "Rawal N, Berggren L. Organization of acute pain services: a low-cost model. Pain 1994",
+    "Ready LB et al. Development of an anesthesiology-based postoperative pain management service. Anesthesiology 1988",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapter on provision of safe and effective acute pain management",
+    "Macintyre and Schug: Acute Pain Management: A Practical Guide",
+    "Royal College of Anaesthetists: Guidelines for the Provision of Anaesthesia Services, chapter on inpatient pain management (free online)",
+    "Indian Journal of Anaesthesia surveys and editorials on acute pain services in India (open access)"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "We do not have a formal Acute Pain Service. If selected, how would you set one up at our institute?",
+      "framework": "Why, model, phased plan with baseline audit, people, protocols, training, audit, sustainability.",
+      "answer": [
+        "I would begin by listening and measuring: meet the head of department, surgical heads and the nursing superintendent, and run a short baseline audit of pain scores, techniques, adverse events, drugs and pumps.",
+        "I would propose a nurse-based, anaesthesiologist-supervised service on the Rawal model, because it is low cost and reaches every surgical patient.",
+        "Phase one, in the first three to four months: one pain scale on the observation chart with a sedation score, standing orders for our five commonest operations, and written protocols for PCA, epidurals, neuraxial morphine and emergencies.",
+        "Phase two: a pilot on two or three wards with a daily round by an APS senior resident and a dedicated pain nurse, a duty phone, and a register.",
+        "Training runs alongside: ward nurses and link nurses, residents on a structured APS posting, and patient information in local languages.",
+        "Opioid availability and accountability would be worked out with pharmacy under the institute's narcotic licence arrangements.",
+        "I would audit a small set of indicators, such as pain on movement at 24 hours, sedation events, epidural failure and satisfaction, and report quarterly.",
+        "After a year I would expand to all surgical areas, add catheter techniques and a follow-up clinic for high-risk patients, and publish an annual report."
+      ],
+      "pitfalls": ["Starting with a shopping list of pumps", "No baseline data or audit", "Ignoring nurses and surgeons"],
+      "followups": ["How many staff do you need on day one?", "What will you do if there is no budget for a pain nurse?", "How will you show the administration that it works?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What models of Acute Pain Service do you know, and which is best suited to an Indian teaching hospital?",
+      "framework": "Describe the models with their originators, compare, choose and justify.",
+      "answer": [
+        "The first formal service was described by Ready in Seattle in 1988: anaesthesiologist-based, with physicians managing patients on PCA and epidurals.",
+        "It is expertise-rich but costly and serves only patients receiving advanced techniques.",
+        "Rawal and Berggren in Sweden described a nurse-based, anaesthesiologist-supervised model in 1994: ward nurses assess every surgical patient and treat by protocol, specialist pain nurses round daily, and an anaesthesiologist supervises.",
+        "It costs little per patient and improves care for the whole hospital.",
+        "Later developments are nurse-led services and integrated or transitional pain services that follow high-risk patients before admission and after discharge.",
+        "For an Indian teaching hospital the nurse-based model is the right core, with residents supplying 24-hour cover as part of training.",
+        "Its dependence on nurse training and retention is the main risk, so I would build in link nurses and annual refreshers."
+      ],
+      "pitfalls": ["Not naming either model", "Choosing a model without reference to resources"],
+      "followups": ["What evidence is there that an APS improves outcomes?", "What is a transitional pain service?", "Who should lead the APS?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Which indicators would you use to audit an Acute Pain Service?",
+      "framework": "Structure, process, outcome, safety, experience, stewardship.",
+      "answer": [
+        "Structure: availability of protocols, trained nurses per ward, pumps, naloxone and lipid emulsion.",
+        "Process: proportion of patients with pain and sedation scores documented; time from severe pain to intervention; daily review of every catheter.",
+        "Outcome: moderate-to-severe pain on movement at 24 hours by procedure, and functional goals such as coughing and mobilising on day one.",
+        "Safety: sedation score of 2 or more, naloxone use, hypotension and motor block with epidurals, epidural failure, catheter infections, local anaesthetic toxicity and any neurological complication.",
+        "Side effects: PONV, pruritus and urinary retention.",
+        "Patient experience: satisfaction and interference with sleep and activity.",
+        "Stewardship: opioids prescribed at discharge and documentation of a de-escalation plan.",
+        "I would keep the set small, collect it through the pain nurse's register, and feed it back quarterly."
+      ],
+      "pitfalls": ["Only listing pain scores", "No safety indicators"],
+      "followups": ["What target would you set for pain on movement?", "How would you benchmark against other centres?", "What would you do with an outlier ward?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During your first month running the service, a patient on PCA is found deeply sedated with a respiratory rate of 6. He recovers with naloxone. How do you handle this as APS lead?",
+      "framework": "Immediate care, duty of candour, analysis without blame, system fix, feedback.",
+      "answer": [
+        "First I make sure the patient is safe: monitored bed, repeat doses or infusion of naloxone as needed, PCA stopped and analgesia reviewed.",
+        "I speak to the patient and family openly about what happened.",
+        "I document and report it through the hospital incident system.",
+        "I review the facts with the ward team the same day without blame: pump programme and concentration, background infusion, other sedatives, renal function, who pressed the button, and whether sedation scores were being recorded and acted upon.",
+        "I look for system causes: unfamiliar pump, no standard concentration, nurse staffing at night, missing sedation score on the chart, no trigger printed.",
+        "I implement specific changes, for example a standard pre-programmed protocol, a ban on co-prescribed sedatives, and a ward teaching session.",
+        "I present the case at the departmental audit meeting and re-audit sedation scoring a month later.",
+        "I would use it to strengthen, not shut down, the service."
+      ],
+      "pitfalls": ["Blaming the nurse", "Withdrawing PCA from the hospital", "No incident report"],
+      "followups": ["What is the most common cause of PCA-related harm?", "What would you tell the surgeon who now wants no opioids on his ward?", "Which patients need continuous monitoring?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train ward nurses to look after patients with epidurals and PCA?",
+      "framework": "Needs assessment, content, method, competency assessment, maintenance.",
+      "answer": [
+        "I would start by asking the nurses what they find difficult and by reviewing incident data.",
+        "Content is deliberately limited: pain assessment at rest and on movement, sedation scoring, epidural observations including motor block and the 4-hour rule, pump checks, and what to do in five emergencies.",
+        "Method: short ward-based sessions of 20 to 30 minutes at handover time, hands-on with the actual pumps and charts, and bedside teaching on rounds by the pain nurse.",
+        "Simulation drills for over-sedation and for high block.",
+        "A pocket card and printed triggers on the chart.",
+        "Competency sign-off by observed practice, with a register of trained staff per ward.",
+        "Link nurses on each ward to sustain it, and an annual refresher tied to induction of new staff.",
+        "I would measure the effect by auditing documentation and response to triggers."
+      ],
+      "pitfalls": ["A single lecture", "No assessment of competence", "Ignoring language and shift patterns"],
+      "followups": ["How would you handle high nurse turnover?", "What is on your pocket card?", "How do you involve the nursing administration?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is there evidence that an Acute Pain Service improves patient outcomes, or is it just an added cost?",
+      "framework": "State the evidence honestly, explain why trials are hard, give the safety and governance argument.",
+      "answer": [
+        "The evidence is supportive but not of high quality.",
+        "Systematic reviews of observational and before-and-after studies show lower pain scores and suggest fewer side effects after an APS is introduced.",
+        "There are no large randomised trials, and it is hard to separate the effect of the organisation from that of the techniques.",
+        "Cost-effectiveness has not been demonstrated by trial, although reduced complications and shorter stays are plausible.",
+        "My main argument is safety and governance: PCA, epidurals, neuraxial opioids and catheters are being used anyway, and harm from them is largely preventable with protocols, monitoring and daily review.",
+        "The second argument is education: a teaching hospital must train residents and nurses in pain management.",
+        "The nurse-based model keeps the cost per patient low.",
+        "I would commit to measuring our own outcomes so that the institute can judge its value."
+      ],
+      "pitfalls": ["Claiming proven mortality benefit", "No awareness of cost"],
+      "followups": ["How would you design a study to show benefit here?", "What is the cheapest effective element of an APS?", "Should surgeons manage pain on their own patients?"]
+    }
+  ]
+}

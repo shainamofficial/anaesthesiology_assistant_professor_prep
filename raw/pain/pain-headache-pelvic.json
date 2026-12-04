@@ -1,0 +1,256 @@
+{
+  "id": "pain-headache-pelvic",
+  "domain": "pain",
+  "order": 27,
+  "title": "Headache and regional pain syndromes in the pain clinic",
+  "priority": "should",
+  "summary": "Recognise and give first-line treatment for migraine, cluster and cervicogenic headache with the nerve blocks relevant to an anaesthesiologist, and manage chronic pelvic pain, chronic post-thoracotomy and post-mastectomy pain, piriformis syndrome and shoulder pain with targeted blocks inside a multidisciplinary plan.",
+  "highYield": [
+    "**Migraine (ICHD-3)**: at least 5 attacks of 4-72 h with 2 of 4 (unilateral, pulsating, moderate-severe, aggravated by routine activity) plus nausea/vomiting or photophobia with phonophobia. **Chronic migraine**: headache on 15 or more days a month for over 3 months, with migraine features on at least 8.",
+    "**Medication-overuse headache**: headache on 15 or more days a month with regular overuse for over 3 months (triptans, opioids, ergots or combination analgesics on 10 or more days a month; simple analgesics on 15 or more).",
+    "**Cluster headache**: severe unilateral orbital or temporal pain for **15-180 min**, from once every other day to 8 a day, with ipsilateral autonomic features or restlessness. Acute: **100% oxygen 12-15 L/min by non-rebreathing mask for 15 min**, subcutaneous sumatriptan 6 mg. Prevention: **verapamil** (ECG monitoring); bridge with **greater occipital nerve block with steroid** or oral steroids.",
+    "**Greater occipital nerve (GON) block** works across headache types through convergence of C2 and trigeminal afferents in the **trigeminocervical complex**.",
+    "**Cervicogenic headache**: side-locked, starts in the neck, provoked by neck movement or posture, reduced cervical range of motion; confirmed by abolition with a **diagnostic block** of a cervical structure (C2-3 facet via third occipital nerve, atlanto-axial joint, C2-3 medial branches).",
+    "**Chronic pelvic pain**: pain perceived in pelvic structures for at least 6 months; multifactorial (gynaecological, urological, bowel, musculoskeletal, neuropathic). **Pudendal neuralgia: Nantes criteria**.",
+    "**Chronic postsurgical pain (ICD-11)**: develops or increases after surgery, persists at least 3 months, localised to the surgical field or its nerve territory, other causes excluded. Incidence: thoracotomy about 50% at 3-6 months, mastectomy 20-50%, amputation 30-80%, inguinal hernia repair about 10%, caesarean section 5-10%; severe in about 5-10%.",
+    "**Post-mastectomy pain syndrome**: commonly **intercostobrachial nerve (T2)** injury; neuropathic pain in axilla, medial arm and chest wall.",
+    "**Piriformis syndrome**: buttock pain with sciatica-like radiation, worse on sitting; FAIR test; diagnosis of exclusion; image-guided injection of local anaesthetic, steroid or botulinum toxin.",
+    "**Suprascapular nerve** supplies about 70% of shoulder joint sensation; block or pulsed RF for adhesive capsulitis, rotator cuff arthropathy and hemiplegic shoulder pain."
+  ],
+  "deep": [
+    {
+      "h": "Migraine: essentials and the pain physician's role",
+      "list": [
+        "**Pathophysiology**: activation of the trigeminovascular system with release of **CGRP**, substance P and PACAP causing neurogenic inflammation and sensitisation; cortical spreading depression underlies aura; brainstem and hypothalamic involvement in the premonitory phase.",
+        "**Red flags (SNOOP)**: systemic symptoms, neurological signs, onset sudden (thunderclap), older age at onset (over 50), pattern change, positional, precipitated by Valsalva, papilloedema, pregnancy or puerperium.",
+        "**Acute treatment**: NSAIDs or aspirin with an antiemetic; triptans early in the attack (contraindicated in ischaemic heart disease, uncontrolled hypertension, hemiplegic migraine); newer agents: gepants (rimegepant, ubrogepant) and lasmiditan for those who cannot take triptans. Avoid opioids.",
+        "**Prevention** (4 or more disabling days a month): propranolol, topiramate, amitriptyline, flunarizine (widely used in India), valproate (not in women of child-bearing potential), candesartan; **onabotulinumtoxinA** 155-195 units by the PREEMPT protocol every 12 weeks for chronic migraine; **CGRP monoclonal antibodies** (erenumab, fremanezumab, galcanezumab, eptinezumab) and preventive gepants.",
+        "**Procedures**: GON block (several small RCTs show short-term reduction in headache days and acute relief; emergency department guidance from the American Headache Society has moved to support GON block); supraorbital and supratrochlear blocks; sphenopalatine ganglion block; non-invasive vagal and supraorbital stimulation.",
+        "**Status migrainosus in hospital**: IV fluids, antiemetic dopamine antagonists (prochlorperazine, metoclopramide), NSAID, IV magnesium, valproate, steroids to reduce recurrence; an ASRA practice advisory on intravenous management of headache disorders in hospitalised patients was released in 2026.",
+        "**Anaesthetic relevance**: differentiate from post-dural puncture headache; continue preventives; serotonin syndrome risk with triptans plus other serotonergic drugs is low but real."
+      ]
+    },
+    {
+      "h": "Cluster headache and other trigeminal autonomic cephalalgias",
+      "table": {
+        "head": ["Feature", "Cluster headache", "Paroxysmal hemicrania", "SUNCT / SUNA", "Hemicrania continua"],
+        "rows": [
+          ["Sex", "Men more than women", "Women", "Men slightly", "Women"],
+          ["Attack duration", "15-180 min", "2-30 min", "1-600 seconds", "Continuous with exacerbations"],
+          ["Frequency", "1 every other day to 8/day", "Several to over 5/day, often many more", "Up to hundreds/day", "Daily"],
+          ["Behaviour", "Restless, pacing", "Variable", "Triggered by touch, no refractory period", "Variable"],
+          ["Treatment of choice", "Oxygen, sumatriptan; verapamil", "**Indometacin** (absolute response)", "Lamotrigine; IV lidocaine", "**Indometacin** (absolute response)"]
+        ]
+      },
+      "list": [
+        "Cluster is **episodic** (bouts of weeks to months with remissions of at least 3 months) in most, chronic in 10-15%. Circadian and circannual periodicity implicates the posterior hypothalamus. Alcohol triggers attacks during a bout.",
+        "**Acute**: high-flow oxygen (Cohen et al., JAMA 2009: 78% pain-free at 15 min versus 20% with air); sumatriptan 6 mg SC or intranasal zolmitriptan.",
+        "**Transitional**: GON block with local anaesthetic and steroid on the side of pain (two positive RCTs: Ambrosini 2005, Leroux 2011) or a short prednisolone course.",
+        "**Preventive**: verapamil titrated from 240 mg/day upward with ECG before each increment for PR prolongation; lithium; topiramate; galcanezumab for episodic cluster.",
+        "**Refractory chronic cluster**: occipital nerve stimulation, sphenopalatine ganglion stimulation or RF, non-invasive vagus nerve stimulation; hypothalamic deep brain stimulation rarely."
+      ]
+    },
+    {
+      "h": "Cervicogenic headache and occipital blocks",
+      "list": [
+        "**Anatomical basis**: nociceptive afferents of C1-C3 converge with trigeminal (V1) afferents on second-order neurones in the trigeminocervical nucleus, so upper cervical pain is referred to the occiput, vertex, forehead and orbit.",
+        "**Sources**: C2-3 zygapophysial joint (commonest, innervated by the third occipital nerve), lateral atlanto-axial joint, C2-3 disc, upper cervical muscles and ligaments, C3-4 joint; whiplash is a frequent antecedent.",
+        "**Clinical**: unilateral without side shift, starts in the neck, non-throbbing, provoked by neck movement or pressure over the upper neck, reduced range of motion, ipsilateral shoulder or arm discomfort. Migraine features may coexist; clinical criteria alone are unreliable.",
+        "**ICHD-3 (11.2.1)** requires evidence of a cervical disorder and causation shown by at least two of: temporal relation, improvement with resolution of the lesion, reduced range of motion with provocation by manoeuvres, and **abolition after diagnostic blockade** of a cervical structure or its nerve supply.",
+        "**Flexion-rotation test** for C1-2 dysfunction has reasonable diagnostic accuracy.",
+        "**Treatment**: physiotherapy (exercise and manual therapy have RCT support, Jull 2002); GON block (non-specific but useful); third occipital nerve and C2-3 medial branch blocks followed by **RF neurotomy** (good outcomes in selected patients, Govind 2003; numbness and dysaesthesia in the TON territory are expected); lateral atlanto-axial joint injection (risk to the vertebral artery laterally and the C2 ganglion and dural sac medially: expert, fluoroscopic with contrast); pulsed RF of the C2 ganglion.",
+        "The ASRA-led multisociety cervical facet consensus (2021) addresses block and RF technique in the neck; cervical medial branch procedures are **intermediate** bleeding-risk in ASRA pain guidance."
+      ]
+    },
+    {
+      "h": "Chronic pelvic pain",
+      "list": [
+        "**Definition** (EAU): chronic or persistent pain perceived in structures related to the pelvis for at least 6 months, often with negative cognitive, behavioural, sexual and emotional consequences and lower urinary tract, bowel, pelvic floor or gynaecological symptoms. Divided into disease-specific pelvic pain and **chronic primary pelvic pain syndrome** (no proven pathology).",
+        "**Causes by system**: gynaecological (endometriosis, adenomyosis, adhesions, pelvic congestion, vulvodynia), urological (bladder pain syndrome/interstitial cystitis, chronic prostatitis/chronic pelvic pain syndrome), gastrointestinal (IBS, inflammatory bowel disease), musculoskeletal (pelvic floor myofascial pain, sacroiliac joint, pubic symphysis, coccydynia), neuropathic (pudendal, ilioinguinal, iliohypogastric, genitofemoral neuralgia, often after surgery), and central sensitisation with psychological factors including a history of abuse.",
+        "**Pudendal neuralgia, Nantes criteria** (Labat 2008), five essentials: pain in the territory of the pudendal nerve (anus to clitoris or penis); worse on sitting; does not wake the patient at night; no objective sensory loss; relieved by diagnostic pudendal nerve block.",
+        "**Pudendal block**: at the ischial spine where the nerve passes between the sacrospinous and sacrotuberous ligaments medial to the internal pudendal artery (ultrasound transgluteal, fluoroscopic or CT), or in Alcock's canal. Pulsed RF, steroid injections, surgical decompression for entrapment.",
+        "**Other procedures**: ganglion impar block (perineal and coccygeal pain), superior hypogastric plexus block (visceral pelvic pain), ilioinguinal and genitofemoral blocks, pelvic floor trigger point and botulinum toxin injections, sacral neuromodulation, caudal epidural.",
+        "**Management principles**: multidisciplinary, phenotype-based (the urological UPOINT system); treat identifiable disease (hormonal therapy and surgery for endometriosis); pelvic floor physiotherapy; neuropathic agents (amitriptyline, gabapentinoids: note that the GaPP2 trial, Lancet 2020, found gabapentin no better than placebo for chronic pelvic pain in women without obvious pathology); psychological therapy; avoid opioids and repeated surgery."
+      ]
+    },
+    {
+      "h": "Chronic postsurgical pain: thoracotomy and mastectomy",
+      "table": {
+        "head": ["", "Chronic post-thoracotomy pain", "Post-mastectomy pain syndrome"],
+        "rows": [
+          ["Incidence", "About half at 3-6 months (Bayman and Brennan meta-analysis 2014: 57% at 3 months, 47% at 6 months); severe in about 5-10%; lower after VATS but not negligible", "About 20-50% after breast cancer surgery; higher with axillary dissection"],
+          ["Mechanism", "Intercostal nerve injury from rib retraction, trocars, pericostal sutures, rib fracture; costochondral and muscle injury; chest drain sites", "Intercostobrachial nerve (lateral cutaneous branch of T2) injury; also medial and lateral pectoral, long thoracic, thoracodorsal nerve injury; neuroma; phantom breast pain; radiotherapy and chemotherapy neuropathy; axillary web syndrome"],
+          ["Character", "Aching and burning along the scar, allodynia, numbness; about half have neuropathic features", "Burning, shooting, tightness in axilla, medial upper arm, lateral chest wall; shoulder restriction"],
+          ["Risk factors", "Pre-operative pain, severe acute pain, young age, female sex, anxiety and catastrophising, open versus VATS, radiotherapy", "Young age, axillary clearance, high BMI, severe acute pain, radiotherapy, psychological vulnerability"],
+          ["Prevention", "Minimally invasive surgery, intracostal sutures and nerve-sparing techniques; thoracic epidural or paravertebral block; a Cochrane review (Weinstein 2018) found regional anaesthesia may reduce chronic pain after thoracotomy at 3-18 months (low-moderate certainty)", "Nerve-sparing dissection, sentinel node biopsy; paravertebral block may reduce chronic pain after breast surgery (same Cochrane review); perioperative IV lidocaine has mixed evidence"],
+          ["Treatment", "Neuropathic agents, topical lidocaine or capsaicin, intercostal or paravertebral or erector spinae blocks, pulsed RF of DRG or intercostal nerves, cryoneurolysis, scar and trigger point injection, SCS or DRG stimulation in refractory cases, physiotherapy", "Neuropathic agents, physiotherapy and shoulder mobilisation, scar desensitisation, intercostobrachial, serratus plane, PECS or paravertebral blocks, stellate ganglion block, pulsed RF, neuroma injection or surgery, psychological support"]
+        ]
+      },
+      "p": [
+        "Always exclude **tumour recurrence**, infection and other causes when pain appears or changes late. General risk factors, mechanisms and transitional pain services are covered in the acute pain topics; this section is the pain clinic management view."
+      ]
+    },
+    {
+      "h": "Piriformis syndrome and deep gluteal pain",
+      "list": [
+        "**Anatomy**: piriformis runs from the anterior sacrum through the greater sciatic notch to the greater trochanter. The sciatic nerve usually exits below it; variants (Beaton and Anson) in which all or part of the nerve pierces or passes above the muscle occur in roughly 10-17%.",
+        "**Clinical**: buttock pain with or without posterior thigh radiation, worse on prolonged sitting, climbing stairs and squatting; tenderness in the sciatic notch; normal neurology and negative or equivocal straight leg raise.",
+        "**Tests**: FAIR (flexion, adduction, internal rotation), Freiberg (forced internal rotation of the extended hip), Pace (resisted abduction-external rotation sitting), Beatty (side-lying active abduction). None is specific.",
+        "**Diagnosis of exclusion**: lumbar radiculopathy, sacroiliac joint pain, hip pathology, ischial bursitis and hamstring tendinopathy must be excluded; MRI of lumbar spine and pelvis; the broader term **deep gluteal syndrome** covers non-discogenic sciatic entrapment.",
+        "**Treatment**: stretching and strengthening physiotherapy, NSAIDs, neuropathic agents; **image-guided injection** (ultrasound: muscle deep to gluteus maximus between the sacrum and greater trochanter, moving with hip rotation, sciatic nerve deep to it; fluoroscopy with contrast showing muscle striations; or nerve stimulator guidance) of local anaesthetic with or without steroid; **botulinum toxin** has small positive RCTs (Fishman 2002); surgery rarely.",
+        "Risk: sciatic nerve block with transient foot drop (warn the patient; do not discharge unaccompanied), intraneural injection."
+      ]
+    },
+    {
+      "h": "Shoulder pain",
+      "list": [
+        "**Innervation**: the suprascapular nerve (C5-C6) supplies about 70% of the joint (posterior and superior capsule, acromioclavicular joint, supraspinatus and infraspinatus); the axillary nerve supplies the inferior and lateral capsule; the lateral pectoral and subscapular nerves the anterior capsule.",
+        "**Suprascapular nerve block**: posterior approach in the supraspinous fossa (landmark, or ultrasound with the nerve beside the suprascapular artery on the fossa floor deep to supraspinatus) or anterior approach in the supraclavicular region under omohyoid. About 5-10 mL. Complications: pneumothorax (rare with ultrasound and the fossa-floor target), intravascular injection, nerve injury.",
+        "**Evidence**: RCTs show suprascapular block improves pain and function in chronic shoulder pain from rheumatoid and degenerative disease (Shanahan 2003) and in adhesive capsulitis; **pulsed RF** of the suprascapular nerve extends the benefit for months; combined suprascapular and axillary ('shoulder block') techniques are used peri-operatively as a phrenic-sparing alternative to interscalene block.",
+        "**Adhesive capsulitis**: painful, stiffening and thawing phases over 1-3 years; associated with diabetes and thyroid disease; treatment by phase: analgesia, intra-articular steroid (early, painful phase), physiotherapy, hydrodilatation, suprascapular block to permit mobilisation, manipulation under anaesthesia or arthroscopic release for refractory stiffness.",
+        "**Hemiplegic shoulder pain** after stroke: subluxation, spasticity, capsulitis, CRPS; positioning, physiotherapy, suprascapular block, botulinum toxin to subscapularis and pectoralis.",
+        "Injection therapy: subacromial and glenohumeral steroid injections give short-term relief; the 2025 ASRA guideline on corticosteroid injections in joints and soft tissue addresses dose and frequency."
+      ]
+    },
+    {
+      "h": "Common threads for the viva",
+      "list": [
+        "Every regional syndrome needs: exclusion of red flags, a mechanism-based diagnosis, a diagnostic block where it changes management, and a treatment plan in which the block opens a window for rehabilitation.",
+        "Blocks in the head and neck (GON, SPG, cervical medial branch, atlanto-axial) carry disproportionate risk because of vascular and neuraxial proximity: image guidance, small volumes, non-particulate steroid.",
+        "Neuropathic postsurgical pain follows the NeuPSIG pharmacological ladder.",
+        "Psychosocial contributors are particularly strong in chronic pelvic pain and chronic daily headache; address them explicitly."
+      ]
+    }
+  ],
+  "pearls": [
+    "Cluster headache: oxygen at 12-15 L/min through a non-rebreathing mask; nasal cannula oxygen fails.",
+    "Paroxysmal hemicrania and hemicrania continua are the 'indometacin-responsive' headaches: a therapeutic trial is diagnostic.",
+    "GON block relieves frontal headache because of trigeminocervical convergence, so a response does not prove occipital neuralgia or a cervicogenic source.",
+    "Pudendal neuralgia does not wake the patient at night and has no objective sensory loss: both are Nantes criteria and both surprise candidates.",
+    "New chest wall or axillary pain in a cancer survivor is recurrence until imaging says otherwise.",
+    "After a piriformis injection the patient may have a sciatic block: do not let them walk out alone.",
+    "The intercostobrachial nerve is the lateral cutaneous branch of T2, and it is not covered by a brachial plexus block."
+  ],
+  "guidelines": [
+    { "name": "European Association of Urology: Guidelines on chronic pelvic pain (management chapter)", "year": "updated annually", "url": "https://uroweb.org/guidelines/chronic-pelvic-pain/chapter/management" },
+    { "name": "ASRA Pain Medicine: Practice advisory for intravenous management of headache disorders in hospitalized patients", "year": "2026", "url": "https://rapm.bmj.com/content/early/2026/01/08/rapm-2025-106718" },
+    { "name": "Multispecialty international working group: Consensus practice guidelines on interventions for cervical spine (facet) joint pain", "year": "2021", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2021/12/08/consensus-practice-guidelines-on-interventions-for-cervical-spine-(facet)-joint-pain-from-a-multispecialty-international-working-group" },
+    { "name": "ASRA Pain Medicine: Use and safety of corticosteroid injections in joints and musculoskeletal soft tissue", "year": "2025", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2025/03/22/use-and-safety-of-corticosteroid-injections-in-joints-and-musculoskeletal-soft-tissue" }
+  ],
+  "videos": [
+    { "title": "Greater occipital nerve block landmark and ultrasound technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=greater+occipital+nerve+block+technique+landmark+ultrasound+headache", "kind": "search" },
+    { "title": "Ultrasound-guided suprascapular nerve block (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+suprascapular+nerve+block+posterior+anterior+approach", "kind": "search" },
+    { "title": "Ultrasound-guided piriformis injection and pudendal nerve block (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+piriformis+injection+pudendal+nerve+block+technique", "kind": "search" }
+  ],
+  "reading": [
+    "Arata WH et al. Occipital nerve block for headaches: a narrative review (open access on PMC, 2024)",
+    "ICHD-3: sections on migraine, trigeminal autonomic cephalalgias and cervicogenic headache",
+    "Bogduk N, Govind J. Cervicogenic headache: an assessment of the evidence on clinical diagnosis, invasive tests, and treatment. Lancet Neurol 2009",
+    "Schug SA et al. The IASP classification of chronic pain for ICD-11: chronic postsurgical or posttraumatic pain. Pain 2019",
+    "Bonica's Management of Pain: chapters on headache, pelvic pain and postsurgical pain syndromes; BJA Education articles on chronic post-surgical pain and chronic pelvic pain"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 35-year-old man is referred from the emergency department with his fourth night of excruciating right orbital pain lasting about an hour, with a red watering eye; he cannot sit still. What is the diagnosis and how can the pain service help?",
+      "framework": "Diagnosis with criteria, exclusions, acute treatment, transitional block, prevention, follow-up.",
+      "answer": [
+        "This is cluster headache: severe unilateral orbital pain lasting 15-180 minutes with ipsilateral autonomic features and restlessness, recurring nightly.",
+        "I check for red flags and arrange MRI brain with pituitary views at first presentation, as secondary causes exist.",
+        "Acute treatment: 100% oxygen at 12-15 L/min via a non-rebreathing mask for 15 minutes, which aborts most attacks, or subcutaneous sumatriptan 6 mg if not contraindicated.",
+        "The pain service can offer a greater occipital nerve block on the right with local anaesthetic and steroid as a transitional treatment; two randomised trials show it reduces attack frequency within days.",
+        "With neurology, start verapamil as preventive with a baseline ECG and ECG before each dose increase; a short steroid course is an alternative bridge.",
+        "Advise avoiding alcohol during the bout and arrange home oxygen if possible.",
+        "For chronic refractory cases, sphenopalatine ganglion procedures or occipital nerve stimulation can be considered."
+      ],
+      "pitfalls": ["Calling it trigeminal neuralgia or migraine", "Giving low-flow oxygen by nasal prongs", "Prescribing opioids"],
+      "followups": ["How do you perform a GON block?", "Why monitor ECG with verapamil?", "How does paroxysmal hemicrania differ?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is cervicogenic headache? How would you confirm the source and treat it?",
+      "framework": "Definition and anatomical basis, clinical features, diagnostic blocks, treatment ladder, risks.",
+      "answer": [
+        "Cervicogenic headache is headache referred from a disorder of the cervical spine, usually the upper three segments.",
+        "Convergence of C1-C3 and trigeminal afferents in the trigeminocervical nucleus explains referral to the occiput and forehead.",
+        "It is unilateral and side-locked, begins in the neck, is provoked by neck movement or sustained posture, with reduced range of motion; the flexion-rotation test is helpful.",
+        "Clinical features overlap with migraine, so ICHD-3 gives weight to abolition of pain by a diagnostic block.",
+        "The commonest source is the C2-3 facet joint: I would block the third occipital nerve under fluoroscopy with small volumes; other targets are the C2-3 and C3-4 medial branches and the lateral atlanto-axial joint.",
+        "Treatment begins with physiotherapy; a GON block can help but is non-specific; for block-confirmed C2-3 joint pain, radiofrequency neurotomy of the third occipital nerve gives months of relief at the price of numbness.",
+        "Atlanto-axial injection is high risk because of the vertebral artery and dura and needs an experienced operator with contrast."
+      ],
+      "pitfalls": ["Diagnosing on X-ray spondylosis", "Assuming GON block response proves a cervical source"],
+      "followups": ["Which nerve supplies the C2-3 joint?", "What bleeding-risk category are cervical medial branch blocks?", "What side effects follow third occipital neurotomy?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 48-year-old woman, 8 months after modified radical mastectomy with axillary clearance and radiotherapy, has burning pain and tightness in the axilla and inner arm and cannot tolerate her blouse. How do you assess and treat her?",
+      "framework": "Exclude recurrence, characterise as neuropathic, identify nerve, drugs, blocks, rehabilitation, psychosocial.",
+      "answer": [
+        "First I exclude recurrence, infection, lymphoedema and radiation plexopathy by examination and liaison with the oncology team, with imaging if there is any doubt.",
+        "The distribution, axilla and medial upper arm with allodynia, indicates intercostobrachial nerve injury: post-mastectomy pain syndrome, a chronic postsurgical neuropathic pain.",
+        "I assess with DN4, look for a tender neuroma in the scar, shoulder restriction and axillary web cords.",
+        "Drugs per NeuPSIG: amitriptyline or duloxetine, or a gabapentinoid, with topical lidocaine plaster for the allodynic area. I check interactions: duloxetine and other CYP2D6 inhibitors can reduce tamoxifen activation, so I would prefer venlafaxine or a gabapentinoid if she is on tamoxifen.",
+        "Physiotherapy for shoulder mobilisation and scar desensitisation.",
+        "Interventions: ultrasound-guided intercostobrachial or serratus anterior plane block with local anaesthetic and steroid, T2-T3 paravertebral block, neuroma injection; pulsed RF if blocks help briefly.",
+        "Address fear of recurrence, sleep and mood; review at 6 weeks."
+      ],
+      "pitfalls": ["Not excluding recurrence", "Missing the tamoxifen interaction", "Treating only with NSAIDs"],
+      "followups": ["What is the course of the intercostobrachial nerve?", "Could this have been prevented?", "What is axillary web syndrome?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A gynaecologist refers a woman with perineal pain that is worse on sitting, with normal pelvic examination and MRI. How do you approach suspected pudendal neuralgia?",
+      "framework": "Criteria, differential, diagnostic block technique, treatment, multidisciplinary plan.",
+      "answer": [
+        "I apply the Nantes criteria: pain in the pudendal territory from anus to clitoris, worse on sitting and relieved by standing or sitting on a toilet seat, not waking her at night, no objective sensory deficit, and relief with a diagnostic pudendal block.",
+        "Exclusion features include purely coccygeal or gluteal pain, itching, exclusively paroxysmal pain and imaging abnormalities that explain it.",
+        "Differential: pelvic floor myofascial pain, vulvodynia, coccydynia, sacral radiculopathy, Tarlov cysts, and referred visceral pain.",
+        "The diagnostic block is done at the ischial spine: with ultrasound through the gluteal region I identify the spine, sacrospinous and sacrotuberous ligaments and the internal pudendal artery with Doppler, and inject medial to the artery between the ligaments.",
+        "A positive block supports the diagnosis; I then use neuropathic drugs, pelvic floor physiotherapy, sitting modifications, and a series of blocks with or without steroid.",
+        "Pulsed radiofrequency or surgical decompression is considered for refractory entrapment; sacral or pudendal neuromodulation in selected cases.",
+        "I involve gynaecology, physiotherapy and psychology, as chronic pelvic pain is multifactorial."
+      ],
+      "pitfalls": ["Expecting sensory loss", "Blind transvaginal block for diagnosis", "Ignoring pelvic floor muscle pain"],
+      "followups": ["Where is the nerve entrapped?", "What did the GaPP2 trial show?", "When would you use a ganglion impar block instead?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60-year-old diabetic man has 5 months of right shoulder pain with global restriction of movement, especially external rotation, and normal X-ray. The orthopaedic team asks for a 'block' so he can do physiotherapy. What will you do?",
+      "framework": "Diagnosis, phase, treatment options, block technique and safety, follow-through.",
+      "answer": [
+        "This is adhesive capsulitis, common in diabetes, in the painful-stiffening phase; a normal X-ray excludes glenohumeral arthritis.",
+        "Treatment aims to control pain so that mobilisation is possible: simple analgesics, and intra-articular steroid which helps most in the early painful phase, with glucose monitoring.",
+        "I would offer an ultrasound-guided suprascapular nerve block, as the nerve carries about 70% of shoulder joint sensation.",
+        "Posterior approach: probe over the supraspinous fossa, identify trapezius, supraspinatus and the suprascapular artery on the bony floor, in-plane needle from medial to lateral, 5-8 mL of long-acting local anaesthetic beneath the fascia.",
+        "Risks: pneumothorax, intravascular injection, transient weakness of abduction and external rotation.",
+        "Physiotherapy should follow the same day; I can repeat the block, combine with hydrodilatation, or use pulsed RF if relief is good but brief.",
+        "If still stiff after months, the surgeons may consider manipulation under anaesthesia or arthroscopic release, for which I would provide an interscalene or suprascapular-axillary block."
+      ],
+      "pitfalls": ["Performing an interscalene block in the clinic for this purpose", "Forgetting hyperglycaemia after steroid in a diabetic"],
+      "followups": ["Which part of the capsule is not covered by the suprascapular nerve?", "What is the anterior approach?", "What is the natural history of frozen shoulder?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach postgraduates about chronic postsurgical pain so that it changes their theatre practice?",
+      "framework": "Why it matters, definition and incidence, risk identification, prevention bundle, practical task, assessment.",
+      "answer": [
+        "I would open with numbers they do not expect: around half of thoracotomy patients and a fifth to a half of mastectomy patients have pain at 3-6 months, and roughly one in ten is severe.",
+        "Define it by ICD-11: new or increased pain after surgery, lasting at least 3 months, in the surgical field or its nerve territory, with other causes excluded.",
+        "Teach them to identify risk pre-operatively: pre-existing pain, opioid use, anxiety and catastrophising, young age, and high-risk operations.",
+        "Prevention bundle: regional techniques where evidence supports them, such as epidural or paravertebral block for thoracotomy and paravertebral block for breast surgery, good multimodal analgesia, and liaison with surgeons on nerve-sparing technique.",
+        "Give each resident a task: flag high-risk patients on the pre-anaesthetic record and ensure a follow-up call at 6 weeks.",
+        "Run it as a case-based seminar with a patient from the pain clinic telling their story.",
+        "Assess by auditing how many high-risk patients were flagged and followed up, and discuss results at the departmental meeting."
+      ],
+      "pitfalls": ["A talk with no action for the resident", "Overclaiming preventive efficacy of gabapentinoids or ketamine"],
+      "followups": ["What does the Cochrane review say about regional anaesthesia and chronic pain?", "What is a transitional pain service?", "Which patients would you refer to the pain clinic early?"]
+    }
+  ]
+}

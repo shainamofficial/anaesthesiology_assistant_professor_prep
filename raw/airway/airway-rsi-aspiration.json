@@ -1,0 +1,383 @@
+{
+  "id": "airway-rsi-aspiration",
+  "domain": "airway",
+  "order": 12,
+  "title": "Rapid sequence induction and aspiration risk",
+  "priority": "must",
+  "summary": "Explain how rapid sequence induction has evolved from the classic technique to today's 'controlled' or modified RSI, give an evidence-based position on cricoid pressure and choice of relaxant, and show current knowledge of gastric ultrasound, fasting and GLP-1 receptor agonist guidance.",
+  "highYield": [
+    "**Classic RSI** (Sellick 1961; Stept and Safar 1970): pre-oxygenation, predetermined dose of thiopentone, suxamethonium, cricoid pressure, **no mask ventilation**, cuffed tube. **Modified RSI** has no single definition: usually gentle mask ventilation (inflation pressure under about 15 to 20 cmH2O), rocuronium, opioid co-induction, apnoeic oxygenation.",
+    "**DAS 2025 RSI elements**: gastric ultrasound in risk assessment; head-up 30 degrees or more; end-tidal oxygen 0.9 or more, consider high-flow nasal oxygen; no gap between induction agent and relaxant; **rocuronium 1.2 mg/kg or suxamethonium 1.5 mg/kg**; gentle mask ventilation or apnoeic oxygenation; videolaryngoscope; bougie or stylet ready.",
+    "**Cricoid force**: 10 N awake, 30 N after loss of consciousness (about 1 kg and 3 kg). **IRIS trial** (Birenbaum, JAMA Surg 2019; 3,472 patients): aspiration 0.6% with cricoid versus 0.5% with sham; non-inferiority of sham **not** demonstrated (inconclusive); cricoid gave worse laryngoscopic views and longer intubation times.",
+    "DAS 2025 position: use cricoid force in patients at **particularly high** aspiration risk, applied by a trained assistant; **remove it** if the view is poor, for supraglottic airway insertion, for difficult intubation, or with active vomiting.",
+    "**Rocuronium 1.2 mg/kg** gives intubating conditions comparable to suxamethonium at about 60 seconds (Cochrane 2015: suxamethonium superior overall, no significant difference against rocuronium 1.2 mg/kg). **Sugammadex 16 mg/kg** reverses it in about 3 minutes but does not guarantee a rescued airway.",
+    "**PREVENT trial** (Casey, NEJM 2019, ICU): bag-mask ventilation between induction and laryngoscopy halved severe hypoxaemia (10.9% versus 22.8%) without more aspiration.",
+    "**Gastric ultrasound** (Perlas): antrum scanned supine and right lateral; grade 0 empty in both, grade 1 fluid only in right lateral (low volume), grade 2 fluid in both (high volume); solid or thick fluid, or clear fluid over 1.5 mL/kg, is a 'full stomach'.",
+    "**Fasting**: 6 hours light meal, 8 hours fatty meal or meat, 6 hours formula or non-human milk, 4 hours breast milk, 2 hours clear fluids (ASA). ASA 2023 update: carbohydrate-containing clear fluids to 2 hours are encouraged; do not delay for chewing gum. European paediatric guidance allows clear fluids to 1 hour.",
+    "**GLP-1 receptor agonists**: the June 2023 ASA advice to withhold (a day for daily, a week for weekly agents) was superseded by the **October 2024 multi-society guidance**: most patients can continue; individualise by risk; a 24-hour liquid diet and gastric ultrasound for higher-risk patients; treat as full stomach if in doubt. UK multidisciplinary consensus (Anaesthesia 2025) also advises continuing.",
+    "**Aspiration management**: head-down and lateral, suction, 100% oxygen, intubate and suction the trachea before positive pressure if oxygenation allows, bronchoscopy for particulate matter, PEEP; **no routine steroids or prophylactic antibiotics**."
+  ],
+  "deep": [
+    {
+      "h": "Who is at risk, and how big is the risk",
+      "p": [
+        "Aspiration occurs in roughly 1 in 2,000 to 3,000 elective general anaesthetics and about 1 in 900 emergencies (Warner 1993); it is three to four times more common in emergency cases. In NAP4 it was the commonest cause of anaesthesia-related airway death. Most patients who aspirate and remain asymptomatic for two hours have no sequelae (Warner).",
+        "The classic 'at-risk' gastric thresholds of volume over 25 mL (0.4 mL/kg) and pH under 2.5 derive from animal work (Roberts and Shirley) and are not validated in humans; many fasted healthy patients exceed them without harm. Mendelson's original description (1946) was of acid aspiration in obstetric patients."
+      ],
+      "table": {
+        "head": ["Mechanism", "Examples"],
+        "rows": [
+          ["Full stomach", "Inadequate fasting, emergency surgery, trauma (gastric emptying stops at the time of injury), pain and opioids, bowel obstruction, upper gastrointestinal bleeding"],
+          ["Delayed gastric emptying", "Diabetic autonomic neuropathy, GLP-1 receptor agonists, opioids, labour, renal failure, critical illness, raised intracranial pressure"],
+          ["Incompetent lower oesophageal sphincter or raised intra-abdominal pressure", "Symptomatic reflux, hiatus hernia, pregnancy beyond the first trimester, morbid obesity, ascites, pneumoperitoneum, lithotomy and head-down positions"],
+          ["Oesophageal disease", "Achalasia, pharyngeal pouch, stricture, previous oesophagectomy or bariatric surgery (banding, sleeve)"],
+          ["Impaired airway reflexes", "Reduced consciousness, bulbar palsy, topical anaesthesia of the airway, residual neuromuscular block"],
+          ["Anaesthetic factors", "Light anaesthesia with airway stimulation, difficult airway with prolonged mask ventilation and gastric insufflation, first-generation supraglottic airway in an unsuitable patient, extubation before return of reflexes"]
+        ]
+      }
+    },
+    {
+      "h": "Classic versus modified (controlled) RSI",
+      "table": {
+        "head": ["Component", "Classic RSI", "Contemporary modified or controlled RSI"],
+        "rows": [
+          ["Preparation", "Suction on, tipping trolley, trained assistant", "Same, plus checklist, team brief, airway plan A to D, gastric tube aspirated if present, gastric ultrasound where useful"],
+          ["Position", "Supine; some taught head-down", "Head-up 20 to 30 degrees (reduces passive regurgitation, improves pre-oxygenation); ramped in obesity"],
+          ["Pre-oxygenation", "3 minutes tidal breathing of 100% oxygen", "To end-tidal oxygen 0.9 or more; tight mask with CPAP or pressure support; high-flow nasal oxygen or nasal cannula left on for apnoeic oxygenation"],
+          ["Induction agent", "Predetermined thiopentone dose", "Agent and dose chosen for physiology: propofol, ketamine or etomidate; opioid co-induction common to blunt the pressor response"],
+          ["Relaxant", "Suxamethonium 1 mg/kg immediately after induction agent", "Rocuronium 1.0 to 1.2 mg/kg or suxamethonium 1 to 1.5 mg/kg, without delay after the induction agent; onset confirmed by timing or nerve stimulator"],
+          ["Cricoid pressure", "Mandatory, 10 N then 30 N", "Selective; released readily"],
+          ["Mask ventilation", "Avoided", "Gentle ventilation with low inflation pressure accepted, particularly in hypoxaemic, obese, pregnant, paediatric and critically ill patients"],
+          ["Laryngoscopy", "Direct", "Videolaryngoscope first-line with bougie or stylet; first-attempt success is the aim"],
+          ["Confirmation", "Clinical, later capnography", "Waveform capnography and visualisation (two-point check) before releasing cricoid force"]
+        ]
+      },
+      "list": [
+        "Surveys in many countries, including India, show wide variation in what clinicians call a modified RSI; in a viva, define what you mean.",
+        "'Controlled RSI' in children (gentle mask ventilation, non-depolarising relaxant, no cricoid pressure) is standard paediatric practice; cross-refer to the paediatric airway topic.",
+        "The timing principle remains: minimise the interval between loss of airway reflexes and a cuffed tube in the trachea, without causing hypoxaemia or haemodynamic collapse on the way."
+      ]
+    },
+    {
+      "h": "Cricoid pressure: the controversy",
+      "list": [
+        "**Rationale** (Sellick 1961): backward pressure on the complete cricoid ring occludes the upper oesophagus against C6; cadaver data and a small uncontrolled clinical series.",
+        "**Technique**: identify the cricoid before induction; thumb and middle finger either side with index finger on top; 10 N before loss of consciousness, increased to 30 N; maintained until tube position is confirmed and the cuff inflated; released for active vomiting (risk of oesophageal rupture).",
+        "**Arguments against**: no randomised evidence of benefit; often applied with wrong force or at the wrong site (ultrasound studies show palpation mislocates the cricoid frequently); reduces lower oesophageal sphincter tone; worsens laryngoscopic view, mask ventilation and supraglottic airway placement; may cause airway obstruction; MRI shows the oesophagus is lateral to the midline in many people.",
+        "**Arguments for**: MRI work (Rice 2009) shows the structure compressed is the post-cricoid hypopharynx, which moves with the cricoid as a unit, so lateral position of the oesophagus is irrelevant; it is cheap; aspiration is rare, so absence of trial benefit is not evidence of no benefit; medicolegal expectations in some jurisdictions.",
+        "**IRIS trial** (Birenbaum et al., JAMA Surgery 2019): 3,472 adults having RSI in ten French centres, randomised to Sellick manoeuvre or sham; pulmonary aspiration 0.6% versus 0.5%; the trial failed to demonstrate non-inferiority of sham because the confidence interval was wide. Cricoid group: more Cormack-Lehane grade 3 or 4 views (about 10% versus 5%) and longer intubation times. Pregnant women were excluded.",
+        "**Cochrane review** (Algie et al. 2015): insufficient evidence to determine benefit or harm.",
+        "**Guideline positions**: DAS 2025: use in patients at particularly high risk, by trained assistants, and remove if the view is poor, for supraglottic insertion or with vomiting; it notes that with videolaryngoscopy cricoid force does not reduce first-attempt success. Scandinavian guidelines have not mandated it for years. Obstetric guidance (OAA/DAS 2015) retains it with early release if difficult.",
+        "**A defensible personal position**: apply it selectively (bowel obstruction, late pregnancy, active reflux with a full stomach) with a trained assistant and a shared video screen, and release it at the first sign of difficulty."
+      ]
+    },
+    {
+      "h": "Suxamethonium or rocuronium",
+      "table": {
+        "head": ["Aspect", "Suxamethonium", "Rocuronium"],
+        "rows": [
+          ["Dose for RSI", "1 to 1.5 mg/kg total body weight (DAS 2025 quotes 1.5 mg/kg)", "1.0 to 1.2 mg/kg (DAS 2025 quotes 1.2 mg/kg)"],
+          ["Onset", "About 45 to 60 seconds; fasciculations signal onset", "About 60 seconds at 1.2 mg/kg; slower and less reliable at 0.6 mg/kg"],
+          ["Duration", "5 to 10 minutes", "45 to 70 minutes or more at RSI doses, unless reversed"],
+          ["Intubating conditions", "Reference standard", "Cochrane 2015 (Tran et al.): suxamethonium superior overall, no statistically significant difference versus rocuronium 1.2 mg/kg"],
+          ["Oxygenation", "Fasciculations increase oxygen consumption; faster desaturation in some studies", "No fasciculations; longer safe apnoea time"],
+          ["Adverse effects", "Hyperkalaemia (rise of about 0.5 mmol/L normally; life-threatening after burns, denervation, prolonged immobility, crush from about 24 to 48 hours onwards), bradycardia, myalgia, raised intragastric and intraocular pressure, malignant hyperthermia trigger, prolonged block in pseudocholinesterase deficiency, anaphylaxis", "Anaphylaxis (rates comparable to suxamethonium in some national datasets), prolonged block if not reversed; dose on ideal or lean body weight for maintenance, though higher scalars are often used for RSI"],
+          ["Reversal", "Spontaneous; but return of breathing takes longer than time to critical desaturation in many patients", "Sugammadex 16 mg/kg total body weight for immediate reversal, about 3 minutes from administration"],
+          ["Trial in emergency use", "CURASMUR (Guihard et al., JAMA 2019, prehospital, 1,248 patients): first-pass success 79.4%", "74.6% with rocuronium 1.2 mg/kg; non-inferiority not shown"]
+        ]
+      },
+      "list": [
+        "The 'short duration is a safety feature' argument for suxamethonium is weak: modelling and clinical data show critical desaturation commonly precedes return of effective breathing, especially in obese, pregnant or sick patients; and return of muscle tone may worsen an obstructed airway.",
+        "Sugammadex is not a rescue plan: the dose must be drawn up in advance (several vials), and reversal of block does not reverse the induction agent or the cause of obstruction. DAS 2025 also notes that after sugammadex a non-aminosteroid relaxant is needed if paralysis is required for front-of-neck access.",
+        "DAS 2025 recommends quantitative neuromuscular monitoring to confirm block before laryngoscopy when feasible; a deep, confirmed block improves first-attempt success.",
+        "In India suxamethonium remains widely used because of cost and the price of sugammadex; where rocuronium is used for RSI, sugammadex availability should be confirmed beforehand."
+      ]
+    },
+    {
+      "h": "Gastric ultrasound",
+      "list": [
+        "**Indications**: uncertain fasting, urgent surgery where delay is possible, delayed emptying (diabetes, GLP-1 receptor agonists, opioids), language or cognitive barriers. It should change management: proceed, delay, or change technique (RSI, awake, regional).",
+        "**Technique** (Perlas): low-frequency curvilinear probe (linear in thin adults and children), sagittal plane in the epigastrium; identify the antrum between the left lobe of the liver anteriorly and the pancreas posteriorly at the level of the aorta or inferior vena cava; scan supine (or semi-recumbent) and then in the **right lateral decubitus** position, where contents gravitate to the antrum.",
+        "**Qualitative**: empty antrum is flat or a small 'bull's eye'; clear fluid is hypoechoic with a distended thin-walled antrum ('starry night' if recently swallowed with bubbles); solid is hyperechoic or heterogeneous with a 'frosted glass' appearance.",
+        "**Perlas grades**: 0 = empty in both positions; 1 = fluid visible only in right lateral (volume usually under 1.5 mL/kg, consistent with fasting); 2 = fluid visible in both positions (volume usually over 1.5 mL/kg).",
+        "**Quantitative**: antral cross-sectional area in right lateral by the two-diameter method (area = anteroposterior diameter x craniocaudal diameter x pi / 4) or free tracing, measured between contractions. Perlas model: volume (mL) = 27.0 + 14.6 x right-lateral area (cm2) - 1.28 x age (years), validated for non-pregnant adults up to a BMI of about 40.",
+        "**Interpretation**: empty, or clear fluid of 1.5 mL/kg or less, is low risk; solid or thick fluid, or clear fluid over 1.5 mL/kg, is treated as a full stomach.",
+        "**Limits**: operator training (about 30 or more supervised scans), previous gastric surgery, large hiatus hernia, obesity and pregnancy (different thresholds), and it shows content, not risk of regurgitation.",
+        "DAS 2025 lists gastric ultrasound in RSI risk assessment and expects it to become a core skill."
+      ]
+    },
+    {
+      "h": "Fasting and pharmacological prophylaxis",
+      "table": {
+        "head": ["Intake", "Minimum fasting (ASA)", "Comment"],
+        "rows": [
+          ["Clear fluids (water, pulp-free juice, black tea or coffee, carbohydrate drinks)", "2 hours", "ASA 2023 modular update: simple or complex carbohydrate-containing clear liquids up to 2 hours are recommended for healthy adults; encouraging drinking reduces thirst and hunger. Tea or coffee with a little milk is accepted by some European guidance"],
+          ["Breast milk", "4 hours", "European paediatric guidance (ESAIC 2022) allows 3 hours"],
+          ["Infant formula, non-human milk", "6 hours", "European paediatric guidance allows 4 hours for formula"],
+          ["Light meal (toast, clear fluids)", "6 hours", ""],
+          ["Fried or fatty food, meat", "8 hours or more", ""],
+          ["Chewing gum", "Do not delay surgery", "ASA 2023: remove before induction"],
+          ["Children, clear fluids", "ASA 2023: insufficient evidence to recommend 1 hour over 2 hours", "European and several national paediatric societies recommend clear fluids until 1 hour before"]
+        ]
+      },
+      "list": [
+        "Fasting rules apply to healthy elective patients; they do not make an emergency or gastroparetic patient 'empty'.",
+        "Prolonged fasting is the commoner real-world problem in Indian hospitals: lists overrun, 'nil by mouth from midnight' persists. A department policy allowing clear fluids until called to theatre improves comfort and may reduce hypotension and nausea.",
+        "**Pharmacological prophylaxis** is not routine in low-risk patients (ASA). In at-risk patients: an H2-receptor antagonist or proton pump inhibitor (the evening before and morning of surgery when time allows), metoclopramide 10 mg IV as a prokinetic (not in bowel obstruction), and 30 mL of 0.3 M sodium citrate shortly before induction as a non-particulate antacid, standard in obstetric general anaesthesia.",
+        "**Nasogastric tube**: in bowel obstruction insert and aspirate before induction; leave it in place on free drainage during induction (it does not prevent effective cricoid pressure and acts as a vent)."
+      ]
+    },
+    {
+      "h": "GLP-1 receptor agonists and related drugs",
+      "list": [
+        "**Drugs**: semaglutide, liraglutide, dulaglutide, and the dual GIP/GLP-1 agonist tirzepatide; used for type 2 diabetes and obesity and increasingly common in India. They slow gastric emptying, most in the initiation and dose-escalation phase; tachyphylaxis develops with long-term use but is incomplete.",
+        "**Evidence**: observational studies show more residual gastric content on endoscopy and gastric ultrasound in fasted users (for example Sen et al., JAMA Surgery 2024); aspiration events are reported but large cohort data on aspiration rates are mixed.",
+        "**June 2023 ASA consensus**: hold daily agents on the day of surgery and weekly agents a week before; if gastrointestinal symptoms, consider delay; if not held, treat as full stomach or use gastric ultrasound.",
+        "**October 2024 multi-society guidance** (ASA, American Gastroenterological Association, ASMBS, ISPCOP, SAGES): **most patients can continue**. Decide by shared decision-making according to risk factors for delayed emptying: escalation phase, higher dose, weekly formulation, gastrointestinal symptoms (nausea, vomiting, bloating), and other conditions slowing emptying. For higher-risk patients: a **liquid diet for 24 hours** before the procedure, and if the drug is to be withheld use the earlier intervals; on the day, assess symptoms, consider **gastric ultrasound**, and if retained contents are likely, weigh delay against proceeding with full-stomach precautions (RSI and tracheal tube).",
+        "**UK multidisciplinary consensus** (El-Boghdadly et al., Anaesthesia 2025): continue GLP-1 and GIP agonists perioperatively; individual aspiration risk assessment; consider gastric ultrasound, regional anaesthesia and RSI where risk is raised. The same statement advises omitting SGLT2 inhibitors the day before and the day of surgery because of euglycaemic ketoacidosis.",
+        "**Practical approach**: ask every patient about these drugs (including for weight loss, obtained privately); record dose, phase and symptoms; prolonged clear-fluid diet for the higher-risk; gastric ultrasound if available; low threshold for a tracheal tube and RSI rather than a supraglottic airway; do not rely on standard fasting alone.",
+        "Guidance is evolving; quote the year of the document."
+      ]
+    },
+    {
+      "h": "Management of regurgitation and aspiration",
+      "list": [
+        "**Recognition**: gastric contents in the pharynx or tube; coughing, laryngospasm or bronchospasm; desaturation; raised airway pressure; wheeze and crackles.",
+        "**Immediate**: call for help; head-down tilt and turn to the left lateral position if feasible; suction the oropharynx; 100% oxygen.",
+        "If unintubated and reflexes are obtunded: apply cricoid pressure only if not actively vomiting, deepen and paralyse, **intubate**, then **suction the trachea before the first positive-pressure breaths** if saturation permits, to avoid dispersing material distally.",
+        "Ventilate with PEEP; treat bronchospasm with bronchodilators; pass a gastric tube and empty the stomach.",
+        "**Bronchoscopy**: flexible bronchoscopy to remove particulate matter and plug obstruction; rigid bronchoscopy for large solids. Bronchial lavage with saline or bicarbonate is not recommended; it spreads material.",
+        "**No routine corticosteroids** (no outcome benefit). **No prophylactic antibiotics**: chemical pneumonitis is sterile initially; treat only with evidence of infection, or consider early cover when the aspirate is faeculent (bowel obstruction) or the patient is on acid suppression with colonised gastric contents.",
+        "**Proceed or abandon**: decide with the surgeon according to urgency and gas exchange.",
+        "**Afterwards**: chest radiograph (may be normal initially; right lower lobe in the supine patient), arterial blood gas. An asymptomatic patient with normal saturation on air two hours later can go to the ward with observation; hypoxia, wheeze or radiographic change warrants HDU or ICU. Severe cases develop ARDS and are ventilated with a lung-protective strategy.",
+        "Document, explain to the patient and family, and report the incident."
+      ]
+    },
+    {
+      "h": "Putting it together: a contemporary RSI",
+      "list": [
+        "Risk-assess; reduce risk first (delay if possible, gastric tube, prophylaxis, gastric ultrasound); consider whether regional anaesthesia or an awake technique is safer.",
+        "Checklist and brief: roles, drugs drawn up with doses stated, airway plan A to D, who applies and when to release cricoid force.",
+        "Monitoring including waveform capnography checked before induction; suction on and under the pillow; tipping table.",
+        "Head-up or ramped; pre-oxygenate to end-tidal oxygen 0.9 with a tight mask and CPAP, nasal oxygen running.",
+        "Optimise haemodynamics before induction; choose induction agent and dose for the physiology; vasopressor ready.",
+        "Induction agent followed at once by rocuronium 1.2 mg/kg or suxamethonium 1.5 mg/kg; cricoid force if indicated; gentle low-pressure mask ventilation if saturation is at risk.",
+        "Videolaryngoscopy with a styletted tube or bougie at 45 to 60 seconds; cuff up; two-point check; then release cricoid force.",
+        "If the first attempt fails: release cricoid force, oxygenate by mask, and follow the difficult airway algorithm; aspiration risk does not justify repeated hypoxic attempts.",
+        "Extubate awake, with reflexes returned, after emptying the stomach; left lateral or head-up position."
+      ]
+    }
+  ],
+  "pearls": [
+    "Define your terms: there is no agreed definition of 'modified RSI'. Say what you modify and why.",
+    "IRIS did not show that sham was non-inferior and did not show that cricoid works; the honest summary is 'inconclusive, with worse laryngoscopy under cricoid pressure'.",
+    "Hypoxia kills faster than aspiration: gentle mask ventilation is acceptable (PREVENT), and cricoid force is released when intubation is difficult.",
+    "Sugammadex 16 mg/kg must be available and calculated in advance, and still is not an airway rescue.",
+    "For GLP-1 agonists quote the October 2024 multi-society guidance: usually continue, individualise, liquid diet 24 hours for higher risk, gastric ultrasound, full-stomach precautions if in doubt.",
+    "After aspiration: suction before ventilating if you can, bronchoscopy for solids, no routine steroids or antibiotics.",
+    "Gastric ultrasound threshold to remember: clear fluid over 1.5 mL/kg, or any solid, is a full stomach."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines (rapid sequence induction and intubation, cricoid force, gastric ultrasound)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
+    { "name": "2023 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting: carbohydrate-containing clear liquids, chewing gum and paediatric fasting duration (modular update)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36629465/" },
+    { "name": "Multi-society clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period (ASA, AGA, ASMBS, ISPCOP, SAGES)", "year": "2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/" },
+    { "name": "ASA news release summarising the multi-society GLP-1 guidance", "year": "2024", "url": "https://www.asahq.org/about-asa/newsroom/news-releases/2024/10/new-multi-society-glp-1-guidance" },
+    { "name": "Elective peri-operative management of adults taking GLP-1 receptor agonists, GIP agonists and SGLT2 inhibitors: multidisciplinary consensus statement (Anaesthesia; hosted by CPOC)", "year": "2025", "url": "https://cpoc.org.uk/media/4751" },
+    { "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics (RSI and cricoid pressure in obstetrics)", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" }
+  ],
+  "videos": [
+    { "title": "Gastric ultrasound for aspiration risk assessment (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+aspiration+risk+Perlas+antrum+technique", "kind": "search" },
+    { "title": "Rapid sequence induction: modern approach and cricoid pressure debate (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=rapid+sequence+induction+modified+RSI+cricoid+pressure+evidence+anaesthesia", "kind": "search" },
+    { "title": "GLP-1 receptor agonists and anaesthesia: perioperative guidance (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=GLP-1+receptor+agonists+anaesthesia+perioperative+guidance+aspiration", "kind": "search" }
+  ],
+  "reading": [
+    "Birenbaum A, Hajage D, Roche S, et al. Effect of cricoid pressure compared with a sham procedure in the rapid sequence induction of anesthesia: the IRIS randomized clinical trial. JAMA Surg 2019",
+    "Tran DTT, Newton EK, Mount VAH, et al. Rocuronium versus succinylcholine for rapid sequence induction intubation. Cochrane Database Syst Rev 2015",
+    "Casey JD, Janz DR, Russell DW, et al. Bag-mask ventilation during tracheal intubation of critically ill adults (PREVENT). N Engl J Med 2019",
+    "Guihard B, et al. Effect of rocuronium vs succinylcholine on endotracheal intubation success rate among patients undergoing out-of-hospital rapid sequence intubation (CURASMUR). JAMA 2019",
+    "Perlas A, Arzola C, Van de Putte P. Point-of-care gastric ultrasound and aspiration risk assessment: a narrative review. Can J Anesth 2018; and gastricultrasound.org teaching resource",
+    "Oprea AD, et al. Perioperative management of patients taking glucagon-like peptide 1 receptor agonists. Br J Anaesth 2025 (review)",
+    "Warner MA, Warner ME, Weber JG. Clinical significance of pulmonary aspiration during the perioperative period. Anesthesiology 1993",
+    "BJA Education: Rapid sequence induction: where did the consensus go? and Aspiration under anaesthesia: risk assessment and decision-making",
+    "Miller's Anesthesia, chapters on Airway Management in the Adult and on Preoperative Evaluation (fasting and aspiration prophylaxis)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is a rapid sequence induction, and how does your practice differ from the classic description?",
+      "framework": "Purpose, classic components, what has changed and why, your own sequence.",
+      "answer": [
+        "RSI is a technique to minimise the time between loss of protective airway reflexes and placement of a cuffed tracheal tube in a patient at risk of aspiration.",
+        "The classic technique from Sellick and from Stept and Safar was pre-oxygenation, a predetermined dose of thiopentone, suxamethonium, cricoid pressure, no mask ventilation, and intubation.",
+        "My practice differs in several ways, each for a reason. Position: head-up or ramped, for pre-oxygenation and to reduce passive regurgitation.",
+        "Oxygenation: pre-oxygenation to an end-tidal oxygen of 0.9 with a tight mask and CPAP, with nasal oxygen left running; and gentle low-pressure mask ventilation if the patient is likely to desaturate, supported by the PREVENT trial.",
+        "Drugs: an induction agent and dose matched to the haemodynamic state, usually with an opioid, and either suxamethonium 1.5 mg/kg or rocuronium 1.2 mg/kg with sugammadex available.",
+        "Cricoid force: selective, in the highest-risk patients, by a trained assistant, and released if the view is poor.",
+        "Laryngoscopy: videolaryngoscope with a stylet or bougie for the best first attempt, and confirmation by capnography plus visualisation.",
+        "And a stated plan for failed intubation, which takes priority over aspiration risk."
+      ],
+      "pitfalls": [
+        "Describing only the classic technique as current practice.",
+        "Saying 'no mask ventilation under any circumstances'."
+      ],
+      "followups": [
+        "What evidence supports mask ventilation during RSI?",
+        "How do you pre-oxygenate an obese patient?",
+        "Would you do an RSI for an appendicectomy in a fasted patient?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Do you still use cricoid pressure? Justify your answer with evidence.",
+      "framework": "History and rationale, evidence for and against including IRIS, guideline positions, your practice and how you teach it.",
+      "answer": [
+        "Sellick described it in 1961 on the basis of cadaver work and a small clinical series; it became standard without trial evidence.",
+        "The case against: it is frequently applied at the wrong place or with the wrong force, it worsens the laryngoscopic view and mask and supraglottic ventilation, it lowers lower oesophageal sphincter tone, and no trial shows that it prevents aspiration.",
+        "The case for: imaging shows it compresses the post-cricoid hypopharynx regardless of oesophageal position, it is free, and aspiration is so rare that trials are underpowered.",
+        "The IRIS trial in 2019 randomised 3,472 patients to cricoid or sham. Aspiration was 0.6% versus 0.5%, but non-inferiority of sham was not demonstrated, so it is inconclusive. Laryngoscopy was more difficult and slower with cricoid pressure.",
+        "DAS 2025 takes a pragmatic line: use it in particularly high-risk patients with a trained assistant, and remove it if the view is poor, for supraglottic insertion or if the patient vomits.",
+        "My practice follows that. I use it for intestinal obstruction, late pregnancy and similar high-risk cases, I brief the assistant on force and on release, I use a videolaryngoscope so the assistant can see the effect, and I release it at the first difficulty.",
+        "I teach residents and technicians the force on a weighing scale or simulator, because untrained cricoid pressure has the harms without the possible benefit."
+      ],
+      "pitfalls": [
+        "Claiming IRIS proved cricoid pressure is useless.",
+        "Dogmatic 'always' or 'never'."
+      ],
+      "followups": [
+        "How many newtons, and how do you train that?",
+        "What is paratracheal pressure?",
+        "What is the position in obstetric guidelines?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old man with small bowel obstruction, vomiting, heart rate 118 and blood pressure 92/58 needs an emergency laparotomy. Describe your induction.",
+      "framework": "Resuscitate first, reduce gastric volume, plan and brief, physiologically tailored RSI, post-intubation care.",
+      "answer": [
+        "He is at very high aspiration risk and is hypovolaemic, so induction is hazardous for both airway and circulation. I resuscitate first as far as urgency allows: fluids guided by response, electrolytes and lactate checked, arterial line if time permits, vasopressor drawn up.",
+        "A nasogastric tube is inserted and aspirated before induction and left on free drainage.",
+        "I brief the team with a checklist: roles, plan A videolaryngoscopy with a styletted tube, back-up second-generation supraglottic device and front-of-neck kit, and when cricoid force will be released.",
+        "Position head-up 20 to 30 degrees, suction on, capnography checked.",
+        "Pre-oxygenation to end-tidal oxygen 0.9 with a tight mask and CPAP, nasal cannula oxygen running.",
+        "Induction: a reduced dose of ketamine or etomidate with a small dose of fentanyl, rather than a full dose of propofol; rocuronium 1.2 mg/kg immediately, or suxamethonium 1.5 mg/kg after checking potassium. Cricoid force applied by a trained assistant.",
+        "I would not routinely mask ventilate in obstruction unless saturation falls; if it does, gentle low-pressure breaths.",
+        "Intubate at 60 seconds, cuff up, confirm by capnography and view, then release cricoid force. Treat hypotension promptly, continue resuscitation, and pass or reposition the gastric tube.",
+        "At the end: extubate awake only if stable and reflexes are intact; many such patients go to ICU."
+      ],
+      "pitfalls": [
+        "Inducing before resuscitation with a full dose of propofol.",
+        "Removing the nasogastric tube before induction.",
+        "No plan for failed intubation."
+      ],
+      "followups": [
+        "He vomits as you start laryngoscopy; what do you do?",
+        "Why not suxamethonium if potassium is 5.8?",
+        "How does an NG tube affect cricoid pressure?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "A 45-year-old woman on weekly semaglutide for weight loss is listed for elective laparoscopic cholecystectomy. What is the current guidance and how will you manage her?",
+      "framework": "Mechanism, evolution of guidance with dates, risk stratification, pre-operative instructions, day-of-surgery assessment, anaesthetic plan.",
+      "answer": [
+        "GLP-1 receptor agonists slow gastric emptying, most in the first weeks and during dose escalation, so fasted patients may still have gastric contents.",
+        "In June 2023 the ASA advised holding weekly agents for a week and daily agents on the day. In October 2024 a multi-society guidance from the ASA with gastroenterology, bariatric and obesity-anaesthesia societies superseded that: most patients can continue the drug, with decisions individualised.",
+        "Higher risk is suggested by the escalation phase, higher doses, weekly preparations, gastrointestinal symptoms, and other causes of delayed emptying such as diabetes with gastroparesis.",
+        "For higher-risk patients the guidance suggests a liquid diet for 24 hours before the procedure, and assessment on the day with gastric ultrasound where possible. The UK consensus in 2025 similarly advises continuing with individual risk assessment.",
+        "For her: at pre-assessment I record dose, duration and symptoms. If she is on a stable dose without symptoms, she continues, with clear liquids only for the preceding 24 hours and standard fasting.",
+        "On the day I ask about nausea, bloating and vomiting and, if I can, scan the antrum. An empty stomach or low-volume clear fluid: proceed.",
+        "If solids or a large volume are seen, or she is symptomatic and I cannot scan, I discuss delaying an elective case or proceeding with full-stomach precautions.",
+        "Either way, for laparoscopy on this drug I use a tracheal tube with a modified RSI rather than a supraglottic airway, and I extubate awake."
+      ],
+      "pitfalls": [
+        "Quoting only the 2023 'stop one week before' advice as current.",
+        "Assuming standard fasting guarantees an empty stomach."
+      ],
+      "followups": [
+        "What are the risks of stopping the drug?",
+        "How do you perform and interpret a gastric ultrasound?",
+        "What about SGLT2 inhibitors?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare suxamethonium and rocuronium for rapid sequence induction.",
+      "framework": "Dose and onset, intubating conditions evidence, safety profile, reversal and the 'wake-up' argument, your choice.",
+      "answer": [
+        "Suxamethonium 1 to 1.5 mg/kg gives excellent conditions in 45 to 60 seconds and wears off in 5 to 10 minutes. Rocuronium 1.2 mg/kg gives comparable conditions at about 60 seconds but lasts an hour or more unless reversed.",
+        "The Cochrane review found suxamethonium superior overall, but no significant difference when the rocuronium dose was 1.2 mg/kg. A prehospital trial, CURASMUR, did not show non-inferiority of rocuronium for first-pass success, 74.6% against 79.4%.",
+        "Suxamethonium's problems are hyperkalaemia in burns, denervation, immobility and renal failure with high potassium, malignant hyperthermia, bradycardia, myalgia, prolonged apnoea in cholinesterase deficiency, and fasciculations that increase oxygen consumption.",
+        "Rocuronium's problems are duration and anaphylaxis.",
+        "The traditional advantage of suxamethonium, spontaneous recovery if intubation fails, is weaker than it sounds: desaturation often occurs before effective breathing returns.",
+        "Sugammadex 16 mg/kg reverses rocuronium in about three minutes, faster than spontaneous recovery from suxamethonium, but it must be immediately available in quantity and does not solve an obstructed airway.",
+        "My choice: rocuronium 1.2 mg/kg when sugammadex is available or when suxamethonium is contraindicated; suxamethonium 1.5 mg/kg otherwise. In either case I confirm onset before laryngoscopy and I have a failed-intubation plan that does not depend on the drug wearing off."
+      ],
+      "pitfalls": [
+        "Using rocuronium 0.6 mg/kg for RSI.",
+        "Presenting sugammadex as a guarantee of rescue."
+      ],
+      "followups": [
+        "When does the hyperkalaemic risk begin after a burn?",
+        "How would you dose sugammadex in an obese patient?",
+        "What is the priming principle and do you use it?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During inhalational induction with a laryngeal mask in a day-care patient, you see greenish fluid welling up in the mask tube and the saturation falls to 88%. What do you do?",
+      "framework": "Immediate actions in order, secure airway, clear airway, ventilate, investigate, decide disposition; then prevention.",
+      "answer": [
+        "I call for help and tell the surgeon to stop. I tilt the table head-down and, if I can, turn the patient to the left lateral position so fluid drains from the mouth.",
+        "I remove the laryngeal mask, suction the pharynx and give 100% oxygen.",
+        "I deepen anaesthesia and give a rapid-onset relaxant, and intubate; cricoid pressure only if he is not actively vomiting.",
+        "Before positive-pressure ventilation I suction down the tracheal tube if the saturation allows a few seconds, then ventilate with oxygen and PEEP.",
+        "I treat bronchospasm, pass a gastric tube and empty the stomach.",
+        "If there is particulate matter or persistent obstruction or collapse, I perform flexible bronchoscopy to clear it. I do not lavage.",
+        "I do not give steroids or prophylactic antibiotics routinely; bilious or faeculent aspirate makes me more likely to discuss early antibiotics with the team.",
+        "We decide whether to abandon a day-care procedure, which we usually would. Chest radiograph and blood gas; if he is well with normal saturation on air after two hours he is observed on a ward, otherwise HDU or ICU.",
+        "I explain what happened to the patient and family, document, report, and review why a supraglottic airway was chosen: fasting, reflux history, drugs such as GLP-1 agonists, and depth of anaesthesia at insertion."
+      ],
+      "pitfalls": [
+        "Ventilating vigorously through the mask before clearing the airway.",
+        "Routine steroids and antibiotics.",
+        "Discharging a day-care patient home the same day without observation."
+      ],
+      "followups": [
+        "What radiographic changes do you expect and when?",
+        "What is the difference between aspiration pneumonitis and aspiration pneumonia?",
+        "How would you ventilate him if he develops ARDS?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Patients in this hospital are routinely kept nil by mouth from midnight and some fast for 16 hours. How would you change that?",
+      "framework": "Evidence, write a policy, engage stakeholders, implement practical mechanisms, audit.",
+      "answer": [
+        "The evidence base is settled: clear fluids up to two hours before anaesthesia do not increase gastric volume or acidity, and the ASA 2023 update supports carbohydrate-containing clear drinks to two hours; paediatric societies in Europe allow clear fluids to one hour.",
+        "Prolonged fasting causes thirst, hunger, anxiety, dehydration, hypoglycaemia in children and diabetics, and probably more hypotension at induction.",
+        "I would first audit actual fasting times across lists to show the problem with our own data.",
+        "Then draft a one-page policy: solids six hours, milk-based feeds as per guideline, clear fluids encouraged until two hours before, or until called to theatre, with a list of what counts as clear fluid in local terms.",
+        "I would agree it with surgeons, nursing leadership and paediatrics, since ward nurses apply the rule and fear cancellations; the policy must state that a sip of water will not cancel a case.",
+        "Practical mechanisms: staggered admission and fasting times by list order, a 'drink until sent for' card at the bedside, and the anaesthesiologist updating wards when lists change.",
+        "Exceptions stated clearly: bowel obstruction, gastroparesis, GLP-1 agonist users at higher risk, emergencies.",
+        "Re-audit at three and twelve months and present the results; this is also a suitable postgraduate quality-improvement project."
+      ],
+      "pitfalls": [
+        "Issuing a circular without engaging nurses and surgeons.",
+        "Not defining clear fluids or exceptions."
+      ],
+      "followups": [
+        "Is tea with milk a clear fluid?",
+        "What would you do for a child whose surgery is delayed by four hours?",
+        "What is the evidence for pre-operative carbohydrate loading?"
+      ]
+    }
+  ]
+}

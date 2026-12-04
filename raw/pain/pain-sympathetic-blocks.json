@@ -1,0 +1,251 @@
+{
+  "id": "pain-sympathetic-blocks",
+  "domain": "pain",
+  "order": 23,
+  "title": "Sympathetic blocks: stellate ganglion, thoracic and lumbar sympathetic chain",
+  "priority": "must",
+  "summary": "Describe the anatomy, image-guided technique, signs of a successful block, complications and evidence for stellate ganglion and lumbar sympathetic blocks, including the newer non-pain indications for stellate block.",
+  "highYield": [
+    "**Stellate (cervicothoracic) ganglion** = fusion of the inferior cervical and first thoracic ganglia (present in about 80%); lies anterior to the **neck of the first rib and C7 transverse process**, on longus colli, posterior to the vertebral artery and the dome of the pleura.",
+    "The block is performed at **C6** (Chassaignac's tubercle, the prominent anterior tubercle of C6), relying on caudal spread along the prevertebral fascia; at C7 there is no anterior tubercle, the vertebral artery is unprotected and the pleura is close.",
+    "**Ultrasound** shows the carotid, internal jugular vein, thyroid, oesophagus (left), inferior thyroid artery, vertebral vessels, C6 root and longus colli; inject about **5 mL** deep to the prevertebral fascia on the surface of longus colli via a lateral in-plane approach. Fluoroscopy shows only bone and contrast spread.",
+    "**Horner's syndrome** (ptosis, miosis, anhidrosis, apparent enophthalmos) with conjunctival injection and nasal stuffiness proves block of sympathetic supply to the **head**, not the arm. Upper limb sympathectomy is shown by **skin temperature rise** (commonly 1-3 degrees C), venodilation, dry skin, increased pulse-oximeter plethysmograph amplitude or perfusion index.",
+    "**Nerves of Kuntz**: T2-T3 fibres joining the brachial plexus without passing through the stellate ganglion; a reason for failed arm sympathectomy, addressed by T2-T3 thoracic sympathetic block.",
+    "**Complications**: recurrent laryngeal block (hoarseness), phrenic block, brachial plexus spread, vertebral artery injection (seizure with tiny volumes), high spinal or epidural, pneumothorax, haematoma (retropharyngeal haematoma can be delayed and obstruct the airway), oesophageal puncture. **Never block both sides at the same sitting.**",
+    "**Newer indications** for stellate block: PTSD (one positive multicentre RCT, Rae Olmsted, JAMA Psychiatry 2020), refractory ventricular arrhythmia or electrical storm, menopausal and breast-cancer hot flushes; evidence is still limited.",
+    "**Lumbar sympathetic chain**: anterolateral surface of L2-L4 vertebral bodies, anteromedial to psoas; block at L3 (or L2 and L4) under fluoroscopy; contrast should form a longitudinal streak hugging the anterior vertebral margin without psoas striations.",
+    "Lumbar neurolysis (phenol 6-7% or RF): for inoperable ischaemic rest pain, CRPS responding to diagnostic block; commonest complication is **genitofemoral neuralgia**.",
+    "Evidence for sympathetic blocks in CRPS is low quality (Cochrane 2016); use them as diagnostic and facilitative procedures."
+  ],
+  "deep": [
+    {
+      "h": "Applied anatomy of the sympathetic nervous system for the pain physician",
+      "list": [
+        "Preganglionic neurones lie in the intermediolateral column **T1-L2**; fibres leave via ventral roots and white rami to the paravertebral chain, where they synapse, ascend or descend, or pass through as splanchnic nerves to prevertebral plexuses.",
+        "**Head and neck**: preganglionic fibres from T1-T2 ascend through the stellate to synapse in the superior and middle cervical ganglia. **Upper limb**: preganglionic T2-T8 (mainly T2-T6), synapsing in the stellate and upper thoracic ganglia; postganglionic fibres join the brachial plexus via grey rami.",
+        "**Lower limb**: preganglionic T10-L2, synapsing in lumbar and sacral ganglia; most fibres to the leg pass through the **L2 and L3 ganglia**, so a block at L2-L3 denervates the limb.",
+        "Visceral afferents travel with sympathetic fibres, which is why plexus blocks relieve visceral pain.",
+        "**Cervical chain relations at C6**: posteriorly longus colli and the transverse process; anteriorly the carotid sheath; medially trachea, oesophagus, thyroid and recurrent laryngeal nerve; the vertebral artery enters the C6 foramen transversarium in about 90% and lies anterior at C7. The chain is embedded in or just deep to the prevertebral fascia.",
+        "**Lumbar chain relations**: aorta anteromedial on the left, IVC on the right; psoas and its fascia posterolateral; genitofemoral nerve on the surface of psoas; lumbar vessels cross the mid-body; kidneys and ureters lateral."
+      ]
+    },
+    {
+      "h": "Stellate ganglion block: techniques compared",
+      "table": {
+        "head": ["Technique", "How", "Strengths", "Weaknesses"],
+        "rows": [
+          ["Landmark (anterior paratracheal)", "Supine, neck extended; two fingers retract the carotid laterally at the cricoid level; needle to the C6 tubercle, withdraw 1-2 mm, aspirate, test dose, inject 8-10 mL", "No equipment", "Blind to vessels, oesophagus, thyroid; larger volume; more hoarseness and haematoma; largely obsolete"],
+          ["Fluoroscopy", "AP or oblique view; needle to the junction of the uncinate process and vertebral body at C6 or C7; contrast to confirm prevertebral spread and exclude vascular or intrathecal placement", "Confirms level and spread; detects intravascular injection with real-time contrast", "Soft tissues invisible; radiation; bone contact may mean injection into longus colli"],
+          ["Ultrasound", "High-frequency linear probe transverse at C6; identify structures with colour Doppler; in-plane lateral-to-medial needle passing posterior to the carotid sheath to lie deep to prevertebral fascia on longus colli; 4-5 mL", "Sees vessels, thyroid, oesophagus, pleura and the C6 root; lower volume; real-time spread; no radiation", "Operator dependent; deep vessels may still be missed without Doppler"]
+        ]
+      },
+      "list": [
+        "**Level identification on ultrasound**: C6 has a prominent anterior tubercle and a smaller posterior tubercle; C7 has only a posterior tubercle with the vertebral artery lying anterior to the root.",
+        "**Subfascial injection** (between prevertebral fascia and longus colli) spreads caudally to the stellate with less volume and less hoarseness than suprafascial injection.",
+        "Monitoring, IV access and resuscitation equipment are mandatory; keep the patient talking; inject in small aliquots after aspiration.",
+        "Drugs: lidocaine 1% or bupivacaine or ropivacaine 0.25%; steroid is commonly added without good evidence (the 2024 ASRA/AAPM steroid guideline for sympathetic and peripheral blocks found little support for routine steroid in sympathetic blocks). Neurolysis of the stellate is avoided; RF or pulsed RF and thoracoscopic T2-T3 sympathectomy are the long-term options."
+      ]
+    },
+    {
+      "h": "Assessing success",
+      "list": [
+        "**Cephalic signs**: Horner's syndrome; conjunctival injection and lacrimation; nasal congestion (Guttmann's sign); facial flushing and anhidrosis.",
+        "**Upper limb signs**: rise in skin temperature of the hand (approaching core temperature; a rise of 1-3 degrees C is generally used), distended veins, dry warm palm; abolition of the sympathetic skin response or sudomotor testing; increased laser Doppler flow; increased plethysmographic amplitude and perfusion index on the pulse oximeter.",
+        "**Pain relief** in a limb with documented sympathectomy and no somatic block suggests sympathetically maintained pain. Sensory or motor block in the arm means spread to the brachial plexus and invalidates the diagnostic interpretation.",
+        "Reasons for Horner's without arm sympathectomy: insufficient caudal spread to T1-T2, or Kuntz fibres bypassing the ganglion.",
+        "**Lower limb after lumbar block**: temperature rise in the foot, venodilation, dryness; no sensory or motor change."
+      ]
+    },
+    {
+      "h": "Complications of stellate ganglion block",
+      "table": {
+        "head": ["Complication", "Mechanism", "Prevention or management"],
+        "rows": [
+          ["Hoarseness, feeling of a lump in the throat", "Recurrent laryngeal nerve block", "Warn patient; nil by mouth until resolved; never bilateral blocks"],
+          ["Dyspnoea", "Phrenic nerve block; pneumothorax", "Avoid in severe contralateral lung disease or contralateral phrenic palsy; ultrasound; chest imaging if suspected"],
+          ["Arm weakness or numbness", "Spread to brachial plexus roots", "Subfascial low-volume injection"],
+          ["Seizure, loss of consciousness", "Vertebral or carotid artery injection (less than 1 mL can be enough)", "Doppler, aspiration, incremental injection, contrast under fluoroscopy; airway and benzodiazepine"],
+          ["High spinal or epidural block", "Injection into a dural cuff or through the foramen", "Avoid medial-posterior needle path; be ready to ventilate and support circulation"],
+          ["Neck haematoma, airway compromise", "Inferior thyroid, vertebral or other vessel puncture; may be delayed for hours", "Check antithrombotics (intermediate-risk procedure in ASRA pain guidance); observe; instruct patient to return if swelling or breathing difficulty"],
+          ["Oesophageal puncture, mediastinitis, abscess", "Left-sided needle through the oesophagus", "Ultrasound: identify the oesophagus (ask the patient to swallow)"],
+          ["Bradycardia, hypotension", "Cardiac sympathetic block (especially right-sided on heart rate), vasovagal", "Monitoring; atropine"]
+        ]
+      },
+      "p": [
+        "Contraindications: patient refusal, coagulopathy or uninterrupted anticoagulants, local infection, contralateral pneumothorax, phrenic or recurrent laryngeal palsy, severe COPD, recent myocardial infarction or significant conduction block (relative), glaucoma (relative)."
+      ]
+    },
+    {
+      "h": "Indications and evidence",
+      "list": [
+        "**Pain**: CRPS of the upper limb (diagnostic and to facilitate physiotherapy), acute herpes zoster of face and upper limb, phantom and post-amputation pain, refractory angina, post-mastectomy pain, atypical facial pain, cluster headache. Evidence is mostly case series and small trials; the Cochrane review of local anaesthetic sympathetic blockade for CRPS (O'Connell 2016) could not confirm benefit.",
+        "**Vascular**: Raynaud's phenomenon, vasospasm, frostbite, acute arterial occlusion or inadvertent intra-arterial injection, improving radial artery flow; to improve perfusion after replantation.",
+        "**Hyperhidrosis**: diagnostic before sympathectomy.",
+        "**PTSD**: the multicentre sham-controlled RCT in active-duty military personnel (Rae Olmsted et al., JAMA Psychiatry 2020) found two right-sided blocks two weeks apart reduced CAPS-5 symptom scores more than sham over 8 weeks. An earlier smaller RCT was negative. Durability and mechanism are uncertain; it is not a first-line treatment.",
+        "**Refractory ventricular arrhythmias / electrical storm**: left or bilateral stellate block as a bridge to ablation or sympathectomy, supported by case series and meta-analyses of observational data.",
+        "**Vasomotor hot flushes** in breast cancer survivors: small sham-controlled trial (Walega et al. 2014) showed reduction in moderate to severe flushes.",
+        "**Others reported**: post-COVID anosmia and dysautonomia, cerebral vasospasm after subarachnoid haemorrhage, perioperative arrhythmia prevention: all investigational. A committee will respect a candidate who says 'promising but low-certainty'."
+      ]
+    },
+    {
+      "h": "Thoracic sympathetic block",
+      "list": [
+        "Target: T2 and T3 ganglia on the posterolateral vertebral bodies near the rib heads, covering upper limb sympathetic outflow including Kuntz fibres.",
+        "Technique: prone, fluoroscopic oblique view; needle passes close to the vertebral body lateral border to the junction of the posterior third and anterior two thirds on lateral view, staying medial to the pleura; contrast confirms; 2-3 mL local anaesthetic; RF or small-volume neurolytic for prolonged effect. CT guidance improves safety.",
+        "Indications: upper limb CRPS with failed or short-lived stellate response, palmar and axillary hyperhidrosis, Raynaud's, refractory arrhythmia.",
+        "Complications: **pneumothorax** (the principal risk), intercostal neuralgia, intravascular or neuraxial injection, compensatory hyperhidrosis after ablation.",
+        "Surgical alternative: thoracoscopic (VATS) sympathectomy."
+      ]
+    },
+    {
+      "h": "Lumbar sympathetic block and neurolysis",
+      "list": [
+        "**Technique**: prone with pillow under the abdomen; fluoroscopic oblique view about 25-35 degrees so the transverse process tip overlies the lateral vertebral body; 15 cm 20-22G needle from about 7-9 cm lateral, walked off the body of L3 (lower third of L2 or upper third of L3 is the classic target) to the anterolateral margin on lateral view; on AP the tip should lie over the facet line or pedicle shadow.",
+        "**Contrast**: linear cephalocaudad spread anterior to the vertebral bodies; striated oblique pattern means intrapsoas; rapid washout means vascular. Inject 10-15 mL local anaesthetic at one level, or smaller volumes at L2, L3 and L4.",
+        "**Ultrasound** is unreliable because of depth; CT is an alternative.",
+        "**Neurolysis**: after a positive diagnostic block, 2-3 mL of 6-7% phenol (often mixed with contrast) at each of two or three levels, or RF lesions at L2-L4 (more controlled, less neuritis).",
+        "**Indications**: CRPS of the lower limb, **inoperable peripheral vascular disease with rest pain or ischaemic ulcers** (improves skin blood flow and rest pain; does not improve claudication or limb salvage reliably), phantom and stump pain, frostbite, hyperhidrosis, post-herpetic neuralgia, cancer pain from pelvic and urological tumours.",
+        "**Complications**: genitofemoral neuralgia (burning groin and anterior thigh pain, commonest after neurolysis, usually resolving in weeks), hypotension, lumbar plexus or somatic nerve block from psoas spread, intravascular injection (aorta, IVC, lumbar vessels), renal or ureteric puncture, discitis, retrograde ejaculation after bilateral upper lumbar neurolysis, subarachnoid injection, bleeding (deep, non-compressible site: stop antithrombotics per ASRA intermediate-risk category).",
+        "**Evidence**: small RCTs and Cochrane reviews show short-term pain reduction in critical limb ischaemia with chemical sympathectomy; quality is low. A paediatric CRPS crossover trial (Meier 2009) showed lumbar sympathetic lidocaine reduced allodynia compared with IV lidocaine."
+      ]
+    },
+    {
+      "h": "Intravenous regional sympathetic block and systemic tests",
+      "list": [
+        "IV regional guanethidine (Bier's technique) was widely used for CRPS; systematic reviews show no benefit over placebo and it is not recommended.",
+        "The IV phentolamine test for sympathetically maintained pain is of historical interest.",
+        "Epidural and plexus blocks also produce sympathectomy but with somatic block, so they cannot be used diagnostically; they are useful therapeutically for rehabilitation."
+      ]
+    }
+  ],
+  "pearls": [
+    "Horner's syndrome is not evidence of upper limb sympathetic block: always measure hand temperature.",
+    "At C6 you are blocking the middle cervical ganglion region and relying on spread; the stellate itself sits at C7-T1.",
+    "A seizure within seconds of injection is vertebral artery injection; a slowly developing apnoea and hypotension is neuraxial spread.",
+    "The patient must be warned about hoarseness and told not to eat or drink until it resolves.",
+    "Kuntz fibres explain a 'perfect Horner's with a cold hand'.",
+    "After lumbar chemical sympathectomy, groin pain is genitofemoral neuralgia until proved otherwise.",
+    "Sympathectomy improves skin blood flow, not muscle blood flow: rest pain and ulcers may improve, claudication does not."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine / AAPM and partner societies: Use of corticosteroids for adult chronic pain interventions, sympathetic and peripheral nerve blocks, trigger point injections", "year": "2024", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2024/12/12/use-of-corticosteroids-for-adult-chronic-pain-interventions-sympathetic-and-peripheral-nerve-blocks-trigger-point-injections---guidelines-from-the-american-society-of-regional-anesthesia-and-pain-medicine-the-american-academy-of-pain-medicine" },
+    { "name": "ASRA and partner societies: Interventional spine and pain procedures in patients on antiplatelet and anticoagulant medications, second edition (sympathetic blocks are intermediate risk)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29278603/" },
+    { "name": "Harden RN et al. CRPS: Practical Diagnostic and Treatment Guidelines, 5th edition", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9186375/" }
+  ],
+  "videos": [
+    { "title": "Ultrasound guided stellate ganglion block (anatomy, sonoanatomy, technique, complications)", "source": "YouTube", "url": "https://www.youtube.com/watch?v=B6ROeVFUJSY", "kind": "video" },
+    { "title": "Mastering ultrasound-guided stellate ganglion blocks, step by step", "source": "YouTube", "url": "https://www.youtube.com/watch?v=nFUxOULEY4g", "kind": "video" },
+    { "title": "Lumbar sympathetic block fluoroscopic technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=lumbar+sympathetic+block+fluoroscopic+technique+contrast+spread", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Stellate Ganglion Blocks; Neuroanatomy, Stellate Ganglion; Sympathetic Nerve Block; Lumbar Sympathetic Block",
+    "Narouze S. Ultrasound-guided stellate ganglion block: safety and efficacy. Curr Pain Headache Rep 2014",
+    "Atlas of Image-Guided Intervention in Regional Anesthesia and Pain Medicine (Rathmell): chapters on stellate ganglion and lumbar sympathetic block",
+    "Bonica's Management of Pain: chapter on sympathetic blocks",
+    "Rae Olmsted KL et al. Effect of stellate ganglion block treatment on PTSD symptoms. JAMA Psychiatry 2020"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe the anatomy of the stellate ganglion and how you perform an ultrasound-guided stellate ganglion block.",
+      "framework": "Anatomy and relations, why C6, preparation, scan, needle path, end point, dose, post-block checks.",
+      "answer": [
+        "The stellate ganglion is the fused inferior cervical and first thoracic ganglia, lying on longus colli anterior to the C7 transverse process and neck of the first rib, behind the vertebral artery and just above the pleura.",
+        "I block at C6 because the anterior tubercle protects the vertebral artery and the pleura is further away; the drug spreads caudally in the prevertebral plane.",
+        "Preparation: consent, antithrombotic check, IV access, monitoring, resuscitation drugs, supine with slight neck extension and head turned away.",
+        "With a linear probe transverse at the cricoid level I identify C6 by its prominent anterior tubercle, then the carotid, jugular vein, thyroid, longus colli and the C6 root, and use colour Doppler to find the inferior thyroid and vertebral vessels; on the left I identify the oesophagus.",
+        "A 22-25G needle is advanced in-plane from lateral to medial, behind the carotid sheath, to lie beneath the prevertebral fascia on the anterior surface of longus colli.",
+        "After negative aspiration I inject 0.5 mL as a test and then about 5 mL of local anaesthetic in increments, watching it spread in the fascial plane.",
+        "I then look for Horner's syndrome and, more importantly, measure the rise in hand temperature, and observe for at least 30-60 minutes for hoarseness, dyspnoea or haematoma."
+      ],
+      "pitfalls": ["Saying the ganglion lies at C6", "Not using Doppler", "Accepting Horner's syndrome as proof of limb sympathectomy"],
+      "followups": ["How do you distinguish C6 from C7 on ultrasound?", "Why is the oesophagus a concern on the left?", "What volume was used with the landmark technique and why is less needed now?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Two minutes after a left stellate ganglion block the patient becomes unresponsive and has a tonic-clonic seizure. What has happened and how will you manage it?",
+      "framework": "Diagnosis by timing, immediate ABC management, differentials, aftermath and prevention.",
+      "answer": [
+        "The most likely cause is injection into the vertebral artery, which delivers local anaesthetic directly to the brainstem and cortex; even a fraction of a millilitre can cause a seizure.",
+        "I stop injecting, call for help, give 100% oxygen and maintain the airway; seizures from intra-arterial injection are usually brief.",
+        "If the seizure persists I give midazolam or a small dose of propofol, and secure the airway if ventilation is inadequate.",
+        "I monitor ECG and blood pressure and treat hypotension or bradycardia; if there are signs of systemic toxicity beyond a brief seizure I follow the LAST checklist with 20% lipid emulsion.",
+        "Differentials: high spinal from a dural cuff injection, which develops more slowly with apnoea, hypotension and dilated pupils, needing ventilation and vasopressors; vasovagal syncope; systemic toxicity from intravenous injection.",
+        "After recovery I observe, explain to the patient and family, document, and report the incident.",
+        "Prevention: ultrasound with colour Doppler, staying at C6, aspiration, small incremental doses while talking to the patient, and contrast if using fluoroscopy."
+      ],
+      "pitfalls": ["Failing to distinguish intra-arterial injection from high spinal", "Continuing the injection", "No mention of prevention"],
+      "followups": ["Why can such a small dose cause a seizure?", "Where does the vertebral artery enter the foramen transversarium?", "What would you tell the patient about repeating the block?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you confirm a successful sympathetic block, and why might a patient have Horner's syndrome but no pain relief in the hand?",
+      "framework": "Head signs versus limb signs, objective measures, reasons for dissociation, interpretation of pain relief.",
+      "answer": [
+        "Horner's syndrome, conjunctival injection, nasal stuffiness and facial warmth show interruption of cervical sympathetic fibres to the head.",
+        "Limb sympathectomy is shown by a rise in skin temperature of the hand, usually 1-3 degrees towards core temperature, venodilation, a dry warm palm, and increased perfusion index or plethysmograph amplitude; sympathetic skin response testing is the laboratory measure.",
+        "Dissociation occurs because fibres to the head synapse higher in the chain, while fibres to the arm arise from T2 downwards and may not be reached if caudal spread is inadequate.",
+        "In some people T2-T3 fibres, the nerves of Kuntz, join the brachial plexus directly and bypass the stellate.",
+        "Alternatively the block is technically complete but the pain is sympathetically independent.",
+        "If I see sensory or motor change in the arm, the brachial plexus has been blocked and pain relief cannot be attributed to sympathectomy.",
+        "For a true Kuntz-type failure, I would proceed to a T2-T3 thoracic sympathetic block."
+      ],
+      "pitfalls": ["Equating Horner's with success", "Not knowing about sympathetically independent pain"],
+      "followups": ["What temperature rise do you accept?", "How would you do a T2 block and what is the main risk?", "What is sympathetically maintained pain?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "A psychiatrist asks whether you would offer stellate ganglion block for a patient with treatment-resistant PTSD. What is the evidence and what would you say?",
+      "framework": "Evidence summary, proposed mechanism, limitations, safety, a measured position.",
+      "answer": [
+        "There is one adequately powered positive trial: a multicentre sham-controlled RCT in military personnel published in JAMA Psychiatry in 2020, in which two right-sided blocks two weeks apart produced a greater fall in clinician-rated PTSD scores at 8 weeks than sham.",
+        "An earlier, smaller randomised trial was negative, and most other data are case series.",
+        "The proposed mechanism is reduction of central noradrenergic tone through connections of the cervical sympathetic chain with the amygdala and related structures, but this is not established.",
+        "Limitations: one population, short follow-up, difficulty blinding because of Horner's syndrome, and unknown durability.",
+        "The risks are those of any stellate block: hoarseness, haematoma, intravascular injection, pneumothorax.",
+        "My position: it is not first-line and should not replace trauma-focused psychotherapy and pharmacotherapy; I would consider it as an adjunct in a refractory patient, jointly with psychiatry, with informed consent about the uncertain evidence, ideally within an audit or research protocol.",
+        "The same caution applies to other emerging indications such as electrical storm, hot flushes and long-COVID symptoms."
+      ],
+      "pitfalls": ["Overselling a single RCT", "Refusing outright without knowing the evidence"],
+      "followups": ["Why right-sided?", "What is the evidence in electrical storm?", "How would you design a local study?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 70-year-old smoker with inoperable peripheral arterial disease has rest pain and a non-healing toe ulcer. The vascular surgeon requests a lumbar sympathectomy. How do you proceed?",
+      "framework": "Indication and expectations, pre-procedure checks, diagnostic block technique, neurolysis, complications, alternatives.",
+      "answer": [
+        "Chemical lumbar sympathectomy is reasonable for rest pain and skin ulceration in non-reconstructable disease; it increases skin blood flow but will not help claudication and has not been shown to prevent amputation.",
+        "I check antiplatelets and anticoagulants, as this is a deep intermediate-risk block, plus renal function, infection and diabetes, and record baseline pain, foot temperature and the ulcer.",
+        "First a diagnostic block under fluoroscopy at L3: prone, oblique view, needle to the anterolateral vertebral body, contrast showing a longitudinal streak without psoas striations or vascular run-off, then 10 mL of local anaesthetic.",
+        "A positive response is a warm, dry foot with reduced pain and no numbness or weakness.",
+        "I then perform neurolysis with 2-3 mL of 6-7% phenol with contrast at L2, L3 and L4, or RF lesions, keeping the patient prone or lateral for 20-30 minutes.",
+        "I warn about groin and thigh neuralgia, hypotension and, rarely, bleeding, ureteric injury or ejaculatory dysfunction.",
+        "Alternatives are spinal cord stimulation, which improves microcirculation and rest pain but is costly, and optimised analgesia with risk-factor control."
+      ],
+      "pitfalls": ["Promising limb salvage", "Proceeding on dual antiplatelets without discussion", "Neurolysis without a diagnostic block"],
+      "followups": ["What does psoas spread look like and why does it matter?", "How would you treat genitofemoral neuralgia?", "Would you do both sides on the same day?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents the stellate ganglion block so that they are safe to perform it under distant supervision?",
+      "framework": "Knowledge, scanning skill, simulation, supervised cases with a checklist, competence assessment, complication drills.",
+      "answer": [
+        "Start with a short session on anatomy and complications using cross-sectional images, focusing on what lies in the needle path.",
+        "Scanning practice on volunteers: identify C6 and C7, carotid, thyroid, longus colli, oesophagus and vessels with Doppler; this is the most important skill.",
+        "Needling practice on a phantom for in-plane needle visualisation.",
+        "Observe two or three cases, then perform under direct supervision using a checklist: consent, antithrombotics, IV access, monitoring, time-out, Doppler scan, incremental injection, post-block assessment including hand temperature, discharge advice.",
+        "A simulation drill for seizure, high spinal and airway haematoma.",
+        "Sign-off by direct observation of procedural skills after a defined number of cases, with a logbook.",
+        "Emphasise that it is done in a monitored area with resuscitation equipment, never in an outpatient room."
+      ],
+      "pitfalls": ["Teaching the landmark technique as the default", "No complication drill"],
+      "followups": ["How many supervised cases would you require?", "What discharge advice would you give?", "Which patients should not have this block as day cases?"]
+    }
+  ]
+}

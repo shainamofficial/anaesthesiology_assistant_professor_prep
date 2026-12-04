@@ -1,0 +1,264 @@
+{
+  "id": "airway-icu-tracheostomy",
+  "domain": "airway",
+  "order": 21,
+  "title": "Airway management in ICU and tracheostomy emergencies",
+  "priority": "must",
+  "summary": "Reproduce the DAS/ICS/FICM/RCoA 2018 critically ill intubation guideline (checklist, MACOCHA, Plans A to D), compare percutaneous and surgical tracheostomy, and run the NTSP algorithm for a blocked or displaced tube.",
+  "highYield": [
+    "**NAP4**: at least one in four major airway events occurred in ICU or ED; **61% of ICU events led to death or brain damage** versus 14% in anaesthesia; absent or misread capnography contributed to most ICU deaths; displaced tracheostomies in obese patients during turning were a recurring cause.",
+    "**DAS/ICS/FICM/RCoA 2018** (Higgs et al, BJA): the critically ill patient has an anatomically and physiologically difficult airway; modified RSI; **early videolaryngoscopy with a screen visible to all**; second-generation SGA for rescue; scalpel-bougie-tube FONA; emphasis on human factors, checklist and team roles.",
+    "**MACOCHA score** (De Jong 2013), total 12, difficult intubation predicted if 3 or more: **M**allampati III/IV (5), **A**pnoea syndrome obstructive (2), **C**ervical spine limitation (1), **O**pening mouth under 3 cm (1), **C**oma (1), **H**ypoxaemia severe, SpO2 below 80% (1), **A**naesthetist not the operator (1).",
+    "**Plan A**: maximum **three** laryngoscopy attempts (plus one by an expert), head-up 25 to 30 degrees, pre-oxygenation with CPAP/NIV/HFNO, nasal oxygen during apnoea, ketamine 1 to 2 mg/kg and rocuronium 1.2 mg/kg IV (or suxamethonium 1.5 mg/kg), facemask ventilation with CPAP if SpO2 falls. **Plan B/C**: second-generation SGA alternating with two-person facemask, maximum three SGA attempts. **Plan D**: scalpel cricothyroidotomy.",
+    "**Checklist**: prepare the patient, prepare the equipment, prepare the team, prepare for difficulty; read aloud; verbalise the failure plan and who will perform FONA.",
+    "**Waveform capnography** is mandatory for intubation and for all ventilated patients including those with tracheostomies; 'no trace = wrong place'; a trace is present during effective CPR.",
+    "**Tracheostomy timing**: TracMan (Young, JAMA 2013): early (within 4 days) versus late (after 10 days) tracheostomy gave no difference in 30-day mortality; many 'late' patients never needed one. Usual practice is to consider it at about 7 to 14 days.",
+    "**Percutaneous dilatational tracheostomy** (Ciaglia single tapered dilator is the commonest; Griggs guidewire dilating forceps): bedside, faster, less wound infection and bleeding than surgical; relative contraindications: unfavourable anatomy, coagulopathy, high FiO2/PEEP, unstable cervical spine, children. Bronchoscopic and/or ultrasound guidance recommended (ISCCM 2020 expert panel).",
+    "**NTSP emergency algorithm**: call help; look, listen, feel at mouth and stoma with capnography; oxygen to **face and stoma**; remove speaking valve/cap and **inner tube**; pass **suction catheter**; **deflate cuff**; if no improvement **remove the tube**; then primary oxygenation (oral manoeuvres with stoma covered, or stoma ventilation with paediatric mask/LMA) and secondary intubation (oral, uncut tube beyond the stoma; or stoma with small tube over bougie/bronchoscope).",
+    "A tract under about **7 to 10 days** old (percutaneous) may not allow blind re-insertion: oral re-intubation is the safer first rescue. Know the tracheostomy **red flags**: absent or changed capnograph, visible cuff or pilot balloon needing repeated inflation, vocalisation with cuff up, surgical emphysema, suction catheter not passing, respiratory distress."
+  ],
+  "deep": [
+    {
+      "h": "Why ICU intubation is different",
+      "table": {
+        "head": ["Domain", "Problem", "Guideline response (DAS/ICS/FICM/RCoA 2018)"],
+        "rows": [
+          ["Patient physiology", "Shunt, low FRC, shock; desaturation and collapse within seconds; cannot be woken", "Pre-oxygenation with CPAP/NIV/HFNO head-up; apnoeic oxygen; mask ventilation with PEEP; ketamine, pressors ready; proactive decision that wake-up is not an option"],
+          ["Anatomy", "Oedema, previous intubation, collars, obesity, limited assessment", "MACOCHA; identify cricothyroid membrane before induction (ultrasound if impalpable)"],
+          ["Aspiration", "Unfasted, ileus, NG feed", "Modified RSI, aspirate NG tube, cricoid force optional and released if view poor"],
+          ["Environment", "Poor access to head, bed not a table, equipment scattered, out of hours", "Standardised trolley, checklist, bed position, remove headboard"],
+          ["Team", "Mixed skills, infrequent exposure, hierarchy", "Defined roles: team leader, first intubator, second intubator, cricoid/assistant, drugs, monitor/timekeeper, runner, MILS if needed; named FONA operator"],
+          ["Monitoring", "Capnography historically inconsistent", "Waveform capnography for every intubation and continuously thereafter"],
+          ["After intubation", "Tube displacement, blockage, self-extubation, sedation holds", "Tube depth documented, cuff pressure 20 to 30 cmH2O, bedhead airway plan, red flags"]
+        ]
+      },
+      "p": [
+        "INTUBE (JAMA 2021) later quantified the baseline risk across 29 countries: 45% major adverse events, cardiovascular instability 43%, severe hypoxaemia 9%, cardiac arrest 3%, with first-pass success about 80%. Since the 2018 guideline, PREOXI (NIV pre-oxygenation), DEVICE (videolaryngoscopy), PreVent (mask ventilation), PREPARE II (no routine fluid bolus) and the 2025 RSI trial (ketamine versus etomidate) have supplied randomised evidence that largely supports its direction; see the physiologically difficult airway topic."
+      ]
+    },
+    {
+      "h": "The 2018 algorithm step by step",
+      "list": [
+        "**Before starting**: assess (MACOCHA, physiology), call for senior help early, checklist, position (head-up 25 to 30 degrees, ramped if obese, firm mattress), optimise haemodynamics, pre-oxygenate, identify and mark the cricothyroid membrane.",
+        "**Plan A, tracheal intubation**: laryngoscopy by direct or videolaryngoscope; videolaryngoscope recommended from the first attempt if difficulty is predicted (now, after DEVICE and DAS 2025, for all); maximum three attempts with a change each time (position, blade, bougie/stylet, operator, reduce cricoid, external laryngeal manipulation); oxygenate between attempts by mask with CPAP; after the first failure call for help and get the FONA set to the bedside.",
+        "**Declare failed intubation**.",
+        "**Plan B/C, rescue oxygenation**: second-generation SGA (maximum three attempts, changing size or type) alternating with two-person facemask ventilation with adjuncts; open the FONA set. If oxygenation is achieved: stop, think, communicate. Options: wait for an expert, a single attempt at bronchoscopic intubation through the SGA, or elective front-of-neck airway; waking is rarely possible.",
+        "**Declare can't intubate, can't oxygenate** if SGA and mask fail.",
+        "**Plan D, FONA**: scalpel cricothyroidotomy: extend the neck, ensure neuromuscular blockade, continue rescue oxygenation from above; transverse stab through the membrane, blade turned caudally, bougie along the blade, lubricated 6.0 mm cuffed tube railroaded; if the membrane is impalpable, 8 to 10 cm vertical midline incision, blunt dissection, identify and stabilise the larynx, then proceed. Trained expert operators may use other techniques (cannula, surgical or percutaneous tracheostomy).",
+        "**After any route**: confirm with waveform capnography, start ventilation and sedation, chest radiograph, document grade, technique and plan for re-intubation; bedhead sign for a known difficult airway."
+      ]
+    },
+    {
+      "h": "The intubation checklist and human factors",
+      "list": [
+        "**Prepare the patient**: reliable IV/IO access; optimise position; airway assessment and cricothyroid membrane identified; optimal pre-oxygenation (3 minutes or EtO2 above 85 to 90%; CPAP/NIV; nasal oxygen); optimise physiology (fluid, vasopressor/inotrope ready, aspirate NG tube); delayed sequence induction considered; allergies.",
+        "**Prepare the equipment**: monitoring: SpO2, **waveform EtCO2**, ECG, BP; drugs drawn up including ketamine, relaxant and vasopressor, maintenance sedation; two working laryngoscopes including a videolaryngoscope; tubes x 2 with cuffs checked; bougie/stylet; working suction; supraglottic airways; guedel/nasal airways; flexible scope/Aintree; FONA set; ventilator set.",
+        "**Prepare the team**: allocate roles; who do we call for help and has that person been informed; who is noting the time.",
+        "**Prepare for difficulty**: can we wake this patient if intubation fails (usually no); verbalise the plan: Plan A drugs and laryngoscopy, Plan B/C SGA and facemask, Plan D FONA scalpel-bougie-tube; does anyone have any questions or concerns.",
+        "**Cognitive aids**: the algorithm displayed on the airway trolley; an observer who calls out SpO2 and time.",
+        "**Flattening hierarchy**: any team member may call 'stop' on capnography absence or a third attempt.",
+        "**Debrief and data**: brief hot debrief; record first-pass success, lowest SpO2 and blood pressure in an ICU airway register."
+      ]
+    },
+    {
+      "h": "Care of the intubated patient and extubation in ICU",
+      "list": [
+        "**Tube care**: depth at teeth recorded each shift, secure fixation, cuff pressure 20 to 30 cmH2O checked regularly, subglottic suction tubes where used, humidification, closed suction.",
+        "**Displacement risk periods**: turning, proning, transfers, sedation holds, physiotherapy, radiology; a designated person holds the tube during every move.",
+        "**Red flags for a displaced or blocked tracheal tube**: loss or change of the capnography trace, audible leak or vocalisation, falling tidal volumes, rising pressures, inability to pass a suction catheter, surgical emphysema, desaturation.",
+        "**Tube exchange** in ICU: under videolaryngoscopy over an exchange catheter or bougie, with full preparation as for intubation.",
+        "**Extubation**: fails in roughly 10 to 15% of ICU patients; assess cough, secretions, consciousness, spontaneous breathing trial; **cuff-leak test** for those at risk of laryngeal oedema (prolonged or traumatic intubation, large tube, female sex): absent leak warrants steroid (for example methylprednisolone 20 mg IV every 4 hours for 12 hours beforehand, or equivalent dexamethasone) and re-test.",
+        "**At-risk extubation**: daytime, senior present, re-intubation plan and equipment at the bedside, airway exchange catheter left in situ where re-intubation is predicted difficult, prophylactic NIV or HFNO in high-risk groups.",
+        "**Unplanned extubation**: assess need before reflex re-intubation (about half do not need it), oxygenate, and prepare as for any ICU intubation."
+      ]
+    },
+    {
+      "h": "Tracheostomy: indications, timing and technique",
+      "list": [
+        "**Indications**: prolonged ventilation and weaning, upper airway obstruction, airway protection and secretion clearance (neurological disease, high cord injury), part of head and neck surgery.",
+        "**Benefits over translaryngeal tube**: comfort, less sedation, oral hygiene, speech and swallowing, lower dead space and resistance, easier nursing and mobilisation. Effect on mortality and ventilator-associated pneumonia is unproven.",
+        "**Timing**: TracMan found no mortality benefit from early tracheostomy and showed clinicians predict poorly who will need prolonged ventilation; earlier tracheostomy is reasonable in severe brain or high spinal injury.",
+        "**Pre-procedure**: consent, coagulation and platelets, hold anticoagulants and feed, ultrasound of the neck (vessels, thyroid isthmus, tracheal depth and level), review airway difficulty, FiO2 1.0, checklist, two operators: one for airway/bronchoscope, one for the procedure.",
+        "**Percutaneous technique (Seldinger)**: neck extended, tube withdrawn under bronchoscopic or videolaryngoscopic control so the cuff lies at the cords (or exchanged for an SGA), needle between the first and second or second and third rings in the midline with bronchoscopic confirmation, guidewire, dilatation, tube loaded on introducer, confirm with bronchoscope through the tracheostomy tube and capnography.",
+        "**Variants**: Ciaglia single-stage tapered dilator (Blue Rhino type), Griggs guidewire dilating forceps, PercuTwist screw dilator, balloon dilatation (Blue Dolphin type), Fantoni translaryngeal.",
+        "**Surgical tracheostomy**: in theatre (or bedside), open dissection, division of isthmus, tracheal window, Bjork flap or stay sutures; preferred for difficult anatomy, children, emergency airway, uncorrectable coagulopathy and unstable spine."
+      ],
+      "table": {
+        "head": ["", "Percutaneous dilatational", "Surgical"],
+        "rows": [
+          ["Setting, time", "Bedside, 10 to 20 minutes, no transfer", "Usually theatre; transfer risk; longer"],
+          ["Stomal infection, bleeding", "Lower (snug tract tamponades)", "Higher"],
+          ["Early tract", "Tight, closes quickly: accidental decannulation in the first 7 to 10 days is dangerous", "Stay sutures/flap aid re-insertion; matures by about 4 days onwards"],
+          ["Specific complications", "Posterior wall injury, false passage, tracheal ring fracture, loss of airway during tube withdrawal, bronchoscope damage", "Wound complications, surgical bleeding"],
+          ["Relative contraindications", "Short fat neck, impalpable landmarks, goitre/vessels over trachea, previous neck surgery or radiotherapy, coagulopathy, PEEP above 10 to 15 or FiO2 above 0.6 to 0.7, unstable C-spine, children", "Few; resource and scheduling"],
+          ["Late stenosis", "Similar overall; subglottic if placed too high", "Similar"]
+        ]
+      }
+    },
+    {
+      "h": "Tracheostomy tubes and routine safety",
+      "list": [
+        "**Tube features**: cuffed versus uncuffed; **inner cannula** (essential safety feature: remove to clear blockage); fenestrated (for speech; needs non-fenestrated inner tube for ventilation and suction); adjustable flange for deep or obese necks; subglottic suction port; size described by inner diameter with and without inner cannula.",
+        "**Bedside equipment**: spare tubes (same size and one smaller), tracheal dilators, suction catheters, 10 mL syringe, scissors/stitch cutter, bag-valve-mask with paediatric mask, lubricant, capnography, oxygen, bougie or exchange catheter.",
+        "**Bedhead sign** (NTSP): green for tracheostomy stating date and type, tube size, whether the upper airway is patent, laryngoscopy grade and who to call; red for laryngectomy.",
+        "**Care bundle**: humidification (HME or heated), regular inner cannula cleaning, cuff pressure 20 to 25 cmH2O, secure ties with one-finger slack, stoma care, suction as needed.",
+        "**First tube change**: generally not before about 7 days for percutaneous and about 4 days for surgical tracts, by experienced staff, over an exchange catheter if earlier.",
+        "**Weaning and decannulation**: cuff deflation trials, speaking valve (never with cuff inflated), swallow assessment, downsizing, capping; multidisciplinary tracheostomy team rounds reduce time to decannulation and adverse events."
+      ]
+    },
+    {
+      "h": "Tracheostomy emergencies: the NTSP algorithm",
+      "list": [
+        "**Call for airway expert help**; look, listen and feel at the mouth and at the tracheostomy; a Mapleson C system and **waveform capnography** help assessment.",
+        "**Is the patient breathing?** No: call the resuscitation team, CPR if no pulse. Yes: high-flow oxygen to **both the face and the tracheostomy**.",
+        "**Assess tracheostomy patency**: remove speaking valve or cap; **remove the inner tube** (some need re-insertion to connect a circuit); **pass a suction catheter**. If it passes: the tube is patent; suction, ventilate via the tracheostomy if not breathing, continue assessment.",
+        "If it does not pass: **deflate the cuff**; look, listen, feel; if improving, the patient is breathing past the tube: continue assessment and call for a planned change.",
+        "If not improving: **remove the tracheostomy tube**; look, listen, feel at mouth and stoma; ensure oxygen is re-applied to face and stoma.",
+        "**Primary emergency oxygenation**: standard **oral airway manoeuvres** with the stoma covered (swab or hand), using bag-valve-mask, oral/nasal airway adjuncts or an SGA; or **tracheostomy stoma ventilation** with a paediatric facemask or LMA applied to the stoma.",
+        "**Secondary emergency oxygenation**: attempt **oral intubation** (prepare for a difficult intubation; use an uncut tube advanced beyond the stoma); or attempt **intubation of the stoma** with a small tracheostomy tube or 6.0 cuffed tracheal tube, considering an Aintree catheter over a bronchoscope, bougie or airway exchange catheter.",
+        "**Laryngectomy algorithm** differs in two places: oxygen is applied to the stoma (and to the face if there is any doubt), and all oxygenation and intubation is via the stoma only.",
+        "**Bleeding**: minor stomal ooze is common; significant bleeding after the first few days raises concern for **tracheo-innominate artery fistula** (peak 1 to 3 weeks; sentinel bleed): hyperinflate the cuff, or digital compression of the artery against the sternum through the stoma after oral intubation with the cuff below the fistula, and emergency surgery."
+      ]
+    },
+    {
+      "h": "Indian context: ISCCM and service delivery",
+      "list": [
+        "**ISCCM expert panel practice recommendations on tracheostomy in adult ICU** (Gupta et al, Indian J Crit Care Med 2020): first Indian recommendations; support percutaneous tracheostomy as the technique of choice in suitable adults, with bronchoscopic and/or ultrasound guidance, and do not support routine early tracheostomy in all patients.",
+        "**AIDAA** published ICU intubation guidance in 2016 (Myatra et al) emphasising pre-oxygenation with NIV, nasal oxygen at 15 L/min, limit of attempts, SGA rescue and cricothyroidotomy; its 2025 updates introduce Code D and standardised difficult airway carts with a carry kit for areas outside theatre.",
+        "Practical constraints: capnography not available at every ICU bed, shortage of bronchoscopes, few videolaryngoscopes, high nurse-to-patient ratios, families providing bedside care: these make checklists, bedhead signs, and nurse training in tracheostomy red flags particularly valuable.",
+        "Low-cost measures: a portable capnograph shared for intubations and transfers, single-use bronchoscope, ultrasound already present in ICU, laminated NTSP algorithms, tracheostomy emergency box at each bed."
+      ]
+    }
+  ],
+  "pearls": [
+    "NAP4 number to quote: 61% of ICU airway events ended in death or brain damage; capnography failure was central.",
+    "MACOCHA: Mallampati alone scores 5 of 12; the score includes physiology (coma, hypoxaemia) and operator, which is why it is ICU-specific.",
+    "In the 2018 ICU algorithm Plans B and C are merged: SGA and facemask alternate as 'rescue oxygenation'.",
+    "Blocked tracheostomy: inner tube out, suction catheter down, cuff down, tube out. In that order.",
+    "Oxygen to face and stoma, and for any tract under a week old intubate from above rather than pushing a tube blindly into the neck."
+  ],
+  "guidelines": [
+    { "name": "DAS/ICS/FICM/RCoA: Guidelines for the management of tracheal intubation in critically ill adults (Higgs et al, BJA)", "year": "2018", "url": "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/" },
+    { "name": "National Tracheostomy Safety Project: Multidisciplinary guidelines for the management of tracheostomy and laryngectomy airway emergencies (McGrath et al, Anaesthesia)", "year": "2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22731935/" },
+    { "name": "NTSP emergency algorithms and bedhead signs", "year": "2012", "url": "https://tracheostomy.org.uk/healthcare-staff/emergency-care/emergency-algorithm-tracheostomy" },
+    { "name": "ISCCM Expert Panel: Tracheostomy in Adult Intensive Care Unit, practice recommendations (Gupta et al, Indian J Crit Care Med)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7085814/" },
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "Tracheostomy Emergency Algorithm", "source": "National Tracheostomy Safety Project", "url": "https://www.youtube.com/watch?v=Qu7M-LPAufI", "kind": "video" },
+    { "title": "DAS ICU intubation guidelines and checklist", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+ICS+guidelines+tracheal+intubation+critically+ill+adults+checklist", "kind": "search" },
+    { "title": "Percutaneous dilatational tracheostomy technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=percutaneous+dilatational+tracheostomy+bronchoscopy+guided+technique", "kind": "search" }
+  ],
+  "reading": [
+    "Higgs A et al. Guidelines for the management of tracheal intubation in critically ill adults. Br J Anaesth 2018;120:323-352 (open access)",
+    "NAP4 report (RCoA/DAS 2011): chapters on ICU and emergency department",
+    "De Jong A et al. Early identification of patients at risk for difficult intubation in the intensive care unit: MACOCHA score. Am J Respir Crit Care Med 2013",
+    "Young D et al. Effect of early vs late tracheostomy placement on survival in patients receiving mechanical ventilation: the TracMan randomized trial. JAMA 2013",
+    "OpenAnesthesia: Tracheostomy emergency management; NTSP manual and e-learning modules (tracheostomy.org.uk)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Outline the DAS/ICS guideline for tracheal intubation in critically ill adults. How does it differ from the guideline for unanticipated difficult intubation in theatre?",
+      "framework": "Origin, key differences in patient and setting, preparation, Plans A to D, post-intubation, then what has changed since.",
+      "answer": [
+        "It was published in 2018 by DAS with the Intensive Care Society, Faculty of Intensive Care Medicine and Royal College of Anaesthetists in response to NAP4, which showed far worse outcomes for ICU and ED airway events and failures of capnography.",
+        "It starts from the premise that every critically ill patient has a physiologically difficult airway and may be anatomically difficult too, that awake intubation and waking after failure are usually not available, and that team and environment are less favourable than in theatre.",
+        "Preparation is therefore emphasised: MACOCHA assessment, a four-part checklist (patient, equipment, team, difficulty), defined team roles, head-up positioning, pre-oxygenation with CPAP, NIV or high-flow nasal oxygen, nasal oxygen during apnoea, haemodynamic optimisation and marking the cricothyroid membrane.",
+        "A modified RSI is used, with ketamine and rocuronium favoured, and mask ventilation with CPAP permitted.",
+        "Plan A allows a maximum of three laryngoscopy attempts with early videolaryngoscopy. Plans B and C are combined as rescue oxygenation with a second-generation SGA and facemask. Plan D is scalpel cricothyroidotomy, with a named operator and the kit opened early.",
+        "After intubation: waveform capnography always, tube care, and red flags for displacement; there is also guidance on tracheostomy and extubation.",
+        "Differences from the theatre guideline: physiological optimisation, mandatory checklist and team structure, no wake-up option, merged B/C, and attention to ongoing airway care.",
+        "Since 2018, DEVICE, PREOXI and DAS 2025 have reinforced videolaryngoscopy for all, positive-pressure pre-oxygenation and peroxygenation."
+      ],
+      "pitfalls": ["Reciting the theatre Plan A to D without the ICU-specific preparation", "Omitting capnography"],
+      "followups": ["What is the MACOCHA score?", "Who should perform FONA in ICU?", "What is delayed sequence intubation?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are called to ICU at 2 am. A patient who had a percutaneous tracheostomy three days ago was turned by the nurses and now has SpO2 of 78%, a high-pressure alarm and no capnography trace. What do you do?",
+      "framework": "NTSP algorithm in order, with the fresh-tract caveat, then oral intubation, then aftermath.",
+      "answer": [
+        "This is a displaced or blocked tracheostomy until proven otherwise, in a three-day-old percutaneous tract that will not reliably accept blind re-insertion. I call for senior help and the difficult airway trolley and apply 100% oxygen to both the face and the tracheostomy.",
+        "Look, listen and feel at mouth and stoma; check the capnograph connection.",
+        "Remove the inner cannula and pass a suction catheter. If it passes easily and secretions are cleared with return of the trace, the tube was blocked.",
+        "If it will not pass, I deflate the cuff: a displaced tube with inflated cuff may be obstructing the trachea, and deflation lets him breathe past it.",
+        "If he does not improve, I remove the tracheostomy tube, cover the stoma with a gauze and gloved hand, and oxygenate from above by bag-mask with airway adjuncts.",
+        "Definitive airway: oral intubation, which was presumably straightforward three days ago, using a videolaryngoscope and an uncut tube advanced so the cuff lies beyond the stoma, with ketamine and rocuronium as his physiology requires.",
+        "I would not push a tracheostomy tube blindly into a three-day tract because of the risk of a false passage and surgical emphysema; if oral intubation failed, I would intubate the stoma under bronchoscopic guidance or over a bougie with a small tube.",
+        "Afterwards: confirm with capnography, chest radiograph for pneumothorax and emphysema, plan re-do tracheostomy electively with ENT or under bronchoscopy, document, complete an incident report, debrief the nurses and review tube type (adjustable flange if obese)."
+      ],
+      "pitfalls": ["Blind re-insertion through a fresh tract", "Forgetting to deflate the cuff", "Oxygen to the tracheostomy only"],
+      "followups": ["How would this differ on day 14?", "What are the tracheostomy red flags?", "What if this were a laryngectomy patient?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare percutaneous and surgical tracheostomy. Which patients would you refer for a surgical tracheostomy?",
+      "framework": "Technique outline, comparative outcomes, contraindications to PDT, your selection.",
+      "answer": [
+        "Percutaneous dilatational tracheostomy is a bedside Seldinger technique, usually the Ciaglia single tapered dilator, performed by intensivists with one operator managing the airway and bronchoscope; surgical tracheostomy is open dissection, usually in theatre.",
+        "Meta-analyses show percutaneous tracheostomy is quicker, avoids transfer, and has lower rates of wound infection and probably of clinically relevant bleeding, with no difference in mortality or major complications.",
+        "Its particular risks are loss of the airway during tube withdrawal, posterior tracheal wall injury, false passage, and difficult re-insertion if the tube is displaced early because the tract is tight.",
+        "Bronchoscopic guidance confirms midline entry and protects the posterior wall; pre-procedure ultrasound identifies vessels, the isthmus and tracheal level; the ISCCM 2020 recommendations support both.",
+        "I would refer for surgical tracheostomy: patients with impalpable or distorted anatomy, large goitre or pulsating vessels over the trachea, previous neck surgery or radiotherapy, morbid obesity with a deep trachea (or use an adjustable-flange tube with experienced operators), uncorrectable coagulopathy, unstable cervical spine where extension is not possible, very high oxygen and PEEP requirement, children, and emergency airway access.",
+        "On timing I would quote TracMan: no mortality benefit from early tracheostomy, so I wait about 7 to 10 days unless prolonged ventilation is certain."
+      ],
+      "pitfalls": ["Claiming PDT is absolutely contraindicated in obesity or coagulopathy", "No mention of bronchoscopy/ultrasound"],
+      "followups": ["Between which rings do you puncture?", "How do you manage the tracheal tube during PDT?", "What is a tracheo-innominate fistula?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you improve the safety of emergency intubation in our ICU and emergency department?",
+      "framework": "Baseline audit, standardise equipment, checklist and roles, training, supervision, capnography, feedback loop.",
+      "answer": [
+        "Start with a baseline: a simple prospective register of every intubation outside theatre recording operator, device, attempts, lowest SpO2 and blood pressure, capnography use and complications.",
+        "Standardise equipment: identical airway trolleys in ICU, ED and theatre arranged by Plan A to D as in AIDAA's difficult airway cart, a portable carry kit for wards, a videolaryngoscope and waveform capnography available for every intubation.",
+        "Introduce a laminated intubation checklist adapted from the DAS/ICS 2018 version, read aloud by the nurse, with role allocation and an explicit failure plan.",
+        "A drug pack protocol: ketamine or etomidate, rocuronium, and a prepared vasopressor.",
+        "A supervision rule: a senior with defined airway competence present for every intubation of a critically ill patient; a single-call 'Code D' for help.",
+        "Training: monthly in-situ multidisciplinary simulation, eFONA part-task training, capnography interpretation for nurses and residents ('no trace = wrong place').",
+        "Post-intubation safety: bedhead airway signs, tracheostomy emergency boxes and NTSP algorithms.",
+        "Close the loop: quarterly review of the register against targets such as first-pass success above 85%, capnography in 100%, and severe hypoxaemia and cardiac arrest rates, reported to the department and hospital quality committee."
+      ],
+      "pitfalls": ["Equipment purchase without process change", "No data collection"],
+      "followups": ["How would you get the emergency physicians on board?", "What would the carry kit contain?", "What first-pass success rate is acceptable?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A patient ventilated for 10 days after a difficult intubation for Ludwig's angina is ready for extubation. How will you proceed?",
+      "framework": "Is he ready, is the airway ready, plan and equipment, technique, aftercare.",
+      "answer": [
+        "General readiness: awake and cooperative, good cough, minimal secretions, passed a spontaneous breathing trial, haemodynamically stable, infection controlled.",
+        "Airway readiness: this is an at-risk extubation because re-intubation is predicted difficult and oedema may persist. I examine the neck and mouth opening, review the intubation record, perform a cuff-leak test, and ideally look with a nasendoscope or videolaryngoscope around the tube.",
+        "If the leak is absent or small I give steroid for 12 to 24 hours and re-test, and discuss tracheostomy with ENT if swelling persists.",
+        "Plan: daytime, with a senior anaesthetist and ENT available, difficult airway trolley, videolaryngoscope, flexible scope, SGA and FONA kit at the bedside; nil by mouth; stomach aspirated; pre-oxygenation; head-up.",
+        "Technique: extubate over an airway exchange catheter (11 Fr, depth under 25 cm, taped and labelled), which most patients tolerate and through which a tube can be railroaded; oxygen by facemask or HFNO rather than through the catheter.",
+        "Observe closely for stridor; nebulised adrenaline and HFNO or NIV if needed; remove the catheter after 1 to 2 hours if stable, sometimes longer.",
+        "Document the plan and outcome and give an airway alert card."
+      ],
+      "pitfalls": ["Extubating at night without help", "Jetting oxygen through the exchange catheter", "Ignoring the cuff-leak test"],
+      "followups": ["How do you do a cuff-leak test and what volume matters?", "How long can an exchange catheter stay?", "When would you choose tracheostomy instead?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach ICU nurses to respond to a tracheostomy emergency?",
+      "framework": "Why, what (algorithm and equipment), how (hands-on), and how you sustain it.",
+      "answer": [
+        "Why: nurses are the first responders; NAP4 and NTSP data show most harm comes from delayed recognition of blocked or displaced tubes.",
+        "Content: anatomy of tracheostomy versus laryngectomy, parts of the tube including the inner cannula, the red flags, and the NTSP green and red algorithms and bedhead signs.",
+        "Method: short talk with the NTSP video, then hands-on stations with a manikin: removing the inner tube, passing a suction catheter, deflating the cuff, removing the tube, oxygenating at face and stoma, and using a paediatric mask on the stoma.",
+        "Scenario drills at the bedside with the real emergency box, timed and debriefed.",
+        "Laminated algorithms at each bed, and a daily checklist that the box is complete.",
+        "Sustain: induction training for all new staff, annual refresher, competency sign-off, and audit of tracheostomy incidents."
+      ],
+      "pitfalls": ["Lecture-only teaching", "Not distinguishing laryngectomy"],
+      "followups": ["What is in the bedside box?", "Why must a speaking valve never be used with the cuff inflated?", "How would you measure the effect of training?"]
+    }
+  ]
+}

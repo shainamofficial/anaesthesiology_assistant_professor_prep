@@ -1,0 +1,282 @@
+{
+  "id": "palliative-gi-symptoms",
+  "domain": "palliative",
+  "order": 6,
+  "title": "Gastrointestinal symptoms: nausea, constipation, bowel obstruction, cachexia, hiccups, mouth care, ascites",
+  "priority": "should",
+  "summary": "Choose antiemetics by mechanism, prevent and treat opioid-induced constipation, manage malignant bowel obstruction medically when surgery is not appropriate, and give evidence-based answers on cachexia, hiccups, mouth care and ascites.",
+  "highYield": [
+    "**Mechanism-based antiemetic choice**: gastric stasis: **metoclopramide** 10 mg three times daily; chemical or metabolic (opioids, uraemia, hypercalcaemia): **haloperidol** 0.5-1.5 mg at night or twice daily; raised intracranial pressure: **dexamethasone** 8-16 mg (with cyclizine where available); vestibular: antihistamine or hyoscine; multifactorial or refractory: **olanzapine** 2.5-5 mg at night or levomepromazine where available.",
+    "Evidence for the mechanistic approach versus empirical single-agent therapy is modest; **MASCC/ESMO 2016** recommends metoclopramide first line for nausea in advanced cancer, with haloperidol, levomepromazine or olanzapine as alternatives. Olanzapine 5 mg beat placebo in a small RCT (Navari, JAMA Oncology 2020).",
+    "Do not combine **prokinetics with antimuscarinics** (they cancel out); stop prokinetics in complete obstruction or colic.",
+    "**Opioid-induced constipation**: prophylactic stimulant laxative (senna 15-30 mg at night or bisacodyl 5-10 mg) with or without a softener or osmotic (lactulose, macrogol); fibre is unhelpful; refractory cases: peripherally acting mu-opioid receptor antagonists (methylnaltrexone SC, naloxegol 25 mg oral).",
+    "Always exclude **faecal impaction with overflow** and bowel obstruction before treating diarrhoea or constipation; do a rectal examination.",
+    "**Malignant bowel obstruction** (commonest in ovarian and colorectal cancer): surgery or stent for selected patients; otherwise medical management by subcutaneous infusion: opioid for pain, **hyoscine butylbromide** 60-120 mg/24 h for colic and secretions, **octreotide** 300-600 micrograms/24 h, antiemetic (haloperidol; metoclopramide only if partial and no colic), **dexamethasone** 8 mg/day trial for 5 days; venting gastrostomy instead of a long-term nasogastric tube.",
+    "**Cancer cachexia** (Fearon 2011): weight loss more than 5% in 6 months, or more than 2% with BMI under 20 or sarcopenia; not reversible by feeding alone. Stages: pre-cachexia, cachexia, refractory cachexia.",
+    "Cachexia drugs: short-course **dexamethasone** 2-4 mg (weeks), **megestrol** (appetite and weight, not muscle; thrombosis risk), **olanzapine 2.5 mg** (weight gain and appetite in a JIPMER RCT, J Clin Oncol 2023); anamorelin is approved only in Japan; ponsegromab (anti-GDF-15) is investigational.",
+    "**Hiccups**: treat the cause (gastric distension, reflux, uraemia, phrenic or diaphragmatic irritation); metoclopramide, **baclofen 5-10 mg three times daily**, gabapentin, chlorpromazine 25 mg, haloperidol.",
+    "**Malignant ascites**: paracentesis gives fastest relief (albumin not routinely needed in non-portal-hypertensive malignant ascites); diuretics help mainly when the serum-ascites albumin gradient is 1.1 g/dL or more (liver metastases, portal hypertension); tunnelled peritoneal catheter for recurrent need."
+  ],
+  "deep": [
+    {
+      "h": "Nausea and vomiting: pathways and assessment",
+      "p": [
+        "The vomiting centre in the medulla receives input from four main sources: the chemoreceptor trigger zone in the area postrema (dopamine D2, 5-HT3, NK1 receptors; responds to drugs, uraemia, hypercalcaemia), the gut via vagal and splanchnic afferents (5-HT3, stretch and mucosal injury), the vestibular apparatus (histamine H1, muscarinic) and higher centres (anxiety, anticipation, raised intracranial pressure). The vomiting centre itself is rich in histamine H1, muscarinic and 5-HT2 receptors.",
+        "History distinguishes patterns. Large-volume vomits with little preceding nausea, early satiety and hiccups suggest gastric stasis or outlet obstruction. Persistent nausea little relieved by vomiting suggests a chemical cause. Morning headache with vomiting suggests raised intracranial pressure. Nausea on movement suggests vestibular or mesenteric traction. Check drugs (opioids, antibiotics, iron, digoxin, SSRIs), bowels, biochemistry including calcium and renal function, and examine the abdomen and rectum."
+      ]
+    },
+    {
+      "h": "Antiemetic selection",
+      "table": {
+        "head": ["Likely cause", "First choice", "Dose", "Notes"],
+        "rows": [
+          ["Gastric stasis, functional obstruction, opioid-related gastroparesis", "Metoclopramide (or domperidone)", "10 mg orally or SC three times daily; 30-40 mg/24 h by infusion", "Extrapyramidal effects, especially young women and with haloperidol; avoid in complete obstruction and with antimuscarinics; domperidone has QT concerns"],
+          ["Chemical: opioids, uraemia, hypercalcaemia, drugs", "Haloperidol", "0.5-1.5 mg orally or SC at night or twice daily; 1.5-5 mg/24 h", "Low doses suffice; QT prolongation; parkinsonism at higher doses"],
+          ["Raised intracranial pressure", "Dexamethasone, with cyclizine where available", "Dexamethasone 8-16 mg daily; cyclizine 50 mg three times daily", "Cyclizine is not widely marketed in India; promethazine or another antihistamine is the practical substitute"],
+          ["Vestibular, motion-related", "Antihistamine, hyoscine, prochlorperazine", "Promethazine 12.5-25 mg; prochlorperazine 5-10 mg three times daily", "Sedation, anticholinergic effects"],
+          ["Chemotherapy or radiotherapy, bowel wall injury", "5-HT3 antagonist with or without dexamethasone", "Ondansetron 4-8 mg two or three times daily", "Constipating: a poor choice for opioid-induced nausea"],
+          ["Bowel obstruction", "Haloperidol with hyoscine butylbromide and octreotide", "See obstruction section", "Metoclopramide only if partial obstruction without colic"],
+          ["Anxiety, anticipatory", "Benzodiazepine, psychological measures", "Lorazepam 0.5-1 mg", "Short term"],
+          ["Multifactorial or refractory", "Olanzapine; levomepromazine where available", "Olanzapine 2.5-5 mg at night; levomepromazine 6.25-12.5 mg at night", "Olanzapine blocks D2, 5-HT2, 5-HT3, H1 and muscarinic receptors; sedation, weight gain; levomepromazine is generally not available in India"]
+        ]
+      },
+      "list": [
+        "Principles: give regularly and by a non-oral route if vomiting; review at 24-48 hours; if partial response, optimise dose before adding a second agent with a different mechanism; replace rather than stack drugs of the same class.",
+        "Rational combinations: haloperidol with an antihistamine; metoclopramide with dexamethasone. Irrational: metoclopramide with hyoscine or cyclizine; two D2 antagonists together.",
+        "Dexamethasone 4-8 mg is a useful adjunct for refractory nausea, though a placebo-controlled trial in advanced cancer on metoclopramide did not show clear added benefit (Bruera 2004).",
+        "Non-drug: small frequent meals, avoid strong smells, treat constipation, mouth care, ginger, acupressure at P6."
+      ]
+    },
+    {
+      "h": "Constipation and opioid-induced constipation",
+      "p": [
+        "Constipation affects the majority of patients on opioids and around half of all palliative patients. Causes are usually multiple: opioids (reduced peristalsis and secretion, increased sphincter tone through enteric mu-receptors), anticholinergics, 5-HT3 antagonists, iron, immobility, low intake, dehydration, hypercalcaemia, hypokalaemia, spinal cord compression, and lack of privacy. Rome IV defines opioid-induced constipation as new or worsening symptoms on starting, changing or increasing opioids.",
+        "Assess stool frequency and consistency (Bristol chart), straining, abdominal examination and rectal examination. Exclude obstruction, and recognise impaction with overflow diarrhoea. A plain radiograph helps only in doubt."
+      ],
+      "table": {
+        "head": ["Class", "Examples and dose", "Use"],
+        "rows": [
+          ["Stimulant", "Senna 15-30 mg at night (up to twice daily); bisacodyl 5-10 mg at night, 10 mg suppository", "First line with opioids; colic possible; avoid in obstruction"],
+          ["Osmotic", "Lactulose 15-30 mL once or twice daily; macrogol (polyethylene glycol) 1-3 sachets daily; magnesium salts", "Add or use alone; lactulose causes bloating and needs fluid intake; magnesium caution in renal failure"],
+          ["Softener", "Docusate 100-200 mg twice daily; liquid paraffin (avoid if aspiration risk)", "Weak alone; a trial found docusate added little to senna (Tarumi 2013)"],
+          ["Rectal", "Glycerine or bisacodyl suppository, phosphate or sodium citrate enema; manual evacuation with analgesia and sedation", "Impaction, cord compression regimens, no bowel movement for three days despite oral agents"],
+          ["PAMORA", "Methylnaltrexone SC (weight-based, alternate days); naloxegol 25 mg orally once daily (12.5 mg in renal impairment); naldemedine", "Refractory opioid-induced constipation; contraindicated in known or suspected mechanical obstruction; availability and cost limit use in India"],
+          ["Secretagogue", "Lubiprostone", "Alternative in opioid-induced constipation where available"]
+        ]
+      },
+      "list": [
+        "ESMO 2018 guidance on constipation in advanced cancer: prophylactic laxative with all opioids unless contraindicated; osmotic or stimulant laxatives preferred; bulk-forming agents are not recommended in opioid-induced constipation.",
+        "Titrate laxatives daily to a comfortable stool every one to three days; increase laxative whenever the opioid dose rises.",
+        "Switching to transdermal fentanyl or buprenorphine may lessen constipation; oxycodone-naloxone combinations exist but are costly.",
+        "In the dying patient who is comfortable, stop laxatives."
+      ]
+    },
+    {
+      "h": "Malignant bowel obstruction",
+      "p": [
+        "Malignant bowel obstruction occurs in a substantial minority of patients with advanced ovarian and colorectal cancer and with peritoneal carcinomatosis from gastric and other primaries. It may be mechanical (intraluminal, mural, extrinsic compression, adhesions), functional (infiltration of mesentery, plexus or muscle; opioids; anticholinergics), single or multi-level, partial or complete. A vicious cycle of distension, increased secretion and reduced absorption drives vomiting and colic. CT with contrast defines level and number of sites and identifies benign causes.",
+        "Decide first whether an operation or stent is appropriate. Poor surgical candidates include those with diffuse peritoneal disease and multiple levels, ascites, previous radiotherapy to the abdomen, poor performance status, low albumin and short prognosis. Self-expanding metal stents suit single-site gastric outlet, duodenal or left colonic obstruction. Outcomes of surgery versus non-surgical care have been compared in a pragmatic trial (SWOG S1316, Krouse et al., 2023) without a clear difference in the primary outcome of days alive and out of hospital, supporting individualised decisions."
+      ],
+      "list": [
+        "**Medical management** aims to control pain, colic and nausea and reduce vomiting to an acceptable once or twice a day without a nasogastric tube, by continuous subcutaneous infusion.",
+        "**Pain**: morphine or fentanyl SC, titrated.",
+        "**Colic and secretions**: hyoscine butylbromide 60-120 mg/24 h (some protocols go higher).",
+        "**Antisecretory**: octreotide 300-600 micrograms/24 h (up to 900); observational and small trial data suggest faster reduction of vomiting than hyoscine, but a placebo-controlled RCT (Currow et al., 2015) found no difference in days free of vomiting when added to standardised therapy. Use as a time-limited trial and stop if no benefit in 3-5 days. Proton pump inhibitor or ranitidine also reduces gastric secretion.",
+        "**Antiemetic**: haloperidol 2.5-5 mg/24 h; metoclopramide only in partial or functional obstruction without colic; olanzapine or levomepromazine second line.",
+        "**Corticosteroid**: dexamethasone 6-16 mg/day for 5-7 days may promote resolution by reducing peritumoral oedema (Cochrane review: trend to benefit, low harm); stop if no response.",
+        "**Decompression**: nasogastric tube short term for large-volume vomiting; venting gastrostomy if it will be needed for more than a few days.",
+        "**Hydration and nutrition**: mouth care, sips and ice for comfort; subcutaneous fluids of around 1 L/day can reduce nausea and thirst; parenteral nutrition only for carefully selected patients with good performance status and a prognosis of months (for example slow-growing tumours).",
+        "In India, the usual infusion is morphine, haloperidol and hyoscine butylbromide; octreotide cost needs to be discussed with the family."
+      ]
+    },
+    {
+      "h": "Anorexia-cachexia",
+      "p": [
+        "The international consensus (Fearon et al., Lancet Oncology 2011) defines cancer cachexia as a multifactorial syndrome characterised by ongoing loss of skeletal muscle mass, with or without loss of fat, that cannot be fully reversed by conventional nutritional support and leads to progressive functional impairment. Diagnostic criteria: weight loss of more than 5% over six months; or more than 2% with BMI below 20 kg/m2; or more than 2% with sarcopenia. It is driven by systemic inflammation (IL-6, TNF-alpha, GDF-15), altered metabolism and reduced intake. Refractory cachexia is the stage with very advanced or rapidly progressive disease, low performance status and expected survival under about three months, where the burden of artificial nutrition outweighs benefit.",
+        "Management is multimodal: treat nutrition-impact symptoms (pain, nausea, mouth problems, constipation, depression, early satiety), dietary counselling with energy-dense food the patient likes, physical activity as tolerated, and a discussion with the family that reframes eating from survival to pleasure. Families often experience food refusal as rejection or as their failure; this conversation is the main intervention."
+      ],
+      "table": {
+        "head": ["Agent", "Dose", "Evidence and cautions"],
+        "rows": [
+          ["Dexamethasone", "2-4 mg once daily (or prednisolone 15-30 mg)", "Improves appetite and well-being for a few weeks; myopathy, hyperglycaemia, candidiasis; suits prognosis of weeks"],
+          ["Megestrol acetate", "160-800 mg daily", "Improves appetite and weight (fat and fluid), not lean mass, function or survival; thromboembolism, adrenal suppression, oedema; cost"],
+          ["Olanzapine", "2.5-5 mg at night", "Sandhya et al. (J Clin Oncol 2023, JIPMER): 2.5 mg for 12 weeks with chemotherapy in lung and upper GI cancer increased the proportion gaining more than 5% weight and improved appetite; ASCO issued a rapid update supporting low-dose olanzapine"],
+          ["Mirtazapine", "15-30 mg at night", "Helps mood and sleep; a placebo-controlled trial did not show appetite benefit in cancer anorexia"],
+          ["Anamorelin (ghrelin agonist)", "100 mg daily", "Increases lean mass, not handgrip strength (ROMANA trials); approved in Japan only"],
+          ["Ponsegromab (anti-GDF-15)", "Investigational", "Phase 2 trial (NEJM 2024) showed weight gain in cancer cachexia with raised GDF-15"],
+          ["Cannabinoids, hydrazine, androgens, omega-3 alone", "Not recommended", "Insufficient or negative evidence (ASCO 2020)"]
+        ]
+      },
+      "list": [
+        "ASCO 2020 and ESMO 2021 cachexia guidelines: do not routinely offer enteral or parenteral nutrition to patients with advanced cancer and cachexia near the end of life; consider it when the gut is not usable and the patient would otherwise die of starvation rather than disease.",
+        "Enteral access (stent, feeding jejunostomy or gastrostomy) has a clear role earlier in oesophageal and head-and-neck cancer, common in the North-East, when dysphagia rather than cachexia limits intake."
+      ]
+    },
+    {
+      "h": "Hiccups",
+      "list": [
+        "Persistent hiccups last more than 48 hours; intractable more than a month. In advanced cancer the common causes are gastric distension, reflux, hepatomegaly or diaphragmatic irritation, uraemia, hyponatraemia, brainstem lesions and drugs (dexamethasone, benzodiazepines, chemotherapy).",
+        "Treat the cause: prokinetic and antiflatulent (metoclopramide 10 mg three times daily, simeticone), proton pump inhibitor, drain ascites, review steroids.",
+        "Physical manoeuvres (pharyngeal stimulation, breath-holding, sipping iced water) for short bouts.",
+        "Central suppression: baclofen 5-10 mg three times daily (best trial support; reduce dose in renal failure), gabapentin 300 mg up to three times daily, chlorpromazine 25 mg orally up to three times daily (licensed in some countries; hypotension and sedation), haloperidol 1.5-3 mg at night.",
+        "Refractory in the dying: midazolam infusion; phrenic nerve block is rarely needed."
+      ]
+    },
+    {
+      "h": "Mouth care",
+      "list": [
+        "Assess the mouth daily in every palliative inpatient: dryness, coating, candidiasis, ulcers, dentures, pain, ability to swallow.",
+        "Routine: soft toothbrush twice daily, rinsing with water or saline, moist lips, denture cleaning and removal at night.",
+        "**Dry mouth (xerostomia)**: review anticholinergic drugs and opioids, frequent sips, ice chips, sugar-free gum, saliva substitutes; pilocarpine 5 mg three times daily after head-and-neck radiotherapy if residual gland function.",
+        "**Oral candidiasis**: nystatin suspension four times daily or clotrimazole; fluconazole 50-100 mg daily for 7 days (150 mg single dose is also used) for extensive or oesophageal disease; clean dentures.",
+        "**Mucositis and painful ulcers**: benzydamine or saline mouthwash, topical lidocaine before meals, systemic opioid if severe; aciclovir for herpetic lesions.",
+        "**Halitosis and fungating oral tumours**: metronidazole orally or topically, regular cleaning.",
+        "**Drooling** (MND, head-and-neck cancer): glycopyrronium, hyoscine patch, amitriptyline, botulinum toxin to salivary glands.",
+        "In the dying, two-hourly mouth care by nurses or taught family members relieves thirst more reliably than intravenous fluids."
+      ]
+    },
+    {
+      "h": "Malignant ascites",
+      "p": [
+        "Common primaries are ovary, breast, colon, stomach and pancreas. Mechanisms include peritoneal carcinomatosis with increased vascular permeability, lymphatic obstruction, and portal hypertension from massive liver metastases. Symptoms are distension, pain, breathlessness, early satiety, nausea and leg oedema. Median survival once ascites develops is short (weeks to a few months) except in ovarian cancer."
+      ],
+      "list": [
+        "**Paracentesis**: ultrasound-guided; several litres (often up to 5 L or to dryness in non-cirrhotic malignant ascites) can be drained over hours; relief in about 90% but recurs within one to two weeks. Routine albumin replacement is not evidence-based in purely malignant ascites; consider it when there is portal hypertension or hypotension.",
+        "**Diuretics**: spironolactone 100-400 mg daily with or without furosemide; most useful when the serum-ascites albumin gradient is 1.1 g/dL or more. Monitor electrolytes and renal function.",
+        "**Tunnelled indwelling peritoneal catheter**: for those needing frequent paracentesis, allowing home drainage; infection risk is modest.",
+        "**Others**: peritoneovenous shunts are now rarely used; catumaxomab was approved in Europe for EpCAM-positive malignant ascites but is not in routine use; systemic or intraperitoneal therapy in chemosensitive disease such as ovarian cancer.",
+        "Symptomatic measures: opioid for capsular or stretch pain, prokinetic for the squashed-stomach syndrome, small frequent meals."
+      ]
+    }
+  ],
+  "pearls": [
+    "Metoclopramide plus hyoscine butylbromide is a pharmacological contradiction; say so if shown such a prescription.",
+    "Ondansetron is a poor choice for opioid-induced nausea because it constipates and does not address the mechanism.",
+    "Diarrhoea in a bed-bound patient on opioids is faecal impaction with overflow until proved otherwise.",
+    "In bowel obstruction the goal is vomiting no more than once or twice a day without a nasogastric tube, using a subcutaneous infusion.",
+    "Cachexia is not starvation: more calories do not reverse it, and that is the message for the family.",
+    "Know the Indian olanzapine cachexia trial from JIPMER; examiners like home-grown evidence."
+  ],
+  "guidelines": [
+    { "name": "Walsh D et al. 2016 updated MASCC/ESMO consensus recommendations: management of nausea and vomiting in advanced cancer", "year": "2017", "url": "https://mdanderson.elsevierpure.com/en/publications/2016-updated-masccesmo-consensus-recommendations-management-of-na/" },
+    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index: constipation, cachexia, diarrhoea)", "year": "current", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" },
+    { "name": "MASCC Palliative Care Study Group: guideline on management of malignant bowel obstruction (listed under study group publications)", "year": "2022", "url": "https://mascc.memberclicks.net/index.php?option=com_dailyplanetblog&tag=study-groups" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life (nausea, hydration)", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" }
+  ],
+  "videos": [
+    { "title": "Mechanism-based approach to nausea and vomiting in palliative care", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=nausea+vomiting+palliative+care+mechanism+based+antiemetic", "kind": "search" },
+    { "title": "Malignant bowel obstruction: medical management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=malignant+bowel+obstruction+palliative+medical+management+octreotide", "kind": "search" },
+    { "title": "Cancer cachexia: definition and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=cancer+cachexia+definition+management+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Oxford Textbook of Palliative Medicine: chapters on nausea and vomiting, constipation and diarrhoea, bowel obstruction, and anorexia-cachexia",
+    "Fearon K et al. Definition and classification of cancer cachexia: an international consensus. Lancet Oncol 2011",
+    "Sandhya L et al. Randomized double-blind placebo-controlled study of olanzapine for chemotherapy-related anorexia in locally advanced or metastatic gastric, hepatopancreaticobiliary and lung cancer. J Clin Oncol 2023",
+    "Roeland EJ et al. Management of cancer cachexia: ASCO guideline. J Clin Oncol 2020",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, gastrointestinal section"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you choose an antiemetic in a patient with advanced cancer?",
+      "framework": "Pathways and receptors, clinical patterns, drug per mechanism, prescribing principles, and a note on the evidence.",
+      "answer": [
+        "I start by identifying the likely cause from the pattern: gastric stasis, chemical or metabolic, raised intracranial pressure, vestibular, obstruction or anxiety, and I check drugs, bowels, calcium and renal function.",
+        "For gastric stasis I use metoclopramide 10 mg three times daily; for chemical causes including opioids, haloperidol 0.5-1.5 mg at night.",
+        "For raised intracranial pressure dexamethasone with an antihistamine antiemetic; for vestibular causes an antihistamine or antimuscarinic.",
+        "For chemotherapy or radiotherapy-related vomiting a 5-HT3 antagonist with dexamethasone.",
+        "If the cause is unclear or the first agent fails I switch to a broad-spectrum agent such as olanzapine 2.5-5 mg at night rather than stacking similar drugs.",
+        "I give the drug regularly, by a non-oral route if vomiting, review in 24-48 hours and avoid combining prokinetics with antimuscarinics.",
+        "The mechanistic approach is logical but not proven superior to empirical therapy; MASCC/ESMO 2016 suggests metoclopramide as first line in advanced cancer."
+      ],
+      "pitfalls": ["Ondansetron for everything", "Combining metoclopramide with hyoscine", "Ignoring constipation and hypercalcaemia"],
+      "followups": ["Which receptors does olanzapine block?", "What are the risks of metoclopramide?", "How would you give antiemetics at home if the patient cannot swallow?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 50-year-old woman with recurrent ovarian cancer and peritoneal disease has colicky pain, distension and faeculent vomiting. Surgeons say she is not a candidate for surgery. How will you manage her?",
+      "framework": "Confirm level and that surgery and stenting are excluded, set goals, then the subcutaneous infusion regimen, decompression, hydration and communication.",
+      "answer": [
+        "I confirm with CT that obstruction is multi-level and discuss with her that the aim is comfort and reducing vomiting, ideally without a nasogastric tube.",
+        "I stop stimulant laxatives and prokinetics because she has colic.",
+        "I start a continuous subcutaneous infusion with morphine for pain, hyoscine butylbromide 60-120 mg/24 h for colic and secretions, and haloperidol 2.5-5 mg/24 h for nausea.",
+        "If vomiting remains frequent I add octreotide 300-600 micrograms/24 h as a time-limited trial, and a proton pump inhibitor.",
+        "I give dexamethasone 8 mg daily for five days to see whether the obstruction partially resolves, and stop if it does not.",
+        "A nasogastric tube is used for large-volume vomiting short term; if she needs prolonged venting I refer for a venting gastrostomy.",
+        "I allow sips and food for pleasure, provide mouth care, consider subcutaneous fluids for thirst, and discuss prognosis, place of care and nutrition honestly with her and her family."
+      ],
+      "pitfalls": ["Leaving a nasogastric tube and IV fluids as the only plan", "Metoclopramide in complete obstruction with colic", "Not discussing goals"],
+      "followups": ["What is the evidence for octreotide?", "When would you consider parenteral nutrition?", "Which drugs are compatible in one syringe?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you prevent and treat opioid-induced constipation?",
+      "framework": "Mechanism, prevention, stepwise treatment, refractory options, what not to use.",
+      "answer": [
+        "Opioids act on enteric mu-receptors to reduce peristalsis and secretions and increase sphincter tone; tolerance does not develop.",
+        "I prescribe a laxative from the first opioid dose: senna 15-30 mg at night or bisacodyl, adding lactulose or macrogol if stools are hard.",
+        "I ask about bowel function at every visit, increase laxatives when I increase the opioid, and encourage fluids, mobility and privacy.",
+        "If there is no stool for three days I examine the rectum and use a suppository or enema, and exclude obstruction and impaction with overflow.",
+        "Bulk-forming laxatives are avoided because they worsen the problem with low fluid intake.",
+        "For refractory cases, a peripherally acting mu-opioid receptor antagonist such as methylnaltrexone or naloxegol reverses the gut effect without affecting analgesia; they are contraindicated in mechanical obstruction.",
+        "Switching to transdermal fentanyl is another option."
+      ],
+      "pitfalls": ["Waiting for constipation before prescribing", "Using fibre supplements"],
+      "followups": ["How do PAMORAs avoid reversing analgesia?", "How would you manage faecal impaction?", "What bowel regimen follows spinal cord compression?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "The daughter of a man with advanced oesophageal cancer and severe weight loss asks you to start intravenous nutrition because he is 'starving to death'. How do you respond?",
+      "framework": "Explore, explain cachexia versus starvation, separate dysphagia from cachexia, give what does help, and reach a plan.",
+      "answer": [
+        "I begin by acknowledging her distress and asking what she has noticed and what worries her most.",
+        "I clarify the clinical picture: is intake limited by dysphagia, which a stent or feeding tube can address, or by cachexia with loss of appetite despite a route for food?",
+        "If dysphagia is dominant and prognosis is more than a few weeks, I arrange stenting or enteral access rather than parenteral nutrition.",
+        "If this is refractory cachexia, I explain that the cancer changes metabolism so the body cannot use nutrition normally; extra calories do not rebuild muscle or prolong life and carry risks of infection, fluid overload and hospitalisation.",
+        "ASCO and ESMO guidelines advise against routine artificial nutrition in advanced cancer with cachexia near the end of life.",
+        "I offer what helps: treating mouth problems, nausea and constipation, small portions of favourite foods, a short steroid course or low-dose olanzapine for appetite, and permission to stop pressing him to eat.",
+        "I reassure her that caring can be shown in other ways, and I check his own wishes."
+      ],
+      "pitfalls": ["A flat refusal without explanation", "Missing treatable dysphagia", "Not involving the patient"],
+      "followups": ["How is cancer cachexia defined and staged?", "What did the JIPMER olanzapine trial show?", "When is parenteral nutrition justified in cancer?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with hepatocellular carcinoma has had hiccups for five days. How would you manage this?",
+      "framework": "Causes, simple measures, cause-directed therapy, central suppressants with doses and cautions.",
+      "answer": [
+        "Persistent hiccups are exhausting and interfere with eating and sleep, so they deserve active treatment.",
+        "Likely causes here are diaphragmatic irritation from hepatomegaly, gastric distension and compression, ascites, reflux, uraemia or electrolyte disturbance, and drugs such as steroids.",
+        "I check biochemistry, review drugs and examine for ascites.",
+        "I start metoclopramide 10 mg three times daily with an antiflatulent and a proton pump inhibitor, and drain tense ascites.",
+        "If hiccups persist I add baclofen 5 mg three times daily, increasing to 10 mg, with caution about sedation and encephalopathy in liver disease.",
+        "Alternatives are gabapentin, low-dose haloperidol or chlorpromazine 25 mg, watching for hypotension and sedation.",
+        "In the last days, if hiccups are refractory and distressing, a midazolam infusion is appropriate."
+      ],
+      "pitfalls": ["Chlorpromazine first without looking for a cause", "Ignoring hepatic encephalopathy risk with sedatives"],
+      "followups": ["What is the reflex arc of a hiccup?", "Which drugs can cause hiccups?", "Any role for a phrenic nerve block?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach ward nurses and family carers to give mouth care to a dying patient?",
+      "framework": "Why it matters, a simple protocol, problem-specific measures, and how you would check it is being done.",
+      "answer": [
+        "I explain that a dry, coated mouth is one of the commonest sources of discomfort in the last days and that mouth care relieves thirst better than a drip.",
+        "I demonstrate at the bedside: position on the side, inspect with a torch, clean teeth, gums and tongue with a soft brush or moist gauze, remove and clean dentures.",
+        "Moisten the mouth every one to two hours with water by spoon, spray or soaked gauze, and apply a lip moisturiser.",
+        "I show how to recognise white plaques of candidiasis and ulcers, and when to call the doctor for antifungal or analgesic treatment.",
+        "Family members are invited to do it; it gives them a caring role when feeding is no longer possible.",
+        "I avoid glycerine-lemon swabs, which dry the mucosa, and hard suction catheters.",
+        "I add mouth care to the nursing chart with a two-hourly tick and audit it on rounds."
+      ],
+      "pitfalls": ["Treating mouth care as a nursing triviality", "Not involving the family"],
+      "followups": ["How do you treat oral candidiasis?", "How do you manage drooling in MND?", "Does hydration relieve thirst in the dying?"]
+    }
+  ]
+}

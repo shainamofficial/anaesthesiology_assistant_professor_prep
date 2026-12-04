@@ -1,0 +1,265 @@
+{
+  "id": "pain-neuromodulation",
+  "domain": "pain",
+  "order": 25,
+  "title": "Neuromodulation: spinal cord, DRG and peripheral nerve stimulation, TENS and intrathecal pumps",
+  "priority": "should",
+  "summary": "Explain how spinal cord stimulation works, who should get it, how a trial and implant are done, how the newer waveforms differ, what complications to expect, and where the evidence is strong, weak or contested; then place DRG stimulation, peripheral nerve stimulation, TENS and intrathecal pumps in context.",
+  "highYield": [
+    "**SCS** grew out of the gate control theory (Melzack and Wall 1965); first implant by Shealy in 1967. Tonic stimulation activates dorsal column A-beta fibres, producing paraesthesia over the painful area and segmental inhibition of wide dynamic range neurones (GABA release), plus supraspinal effects; it also causes sympatholysis and microvascular dilation.",
+    "**Indications**: persistent spinal pain syndrome type 2 (failed back surgery) with predominant leg pain, **CRPS**, **painful diabetic neuropathy**, refractory neuropathic pain, refractory angina, non-reconstructable critical limb ischaemia. Poor for nociceptive pain, complete cord lesions and central pain.",
+    "**NICE TA159 (2008)**: SCS recommended for chronic neuropathic pain of at least 50 mm on a 100 mm VAS for 6 months or more despite conventional management, after a successful trial and multidisciplinary assessment; not recommended for ischaemic pain outside research.",
+    "**Selection**: specific neuropathic diagnosis, failed conservative care, no untreated psychiatric illness or substance misuse, realistic goals, no infection or coagulopathy, able to manage the device. Psychological assessment is standard (ASRA 2023 consensus on patient selection and trial stimulation).",
+    "**Trial**: percutaneous leads for about 3-10 days; success = **50% or greater pain relief** with functional gain. TRIAL-STIM (Eldabe, Pain 2020) found a screening trial gave no outcome advantage and was not cost-effective, so its necessity is debated.",
+    "**Lead level**: about **T8-T10** for low back and leg; C2-C7 for upper limb; T1-T2 for angina. 10 kHz leads are placed anatomically spanning T8-T11 (the T9-T10 disc) without paraesthesia mapping.",
+    "**Waveforms**: tonic (40-60 Hz, 200-500 microsecond pulse width, paraesthesia-based); **burst** (five 1 ms pulses at 500 Hz, repeated at 40 Hz; SUNBURST); **10 kHz high-frequency** (30 microsecond, paraesthesia-free; SENZA-RCT: about 80% versus 45-50% responders for back and leg pain versus tonic); **closed-loop ECAP-controlled** (EVOKE, Lancet Neurol 2020); differential target multiplexed.",
+    "**Complications**: hardware-related are commonest: **lead migration** (historically about 13%), lead fracture, IPG pocket pain; infection about 3-5%; dural puncture; rare epidural haematoma or cord injury; loss of efficacy and explantation over years.",
+    "**Controversy**: placebo-controlled crossover trial of burst SCS in post-surgical back pain (Hara, JAMA 2022) and Cochrane reviews (2021, 2023) found little or no benefit over placebo; proponents criticise design and programming.",
+    "**DRG stimulation**: ACCURATE (2017) superior to tonic SCS for lower-limb CRPS and causalgia. **TENS**: high-frequency low-intensity (gate) versus low-frequency high-intensity (endorphin-mediated, naloxone-reversible). **Intrathecal pumps**: PACC 2024 guidance; morphine and ziconotide are the approved analgesics; baclofen for spasticity."
+  ],
+  "deep": [
+    {
+      "h": "Mechanisms of spinal cord stimulation",
+      "list": [
+        "**Segmental**: epidural electrodes depolarise large myelinated dorsal column axons. Antidromic impulses enter dorsal horn collaterals and activate inhibitory interneurones, increasing **GABA** (acting on GABA-B) and reducing glutamate release, which damps hyperexcitable wide dynamic range neurones. Animal work also implicates acetylcholine, adenosine and serotonin.",
+        "**Supraspinal**: orthodromic dorsal column activity engages brainstem descending inhibition and modulates thalamocortical and limbic processing.",
+        "**Autonomic and vascular**: inhibition of sympathetic outflow and antidromic release of CGRP and nitric oxide cause peripheral vasodilation: the basis for use in limb ischaemia. In angina, SCS reduces ischaemic burden without masking infarction pain.",
+        "**Paraesthesia-free waveforms**: 10 kHz does not rely on dorsal column activation; proposed actions include direct inhibition of dorsal horn neurones and effects on glia. Burst is thought to engage the medial (affective) pain pathway in addition to the lateral system.",
+        "SCS works best for neuropathic pain with preserved dorsal column function; if vibration and proprioception are lost (complete deafferentation), paraesthesia cannot be generated and tonic SCS fails.",
+        "The epidural space contains a layer of CSF between electrode and cord; its thickness changes with posture (thickest in mid-thoracic region and when prone), altering delivered stimulation: the rationale for position-adaptive and **closed-loop** systems that measure evoked compound action potentials and adjust current in real time."
+      ]
+    },
+    {
+      "h": "Indications, selection and contraindications",
+      "table": {
+        "head": ["Indication", "Key evidence", "Comment"],
+        "rows": [
+          ["Persistent spinal pain syndrome type 2 (FBSS), leg-dominant", "North 2005 (SCS versus re-operation); PROCESS, Kumar 2007 (SCS plus medical management versus medical management: 48% versus 9% achieved 50% leg pain relief at 6 months)", "Back-dominant pain responds better to 10 kHz or newer waveforms (SENZA-RCT)"],
+          ["CRPS", "Kemler 2000, 2008", "Benefit attenuates by 5 years; DRG stimulation alternative for lower limb"],
+          ["Painful diabetic neuropathy", "de Vos 2014, Slangen 2014 (tonic); SENZA-PDN 2021 (10 kHz)", "Regulatory approvals followed; open-label trials"],
+          ["Non-surgical refractory back pain", "SENZA-NSRBP 2022 (10 kHz versus medical management)", "Open-label; expands indication to patients without previous surgery"],
+          ["Refractory angina", "ESBY trial (SCS versus CABG in high-risk patients) and small RCTs", "Reduces attacks and nitrate use; in European guidelines as an option"],
+          ["Critical limb ischaemia", "Cochrane review (Ubbink): modest improvement in limb salvage and pain", "Not supported by NICE outside research"]
+        ]
+      },
+      "list": [
+        "**Selection principles**: clear diagnosis; adequate trials of drugs, physiotherapy and appropriate interventions; multidisciplinary assessment including psychology (depression, catastrophising, unrealistic expectations, secondary gain predict poor outcome); patient understands that the aim is partial relief.",
+        "**Contraindications**: systemic or local infection, uncorrectable coagulopathy or inability to stop anticoagulants (SCS trial and implant are **high-risk** procedures in ASRA pain guidance), severe spinal stenosis at the lead level, untreated major psychiatric disorder or active substance misuse, inability to operate the device, pregnancy (relative), need for frequent MRI if the system is not MRI-conditional."
+      ]
+    },
+    {
+      "h": "Trial and implantation",
+      "list": [
+        "**Pre-operative**: MRI of the relevant spine to exclude stenosis at the entry and target levels; MRSA screening and decolonisation where practised; glycaemic control; stop antithrombotics per high-risk guidance; prophylactic antibiotic (weight-based cefazolin) within 60 minutes of incision.",
+        "**Percutaneous trial**: prone, local anaesthesia with light sedation so the patient can report paraesthesia; 14G Tuohy needle, shallow paramedian approach entering the epidural space at about T12-L2 for thoracic leads; loss of resistance; lead steered in the dorsal midline epidural space under AP and lateral fluoroscopy to T8-T10; on-table testing to cover the painful area (not needed for anatomically placed 10 kHz); leads secured, external pulse generator for 3-10 days.",
+        "**Trial types**: temporary percutaneous (leads removed after trial and new leads placed at implant) versus 'permanent' tunnelled trial (leads anchored and externalised by extension, reused at implant: one fewer lead placement but more infection risk).",
+        "**Success**: at least 50% pain reduction, improved function or sleep, reduced analgesics, patient wishes to proceed.",
+        "**Implant**: leads anchored to supraspinous fascia with strain-relief loops, tunnelled to an implantable pulse generator (IPG) pocket in the buttock, flank or abdomen. Rechargeable IPGs last roughly a decade; primary-cell IPGs are replaced when depleted. **Surgical paddle leads** via laminotomy are placed by a spine surgeon: lower migration and more efficient unidirectional current, at the cost of more invasive surgery.",
+        "**Anaesthetic considerations for a patient with an SCS**: switch the device off; use bipolar diathermy or keep the monopolar pad away from the system; neuraxial anaesthesia is possible below or away from the leads with imaging review but risks lead damage and infection; MRI only if the whole system is MR-conditional under stated conditions; external defibrillation is not contraindicated; interrogate the device afterwards. Obstetric neuraxial block has been reported safely with leads above the insertion level."
+      ]
+    },
+    {
+      "h": "Waveforms and programming",
+      "table": {
+        "head": ["Waveform", "Parameters", "Paraesthesia", "Key trial"],
+        "rows": [
+          ["Conventional tonic", "40-60 Hz, pulse width 200-500 microseconds, amplitude titrated to comfortable paraesthesia", "Yes; must overlap the pain", "PROCESS, Kemler"],
+          ["Burst (DeRidder)", "Bursts of five pulses at 500 Hz delivered 40 times per second, passive charge balance", "No or minimal", "SUNBURST 2018: non-inferior and superior to tonic in crossover"],
+          ["High-frequency 10 kHz", "10,000 Hz, 30 microseconds, low amplitude, anatomical lead placement", "None", "SENZA-RCT (Kapural 2015, 24-month follow-up 2016): superior to tonic for back and leg pain"],
+          ["Closed-loop (ECAP-controlled)", "Tonic-range stimulation with real-time feedback keeping neural recruitment in a target window", "Yes, stable", "EVOKE (Mekhail 2020): double-blind RCT, more responders than open-loop"],
+          ["Differential target multiplexed", "Multiplexed signals intended to modulate neurones and glia", "No", "RCT versus tonic for back pain (Fishman 2021)"]
+        ]
+      },
+      "p": [
+        "Onset differs: tonic works immediately; 10 kHz may take a day or more, so trials are longer. Paraesthesia-free modes allow sham-controlled trial designs, which is how the negative Hara study was possible. Most pivotal waveform trials were industry-sponsored and compared one device with another rather than with placebo."
+      ]
+    },
+    {
+      "h": "Complications and long-term issues",
+      "table": {
+        "head": ["Category", "Complication", "Notes"],
+        "rows": [
+          ["Hardware", "Lead migration; lead fracture or disconnection; IPG failure; battery depletion", "Migration presents as loss or shift of coverage: reprogram, X-ray, revise. Systematic reviews (Cameron 2004) put migration about 13% and breakage about 9%; lower with modern anchors"],
+          ["Biological", "Infection (about 3-5%, usually IPG pocket); seroma; pocket or lead-site pain; wound dehiscence; allergic reaction to components", "Deep infection usually requires explantation; epidural abscess is rare"],
+          ["Neuraxial", "Dural puncture and headache; epidural haematoma; nerve root or cord injury", "Serious neurological injury is rare (well under 1%); higher with paddle leads"],
+          ["Therapy", "Unwanted stimulation (ribs, abdomen), positional variation, **loss of efficacy (habituation)**", "Explant rates of the order of 10-25% over several years in registries, most for inadequate pain relief"],
+          ["Other", "MRI restriction, interaction with diathermy, airport and theft detectors; charging burden", "Check manufacturer conditions"]
+        ]
+      },
+      "p": [
+        "Infection prevention bundle: pre-operative chlorhexidine wash, antibiotic prophylaxis, strict asepsis with double gloving, minimise operating time and traffic, haemostasis, occlusive dressing, limit trial duration."
+      ]
+    },
+    {
+      "h": "The evidence debate",
+      "list": [
+        "**For**: multiple RCTs against conventional management or re-operation show more responders, better function and quality of life, and health-economic models show cost-effectiveness over several years (basis of NICE TA159).",
+        "**Against**: almost all were open-label with subjective outcomes and industry funding. A Cochrane review of implanted spinal neuromodulation (O'Connell 2021) found very low to low certainty evidence of benefit versus placebo, and a Cochrane review for low back pain (Traeger 2023) concluded SCS probably does not have sustained clinical benefits that outweigh costs and risks. The Norwegian placebo-controlled crossover trial (Hara et al., JAMA 2022) found burst SCS no better than placebo stimulation for disability in post-surgical radicular pain.",
+        "**Rebuttals**: short crossover periods, sub-threshold programming not reflecting practice, selection of studies, and exclusion of comparative-effectiveness evidence.",
+        "A balanced position: SCS is an option of last resort for well-selected neuropathic pain after multidisciplinary assessment, with an honest discussion of uncertain long-term benefit, device complications and cost; outcomes should be tracked in a registry.",
+        "India: devices cost several lakh rupees, insurance and public funding are limited, and few centres implant; the realistic institutional role is careful selection, shared care with an implanting centre, and management of patients who present for unrelated anaesthesia."
+      ]
+    },
+    {
+      "h": "DRG and peripheral nerve stimulation",
+      "list": [
+        "**DRG stimulation**: leads are steered through the epidural space into the foramen to lie over the ganglion. Little CSF surrounds the DRG, so energy requirements are low and stimulation is posture-stable and dermatome-specific; it reaches areas hard to cover with SCS (foot, groin, knee).",
+        "**ACCURATE** (Deer et al., Pain 2017): 152 patients with lower-limb CRPS or causalgia; 50% or greater relief at 3 months in 81.2% with DRG versus 55.7% with tonic SCS. Procedure- and device-related adverse events were more frequent with DRG, and post-market reports describe lead fractures and nerve root irritation.",
+        "Other uses: post-surgical groin pain, post-amputation pain, focal neuropathic pain.",
+        "**Peripheral nerve stimulation (PNS)**: electrodes adjacent to a named nerve (occipital, suprascapular, axillary, median, sciatic, genicular). Modern percutaneous systems are placed under ultrasound; some are temporary 60-day implants with benefit outlasting removal in RCTs for post-amputation pain and shoulder pain; others are permanent with external or implanted power.",
+        "**Occipital nerve stimulation** for refractory chronic cluster headache and occipital neuralgia; **sacral neuromodulation** for bladder and pelvic pain syndromes; **peripheral nerve field stimulation** for axial back pain.",
+        "**Brain stimulation**: repetitive TMS of motor cortex (now in NeuPSIG 2025 as third line), motor cortex stimulation and deep brain stimulation for refractory central pain."
+      ]
+    },
+    {
+      "h": "TENS",
+      "list": [
+        "**Conventional (high-frequency, low-intensity)**: 50-100 Hz, pulse width 50-200 microseconds, strong but comfortable tingling without muscle contraction; activates A-beta fibres (gate control); rapid onset, short carry-over; electrodes over the painful dermatome or nerve.",
+        "**Acupuncture-like (low-frequency, high-intensity)**: 2-4 Hz, longer pulse width, visible muscle twitches; activates A-delta and muscle afferents with release of endogenous opioids (partly naloxone-reversible); slower onset, longer after-effect.",
+        "**Burst and brief-intense modes** also exist. Tolerance develops with repeated identical use; varying frequency and intensity counters it.",
+        "**Contraindications and cautions**: cardiac pacemaker or ICD (possible interference, especially with electrodes on the chest), over the carotid sinus or anterior neck, over the pregnant uterus (labour TENS on the back is accepted), epilepsy (head and neck placement), broken or anaesthetic skin, over malignancy by convention.",
+        "**Evidence**: individual Cochrane reviews are mostly inconclusive because of small, heterogeneous trials and inadequate dosing; a large 2022 meta-analysis (Johnson et al., 'meta-TENS') found moderate-certainty evidence that pain intensity is lower during or immediately after TENS than placebo. It is cheap, safe, self-administered and suits Indian settings."
+      ]
+    },
+    {
+      "h": "Intrathecal drug delivery in non-cancer pain and spasticity",
+      "list": [
+        "Indications: refractory nociceptive or mixed pain not amenable to stimulation (for example multi-level spinal pain), and severe spasticity (intrathecal baclofen for cerebral palsy, spinal cord injury, MS).",
+        "A trial (bolus or catheter infusion) precedes implantation of a programmable pump with catheter tip near the relevant spinal level.",
+        "**PACC 2024** (Deer et al., Neuromodulation): guidance on patient selection, trialling, drug choice and safety for chronic non-cancer pain; morphine and ziconotide are the approved first-line monotherapies, with lowest effective dose and concentration to reduce granuloma risk; fentanyl, hydromorphone, bupivacaine and clonidine as alternatives or adjuncts.",
+        "Hazards: respiratory depression after initiation or refill, refill pocket-fill, granuloma, hormonal suppression, catheter complications, **baclofen withdrawal** (pruritus, hyperthermia, rebound spasticity, rhabdomyolysis, multi-organ failure: an emergency treated with baclofen replacement, benzodiazepines and supportive care).",
+        "Long-term intrathecal opioids for non-cancer pain carry the same concerns as systemic opioids (tolerance, endocrine effects) and are used sparingly. See the cancer interventions topic for cancer-specific use."
+      ]
+    }
+  ],
+  "pearls": [
+    "SCS is for neuropathic pain with intact dorsal columns; it does not work for nociceptive pain or complete cord transection.",
+    "T8-T10 for the leg and back; the lead tip level is several segments above the dermatome because of cord-vertebral mismatch.",
+    "If asked for the commonest complication say 'lead migration', then infection.",
+    "Know one positive (PROCESS or SENZA-RCT) and one negative (Hara 2022 or Cochrane 2023) reference and be able to critique both.",
+    "10 kHz and burst are paraesthesia-free, so on-table paraesthesia mapping is unnecessary and the patient can be more deeply sedated; anatomical placement is used.",
+    "Intrathecal baclofen withdrawal is a life-threatening emergency: any pump patient with fever, rigidity and itching needs the pump interrogated.",
+    "TENS over a pacemaker is the classic contraindication question."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Evidence-based consensus guidelines on patient selection and trial stimulation for spinal cord stimulation therapy for chronic non-cancer pain", "year": "2023", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2023/03/31/evidence-based-consensus-guidelines-on-patient-selection-and-trial-stimulation-for-spinal-cord-stimulation-therapy-for-chronic-non-cancer-pain" },
+    { "name": "Polyanalgesic Consensus Conference (PACC): Intrathecal drug delivery guidance on safety and therapy optimization when treating chronic noncancer pain (Neuromodulation)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38752946/" },
+    { "name": "ASRA and partner societies: Interventional spine and pain procedures in patients on antiplatelet and anticoagulant medications, second edition (SCS is high risk)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29278603/" },
+    { "name": "NeuPSIG revised recommendations including non-invasive neuromodulation (rTMS third line)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40252663/" }
+  ],
+  "videos": [
+    { "title": "Spinal cord stimulator trial lead placement technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=spinal+cord+stimulator+trial+percutaneous+lead+placement+fluoroscopy+technique", "kind": "search" },
+    { "title": "Spinal cord stimulation mechanisms and waveforms lecture (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=spinal+cord+stimulation+mechanisms+waveforms+burst+10+kHz+closed+loop+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "StatPearls (NCBI Bookshelf): Spinal Cord Stimulation",
+    "ASRA Pain Medicine news article: Spinal cord and peripheral nerve stimulation techniques for neuropathic pain in cancer (asra.com)",
+    "Kumar K et al. PROCESS trial. Pain 2007; Kapural L et al. SENZA-RCT. Anesthesiology 2015; Hara S et al. JAMA 2022",
+    "Bonica's Management of Pain: chapters on spinal cord stimulation and intrathecal drug delivery",
+    "BJA Education: article on spinal cord stimulation; Johnson MI et al. meta-TENS, BMJ Open 2022"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How does spinal cord stimulation relieve pain?",
+      "framework": "History and gate theory, segmental neurochemistry, supraspinal, vascular, then how newer waveforms differ.",
+      "answer": [
+        "SCS was developed from the gate control theory: activating large A-beta fibres inhibits transmission from small nociceptive fibres in the dorsal horn.",
+        "Epidural electrodes depolarise dorsal column axons; antidromic impulses activate inhibitory interneurones, releasing GABA and reducing glutamate, which suppresses hyperexcitable wide dynamic range neurones.",
+        "Orthodromic conduction produces the paraesthesia and engages descending inhibitory pathways from the brainstem.",
+        "It reduces sympathetic outflow and causes antidromic vasodilation through CGRP and nitric oxide, explaining benefit in ischaemic pain and angina.",
+        "These mechanisms apply to tonic stimulation; 10 kHz and burst are paraesthesia-free and are thought to act directly on dorsal horn neurones and, for burst, on affective pathways.",
+        "It therefore works for neuropathic pain with preserved dorsal column function and poorly for nociceptive or complete deafferentation pain.",
+        "Closed-loop systems measure evoked compound action potentials to keep the dose constant as the cord moves within the CSF."
+      ],
+      "pitfalls": ["Stopping at 'gate control theory'", "Claiming it works by releasing endorphins"],
+      "followups": ["Why does stimulation intensity change when the patient lies down?", "Is SCS analgesia reversed by naloxone?", "Why does SCS fail in complete spinal cord injury?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 50-year-old teacher with burning leg pain 3 years after L4-5 discectomy, no surgical target on MRI, has failed gabapentinoids, duloxetine, physiotherapy and two epidurals. She asks about a spinal cord stimulator she read about. How do you counsel and assess her?",
+      "framework": "Suitability, assessment, honest evidence, process, risks, cost, alternatives.",
+      "answer": [
+        "She has persistent spinal pain syndrome type 2 with leg-dominant neuropathic pain, the indication with the best trial support.",
+        "I confirm adequate conservative treatment, review MRI for stenosis at the proposed lead level, and arrange psychological assessment for mood, catastrophising and expectations.",
+        "I explain the evidence honestly: in PROCESS about half of patients achieved 50% leg pain relief versus under 10% with medical care alone, but recent placebo-controlled work and Cochrane reviews question the size of the true effect.",
+        "The goal is partial relief and better function, not cure, and about one in five have the device removed over the years.",
+        "Process: a 7-10 day percutaneous trial under local anaesthetic; if she has at least 50% relief and functional gain, permanent implant with a pulse generator.",
+        "Risks: lead migration, infection needing removal, pocket pain, dural puncture, very rarely neurological injury; MRI restrictions and lifelong follow-up.",
+        "Cost is substantial in India and I would refer her to an implanting centre while continuing rehabilitation; alternatives include continued multidisciplinary care and pulsed RF of the DRG."
+      ],
+      "pitfalls": ["Overselling the device", "Skipping psychological assessment", "Ignoring cost"],
+      "followups": ["Is a trial mandatory?", "Which waveform would you choose for her?", "She needs an MRI brain two years later; what do you advise?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Is spinal cord stimulation evidence-based? Tell me about the recent controversy.",
+      "framework": "Supporting trials, the negative placebo-controlled evidence, critiques of both, your conclusion.",
+      "answer": [
+        "Supporting evidence comes from randomised trials against conventional care: North 2005 and PROCESS 2007 for failed back surgery, Kemler 2000 for CRPS, SENZA-RCT 2015 for 10 kHz versus tonic, and SENZA-PDN 2021 for diabetic neuropathy.",
+        "Their weakness is open-label design with subjective outcomes and industry sponsorship.",
+        "Because paraesthesia-free waveforms allow blinding, placebo-controlled trials became possible: the Norwegian crossover trial by Hara in JAMA 2022 found burst stimulation no better than placebo for disability.",
+        "Cochrane reviews in 2021 and 2023 concluded that evidence of benefit over placebo is low certainty and that SCS probably lacks sustained benefit in low back pain.",
+        "Neuromodulation societies responded that the crossover periods were short, programming was not optimised, and comparative-effectiveness trials were discounted.",
+        "The EVOKE trial is a rare double-blind RCT, showing closed-loop superior to open-loop, though that is a device-versus-device comparison.",
+        "My conclusion is that SCS helps some carefully selected neuropathic pain patients, that the average effect over placebo is smaller than early trials implied, and that it should be offered within multidisciplinary care with registry follow-up."
+      ],
+      "pitfalls": ["Quoting only industry trials", "Declaring SCS useless on the basis of one crossover trial"],
+      "followups": ["How would you design a fair sham-controlled SCS trial?", "What did TRIAL-STIM show?", "How does this compare with the BMJ 2025 spinal injection guideline debate?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A patient with a thoracic spinal cord stimulator is listed for laparoscopic cholecystectomy. What are your concerns?",
+      "framework": "Pre-operative information, device handling, diathermy, positioning, anaesthetic technique, post-operative.",
+      "answer": [
+        "Pre-operatively I find out the make and model, lead level, IPG site, whether it is MR-conditional, and I ask the patient to bring the controller; I examine the IPG site relative to port positions.",
+        "The device is switched off before induction to avoid unintended stimulation and interaction with diathermy.",
+        "Diathermy: bipolar is preferred; if monopolar is essential, use the lowest power, short bursts, and place the return pad so that the current path is away from the IPG and leads.",
+        "General anaesthesia is standard here; I avoid pressure on the IPG during positioning and pad it.",
+        "Antibiotic prophylaxis as per surgical protocol; meticulous asepsis since haematogenous seeding of the device is a concern.",
+        "External defibrillation is not contraindicated if needed; ECG artefact from the device disappears once it is off.",
+        "Post-operatively the device is switched on and checked; persistent malfunction needs the pain team or company technician. Multimodal analgesia, remembering that such patients often have chronic pain and opioid tolerance."
+      ],
+      "pitfalls": ["Leaving the stimulator on", "Monopolar pad placed over the IPG", "Not planning post-operative interrogation"],
+      "followups": ["Could you give this patient a spinal anaesthetic for another operation?", "What about a parturient with an SCS requesting an epidural?", "Can she have an MRI?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is TENS? What are the modes, contraindications and evidence?",
+      "framework": "Definition, two main modes with mechanisms, practical use, contraindications, evidence.",
+      "answer": [
+        "Transcutaneous electrical nerve stimulation delivers pulsed current through skin electrodes to activate peripheral nerves for analgesia.",
+        "Conventional TENS uses high frequency, about 50-100 Hz, at low intensity giving comfortable tingling; it activates A-beta fibres and closes the gate; onset is fast and relief stops soon after it is switched off.",
+        "Acupuncture-like TENS uses low frequency, 2-4 Hz, at high intensity producing muscle twitches; it recruits A-delta afferents and releases endogenous opioids; it is partly naloxone-reversible and has a longer after-effect.",
+        "Electrodes are placed over the painful area, the supplying nerve or the dermatome, on intact normally sensate skin.",
+        "Contraindications: pacemakers and ICDs, over the carotid sinus or anterior neck, over a pregnant abdomen, on broken or insensate skin, and care in epilepsy.",
+        "Evidence is mixed because trials are small; a 2022 meta-analysis found moderate-certainty evidence of pain reduction during use.",
+        "It is safe, cheap and patient-controlled, so I use it as an adjunct in musculoskeletal pain, neuropathic pain and labour."
+      ],
+      "pitfalls": ["Confusing the two modes", "Forgetting the pacemaker contraindication"],
+      "followups": ["Why does tolerance develop to TENS?", "How would you instruct a patient to use it at home?", "What is the difference between TENS and interferential therapy?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is dorsal root ganglion stimulation and when would you prefer it to conventional spinal cord stimulation?",
+      "framework": "Anatomy and technique, why it differs physiologically, indications, ACCURATE, drawbacks.",
+      "answer": [
+        "DRG stimulation places a lead through the epidural space into the intervertebral foramen so that the contacts lie over the dorsal root ganglion.",
+        "The DRG has little surrounding CSF, so low currents are needed and stimulation does not vary with posture; it modulates the primary afferent cell bodies, giving focal dermatomal coverage.",
+        "It is preferred for focal neuropathic pain in areas difficult to cover with dorsal column stimulation: the foot, knee, groin and pelvis.",
+        "The pivotal ACCURATE trial in lower-limb CRPS and causalgia showed about 81% responders with DRG stimulation versus about 56% with tonic SCS at 3 months, maintained at a year.",
+        "Other uses are post-herniorrhaphy pain, post-amputation pain and painful mononeuropathies.",
+        "Drawbacks are a technically harder implant, more procedure-related events in the trial, reports of lead fracture and migration, and limited availability.",
+        "It is not for widespread or bilateral multi-dermatomal pain, where SCS is simpler."
+      ],
+      "pitfalls": ["Describing DRG stimulation as a peripheral nerve stimulator", "Not knowing the ACCURATE comparator was tonic SCS"],
+      "followups": ["At which levels would you place leads for foot pain?", "How does pulsed RF of the DRG differ?", "What complications are specific to the foraminal approach?"]
+    }
+  ]
+}

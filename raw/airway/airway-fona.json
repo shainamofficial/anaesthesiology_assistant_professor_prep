@@ -1,0 +1,318 @@
+{
+  "id": "airway-fona",
+  "domain": "airway",
+  "order": 10,
+  "title": "Front-of-neck access and the cannot intubate, cannot oxygenate emergency",
+  "priority": "must",
+  "summary": "Describe when and how to perform emergency front-of-neck access, why scalpel techniques replaced cannula techniques, the hazards of jet ventilation, and how to keep a department trained for an event most anaesthetists will never meet.",
+  "highYield": [
+    "CICO is rare (NAP4 estimates for emergency surgical airway in the order of 1 in 12,500 to 1 in 50,000 general anaesthetics) but outcome depends on **early decision**; delay, not technique, is the usual failure.",
+    "**DAS 2025 Plan D**: scalpel-bougie-tube; **number 10 blade, bougie, size 6.0 cuffed tube**; full neuromuscular block; maximal neck extension; oxygen to the upper airway throughout; **vertical midline incision as the default** unless the membrane was confidently identified beforehand.",
+    "**AIDAA 2025**: trigger is **complete ventilation failure** (even if SpO2 is maintained); preferred technique is surgical **stab-twist-bougie-tube** after a laryngeal handshake; needle or wide-bore cannula techniques allowed if equipment and experience exist.",
+    "**NAP4**: cannula cricothyroidotomy by anaesthetists failed in about **60%**; surgical airways almost always succeeded. This drove the change to scalpel techniques in 2015.",
+    "Narrow-bore cannula needs a **high-pressure source** and a **patent upper airway for exhalation**; it gives oxygenation, not reliable ventilation, and no airway protection. Risks: barotrauma, pneumothorax, surgical emphysema, kinking and displacement.",
+    "A cuffed tube in the trachea allows normal ventilation with standard equipment, capnographic confirmation and protection from aspiration.",
+    "**Cricothyroid membrane**: about 1 cm high in adults; vessels in the upper third; palpation fails often in obese women; ultrasound (TACA, string of pearls) is more accurate and should be done before induction when difficulty is anticipated.",
+    "**Priming**: eFONA kit to the bedside when intubation fails; kit opened and operator named when the supraglottic airway fails; no fetching at the moment of CICO.",
+    "**Children**: the membrane is too small for adult techniques in young children; guidance differs by age. Cross-refer to the paediatric airway topic.",
+    "Skills decay within months; DAS 2025 recommends regular eFONA training for all airway managers and review of every eFONA at morbidity meetings; psychological support is a formal recommendation."
+  ],
+  "deep": [
+    {
+      "h": "Terminology, incidence and the decision",
+      "p": [
+        "Front-of-neck access (FONA) covers cricothyroidotomy and tracheostomy by any technique; eFONA is its emergency use. DAS and ASA speak of CICO or 'cannot intubate, cannot ventilate'; AIDAA uses 'complete ventilation failure' leading to 'emergency cricothyroidotomy'; CAFG uses 'cannot ventilate, cannot oxygenate'.",
+        "The event is uncommon in elective anaesthesia and more frequent in emergency departments, ICUs and head and neck surgery. NAP4 collected 58 emergency surgical airway attempts in anaesthesia in a year across the UK. In audits and closed-claims analyses the consistent findings are late recognition, repeated intubation attempts, and proceeding only after cardiac arrest or profound hypoxia."
+      ],
+      "list": [
+        "**Trigger**: failure of best attempts at tracheal intubation, supraglottic airway and facemask (after full neuromuscular block), declared aloud. Do not wait for bradycardia.",
+        "**Capnography, not saturation, defines failure of ventilation.** AIDAA 2025 makes this explicit.",
+        "**Neuromuscular block**: give a full dose before eFONA (DAS 2025). It removes laryngospasm and movement and may itself restore mask ventilation. If sugammadex has been given, rocuronium and vecuronium will be ineffective, so use suxamethonium or a benzylisoquinolinium.",
+        "**Waking the patient** is not a realistic option once CICO exists; sugammadex reversal takes minutes, does not guarantee a patent airway and may convert a paralysed, obstructed airway into a struggling, obstructed one. AIDAA 2025 mentions it only as a possible adjunct that must not delay cricothyroidotomy.",
+        "**Who**: the most appropriate trained person present. An ENT or general surgeon scrubbed in theatre may be best; otherwise the anaesthesiologist. Decide during priming.",
+        "**Predicted difficult FONA** (obesity, radiotherapy, tumour, haematoma, previous neck surgery, fixed flexion): this should have steered the patient towards an awake technique, and the membrane should be marked with ultrasound."
+      ]
+    },
+    {
+      "h": "Scalpel-bougie-tube: the DAS technique",
+      "list": [
+        "**Equipment**: scalpel with number 10 blade (broad, so the incision is wide enough for the tube), bougie with coude tip, size 6.0 mm cuffed tracheal tube (outer diameter about 8 mm), 10 mL syringe, suction. Pre-packed together.",
+        "**Position**: maximal neck extension, pillow under the shoulders or head dropped; operator on the patient's left if right-handed.",
+        "**Oxygen** continued to the upper airway by supraglottic device, mask or nasal cannula; an assistant keeps trying to ventilate.",
+        "**Laryngeal handshake** with the non-dominant hand to identify midline and stabilise the larynx.",
+        "**Vertical technique (default in DAS 2025)**: midline vertical skin incision up to 8 cm, caudad to cephalad; blunt dissection with the fingers of both hands down to the larynx; stabilise it and identify the membrane with the index finger.",
+        "**Stab**: transverse stab through the cricothyroid membrane with the cutting edge towards you; keep the scalpel perpendicular; rotate it 90 degrees so the sharp edge points towards the feet.",
+        "**Swap hands**; gentle lateral traction on the scalpel towards you, handle vertical, to open a triangular channel.",
+        "**Bougie**: slide the coude tip down the side of the blade into the trachea; rotate to align with the trachea; advance gently 10 to 15 cm; clicks or hold-up are not sought. Remove the scalpel.",
+        "**Tube**: railroad the lubricated 6.0 tube over the bougie, rotating it as it passes the skin; avoid over-insertion (bronchial intubation); remove the bougie; inflate the cuff.",
+        "**Confirm** with waveform capnography; ventilate with 100% oxygen; secure the tube.",
+        "**Transverse stab without skin incision** (DAS 2015 for a palpable membrane) remains acceptable where the membrane has been confidently identified or marked; DAS 2025 removed the choice from the moment of crisis.",
+        "**If it fails**: extend the incision, dissect more, reposition, change operator, use a smaller tube. More than one attempt may be needed."
+      ]
+    },
+    {
+      "h": "Variants and other surgical techniques",
+      "table": {
+        "head": ["Technique", "Description", "Comment"],
+        "rows": [
+          ["Stab-twist-bougie-tube (AIDAA 2025)", "Laryngeal handshake; horizontal stab through skin and membrane; rotate blade 90 degrees caudally; pull towards the operator; bougie 7 to 10 cm; size 6 cuffed tube until the cuff just disappears", "Same principle as DAS; chosen for universally available equipment"],
+          ["Scalpel-finger-bougie (vertical incision)", "Vertical incision, finger dissection and palpation of the membrane, then stab and bougie", "For impalpable anatomy; now the DAS 2025 default"],
+          ["Rapid four-step technique (Brofeldt)", "Palpate; horizontal stab; caudal traction on the cricoid with a tracheal hook; intubate", "Fast; needs a hook; risk of cricoid injury"],
+          ["Standard open cricothyroidotomy", "Vertical skin incision, horizontal membrane incision, tracheal hook and dilator, tracheostomy tube", "Surgical teaching; slower; more instruments"],
+          ["Seldinger kits (for example Melker)", "Needle, wire, dilator and cuffed airway over the wire", "Familiar to anaesthetists but slower with more steps and more failure in studies; wire kinking"],
+          ["Cannula-over-trocar wide-bore kits (for example Quicktrach)", "Preassembled device inserted in one movement, 4 mm or larger internal diameter, some cuffed", "Allows conventional ventilation; force required risks posterior wall injury; cost and availability"],
+          ["Emergency tracheostomy", "Surgical airway below the cricoid", "Slower and more vascular; reserved for surgeons, laryngeal pathology or trauma at the cricothyroid level, and small children"]
+        ]
+      },
+      "list": [
+        "Tube choice: a 6.0 tracheal tube is preferred to a tracheostomy tube of the same nominal size because tracheostomy tubes have a larger outer diameter and a fixed curve. Correspondence after DAS 2025 has argued for considering smaller tubes given membrane dimensions, particularly in women; the guideline recommends 6.0."
+      ]
+    },
+    {
+      "h": "Cannula techniques and jet ventilation",
+      "p": [
+        "A 13 or 14 G kink-resistant cannula (for example Ravussin) is inserted through the cricothyroid membrane with a syringe attached, aspirating air, directed caudally, and the needle removed. Oxygen must then be driven through a very high resistance."
+      ],
+      "list": [
+        "**Driving source**: a pressure-regulated manual jet injector (Manujet) connected to pipeline or cylinder at an adjustable 0.5 to 4 bar, starting low; or a flow-regulated device (Rapid-O2 type insufflator from a 15 L/min flowmeter); or an ejector device with active expiration (Ventrain). Improvised three-way tap and tubing systems on an anaesthetic machine common gas outlet do not generate adequate flow reliably and are not recommended.",
+        "**Exhalation is passive through the upper airway**, not the cannula. In complete upper airway obstruction every breath stacks: pressure rises until barotrauma occurs. Keep the airway open (supraglottic device, jaw thrust), watch the chest fall, and use long expiratory pauses.",
+        "**Ventrain** applies suction during expiration through the same cannula (Bernoulli principle), allowing minute ventilation through a narrow lumen even with an obstructed upper airway; evidence is from bench, animal and case reports.",
+        "**Complications**: failure to cannulate, kinking, displacement into tissues with massive surgical emphysema that then obliterates landmarks for a surgical airway, pneumothorax and pneumomediastinum, hypercapnia, no protection from aspiration, and need for early conversion.",
+        "**NAP4**: about 60% failure of cannula cricothyroidotomy performed by anaesthetists, from misplacement, kinking, dislodgement and equipment problems.",
+        "**Where it retains a role**: young children (membrane too small for scalpel-bougie-tube; see paediatric guidance), elective transtracheal oxygenation before induction in anticipated critical airways by experienced teams, and departments that have chosen and intensively trained in it. ASA 2022 lists needle cricothyrotomy with a pressure-regulated device as an option; AIDAA 2025 permits it where equipment and experience exist.",
+        "After a failed cannula attempt, convert immediately to a scalpel technique; a cannula in situ can serve as a marker."
+      ]
+    },
+    {
+      "h": "Finding the membrane: palpation and ultrasound",
+      "list": [
+        "**Palpation**: laryngeal handshake with the neck extended. Accuracy in studies is poor, particularly in obese women, where correct identification may be well under half.",
+        "**Ultrasound, transverse (TACA)**: linear probe transverse on the neck. **T**hyroid cartilage appears as a hyperechoic triangle; move caudally to the **A**irline (the bright air-mucosa interface of the membrane with reverberation); then the **C**ricoid, a hypoechoic horseshoe; then **A**irline again by moving back up; mark the centre.",
+        "**Ultrasound, longitudinal ('string of pearls')**: probe sagittal in the midline; tracheal rings appear as a row of hypoechoic beads on a bright airline; the larger, more anterior bead is the cricoid; the membrane lies between it and the thyroid cartilage. A needle slid under the probe casts a shadow to mark the level.",
+        "Ultrasound takes under a minute in trained hands and is for **pre-induction marking**, not for use once CICO has been declared. DAS 2025 recommends marking with the neck extended when difficult airway management is anticipated.",
+        "Also look for overlying vessels and the thyroid isthmus, and measure depth in the obese neck.",
+        "Cross-refer to the airway ultrasound topic for technique."
+      ]
+    },
+    {
+      "h": "Paediatric considerations",
+      "list": [
+        "In infants and small children the cricothyroid membrane is only a few millimetres high, the larynx is soft, mobile and high, and the hyoid overlaps the thyroid cartilage; identification by palpation is unreliable.",
+        "Passing a tube through the membrane is not feasible in small children, and cricoid injury leads to subglottic stenosis.",
+        "CICO in children is rarer and usually functional (laryngospasm, inadequate depth, gastric distension); treating these with neuromuscular block, depth and decompression resolves most.",
+        "The APA/DAS paediatric algorithm for children aged 1 to 8 years advises calling ENT for surgical tracheostomy if immediately available, otherwise cannula cricothyroidotomy with a pressure-limited oxygen source, converting to a surgical technique if it fails.",
+        "More recent paediatric guidance and animal-model data have favoured scalpel tracheotomy over cannula techniques in infants; practice is evolving and evidence is weak.",
+        "From about puberty, adult techniques apply. Details are in the paediatric airway topic."
+      ]
+    },
+    {
+      "h": "After the airway is established",
+      "list": [
+        "Confirm position and exclude bronchial intubation and pneumothorax; chest radiograph; secure the tube.",
+        "Control bleeding; most is venous and settles with pressure once the tube is in.",
+        "Urgent surgical review to plan a definitive airway: conversion to formal tracheostomy or oral intubation under controlled conditions. Early conversion is traditional teaching to reduce subglottic stenosis (AIDAA 2025 advises conversion at the earliest); the evidence for a fixed time limit is weak.",
+        "Complications to look for: bleeding, false passage, posterior tracheal wall or oesophageal injury, laryngeal cartilage fracture, surgical emphysema, infection, voice change, subglottic stenosis.",
+        "Documentation, open disclosure to the patient and family, airway alert, incident report and registry entry (DAS runs an eFONA registry).",
+        "Hot debrief and later structured review; **psychological support** for all involved (DAS 2025 recommendation)."
+      ]
+    },
+    {
+      "h": "Training, skill decay and departmental readiness",
+      "list": [
+        "Because individual exposure is negligible, competence comes only from simulation. Manikin and wet-lab studies show the technique can be learned to an acceptable time in a handful of attempts, and that performance declines over months without practice; many departments therefore retrain at least every six months, although no interval is evidence-proven.",
+        "DAS 2025: all airway managers should be regularly trained in eFONA; training should include human factors and performance under stress; institutions must facilitate it.",
+        "**Models**: commercial part-task trainers; low-cost models (tubing and tape); animal tracheas from an abattoir (sheep, goat or pig larynx) give realistic tissue feel and are widely used in Indian workshops; 3D-printed larynges; cadaver courses.",
+        "**Teach the decision as well as the cut**: scenario-based simulation in which the team must declare CICO, prime the kit and allocate roles under time pressure.",
+        "**Standardise**: one technique for the department; identical eFONA packs (scalpel 10, bougie, 6.0 tube, syringe) sealed on every airway trolley in theatres, ICU, emergency department and remote sites.",
+        "**Include assistants**: technicians and nurses must know where the pack is and how to assist (hold the bougie, pass the tube, connect capnography).",
+        "**Audit**: pack availability checks, proportion of staff trained in the last six months, and review of every eFONA and every near miss."
+      ]
+    }
+  ],
+  "pearls": [
+    "The commonest error is delay. Say that first, then describe the technique.",
+    "Equipment in one breath: 'scalpel number 10, bougie, size 6 cuffed tube'.",
+    "DAS 2025 default is a vertical incision unless the membrane was identified beforehand; AIDAA 2025 describes a horizontal stab after a laryngeal handshake. Know both.",
+    "Full neuromuscular block before eFONA; after sugammadex, rocuronium will not work.",
+    "Cannula techniques oxygenate through the cannula but exhale through the upper airway; complete obstruction plus jet ventilation equals barotrauma.",
+    "Ultrasound marks the membrane before induction; it has no place once CICO is declared.",
+    "Do not offer scalpel-bougie-tube for a 2-year-old."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines (Plan D: emergency front-of-neck airway)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "All India Difficult Airway Association 2025 adult guideline (complete ventilation failure and emergency cricothyroidotomy)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
+    { "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (emergency invasive airway options)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
+    { "name": "Canadian Airway Focus Group recommendations, Part 1: the unconscious patient (emergency front-of-neck access)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/" },
+    { "name": "APA/DAS paediatric difficult airway guidelines (CICO in children aged 1 to 8 years)", "year": "2015", "url": "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/" },
+    { "name": "NAP4 report (emergency surgical airway findings)", "year": "2011", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap4-major-complications-airway-management" }
+  ],
+  "videos": [
+    { "title": "DAS scalpel-bougie-tube cricothyroidotomy demonstration (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+scalpel+bougie+tube+cricothyroidotomy+demonstration", "kind": "search" },
+    { "title": "Ultrasound identification of the cricothyroid membrane: TACA and string of pearls (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+cricothyroid+membrane+TACA+string+of+pearls+Kristensen", "kind": "search" },
+    { "title": "Low-cost cricothyroidotomy trainer / sheep trachea workshop (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=low+cost+cricothyroidotomy+trainer+sheep+trachea+workshop", "kind": "search" }
+  ],
+  "reading": [
+    "Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. Br J Anaesth 2026; 136: 283-307 (Plan D and supplementary eFONA techniques)",
+    "Frerk C, et al. Difficult Airway Society 2015 guidelines. Br J Anaesth 2015 (original description of scalpel-bougie-tube with transverse and vertical variants)",
+    "Cook TM, Woodall N, Frerk C. NAP4 Part 1: anaesthesia. Br J Anaesth 2011 (emergency surgical airway data)",
+    "Kristensen MS, Teoh WH, Rudolph SS. Ultrasonographic identification of the cricothyroid membrane: best evidence, techniques, and clinical impact. Br J Anaesth 2016",
+    "Duggan LV, Ballantyne Scott B, Law JA, Morris IR, Murphy MF, Griesdale DE. Transtracheal jet ventilation in the 'can't intubate can't oxygenate' emergency: a systematic review. Br J Anaesth 2016",
+    "Hagberg and Benumof's Airway Management, chapters on percutaneous and surgical cricothyrotomy",
+    "StatPearls (NCBI Bookshelf): Cricothyroidotomy"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe how you would perform an emergency front-of-neck airway in an adult.",
+      "framework": "Trigger and declaration, preparation (block, position, oxygen), equipment, steps, confirmation, aftercare.",
+      "answer": [
+        "The trigger is failure of best attempts at intubation, supraglottic airway and facemask ventilation. I declare 'cannot intubate, cannot oxygenate' or complete ventilation failure aloud, call for additional help and allocate roles.",
+        "I ensure full neuromuscular block, extend the neck maximally with a pillow under the shoulders, and have an assistant continue oxygen to the upper airway.",
+        "Equipment: scalpel with a number 10 blade, bougie, size 6.0 cuffed tube.",
+        "Standing on the patient's left, I stabilise the larynx with my left hand using a laryngeal handshake.",
+        "Following DAS 2025, unless I had clearly identified the membrane beforehand, I make a midline vertical skin incision, dissect bluntly with my fingers and feel the membrane directly.",
+        "I make a transverse stab through the membrane with the blade edge towards me, turn the blade 90 degrees so the edge faces the feet, swap hands and pull the scalpel gently towards me.",
+        "I slide the coude tip of the bougie along the blade into the trachea, advance 10 to 15 cm, remove the scalpel, and railroad the lubricated tube over the bougie with rotation.",
+        "I remove the bougie, inflate the cuff, ventilate and confirm with waveform capnography, then secure the tube.",
+        "Afterwards I exclude pneumothorax and bronchial intubation, get surgical review for a definitive airway, document, inform the family and debrief the team."
+      ],
+      "pitfalls": [
+        "Describing the technique without stating the trigger.",
+        "Forgetting neuromuscular block and neck extension.",
+        "Using a number 11 or 15 blade."
+      ],
+      "followups": [
+        "Why a number 10 blade and a 6.0 tube?",
+        "What would you do if the bougie will not pass?",
+        "How does the AIDAA technique differ?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Scalpel or cannula for emergency cricothyroidotomy: what is your view and why?",
+      "framework": "Evidence from audits and guidelines, physiological and practical differences, human factors, remaining role for cannula, conclusion.",
+      "answer": [
+        "For adults I favour a scalpel-bougie-tube technique as the single departmental default.",
+        "NAP4 showed about 60% failure of cannula cricothyroidotomy by anaesthetists, mostly from misplacement, kinking and displacement, while surgical airways nearly always worked.",
+        "A cannula needs a high-pressure or specialised oxygen source that many theatres here do not have, and it depends on a patent upper airway for exhalation; in the very patient with upper airway obstruction it risks barotrauma.",
+        "It gives oxygenation rather than ventilation, no protection from aspiration and no capnographic confirmation, and it must be converted urgently.",
+        "A cuffed 6.0 tube allows ordinary ventilation with ordinary equipment that every theatre in India has, which is why AIDAA moved from 'any technique' in 2016 to 'surgical preferred' in 2025.",
+        "The argument for cannula is familiarity with needles and less psychological barrier, which might mean earlier action. I accept that, and the answer is training rather than a different technique.",
+        "Cannula techniques keep a role in small children and for planned pre-emptive transtracheal oxygenation by experienced teams.",
+        "ASA 2022 allows operator choice; I think a single standard is safer for a department."
+      ],
+      "pitfalls": [
+        "Saying cannula techniques are prohibited.",
+        "No reference to NAP4 or to the exhalation problem."
+      ],
+      "followups": [
+        "What is the Ventrain?",
+        "How would you ventilate through a 14 G cannula if that was all you had?",
+        "Is there any trial evidence in humans?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 34-year-old woman, BMI 42, has had an emergency caesarean section under general anaesthesia. At extubation she develops complete airway obstruction; re-intubation fails twice, a supraglottic device does not ventilate and saturation is 70% and falling. You are called in. What do you do?",
+      "framework": "Lead the crisis: declare, final optimised attempt in parallel with priming, cut; address impalpable anatomy; aftermath.",
+      "answer": [
+        "I take leadership and say clearly that this is a cannot intubate, cannot oxygenate emergency. I ask for the front-of-neck pack to be opened now and for the surgeon to stay and assist.",
+        "While it is being opened: full dose of neuromuscular blocker, since laryngospasm or biting may be contributing. If sugammadex was given at the end of the case, I use suxamethonium, not rocuronium.",
+        "One optimised four-handed facemask attempt with oral and nasal airways and 100% oxygen, looking at the capnograph. If there is no trace, I do not go back to laryngoscopy.",
+        "Position: neck extended, breasts retracted caudally by an assistant, left lateral tilt is not relevant after delivery.",
+        "Her membrane is unlikely to be palpable, so I make a vertical midline incision of several centimetres, dissect with my fingers to the larynx, identify the membrane by touch, then stab, rotate, bougie and a 6.0 cuffed tube.",
+        "Confirm with capnography, ventilate, treat the consequences of hypoxia, and check for bronchial placement and pneumothorax.",
+        "If I am the less experienced operator with a blade and the obstetrician or a surgeon is more capable, they cut and I manage oxygen and drugs; that is decided in seconds, aloud.",
+        "Afterwards: ICU, ENT review for a definitive airway, full documentation, disclosure to the family, team debrief and support, and a systems review of the extubation plan."
+      ],
+      "pitfalls": [
+        "A third laryngoscopy.",
+        "Trying to palpate for a transverse stab in a neck where the membrane cannot be felt.",
+        "Giving rocuronium after sugammadex."
+      ],
+      "followups": [
+        "How could this have been prevented at extubation?",
+        "Would you have marked the membrane before induction?",
+        "How do you support the resident who was managing the case?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you organise training and equipment so that this department is ready for a CICO event?",
+      "framework": "Standardise technique and equipment, train individuals and teams, maintain, audit; keep costs realistic.",
+      "answer": [
+        "First, agree one technique at department level: scalpel, bougie, 6.0 tube, with the steps taken from the guideline we display.",
+        "Equipment: identical sealed packs with a size 10 scalpel, bougie, 6.0 cuffed tube and syringe on every airway trolley in theatres, ICU, the emergency department, radiology and the labour room; a checklist item on the daily machine check. The cost per pack is small.",
+        "Initial training for every anaesthesiologist, resident and ICU or emergency doctor who manages airways: a hands-on session on animal tracheas or a low-cost model until each can complete the procedure within a set time.",
+        "Refresher at least every six months, delivered as short theatre-side sessions so that service is not disrupted, with a register of attendance.",
+        "Team simulation twice a year including technicians and nurses, focused on recognising and declaring CICO, priming the pack and role allocation.",
+        "Pre-induction practice: residents palpate and, where indicated, ultrasound-mark the membrane as part of routine assessment.",
+        "Governance: an airway lead, review of every eFONA and near miss at the morbidity meeting, and audit of pack availability and training currency.",
+        "Support: a debrief and psychological support pathway after any event."
+      ],
+      "pitfalls": [
+        "Buying expensive kits without a training plan.",
+        "Training doctors only."
+      ],
+      "followups": [
+        "How would you make a low-cost trainer?",
+        "What time standard would you set?",
+        "How do you engage surgeons in this?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What are the hazards of transtracheal jet ventilation and how would you minimise them?",
+      "framework": "Physics of inflow and outflow, list of hazards, then mitigation and alternatives.",
+      "answer": [
+        "Flow through a 14 G cannula is governed by its high resistance, so a driving pressure of the order of bars is needed for useful inspiratory flow; an anaesthetic machine or self-inflating bag cannot provide it.",
+        "Exhalation does not occur through the cannula; it relies on the patient's own upper airway. If that is completely obstructed, each insufflation adds volume: breath stacking, rising intrathoracic pressure, barotrauma and cardiovascular collapse.",
+        "Other hazards: cannula misplacement or migration into the tissues causing rapid, extensive surgical emphysema that destroys landmarks; kinking; pneumothorax and pneumomediastinum; hypercapnia; and no protection against aspiration.",
+        "Systematic review of its use in CICO emergencies (Duggan et al. 2016) found high rates of device failure and barotrauma.",
+        "To minimise harm: confirm intratracheal position by free aspiration of air before and after removing the needle and hold the cannula continuously; start at the lowest effective pressure; use short inspirations with long pauses, watching the chest rise and fall completely; keep the upper airway open with a supraglottic device, oral airway and jaw thrust.",
+        "Prefer flow-regulated or active-expiration devices where available; Ventrain can provide expiration through the cannula.",
+        "Treat it as a bridge of minutes and convert to a cuffed tube.",
+        "And my main mitigation is not to use it as the default in adults."
+      ],
+      "pitfalls": [
+        "Suggesting a three-way tap and oxygen tubing from the machine is adequate.",
+        "Not explaining why exhalation is the problem."
+      ],
+      "followups": [
+        "What is the Bernoulli principle and how does Ventrain use it?",
+        "Where is jet ventilation used electively?",
+        "How would you manage surgical emphysema after a failed cannula?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What did DAS 2025 change about emergency front-of-neck airway, and why?",
+      "framework": "What stayed, what changed, the reasoning, the debate.",
+      "answer": [
+        "The technique family is unchanged: scalpel, bougie, tube, with a number 10 blade and a 6.0 cuffed tube.",
+        "The main change is removal of the decision at the time of crisis between a transverse stab for a palpable membrane and a vertical incision for an impalpable one. Palpability should be assessed and stated before or by the end of Plan A; if it has not been, or there is doubt, a vertical incision is the default.",
+        "The reasoning is human factors: choice under stress slows action, palpation is unreliable even electively, and a vertical incision works in both situations.",
+        "Twenty external experts were consulted and a Delphi process used, because the evidence is manikin and retrospective data.",
+        "New explicit recommendations: maximal neck extension; a full dose of neuromuscular blocker, with a note about sugammadex; continued oxygen to the upper airway; and psychological support for staff afterwards.",
+        "Priming was introduced: the kit is made accessible when intubation fails and opened when supraglottic ventilation fails, with the operator named.",
+        "The guideline accepts alternative scalpel-bougie-tube variants if a clinician trains in them, and acknowledges uncertainty about operator position and incision details.",
+        "Subsequent correspondence has debated tube size and whether anatomical end-points should be emphasised; the registry data are awaited."
+      ],
+      "pitfalls": [
+        "Saying the technique changed to cannula or to tracheostomy.",
+        "Not being able to give the reason for the vertical-incision default."
+      ],
+      "followups": [
+        "What direction is the vertical incision made in?",
+        "How long a skin incision?",
+        "Does AIDAA 2025 agree?"
+      ]
+    }
+  ]
+}

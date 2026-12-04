@@ -1,0 +1,268 @@
+{
+  "id": "palliative-sedation",
+  "domain": "palliative",
+  "order": 10,
+  "title": "Palliative sedation",
+  "priority": "must",
+  "summary": "Define palliative sedation, say when a symptom is refractory, describe the EAPC framework (2009 and the revised 2024 Delphi version), give drugs and monitoring, and separate it clearly from euthanasia using intention, proportionality and the doctrine of double effect.",
+  "highYield": [
+    "**Definition (EAPC)**: the monitored use of medications intended to induce a state of decreased or absent awareness in order to relieve the burden of otherwise **intractable (refractory) suffering**, in a manner ethically acceptable to patient, family and care providers.",
+    "**Refractory symptom** (Cherny and Portenoy 1994): one that cannot be adequately controlled despite aggressive efforts to identify a tolerable therapy that does not compromise consciousness, because further interventions are ineffective, intolerably toxic, or unlikely to work within a tolerable time-frame. Difficult is not the same as refractory.",
+    "Commonest indications: **agitated delirium, dyspnoea, pain**, intractable vomiting, convulsions, catastrophic haemorrhage or asphyxia; psychological and existential suffering only exceptionally and after specialist multidisciplinary assessment.",
+    "**Proportionality**: the lowest dose and the lightest level of sedation that relieves suffering; intermittent or light sedation first; **continuous deep sedation** only for patients in the last hours to days of life.",
+    "**Revised EAPC framework (Surges et al., Palliative Medicine 2024)**: first version built by international Delphi consensus; uses the term refractory suffering, stresses patient autonomy and advance discussion, proportionality, midazolam as first-line drug, and that decisions on hydration and nutrition are **separate** from the sedation decision.",
+    "**Midazolam** first line: bolus 1-2.5 mg (up to 5 mg) SC or IV, infusion from **0.5-1 mg/hour**, titrated; usual effective range 1-20 mg/hour (EAPC 2009).",
+    "Second line: levomepromazine or chlorpromazine (useful when delirium dominates); third line: **phenobarbital** or **propofol** (start about 0.5 mg/kg/hour, specialist-supervised). Opioids are not sedatives: continue them for pain and dyspnoea, do not escalate them to sedate.",
+    "Monitor distress and depth with **RASS-PAL**; once the goal is comfort in a dying patient, do not monitor vital signs to titrate, and reduce the dose only if sedation exceeds what is needed.",
+    "**Not euthanasia**: intention is relief of suffering, not death; the means is a titrated sedative, not a lethal dose; success is comfort, not death. Systematic review (Maltoni, J Clin Oncol 2012) found **no shortening of survival** with palliative sedation.",
+    "In India it is recognised in the ICMR 2018 glossary and the ISCCM-IAPC 2024 statement as legitimate symptom control; it is not passive or active euthanasia. Document indication, consent, drugs and response."
+  ],
+  "deep": [
+    {
+      "h": "Definitions and types",
+      "p": [
+        "Sedation is used in palliative care in several ways that should not be confused: transient sedation for a procedure; sedation as an unintended side effect of symptom-control drugs; respite or intermittent sedation for a set period with planned lightening; emergency sedation for a catastrophic event such as massive haemorrhage or asphyxia; and continuous sedation until death. Palliative sedation in the strict sense refers to the deliberate lowering of consciousness to relieve refractory suffering.",
+        "Published frequency varies widely by definition and setting; the revised EAPC paper notes that it precedes roughly 10-18% of deaths of palliative care patients in Europe. Older terms such as terminal sedation are discouraged because they imply that sedation terminates life."
+      ],
+      "table": {
+        "head": ["Dimension", "Options"],
+        "rows": [
+          ["Depth", "Light or conscious (rousable, can communicate) to deep (unresponsive)"],
+          ["Duration", "Intermittent or respite (hours, overnight, a day or two) versus continuous"],
+          ["Speed", "Gradual, proportionate titration versus rapid emergency sedation"],
+          ["Indication", "Physical refractory symptom versus psycho-existential suffering"]
+        ]
+      }
+    },
+    {
+      "h": "Establishing that suffering is refractory",
+      "list": [
+        "Has the cause been sought and treated where appropriate (bladder, bowel, drug toxicity, infection, hypercalcaemia, withdrawal)?",
+        "Have standard and second-line symptomatic treatments been given in adequate doses by a team with palliative expertise?",
+        "Are further options likely to be ineffective, excessively burdensome, or too slow given the prognosis?",
+        "Has someone with specialist palliative care experience reviewed the patient, in person or by phone or video? This matters in peripheral hospitals where apparent refractoriness reflects limited experience or drug availability.",
+        "For psychological or existential distress: repeated assessment by clinicians skilled in psychological care, exclusion of treatable depression, a trial of psychological and spiritual interventions, and a trial of respite sedation before any continuous sedation.",
+        "Is the patient's suffering, as judged by the patient where possible, intolerable? Refractoriness is partly a patient-defined threshold.",
+        "Is the prognosis hours to days? If prognosis is longer, continuous deep sedation raises the separate question of hydration and nutrition and needs particular caution."
+      ]
+    },
+    {
+      "h": "The EAPC framework: 2009 and what the 2024 revision added",
+      "p": [
+        "The original EAPC recommended framework (Cherny and Radbruch, Palliative Medicine 2009) set out ten steps: recommend pre-emptive discussion of sedation in end-of-life care planning; describe the indications; describe the necessary evaluation and consultation procedures; specify consent requirements; indicate the need to discuss the decision-making process with the family; present direction for selection of the sedation method; present direction for dose titration, monitoring and care; guidance for decisions regarding hydration, nutrition and concomitant medications; the care and informational needs of the family; and care for the medical professionals.",
+        "The revision (Surges et al., Palliative Medicine 2024) came out of a European research project on palliative sedation and used a formal international Delphi procedure with experts and patient and public involvement, making it the first version based on a strict consensus methodology rather than expert opinion."
+      ],
+      "list": [
+        "Terminology: refractory suffering replaces the narrower refractory symptom, acknowledging that suffering may be multidimensional.",
+        "Patient autonomy is foregrounded: discuss sedation in advance with patients at risk, obtain the patient's consent where capacity allows, and involve families as supporters rather than decision-makers of first resort.",
+        "Proportionality is the organising principle: start with the lightest and, where feasible, intermittent sedation; move to continuous deep sedation only when lighter sedation has failed and death is expected within a short time.",
+        "Midazolam is the first-line drug; levomepromazine or another sedating antipsychotic is added or substituted, particularly for delirium; phenobarbital or propofol are later-line options in settings with the necessary expertise.",
+        "Hydration and nutrition are separate decisions made on their own merits, not automatic consequences of sedation.",
+        "Monitoring should focus on relief of suffering and depth of sedation with validated scales, with attention to family and staff support.",
+        "Opioids must not be used as the means of sedation."
+      ]
+    },
+    {
+      "h": "Consent, communication and documentation",
+      "list": [
+        "**Patient**: wherever possible raise the option before a crisis ('if symptoms became impossible to control, we can use medicines to make you sleepy; would you want that?'). Explain the aim, the expected loss of communication, the alternatives, and that sedation itself is not intended to shorten life.",
+        "**No capacity**: decide in the patient's best interests guided by previously expressed wishes, with the family or surrogate informed and in agreement. In an emergency (massive bleed, asphyxia) treat first and explain afterwards.",
+        "**Family**: say goodbye before deep sedation begins; explain what they will see (breathing changes are from the illness); address guilt about 'agreeing to end it'; give them roles in care.",
+        "**Team**: a multidisciplinary decision with a senior doctor present; nurses giving the drugs must understand and agree with the goal; allow conscientious concerns to be voiced.",
+        "**Record**: the symptom, treatments tried and why further options are inadequate; prognosis estimate; who was consulted; the consent discussion; the target level of sedation; drug, dose and titration plan; the separate decisions on hydration, nutrition and other drugs; DNAR status.",
+        "In India, written documentation of a team decision and family meeting is the clinician's protection; the ICMR glossary and ISCCM-IAPC statement can be cited in a hospital policy."
+      ]
+    },
+    {
+      "h": "Drugs and doses",
+      "table": {
+        "head": ["Drug", "Dose (adult)", "Notes"],
+        "rows": [
+          ["Midazolam", "Bolus 1-2.5 mg SC or IV (up to 5 mg), repeat every 15-30 minutes to effect; infusion 0.5-1 mg/hour initially; usual effective range 1-20 mg/hour (EAPC 2009)", "Short half-life, anticonvulsant, antidote exists; tolerance and paradoxical agitation occur; doses above about 60-100 mg/24 h suggest adding a second agent"],
+          ["Levomepromazine", "12.5-25 mg SC stat; 50-75 mg/24 h or more by infusion", "Sedating phenothiazine, antiemetic and antipsychotic; hypotension; generally not available in India"],
+          ["Chlorpromazine", "12.5-25 mg IV or deep IM slowly, four- to twelve-hourly; or rectal 25-100 mg (EAPC 2009)", "Indian alternative to levomepromazine; too irritant for SC; hypotension"],
+          ["Phenobarbital", "Loading 100-200 mg (about 1-3 mg/kg) SC or IM, then about 0.5 mg/kg/hour (often 600-1,200 mg/24 h) by separate infusion", "Long-acting, anticonvulsant; for benzodiazepine-refractory cases; alkaline and incompatible with most drugs"],
+          ["Propofol", "Start about 0.5 mg/kg/hour IV, titrate; usual 1-4 mg/kg/hour (EAPC 2009)", "Needs IV access, an anaesthetist or intensivist-supervised setting and frequent review; rapid titration; antiemetic effect"],
+          ["Dexmedetomidine", "Infusion protocols reported, including subcutaneous", "Rousable sedation and may suit delirium; evidence still limited"]
+        ]
+      },
+      "list": [
+        "Continue existing opioids and other symptom-control drugs; add as-needed doses for breakthrough symptoms.",
+        "Titrate to the agreed target, typically RASS-PAL -1 to -3 for proportionate sedation, deeper only if distress persists.",
+        "If sedation fails: re-check bladder, bowel, drug delivery (site, pump), consider tolerance or paradoxical reaction, add or switch agent.",
+        "The anaesthesiologist's contribution is familiarity with propofol, dexmedetomidine and titration; the necessary adjustment is that airway protection and haemodynamic targets are not goals in a dying patient."
+      ]
+    },
+    {
+      "h": "Monitoring and concurrent care",
+      "list": [
+        "Scales: RASS-PAL for agitation and sedation; observational pain and distress scales for comfort. Initial assessment every 15-20 minutes until settled, then at least every few hours.",
+        "If death is imminent and the goal is comfort: observe for signs of distress only (grimacing, restlessness, tachypnoea, vocalisation); routine pulse, blood pressure, saturation and temperature are not needed. Gradual respiratory deterioration is expected and is not an indication to reduce a dose that is needed for comfort.",
+        "If sedation is intended as respite, or the patient is not imminently dying: monitor level of consciousness, respiratory rate and saturation, and lighten at the planned time to reassess.",
+        "Nursing: mouth and eye care, pressure areas, catheter if needed, secretion management.",
+        "Hydration and nutrition: decide separately. In a patient days from death who has already stopped drinking, fluids are usually not started. If prognosis is uncertain or longer, discuss explicitly.",
+        "Family: regular updates, opportunity to stay, cultural and religious practices.",
+        "Staff: debrief; sedation cases carry moral weight for nurses and junior doctors."
+      ]
+    },
+    {
+      "h": "Ethics: how sedation differs from euthanasia",
+      "table": {
+        "head": ["Feature", "Palliative sedation", "Euthanasia / physician-assisted death"],
+        "rows": [
+          ["Intention", "Relieve refractory suffering", "End the patient's life"],
+          ["Means", "Sedative titrated to the minimum effective dose", "Lethal dose of a drug"],
+          ["Proportionality", "Dose and depth matched to distress; reversible in principle", "Not applicable"],
+          ["Successful outcome", "A comfortable patient; death comes from the disease", "Death"],
+          ["Effect on survival", "No shortening shown in comparative studies", "Immediate death"],
+          ["Legal status in India", "Accepted medical practice", "Active euthanasia and assisted suicide are illegal"]
+        ]
+      },
+      "p": [
+        "The doctrine of double effect, from Thomist moral philosophy, holds that an act with a good and a bad effect is permissible if: the act itself is good or neutral; the good effect is intended and the bad effect, though foreseen, is not; the bad effect is not the means to the good effect; and there is proportionate reason to accept the risk of the bad effect. It is often invoked for opioids and sedatives at the end of life.",
+        "Two cautions for a viva. First, with correctly titrated drugs, life-shortening is not demonstrated: Maltoni et al. (J Clin Oncol 2012) reviewed comparative studies and found no survival difference between sedated and non-sedated patients, so double effect is a conceptual safeguard rather than a routine clinical reality. Second, critics point to slippage: continuous deep sedation with withdrawal of hydration in a patient with a prognosis of weeks, or doses escalated beyond need, can become 'slow euthanasia'. The safeguards are refractoriness, proportionality, short prognosis for continuous deep sedation, separate hydration decisions, and documentation."
+      ]
+    },
+    {
+      "h": "Special situations and controversies",
+      "list": [
+        "**Existential suffering**: no consensus; the EAPC position is exceptional use, after repeated expert assessment and respite sedation trials.",
+        "**Sedation at withdrawal of ventilation**: anticipatory sedation and analgesia before terminal extubation is standard comfort care (see ICU topic); neuromuscular blockers must not be started and must have worn off.",
+        "**Home sedation**: possible with subcutaneous midazolam, a trained nurse and telephone support; requires careful family preparation.",
+        "**Patient requests sedation early** while symptoms are still treatable: explore the fear behind the request, offer assurance that sedation is available if needed, and treat the symptom.",
+        "**Family requests sedation, patient objects, or vice versa**: the patient's view prevails while capacity is retained.",
+        "**Countries with legal assisted dying** report both practices; they remain distinct in law and in intent."
+      ]
+    }
+  ],
+  "pearls": [
+    "Refractory means every tolerable, timely alternative has failed or is unavailable, as judged by someone with palliative expertise; say that you would seek a specialist opinion before sedating.",
+    "Proportionate is the key adjective: lightest effective sedation, intermittent before continuous.",
+    "Midazolam first, then a sedating antipsychotic, then phenobarbital or propofol. Morphine is not a sedative.",
+    "Hydration is a separate decision; never say 'we sedate and stop fluids' as one act.",
+    "Cite Maltoni 2012: sedation does not shorten survival. Then explain double effect as the ethical framework.",
+    "Know that the 2024 EAPC revision exists and that it was built by Delphi consensus."
+  ],
+  "guidelines": [
+    { "name": "Surges SM et al. Revised EAPC recommended framework on palliative sedation: an international Delphi study (Palliative Medicine)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38297460/" },
+    { "name": "Revised EAPC framework on palliative sedation: full text (SAGE, open access)", "year": "2024", "url": "https://journals.sagepub.com/doi/10.1177/02692163231220225" },
+    { "name": "ICMR: Definition of terms used in limitation of treatment and providing palliative care at end of life (includes palliative sedation and double effect)", "year": "2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930529/" },
+    { "name": "ISCCM and IAPC: Expert consensus and position statements for end-of-life and palliative care in the intensive care unit", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" }
+  ],
+  "videos": [
+    { "title": "Palliative sedation: indications, drugs and ethics", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=palliative+sedation+refractory+symptoms+EAPC+framework+lecture", "kind": "search" },
+    { "title": "Palliative sedation versus euthanasia and the doctrine of double effect", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=palliative+sedation+versus+euthanasia+doctrine+of+double+effect", "kind": "search" }
+  ],
+  "reading": [
+    "Cherny NI, Radbruch L. EAPC recommended framework for the use of sedation in palliative care. Palliat Med 2009",
+    "Maltoni M et al. Palliative sedation in end-of-life care and survival: a systematic review. J Clin Oncol 2012",
+    "Cherny NI, Portenoy RK. Sedation in the management of refractory symptoms: guidelines for evaluation and treatment. J Palliat Care 1994",
+    "Oxford Textbook of Palliative Medicine: chapter on sedation in palliative medicine",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, midazolam, levomepromazine and phenobarbital monographs"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is palliative sedation and what are its indications?",
+      "framework": "Definition, concept of refractoriness, indications in order of frequency, types, safeguards.",
+      "answer": [
+        "Palliative sedation is the monitored use of medications to reduce or abolish awareness in order to relieve otherwise intractable suffering in a patient with life-limiting illness, in a way acceptable to the patient, family and team.",
+        "It is indicated only for refractory suffering: where all tolerable treatments that preserve consciousness have failed, would be too toxic, or cannot work in the time available.",
+        "The commonest indications are agitated delirium, breathlessness and pain; others are intractable vomiting, seizures and emergencies such as massive haemorrhage or asphyxia.",
+        "Purely psychological or existential suffering is an exceptional indication requiring repeated specialist assessment and trials of respite sedation.",
+        "It may be light or deep, intermittent or continuous; the principle is proportionality, the least sedation that relieves distress.",
+        "Continuous deep sedation is reserved for patients expected to die within hours to days.",
+        "It requires specialist input, consent or a best-interests decision, documentation and monitoring, as set out in the EAPC framework revised in 2024."
+      ],
+      "pitfalls": ["Calling it terminal sedation", "Listing morphine as a sedating agent", "No mention of refractoriness or proportionality"],
+      "followups": ["How do you decide a symptom is refractory?", "What changed in the revised EAPC framework?", "How common is it?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A relative accuses you of 'giving an injection to finish him off'. How is palliative sedation different from euthanasia?",
+      "framework": "Respond to the person first, then intention, means, proportionality, outcome, evidence and law.",
+      "answer": [
+        "I would first listen and acknowledge how frightening it is to see him become less responsive, and find out what they were told beforehand.",
+        "I explain that the aim of the medicine is to relieve distress that we could not control any other way, not to end his life.",
+        "The dose is titrated to the least amount that keeps him comfortable; in euthanasia a lethal dose is given to cause death.",
+        "The measure of success is his comfort; he is dying of his disease, and studies comparing sedated and non-sedated patients show no difference in survival.",
+        "Ethically this rests on intention and proportionality, and where any risk exists, on the doctrine of double effect.",
+        "Legally, active euthanasia and assisted suicide are unlawful in India, while symptom control including sedation is recognised medical practice in the ICMR and ISCCM-IAPC documents.",
+        "I show them the documentation of the decision and invite them to stay, and I reflect afterwards on whether our prior communication was adequate."
+      ],
+      "pitfalls": ["Becoming defensive", "Conceding that sedation hastens death as a matter of course"],
+      "followups": ["State the four conditions of the doctrine of double effect.", "Is there evidence that sedation shortens life?", "What is slow euthanasia?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 58-year-old man dying of lung cancer has severe agitated delirium not controlled with haloperidol and intermittent midazolam, after reversible causes were addressed. How will you institute palliative sedation?",
+      "framework": "Confirm refractoriness and prognosis, team and family decision, drug regimen with numbers, monitoring, concurrent decisions, documentation.",
+      "answer": [
+        "I confirm he is in the last days, that retention, constipation, pain, drug toxicity and withdrawal have been dealt with, and that adequate doses of antipsychotic have been tried.",
+        "I discuss with the palliative team and nursing staff, then with the family: the aim, that he will be less able to communicate, that it is not intended to shorten life; they say what they need to say to him.",
+        "I give midazolam 2.5 mg subcutaneously or IV, repeated every 15 to 30 minutes until he settles, then start an infusion at 1 mg per hour, with as-needed boluses, increasing the rate by a third to a half if repeated boluses are needed.",
+        "The target is calm, about RASS-PAL -2 to -3, not necessarily unresponsiveness.",
+        "I continue his opioid and haloperidol in the infusion; if midazolam is insufficient I add chlorpromazine, and for refractory agitation phenobarbital or, with ICU-level supervision, propofol.",
+        "I assess every 15 to 20 minutes initially, then four-hourly, for signs of distress; I do not chase vital signs.",
+        "Hydration is decided separately; I document the indication, consultations, consent discussion, target and doses, and support the family and staff."
+      ],
+      "pitfalls": ["Escalating morphine to sedate", "Starting with deep sedation by large bolus without titration", "Poor documentation"],
+      "followups": ["What if he becomes more agitated with midazolam?", "How would you do this at a district hospital without a syringe driver?", "Would you give subcutaneous fluids?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in the EAPC framework on palliative sedation?",
+      "framework": "Old framework in a line, how the new one was made, the substantive changes, relevance to India.",
+      "answer": [
+        "The 2009 framework by Cherny and Radbruch was an expert-opinion ten-point guide that became the international reference.",
+        "The revised framework was published by Surges and colleagues in Palliative Medicine in 2024, arising from a European research project and developed by a formal international Delphi consensus with patient and public involvement.",
+        "It speaks of refractory suffering rather than only refractory symptoms.",
+        "It gives more weight to patient autonomy: advance discussion, patient consent where possible, and the family's role as informed supporters.",
+        "Proportionality is central: light and intermittent sedation first, continuous deep sedation only when needed and near the end of life.",
+        "It names midazolam as first line with stepwise addition of other agents, states that opioids should not be used for sedation, and treats hydration and nutrition as separate decisions.",
+        "For us, it offers a ready template for a hospital sedation policy alongside the ISCCM-IAPC 2024 statement."
+      ],
+      "pitfalls": ["Not knowing a revision exists", "Inventing details such as numbers of statements"],
+      "followups": ["How would you write a departmental protocol from it?", "What is its position on existential suffering?", "How should depth be monitored?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Would you use propofol for palliative sedation? What are the concerns?",
+      "framework": "Place in the sequence, practical requirements, dose, advantages, risks, your position.",
+      "answer": [
+        "Propofol is a third-line agent, considered when midazolam and a sedating antipsychotic, and usually phenobarbital, have failed or are unsuitable.",
+        "Its advantages are rapid onset, easy titration and antiemetic and anticonvulsant properties, and anaesthesiologists are familiar with it.",
+        "It needs reliable intravenous access, an infusion pump, and a setting with staff experienced in its use, usually an ICU, high-dependency bed or palliative unit with anaesthetic support.",
+        "The EAPC 2009 framework suggests starting around 0.5 mg/kg/hour and titrating, with usual doses of 1 to 4 mg/kg/hour.",
+        "Risks are apnoea and hypotension with boluses, pain on injection, infection risk from the lipid emulsion with prolonged lines, and the perception among staff and family that an anaesthetic is being used to end life.",
+        "So I would use it rarely, by slow titration without large boluses, with a clear documented indication and team agreement.",
+        "Dexmedetomidine is an emerging alternative that preserves rousability, though evidence is limited."
+      ],
+      "pitfalls": ["Suggesting propofol first line", "Anaesthetic-style bolus dosing"],
+      "followups": ["Why not thiopentone?", "How would you monitor?", "Who should prescribe and supervise it?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A woman with advanced cancer, pain well controlled and a prognosis of perhaps two months, says she cannot bear waiting to die and asks to be 'put to sleep'. How do you respond?",
+      "framework": "Explore, assess for treatable causes, clarify what is and is not possible, offer active alternatives, involve the team.",
+      "answer": [
+        "I take the request seriously and ask her to tell me more: what is unbearable, what she fears, and what she understands by being put to sleep.",
+        "I assess for depression, uncontrolled symptoms, insomnia, feeling a burden, family conflict and spiritual distress, and I ask about suicidal thoughts.",
+        "I am clear and kind about limits: I cannot give anything to end her life, which is illegal, and continuous deep sedation is not appropriate with a prognosis of months and no refractory physical symptom.",
+        "I tell her what I can do: treat depression and sleep, involve a counsellor or psychiatrist and her faith community if she wishes, and offer dignity-focused or meaning-centred conversations.",
+        "I assure her that if symptoms become uncontrollable near the end, sedation will be available, which often relieves the fear behind such requests.",
+        "If existential distress remains severe after skilled intervention, intermittent respite sedation, for example overnight, can be considered by the team.",
+        "I document the conversation and review her frequently."
+      ],
+      "pitfalls": ["Agreeing to continuous sedation", "Dismissing the request without exploration", "Missing depression"],
+      "followups": ["What is dignity therapy?", "How does the EAPC framework treat existential suffering?", "How would you support the team if they disagree?"]
+    }
+  ]
+}

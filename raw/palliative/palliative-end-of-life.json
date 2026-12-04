@@ -1,0 +1,290 @@
+{
+  "id": "palliative-end-of-life",
+  "domain": "palliative",
+  "order": 9,
+  "title": "Care of the dying patient",
+  "priority": "must",
+  "summary": "Recognise that a patient is dying, communicate it, rationalise treatment, prescribe anticipatory medicines for the five predictable symptoms with correct doses, handle hydration and nutrition, set up a syringe driver safely, and look after the family before and after death.",
+  "highYield": [
+    "**Recognising dying**: after excluding reversible causes, look for progressive weakness and bed-bound state, drowsiness, minimal intake, inability to take oral drugs; late signs include Cheyne-Stokes or mandibular breathing, death rattle, peripheral cyanosis and mottling, absent radial pulse, urine output under 100 mL in 12 hours.",
+    "Individualised plan (NICE NG31, 2015; the Liverpool Care Pathway was withdrawn in England after the Neuberger review of 2013 because of tick-box misuse): daily review, communication, shared decisions, hydration, symptom control, anticipatory prescribing.",
+    "**Five anticipatory prescriptions** (subcutaneous, as needed): **opioid** for pain and breathlessness (morphine 2.5-5 mg if opioid-naive, or one-sixth of the 24-hour dose); **midazolam 2.5-5 mg** for agitation and anxiety; **haloperidol 0.5-1.5 mg** for nausea and delirium; **hyoscine butylbromide 20 mg** or glycopyrronium 0.2 mg for secretions; plus a plan for seizures or bleeding where relevant.",
+    "Stop what no longer helps: statins, antihypertensives, anticoagulants, antibiotics without symptom benefit, routine bloods and observations, glucose checks beyond avoiding symptomatic extremes. Continue or convert essential symptom drugs (opioid, antiepileptic, antiemetic) to the subcutaneous route.",
+    "**Hydration**: decide individually; a randomised trial of 1 L/day versus 100 mL/day parenteral fluid in hospice patients with advanced cancer showed no difference in dehydration symptoms, quality of life or survival (Bruera, J Clin Oncol 2013). Mouth care relieves thirst.",
+    "**Syringe driver**: continuous subcutaneous infusion over 24 hours; water for injection is the usual diluent; morphine, midazolam, haloperidol, hyoscine butylbromide and metoclopramide are generally compatible; give dexamethasone and phenobarbital separately; check a compatibility source for every new combination.",
+    "**Deactivate ICDs**, clarify DNAR and ceiling of treatment, and stop non-essential monitoring.",
+    "**Place of death**: ask early; home death needs a 24-hour contact, a trained carer, drugs in the house, and a doctor able to certify death.",
+    "**After death**: verify and certify (medical certificate of cause of death, Form 4 in hospital and 4A outside), respect rituals, return or account for opioids, inform the wider team, offer bereavement follow-up.",
+    "**Prolonged grief disorder** (ICD-11): persistent, pervasive longing or preoccupation with the deceased with intense emotional pain for **at least 6 months** and beyond cultural norms (DSM-5-TR: 12 months in adults)."
+  ],
+  "deep": [
+    {
+      "h": "Diagnosing dying",
+      "p": [
+        "Recognising that a patient is in the last days is a clinical judgement made by an experienced team, and getting it roughly right matters: it stops burdensome treatment and lets the family prepare. Uncertainty should be shared, not hidden: 'I think he is now dying and may have only days; I could be wrong, and we will review every day.'",
+        "First ask whether the deterioration could be reversible and whether reversing it is appropriate: infection, hypercalcaemia, opioid toxicity, dehydration, hypoglycaemia, bleeding, acute kidney injury, steroid withdrawal."
+      ],
+      "table": {
+        "head": ["Stage", "Signs"],
+        "rows": [
+          ["Weeks", "PPS falling to 30-40%, mostly in bed, reduced intake, increasing sleep, weight loss, disinterest"],
+          ["Days", "Bed-bound, drowsy or semi-comatose, sips only, cannot take tablets, delirium, incontinence or retention"],
+          ["Hours to a day or two", "Cheyne-Stokes breathing, respiration with mandibular movement, death rattle, apnoeic pauses, peripheral cyanosis and mottling, cool extremities, absent radial pulse, anuria, non-reactive pupils, inability to close eyelids, drooping nasolabial fold, neck hyperextension"]
+        ]
+      },
+      "list": [
+        "The late bedside signs described by Hui et al. are highly specific for death within three days but individually not sensitive.",
+        "In organ failure and frailty the diagnosis is harder than in cancer; parallel planning (hope for recovery, prepare for dying) is legitimate."
+      ]
+    },
+    {
+      "h": "The first hour after you decide the patient is dying",
+      "list": [
+        "**Talk** to the patient if able and to the family: what is happening, what to expect, what matters to them, who should be called, any religious needs. Check understanding rather than assuming it.",
+        "**Agree goals** and document: comfort as the aim, DNAR, no transfer to ICU, no further blood tests or imaging; preferred place of death.",
+        "**Review every drug**: stop non-essential; convert essential to subcutaneous; prescribe anticipatory medicines.",
+        "**Review every intervention**: observations, fluids, feeds, oxygen (continue only if it helps breathlessness), suction, antibiotics, transfusions, dialysis, NIV. Deactivate the shock function of an implantable defibrillator (pacemaker function stays).",
+        "**Nursing care**: mouth and eye care two-hourly, positioning and pressure relief chosen for comfort, bladder and bowel comfort, skin care, a quiet side room where possible, unrestricted visiting.",
+        "**Review daily** or more often; a minority of patients stabilise or improve, and the plan must be reversible."
+      ]
+    },
+    {
+      "h": "Anticipatory prescribing: drugs and doses",
+      "p": [
+        "Anticipatory or just-in-case prescribing puts the drugs for predictable symptoms on the chart, and at home in the house, before they are needed, so a nurse can act at 3 am without waiting for a doctor. Doses below are standard adult starting doses for the subcutaneous route; adjust to prior exposure, frailty and renal function, and review use every 24 hours. If two or more as-needed doses are required in 24 hours, start a continuous infusion."
+      ],
+      "table": {
+        "head": ["Symptom", "As-needed SC dose", "Starting 24-hour SC infusion", "India note"],
+        "rows": [
+          ["Pain", "Opioid-naive: morphine 2.5-5 mg up to hourly. On opioid: one-sixth of the 24-hour SC dose", "Opioid-naive: 10-15 mg; on oral morphine: half the 24-hour oral dose", "Fentanyl SC if eGFR is very low; diamorphine and alfentanil are not available"],
+          ["Breathlessness", "Morphine 2.5 mg (or as for pain) with or without midazolam 2.5 mg", "As above; add midazolam 10 mg", "Fan, positioning"],
+          ["Agitation, anxiety, terminal restlessness", "Midazolam 2.5-5 mg", "10-30 mg, titrate (higher with tolerance)", "Widely available; exclude retention first"],
+          ["Delirium with hallucinations", "Haloperidol 0.5-1.5 mg", "2.5-5 mg", "Levomepromazine is generally unavailable; chlorpromazine or olanzapine are alternatives"],
+          ["Nausea and vomiting", "Haloperidol 0.5-1.5 mg or metoclopramide 10 mg", "Haloperidol 1.5-5 mg or metoclopramide 30-40 mg", "Cyclizine is not generally marketed"],
+          ["Respiratory secretions", "Hyoscine butylbromide 20 mg or glycopyrronium 0.2 mg", "Hyoscine butylbromide 60-120 mg or glycopyrronium 0.6-1.2 mg", "Both available; start early"],
+          ["Seizure (if at risk)", "Midazolam 5-10 mg SC, IM or buccal", "Midazolam 20-30 mg", "Replaces oral antiepileptics"],
+          ["Catastrophic bleed (if at risk)", "Midazolam 10 mg IM or IV", "-", "Dark towels, stay with patient"]
+        ]
+      },
+      "list": [
+        "Fever: paracetamol rectally or IV, tepid sponging. Myoclonus: midazolam; review opioid and renal function.",
+        "Diabetes: stop oral agents; in type 2 stop insulin or simplify; in type 1 continue a reduced basal dose to avoid ketoacidosis; check glucose only if symptomatic or once daily.",
+        "Steroids: usually stop; continue by SC route if controlling raised intracranial pressure symptoms.",
+        "Patches (fentanyl, buprenorphine): leave on and supplement with SC drugs."
+      ]
+    },
+    {
+      "h": "Hydration and nutrition",
+      "p": [
+        "Reduced intake is part of dying, not its cause, but in most Indian families food and fluid are the language of care, and the request for a drip is near universal. The evidence: Bruera et al. (J Clin Oncol 2013) randomised 129 hospice patients with advanced cancer to 1 litre or 100 mL of saline daily and found no difference in dehydration symptoms, delirium, quality of life or survival. Thirst and dry mouth correlate poorly with hydration status and respond to mouth care. Fluids can worsen secretions, oedema, ascites, effusions and the need for cannulation and urination.",
+        "On the other hand, dehydration may contribute to delirium, opioid metabolite accumulation and myoclonus in a patient who has days to weeks rather than hours, and a trial of fluids is then reasonable."
+      ],
+      "list": [
+        "Decide individually, as NICE NG31 advises: discuss risks and benefits, consider a therapeutic trial, review every 12-24 hours, and stop if there is harm or no benefit.",
+        "Route: subcutaneous infusion (hypodermoclysis) of 0.9% saline, 500-1,000 mL per 24 hours, by gravity through a butterfly in the abdomen or thigh; simpler and safer at home than IV.",
+        "Support oral sips and tastes for as long as the patient wants them, accepting some aspiration risk for comfort (risk feeding).",
+        "Artificial nutrition (nasogastric or parenteral) has no role in the last days; existing tube feeds are reduced or stopped if they cause regurgitation or secretions.",
+        "Clinically assisted nutrition and hydration are medical treatments in law and ethics, and may be withheld or withdrawn on the same basis as other treatments (affirmed in India in Harish Rana v Union of India, 2026).",
+        "Language for families: 'His body is shutting down and can no longer use food and fluid; forcing them can cause choking and swelling. We will keep his mouth moist and comfortable.' Offer them the mouth-care role."
+      ]
+    },
+    {
+      "h": "Syringe drivers and drug compatibility",
+      "list": [
+        "**Indication**: inability to take oral medicines, persistent vomiting, obstruction, or need for steady symptom control; it is not a marker that death is imminent and families should be told so.",
+        "**Device**: battery-driven portable syringe pump delivering a set volume over 24 hours (millilitres per hour devices are now standard; older millimetre-per-hour devices caused rate errors). Where unavailable: intermittent SC boluses through an indwelling butterfly, or a gravity SC infusion.",
+        "**Site**: anterior chest, upper arm, abdomen, thigh; avoid oedematous, irradiated, broken or bony areas; change every 72 hours or when red or indurated.",
+        "**Diluent**: water for injection for most combinations; 0.9% saline for irritant or particular drugs (for example octreotide, ketamine, ondansetron, levomepromazine). Larger volumes reduce site reactions.",
+        "**Commonly compatible** two- and three-drug mixtures in water: morphine with midazolam, haloperidol, hyoscine butylbromide, metoclopramide or glycopyrronium.",
+        "**Problematic**: dexamethasone (precipitates with several drugs: give as a separate SC bolus once daily or in a second driver); cyclizine (precipitates with saline and at higher concentrations with hyoscine butylbromide and some opioids); phenobarbital, diclofenac and ketorolac (separate infusion); diazepam, chlorpromazine and prochlorperazine are too irritant for SC use.",
+        "**Avoid** mixing more than three drugs without a reference; check for cloudiness, crystals or colour change; protect from direct sunlight.",
+        "**Safety checks** each shift: prescription matches syringe label, rate, volume remaining, site, battery, patient's symptoms. Give an as-needed dose when starting, because an infusion takes hours to reach effect.",
+        "**References**: the Palliative Care Formulary and the syringe driver compatibility databases; when in doubt, use two sites."
+      ]
+    },
+    {
+      "h": "Place of care and death",
+      "p": [
+        "Most people, when asked, would prefer to die at home if symptoms can be controlled and the family supported, but preference changes as illness advances, and a peaceful death matters more than its location. In India many patients are taken home in the last days for cultural and religious reasons, and families from rural areas often ask to leave hospital so death occurs in the village; this should be facilitated safely, not treated as discharge against advice."
+      ],
+      "list": [
+        "Requirements for a home death: a willing and taught carer, a named 24-hour phone contact, anticipatory drugs and a subcutaneous line in place, equipment (mattress, commode, urinary catheter if needed), a clear plan for crises, a local doctor or health worker informed, and agreement on what to do at the time of death.",
+        "Discharge of a dying patient over long hill roads: explain the risk of death in transit, give a pre-journey dose of analgesic and sedative if needed, send a letter with diagnosis, drugs and DNAR decision, and arrange the vehicle and escort.",
+        "Hospital death done well: side room, family presence, rituals permitted, no alarms or monitors, no resuscitation team.",
+        "Hospice and inpatient palliative units are few in the North-East; district hospital palliative beds under NPPC are the nearest equivalent."
+      ]
+    },
+    {
+      "h": "At and after death",
+      "list": [
+        "**Verification**: no response, absent carotid pulse and heart sounds, absent breath sounds over an adequate period of observation (commonly five minutes), fixed pupils; record the time.",
+        "**Certification**: Medical Certificate of Cause of Death under the Registration of Births and Deaths Act 1969 (Form 4 for institutional deaths, Form 4A for non-institutional); the immediate cause, antecedent causes and underlying cause are entered, not the mode of dying. An expected death from a known disease is not a medico-legal case merely because the patient was on opioids or sedation.",
+        "**Care of the body**: remove lines if permitted, wash and position with dignity, allow the family time, respect religious practice (for example who may touch the body, facing a direction, last rites, early burial or cremation).",
+        "**Practical help**: explain how to obtain the death certificate, transport of the body, and return of unused controlled drugs.",
+        "**Organ and tissue donation**: corneas can be donated after most deaths, including from cancer; mention it where a service exists.",
+        "**Team**: inform the referring doctor and community team; debrief after difficult deaths."
+      ]
+    },
+    {
+      "h": "Grief and bereavement",
+      "p": [
+        "Grief is the normal response to loss; most bereaved people adapt with support from family and community and do not need professional therapy. Models to name: Kubler-Ross's five stages (denial, anger, bargaining, depression, acceptance; described for the dying, not validated as a sequence), Worden's four tasks of mourning (accept the reality, process the pain, adjust to a world without the deceased, find an enduring connection while embarking on a new life) and the Stroebe and Schut dual process model (oscillation between loss-oriented and restoration-oriented coping). Anticipatory grief begins before the death."
+      ],
+      "list": [
+        "**Risk factors for complicated grief**: sudden or traumatic death, death of a child or spouse, dependent or conflicted relationship, caregiver exhaustion, prior depression, poor social support, multiple losses, financial hardship, witnessing uncontrolled symptoms.",
+        "**Prolonged grief disorder**: in ICD-11, persistent and pervasive longing for or preoccupation with the deceased with intense emotional pain, lasting at least 6 months and clearly exceeding social, cultural or religious norms, with functional impairment. DSM-5-TR (2022) requires 12 months in adults. Treatment is specific grief-focused psychotherapy; antidepressants treat comorbid depression.",
+        "**Service level**: information and condolence to all (a phone call or letter at 2-4 weeks, an annual remembrance meeting), volunteer or peer support for those at risk, specialist referral for the few with prolonged grief or suicidal thoughts.",
+        "**Children**: tell them the truth in simple words, include them in rituals if they wish, maintain routine and inform the school.",
+        "Good end-of-life care, with symptoms controlled and the family prepared, is the best prevention of complicated grief."
+      ]
+    }
+  ],
+  "pearls": [
+    "Diagnose dying only after asking what is reversible; then say it clearly to the family and write it in the notes.",
+    "The anticipatory four: opioid, midazolam, haloperidol (or another antiemetic) and an antisecretory, all subcutaneous, all as needed.",
+    "The Liverpool Care Pathway was withdrawn in England in 2013-14; the lesson is individualised care plans, not checklists.",
+    "The Bruera hydration trial showed no benefit of 1 L/day; the answer is still individual assessment, not a blanket no.",
+    "Dexamethasone goes in a separate syringe or as a bolus.",
+    "A syringe driver takes hours to reach steady effect: give a bolus when you start it.",
+    "Remember the ICD: deactivate shocks in a dying patient."
+  ],
+  "guidelines": [
+    { "name": "NICE NG31: Care of dying adults in the last days of life", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" },
+    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index, includes care of the adult cancer patient at the end of life, 2021)", "year": "2021", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" },
+    { "name": "ISCCM and IAPC: Expert consensus and position statements for end-of-life and palliative care in the intensive care unit", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "NCI PDQ: Last Days of Life (health professional version, NCBI Bookshelf)", "year": "current", "url": "https://www.ncbi.nlm.nih.gov/books/NBK65868/" }
+  ],
+  "videos": [
+    { "title": "Care of the dying patient: recognising dying and anticipatory prescribing", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=care+of+the+dying+patient+anticipatory+prescribing+last+days+of+life", "kind": "search" },
+    { "title": "Syringe driver set-up and drug compatibility in palliative care", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=syringe+driver+palliative+care+drug+compatibility+set+up", "kind": "search" },
+    { "title": "Hypodermoclysis: subcutaneous fluids technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=hypodermoclysis+subcutaneous+fluids+technique+palliative", "kind": "search" }
+  ],
+  "reading": [
+    "Hodgkinson S et al. Care of dying adults in the last days of life: concise NICE guideline. Clin Med 2016 (open access, PMC5922704)",
+    "Bruera E et al. Parenteral hydration in patients with advanced cancer: a multicenter, double-blind, placebo-controlled randomized trial. J Clin Oncol 2013",
+    "Hui D et al. Clinical signs of impending death in cancer patients. Oncologist 2014",
+    "Oxford Textbook of Palliative Medicine: chapters on the terminal phase and on bereavement",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, chapters on continuous subcutaneous infusions and anticipatory prescribing"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old woman with metastatic gallbladder cancer on your ward is now bed-bound, drowsy and taking only sips. Her creatinine and calcium are unchanged from last week. How do you proceed?",
+      "framework": "Diagnose dying, communicate, rationalise, prescribe, nursing care, review.",
+      "answer": [
+        "Having excluded a reversible cause, I conclude with the team that she is dying, probably within days.",
+        "I sit with her family, and with her if she is able, explain what I think is happening and the uncertainty, ask what matters to them and where they want her to be, and whether anyone needs to be called.",
+        "I document comfort-focused goals, a DNAR decision and no escalation, and stop routine observations and blood tests.",
+        "I stop non-essential drugs and convert her opioid to a subcutaneous infusion at half the oral 24-hour dose.",
+        "I prescribe anticipatory subcutaneous medicines: morphine for pain or breathlessness, midazolam 2.5-5 mg for agitation, haloperidol 0.5-1.5 mg for nausea or delirium, and hyoscine butylbromide 20 mg for secretions.",
+        "I discuss fluids individually; if she is comfortable with mouth care I would not start a drip, and I explain why.",
+        "Nursing care is two-hourly mouth care and comfortable positioning with open visiting, and I review her at least daily."
+      ],
+      "pitfalls": ["Continuing routine investigations and observations", "No anticipatory drugs written", "Vague language with the family"],
+      "followups": ["What bedside signs suggest death within three days?", "The family wants to take her home, six hours away. What do you arrange?", "What happened to the Liverpool Care Pathway?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is anticipatory prescribing? Write up the drugs for an opioid-naive dying adult.",
+      "framework": "Definition and purpose, then drug, dose, route, frequency for each symptom, then review rule.",
+      "answer": [
+        "Anticipatory prescribing means prescribing, and making physically available, medicines for symptoms that commonly arise in the last days, before they occur, so that nurses or family can give them without delay.",
+        "Pain or breathlessness: morphine 2.5 mg subcutaneously as needed, up to hourly.",
+        "Agitation, anxiety or distress: midazolam 2.5-5 mg subcutaneously as needed.",
+        "Nausea, vomiting or delirium: haloperidol 0.5-1.5 mg subcutaneously as needed.",
+        "Respiratory secretions: hyoscine butylbromide 20 mg or glycopyrronium 0.2 mg subcutaneously as needed.",
+        "I add a seizure or bleeding plan if the patient is at risk, and adjust doses for renal failure or frailty.",
+        "I review use every 24 hours and start a continuous subcutaneous infusion when two or more doses of a drug are needed in a day."
+      ],
+      "pitfalls": ["Intramuscular or intravenous routes by default", "Fixed large doses regardless of prior exposure", "No review"],
+      "followups": ["How does the prescription change if she is on 120 mg of oral morphine a day?", "What substitutes do you use in India for levomepromazine and cyclizine?", "How would you provide these at home?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "The son of a dying man insists that you start intravenous fluids and a feeding tube because 'you cannot let my father die hungry and thirsty'. What do you say and do?",
+      "framework": "Explore meaning, give evidence in plain language, offer alternatives and a trial if appropriate, keep the relationship.",
+      "answer": [
+        "I acknowledge that wanting to feed his father is an act of love and ask what he fears will happen without fluids.",
+        "I explain that loss of appetite and thirst are part of the body shutting down, that his father is not dying because he is not eating, and that the sensation of thirst is relieved by keeping the mouth moist.",
+        "I explain the downsides of fluids at this stage: more chest secretions, swelling, repeated cannulation, and no evidence of longer life or greater comfort, citing in simple words that a trial of a litre a day made no difference.",
+        "A feeding tube would cause discomfort and regurgitation and I would not recommend it.",
+        "If he remains distressed, or if I think dehydration may be contributing to delirium, I offer a time-limited trial of subcutaneous fluid, 500 mL to a litre a day, with review after 24 to 48 hours and agreement to stop if it causes harm.",
+        "I teach him mouth care and offering tastes of favourite food or drink.",
+        "I document the discussion and check that other family members have the same understanding."
+      ],
+      "pitfalls": ["Quoting evidence without empathy", "Refusing outright and losing the family's trust", "Giving in to a nasogastric tube without discussion"],
+      "followups": ["What did the Bruera trial show?", "Is clinically assisted nutrition a medical treatment in Indian law?", "How do you set up hypodermoclysis?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which drugs can you mix in a syringe driver, and what precautions do you take?",
+      "framework": "Principles, compatible core combinations, known problem drugs, checks.",
+      "answer": [
+        "A syringe driver gives a continuous subcutaneous infusion over 24 hours; combining drugs avoids multiple sites but risks incompatibility.",
+        "I dilute with water for injection for most mixtures and to the largest practical volume; a few drugs such as octreotide and ketamine go in saline.",
+        "Morphine combines well with midazolam, haloperidol, hyoscine butylbromide, glycopyrronium or metoclopramide in two- and three-drug mixtures.",
+        "Dexamethasone commonly precipitates, so I give it as a separate daily bolus; phenobarbital and NSAIDs need their own infusion; cyclizine, where used, precipitates with saline and some combinations.",
+        "I do not combine a prokinetic with an antimuscarinic for pharmacological reasons.",
+        "I check a compatibility reference for any new combination, limit to three drugs where possible, and inspect the syringe for cloudiness or crystals.",
+        "Each shift the nurse checks label, rate, remaining volume, site and symptoms; I give a bolus dose when starting."
+      ],
+      "pitfalls": ["Adding dexamethasone to the main syringe", "No bolus at start", "Mixing by habit without a reference"],
+      "followups": ["What would you do without a syringe driver?", "Which sites do you avoid?", "How do you handle a site reaction?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Many of our patients ask to be taken home to their village to die. How would you organise a safe 'discharge to die at home' process in this hospital?",
+      "framework": "Policy, checklist, drugs and training, communication with local health workers, transport, follow-up and audit.",
+      "answer": [
+        "I would write a short hospital protocol so this is treated as a planned palliative discharge, not leaving against medical advice.",
+        "A checklist completed by the doctor and nurse: prognosis explained, DNAR documented, family carer identified and taught, drugs and supplies dispensed, contact numbers given.",
+        "A home pack: an indwelling subcutaneous line, pre-filled or clearly labelled as-needed doses of morphine and midazolam within the NDPS rules for registered patients, an antisecretory, mouth-care items and written instructions in the local language.",
+        "A phone call and letter to the nearest medical officer, community health officer or ASHA, with our 24-hour helpline number.",
+        "Transport arranged with a pre-journey dose and an honest warning that death may occur on the way.",
+        "Guidance on what to do at death: who verifies, how to get the death certificate, and return of unused opioids.",
+        "A follow-up call next day and a bereavement call at two to four weeks, with audit of symptom control and family satisfaction."
+      ],
+      "pitfalls": ["Sending the patient home with oral tablets he cannot swallow", "No local contact", "Ignoring legal accountability for controlled drugs"],
+      "followups": ["Who can certify a death at home?", "How do you account for morphine sent home?", "What would you measure in the audit?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is normal grief, and when does it become a disorder? What bereavement support should a palliative service offer?",
+      "framework": "Normal grief and a model, risk factors, diagnostic criteria with durations, tiered service response.",
+      "answer": [
+        "Grief is the normal emotional, physical and social response to loss; it fluctuates and most people adapt within months with family and community support.",
+        "Useful models are Worden's four tasks of mourning and the dual process model of oscillating between loss and restoration; Kubler-Ross's stages are not a fixed sequence.",
+        "Risk factors for complicated grief include sudden or traumatic death, loss of a child or spouse, a dependent relationship, prior mental illness, isolation and a death with uncontrolled symptoms.",
+        "Prolonged grief disorder in ICD-11 is persistent longing or preoccupation with intense emotional pain for at least six months, beyond cultural norms, with impaired functioning; DSM-5-TR requires twelve months in adults.",
+        "A service should offer all families information and a condolence contact, identify those at risk before the death, and provide volunteer or counsellor support for them.",
+        "Those with prolonged grief, depression or suicidal thoughts are referred for specialist psychological treatment.",
+        "Staff also grieve; debriefing and remembrance practices protect the team."
+      ],
+      "pitfalls": ["Medicalising normal grief", "Not knowing the 6- and 12-month criteria"],
+      "followups": ["How do you support a bereaved child?", "What is anticipatory grief?", "Would you prescribe a benzodiazepine to a bereaved relative?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach interns to recognise and manage the last 48 hours of life?",
+      "framework": "A bedside-centred session with a simple structure they can reuse.",
+      "answer": [
+        "I teach at the bedside of a dying patient, with the family's permission, because the signs are learned by seeing them.",
+        "Step one is recognition: function, intake, consciousness, breathing pattern, circulation, and the question of reversibility.",
+        "Step two is communication: I let them watch me tell a family that their relative is dying and then they practise with role play.",
+        "Step three is the drug chart: stop, convert, anticipate; they write the four anticipatory drugs with doses under supervision.",
+        "Step four is care: mouth, eyes, skin, bladder and bowels, positioning and the family's presence and rituals.",
+        "Step five is after death: verification, certification, speaking to the family.",
+        "I give them a one-page card and assess with a case-based discussion a week later."
+      ],
+      "pitfalls": ["Lecture-only teaching", "Omitting communication and after-death tasks"],
+      "followups": ["What would be on your one-page card?", "How do you support an intern after their first patient death?", "How would you assess competence?"]
+    }
+  ]
+}

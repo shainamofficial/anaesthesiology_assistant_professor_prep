@@ -1,0 +1,255 @@
+{
+  "id": "airway-ultrasound",
+  "domain": "airway",
+  "order": 22,
+  "title": "Airway ultrasound",
+  "priority": "should",
+  "summary": "Describe the sonoanatomy of the upper airway, the two techniques for finding the cricothyroid membrane, what ultrasound can and cannot predict about difficult laryngoscopy, its role in confirming tube position, and gastric and diaphragm ultrasound, with an honest view of the evidence.",
+  "highYield": [
+    "**Physics in one line**: air reflects almost all ultrasound, so you see the **air-mucosa interface** as a bright white line with reverberation/comet-tail artefact behind it; nothing deep to air is seen. Cartilage is hypoechoic (thyroid and cricoid) and calcifies with age; bone (hyoid) casts an acoustic shadow.",
+    "**Probes**: high-frequency linear (7 to 15 MHz) for superficial neck structures; curvilinear (2 to 5 MHz) for submandibular views of the tongue/floor of mouth, for the obese neck and for gastric scanning.",
+    "**Cricothyroid membrane (CTM)**: palpation is unreliable, especially in obese women (correct in well under half in several studies); ultrasound is far more accurate. Two techniques from Kristensen: **transverse 'TACA'** (Thyroid cartilage, Air-line, Cricoid cartilage, Air-line) and **longitudinal 'string of pearls'**.",
+    "**DAS 2025**: pre-induction sonographic identification and marking of the CTM is beneficial when difficult airway management is anticipated, ideally with the neck extended; ultrasound prediction of difficult laryngoscopy is well validated in research but its clinical role is 'unclear and limited'; widespread use is aspirational and needs validated training.",
+    "**Predicting difficult laryngoscopy**: anterior neck soft-tissue thickness, particularly **distance from skin to epiglottis** at the thyrohyoid membrane, performs best in meta-analyses; cut-offs vary between studies (roughly 2 to 2.8 cm), populations and operators, so no single threshold is validated.",
+    "**Tube confirmation**: transtracheal scan at the suprasternal notch: oesophageal intubation shows a second air-mucosa interface beside the trachea ('**double tract/double trachea sign**'); pooled sensitivity and specificity about 98% in meta-analyses. Bilateral **lung sliding** confirms ventilation and helps detect endobronchial intubation. It supplements, never replaces, waveform capnography (PUMA 2022).",
+    "**Gastric ultrasound** (Perlas): antrum in sagittal epigastric plane between left lobe of liver and pancreas, at the level of the aorta/IVC. **Grade 0** empty in supine and right lateral; **Grade 1** fluid only in right lateral (low volume); **Grade 2** fluid in both positions (high volume). Solid = 'frosted glass'; clear fluid = hypoechoic, 'starry night' with bubbles.",
+    "**Volume formula** (Perlas, right lateral decubitus CSA): volume (mL) = 27.0 + 14.6 x CSA (cm2) - 1.28 x age (years); a volume above about **1.5 mL/kg** suggests a non-fasted state.",
+    "**Diaphragm**: excursion (M-mode, subcostal, low-frequency probe) below about 1 cm in quiet breathing suggests dysfunction; **thickening fraction** at the zone of apposition = (end-inspiratory - end-expiratory thickness)/end-expiratory thickness; above about 30% predicts weaning success; reduced after phrenic block.",
+    "Other uses: tracheal ring level and vessels before percutaneous tracheostomy, tube/SGA size estimation (subglottic diameter in children), vocal cord movement, pneumothorax exclusion, airway nerve blocks."
+  ],
+  "deep": [
+    {
+      "h": "Sonoanatomy of the upper airway",
+      "list": [
+        "**Submandibular (curvilinear, sagittal and coronal)**: tongue muscles (genioglossus, geniohyoid), dorsal tongue surface as a bright curved air-mucosa line, hard palate shadow, hyoid bone as a hyperechoic curve with posterior acoustic shadow; allows measurement of tongue thickness and volume and hyomental distance.",
+        "**Thyrohyoid membrane (linear, transverse)**: the epiglottis is a hypoechoic curved band; anterior to it lies the hyperechoic pre-epiglottic space, and posterior to it the bright air-mucosa interface. Skin-to-epiglottis distance is measured here.",
+        "**Thyroid cartilage (transverse)**: inverted 'V' hypoechoic shape; through it the true cords (hypoechoic with hyperechoic vocal ligaments) and false cords (hyperechoic) are seen, moving with phonation and respiration; calcification in older men may obscure this window.",
+        "**Cricothyroid membrane**: hyperechoic band linking the hypoechoic thyroid and cricoid cartilages, with the bright air-line deep to it.",
+        "**Cricoid cartilage**: hypoechoic oval/arch in transverse view ('hump' in sagittal view), larger and more anterior than tracheal rings.",
+        "**Trachea**: rings appear as hypoechoic beads on a bright white string (air-mucosa line) in the sagittal plane; inverted 'U' in transverse view; the thyroid isthmus crosses rings 2 to 4.",
+        "**Oesophagus**: usually just posterolateral to the trachea on the left at the suprasternal notch, a multilayered 'target' that moves on swallowing.",
+        "**Vessels**: anterior jugular veins, inferior thyroid veins, and occasionally a high innominate artery or thyroid ima artery in the pretracheal space: relevant to tracheostomy and FONA."
+      ]
+    },
+    {
+      "h": "Finding the cricothyroid membrane: TACA and string of pearls",
+      "p": [
+        "Front-of-neck access fails most often because the incision is in the wrong place. Palpation ('laryngeal handshake') identifies the membrane correctly in most slim men but in far fewer women and obese patients; in obese parturients accuracy with palpation was around 39% (You-Ten et al, Anaesthesia 2015). Kristensen and colleagues (BJA 2016 review) established two reproducible ultrasound techniques that can be learned quickly and performed in well under a minute."
+      ],
+      "table": {
+        "head": ["", "Transverse: TACA", "Longitudinal: string of pearls"],
+        "rows": [
+          ["Steps", "Linear probe transverse over the **T**hyroid cartilage (hyperechoic triangle/inverted V); slide caudad until the **A**ir-line of the cricothyroid membrane appears (bright white line with reverberation); continue to the **C**ricoid cartilage (black 'lying C' with white lining); move back cephalad to the centre of the **A**ir-line and mark", "Probe transverse just above the sternal notch to find the trachea in the midline; slide laterally and rotate to sagittal so tracheal rings appear as a string of dark pearls on a white line; slide cephalad: the cricoid is a larger, more anterior, elongated pearl; the membrane lies immediately cephalad between cricoid and thyroid cartilage; pass a needle under the probe as a shadow marker and mark the skin"],
+          ["Best for", "Short neck, flexion deformity, limited space for the probe; quickest", "Identifies the interspaces and tracheal rings as well, so useful for planning tracheostomy and when the neck anatomy is distorted or deviated"],
+          ["Speed/success", "High success after brief training; slightly faster in comparative trials in obese subjects", "Similar high success; slightly slower"]
+        ]
+      },
+      "list": [
+        "Mark with the neck in the position that will be used for FONA (extended); the skin mark moves relative to the membrane if the neck position changes.",
+        "Use it **before induction** in anticipated difficulty (obesity, neck mass, radiotherapy, pregnancy, burns); DAS 2025 endorses this. During an actual can't intubate can't oxygenate emergency do not delay for ultrasound unless the probe is already in the operator's hand and the operator is fluent; the impalpable-neck technique is a vertical incision.",
+        "Also note depth of the membrane, overlying vessels and tracheal deviation."
+      ]
+    },
+    {
+      "h": "Predicting difficult laryngoscopy and mask ventilation",
+      "table": {
+        "head": ["Parameter", "How measured", "Reported association", "Caveat"],
+        "rows": [
+          ["Distance skin to epiglottis (DSE)", "Linear probe, transverse at thyrohyoid membrane", "Greater in difficult laryngoscopy; best pooled accuracy in meta-analyses (for example Carsetti et al, Anesth Analg 2022)", "Cut-offs range roughly 2.0 to 2.8 cm between studies"],
+          ["Anterior neck soft tissue at the vocal cords", "Transverse at anterior commissure", "Ezri 2003: obese patients with difficult laryngoscopy had about 28 mm versus 17.5 mm", "Not replicated consistently in other populations"],
+          ["Skin to hyoid distance", "Transverse at hyoid", "Greater in difficult laryngoscopy and difficult mask ventilation", "Moderate accuracy"],
+          ["Hyomental distance ratio", "Submandibular sagittal, neutral versus fully extended", "Low ratio (about 1.1 or less) indicates poor extension capacity", "Needs cooperation and curvilinear probe"],
+          ["Tongue thickness / volume", "Submandibular sagittal", "Thick tongue (above about 6 cm) associated with difficulty", "Variable landmarks"],
+          ["Pre-epiglottic space to epiglottis-to-cord distance ratio", "Oblique transverse view", "Higher ratio with worse Cormack-Lehane grade", "Technically harder"]
+        ]
+      },
+      "p": [
+        "Honest appraisal: studies are mostly single-centre, use direct laryngoscopy grade (not failed intubation or videolaryngoscopy) as the outcome, have low event rates, and derive their own cut-offs without external validation. Ultrasound measures soft tissue, which bedside tests assess poorly, so it probably adds information in obesity; but there is no evidence that acting on these measurements improves outcomes. DAS 2025 lists point-of-care ultrasound among investigations that may help risk-stratify, while noting its role in practice is currently limited."
+      ]
+    },
+    {
+      "h": "Confirming tracheal tube position and ventilation",
+      "list": [
+        "**Transtracheal (static or real-time)**: linear probe transverse just above the suprasternal notch. Tracheal placement: a single air-mucosa interface with comet-tail artefact and posterior shadowing; sometimes brief 'snowstorm' movement as the tube passes. Oesophageal placement: a second, adjacent air-mucosa interface with its own shadow posterolateral to the trachea (double tract sign).",
+        "**Accuracy**: meta-analyses (Das 2015; Gottlieb 2018 and later) report pooled sensitivity and specificity of around 98% and a time to confirmation of about 10 to 15 seconds. It does not require ventilation or pulmonary blood flow, which makes it attractive in **cardiac arrest**, where capnography values are low, and in situations where avoiding inflation of the stomach matters.",
+        "**Lung sliding** (linear or curvilinear probe at the second to third intercostal space anteriorly, both sides): sliding with ventilation = that lung is ventilated; absent sliding with a **lung pulse** on the left suggests right endobronchial intubation; absent sliding without lung pulse suggests pneumothorax (confirm with lung point). M-mode: 'seashore' versus 'barcode/stratosphere' sign.",
+        "**Diaphragm movement**: bilateral caudal excursion with positive-pressure breaths.",
+        "**Cuff position**: saline-filled cuff seen at the suprasternal notch indicates appropriate depth; useful in children.",
+        "**PUMA 2022 position**: sustained exhaled CO2 on waveform capnography is the mandatory standard; ultrasound is one of the valid 'alternative techniques' (with repeat laryngoscopy, flexible bronchoscopy and oesophageal detector device) to actively exclude oesophageal placement when the trace is absent and immediate tube removal is considered dangerous.",
+        "**Limits**: operator-dependent; subcutaneous emphysema, dressings, collars, short neck and an oesophagus directly behind the trachea degrade the view."
+      ]
+    },
+    {
+      "h": "Gastric ultrasound",
+      "list": [
+        "**Why**: fasting history is unreliable or irrelevant in emergencies, diabetes with gastroparesis, opioids, pregnancy and labour, trauma, renal failure, and now patients on **GLP-1 receptor agonists**, in whom retained solids despite standard fasting are well documented; a scan can change the plan between RSI/delay and standard induction. DAS 2025 lists point-of-care gastric ultrasound within RSI risk assessment.",
+        "**Technique**: curvilinear 2 to 5 MHz probe (linear in thin adults and children), sagittal plane in the epigastrium just right of the midline; identify the antrum between the left lobe of the liver anteriorly and the pancreas posteriorly, at the level of the aorta or IVC with the superior mesenteric vessels; scan supine (or semi-recumbent) and then in **right lateral decubitus**, which moves contents into the antrum.",
+        "**Qualitative**: empty: flat or small round 'bull's-eye/target' antrum with thick walls; clear fluid: distended, thin-walled, hypoechoic with gas bubbles ('starry night'); thick fluid/milk: homogeneous hyperechoic; solids: heterogeneous 'frosted glass' early (air mixed with food obscuring the posterior wall), later mixed echogenic material.",
+        "**Perlas grading for fluid**: Grade 0 empty in both positions; Grade 1 fluid visible only in right lateral (volume usually below 1.5 mL/kg, compatible with fasting); Grade 2 fluid in both positions (usually above 1.5 mL/kg).",
+        "**Quantitative**: antral cross-sectional area by free trace or two diameters (CSA = pi x AP x CC / 4), measured between peristaltic contractions including the full wall thickness, in right lateral; volume (mL) = 27.0 + 14.6 x CSA - 1.28 x age. Validated in non-pregnant adults up to about 500 mL and BMI up to 40; separate models exist for pregnancy and children.",
+        "**Interpretation**: empty or Grade 1/low-volume clear fluid = low risk; solids, thick fluid, or clear fluid above 1.5 mL/kg = high risk: delay if elective, or RSI with tracheal tube and consider gastric drainage.",
+        "**Limits**: previous gastric surgery, large hiatus hernia, obesity and bowel gas reduce reliability; an inconclusive scan must be treated as a full stomach; it estimates volume, not regurgitation risk; needs about 30 to 50 supervised scans for competence."
+      ]
+    },
+    {
+      "h": "Diaphragm ultrasound",
+      "list": [
+        "**Excursion**: low-frequency probe subcostal at the mid-clavicular (right, through liver) or anterior axillary line (left, through spleen: harder), angled cephalad; M-mode through the posterior third of the hemidiaphragm. Normal quiet-breathing excursion is roughly 1.5 to 2 cm; below about 1 cm, or paradoxical cephalad movement on inspiration or sniff, indicates weakness or paralysis. Not valid as a measure of effort during positive-pressure breaths.",
+        "**Thickening**: linear probe in the zone of apposition (eighth to tenth intercostal space, mid to anterior axillary line): diaphragm is a hypoechoic band between two bright lines (pleura and peritoneum), about 1.5 to 2 mm or more at end-expiration; thickening fraction = (Tinsp - Texp)/Texp. Values above about 30% during a spontaneous breathing trial predict successful extubation; below about 20% suggests dysfunction.",
+        "**Uses for the anaesthetist**: documenting hemidiaphragmatic paresis after interscalene or supraclavicular block and comparing diaphragm-sparing techniques; assessing phrenic injury after cardiac or neck surgery; ventilator weaning and detection of ventilator-induced diaphragm atrophy; evaluating unexplained post-operative respiratory failure.",
+        "**Limits**: left side technically difficult, values affected by ventilator support level, lung volume and position; cut-offs vary between studies."
+      ]
+    },
+    {
+      "h": "Other applications",
+      "list": [
+        "**Percutaneous tracheostomy**: pre-procedure mapping of vessels, thyroid isthmus, tracheal midline and ring level, depth of trachea for tube selection; real-time needle guidance as an alternative or adjunct to bronchoscopy.",
+        "**Paediatric tube sizing**: transverse subglottic air-column diameter at the cricoid correlates with appropriate tube outer diameter better than age formulae.",
+        "**Vocal cord function**: transcutaneous laryngeal ultrasound for cord mobility before and after thyroid surgery (less reliable in older men).",
+        "**Prediction of post-extubation stridor**: air-column width with cuff deflated (limited evidence).",
+        "**SGA position** and cuff, and detection of gastric insufflation during mask ventilation.",
+        "**Airway blocks**: superior laryngeal nerve block at the greater horn of the hyoid, and translaryngeal injection under vision.",
+        "**Pathology**: epiglottitis ('alphabet P sign'), abscess, tumour, tracheal deviation, sinusitis in ICU (maxillary sinus fluid).",
+        "**Lung ultrasound** in peri-intubation troubleshooting: pneumothorax, pulmonary oedema, atelectasis, effusion."
+      ]
+    },
+    {
+      "h": "Limitations, training and how to introduce it",
+      "list": [
+        "**Evidence gap**: strong for anatomical localisation (CTM) and diagnostic accuracy (tube position, gastric content); weak for patient-centred outcomes; prediction studies heterogeneous.",
+        "**Operator dependence** and learning curves: CTM identification is learned in a few supervised attempts; gastric and diaphragm scans need tens of scans; skills decay without use.",
+        "**Not for the crisis** unless pre-positioned: in emergencies it must not delay oxygenation or capnography-based decisions.",
+        "**Availability**: most Indian teaching departments already own machines for regional anaesthesia and vascular access; the marginal cost of airway use is training time. Handheld probes make ICU and ED use feasible.",
+        "**Training structure**: short didactic module, sonoanatomy on volunteers, supervised logbook scans (for example CTM marking in every obese or predicted-difficult patient; gastric scan in emergencies), competency sign-off, and inclusion in airway workshops. DAS 2025 notes the lack of validated training programmes as the main barrier.",
+        "**Documentation**: record findings and store images where the result alters management (gastric scan before a decision not to perform RSI)."
+      ]
+    }
+  ],
+  "pearls": [
+    "Ultrasound never 'sees through' air: every airway image is an interpretation of the air-mucosa line and its artefacts.",
+    "TACA: Thyroid, Air-line, Cricoid, Air-line. Be able to describe both techniques and say when you would pick each.",
+    "If asked whether ultrasound should replace capnography: no. PUMA makes waveform capnography mandatory; ultrasound is an adjunct, most useful in cardiac arrest.",
+    "Perlas grade 1 is compatible with fasting; grade 2 or any solid is a full stomach. The formula uses right-lateral CSA and age.",
+    "State the limitation unprompted: prediction cut-offs are not validated across populations, and DAS 2025 calls the clinical role limited."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society 2025 guidelines (point-of-care ultrasound section)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "Kristensen MS et al. Ultrasonographic identification of the cricothyroid membrane: best evidence, techniques, and clinical impact (BJA review)", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/27432055/" },
+    { "name": "PUMA consensus guideline: Preventing unrecognised oesophageal intubation (ultrasound as an alternative technique)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35977431/" },
+    { "name": "ASRA Pain Medicine POCUS Spotlight: Gastric Ultrasound", "year": "2021", "url": "https://asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2021/11/01/pocus-spotlight-gastric-ultrasound" }
+  ],
+  "videos": [
+    { "title": "Ultrasound identification of the cricothyroid membrane (TACA and string of pearls)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+cricothyroid+membrane+TACA+string+of+pearls+Kristensen", "kind": "search" },
+    { "title": "Gastric ultrasound for aspiration risk (Perlas technique)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+antrum+Perlas+aspiration+risk", "kind": "search" }
+  ],
+  "reading": [
+    "Kristensen MS, Teoh WH, Rudolph SS. Ultrasonographic identification of the cricothyroid membrane. Br J Anaesth 2016 (open access)",
+    "Kristensen MS. Ultrasonography in the management of the airway. Acta Anaesthesiol Scand 2011",
+    "Perlas A et al. Validation of a mathematical model for ultrasound assessment of gastric volume by gastroscopic examination. Anesth Analg 2013; and gastricultrasound.org teaching resource",
+    "Carsetti A et al. Airway ultrasound as predictor of difficult direct laryngoscopy: systematic review and meta-analysis. Anesth Analg 2022",
+    "BJA Education and WFSA tutorials on airway ultrasound; NYSORA resources on point-of-care ultrasound"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the uses of ultrasound in airway management?",
+      "framework": "Group by phase: before (assessment, planning), during (procedural guidance, confirmation), after (extubation, complications), then limitations.",
+      "answer": [
+        "Before airway management: identifying and marking the cricothyroid membrane and trachea when difficulty is predicted; assessing gastric contents to decide on RSI; estimating soft-tissue measures that may predict difficult laryngoscopy; detecting pathology such as masses, deviation or abscess; sizing tubes in children.",
+        "During: confirming tracheal versus oesophageal placement by the transtracheal view and bilateral lung sliding, particularly in cardiac arrest; guiding percutaneous tracheostomy; guiding airway nerve blocks for awake intubation.",
+        "After: checking for pneumothorax, endobronchial intubation and atelectasis; assessing vocal cord movement; diaphragm function for weaning and after phrenic-affecting blocks; possibly predicting post-extubation stridor.",
+        "Equipment: linear high-frequency probe for the anterior neck and pleura, curvilinear for submandibular, gastric and diaphragm scans.",
+        "Strength of evidence: best for CTM localisation, tube position and gastric content; prediction of difficulty is promising but cut-offs are not standardised.",
+        "DAS 2025 recommends pre-induction marking of the membrane in anticipated difficulty and regards wider use as aspirational pending training programmes.",
+        "It is an adjunct: waveform capnography remains mandatory for confirming ventilation."
+      ],
+      "pitfalls": ["A list with no indication of which uses are evidence-based", "Suggesting ultrasound during CICO as routine"],
+      "followups": ["Describe what you see when the tube is in the oesophagus", "Which probe for gastric scanning?", "What did DAS 2025 say?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe how you would identify the cricothyroid membrane with ultrasound in an obese patient before induction.",
+      "framework": "Why, set-up, TACA steps, longitudinal steps, marking, when not to use.",
+      "answer": [
+        "Palpation is unreliable in obesity, in women and with neck pathology, and misplacement is the main reason front-of-neck access fails, so I mark the membrane before induction when I anticipate difficulty.",
+        "Patient supine with the neck extended, as it would be for cricothyroidotomy; linear high-frequency probe; I stand on the patient's right.",
+        "Transverse TACA technique: probe transverse on the anterior neck over the thyroid cartilage, seen as a hyperechoic inverted V; slide caudally until the bright air-line of the membrane with reverberation artefact appears; continue to the cricoid, a hypoechoic arch like a lying C with a white lining; move back cephalad to the air-line and mark the midpoint of the probe and the midline.",
+        "Longitudinal string-of-pearls technique: find the trachea transversely at the sternal notch, slide and rotate to a sagittal view to see tracheal rings as dark pearls on a white line, move cephalad to the larger, more superficial cricoid, and identify the membrane just above it; slide a needle under the probe to cast a shadow at the membrane and mark there.",
+        "I choose TACA when the neck is short or flexed and speed matters, and the longitudinal method when I also want ring levels or the anatomy is distorted.",
+        "I note the depth, any overlying vessel and deviation, and do not change the head position after marking.",
+        "In an unanticipated CICO I would not delay for ultrasound: I would use the laryngeal handshake or a vertical incision."
+      ],
+      "pitfalls": ["Marking with the neck flexed then operating extended", "Confusing cricoid with a tracheal ring"],
+      "followups": ["How accurate is palpation?", "How long does it take?", "What vessels may lie over the membrane?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "How do you perform and interpret a gastric ultrasound? When would it change your management?",
+      "framework": "Indications, technique, qualitative then quantitative interpretation, decision, limitations.",
+      "answer": [
+        "I use it when fasting status is uncertain or unreliable: emergencies, diabetic gastroparesis, opioid use, pregnancy, patients on GLP-1 agonists, or language barriers.",
+        "Curvilinear probe in the sagittal plane in the epigastrium; I find the antrum between the left lobe of the liver and the pancreas at the level of the aorta or IVC, scanning first supine or semi-recumbent and then in the right lateral decubitus position.",
+        "Qualitatively, an empty antrum is small and round or flat like a target; clear fluid is anechoic with a thin distended wall; solids are echogenic, early with a frosted-glass appearance.",
+        "For fluid I use the Perlas grades: 0 empty in both positions, 1 fluid only in right lateral, 2 fluid in both.",
+        "If fluid is present I measure antral cross-sectional area in right lateral between contractions and estimate volume: 27 plus 14.6 times CSA minus 1.28 times age; a volume above 1.5 mL/kg indicates more than baseline gastric secretion.",
+        "Decision: empty or grade 1 means low risk and I proceed as planned; solids, thick fluid or high-volume clear fluid mean high risk: I postpone an elective case or, if urgent, perform RSI with a tracheal tube, or choose regional anaesthesia without deep sedation.",
+        "Limitations: unreliable after gastric surgery or with large hiatus hernia, harder in obesity, validated for volumes up to about 500 mL, and it needs practice; an inconclusive scan is treated as a full stomach."
+      ],
+      "pitfalls": ["Scanning only supine", "Treating grade 1 as a full stomach", "Not knowing the formula variables"],
+      "followups": ["Why right lateral?", "What does a recently eaten meal look like?", "How many scans to become competent?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Can ultrasound reliably predict a difficult laryngoscopy? Should we add it to our routine pre-anaesthetic airway assessment?",
+      "framework": "What is measured, what the evidence shows, its weaknesses, guideline stance, your recommendation.",
+      "answer": [
+        "Several parameters have been studied: skin-to-epiglottis distance at the thyrohyoid membrane, soft tissue thickness at the hyoid and at the cords, hyomental distance ratio and tongue thickness.",
+        "Meta-analyses, for example Carsetti in 2022, find skin-to-epiglottis distance the most consistent, with pooled sensitivity and specificity around 80%, which is better than most bedside tests individually.",
+        "Weaknesses: cut-offs differ between studies from about 2 to 2.8 cm, populations are single-centre, the outcome is usually Cormack-Lehane grade at direct laryngoscopy rather than failed intubation, and no trial shows that acting on the measurement reduces complications. In the videolaryngoscopy era the relevance of direct laryngoscopy grade is also diminishing.",
+        "DAS 2025 acknowledges favourable evidence but calls its clinical role unclear and limited and its widespread use aspirational.",
+        "My view: not as a routine screening test for every patient. I would use it selectively where bedside tests are unreliable and soft tissue is the concern, such as obesity, OSA or neck masses, combining the scan with marking of the cricothyroid membrane and, where relevant, a gastric scan.",
+        "For the department I would prioritise training in the uses with clear benefit, namely membrane marking, tube confirmation and gastric ultrasound, and I would support a prospective local study to define cut-offs in our population."
+      ],
+      "pitfalls": ["Overselling it as validated", "Dismissing it entirely", "No reference to guideline position"],
+      "followups": ["Which single parameter would you measure?", "How would you design that local study?", "What is the hyomental distance ratio?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During CPR after an out-of-theatre intubation the capnograph shows a very low, flat trace. How can ultrasound help you decide whether the tube is in the trachea?",
+      "framework": "State the capnography rule first, then the transtracheal and pleural views, then act.",
+      "answer": [
+        "During effective chest compressions with a tracheal tube there should still be an attenuated but recognisable waveform; a truly flat trace means the tube is not in the airway until proven otherwise: 'no trace, wrong place'.",
+        "PUMA advises default tube removal, or if that is judged dangerous, immediate active exclusion of oesophageal placement by repeat videolaryngoscopy, bronchoscopy or ultrasound while checking for equipment causes.",
+        "With a linear probe transversely above the suprasternal notch I look for a single air-mucosa interface with comet-tail artefact; a second air-filled structure beside the trachea, the double tract sign, means oesophageal intubation and the tube comes out.",
+        "I then check both anterior chest walls for lung sliding synchronous with ventilations; sliding on both sides supports tracheal placement; absent on the left with a lung pulse suggests endobronchial placement.",
+        "This takes 10 to 20 seconds and need not interrupt compressions.",
+        "If any doubt remains I repeat laryngoscopy with a videolaryngoscope to see the tube through the cords, or remove it and oxygenate by SGA or mask.",
+        "I also check the capnograph itself: sampling line, filter blockage, monitor, and causes of a genuinely low reading such as poor compressions, massive pulmonary embolism or severe bronchospasm."
+      ],
+      "pitfalls": ["Accepting 'no trace because of cardiac arrest'", "Using auscultation as confirmation"],
+      "followups": ["What defines sustained exhaled CO2?", "What is the lung pulse?", "How accurate is transtracheal ultrasound?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you introduce airway and gastric point-of-care ultrasound training for residents in our department?",
+      "framework": "Needs and resources, curriculum, supervised practice, assessment, governance, research.",
+      "answer": [
+        "Use what we have: the regional anaesthesia machines with linear and curvilinear probes, and faculty already trained in ultrasound-guided blocks; add one handheld device for ICU and emergency theatre if funds allow.",
+        "Curriculum in three tiers: core for all residents (cricothyroid membrane marking, tube confirmation and lung sliding); intermediate (gastric ultrasound); advanced or elective (diaphragm assessment, prediction measurements, tracheostomy guidance).",
+        "Delivery: a half-day workshop each semester with short lectures, sonoanatomy on volunteers and phantoms, then scheduled supervised scanning in the pre-anaesthetic clinic and theatre.",
+        "Logbook targets, for example 20 membrane identifications and 30 gastric scans with stored images reviewed by faculty, followed by a direct-observation assessment.",
+        "Embed in practice: a department protocol to mark the membrane in all predicted-difficult and morbidly obese patients, and a gastric scan pathway for emergencies and patients on GLP-1 agonists.",
+        "Governance: probe disinfection protocol, image storage and documentation in the anaesthetic record, clear statement that an inconclusive scan defaults to full-stomach precautions.",
+        "Evaluation and scholarship: audit uptake and accuracy, and use the programme for resident theses, such as validating skin-to-epiglottis cut-offs in our population."
+      ],
+      "pitfalls": ["One-off workshop with no supervised follow-up", "No competency assessment"],
+      "followups": ["How many scans for competence?", "Who would be the faculty lead?", "How do you clean the probe between patients?"]
+    }
+  ]
+}

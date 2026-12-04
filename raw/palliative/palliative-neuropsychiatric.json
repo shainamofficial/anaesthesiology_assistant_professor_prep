@@ -1,0 +1,291 @@
+{
+  "id": "palliative-neuropsychiatric",
+  "domain": "palliative",
+  "order": 7,
+  "title": "Delirium, anxiety, depression, insomnia, terminal restlessness and fatigue",
+  "priority": "should",
+  "summary": "Recognise and screen for delirium, look for reversible causes, use non-drug measures first and antipsychotics sparingly with knowledge of the negative trials, and manage mood, sleep, terminal agitation and fatigue with standard, attributable doses.",
+  "highYield": [
+    "**Delirium**: acute, fluctuating disturbance of attention and awareness with a change in cognition, due to a medical cause (DSM-5). Subtypes: hyperactive, **hypoactive** (commonest in palliative care and most often missed) and mixed.",
+    "Screening and diagnosis: **4AT**, **CAM** (acute onset and fluctuation plus inattention, plus either disorganised thinking or altered consciousness), Nu-DESC for nurses; severity by **MDAS**; sedation by **RASS-PAL**.",
+    "Up to about half of delirium episodes in advanced cancer are reversible (Lawlor 2000): opioids and other drugs, infection, dehydration, hypercalcaemia, renal or hepatic failure, hypoxia, urinary retention, constipation, brain metastases, alcohol or benzodiazepine withdrawal.",
+    "**Agar et al. (JAMA Intern Med 2017)**: in palliative care patients with mild to moderate delirium, risperidone and haloperidol gave **worse** delirium symptom scores than placebo, and haloperidol was associated with poorer survival. Antipsychotics are therefore reserved for distressing perceptual symptoms or risk of harm.",
+    "If needed: **haloperidol 0.5-1 mg** orally or SC, repeated after 1-2 hours, usually no more than 5 mg/24 h (lower in the elderly); alternatives olanzapine 2.5-5 mg, quetiapine 12.5-25 mg (parkinsonism, Lewy body disease).",
+    "**Hui et al. (JAMA 2017)**: for persistent agitated delirium despite haloperidol, adding lorazepam 3 mg IV reduced agitation at 8 hours; benzodiazepines alone can worsen delirium except in alcohol or sedative withdrawal and at the end of life.",
+    "**Terminal restlessness**: exclude pain, full bladder, loaded rectum, nicotine or alcohol withdrawal, opioid toxicity; then midazolam 2.5-5 mg SC as needed, 10-30 mg/24 h, with haloperidol or levomepromazine for delirium.",
+    "**Depression**: screen with two questions (PHQ-2) or HADS; distinguish from grief and hypoactive delirium by anhedonia, worthlessness, guilt and hopelessness. SSRIs or mirtazapine if prognosis allows 4 weeks or more; methylphenidate for rapid effect in short prognosis (mixed evidence).",
+    "**Insomnia**: treat symptoms and sleep hygiene first; short-term zolpidem 5-10 mg or lorazepam 0.5-1 mg; mirtazapine or low-dose trazodone if depressed; melatonin; avoid long-term benzodiazepines.",
+    "**Fatigue**: exclude anaemia, hypothyroidism, depression, drugs, hypogonadism, electrolyte and sleep problems; **exercise** has the best evidence; dexamethasone 4 mg twice daily for 2 weeks improved fatigue in advanced cancer (Yennurajalingam, J Clin Oncol 2013); psychostimulants are not consistently effective."
+  ],
+  "deep": [
+    {
+      "h": "Delirium: definition, burden and recognition",
+      "p": [
+        "Delirium is present in a substantial proportion of palliative inpatients on admission and in the great majority in the last days of life. It distresses patients (many recall the experience), families and staff, impairs communication at the time it matters most, confounds pain assessment (moaning and agitation are misread as pain, leading to more opioid and more delirium), increases falls and predicts shorter survival; it is a component of the Palliative Prognostic Index.",
+        "The core feature is inattention with acute onset and fluctuation. Hypoactive delirium, with quiet withdrawal, drowsiness and slow responses, is mistaken for depression, fatigue or simply being settled."
+      ],
+      "table": {
+        "head": ["Tool", "What it does", "Notes"],
+        "rows": [
+          ["4AT", "Alertness, AMT4 (age, date of birth, place, year), attention (months backwards), acute change or fluctuating course", "Under 2 minutes, no training; score 4 or more suggests delirium"],
+          ["Confusion Assessment Method (CAM)", "Features 1 and 2 plus either 3 or 4", "Needs brief training; CAM-ICU for ventilated patients"],
+          ["Nu-DESC", "Five-item nursing observation over a shift", "Good for continuous screening by nurses"],
+          ["Memorial Delirium Assessment Scale (MDAS)", "10 items, severity 0-30", "Validated in advanced cancer; tracks response"],
+          ["RASS-PAL", "Richmond Agitation-Sedation Scale adapted for palliative care, +4 to -5", "Monitors agitation and depth of sedation"],
+          ["Single question in delirium", "Is this person more confused than before?", "Asked of family; useful where staff do not know the baseline"]
+        ]
+      }
+    },
+    {
+      "h": "Delirium: causes and investigation",
+      "list": [
+        "**Drugs**: opioids (especially with renal impairment), benzodiazepines, anticholinergics, corticosteroids, antihistamines, tricyclics, gabapentinoids; drug withdrawal including alcohol, nicotine, benzodiazepines.",
+        "**Metabolic**: hypercalcaemia, hyponatraemia, uraemia, hepatic encephalopathy, hypoglycaemia or hyperglycaemia, dehydration, hypoxia, hypercapnia.",
+        "**Infection**: chest, urine, line, wound.",
+        "**Intracranial**: metastases, leptomeningeal disease, non-convulsive seizures, stroke.",
+        "**Physical discomfort**: urinary retention, constipation, uncontrolled pain.",
+        "**Environment**: sensory deprivation, unfamiliar surroundings, sleep loss, restraints, catheters.",
+        "Investigate in proportion to goals: drug chart review, examination including bladder and rectum, glucose, saturation, calcium, renal and liver function, sodium, blood count; imaging or EEG only if the result would change management.",
+        "Reversibility is most likely with drug toxicity, dehydration and hypercalcaemia, least likely with hypoxic encephalopathy and organ failure (Lawlor et al., Arch Intern Med 2000).",
+        "Decide early whether this is potentially reversible delirium or delirium of the dying phase; the workload and the conversation with the family differ."
+      ]
+    },
+    {
+      "h": "Delirium: management",
+      "p": [
+        "ESMO 2018 delirium guidelines place treatment of precipitants and non-pharmacological care first, and advise that antipsychotics and benzodiazepines be minimised and reserved for when those measures fail. NICE NG31 gives similar advice for the dying."
+      ],
+      "list": [
+        "**Treat causes**: reduce or rotate the opioid, stop deliriogenic drugs, hydrate (subcutaneous fluids are adequate), treat hypercalcaemia and infection if consistent with goals, relieve retention and constipation.",
+        "**Non-drug**: orientation cues, daylight and a quiet dark night, spectacles and hearing aids, familiar faces, one consistent nurse, avoid restraints and unnecessary catheters, mobilise if possible, explain to the family what delirium is and that the patient is not 'going mad'.",
+        "**Safety**: low bed, supervised one-to-one care if needed.",
+        "**Antipsychotic** for distressing hallucinations, delusions or dangerous agitation: haloperidol 0.5-1 mg orally or SC at night and as needed two-hourly; review daily; usual maximum about 5 mg/24 h. Olanzapine 2.5-5 mg (more sedating, oral or orodispersible) or quetiapine 12.5-25 mg (preferred in Parkinson's disease and Lewy body dementia). Chlorpromazine or levomepromazine where more sedation is needed.",
+        "**Evidence caution**: Agar 2017 showed worse symptoms with risperidone and haloperidol than placebo in mild to moderate delirium, and a Cochrane review found no good evidence that antipsychotics improve delirium in terminally ill adults. Use the lowest dose for the shortest time and document the target symptom.",
+        "**Benzodiazepines**: first line only for alcohol or sedative withdrawal and seizures. For severe persistent agitation despite an antipsychotic, adding a benzodiazepine reduces agitation (Hui 2017, lorazepam 3 mg IV with haloperidol in a US acute palliative unit); in Indian practice midazolam 2.5-5 mg SC is the usual equivalent.",
+        "**Refractory agitated delirium in the dying** is the commonest indication for palliative sedation.",
+        "After recovery, debrief the patient and family; many are frightened by what they remember."
+      ]
+    },
+    {
+      "h": "Terminal restlessness",
+      "p": [
+        "Terminal restlessness or terminal agitation describes agitated delirium in the last days of life: plucking at bedclothes, trying to get out of bed, moaning, myoclonus. It is a clinical description, not a diagnosis, and the same search for remediable causes applies, scaled to the time available."
+      ],
+      "table": {
+        "head": ["Check", "Action"],
+        "rows": [
+          ["Bladder", "Palpate or scan; catheterise if retention"],
+          ["Rectum", "Examine; suppository or gentle evacuation"],
+          ["Pain or breathlessness", "Trial dose of opioid; observe response"],
+          ["Opioid toxicity", "Myoclonus and hallucinations: reduce or rotate, hydrate if appropriate"],
+          ["Withdrawal", "Nicotine patch; benzodiazepine for alcohol or sedative withdrawal"],
+          ["Position, wet bed, tight mask", "Nursing measures"],
+          ["Fear, unfinished business, absent family member", "Presence, chaplaincy, calling the relative"]
+        ]
+      },
+      "list": [
+        "Drug treatment once causes are addressed: midazolam 2.5-5 mg SC as needed, then 10-30 mg/24 h by infusion, titrated; add haloperidol 2.5-5 mg/24 h if hallucinations or paranoia; levomepromazine 12.5-25 mg SC where available; phenobarbital for refractory cases.",
+        "Explain to the family that the restlessness is part of the dying process, that the aim of medication is calm rather than unconsciousness, and document the goal and dose changes."
+      ]
+    },
+    {
+      "h": "Anxiety",
+      "list": [
+        "Common sources: uncontrolled symptoms (particularly breathlessness and pain), uncertainty, fear of the dying process, family and financial concerns, drugs (steroids, bronchodilators, akathisia from metoclopramide or haloperidol), withdrawal, hypoxia, and early delirium.",
+        "Screen with GAD-2 or HADS; ask directly what the patient fears.",
+        "Non-drug: information at the patient's pace, a named contact, relaxation and breathing techniques, supportive counselling, cognitive behavioural approaches, involvement of faith leaders where wanted.",
+        "Short prognosis (days to weeks): lorazepam 0.5-1 mg orally or sublingually as needed up to two or three times daily; diazepam 2-5 mg at night for sustained effect; midazolam SC if unable to swallow.",
+        "Longer prognosis: an SSRI (sertraline 25-50 mg or escitalopram 5-10 mg) or mirtazapine; pregabalin has evidence in generalised anxiety.",
+        "ESMO 2023 anxiety and depression guideline supports psychological therapies and pharmacotherapy matched to severity."
+      ]
+    },
+    {
+      "h": "Depression",
+      "p": [
+        "Sadness is normal in advanced illness; major depression is not, affects perhaps one in six or more palliative patients, is under-diagnosed, and is associated with worse symptom burden, requests for hastened death and poorer adherence. Somatic criteria (fatigue, anorexia, sleep change) are unreliable in advanced disease, so weight is given to pervasive low mood, anhedonia, hopelessness, worthlessness, guilt and suicidal thoughts.",
+        "Screening: the two-item PHQ-2 (low mood and loss of interest in the past two weeks), the single question 'Are you depressed?' (Chochinov), HADS, or the distress thermometer. Always ask about suicidal ideation; desire for hastened death is often a signal of unrelieved symptoms, depression or feeling a burden. Exclude hypoactive delirium, hypothyroidism, steroids and interferon."
+      ],
+      "table": {
+        "head": ["Option", "Dose", "When"],
+        "rows": [
+          ["Supportive psychotherapy, CBT, dignity therapy, meaning-centred therapy", "-", "All severities; dignity therapy (Chochinov) addresses existential distress and legacy"],
+          ["Sertraline", "25-50 mg daily, up to 200 mg", "Prognosis of at least a month; few interactions; nausea early"],
+          ["Escitalopram or citalopram", "5-10 mg (escitalopram) daily", "As above; QT with citalopram"],
+          ["Mirtazapine", "7.5-15 mg at night, up to 45 mg", "Helps sleep, appetite, nausea; onset perhaps a little faster"],
+          ["Amitriptyline or duloxetine", "Low dose amitriptyline 10-25 mg; duloxetine 30-60 mg", "When neuropathic pain coexists"],
+          ["Methylphenidate", "2.5-5 mg morning and noon, titrate to about 20-30 mg/day", "Short prognosis needing rapid effect; trial evidence is mixed; avoid in agitation, arrhythmia"],
+          ["Ketamine", "Low-dose protocols under specialist supervision", "Emerging evidence for rapid antidepressant effect; not standard"]
+        ]
+      },
+      "list": [
+        "Refer to psychiatry for suicidal intent, psychotic features, bipolar history or failure of first-line treatment.",
+        "Watch for serotonin syndrome with tramadol, tapentadol, fentanyl, ondansetron and linezolid combinations."
+      ]
+    },
+    {
+      "h": "Insomnia",
+      "list": [
+        "Causes: pain, breathlessness, nocturia, pruritus, night sweats, steroids given late in the day, stimulants, caffeine, anxiety, depression, fear of dying in sleep, delirium, ward noise and night-time observations.",
+        "First steps: control symptoms, give steroids before midday, reduce night-time interruptions, sleep hygiene, daytime activity and light.",
+        "Cognitive behavioural therapy for insomnia works in cancer populations when prognosis and energy allow.",
+        "Short-term hypnotic: zolpidem 5-10 mg at night; lorazepam 0.5-1 mg or temazepam where available. Risks are falls, delirium and daytime sedation, greatest in the elderly.",
+        "If depressed or anorexic: mirtazapine 7.5-15 mg at night; trazodone 25-50 mg. Melatonin 2-3 mg has modest effect and little harm. Low-dose quetiapine only when delirium or agitation coexists.",
+        "Avoid sedating antihistamines and tricyclics purely for sleep in the frail elderly because of anticholinergic burden."
+      ]
+    },
+    {
+      "h": "Fatigue",
+      "p": [
+        "Cancer-related fatigue is a distressing, persistent sense of physical, emotional or cognitive tiredness not proportional to activity and not relieved by rest. It is the most prevalent symptom in advanced cancer and also dominates heart failure, COPD, renal failure and MND. In the last days it is a protective, expected state and should not be treated."
+      ],
+      "list": [
+        "Screen 0-10 at each visit; assess when the score is 4 or more.",
+        "Look for treatable contributors: anaemia, hypothyroidism, hypogonadism, adrenal insufficiency after steroids, hypercalcaemia, hyponatraemia, hypokalaemia, infection, depression, poor sleep, deconditioning, cachexia, and drugs (opioids, benzodiazepines, antihistamines, beta-blockers, gabapentinoids).",
+        "**Exercise** (aerobic and resistance, tailored) has the most consistent evidence; psychoeducation, energy conservation and activity pacing, CBT and mindfulness also help (ESMO 2020 cancer-related fatigue guideline).",
+        "**Corticosteroid**: dexamethasone 4 mg twice daily for 14 days improved fatigue and quality of life versus placebo in advanced cancer (Yennurajalingam et al., J Clin Oncol 2013); use short courses in those with a prognosis of weeks.",
+        "**Psychostimulants**: methylphenidate and modafinil have not shown consistent benefit over placebo in randomised trials; a 2024 trial of methylphenidate in advanced cancer fatigue was negative. ESMO does not recommend routine use; an individual trial may be reasonable in severe fatigue with short prognosis.",
+        "American ginseng (Wisconsin ginseng) improved fatigue in one large trial in patients on or after cancer treatment; other supplements lack evidence.",
+        "Transfusion for symptomatic anaemia gives short-lived benefit; set a review point."
+      ]
+    },
+    {
+      "h": "Existential and spiritual distress",
+      "list": [
+        "Presents as hopelessness, loss of meaning, feeling a burden, fear of death, or anger at God or fate, and can amplify every physical symptom.",
+        "Screen with open questions: what gives you strength, what worries you most, is faith important to you (FICA or HOPE frameworks).",
+        "Respond with presence and listening, dignity-conserving care, life review, reconciliation with family, and access to the patient's own faith community.",
+        "It is not treated with sedatives unless it becomes refractory suffering in the last days after repeated skilled multidisciplinary assessment."
+      ]
+    }
+  ],
+  "pearls": [
+    "A quiet, withdrawn patient is hypoactive delirium until you have tested attention.",
+    "Moaning in a confused patient is not necessarily pain; escalating morphine on that assumption worsens delirium.",
+    "Know Agar 2017: antipsychotics made mild to moderate delirium symptoms worse than placebo in palliative patients. Reserve them for distress and danger.",
+    "Benzodiazepine alone for delirium only in alcohol or sedative withdrawal, seizures, or the dying.",
+    "In depression near the end of life, hopelessness, worthlessness and anhedonia discriminate better than appetite, energy and sleep.",
+    "For fatigue, exercise beats drugs; dexamethasone works for about two weeks."
+  ],
+  "guidelines": [
+    { "name": "Bush SH et al. Delirium in adult cancer patients: ESMO Clinical Practice Guidelines (Ann Oncol)", "year": "2018", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-delirium-in-adult-cancer-patients" },
+    { "name": "Grassi L et al. Anxiety and depression in adult cancer patients: ESMO Clinical Practice Guideline (ESMO Open)", "year": "2023", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-anxiety-and-depression" },
+    { "name": "Fabi A et al. Cancer-related fatigue: ESMO Clinical Practice Guidelines (Ann Oncol)", "year": "2020", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guideline-cancer-related-fatigue" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life (anxiety, delirium and agitation)", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" }
+  ],
+  "videos": [
+    { "title": "Delirium in palliative care: assessment and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=delirium+in+palliative+care+assessment+management+lecture", "kind": "search" },
+    { "title": "4AT rapid delirium assessment demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=4AT+delirium+assessment+test+demonstration", "kind": "search" },
+    { "title": "Depression and anxiety in advanced illness", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=depression+anxiety+advanced+illness+palliative+care+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Agar MR et al. Efficacy of oral risperidone, haloperidol, or placebo for symptoms of delirium among patients in palliative care. JAMA Intern Med 2017",
+    "Hui D et al. Effect of lorazepam with haloperidol vs haloperidol alone on agitated delirium in patients with advanced cancer. JAMA 2017",
+    "Lawlor PG et al. Occurrence, causes, and outcome of delirium in patients with advanced cancer. Arch Intern Med 2000",
+    "Oxford Textbook of Palliative Medicine: chapters on delirium, depression and anxiety, sleep disorders, and fatigue",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, central nervous system section"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 70-year-old man with metastatic prostate cancer on morphine has become confused and is pulling at his cannula at night. The nurse asks you to prescribe a sedative. What do you do?",
+      "framework": "Confirm delirium, look for causes, non-drug care, then drugs only for defined targets.",
+      "answer": [
+        "I see him and confirm delirium with a quick test of attention such as the 4AT, and ask the family about his baseline and the time course.",
+        "I review the drug chart for recent opioid increases, benzodiazepines, steroids and anticholinergics, and examine for a full bladder, loaded rectum, infection, dehydration and focal neurology.",
+        "I check calcium, renal function, sodium and glucose: hypercalcaemia and renal impairment with morphine metabolite accumulation are likely in prostate cancer with bone disease or obstruction.",
+        "I treat what I find: hydrate, treat hypercalcaemia, reduce or rotate the opioid, relieve retention.",
+        "Non-drug measures: familiar relative at the bedside, light and orientation, remove the cannula if not needed, low bed, no restraints.",
+        "If he is frightened by hallucinations or at risk of harm, haloperidol 0.5 mg orally or subcutaneously, repeated if needed, reviewed daily; I avoid a benzodiazepine alone.",
+        "I explain delirium to the family and document goals, including what we do if it does not reverse."
+      ],
+      "pitfalls": ["Prescribing a benzodiazepine or antipsychotic without assessment", "Increasing morphine for moaning", "Missing hypercalcaemia or retention"],
+      "followups": ["What did the Agar trial show?", "How do you distinguish delirium from dementia and depression?", "When does delirium become an indication for palliative sedation?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the evidence for antipsychotics in delirium in palliative care?",
+      "framework": "State the key trial, its population and result; the follow-on trial for agitation; what guidelines conclude; your practice.",
+      "answer": [
+        "Agar and colleagues randomised about 250 palliative care inpatients with mild to moderate delirium to risperidone, haloperidol or placebo for 72 hours, with supportive care in all arms.",
+        "Delirium symptom scores were worse with both drugs than placebo, extrapyramidal effects were more frequent, and survival was poorer with haloperidol.",
+        "A Cochrane review concludes there is no high-quality evidence that antipsychotics improve delirium in terminally ill adults.",
+        "For persistent agitated delirium, Hui and colleagues showed that adding lorazepam to haloperidol reduced agitation at 8 hours, at the cost of sedation.",
+        "ESMO 2018 therefore puts identification of causes and non-pharmacological care first and reserves drugs for distress or safety.",
+        "My practice: no routine antipsychotic for hypoactive or mild delirium; low-dose haloperidol for distressing psychotic symptoms; benzodiazepine added for severe agitation, particularly at the end of life.",
+        "I record the target symptom and stop the drug when it resolves."
+      ],
+      "pitfalls": ["Saying haloperidol treats delirium", "Not knowing the trial population was mild to moderate delirium"],
+      "followups": ["Does this apply to ICU delirium?", "Which antipsychotic would you use in Parkinson's disease?", "What are the risks of haloperidol?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A dying patient is restless, groaning and trying to climb out of bed. How do you approach terminal restlessness?",
+      "framework": "Quick remediable-cause checklist, then proportionate medication, then family communication.",
+      "answer": [
+        "I examine him: bladder, rectum, signs of pain or breathlessness, myoclonus suggesting opioid toxicity, and look for a wet bed or uncomfortable position.",
+        "I ask about alcohol, nicotine and benzodiazepine use because withdrawal is easily missed.",
+        "I correct what I can quickly: catheter for retention, suppository, a test dose of analgesic, nicotine patch.",
+        "If restlessness persists I give midazolam 2.5-5 mg subcutaneously and repeat after 30 minutes if needed, then start an infusion of 10-30 mg over 24 hours titrated to calm.",
+        "If he is hallucinating or paranoid I add haloperidol; for refractory agitation I escalate to a more sedating agent and consider this proportionate palliative sedation with consent from the family.",
+        "I tell the family this is part of the dying process, that the aim is calm, not to hasten death, and invite them to stay and speak to him.",
+        "I document the indication, doses and the response."
+      ],
+      "pitfalls": ["Sedating without checking bladder and rectum", "Not informing the family"],
+      "followups": ["Which drugs can be mixed with midazolam in a syringe driver?", "What if midazolam fails?", "How is this different from palliative sedation?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you diagnose and treat depression in a patient with advanced cancer and a prognosis of a few weeks?",
+      "framework": "Distinguish from sadness and delirium, screen, non-drug and drug choices matched to prognosis.",
+      "answer": [
+        "I do not rely on fatigue, appetite or sleep; I look for pervasive low mood, loss of interest, hopelessness, worthlessness, guilt and thoughts of death.",
+        "I screen with two questions on mood and interest, ask directly about suicidal thoughts, and exclude hypoactive delirium, uncontrolled symptoms and drug causes such as steroids.",
+        "I optimise pain and other symptoms first, because these drive mood.",
+        "Supportive counselling, time to talk, involvement of family and spiritual care are offered to everyone; dignity therapy is suited to short prognosis.",
+        "Conventional antidepressants take two to four weeks; with a prognosis of weeks I would consider mirtazapine for its early effect on sleep and appetite.",
+        "For rapid effect a psychostimulant such as methylphenidate 2.5-5 mg in the morning and at noon may be tried, acknowledging mixed evidence.",
+        "I involve psychiatry if there is suicidal intent or psychosis."
+      ],
+      "pitfalls": ["Dismissing depression as understandable", "Starting an SSRI with a prognosis of days", "Missing suicidal ideation"],
+      "followups": ["How do you respond to a patient who says he wishes he were dead?", "What is dignity therapy?", "Which antidepressants interact with tramadol?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "A patient on chemotherapy for advanced gastric cancer complains of overwhelming tiredness. How will you evaluate and manage fatigue?",
+      "framework": "Define, screen, treatable causes, non-drug interventions, limited drug options.",
+      "answer": [
+        "Cancer-related fatigue is persistent tiredness out of proportion to activity and not relieved by rest; I ask him to rate it and describe its effect on function.",
+        "I look for contributors: anaemia, hypothyroidism, electrolyte and calcium disturbance, infection, poor intake and cachexia, depression, insomnia, pain and sedating drugs.",
+        "I correct what is correctable, for example transfusion for symptomatic anaemia and rationalising drugs.",
+        "The intervention with the best evidence is graded exercise, with energy conservation and pacing, and psychological support.",
+        "If prognosis is short and fatigue severe, a two-week course of dexamethasone 4 mg twice daily has trial support.",
+        "Methylphenidate and modafinil have not shown consistent benefit and I would not use them routinely.",
+        "I set expectations with him and his family, and in the last days I explain that fatigue is expected and needs no treatment."
+      ],
+      "pitfalls": ["Jumping to stimulants", "Not screening for depression and hypothyroidism"],
+      "followups": ["What is the evidence for exercise?", "What are the harms of a steroid course?", "When would you transfuse?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train nurses on your unit to detect delirium early?",
+      "framework": "Why, which tool, how to embed it, what to do on a positive screen, how to audit.",
+      "answer": [
+        "I begin with two short patient stories, one hyperactive and one hypoactive, to show why it is missed and why it matters.",
+        "I teach one screening tool, the 4AT or Nu-DESC, with bedside practice on real patients, and the single question to families about new confusion.",
+        "Screening is added to the nursing chart once per shift for all palliative inpatients.",
+        "A positive screen triggers a simple checklist: inform the doctor, check bladder, bowels, pain, oxygen saturation and glucose, review new drugs.",
+        "I teach non-drug care: orientation, lighting, family presence, glasses and hearing aids, no restraints.",
+        "I discourage requests for 'something to settle him' and explain the evidence on sedatives.",
+        "I audit screening completion and the proportion of delirium recognised before the night-time crisis, and feed results back monthly."
+      ],
+      "pitfalls": ["Teaching several tools at once", "No action plan after a positive screen"],
+      "followups": ["How would you adapt screening for patients who speak only Khasi or Garo?", "How do you manage delirium at home?", "What is RASS-PAL?"]
+    }
+  ]
+}

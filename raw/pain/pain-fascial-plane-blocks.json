@@ -1,0 +1,271 @@
+{
+  "id": "pain-fascial-plane-blocks",
+  "domain": "pain",
+  "order": 9,
+  "title": "Truncal and fascial plane blocks for analgesia",
+  "priority": "must",
+  "summary": "Use the 2021 ASRA-ESRA nomenclature, know the anatomy, indications and limits of each block, argue the mechanism debate and the quality of the evidence honestly, and keep local anaesthetic doses safe.",
+  "highYield": [
+    "**ASRA-ESRA Delphi nomenclature (El-Boghdadly et al., 2021)**: PECS I is the **interpectoral plane block**; PECS II is the **interpectoral plus pectoserratus plane block**; serratus blocks are **superficial or deep serratus anterior plane**; parasternal blocks are **superficial or deep parasternal intercostal plane**; quadratus lumborum blocks are **lateral, posterior or anterior** (replacing QL1, QL2, QL3/transmuscular).",
+    "Fascial plane blocks are **volume dependent**: 20-30 mL per side of dilute long-acting local anaesthetic; spread and therefore effect are variable.",
+    "TAP blocks cover the **somatic** anterior abdominal wall only (lateral approach about T10-L1; subcostal approach about T6-T9); no visceral analgesia.",
+    "Rectus sheath block: midline incisions; catheters are a common epidural alternative for laparotomy.",
+    "**Paravertebral block** is a true nerve block with somatic and sympathetic effect; comparable analgesia to thoracic epidural for thoracotomy with less hypotension, urinary retention and nausea (Cochrane, Yeung et al., 2016).",
+    "**Erector spinae plane block** (Forero et al., 2016): simple and superficial, but cutaneous sensory block is inconsistent and the mechanism (paravertebral or epidural spread, dorsal rami only, systemic effect) is debated.",
+    "Systemic absorption from fascial planes is rapid and high; peak plasma concentrations occur at about 30 minutes or later. Dose on lean body weight, count **all** sources of local anaesthetic, and have lipid emulsion available.",
+    "Commonly quoted maximum doses: bupivacaine and levobupivacaine 2 mg/kg, ropivacaine 3 mg/kg, lidocaine 3 mg/kg plain or 7 mg/kg with adrenaline.",
+    "**Liposomal bupivacaine**: meta-analyses (Hussain et al., Anesthesiology 2021) show no clinically important advantage over plain bupivacaine in nerve blocks; the **CLEVELAND trial** found no difference between liposomal bupivacaine, plain bupivacaine and saline TAP blocks.",
+    "The **2026 ASA guideline** strongly recommends fascial plane blocks for open cardiothoracic, abdominal, retroperitoneal and pelvic surgery and mastectomy, while acknowledging low-quality evidence."
+  ],
+  "deep": [
+    {
+      "h": "Nomenclature: old and new names",
+      "table": {
+        "head": ["Region", "Standardised name (2021)", "Former names"],
+        "rows": [
+          ["Abdominal wall", "Transversus abdominis plane (TAP) block, by approach: subcostal, lateral (midaxillary), posterior", "Oblique subcostal TAP, classical TAP"],
+          ["Abdominal wall", "Rectus sheath block; ilioinguinal-iliohypogastric block", "Unchanged"],
+          ["Abdominal wall", "Quadratus lumborum block: lateral, posterior, anterior", "QL1, QL2, QL3 or transmuscular"],
+          ["Chest wall, anterior", "Interpectoral plane block", "PECS I"],
+          ["Chest wall, anterior", "Pectoserratus plane block (with interpectoral = former PECS II)", "PECS II (second injection)"],
+          ["Chest wall, lateral", "Superficial and deep serratus anterior plane blocks", "Serratus plane block"],
+          ["Chest wall, parasternal", "Superficial parasternal intercostal plane block; deep parasternal intercostal plane block", "Pecto-intercostal fascial block; transversus thoracis plane block"],
+          ["Paraspinal", "Paravertebral block; erector spinae plane block; retrolaminar block; intertransverse process block", "Mid-point transverse process to pleura block and other variants grouped as intertransverse process"]
+        ]
+      },
+      "p": [
+        "The consensus aimed to replace eponyms and numbered variants with anatomical names describing the plane in which the needle tip lies. Using the new names in an interview signals currency; give the old name in brackets for clarity."
+      ]
+    },
+    {
+      "h": "Abdominal wall blocks",
+      "table": {
+        "head": ["Block", "Target plane", "Coverage", "Typical use", "Specific points"],
+        "rows": [
+          ["TAP, lateral", "Between internal oblique and transversus abdominis in the midaxillary line", "About T10-L1 anterior abdominal wall", "Lower abdominal incisions, caesarean without intrathecal morphine, hernia, appendicectomy", "Unreliable above the umbilicus"],
+          ["TAP, subcostal", "Between rectus abdominis or its posterior sheath and transversus along the costal margin", "About T6-T9", "Upper abdominal incisions, laparoscopic cholecystectomy ports", "Combine with lateral for 'four-quadrant' block; watch total dose"],
+          ["Rectus sheath", "Between rectus muscle and posterior rectus sheath", "Midline, anterior cutaneous branches T7-T11", "Midline laparotomy, umbilical hernia", "Catheters with intermittent boluses; inferior epigastric vessels; no posterior sheath below the arcuate line"],
+          ["Ilioinguinal-iliohypogastric", "TAP plane medial to the anterior superior iliac spine", "L1", "Inguinal hernia, orchidopexy", "Femoral nerve spread causes leg weakness"],
+          ["Quadratus lumborum (lateral, posterior, anterior)", "Around the quadratus lumborum within the thoracolumbar fascia", "Wider, about T7-L1 for posterior; anterior approach may reach lumbar plexus branches", "Caesarean, nephrectomy, hip surgery", "Possible spread to the paravertebral space; quadriceps weakness with the anterior approach; deep block for anticoagulation purposes"]
+        ]
+      },
+      "p": [
+        "All of these treat incisional pain only. After caesarean section, blocks add little when intrathecal morphine has been given (PROSPECT 2021). For laparoscopic surgery, surgeon-delivered port-site infiltration is often equivalent to TAP block."
+      ]
+    },
+    {
+      "h": "Chest wall and paraspinal blocks",
+      "table": {
+        "head": ["Block", "Target", "Nerves", "Use", "Risks and limits"],
+        "rows": [
+          ["Interpectoral plane", "Between pectoralis major and minor", "Medial and lateral pectoral nerves", "Sub-pectoral implants, expanders, pacemaker pockets", "Motor nerves; limited cutaneous effect"],
+          ["Pectoserratus plane", "Between pectoralis minor and serratus anterior at ribs 3-4", "Lateral cutaneous branches of intercostals T2-T4 or lower, intercostobrachial, long thoracic", "Mastectomy and axillary surgery (with interpectoral)", "Does not cover medial breast (anterior cutaneous branches)"],
+          ["Serratus anterior plane (superficial or deep)", "Above or below serratus anterior at ribs 4-5, midaxillary line", "Lateral cutaneous branches about T2-T9", "Rib fractures, VATS, lateral thoracotomy, breast surgery", "Misses posterior rib fractures and anterior chest"],
+          ["Parasternal intercostal plane (superficial or deep)", "Beside the sternum, above or below the intercostal muscles", "Anterior cutaneous branches T2-T6", "Sternotomy, medial breast surgery", "Internal thoracic vessels with the deep approach"],
+          ["Erector spinae plane", "Deep to erector spinae on the tip of the transverse process", "Dorsal rami reliably; ventral rami variably", "Thoracic, breast, abdominal and spinal surgery, rib fractures", "Unpredictable dermatomal block; simple and far from pleura and neuraxis"],
+          ["Paravertebral", "Wedge-shaped space lateral to the vertebral body containing the spinal nerve and sympathetic chain", "Ventral and dorsal rami, sympathetic chain", "Thoracotomy, VATS, breast surgery, rib fractures", "Pneumothorax (about 0.5%), hypotension, epidural or intrathecal spread, vascular puncture; treated as a deep block for anticoagulation"]
+        ]
+      }
+    },
+    {
+      "h": "The mechanism debate",
+      "p": [
+        "For classical nerve blocks the mechanism is obvious. For fascial plane blocks it is contested, especially for the erector spinae plane block. Cadaveric dye and MRI studies show variable spread: consistently to the dorsal rami, inconsistently through the costotransverse foramina to the paravertebral and epidural spaces. Volunteer studies frequently find patchy or no cutaneous sensory loss over the anterior chest or abdomen despite reported clinical analgesia."
+      ],
+      "list": [
+        "Proposed mechanisms: direct block of nerves crossing the plane; diffusion into adjacent compartments (paravertebral, epidural); bulk flow along fascia; action on fascial nociceptors; and **systemic local anaesthetic effect** from rapid absorption, with plasma levels comparable to an intravenous lidocaine infusion.",
+        "Implication 1: absence of a testable sensory block makes it hard to know whether a block has 'worked'; failure is recognised only as pain.",
+        "Implication 2: blocks cannot be relied upon for surgical anaesthesia or for visceral pain.",
+        "Implication 3: trials against sham injections may partly measure a systemic effect, and trials against active systemic comparators often show little difference.",
+        "Sceptical commentary (for example Lonnqvist and colleagues on the erector spinae block) argues that enthusiasm has outrun mechanism; proponents point to simplicity, safety and consistent if modest opioid sparing."
+      ]
+    },
+    {
+      "h": "Evidence quality: what to say",
+      "list": [
+        "The literature is dominated by small, single-centre trials with high risk of bias, placebo or no-block comparators, and surrogate outcomes (24-hour morphine equivalents).",
+        "Typical pooled effects are a reduction of about 5-15 mg of IV morphine equivalents in 24 hours and around 1 point on a 0-10 scale in the first hours; these are at or below commonly accepted minimal clinically important differences and shrink when basic multimodal analgesia is standardised.",
+        "Paravertebral block has the most robust evidence (thoracotomy, breast surgery), including comparisons with epidural.",
+        "PROSPECT recommends specific blocks only where benefit over basic analgesia is shown: paravertebral or erector spinae for VATS; paravertebral or pectoserratus-interpectoral for breast; fascia iliaca for hip; subcostal TAP for open liver surgery; parasternal blocks for sternotomy; and TAP or quadratus lumborum after caesarean only without intrathecal morphine.",
+        "The **ASA 2026 practice guideline** gives strong recommendations for fascial plane blocks in open cardiothoracic, abdominal, retroperitoneal and pelvic surgery and mastectomy in adults, and for open cardiac or thoracic surgery in children, with conditional recommendations for minimally invasive cardiothoracic surgery and open hernia repair. The Task Force states that the analysis was limited by low methodological quality, inconsistent outcome measures and small samples.",
+        "The **CLEVELAND trial** (Turan et al., Anesthesiology; 261 patients having major abdominal surgery) randomised four-quadrant TAP blocks to liposomal bupivacaine, plain bupivacaine or saline: 24-hour opioid consumption (median 26, 33 and 31 mg morphine equivalents), pain scores and later opioid use did not differ. This questions the value of single-shot TAP blocks themselves, not only of the liposomal formulation.",
+        "Balanced conclusion: fascial plane blocks are low-risk, modest-benefit components of multimodal analgesia; they matter most when neuraxial techniques are contraindicated, in opioid-intolerant or high-risk respiratory patients, and for rib fractures."
+      ]
+    },
+    {
+      "h": "Local anaesthetic dosing, toxicity and catheters",
+      "list": [
+        "Typical single-shot volumes: 15-20 mL per side for TAP and rectus sheath; 20-30 mL for erector spinae, serratus and quadratus lumborum; 10-20 mL for interpectoral and pectoserratus injections; 15-20 mL single-level paravertebral or 5 mL per level.",
+        "Concentrations: ropivacaine 0.2-0.375% or bupivacaine or levobupivacaine 0.25%; bilateral blocks often need dilution to stay within limits.",
+        "Maximum doses are guides, not guarantees: bupivacaine and levobupivacaine 2 mg/kg, ropivacaine 3 mg/kg; use lean or ideal body weight; reduce in the elderly, in low body weight, pregnancy, hepatic or cardiac failure.",
+        "Count everything: surgeon's infiltration, periarticular injection, epidural test dose, IV lidocaine. Communicate doses at the surgical safety checklist.",
+        "Plasma levels after TAP and quadratus lumborum blocks have approached or exceeded toxic thresholds in published pharmacokinetic studies, especially after caesarean section; adding adrenaline lowers the peak.",
+        "Local anaesthetic systemic toxicity: stop injection, call for help, airway and oxygen, control seizures, 20% lipid emulsion 1.5 mL/kg bolus then infusion (Association of Anaesthetists and ASRA checklists), modified resuscitation with small adrenaline doses; keep lipid where blocks are done.",
+        "**Catheters**: rectus sheath, erector spinae, serratus and paravertebral catheters extend analgesia for days. Programmed intermittent boluses (for example 15-20 mL of ropivacaine 0.2% per side every 4-6 hours) suit planes that depend on volume; calculate the 24-hour dose. Problems are dislodgement, leakage, infection and the workload of bilateral catheters; an acute pain service is needed to run them.",
+        "Adjuvants: IV dexamethasone prolongs single-shot blocks; perineural dexamethasone and dexmedetomidine are off-label."
+      ]
+    },
+    {
+      "h": "Liposomal bupivacaine",
+      "p": [
+        "Multivesicular liposomes release bupivacaine over up to 72 hours. It was licensed in the United States for infiltration and later for selected nerve blocks, and marketed heavily as an opioid-sparing innovation. Independent syntheses do not support that claim: Hussain et al. (Anesthesiology 2021) found that perineural liposomal bupivacaine did not provide clinically important improvement over plain bupivacaine; Ilfeld and colleagues' narrative review (Anesthesiology 2021) reached a similar conclusion for infiltration and blocks; and industry-sponsored trials were more likely to report benefit. The CLEVELAND trial adds a neutral result in TAP blocks. It is many times more expensive than plain bupivacaine. As far as I am aware it is not routinely available in India; verify current status before stating this in an interview. The interview answer is that prolonging analgesia is better achieved with catheters or systemic dexamethasone."
+      ]
+    },
+    {
+      "h": "Safety, anticoagulation and service issues",
+      "list": [
+        "Complications are uncommon: local anaesthetic toxicity (the main one), block failure, haematoma, peritoneal or visceral puncture with abdominal wall blocks, pneumothorax with paravertebral and rarely serratus or erector spinae blocks, motor weakness with quadratus lumborum and ilioinguinal blocks.",
+        "Anticoagulation: ESAIC/ESRA 2022 and ASRA 2025 distinguish superficial compressible blocks from deep blocks. Paravertebral and anterior quadratus lumborum blocks are generally managed as deep (neuraxial rules). Superficial plane blocks may proceed with caution on anticoagulants after individual risk-benefit assessment.",
+        "Always use ultrasound, an in-plane view of the needle tip and hydrodissection to confirm the plane; pre-procedural checklist with 'stop before you block'.",
+        "Timing: before incision is convenient but offers no proven pre-emptive advantage; blocks at the end of surgery last longer into the postoperative period.",
+        "Training: these are good entry-level ultrasound blocks for residents; a department should define a core list with logbook targets and supervision levels.",
+        "Document: block name by the standard nomenclature, side, drug, concentration, volume, total mg/kg, time."
+      ]
+    },
+    {
+      "h": "Rib fractures: a high-yield application",
+      "list": [
+        "Analgesia determines outcome: poor analgesia leads to splinting, atelectasis, pneumonia and respiratory failure, especially in the elderly and with three or more fractures.",
+        "Thoracic epidural and paravertebral catheters have the strongest evidence; trauma patients often have contraindications (coagulopathy, spinal injury, haemodynamic instability, positioning).",
+        "Serratus anterior plane block (anterior and lateral fractures) and erector spinae plane block (posterior fractures) with catheters are practical alternatives that can be placed supine or sitting; evidence is mainly observational with small trials showing improved pain and incentive spirometry volumes.",
+        "Combine with regular paracetamol, cautious NSAID use, and low-dose ketamine; set physiotherapy and incentive spirometry goals."
+      ]
+    }
+  ],
+  "pearls": [
+    "Use the new names and give the old ones in brackets: 'interpectoral and pectoserratus plane blocks, formerly PECS II'.",
+    "Fascial plane blocks treat somatic wall pain; say explicitly that visceral pain needs something else.",
+    "The main danger is local anaesthetic toxicity from large-volume bilateral blocks, not needle trauma.",
+    "Quote one sceptical trial (CLEVELAND) and one supportive guideline (ASA 2026) to show balance.",
+    "Paravertebral block is not a fascial plane block; it behaves like a unilateral epidural and is a deep block for anticoagulant purposes.",
+    "Liposomal bupivacaine: no clinically meaningful benefit over plain bupivacaine in independent meta-analyses.",
+    "A block that cannot be tested cannot be audited by sensory level; audit pain on movement and opioid use instead."
+  ],
+  "guidelines": [
+    { "name": "ASRA-ESRA Delphi consensus: Standardizing nomenclature in regional anesthesia, abdominal wall, paraspinal and chest wall blocks (El-Boghdadly et al.)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/34145070/" },
+    { "name": "ASA Practice Guideline on Perioperative Pain Management Using Local and Regional Analgesia for Cardiothoracic Surgeries, Mastectomy, and Abdominal Surgeries", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41363869/" },
+    { "name": "CLEVELAND randomised trial: liposomal bupivacaine, plain bupivacaine and saline for TAP blocks (Anesthesiology)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41329063/" },
+    { "name": "ESRA PROSPECT procedure-specific recommendations", "year": "2026", "url": "https://esraeurope.org/prospect/" },
+    { "name": "ESAIC/ESRA: Regional anaesthesia in patients on antithrombotic drugs", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34980845/" },
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy (fifth edition)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" }
+  ],
+  "videos": [
+    { "title": "Ultrasound-guided erector spinae plane block", "source": "YouTube search (NYSORA and others)", "url": "https://www.youtube.com/results?search_query=NYSORA+erector+spinae+plane+block+ultrasound", "kind": "search" },
+    { "title": "Ultrasound-guided TAP and rectus sheath blocks", "source": "YouTube search (NYSORA and others)", "url": "https://www.youtube.com/results?search_query=NYSORA+transversus+abdominis+plane+block+rectus+sheath+ultrasound", "kind": "search" },
+    { "title": "Interpectoral, pectoserratus and serratus anterior plane blocks", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=interpectoral+pectoserratus+serratus+anterior+plane+block+ultrasound+tutorial", "kind": "search" }
+  ],
+  "reading": [
+    "El-Boghdadly K et al. Standardizing nomenclature in regional anesthesia. Regional Anesthesia and Pain Medicine 2021 (free PDF on the ESRA website)",
+    "NYSORA online resources and Hadzic's Textbook of Regional Anesthesia: chapters on truncal blocks",
+    "Miller's Anesthesia: chapter on peripheral nerve blocks and ultrasound guidance",
+    "Hussain N et al. Perineural liposomal bupivacaine is not superior to nonliposomal bupivacaine for peripheral nerve block analgesia. Anesthesiology 2021",
+    "BJA Education articles on fascial plane blocks and on local anaesthetic systemic toxicity (open access)",
+    "Association of Anaesthetists: management of severe local anaesthetic toxicity quick reference handbook guideline"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the ASRA-ESRA nomenclature for chest wall blocks. Why was it needed?",
+      "framework": "Why, how it was done, the key renamings, and how you use it.",
+      "answer": [
+        "After 2010 dozens of ultrasound-guided fascial plane blocks were described with eponyms, acronyms and numbers; the same block had several names and the same name described different injections, which confused teaching, research and safety reporting.",
+        "In 2021 ASRA and ESRA ran an international Delphi study to agree anatomical names based on the plane in which the injection is made.",
+        "PECS I became the interpectoral plane block, between pectoralis major and minor.",
+        "The second injection of PECS II became the pectoserratus plane block, between pectoralis minor and serratus anterior.",
+        "Serratus plane blocks are described as superficial or deep to serratus anterior.",
+        "Parasternal techniques became superficial and deep parasternal intercostal plane blocks, replacing pecto-intercostal fascial and transversus thoracis plane blocks.",
+        "Paraspinal blocks are paravertebral, erector spinae plane, retrolaminar and intertransverse process blocks; quadratus lumborum blocks are lateral, posterior and anterior.",
+        "I use these names in documentation and teaching and give the old name alongside until everyone is familiar."
+      ],
+      "pitfalls": ["Using only PECS I and II without knowing the new names", "Not explaining why standardisation matters"],
+      "followups": ["Which nerves does the pectoserratus plane block cover?", "What does it miss in a mastectomy?", "What happened to QL1, QL2 and QL3?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "How does the erector spinae plane block work, and do you think it is over-used?",
+      "framework": "Anatomy, proposed mechanisms, evidence for and against, your position.",
+      "answer": [
+        "The injection is deep to the erector spinae muscle on the tip of a transverse process, usually with 20 to 30 mL.",
+        "It reliably reaches the dorsal rami. Spread anteriorly to the ventral rami, paravertebral and epidural spaces occurs in some cadaver and imaging studies but is inconsistent.",
+        "Volunteer studies often fail to show cutaneous sensory loss over the anterior trunk, so a systemic local anaesthetic effect and action on fascial nociceptors have been proposed as contributors.",
+        "Clinically, meta-analyses show a modest reduction in opioid use and early pain scores against no block, from small low-quality trials; it is generally inferior or at best similar to paravertebral block.",
+        "Its strengths are simplicity, a bony end-point away from pleura and neuraxis, and suitability for catheters and for patients in whom epidural or paravertebral block is contraindicated.",
+        "PROSPECT accepts it as a first-line option for VATS, and the 2026 ASA guideline supports fascial plane blocks broadly while admitting low-quality evidence.",
+        "Yes, I think it is over-used as a universal block. I use it for specific indications: thoracic surgery when paravertebral is unsuitable, posterior rib fractures, and spine surgery; and I audit the results."
+      ],
+      "pitfalls": ["Claiming it is equivalent to an epidural", "Not acknowledging the mechanistic uncertainty"],
+      "followups": ["Is it a deep or superficial block for anticoagulation?", "At what level would you place it for a laparotomy?", "How would you design a study to settle the mechanism?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old man on apixaban is admitted with fractures of the left fourth to eighth ribs laterally. He is in severe pain and cannot cough. How will you manage his pain?",
+      "framework": "Assess severity and risk, systemic baseline, choose a regional technique compatible with anticoagulation, catheter and monitoring, respiratory goals.",
+      "answer": [
+        "He is high risk because of age and five fractures; analgesia is the treatment that prevents pneumonia.",
+        "I would assess for flail segment, haemopneumothorax, other injuries, oxygenation and ability to cough, and admit him to a monitored bed.",
+        "Baseline: regular paracetamol, an NSAID only if renal function and bleeding risk allow, and small titrated opioid doses with sedation scoring; low-dose ketamine if needed.",
+        "Regional: thoracic epidural and paravertebral block are contraindicated for now because of recent apixaban, which needs about 72 hours for a deep block.",
+        "For lateral fractures a serratus anterior plane block with a catheter is appropriate; it is superficial and compressible and can be done after individual risk-benefit assessment under ultrasound.",
+        "I would give about 20 to 30 mL of dilute ropivacaine within his lean-weight limit and continue with programmed boluses, calculating the 24-hour dose.",
+        "Goals are functional: deep breathing, coughing, incentive spirometry volumes, and mobilisation with physiotherapy.",
+        "I would review daily with the pain team and decide with the trauma team about anticoagulation and surgical rib fixation."
+      ],
+      "pitfalls": ["Epidural on a DOAC", "Opioid-only management in an elderly patient", "No functional goals"],
+      "followups": ["What if the fractures were posterior?", "What local anaesthetic infusion regimen would you prescribe?", "What scoring systems predict outcome in rib fractures?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is the current evidence on liposomal bupivacaine, and what did the CLEVELAND trial show?",
+      "framework": "What it is, claims, independent syntheses, CLEVELAND, cost, conclusion.",
+      "answer": [
+        "Liposomal bupivacaine is bupivacaine in multivesicular liposomes designed to release drug over about three days, promoted as a way to prolong blocks and infiltration and spare opioids.",
+        "Independent meta-analyses in 2021 found that for peripheral nerve blocks the difference from plain bupivacaine was statistically detectable but not clinically important, and reviews of infiltration reached the same conclusion; industry-funded studies were more favourable.",
+        "CLEVELAND was a randomised trial from the Cleveland Clinic group in patients having major abdominal surgery, comparing bilateral four-quadrant TAP blocks with liposomal bupivacaine, plain bupivacaine or saline.",
+        "In 261 patients, opioid consumption in the first 24 hours, from 24 to 48 hours and to 72 hours, and pain scores, were similar in all three groups.",
+        "So not only was liposomal bupivacaine no better than plain, neither was distinguishable from placebo, which raises a question about single-shot TAP blocks in a multimodal setting.",
+        "It is far more expensive than plain bupivacaine.",
+        "My conclusion is that it has no role in a public teaching hospital; if prolonged regional analgesia is needed I would use a catheter or intravenous dexamethasone."
+      ],
+      "pitfalls": ["Repeating marketing claims", "Not noting that plain bupivacaine also equalled saline"],
+      "followups": ["Does that mean you would stop doing TAP blocks?", "How do you reconcile it with the 2026 ASA guideline?", "What is a minimal clinically important difference in opioid consumption?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You plan bilateral TAP blocks and the surgeon also wants to infiltrate the wound. How do you keep the local anaesthetic dose safe, and how do you manage toxicity?",
+      "framework": "Dose calculation, risk factors, communication, monitoring, LAST management.",
+      "answer": [
+        "I calculate the maximum on lean or ideal body weight: about 2 mg/kg for bupivacaine or levobupivacaine and 3 mg/kg for ropivacaine, and reduce it in the elderly, low weight, pregnancy, and hepatic or cardiac disease.",
+        "I agree a shared dose budget with the surgeon at the time-out and record everything given, including infiltration.",
+        "Fascial planes are vascular and absorption is fast; published studies show plasma levels near toxic thresholds after TAP and quadratus lumborum blocks, so I use dilute solution, for example 0.2 to 0.25%, and consider adrenaline.",
+        "I inject incrementally under ultrasound with aspiration and keep monitoring for at least 30 to 45 minutes after the block because the peak is delayed.",
+        "Under general anaesthesia toxicity presents as arrhythmia, conduction block or hypotension without warning symptoms.",
+        "Management: stop injection, call for help, airway and 100% oxygen, treat seizures with a benzodiazepine, give 20% lipid emulsion 1.5 mL/kg bolus followed by infusion, and follow modified life support with small adrenaline doses, avoiding lidocaine as an antiarrhythmic.",
+        "Lipid emulsion and the checklist should be kept wherever blocks are performed."
+      ],
+      "pitfalls": ["Dosing on actual weight in the obese", "Forgetting the surgeon's infiltration", "Not knowing the lipid dose"],
+      "followups": ["What is the maximum cumulative lipid dose?", "Why is bupivacaine more cardiotoxic?", "How long would you monitor after toxicity?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train residents in truncal blocks in this department?",
+      "framework": "Curriculum, simulation, supervised practice, assessment, safety and audit.",
+      "answer": [
+        "I would define a core list using the standard nomenclature: TAP, rectus sheath, erector spinae, serratus anterior and interpectoral-pectoserratus blocks, with paravertebral as an advanced block.",
+        "Knowledge first: a short module on sonoanatomy, indications, limits, dose calculation and toxicity, using open-access resources.",
+        "Skills on volunteers for scanning and on phantoms for needle-tip visualisation before any patient contact.",
+        "Supervised clinical practice on dedicated block lists, with a logbook and progression from direct to distant supervision.",
+        "Assessment by direct observation with a checklist and global rating, including the stop-before-you-block pause and documentation.",
+        "Every resident also learns to manage toxicity through a simulation drill.",
+        "I would link training to a block register so that we audit success, complications and patient outcomes, which also generates dissertation projects."
+      ],
+      "pitfalls": ["'See one, do one' approach", "No assessment or audit"],
+      "followups": ["How many blocks before independent practice?", "How do you teach needle visualisation?", "What would you do if a resident had a complication?"]
+    }
+  ]
+}

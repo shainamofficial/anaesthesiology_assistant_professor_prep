@@ -1,0 +1,275 @@
+{
+  "id": "pain-neuraxial-opioids",
+  "domain": "pain",
+  "order": 8,
+  "title": "Neuraxial opioids",
+  "priority": "must",
+  "summary": "Explain how lipid solubility determines onset, spread, duration and the timing of respiratory depression; choose an evidence-based intrathecal morphine dose; and quote the ASA/ASRA 2016 and SOAP 2019 monitoring recommendations.",
+  "highYield": [
+    "Neuraxial opioids act on pre- and postsynaptic mu receptors in the **substantia gelatinosa** (lamina II), giving segmental analgesia without motor or sympathetic block.",
+    "**Lipid solubility is the organising principle**: hydrophilic morphine has slow onset, long duration (12-24 hours), wide rostral spread in CSF and **delayed** respiratory depression; lipophilic fentanyl and sufentanil have fast onset, short duration (2-4 hours), limited spread and mainly **early** respiratory depression.",
+    "Intrathecal morphine has a ceiling: for caesarean delivery little extra analgesia above about **100 micrograms**, with more pruritus and nausea as dose rises; for arthroplasty about 100 micrograms; for major abdominal surgery 150-300 micrograms are used.",
+    "Doses of **300 micrograms or more** carry more respiratory depression than lower doses (Gehling and Tryba meta-analysis, 2009).",
+    "Respiratory depression is biphasic with morphine: early (within 2 hours, vascular uptake) and **late, typically 6-12 hours and up to 24 hours** (rostral spread to the brainstem).",
+    "**ASA/ASRA 2016**: after single-injection neuraxial morphine monitor ventilation, oxygenation and level of consciousness at least **hourly for 12 hours, then 2-hourly for the next 12 hours**; after single-injection lipophilic opioid, continually for 20 minutes then at least hourly for 2 hours.",
+    "**SOAP 2019** (caesarean, healthy women): intrathecal morphine 50 micrograms or less, no additional monitoring; above 50 to 150 micrograms, respiratory rate and sedation **2-hourly for 12 hours**; above 150 micrograms or risk factors, follow ASA/ASRA.",
+    "**Pruritus** is the commonest side effect (most frequent in obstetric patients); it is centrally mediated, not histamine driven. Treat with low-dose opioid antagonist or mixed agonist-antagonist (nalbuphine); antihistamines only sedate.",
+    "Use only **preservative-free** preparations; double-check the dose because tenfold errors (milligram for microgram) are the classic catastrophe.",
+    "Neuraxial morphine should not be used for day-case surgery (ASA/ASRA 2016)."
+  ],
+  "deep": [
+    {
+      "h": "Mechanism and pharmacokinetics",
+      "p": [
+        "After intrathecal injection the drug moves along four paths: into the spinal cord dorsal horn (the effect site), into epidural fat, into the systemic circulation via spinal vessels, and rostrally with CSF bulk flow. After epidural injection the drug must additionally cross the dura and arachnoid; only a small percentage of an epidural morphine dose reaches CSF, which is why epidural doses are roughly ten times intrathecal doses.",
+        "A lipophilic drug partitions quickly into lipid-rich tissue and vessels: fast onset, short action, little left in CSF to travel cephalad. For epidural fentanyl given by continuous infusion, plasma concentrations approach those of an equivalent intravenous infusion, and much of the effect is systemic; a bolus has a more clearly spinal action. Morphine stays in CSF, giving a long segmental and supraspinal effect and a broad band of analgesia that is relatively independent of injection level."
+      ],
+      "table": {
+        "head": ["Property", "Morphine", "Fentanyl", "Sufentanil"],
+        "rows": [
+          ["Octanol:water partition coefficient (approximate)", "1.4", "About 800", "About 1,700"],
+          ["Intrathecal onset", "30-60 minutes", "5-10 minutes", "5 minutes"],
+          ["Duration of analgesia (single dose)", "12-24 hours", "2-4 hours", "2-4 hours"],
+          ["Rostral spread", "Extensive", "Minimal", "Minimal"],
+          ["Respiratory depression", "Early and late (6-12 hours, up to 24)", "Early (within 30 minutes to 2 hours)", "Early"],
+          ["Typical intrathecal dose", "50-150 micrograms (see below)", "10-25 micrograms", "2.5-5 micrograms"],
+          ["Typical epidural bolus", "1-3 mg", "50-100 micrograms", "10-25 micrograms"]
+        ]
+      }
+    },
+    {
+      "h": "Choosing an intrathecal morphine dose",
+      "p": [
+        "The dose-response for analgesia flattens while the dose-response for side effects continues to rise, so the aim is the lowest effective dose combined with multimodal analgesia."
+      ],
+      "table": {
+        "head": ["Setting", "Evidence-based range", "Source and comment"],
+        "rows": [
+          ["Caesarean delivery", "50-100 micrograms (up to 150)", "PROSPECT 2021 recommends 50-100 micrograms; SOAP 2019 defines 'low dose' as above 50 to 150 micrograms; higher doses prolong analgesia by a few hours (Sultan et al. meta-analysis) with more pruritus and nausea"],
+          ["Hip and knee arthroplasty", "About 100 micrograms", "PROSPECT allows 100 micrograms in selected inpatients; meta-analysis suggests 100 micrograms as a ceiling beyond which nausea and vomiting increase; not suitable for same-day discharge"],
+          ["Major abdominal, colorectal, hepatobiliary, urological", "150-300 micrograms", "Used within ERAS as an alternative to epidural for laparoscopic and some open surgery; requires enhanced monitoring"],
+          ["Cardiac and thoracic surgery", "Historically higher doses", "May delay extubation; now largely replaced by fascial plane blocks"],
+          ["Elderly, frail, sleep apnoea", "Reduce or avoid", "Higher risk of delayed respiratory depression"]
+        ]
+      },
+      "list": [
+        "Epidural morphine for caesarean: 2-3 mg gives analgesia comparable to intrathecal 100-150 micrograms.",
+        "Diamorphine (UK practice, intrathecal up to 300 micrograms) is not available in India.",
+        "Hydromorphone is an intermediate-lipophilicity alternative used where morphine is unavailable; not widely available in India.",
+        "In India, preservative-free morphine ampoules require the hospital to hold the relevant narcotic licence or Recognised Medical Institution status; supply is uneven, and many centres use intrathecal fentanyl or buprenorphine instead. Intrathecal buprenorphine (commonly 60-150 micrograms in Indian studies) gives prolonged analgesia but more nausea; evidence is from small trials."
+      ]
+    },
+    {
+      "h": "Adverse effects",
+      "table": {
+        "head": ["Effect", "Mechanism and features", "Management"],
+        "rows": [
+          ["Pruritus", "Central mu-receptor effect in the medullary dorsal horn and trigeminal nucleus; face, neck and upper trunk; dose related; highest incidence in parturients", "Nalbuphine in small IV doses or low-dose naloxone infusion; ondansetron has inconsistent evidence; antihistamines act only by sedation; reassure"],
+          ["Nausea and vomiting", "Chemoreceptor trigger zone via rostral spread", "Dual prophylaxis (dexamethasone plus a 5-HT3 antagonist)"],
+          ["Urinary retention", "Sacral parasympathetic inhibition and detrusor relaxation; not clearly dose related; reversed by naloxone", "Monitor bladder volume; catheterise as needed"],
+          ["Respiratory depression", "Early: vascular absorption. Late: cephalad CSF movement to the ventral medulla. Reduced CO2 responsiveness with a slow, often regular rate and progressive sedation", "Prevention by dose and patient selection; monitoring; naloxone titrated, then infusion because the opioid outlasts it"],
+          ["Sedation", "Supraspinal effect; an early warning sign", "Sedation scoring"],
+          ["Herpes labialis reactivation", "Reported after neuraxial morphine in obstetric patients, possibly from facial scratching or trigeminal effect", "Awareness"],
+          ["Hypothermia and sweating", "Rare, with intrathecal morphine; altered thermoregulatory threshold", "Active warming; reported response to low-dose naloxone or lorazepam in case reports"],
+          ["Delayed gastric emptying", "Spinal and supraspinal", "Usually minor at low doses"]
+        ]
+      }
+    },
+    {
+      "h": "Delayed respiratory depression: who is at risk",
+      "list": [
+        "Dose: clearly higher at 300 micrograms intrathecal or more; with modern low doses in healthy parturients clinically significant events are very rare (SOAP 2019 systematic review).",
+        "Patient: advanced age, obesity, obstructive sleep apnoea, cardiopulmonary or neurological disease, renal impairment, opioid naivety.",
+        "Co-administration: systemic opioids, benzodiazepines, gabapentinoids, magnesium infusion, general anaesthesia.",
+        "Technique: repeated doses, epidural morphine after an inadvertent dural puncture, and dosing errors.",
+        "Posture, coughing, straining and positive pressure ventilation alter CSF movement but are minor compared with the above.",
+        "Respiratory rate alone is insensitive: patients can hypoventilate at a normal rate. Sedation is the more reliable clinical sign; hence both must be charted."
+      ]
+    },
+    {
+      "h": "Monitoring recommendations you can quote",
+      "table": {
+        "head": ["Guideline", "Situation", "Recommendation"],
+        "rows": [
+          ["ASA/ASRA 2016", "Single-injection lipophilic opioid (fentanyl, sufentanil)", "Continual monitoring for 20 minutes, then at least hourly until 2 hours have passed"],
+          ["ASA/ASRA 2016", "Single-injection hydrophilic opioid (morphine, hydromorphone)", "At least hourly for the first 12 hours, then at least 2-hourly for the next 12 hours (24 hours in total)"],
+          ["ASA/ASRA 2016", "Continuous infusion or PCEA with opioid", "Hourly for 12 hours, 2-hourly for the next 12 hours, then at least 4-hourly for the duration of the infusion"],
+          ["ASA/ASRA 2016", "General", "Monitor adequacy of ventilation, oxygenation and level of consciousness; increase monitoring in higher-risk patients; neuraxial morphine or hydromorphone should not be given to outpatients; supplemental oxygen for altered consciousness or hypoxaemia; have reversal agents and IV access available"],
+          ["SOAP 2019 (caesarean)", "Healthy woman, intrathecal morphine 50 micrograms or less, or epidural 1 mg or less", "No additional respiratory monitoring beyond routine postoperative observations"],
+          ["SOAP 2019", "Healthy woman, intrathecal above 50 to 150 micrograms, or epidural above 1 to 3 mg", "Respiratory rate and sedation every 2 hours for 12 hours"],
+          ["SOAP 2019", "Intrathecal above 150 micrograms or epidural above 3 mg", "Follow ASA/ASRA: hourly for 12 hours, 2-hourly to 24 hours"],
+          ["SOAP 2019", "Risk factors (BMI 40 or more, sleep apnoea, chronic opioid use, hypertension or other cardiopulmonary or neurological comorbidity, magnesium, sedatives, general anaesthesia, desaturation in recovery)", "ASA/ASRA schedule with consideration of additional modalities such as continuous pulse oximetry or capnography"]
+        ]
+      },
+      "p": [
+        "The SOAP statement was written because the ASA/ASRA schedule, applied to every healthy post-caesarean mother, was resource intensive, disrupted sleep and newborn care, and was deterring units from using an effective technique. It explicitly notes that ultra-low doses with multimodal analgesia may be a reasonable option in low-resource settings with limited monitoring. PROSPECT recommendations for individual operations specify dose; ASRA educational material in 2026 continues to support low-dose intrathecal morphine within ERAS pathways with dose matched to procedure."
+      ]
+    },
+    {
+      "h": "Practical ward protocol",
+      "list": [
+        "Sticker or alert on the chart and bed: 'intrathecal morphine given at (time): no other opioids or sedatives except as prescribed by the anaesthesia team for 24 hours'.",
+        "Regular paracetamol and NSAID from the start; rescue with a small oral immediate-release opioid dose only by protocol.",
+        "Charted sedation score and respiratory rate at the guideline interval; oxygen saturation with each set; continuous monitoring for higher-risk patients.",
+        "Triggers: sedation score 2, or respiratory rate under 8-10, means oxygen, stimulate, call the anaesthesiologist; naloxone in titrated small IV increments, followed by an infusion if needed because the effect of morphine outlasts a bolus.",
+        "Pruritus and nausea treatment pre-prescribed.",
+        "Bladder care plan.",
+        "IV access retained for 24 hours."
+      ]
+    },
+    {
+      "h": "Epidural opioids and special situations",
+      "list": [
+        "Adding fentanyl 2 micrograms/mL to dilute epidural local anaesthetic improves analgesia quality and allows lower local anaesthetic concentration.",
+        "Extended-release epidural morphine (liposomal) was marketed abroad but is little used and is not available in India.",
+        "Remifentanil contains glycine and must not be given neuraxially.",
+        "Opioid-tolerant patients gain less from standard neuraxial opioid doses and still need their baseline systemic opioid to prevent withdrawal.",
+        "Patients on buprenorphine or naltrexone: neuraxial opioid effect is reduced or blocked; rely on local anaesthetic-based techniques.",
+        "Breastfeeding: single-dose neuraxial opioids produce negligible milk levels and are compatible with breastfeeding.",
+        "Labour: intrathecal fentanyl in a combined spinal-epidural can cause fetal bradycardia through uterine hypertonus."
+      ]
+    },
+    {
+      "h": "Controversies",
+      "list": [
+        "Intrathecal morphine versus fascial plane blocks after caesarean: intrathecal morphine gives better and longer analgesia; blocks add little when it has been given and are useful when it has not (PROSPECT).",
+        "Is the ASA/ASRA 24-hour hourly schedule necessary at doses of 100-150 micrograms outside obstetrics? Evidence is limited; many units use risk-stratified schedules modelled on SOAP, but there is no equivalent formal consensus for non-obstetric surgery that I can cite.",
+        "Monitoring modality: intermittent nurse observation versus continuous electronic monitoring. No trial shows that continuous monitoring prevents harm in low-risk patients, but it is sensible for high-risk ones.",
+        "Intrathecal morphine versus epidural analgesia for open abdominal surgery: shorter duration but simpler, fewer hypotensive episodes and compatible with early mobilisation."
+      ]
+    }
+  ],
+  "pearls": [
+    "Draw the lipid solubility contrast as a two-column table; it answers most questions on this topic.",
+    "Late respiratory depression peaks around 6-12 hours: exactly when the patient is on the ward at night.",
+    "Pruritus after neuraxial opioid is not histamine mediated; do not offer chlorpheniramine as first-line treatment.",
+    "Quote SOAP 2019 dose bands and the 2-hourly for 12 hours schedule for healthy women.",
+    "Naloxone has a shorter duration than morphine; plan an infusion and continued observation.",
+    "Check the ampoule and the arithmetic with a second person: micrograms, not milligrams.",
+    "Epidural fentanyl infusion works largely by systemic uptake; a bolus is more spinal."
+  ],
+  "guidelines": [
+    { "name": "ASA and ASRA: Practice Guidelines for the Prevention, Detection, and Management of Respiratory Depression Associated with Neuraxial Opioid Administration", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26655725/" },
+    { "name": "SOAP Consensus Statement: Monitoring recommendations for prevention and detection of respiratory depression associated with neuraxial morphine for cesarean delivery analgesia (Bauchat et al.)", "year": "2019", "url": "https://www.soap.org/assets/COE/SOAP%20Consensus%20Statement%20Neuraxial%20Opioids%202019.pdf" },
+    { "name": "ESRA PROSPECT recommendations (dose of intrathecal morphine by procedure)", "year": "2026", "url": "https://esraeurope.org/prospect/" },
+    { "name": "ASRA Pain Medicine News: Does intrathecal morphine still have a role in modern ERAS pathways?", "year": "2026", "url": "https://asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2026/08/06/asra-answers--does-intrathecal-morphine-still-have-a-role-in-modern-eras-pathways" }
+  ],
+  "videos": [
+    { "title": "Neuraxial opioids: pharmacology and side effects", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=neuraxial+opioids+intrathecal+morphine+pharmacology+respiratory+depression+lecture", "kind": "search" },
+    { "title": "Intrathecal morphine for caesarean delivery: dosing and monitoring (SOAP)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intrathecal+morphine+cesarean+SOAP+consensus+monitoring", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapter on postoperative analgesia and neuraxial opioids",
+    "Miller's Anesthesia: chapters on opioids and on spinal, epidural and caudal anaesthesia",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: chapter on opioid agonists and antagonists (neuraxial section)",
+    "Bauchat JR et al. SOAP consensus statement. Anesthesia and Analgesia 2019 (free PDF from SOAP)",
+    "Gehling M, Tryba M. Risks and side-effects of intrathecal morphine combined with spinal anaesthesia: a meta-analysis. Anaesthesia 2009",
+    "BJA Education and WFSA ATOTW articles on intrathecal opioids (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare intrathecal morphine and intrathecal fentanyl.",
+      "framework": "Start with lipid solubility, then onset, duration, spread, side effects, dose and use.",
+      "answer": [
+        "The difference follows from lipid solubility: morphine is hydrophilic, fentanyl is several hundred times more lipid soluble.",
+        "Fentanyl enters the cord quickly and is also cleared quickly: onset within 5 to 10 minutes and duration of 2 to 4 hours. It improves the quality of intraoperative block and visceral comfort.",
+        "Morphine penetrates slowly: onset 30 to 60 minutes, duration 12 to 24 hours, so it is the drug for postoperative analgesia.",
+        "Fentanyl stays near the injection site; morphine remains in CSF and spreads rostrally.",
+        "So respiratory depression with fentanyl is early, within the first couple of hours, while with morphine there is a late phase at about 6 to 12 hours and up to 24.",
+        "Pruritus occurs with both; nausea and urinary retention are more prominent with morphine.",
+        "Typical doses are fentanyl 10 to 25 micrograms and morphine 50 to 150 micrograms depending on the operation.",
+        "They are often combined for caesarean section for both intraoperative and postoperative benefit."
+      ],
+      "pitfalls": ["Giving morphine doses in milligrams for the intrathecal route", "Saying fentanyl causes delayed respiratory depression"],
+      "followups": ["Why is the epidural morphine dose about ten times the intrathecal dose?", "Why can remifentanil not be given intrathecally?", "What happens to epidural fentanyl given by infusion?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You gave 150 micrograms of intrathecal morphine for a caesarean section in a healthy woman. What postoperative monitoring will you order, and on what authority?",
+      "framework": "Risk stratify, quote SOAP 2019 and ASA/ASRA 2016, add multimodal plan and triggers.",
+      "answer": [
+        "She is low risk and the dose falls in the SOAP low-dose band of above 50 to 150 micrograms.",
+        "The SOAP 2019 consensus recommends, in addition to routine post-caesarean observations, respiratory rate and sedation score every 2 hours for 12 hours.",
+        "If she had risk factors such as BMI of 40 or more, sleep apnoea, magnesium therapy, general anaesthesia or sedative co-medication, or if I had given more than 150 micrograms, I would follow the ASA/ASRA 2016 schedule: hourly for 12 hours then 2-hourly to 24 hours, and consider continuous oximetry.",
+        "I would prescribe regular paracetamol and an NSAID, and restrict any other opioid or sedative to the anaesthesia protocol for 24 hours.",
+        "Triggers: sedation score of 2 or more, or respiratory rate below 8 to 10, with oxygen, stimulation, an urgent call and titrated naloxone.",
+        "I would pre-prescribe treatment for pruritus and nausea.",
+        "In future I would use 100 micrograms, since PROSPECT recommends 50 to 100 and higher doses add side effects with little analgesic gain."
+      ],
+      "pitfalls": ["No monitoring order at all", "Not knowing the dose bands", "Prescribing concurrent sedatives"],
+      "followups": ["Why did SOAP depart from the ASA/ASRA schedule?", "How would you manage her pruritus?", "Is breastfeeding safe?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Explain the mechanism and time course of respiratory depression after neuraxial morphine. How do you detect and treat it?",
+      "framework": "Biphasic mechanism, risk factors, detection, treatment, prevention.",
+      "answer": [
+        "It is biphasic. Early depression within about 2 hours comes from vascular absorption; it is more typical of lipophilic drugs.",
+        "Late depression, typically 6 to 12 hours and up to 24 hours after morphine, is due to rostral movement in CSF to opioid receptors in the brainstem respiratory centres.",
+        "The pattern is progressive sedation with a reduced response to carbon dioxide; the rate may be slow and regular or deceptively normal with shallow breaths.",
+        "Risk rises with dose, especially 300 micrograms or more, with age, obesity, sleep apnoea, renal impairment, and co-administered systemic opioids, benzodiazepines, gabapentinoids or magnesium.",
+        "Detection relies on regular sedation scoring and respiratory rate; oximetry is a late sign if oxygen is being given; capnography or continuous monitoring is added for high-risk patients.",
+        "Treatment: call for help, airway support and oxygen, then naloxone in small titrated IV increments to restore ventilation without abolishing analgesia, followed by an infusion and observation in a monitored area because morphine outlasts naloxone.",
+        "Prevention is the lowest effective dose, multimodal analgesia, restriction of other depressants and an explicit monitoring protocol."
+      ],
+      "pitfalls": ["Relying on respiratory rate alone", "Single naloxone bolus and walking away"],
+      "followups": ["What does ASA/ASRA 2016 recommend for monitoring?", "What sedation score do you use?", "Would you give intrathecal morphine to a patient with severe sleep apnoea?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient complains of severe itching after spinal anaesthesia with morphine. Explain why and how you treat it.",
+      "framework": "Incidence, mechanism, non-drug measures, drugs in order, what does not work.",
+      "answer": [
+        "Pruritus is the commonest side effect of neuraxial opioids and is most frequent in obstetric patients; it is dose related.",
+        "It typically affects the face, neck and upper chest, reflecting rostral spread to the trigeminal nucleus and medullary dorsal horn.",
+        "The mechanism is central mu-receptor activation and interaction with itch-specific pathways, not histamine release.",
+        "Mild itching needs explanation and cool, non-drug measures.",
+        "For troublesome itching I use a mixed agonist-antagonist such as nalbuphine in small IV doses, which relieves itching without reversing analgesia.",
+        "A low-dose naloxone infusion is an alternative.",
+        "Ondansetron has been used for prophylaxis with inconsistent results.",
+        "Antihistamines have no specific effect and help only by sedation, which is undesirable after neuraxial morphine."
+      ],
+      "pitfalls": ["Attributing it to histamine", "Giving a sedating antihistamine as first choice"],
+      "followups": ["Why are parturients more susceptible?", "Does reducing the dose help?", "What other side effects would you warn her about?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Our postoperative wards have one nurse for twenty patients at night. Would you still use intrathecal morphine here?",
+      "framework": "Balance efficacy against monitoring capacity; propose dose, selection and system changes.",
+      "answer": [
+        "Yes, selectively and with a system around it, because for operations like caesarean section it is the single most effective analgesic technique and the alternative is often poor analgesia with systemic opioids, which are not safer.",
+        "I would restrict routine use to low-risk patients and to low doses: 50 to 100 micrograms.",
+        "The SOAP consensus specifically states that ultra-low doses of 50 micrograms or less with multimodal analgesia need no additional monitoring and may suit low-resource settings.",
+        "I would exclude patients with sleep apnoea, morbid obesity, significant cardiorespiratory disease, or on magnesium or sedatives, unless they can be nursed in a high-dependency area.",
+        "System measures: an alert on the chart, a ban on other opioids and sedatives outside protocol, two-hourly sedation and respiratory rate for 12 hours, naloxone on the ward, and night rounds by the anaesthesia resident for these patients.",
+        "Where possible I would cohort these patients near the nursing station and use continuous oximetry for the first night.",
+        "I would audit sedation events and naloxone use and review the policy at three months."
+      ],
+      "pitfalls": ["Refusing outright without considering the harm of poor analgesia", "Using high doses without monitoring"],
+      "followups": ["What alternatives would you offer high-risk patients?", "How would you train the nurses?", "What would make you abandon the technique?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Does intrathecal morphine still have a place now that we have fascial plane blocks and ERAS?",
+      "framework": "Compare efficacy, simplicity and side effects; cite PROSPECT; give procedure-specific examples.",
+      "answer": [
+        "Yes. It is a single injection added to a spinal or given before general anaesthesia, and it gives 12 to 24 hours of analgesia that includes visceral pain, which fascial plane blocks cover poorly.",
+        "For caesarean section PROSPECT recommends 50 to 100 micrograms as the core technique, and blocks only if it is not used.",
+        "For laparoscopic and some open abdominal surgery it is an ERAS-compatible alternative to thoracic epidural, with fewer hypotensive episodes and earlier mobilisation.",
+        "For arthroplasty its role has shrunk because motor-sparing blocks and infiltration allow same-day mobilisation without urinary retention and nausea; about 100 micrograms is used only in selected inpatients.",
+        "The costs are pruritus, nausea, urinary retention and the monitoring requirement, and it is unsuitable for day surgery.",
+        "Trial evidence for fascial plane blocks is of low quality and effect sizes are small, so they have not displaced it.",
+        "My practice is a low dose matched to the procedure, with dual antiemetic prophylaxis and a monitoring protocol."
+      ],
+      "pitfalls": ["Dismissing it as outdated", "Using arthroplasty doses above 100 micrograms"],
+      "followups": ["What dose would you use for a laparoscopic colectomy?", "How does it compare with a TAP block after caesarean?", "Why is it unsuitable for day surgery?"]
+    }
+  ]
+}

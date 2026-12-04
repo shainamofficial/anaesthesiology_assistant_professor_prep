@@ -1,0 +1,291 @@
+{
+  "id": "palliative-communication",
+  "domain": "palliative",
+  "order": 11,
+  "title": "Communication skills in serious illness",
+  "priority": "must",
+  "summary": "Demonstrate a structured, humane approach to breaking bad news (SPIKES), responding to emotion (NURSE), goals-of-care and prognosis conversations, handling collusion in the Indian family context, and advance care planning.",
+  "highYield": [
+    "**SPIKES** (Baile, Buckman et al., The Oncologist 2000): **S**etting, **P**erception, **I**nvitation, **K**nowledge, **E**motions with empathy, **S**trategy and summary.",
+    "**Ask-Tell-Ask**: find out what the person knows, give a small chunk in plain language, check understanding; repeat.",
+    "**NURSE** statements for emotion (VitalTalk): **N**ame, **U**nderstand, **R**espect, **S**upport, **E**xplore. Emotion is responded to with empathy, not more information.",
+    "The **warning shot** precedes bad news ('I am afraid the scan shows something serious'), followed by a pause; silence is a skill.",
+    "**Goals-of-care frameworks**: **REMAP** (Reframe, Expect emotion, Map values, Align, Propose a plan) and the **Serious Illness Conversation Guide** (Ariadne Labs): set up, assess understanding and preferences, share prognosis, explore goals, fears, function, trade-offs and family, close with a recommendation.",
+    "**Prognosis**: ask permission, give ranges not numbers (days to weeks, weeks to months), pair hope and worry ('I hope… and I worry…'), acknowledge uncertainty, and check what was heard.",
+    "**Collusion** ('do not tell him'): the family's request arises from love and fear; explore their reasons, explain the costs of secrecy, negotiate permission to ask the patient what he wants to know, never lie to a direct question. Most Indian patients, when asked, want information.",
+    "**Family meeting** in ICU: **VALUE** (Value family statements, Acknowledge emotions, Listen, Understand the patient as a person, Elicit questions) reduced family anxiety, depression and PTSD symptoms (Lautrette, NEJM 2007).",
+    "**Advance care planning**: a process of understanding and sharing values, goals and preferences for future care (Sudore 2017 consensus); may result in an advance medical directive, legally recognised in India since Common Cause 2018 and simplified in 2023.",
+    "Avoid: 'there is nothing more we can do', 'withdrawing care', 'do you want everything done?'. Use: 'we will change the focus of treatment', 'we will never stop caring', 'given what matters to you, I recommend…'."
+  ],
+  "deep": [
+    {
+      "h": "Why communication is a clinical skill",
+      "p": [
+        "Communication is a procedure with a technique, complications and a learning curve. Poorly delivered bad news is remembered for life; good communication improves understanding, adjustment, satisfaction and concordance of care with wishes, and reduces unwanted aggressive treatment at the end of life. In the Temel trial, part of what the palliative team did was conversations about illness understanding and goals.",
+        "Bad news is any information that adversely and seriously affects a person's view of the future (Buckman). It is defined by the receiver: a diagnosis of diabetes may be bad news to one person, cancer recurrence expected news to another.",
+        "Evidence that skills can be taught: communication skills training with role play and feedback changes clinician behaviour (Fallowfield, Lancet 2002; Back, Oncotalk 2007). Reading about SPIKES does not."
+      ]
+    },
+    {
+      "h": "SPIKES step by step",
+      "table": {
+        "head": ["Step", "What you do", "Phrases"],
+        "rows": [
+          ["Setting", "Private room, sit down, phone silent, tissues, right people present (ask the patient whom they want), interpreter if needed, know the facts, allow time", "'Is this a good time to talk? Would you like anyone with you?'"],
+          ["Perception", "Find out what the patient already knows and suspects; note vocabulary and denial", "'What have the doctors told you so far?' 'What do you think is going on?'"],
+          ["Invitation", "Ask how much information is wanted and in what detail; some want all, some delegate to family", "'Would you like me to go through the results in detail, or just the main points?'"],
+          ["Knowledge", "Warning shot, then the news in plain words, small chunks, no jargon, pause and check", "'I am afraid I have serious news.' (pause) 'The biopsy shows cancer, and it has spread to the liver.'"],
+          ["Emotions", "Observe, stay silent, name and validate the emotion; do not rush to fix or to add facts", "'This is not what you were hoping to hear.' 'I can see how upsetting this is.'"],
+          ["Strategy and summary", "Check readiness; outline next steps, what can be done, follow-up, contact; summarise and invite questions", "'Would it help to talk about what happens next?'"]
+        ]
+      },
+      "list": [
+        "Criticisms of SPIKES: linear and clinician-centred; real conversations loop back; developed in North American oncology with individual-autonomy assumptions. Alternatives include the ABCDE and BREAKS protocols (the latter proposed from India) and patient-centred approaches; the core behaviours are the same.",
+        "Common errors: blocking (changing the subject when emotion appears), lecturing, premature reassurance, euphemism ('growth', 'shadow') that leaves the patient unaware, and collusion in avoidance."
+      ]
+    },
+    {
+      "h": "Responding to emotion",
+      "table": {
+        "head": ["Skill", "Example"],
+        "rows": [
+          ["Name", "'It sounds as though you are frightened.'"],
+          ["Understand", "'I cannot imagine how hard this is; help me understand what worries you most.'"],
+          ["Respect", "'You have cared for her so devotedly through all this.'"],
+          ["Support", "'Whatever happens, our team will be with you.'"],
+          ["Explore", "'Tell me more about what you mean by…'"]
+        ]
+      },
+      "list": [
+        "An emotional cue disguised as a question ('Is there really nothing else?') needs an empathic response first; facts given to a person flooded with emotion are not retained.",
+        "'I wish' statements align with hope without false promises: 'I wish we had a treatment that could cure this.'",
+        "Anger: do not defend; acknowledge, explore the cause (often fear, guilt or a real grievance), apologise for what deserves apology.",
+        "Denial is a coping mechanism; challenge it gently only if it blocks necessary decisions or harms others.",
+        "Crying: stay, offer tissue, wait; resist filling the silence.",
+        "Your own emotions: recognise them, debrief; clinician distress drives avoidance and over-treatment."
+      ]
+    },
+    {
+      "h": "Discussing prognosis",
+      "list": [
+        "Ask first: 'Some people want to know how much time they may have, others prefer not to. What would you like?' Offer to speak to a nominated person if the patient declines.",
+        "Clarify the question: time, function, or what dying will be like.",
+        "Give honest ranges: 'In my experience, with illness at this stage, we are talking about weeks to a few months rather than many months or years.' Avoid a single figure, which becomes a deadline.",
+        "Use best case, worst case, most likely where it helps decisions about treatment.",
+        "State uncertainty and commit to updating: 'I will tell you if I think things are changing.'",
+        "Hope and worry together: 'I hope the new treatment helps; I also worry that time may be short, and I would like us to be prepared.' Hope is redirected rather than removed: to comfort, to time at home, to seeing an event.",
+        "Check what was heard: 'So that I know I have been clear, what will you tell your family about what we discussed?'",
+        "Document what was said and to whom."
+      ]
+    },
+    {
+      "h": "Goals-of-care conversations",
+      "p": [
+        "A goals-of-care conversation links medical facts to what the patient values and ends with a medical recommendation. Asking 'Do you want us to do everything?' or presenting a menu of interventions transfers the burden of a technical decision to a frightened family and invites the answer yes."
+      ],
+      "table": {
+        "head": ["REMAP step", "Content"],
+        "rows": [
+          ["Reframe", "'We are in a different place now'; give the headline of the medical situation"],
+          ["Expect emotion", "Respond with NURSE before going on"],
+          ["Map out what is important", "'Given this, what matters most to you? What are you hoping for? What would you want to avoid?'"],
+          ["Align", "'From what you have told me, being at home and not suffering matter most'"],
+          ["Propose a plan", "'Based on that, I recommend we focus on…, and I would not recommend… because it would not help you achieve this'"]
+        ]
+      },
+      "list": [
+        "The Serious Illness Conversation Guide adds specific questions: understanding and information preferences, prognosis, goals, fears and worries, sources of strength, critical abilities ('what abilities are so critical that you cannot imagine living without them?'), trade-offs ('how much are you willing to go through for the possibility of more time?') and how much the family knows.",
+        "Resuscitation is discussed as one part of the plan: 'If your heart were to stop, that would mean you had died of your illness; attempting to restart it would not work and would be undignified, so I recommend we do not attempt it. We will continue all the treatments that help you.'",
+        "Language: 'withdrawing life-sustaining treatment', never 'withdrawing care'; 'allow natural death'; 'comfort-focused treatment'.",
+        "Time-limited trials make decisions easier under uncertainty: agree what will be tried, for how long, and what will count as improvement.",
+        "Conflict: look for the unmet need (information, trust, guilt, a family member who has not been heard), bring in a colleague or the ethics committee, and avoid ultimatums."
+      ]
+    },
+    {
+      "h": "Collusion and family-centred decision-making in India",
+      "p": [
+        "In India, as in much of Asia and southern Europe, the family commonly receives the diagnosis first and asks that the patient not be told. Clinicians often comply. The motive is protective: fear that the patient will lose hope, become depressed, stop eating or 'give up'. The costs are isolation of the patient, who usually senses the truth; inability to settle affairs or say goodbye; mistrust when the truth emerges; inappropriate treatment decisions; and complicated grief for the family. Indian studies have repeatedly found that a majority of patients with cancer want to know their diagnosis and prognosis, while a majority of relatives would prefer they were not told.",
+        "The ethical position is relational rather than adversarial. The patient has a right to information and also a right not to know or to delegate. The family is the patient's support, and usually the payer, and must be kept as an ally. The task is to find out what the patient wants."
+      ],
+      "list": [
+        "**Meet the family first** and listen: 'Tell me what worries you about him knowing.' Acknowledge their love and burden.",
+        "**Explore what the patient already knows**: 'What has he asked you? What do you think he suspects?' Most families admit he probably knows something.",
+        "**Explain the costs** of secrecy and the benefits of gentle, paced truth, including better symptom reporting and shared planning.",
+        "**Negotiate**: 'I will not force information on him. May I ask him what he understands and how much he wants to know? If he asks me directly, I will not lie to him, but I will be gentle and you can be present.'",
+        "**With the patient**: perception and invitation steps do the work. If he says 'talk to my son', that is his autonomous choice; document it.",
+        "**If he asks directly**, answer truthfully at his pace; then help patient and family talk to each other, which is often a relief to both.",
+        "**Cultural and linguistic care**: use a trained interpreter rather than a relative for key conversations where languages differ (Khasi, Garo, Jaintia, Nepali, Bengali, Assamese, Hindi and English are all in use in this catchment); understand matrilineal family structures, the role of the maternal uncle and clan elders in Khasi families, and church or village elders as supports; ask rather than assume.",
+        "**Law and ethics**: informed consent for treatment requires disclosure to a competent adult patient; consent taken only from relatives of a competent patient is not valid consent (Samira Kohli v Dr Prabha Manchanda, Supreme Court 2008, on the standard of consent)."
+      ]
+    },
+    {
+      "h": "Family meetings",
+      "list": [
+        "Prepare: agree the medical facts and the recommendation within the team first; decide who leads; invite the key relatives and, where possible, the patient; arrange an interpreter and a quiet room.",
+        "Open: introductions, purpose, ask the family's understanding before speaking.",
+        "Share information in plain language with a headline; pause.",
+        "Respond to emotion; let families talk. In Lautrette's ICU trial, the intervention group's meetings were longer and families spoke for more of the time.",
+        "Ask about the patient as a person: 'What would he say if he could hear this conversation?' This substituted-judgement question relieves relatives of feeling they are choosing death.",
+        "Make a recommendation; agree next steps and time of review; name a contact person.",
+        "Document: who attended, what was explained, what was decided, signatures where institutional policy or the legal process requires them.",
+        "Follow up; a written summary or bereavement leaflet helps."
+      ]
+    },
+    {
+      "h": "Advance care planning",
+      "p": [
+        "Advance care planning is a process that supports adults at any age or stage of health in understanding and sharing their personal values, life goals and preferences regarding future medical care (Sudore et al., international Delphi definition 2017; an EAPC consensus by Rietjens et al. 2017 is similar). Its products may include a written advance medical directive (living will), nomination of a surrogate (health-care proxy), and medical orders such as DNAR. Large trials of facilitated advance care planning show improved documentation and communication but inconsistent effects on care received, which has shifted emphasis from form-filling to ongoing serious-illness conversations and preparing surrogates."
+      ],
+      "list": [
+        "When: at diagnosis of a life-limiting illness, after a hospital admission, at a change in treatment, when the surprise question is answered 'no', or whenever the patient raises it.",
+        "Content: understanding of illness, values and what makes life worth living, unacceptable states, preferred place of care, views on ventilation, dialysis, tube feeding and CPR, who should speak for them.",
+        "India: an advance medical directive is legally valid (Common Cause v Union of India, 2018). Since the Supreme Court's January 2023 modification it is signed by the executor in the presence of two attesting witnesses, preferably independent, and attested before a notary or gazetted officer; a copy goes to the named surrogates, the family physician and the designated local government custodian, and it may be part of the digital health record. Uptake remains very low.",
+        "Review directives periodically and at changes in health; the most recent valid one applies.",
+        "The directive is activated only when the patient lacks capacity and is terminally ill with no hope of recovery, and then through the hospital's primary and secondary medical board process (see ethics and law topic).",
+        "Barriers: taboo around discussing death, family-centred decision-making, low awareness among doctors, lack of time and training, absence of state custodians in many places."
+      ]
+    },
+    {
+      "h": "Special situations",
+      "list": [
+        "**Telephone or video**: check identity and privacy, give a warning shot, speak slowly, check support at the other end, follow up.",
+        "**Through an interpreter**: brief the interpreter beforehand, speak to the patient, short sentences, ask for exact translation of the diagnosis word.",
+        "**Children as relatives**: encourage honest, age-appropriate inclusion.",
+        "**The colleague as patient**: do not assume knowledge or skip steps.",
+        "**After a medical error or anaesthetic critical incident**: early, honest disclosure by a senior clinician with an apology, facts, and a plan; the same structure applies.",
+        "**Requests for hastened death**: explore the reasons, treat suffering, state legal limits, do not abandon."
+      ]
+    }
+  ],
+  "pearls": [
+    "In a role-play station, sit down, ask what the person understands, give a warning shot, say the word cancer or dying plainly, then stop talking.",
+    "Respond to emotion with empathy before information; NURSE is the tool.",
+    "Never ask 'do you want everything done?'. Elicit values and then make a recommendation.",
+    "With collusion, your contract with the family is: I will not force information, and I will not lie.",
+    "Give prognosis in ranges and check what was heard.",
+    "Say 'withdrawing life-sustaining treatment', never 'withdrawing care'."
+  ],
+  "guidelines": [
+    { "name": "Baile WF, Buckman R et al. SPIKES: a six-step protocol for delivering bad news (The Oncologist)", "year": "2000", "url": "https://pubmed.ncbi.nlm.nih.gov/10964998/" },
+    { "name": "ISCCM and IAPC: Expert consensus and position statements for end-of-life and palliative care in the intensive care unit (communication and shared decision-making)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "Supreme Court of India: Common Cause v Union of India, order of 24 January 2023 modifying the advance directive procedure", "year": "2023", "url": "https://indiankanoon.org/doc/55919876/" },
+    { "name": "ICMR: Definition of terms used in limitation of treatment and providing palliative care at end of life (shared decision-making, advance directives, surrogate)", "year": "2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930529/" }
+  ],
+  "videos": [
+    { "title": "Breaking bad news using the SPIKES protocol: demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=breaking+bad+news+SPIKES+protocol+demonstration", "kind": "search" },
+    { "title": "VitalTalk: responding to emotion with NURSE statements and goals-of-care (REMAP)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=VitalTalk+NURSE+statements+REMAP+goals+of+care", "kind": "search" },
+    { "title": "Serious Illness Conversation Guide demonstration (Ariadne Labs)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Serious+Illness+Conversation+Guide+Ariadne+Labs+demonstration", "kind": "search" }
+  ],
+  "reading": [
+    "Baile WF et al. SPIKES: a six-step protocol for delivering bad news: application to the patient with cancer. Oncologist 2000",
+    "Back A, Arnold R, Tulsky J. Mastering Communication with Seriously Ill Patients (the VitalTalk text)",
+    "Lautrette A et al. A communication strategy and brochure for relatives of patients dying in the ICU. N Engl J Med 2007",
+    "Chaturvedi SK, Loiselle CG, Chandra PS. Communication with relatives and collusion in palliative care: a cross-cultural perspective. Indian J Palliat Care 2009",
+    "Sudore RL et al. Defining advance care planning for adults: a consensus definition from a multidisciplinary Delphi panel. J Pain Symptom Manage 2017",
+    "Oxford Textbook of Palliative Medicine: chapters on communication with the patient and family, and on advance care planning"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you break bad news? Take me through the protocol you use.",
+      "framework": "Name the protocol and its source, go through the six steps with one concrete behaviour each, add the commonest errors.",
+      "answer": [
+        "I use SPIKES, described by Baile and Buckman in 2000, as a scaffold rather than a script.",
+        "Setting: a private place, sitting down, phone silent, the people the patient wants present, and I know the facts before I start.",
+        "Perception: I ask what the patient understands so far.",
+        "Invitation: I ask how much detail they want and whether they want anyone else to be told.",
+        "Knowledge: a warning shot, then the news in plain words and small pieces, with pauses and no jargon or euphemism.",
+        "Emotions: I stay quiet, then name and acknowledge the emotion before giving anything further.",
+        "Strategy and summary: when they are ready, the next steps, what we can do, how to contact me, and a check of what they have understood; I document the conversation."
+      ],
+      "pitfalls": ["Reciting the mnemonic without behaviours", "Giving a monologue of information", "False reassurance"],
+      "followups": ["What are the limitations of SPIKES?", "What do you do if the patient cries and says nothing?", "How would you do this over the phone?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "The son of a 65-year-old man with newly diagnosed metastatic stomach cancer stops you outside the ward and says, 'Doctor, please do not tell my father. He will not be able to take it.' What do you do?",
+      "framework": "Do not refuse or agree at once; explore, explain, negotiate, then assess the patient's own wishes.",
+      "answer": [
+        "I take him somewhere private and acknowledge that he is trying to protect his father.",
+        "I ask what he fears would happen if his father knew, and what his father has already asked or seems to suspect.",
+        "I explain gently that most patients sense when something is serious, that secrecy can leave them alone with their fears, and that decisions about treatment legally and ethically need his father's understanding.",
+        "I offer a contract: I will not force information on his father, I will first ask him what he knows and how much he wants to know, I will go at his pace, and the son may be present; but if his father asks me a direct question I will not lie.",
+        "With the father, I use open questions; if he wants to know, I tell him honestly and kindly; if he prefers that I speak to his son, I respect and document that.",
+        "Afterwards I help father and son talk to each other and offer follow-up, because the family's distress continues.",
+        "I record what was discussed and with whom."
+      ],
+      "pitfalls": ["Agreeing to conceal indefinitely", "Bluntly overriding the family and telling the patient", "Taking consent for chemotherapy from the son alone"],
+      "followups": ["What does Indian evidence show about patients' wish to know?", "What if the patient truly does not want to know?", "What is the legal position on consent from relatives?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the ICU consultant. A 70-year-old woman with metastatic lung cancer has been ventilated for ten days with multi-organ failure. Conduct the family meeting: what will you say and how?",
+      "framework": "Preparation, structure of the meeting, exact language for the recommendation, documentation and follow-through.",
+      "answer": [
+        "Before the meeting I agree the prognosis and recommendation with the oncologist and ICU team, find out who the key decision-makers are, and book a quiet room with a nurse and an interpreter if needed.",
+        "I introduce everyone, state the purpose, and ask the family to tell me what they understand of her condition.",
+        "I give a warning and a headline: 'I am afraid that despite ten days of full treatment she is getting worse, and I am worried that she is dying.' Then I pause.",
+        "I respond to their emotion, and I ask about her as a person: what she valued, what she would say about being kept on machines in this condition.",
+        "I make a recommendation instead of offering a menu: 'Based on what you have told me about her and on her condition, I recommend that we stop the treatments that are only prolonging her dying and focus fully on her comfort. We will not stop caring for her.'",
+        "I explain what that involves, including not attempting CPR, how we will keep her comfortable, that they can be with her, and the institutional process, including the medical board procedure for withdrawing life support.",
+        "I allow time, offer a further meeting if they need it, and document attendees, content and decisions."
+      ],
+      "pitfalls": ["Asking 'do you want us to do everything?'", "Using 'withdraw care'", "Team members giving conflicting messages"],
+      "followups": ["What is the VALUE approach and its evidence?", "What if the family is divided?", "What does the Supreme Court procedure require before withdrawal?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient asks you, 'How long have I got, doctor?' How do you answer?",
+      "framework": "Clarify the question, ask permission, give a range with uncertainty, respond to emotion, link to planning.",
+      "answer": [
+        "I first find out what lies behind the question: 'I will answer you honestly. Can you tell me what is making you ask today?'",
+        "I check how much detail he wants and whether he wants family present.",
+        "I base my estimate on his function and its rate of change and on tools such as the Palliative Performance Scale, knowing that doctors tend to overestimate.",
+        "I answer in a range with honesty about uncertainty: 'I think we are probably looking at weeks to a few months, not many months. It could be shorter or longer, and I will tell you if I see things changing.'",
+        "I then stop and respond to his reaction.",
+        "I connect it to what matters: what he would like to do with the time, where he wants to be, and anything he needs to arrange.",
+        "I check his understanding and offer to help him tell his family."
+      ],
+      "pitfalls": ["A single number", "Evasion ('nobody can say')", "Statistics without meaning"],
+      "followups": ["How accurate are clinicians at prognostication?", "What if he says he does not want to know?", "How do you balance hope and honesty?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach communication skills to anaesthesia and critical care residents in this department?",
+      "framework": "Needs, methods with evidence, curriculum outline, assessment, sustainability.",
+      "answer": [
+        "Communication is a skill learned by practice with feedback; lectures alone do not change behaviour, so I would build the programme around role play and observed real encounters.",
+        "A short introductory session covers frameworks: SPIKES, Ask-Tell-Ask, NURSE and REMAP, with video examples.",
+        "Small-group role play follows, using scenarios from our own practice: death on the table, ICU family meeting, the 'do not tell' family, perioperative DNAR discussion, disclosure of a complication; faculty or trained nurses play relatives.",
+        "Each resident practises one skill at a time, with time-outs and specific feedback, in the language they will actually use with patients.",
+        "At the bedside, residents first observe a consultant, then lead a conversation under supervision, then debrief.",
+        "Assessment uses a workplace-based tool or OSCE station with a checklist and global rating, and a logbook of observed conversations.",
+        "I would train a few faculty and senior nurses as facilitators, link with IAPC or Pallium India courses, and include cultural and interpreter skills relevant to our patients."
+      ],
+      "pitfalls": ["Proposing a lecture series only", "No assessment", "Ignoring language and culture"],
+      "followups": ["How would you assess it in the MD examination?", "What is the evidence that training changes outcomes?", "How do you give feedback to a senior colleague who communicates poorly?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is advance care planning, and how would a patient in India make a legally valid advance medical directive today?",
+      "framework": "Definition and components, evidence caveat, the legal mechanics after 2023, practical barriers.",
+      "answer": [
+        "Advance care planning is a process that helps people understand and share their values, goals and preferences about future medical care, so that care matches their wishes when they cannot speak for themselves.",
+        "It may produce a written advance medical directive, the naming of a surrogate decision-maker, and medical orders such as DNAR; the conversation matters more than the form.",
+        "In India the Supreme Court recognised advance directives in Common Cause in 2018 and simplified the procedure in January 2023.",
+        "An adult of sound mind writes the directive voluntarily, stating when treatment may be withheld or withdrawn and naming one or more surrogates.",
+        "It is signed in the presence of two attesting witnesses, preferably independent, and attested by a notary or gazetted officer; the magistrate's countersignature is no longer required.",
+        "Copies go to the surrogates, the family physician and the custodian designated by the local government, and it can be placed in the digital health record.",
+        "It takes effect only if the person loses capacity and is terminally ill without hope of recovery, through the hospital's primary and secondary medical boards; in practice awareness is low and custodians are not designated everywhere."
+      ],
+      "pitfalls": ["Saying living wills are not legal in India", "Describing the pre-2023 magistrate procedure as current"],
+      "followups": ["Who sits on the primary and secondary boards?", "What if the family disagrees with the directive?", "Does a DNAR order need this procedure?"]
+    }
+  ]
+}

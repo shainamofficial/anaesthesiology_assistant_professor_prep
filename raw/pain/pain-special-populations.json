@@ -1,0 +1,289 @@
+{
+  "id": "pain-special-populations",
+  "domain": "pain",
+  "order": 11,
+  "title": "Acute pain in special populations",
+  "priority": "must",
+  "summary": "Adapt acute pain management safely for the opioid-tolerant patient, patients on buprenorphine, methadone or naltrexone, the elderly, renal and hepatic failure, obstructive sleep apnoea, pregnancy and breastfeeding.",
+  "highYield": [
+    "**Opioid-tolerant patient**: continue the baseline opioid (or replace it), expect higher and longer requirements, rely on regional techniques and non-opioid adjuncts (ketamine has the best support), and plan the step-down before discharge.",
+    "**Buprenorphine**: the multisociety expert panel (Kohan et al., RAPM 2021) advises that it should **not be routinely discontinued** perioperatively; continue, consider divided dosing, and add multimodal and regional analgesia with full agonists titrated if needed.",
+    "**Methadone maintenance**: continue the verified daily dose; it prevents withdrawal but does not provide analgesia for surgery; check the QT interval and interacting drugs.",
+    "**Naltrexone**: blocks opioid analgesia. Stop oral naltrexone about 72 hours before elective surgery; schedule elective surgery around 4 weeks after a depot injection. After it wears off, opioid sensitivity may be increased.",
+    "**Elderly**: age is a better predictor of opioid requirement than weight; start with lower doses and titrate, give regular paracetamol, be cautious with NSAIDs, avoid sedative adjuncts; both untreated pain and opioids cause delirium.",
+    "**Renal failure**: avoid NSAIDs, morphine, codeine and pethidine; prefer fentanyl or buprenorphine; reduce gabapentinoid doses; paracetamol is safe.",
+    "**Hepatic failure**: paracetamol at reduced daily dose is acceptable; avoid NSAIDs; reduce dose and frequency of opioids; avoid codeine and tramadol; watch for encephalopathy.",
+    "**Obstructive sleep apnoea**: regional and non-opioid techniques, no background opioid infusion, avoid sedatives, postoperative CPAP and continuous monitoring (SASM 2018); supplemental oxygen can mask hypoventilation.",
+    "**Pregnancy**: paracetamol first line; avoid NSAIDs from 20 weeks (oligohydramnios) and especially after 30 weeks (ductal closure); regional techniques preferred; short-term opioids acceptable.",
+    "**Breastfeeding** (Association of Anaesthetists 2020): breastfeed as normal after anaesthesia, no need to 'pump and dump'; paracetamol, ibuprofen and diclofenac are compatible; **avoid codeine**; use other opioids at the lowest effective dose and observe the infant for drowsiness."
+  ],
+  "deep": [
+    {
+      "h": "The opioid-tolerant patient",
+      "p": [
+        "A commonly used regulatory definition of opioid tolerance is the use for a week or longer of at least 60 mg of oral morphine per day or an equianalgesic dose of another opioid. The groups are patients with chronic non-cancer pain, cancer pain, opioid use disorder (active or on maintenance therapy) and those with acute tolerance after prolonged ICU infusions. Three problems coexist: tolerance, physical dependence with withdrawal if the baseline is omitted, and often opioid-induced hyperalgesia and psychological distress."
+      ],
+      "list": [
+        "Preoperative: verify every opioid, dose and route (prescriber, pharmacy, patient); calculate the daily oral morphine equivalent; identify other sedatives, alcohol and substance use; set realistic expectations and agree a plan; involve the pain team.",
+        "Day of surgery: give the usual long-acting opioid; leave transdermal patches on (avoid direct warming over a patch); if oral intake is impossible, replace the baseline parenterally.",
+        "Intraoperative: regional or neuraxial technique whenever possible; ketamine bolus and infusion; consider dexmedetomidine, lidocaine or magnesium; basic analgesics.",
+        "Postoperative: baseline opioid plus PCA with a larger demand dose and no reliance on the standard protocol; requirements are often several times those of opioid-naive patients and pain scores remain higher; judge by function.",
+        "Monitoring: tolerance to respiratory depression is incomplete and unpredictable when doses are escalated or sedatives added; keep sedation scoring.",
+        "Withdrawal recognition: yawning, lacrimation, rhinorrhoea, piloerection, mydriasis, abdominal cramps, diarrhoea, agitation, tachycardia.",
+        "Discharge: taper the additional opioid to baseline over days to weeks with a named prescriber; no new modified-release opioids; communicate with the usual prescriber.",
+        "Attitude: these patients are frequently under-treated because of stigma; unrelieved pain is itself a trigger for relapse."
+      ]
+    },
+    {
+      "h": "Buprenorphine, methadone and naltrexone",
+      "table": {
+        "head": ["Drug", "Pharmacological issue", "Perioperative management"],
+        "rows": [
+          ["Buprenorphine (sublingual maintenance, transdermal for pain)", "High-affinity partial mu agonist with slow dissociation; at high maintenance doses it occupies most receptors and may blunt the effect of added full agonists", "Continue (multisociety panel 2021). Older advice to stop several days before surgery risked relapse and is no longer recommended. Divide the daily dose 6-8 hourly to use its analgesic effect; maximise regional and non-opioid analgesia; if pain is uncontrolled add a high-affinity full agonist with monitoring; for very painful surgery some teams temporarily reduce a high dose in consultation with the addiction service. Low-dose transdermal patches are simply continued"],
+          ["Methadone", "Full agonist with long variable half-life; QT prolongation; CYP interactions", "Confirm the dose with the dispensing centre and continue; if nil by mouth give parenterally at a reduced equivalent on specialist advice; treat surgical pain in addition; ECG; avoid other QT-prolonging drugs where possible"],
+          ["Naltrexone (oral or depot)", "Competitive antagonist; opioids ineffective at usual doses; receptor upregulation with increased sensitivity after cessation", "Oral: stop about 72 hours before elective surgery. Depot: plan surgery near the end of the dosing interval (about 4 weeks). Emergency surgery: regional anaesthesia and non-opioid analgesia (ketamine, dexmedetomidine, NSAIDs); do not try to overcome blockade with large opioid doses outside a critical care setting. Restart with the addiction service once opioids are no longer needed"]
+        ]
+      },
+      "p": [
+        "In India, opioid substitution therapy is delivered through government centres with sublingual buprenorphine (alone or with naloxone) and methadone; patients may not volunteer this, so ask directly and without judgement. For a patient in recovery who is not on medication, agree in advance whether opioids will be used, offer opioid-free or opioid-minimal options, avoid take-home opioids and inform the support service."
+      ]
+    },
+    {
+      "h": "Active substance use and alcohol",
+      "list": [
+        "Take a non-judgemental history: substance, route, last use; screen for blood-borne viruses, endocarditis, poor venous access.",
+        "Prevent withdrawal: it increases pain and complicates assessment. Do not use the perioperative period to detoxify.",
+        "Alcohol: risk of withdrawal from 6-24 hours; symptom-triggered benzodiazepines by protocol; thiamine; paracetamol dose caution in malnutrition.",
+        "Stimulants (cocaine, amphetamines): cardiovascular instability; no specific tolerance to opioids.",
+        "Cannabis: heavy users have higher postoperative pain scores and analgesic requirements in observational studies; withdrawal causes irritability and sleep disturbance.",
+        "Benzodiazepine dependence: continue to avoid withdrawal; additive respiratory depression with opioids.",
+        "Tamper-resistant PCA, clear documentation of doses, a single prescribing team, and involvement of addiction psychiatry and social work.",
+        "Regional catheters are valuable; maintain strict asepsis in intravenous drug users."
+      ]
+    },
+    {
+      "h": "The older patient",
+      "list": [
+        "Physiology: reduced renal and hepatic clearance, lower albumin, higher fat fraction, increased brain sensitivity to opioids and sedatives, reduced physiological reserve.",
+        "Assessment: under-reporting is common; use a verbal descriptor scale; in dementia use PAINAD or Abbey and information from carers.",
+        "Paracetamol regularly is first line; reduce the daily maximum in frailty and low weight.",
+        "NSAIDs: highest risk group for renal, gastrointestinal and cardiovascular harm; if used, lowest dose, shortest time, with gastroprotection and renal monitoring.",
+        "Opioids: start with reduced doses (commonly a quarter to a half of the younger adult dose) and titrate to effect; PCA is suitable if cognition allows; avoid pethidine and be cautious with tramadol (confusion, seizures, hyponatraemia, serotonergic interactions).",
+        "Avoid gabapentinoids, benzodiazepines, sedating antihistamines and anticholinergics where possible (American Geriatrics Society Beers criteria).",
+        "Regional analgesia has particular value: fascia iliaca or femoral block for hip fracture from arrival reduces pain, opioid use and probably delirium.",
+        "Delirium prevention: treat pain adequately, orientate, mobilise, hearing aids and glasses, sleep, bowels and bladder; both pain and its treatment can precipitate delirium.",
+        "Falls risk with motor block and sedation; plan mobilisation with physiotherapy."
+      ]
+    },
+    {
+      "h": "Renal and hepatic impairment",
+      "table": {
+        "head": ["Drug", "Renal impairment", "Hepatic impairment"],
+        "rows": [
+          ["Paracetamol", "Safe; some extend the interval in severe impairment", "Acceptable at reduced daily dose (commonly 2-3 g) in stable chronic liver disease; avoid in acute liver failure"],
+          ["NSAIDs and coxibs", "Avoid", "Avoid in cirrhosis: renal failure, bleeding, fluid retention"],
+          ["Morphine", "Avoid or use small doses at long intervals: active glucuronide accumulates", "Reduced clearance in cirrhosis; lower dose, longer interval"],
+          ["Fentanyl", "Preferred: inactive metabolites", "Preferred for single doses; accumulates with infusion"],
+          ["Remifentanil", "Unaffected", "Unaffected"],
+          ["Buprenorphine", "No adjustment needed", "Use with caution"],
+          ["Oxycodone, hydromorphone", "Reduce dose and extend interval", "Reduce dose"],
+          ["Tramadol", "Reduce dose and extend interval; avoid modified-release forms in severe impairment", "Reduce or avoid: reduced activation and seizure risk"],
+          ["Codeine, pethidine", "Avoid", "Avoid"],
+          ["Gabapentin, pregabalin", "Dose reduction proportional to GFR; supplementary dose after haemodialysis", "No hepatic metabolism but sedation precipitates encephalopathy"],
+          ["Ketamine", "No major adjustment for short use", "Avoid prolonged use in severe liver disease"],
+          ["Local anaesthetics", "Standard single doses; reduce infusions", "Reduce amide infusion rates"]
+        ]
+      },
+      "p": [
+        "Regional techniques are attractive in both, subject to coagulation and platelet function (uraemic platelet dysfunction, coagulopathy and thrombocytopenia of liver disease). In dialysis patients note the timing of heparin and the dialysability of drugs. In cirrhosis any sedating drug can precipitate encephalopathy; monitor mental state and bowel function, and avoid constipation."
+      ]
+    },
+    {
+      "h": "Obstructive sleep apnoea and obesity",
+      "list": [
+        "Screen with STOP-Bang; a score of 5 or more indicates high probability of moderate-to-severe disease. Many patients are undiagnosed.",
+        "Risk: upper airway collapse, reduced arousal response and sensitivity to opioids and sedatives; most serious events occur in the first 24 hours on the ward, during sleep, in patients receiving opioids with sedatives and with intermittent monitoring.",
+        "SASM 2018 intraoperative guideline: prefer regional anaesthesia where feasible, use multimodal opioid-sparing analgesia, be aware of increased sensitivity to opioids, avoid or minimise sedative premedication.",
+        "Postoperative: non-supine positioning, own CPAP device restarted in recovery, no background PCA infusion, avoid benzodiazepines and gabapentinoids, continuous pulse oximetry (ideally with centralised alarms) and, where available, capnography.",
+        "Supplemental oxygen treats hypoxaemia but can prolong apnoeas and hide hypoventilation; use with monitoring of ventilation.",
+        "Dose drugs on lean or ideal body weight; regional blocks may be technically harder but are worth the effort.",
+        "Adjuncts: ketamine and dexmedetomidine preserve respiratory drive.",
+        "Decide location of care in advance: high-dependency monitoring for severe untreated disease with significant opioid requirement."
+      ]
+    },
+    {
+      "h": "Pregnancy",
+      "list": [
+        "Non-obstetric surgery or trauma in pregnancy: do not withhold analgesia; unrelieved pain increases catecholamines and may reduce uteroplacental flow.",
+        "Paracetamol: first-line at standard doses throughout pregnancy.",
+        "NSAIDs: avoid in the third trimester because of premature closure of the ductus arteriosus; the US FDA (2020) advises avoiding them from 20 weeks because of fetal renal effects and oligohydramnios unless specifically indicated for a short course. Early pregnancy use has been associated with miscarriage in some observational studies.",
+        "Opioids: short courses are acceptable when needed; long-term use causes neonatal opioid withdrawal syndrome; near delivery inform the neonatal team.",
+        "Regional and neuraxial techniques are preferred; local anaesthetic doses are reduced because of increased sensitivity and risk of toxicity.",
+        "Ketamine in sub-anaesthetic doses is used when needed; gabapentinoids are avoided unless essential.",
+        "Pregnant women on opioid maintenance therapy should continue it; management is with obstetric and addiction teams.",
+        "Positioning with left uterine displacement after about 20 weeks and thromboprophylaxis timing for any neuraxial technique."
+      ]
+    },
+    {
+      "h": "Breastfeeding",
+      "p": [
+        "The Association of Anaesthetists guideline (Mitchell et al., Anaesthesia 2020) states that breastfeeding should be supported as soon as the woman is alert and able to feed after anaesthesia, that there is no need to express and discard milk, and that anaesthetic and non-opioid analgesic drugs pass into milk in very small amounts. Infants at greatest risk from maternal sedatives are those under about 6 weeks, premature or with respiratory problems."
+      ],
+      "table": {
+        "head": ["Drug", "Advice"],
+        "rows": [
+          ["Paracetamol, ibuprofen, diclofenac, ketorolac", "Compatible"],
+          ["Local anaesthetics, single-dose neuraxial opioids", "Compatible"],
+          ["Morphine", "Preferred strong opioid; low oral bioavailability in the infant; lowest effective dose"],
+          ["Dihydrocodeine", "Preferred weak opioid in UK guidance"],
+          ["Codeine", "Avoid: ultra-rapid CYP2D6 metabolisers can transfer toxic amounts of morphine; infant deaths reported"],
+          ["Tramadol", "The US FDA (2017) advises against use while breastfeeding; UK guidance permits it with observation of the infant. State both and prefer alternatives"],
+          ["Oxycodone", "Greater risk of infant sedation at higher doses and with use beyond a few days"],
+          ["Gabapentinoids, benzodiazepines", "Avoid repeated doses; observe infant"],
+          ["Aspirin (analgesic doses)", "Avoid"]
+        ]
+      },
+      "p": [
+        "Practical advice: non-opioids first, shortest course of opioid, feed before the dose where possible, tell the mother to watch for unusual sleepiness, poor feeding or breathing difficulty in the baby and not to co-sleep while sedated. LactMed is the open-access reference to cite."
+      ]
+    }
+  ],
+  "pearls": [
+    "Never stop the baseline opioid or maintenance therapy on admission; replace it and add analgesia on top.",
+    "Current consensus is to continue buprenorphine; quote the 2021 multisociety panel.",
+    "Ask every patient about naltrexone and about substitution therapy; they will not always tell you.",
+    "In renal failure the dangerous drugs are those with active renally cleared metabolites.",
+    "In sleep apnoea the danger period is the first postoperative night on the ward; oxygen without monitoring is false reassurance.",
+    "Codeine is the one opioid to avoid in a breastfeeding mother; no 'pump and dump' after anaesthesia.",
+    "Under-treatment from fear or stigma is as much a failure as over-sedation."
+  ],
+  "guidelines": [
+    { "name": "Multisociety expert panel: Buprenorphine management in the perioperative period (Kohan et al., RAPM)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/34385292/" },
+    { "name": "Society of Anesthesia and Sleep Medicine: Guideline on intraoperative management of adult patients with obstructive sleep apnea", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29944522/" },
+    { "name": "Association of Anaesthetists: Guideline on anaesthesia and sedation in breastfeeding women", "year": "2020", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Anaesthesia-and-sedation-in-breastfeeding-women-2020" },
+    { "name": "Faculty of Pain Medicine and partners: Surgery and Opioids, Best Practice Guidelines", "year": "2021", "url": "https://fpm.ac.uk/surgery-and-opioids-best-practice-guidelines-2021" },
+    { "name": "FDA Drug Safety Communication (via ASA): codeine and tramadol, restricting use in children and recommending against use in breastfeeding women", "year": "2017", "url": "https://www.asahq.org/advocacy-and-asapac/fda-and-washington-alerts/fda-alerts/2017/04/codeine-and-tramadol-medicines-restricting-use-in-children-against-use-in-breastfeeding-women" },
+    { "name": "ANZCA and FPM: Acute Pain Management: Scientific Evidence, 5th edition (specific clinical situations and other specific patient groups)", "year": "2020", "url": "https://www.anzca.edu.au/safety-and-advocacy/advocacy/college-publications/acute-pain-management-scientific-evidence" }
+  ],
+  "videos": [
+    { "title": "Perioperative management of patients on buprenorphine and methadone", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+management+buprenorphine+methadone+naltrexone+anesthesia+lecture", "kind": "search" },
+    { "title": "Acute pain management in the opioid-tolerant patient", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=acute+pain+management+opioid+tolerant+patient+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): chapters on other specific patient groups (opioid-tolerant, elderly, renal, hepatic, sleep apnoea, pregnancy and lactation)",
+    "Kohan L et al. Buprenorphine management in the perioperative period. Regional Anesthesia and Pain Medicine 2021",
+    "Miller's Anesthesia: chapters on geriatric anaesthesia, on substance use disorders and on acute postoperative pain",
+    "Chestnut's Obstetric Anesthesia: chapter on non-obstetric surgery during pregnancy",
+    "LactMed (NCBI Bookshelf): Drugs and Lactation Database, open access",
+    "BJA Education articles on acute pain in the opioid-tolerant patient and on analgesia in renal and hepatic failure (open access)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 38-year-old man on sublingual buprenorphine maintenance is scheduled for open reduction and fixation of a tibial plateau fracture tomorrow. The orthopaedic resident has stopped his buprenorphine. What is your plan?",
+      "framework": "Restart and continue, explain why, multimodal plus regional, how to add opioid if needed, monitoring, discharge and liaison.",
+      "answer": [
+        "I would restart his buprenorphine today; stopping it risks withdrawal, uncontrolled pain and relapse, and current multisociety guidance from 2021 advises against routine discontinuation.",
+        "I would verify the dose with his treatment centre and divide the daily dose into three or four doses so that its own analgesic effect is spread across the day.",
+        "Anaesthesia: spinal or general with a regional technique; for this fracture I would discuss compartment syndrome risk with the surgeon and choose a technique and concentration that will not mask it, or use a catheter with dilute solution and close observation.",
+        "Basic analgesia: regular paracetamol and an NSAID, dexamethasone, and a ketamine bolus with a low-dose infusion for 24 to 48 hours.",
+        "If pain remains uncontrolled I would add a full agonist by PCA, accepting that higher than usual doses may be needed, with sedation scoring in a monitored bed.",
+        "I would avoid benzodiazepines and gabapentinoids on top.",
+        "I would involve the addiction service during admission.",
+        "At discharge he continues his usual buprenorphine with non-opioids; any short course of additional opioid is small, time-limited and communicated to his centre."
+      ],
+      "pitfalls": ["Agreeing with stopping buprenorphine", "Assuming opioids will not work at all", "Dense block without regard to compartment syndrome"],
+      "followups": ["Why does buprenorphine interfere with other opioids?", "What would you do if he were on depot naltrexone instead?", "How do you recognise compartment syndrome under a block?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An 82-year-old woman with mild dementia and an eGFR of 28 has a fractured neck of femur. How will you manage her pain from admission to after surgery?",
+      "framework": "Assessment tool, early block, drug choices by renal function, delirium prevention, postoperative plan.",
+      "answer": [
+        "I would assess with a verbal descriptor scale and, if she cannot use it, a behavioural tool such as PAINAD, on movement as well as at rest.",
+        "On arrival I would give IV paracetamol and perform an ultrasound-guided fascia iliaca or femoral nerve block, which reduces pain and opioid need and helps positioning.",
+        "I would avoid NSAIDs because of her renal function and age.",
+        "For opioid rescue I would use small titrated doses of a drug without active renally cleared metabolites, and avoid morphine, codeine, pethidine and tramadol.",
+        "No benzodiazepines, gabapentinoids or sedating antihistamines.",
+        "Surgery within 36 to 48 hours under spinal anaesthesia with minimal sedation or general anaesthesia as appropriate; the block is repeated or a catheter used.",
+        "Postoperatively: regular paracetamol, low-dose oral opioid as required with a laxative, early mobilisation, and a delirium prevention bundle with orthogeriatric input.",
+        "I would review renal function, hydration and bowel and bladder function daily."
+      ],
+      "pitfalls": ["Diclofenac for an elderly patient with CKD", "Standard adult opioid doses", "Assuming dementia means she feels less pain"],
+      "followups": ["Which block would you choose and why?", "Why is morphine a problem in renal failure?", "Does regional anaesthesia reduce delirium?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you manage postoperative analgesia in a patient with severe obstructive sleep apnoea having a laparoscopic cholecystectomy?",
+      "framework": "Risk, preoperative preparation, opioid-sparing technique, postoperative monitoring and location.",
+      "answer": [
+        "The concern is opioid- and sedative-induced airway obstruction and hypoventilation, especially during sleep on the first night.",
+        "Preoperatively I confirm the diagnosis and CPAP adherence, ask him to bring the device, and avoid sedative premedication.",
+        "Analgesia follows the PROSPECT regimen: paracetamol, an NSAID or coxib, dexamethasone and port-site infiltration, with low-pressure pneumoperitoneum.",
+        "I use short-acting opioid in small doses intraoperatively and consider ketamine or dexmedetomidine as adjuncts.",
+        "I extubate awake, semi-upright, with full reversal confirmed by quantitative monitoring.",
+        "Postoperatively: non-supine position, CPAP whenever asleep, regular non-opioids, and small doses of oral immediate-release opioid only if needed, never a background infusion.",
+        "Monitoring is continuous pulse oximetry with sedation scoring, and oxygen only with that monitoring because it can hide hypoventilation.",
+        "If he needs significant opioid or has events in recovery, I keep him in a monitored bed overnight instead of sending him to a general ward or home."
+      ],
+      "pitfalls": ["Benzodiazepine premedication", "Oxygen as the only safeguard", "Day-case discharge after events in recovery"],
+      "followups": ["What is STOP-Bang?", "What does SASM recommend?", "Would you use intrathecal morphine in this patient for a bigger operation?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which analgesics are safe in a breastfeeding mother after surgery, and what advice do you give her?",
+      "framework": "General principle, safe drugs, drugs to avoid, practical advice, sources.",
+      "answer": [
+        "The principle from the 2020 Association of Anaesthetists guideline is that she can breastfeed as soon as she is awake and able to hold the baby; there is no need to express and discard milk.",
+        "Paracetamol and NSAIDs such as ibuprofen and diclofenac are compatible and are my baseline.",
+        "Local anaesthetic techniques and single-dose neuraxial opioids are compatible.",
+        "If a strong opioid is needed, morphine in the lowest effective dose for the shortest time is preferred.",
+        "Codeine is avoided because ultra-rapid metabolisers can pass dangerous amounts of morphine to the infant.",
+        "For tramadol the FDA advises against use while breastfeeding, whereas UK guidance permits it with caution; I prefer alternatives.",
+        "I avoid repeated doses of sedatives and gabapentinoids.",
+        "I advise her to watch for unusual sleepiness, poor feeding or slow breathing in the baby, especially if the baby is under six weeks or premature, and not to share a bed while she is sedated."
+      ],
+      "pitfalls": ["Advising 'pump and dump' for 24 hours", "Prescribing codeine-containing combinations"],
+      "followups": ["Why is codeine dangerous here?", "Where would you look up an unfamiliar drug?", "Does this change for a premature infant?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient taking oral naltrexone for alcohol dependence needs an emergency laparotomy. He took a dose this morning. How will you provide analgesia?",
+      "framework": "Recognise blockade, opioid-independent plan, what not to do, later sensitivity, liaison.",
+      "answer": [
+        "Naltrexone is a competitive mu antagonist, so opioids in usual doses will be ineffective for about one to three days after an oral dose.",
+        "My plan is therefore independent of opioids: a neuraxial or regional technique is central. If coagulation and haemodynamics allow, a thoracic epidural with local anaesthetic alone; otherwise rectus sheath or subcostal TAP catheters.",
+        "Systemic: IV paracetamol, an NSAID if not contraindicated, dexamethasone, and ketamine bolus and infusion as the main anti-nociceptive adjunct; dexmedetomidine or magnesium as further options.",
+        "I would not try to overcome the blockade with escalating opioid doses on a ward; if that were ever attempted it would need critical care monitoring because respiratory depression may be abrupt as the antagonist wears off.",
+        "I would withhold further naltrexone while he may need opioids.",
+        "As the effect wanes over the next days, receptors may be upregulated and he may be more sensitive to opioids, so any opioid is started at low dose with monitoring.",
+        "I would watch for alcohol withdrawal as a separate problem.",
+        "Before discharge I would involve the addiction team about restarting naltrexone once he has been opioid-free for the recommended interval."
+      ],
+      "pitfalls": ["Not asking about naltrexone", "Large opioid doses to break through", "Forgetting increased sensitivity later"],
+      "followups": ["How would a depot injection change the plan?", "How long before elective surgery should oral naltrexone be stopped?", "What is the mechanism of naltrexone in alcohol dependence?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "A surgical colleague says patients with a history of drug use should not be given opioids after surgery. How do you respond?",
+      "framework": "Ethics, evidence, a safe structured approach, shared plan.",
+      "answer": [
+        "I would disagree respectfully: every patient is entitled to relief of pain, and withholding analgesia from this group is both unethical and counter-productive.",
+        "Untreated pain and withdrawal are themselves triggers for relapse, for leaving against advice and for conflict on the ward.",
+        "These patients often need more analgesia, not less, because of tolerance and hyperalgesia.",
+        "The safe approach is structure: continue maintenance therapy, maximise regional and non-opioid analgesia, use opioids when needed in monitored, documented doses from a single prescribing team, and avoid take-home supplies beyond a short defined course.",
+        "For someone in established recovery who wishes to avoid opioids, I would honour that with an opioid-free plan and an agreed rescue.",
+        "I would involve addiction psychiatry and the patient's own treatment centre.",
+        "I would offer to write a joint protocol so that ward staff have clear guidance and are not left to individual attitudes."
+      ],
+      "pitfalls": ["Agreeing to withhold analgesia", "Lecturing without offering a practical protocol"],
+      "followups": ["How do you distinguish drug-seeking from under-treated pain?", "What safeguards would you put on PCA in such a patient?", "What is pseudo-addiction?"]
+    }
+  ]
+}

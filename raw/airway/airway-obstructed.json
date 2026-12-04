@@ -1,0 +1,270 @@
+{
+  "id": "airway-obstructed",
+  "domain": "airway",
+  "order": 18,
+  "title": "The obstructed airway",
+  "priority": "must",
+  "summary": "Localise the level of obstruction from the stridor and imaging, then match the technique to the level: awake intubation, inhalational or IV spontaneous-breathing induction, awake tracheostomy, rigid bronchoscopy or pre-emptive ECMO, with a declared rescue for each.",
+  "highYield": [
+    "**Stridor at rest** implies a critical narrowing (classically more than 50% reduction in diameter; adult airway about 4 to 5 mm or less). Inspiratory = extrathoracic/supraglottic; biphasic = glottic or subglottic fixed lesion; expiratory = intrathoracic.",
+    "**The level dictates the plan**: oral cavity/oropharynx (Ludwig's, tumours): awake nasal bronchoscopic intubation or awake tracheostomy; supraglottic/glottic: awake tracheostomy or careful asleep look; subglottic/mid-tracheal: tube must pass or sit above, rigid bronchoscopy; lower tracheal/carinal (mediastinal mass): tracheostomy is useless, need a tube or rigid scope beyond the lesion or extracorporeal support.",
+    "**NAP4** (2011): head and neck pathology accounted for a large share (about 40%) of major airway events in anaesthesia; recurrent themes were failed awake fibreoptic intubation in advanced obstruction, failed inhalational induction, absent back-up plans and failure to have the surgeon ready.",
+    "**Nasendoscopy** on the day and recent CT are the key investigations; flow-volume loops are of historical interest (fixed, variable extrathoracic, variable intrathoracic patterns).",
+    "**Temporising**: sit up, humidified oxygen or HFNO, nebulised adrenaline (5 mL of 1:1000 in adults), dexamethasone 8 mg IV, heliox (79:21 or 70:30 helium:oxygen; lower density reduces resistance where flow is turbulent). These buy time; they do not treat.",
+    "**Awake tracheostomy under local anaesthesia** is the safest option for advanced laryngeal obstruction (stridor at rest, large fixed tumour, gross distortion).",
+    "**Inhalational induction** is slow in obstruction, may progress to complete obstruction as tone is lost, and gives no guarantee of 'waking up'; it is no longer regarded as inherently safe. IV spontaneous-breathing techniques with HFNO (STRIVE-Hi) are an alternative.",
+    "**Anterior mediastinal mass**: risk factors are orthopnoea, stridor, SVC syndrome, tracheal cross-section reduced by more than 50%, pericardial effusion. Do the biopsy under local anaesthesia; if GA is unavoidable keep spontaneous ventilation, avoid relaxants, have rigid bronchoscope and position change ready; for highest risk **cannulate femoral vessels for ECMO/CPB before induction** ('standby' in the corridor is too slow).",
+    "**Retrosternal goitre**: most are intubated conventionally (videolaryngoscope, smaller reinforced tube); true tracheomalacia after thyroidectomy is rare; post-thyroidectomy haematoma is managed by **SCOOP** (Skin exposure, Cut sutures, Open skin, Open muscles, Pack wound) per DAS/BAETS/ENT-UK guidance.",
+    "Always have a **double set-up**: surgeon scrubbed, neck marked (ultrasound), FONA kit open."
+  ],
+  "deep": [
+    {
+      "h": "Assessment: history, signs and investigations",
+      "list": [
+        "**History**: speed of onset (hours in infection, weeks to months in tumour), voice change (hoarse = glottic; muffled 'hot potato' = supraglottic/oropharyngeal), dysphagia, drooling, nocturnal dyspnoea, best sleeping position, exercise tolerance, previous radiotherapy or surgery, previous airway records.",
+        "**Examination**: stridor and its phase, respiratory rate, accessory muscle use, tracheal tug, ability to lie flat, mouth opening, tongue protrusion, neck movement, position and palpability of the cricothyroid membrane and trachea, radiation fibrosis, SVC obstruction signs.",
+        "**Ominous signs**: stridor at rest, inability to lie flat, silent chest, exhaustion, hypoxaemia, hypercapnia, agitation. Absence of stridor in a tiring patient is a danger sign.",
+        "**Flexible nasendoscopy** (awake, by ENT or anaesthetist, immediately before the procedure): shows the site, size, mobility, and whether the glottis can be seen; the single most useful test.",
+        "**CT/MRI**: level and length of narrowing, minimum diameter, tracheal deviation, vascular compression, mediastinal extension. Virtual endoscopy where available.",
+        "**Flow-volume loop**: fixed obstruction flattens both limbs; variable extrathoracic flattens inspiration; variable intrathoracic flattens expiration. Insensitive and seldom changes management.",
+        "**Blood gas**: rising PaCO2 means impending failure.",
+        "**Plan jointly** with the surgeon: who does what, in which order, and what is plan B, C and D."
+      ]
+    },
+    {
+      "h": "Physics and temporising measures",
+      "p": [
+        "For laminar flow resistance varies inversely with the fourth power of radius (Hagen-Poiseuille) and with viscosity; across a stenosis flow becomes turbulent (Reynolds number above about 2,000 to 4,000), where the pressure drop is proportional to gas density and to the square of flow, and resistance rises with roughly the fifth power of radius reduction. Hence small amounts of oedema or a rise in respiratory effort (agitation) cause disproportionate deterioration, and calming the patient reduces flow and work.",
+        "Helium has about one-seventh the density of nitrogen with similar viscosity; heliox lowers the Reynolds number and the density-dependent pressure drop, reducing work of breathing in upper airway obstruction. Its limitation is the FiO2 ceiling (0.21 to 0.3 in standard mixtures), so it is unsuitable for the hypoxaemic patient, and it is rarely available in Indian hospitals."
+      ],
+      "list": [
+        "Sit the patient up; minimise distress; humidified oxygen or HFNO.",
+        "Nebulised adrenaline 5 mL of 1:1000 (adult), repeated; effect lasts 30 to 60 minutes; rebound possible.",
+        "Dexamethasone 8 mg IV (adult); onset hours; most useful for oedema and inflammatory lesions.",
+        "Antibiotics and surgical drainage for infection.",
+        "No sedatives outside a controlled environment.",
+        "Move to theatre early: assessment and intervention should happen where the surgeon and equipment are."
+      ]
+    },
+    {
+      "h": "Choosing the technique by level of obstruction",
+      "table": {
+        "head": ["Level", "Typical causes", "Preferred options", "Why / traps"],
+        "rows": [
+          ["Oral cavity, tongue base, oropharynx", "Ludwig's angina, deep neck abscess, tongue-base tumour, angioedema, post-radiotherapy", "Awake nasal bronchoscopic intubation; awake tracheostomy if anatomy grossly distorted or scope cannot pass", "Mask ventilation and SGA may both fail after induction; trismus from infection may not relax; pus rupture"],
+          ["Supraglottic and glottic", "Laryngeal carcinoma, epiglottitis, bilateral cord palsy, papillomatosis", "Awake tracheostomy for stridor at rest or bulky/friable tumour; otherwise asleep videolaryngoscopy with small microlaryngeal tube and surgeon ready; awake bronchoscopy only if a lumen is visible on nasendoscopy", "'Cork in a bottle': the scope itself can complete the obstruction; friable tumour bleeds"],
+          ["Subglottic and upper trachea", "Post-intubation stenosis, tumour, thyroid compression", "Assess whether a small tube will pass (CT diameter); SGA with bronchoscopic assessment; rigid bronchoscopy and dilatation; jet techniques with caution; tracheostomy below lesion if feasible", "Tube may not pass; cricothyroidotomy may be at or above the lesion"],
+          ["Mid and lower trachea, carina", "Mediastinal mass, tracheal tumour, retrosternal goitre", "Awake intubation with long reinforced tube beyond obstruction; spontaneous ventilation; rigid bronchoscope; ECMO for extreme cases", "Front-of-neck access does not bypass the lesion"],
+          ["Bronchial", "Tumour, foreign body", "Rigid bronchoscopy; lung isolation", "Dynamic hyperinflation"]
+        ]
+      }
+    },
+    {
+      "h": "Awake intubation, inhalational induction, IV spontaneous breathing, awake tracheostomy: honest comparison",
+      "list": [
+        "**Awake flexible bronchoscopic intubation**: maintains tone and breathing; best for supraglottic distortion with a visible lumen. Failure modes in obstruction: topical anaesthesia and sedation cause loss of tone or laryngospasm; scope occludes a pinhole lumen; bleeding; tube railroading shears tumour. NAP4 documented failures and deaths. Use minimal sedation (low-dose remifentanil or none), HFNO, a small tube (6.0 mm reinforced), and abandon early.",
+        "**Awake videolaryngoscopy**: quicker, allows larger view and suction; needs adequate mouth opening.",
+        "**Inhalational induction with sevoflurane**: preserves spontaneous ventilation in theory. In practice uptake is slow because alveolar ventilation is limited; airway tone falls before surgical depth; obstruction or apnoea may occur at a depth too light for laryngoscopy; 'waking up' is not reliable once obstruction is complete. Reserve for children and for selected adults with moderate obstruction, with CPAP, and with the surgeon ready.",
+        "**IV induction preserving spontaneous respiration**: titrated propofol TCI with HFNO (STRIVE-Hi technique described by Booth and colleagues, BJA 2017) or ketamine/dexmedetomidine gives a smoother, more controllable depth and tubeless conditions for laryngeal surgery; small series only.",
+        "**IV induction with relaxant and immediate rigid bronchoscopy or videolaryngoscopy** by an expert team: advocated by some for glottic tumours where mask ventilation is expected to be possible and the surgeon can establish an airway at once; relaxation may improve mask ventilation. It is a deliberate high-stakes plan requiring a ready FONA.",
+        "**Awake tracheostomy under local anaesthesia**: definitive, avoids instrumenting the lesion. Difficulties: patient cannot lie flat or extend, deviated or retrosternal trachea, anxiety, bleeding, coughing; needs an experienced surgeon; keep oxygen running (beware diathermy fire) and avoid sedation.",
+        "**Awake cricothyroidotomy** or transtracheal cannula under local anaesthesia before induction is an option where the lesion is above the cords and the membrane is accessible."
+      ]
+    },
+    {
+      "h": "Deep neck space infection and Ludwig's angina",
+      "list": [
+        "**Ludwig's angina**: rapidly spreading bilateral cellulitis of the submandibular, sublingual and submental spaces, usually odontogenic (second and third lower molars), often in diabetics. Woody induration of the floor of mouth, raised and posteriorly displaced tongue, trismus, drooling, neck swelling; may extend to parapharyngeal and retropharyngeal spaces and the mediastinum.",
+        "**Why difficult**: trismus, tongue displacement, distorted supraglottic anatomy with oedema, rigid submandibular tissues that prevent tongue displacement at laryngoscopy, inability to lie flat, risk of abscess rupture and aspiration of pus, sepsis.",
+        "**Trismus**: partly pain and spasm (may ease with anaesthesia) but in established infection often mechanical; never rely on it relaxing.",
+        "**Technique of choice**: awake nasal flexible bronchoscopic intubation in the sitting position with careful topicalisation (nasal vasoconstrictor, lidocaine; translaryngeal injection may be difficult through swollen tissue), minimal or no sedation, HFNO, small reinforced tube; surgeon ready for tracheostomy.",
+        "**Awake tracheostomy** if stridor, severe distortion, failed bronchoscopy, or expected prolonged airway compromise; cellulitis may extend over the neck making it harder.",
+        "**Avoid**: blind nasal intubation (rupture, bleeding), induction without a proven airway, SGA reliance.",
+        "**After drainage**: oedema often worsens for 24 to 48 hours; keep intubated in ICU, extubate after a cuff-leak test and ideally a look, over an exchange catheter if doubtful.",
+        "Retropharyngeal abscess: head-down position for pus if it ruptures; gentle laryngoscopy avoiding the bulge."
+      ]
+    },
+    {
+      "h": "Anterior mediastinal mass",
+      "p": [
+        "Lymphoma, thymoma, germ cell tumour and retrosternal thyroid are the usual causes ('4 Ts'). General anaesthesia reduces lung volume and tracheal calibre, abolishes the outward chest-wall traction of spontaneous inspiration, and relaxes bronchial smooth muscle; neuromuscular blockade and positive pressure may convert a compressed but patent airway into a closed one distal to the tube. Compression of the pulmonary artery, right heart or SVC can cause cardiovascular collapse independent of the airway."
+      ],
+      "list": [
+        "**Risk stratification** (after Blank and de Souza, Can J Anaesth 2011): **low** = asymptomatic or mild, no postural symptoms, no significant radiological compression; **intermediate** = mild to moderate postural symptoms, tracheal compression under 50%; **high** = severe postural symptoms, stridor, cyanosis, tracheal compression over 50% or tracheal plus bronchial compression, pericardial effusion or SVC syndrome. Children are higher risk at any degree of compression.",
+        "**Avoid GA**: tissue diagnosis by CT-guided or peripheral node biopsy under local anaesthesia, pleural fluid cytology, bone marrow, tumour markers (AFP, beta-hCG). In highly symptomatic lymphoma a short course of steroid or radiotherapy before biopsy is justified, accepting some loss of diagnostic yield.",
+        "**If GA is required**: imaging reviewed with the surgeon; echo; IV access in the lower limb if SVC obstruction; induction in the position of comfort (semi-sitting); awake bronchoscopic intubation or inhalational/titrated IV induction maintaining **spontaneous ventilation**; **avoid neuromuscular blockers** or test with short-acting agent only after confirming manual ventilation; reinforced tube long enough to pass the compression; rigid bronchoscope and operator in the room.",
+        "**Rescue of airway collapse**: reposition lateral or prone or sit up (whichever was the patient's position of comfort), push a tube or rigid bronchoscope beyond the obstruction, wake the patient; for cardiovascular collapse, reposition, fluids, sternotomy and lifting the mass.",
+        "**Extracorporeal support**: 'ECMO on standby' is inadequate because cannulation and circuit priming take longer than the brain tolerates; in very high-risk adults cannulate femoral vessels under local anaesthesia and be ready to go on, or institute support before induction.",
+        "**Postoperative**: obstruction can recur at emergence and in recovery; extubate awake, sitting; ICU observation."
+      ]
+    },
+    {
+      "h": "Thyroid: goitre, retrosternal extension and tracheomalacia",
+      "list": [
+        "**Assessment**: duration, positional dyspnoea, stridor, dysphagia, voice (pre-operative cord check by ENT), Pemberton's sign for thoracic inlet obstruction, thyroid status. CT for tracheal deviation, minimum diameter and length of compression, retrosternal extent.",
+        "**Reality check**: in large series the great majority of goitre patients, including retrosternal and those with tracheal compression, are intubated without difficulty; predictors of difficult intubation are the usual ones plus malignancy with tracheal invasion or fixation. The compressed trachea is usually soft and admits a normal or slightly smaller tube.",
+        "**Conduct**: full pre-oxygenation in head-up position; IV induction with relaxant and videolaryngoscopy is appropriate for most; smaller reinforced or nerve-monitoring (EMG) tube; awake bronchoscopic intubation for stridor at rest, severe compression (for example lumen under about 5 mm) with positional symptoms, or coexisting predictors of difficult laryngoscopy.",
+        "**Nerve-monitoring tubes**: electrodes must sit at the cords (check with videolaryngoscope); avoid long-acting relaxant after intubation and avoid lidocaine jelly on the electrodes.",
+        "**Tracheomalacia** after removal of a long-standing large goitre is much feared but rare. Assess at the end: surgeon palpates the trachea; cuff-leak test; bronchoscopic view of the trachea during spontaneous breathing as the tube is withdrawn. If collapse occurs: re-intubate, then options are prolonged intubation, tracheostomy, tracheopexy or stenting.",
+        "**Post-thyroidectomy airway obstruction**, differentials: haematoma (0.5 to 2% of thyroidectomies; most within 6 to 24 hours), bilateral recurrent laryngeal nerve palsy, laryngeal oedema, tracheomalacia, hypocalcaemic laryngospasm (24 to 72 hours).",
+        "**Haematoma** (DAS/BAETS/ENT-UK guideline, Iliff et al, Anaesthesia 2022): monitor for **DESATS** (Difficulty swallowing/discomfort, increase in Early warning score, Swelling, Anxiety, Tachypnoea/difficulty breathing, Stridor); at signs of airway compromise open the wound at the bedside using **SCOOP**: Skin exposure, Cut sutures, Open skin, Open muscles (superficial and deep), Pack wound; then oxygen, senior help, and re-intubation by the most experienced operator with a smaller tube and videolaryngoscope, anticipating laryngeal oedema from venous congestion."
+      ]
+    },
+    {
+      "h": "Rescue, front-of-neck access and extracorporeal oxygenation",
+      "list": [
+        "State before starting where the obstruction lies relative to the cricothyroid membrane: FONA rescues only lesions above it.",
+        "Mark the cricothyroid membrane and trachea with ultrasound while the patient is awake; consider infiltrating local anaesthetic and even pre-placing a cricothyroid cannula.",
+        "Surgeon scrubbed and gowned with the tracheostomy set open: a double set-up, not a phone call away.",
+        "Rigid bronchoscopy is the rescue for tracheal lesions and for tumour debulking; jet ventilation through or past a tight stenosis risks barotrauma because expiration is obstructed.",
+        "**VV-ECMO or CPB** before induction is established practice in a few scenarios: critical lower tracheal or carinal obstruction, large mediastinal mass with high-risk features, tracheal resection. It requires heparinisation (bleeding into tumour), perfusion staff and planning; femoro-femoral cannulation under local anaesthesia with the circuit primed.",
+        "After the airway is secured: plan extubation as a second high-risk event (oedema, bleeding, residual tumour); steroids, cuff-leak test, exchange catheter, or tracheostomy."
+      ]
+    }
+  ],
+  "pearls": [
+    "First question to answer aloud: 'where is the obstruction?' Everything else follows.",
+    "Inhalational induction is not a safe default in adult airway obstruction; say why (slow uptake, loss of tone, no guaranteed wake-up).",
+    "Awake fibreoptic intubation can kill in critical laryngeal stenosis ('cork in a bottle'); awake tracheostomy under local anaesthesia is the conservative answer for stridor at rest.",
+    "For mediastinal mass: local anaesthetic biopsy, spontaneous ventilation, no relaxant, rigid scope, position change, cannulate for ECMO beforehand in the highest risk. A tracheostomy does not help.",
+    "Post-thyroidectomy stridor: open the wound first (SCOOP), intubate second."
+  ],
+  "guidelines": [
+    { "name": "DAS, BAETS and ENT-UK: Management of haematoma after thyroid surgery (SCOOP), consensus guideline", "year": "2022", "url": "https://das.uk.com/guidelines/haematoma/" },
+    { "name": "DAS guidelines for awake tracheal intubation (ATI) in adults", "year": "2020", "url": "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/" },
+    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults (planning: consider ATI or tracheostomy when difficulty is predicted)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" }
+  ],
+  "videos": [
+    { "title": "Management of the obstructed airway: head and neck anaesthesia lectures", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=obstructed+airway+management+anaesthesia+stridor+awake+tracheostomy", "kind": "search" },
+    { "title": "Anterior mediastinal mass anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anterior+mediastinal+mass+anaesthesia+management", "kind": "search" }
+  ],
+  "reading": [
+    "Blank RS, de Souza DG. Anesthetic management of patients with an anterior mediastinal mass: continuing professional development. Can J Anaesth 2011 (PubMed 21779948)",
+    "APSF Newsletter: Anesthetic considerations for the management of patients with anterior mediastinal mass (open access)",
+    "NAP4 report (RCoA/DAS 2011): chapter on head and neck pathology",
+    "Patel A, Pearce A. Progress in management of the obstructed airway. Anaesthesia 2011",
+    "Booth AWG et al. SponTaneous Respiration using IntraVEnous anaesthesia and Hi-flow nasal oxygen (STRIVE Hi) maintains oxygenation and airway patency during management of the obstructed airway. Br J Anaesth 2017"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 62-year-old smoker with a known supraglottic carcinoma presents at night with stridor at rest and cannot lie flat. ENT want to do a panendoscopy and debulking. How will you manage?",
+      "framework": "Stabilise, assess level and severity with the surgeon, decide the safest definitive airway, explain why alternatives are worse, plan rescue.",
+      "answer": [
+        "Stridor at rest with orthopnoea means critical obstruction at laryngeal level. I would attend with the ENT consultant, keep him sitting, give humidified oxygen or HFNO, nebulised adrenaline 5 mL of 1:1000 and dexamethasone 8 mg IV, and move him to theatre for assessment.",
+        "I would review the CT and ask ENT to perform a gentle nasendoscopy in theatre: tumour bulk, whether any glottic aperture is visible, cord mobility.",
+        "In this situation my recommendation is awake tracheostomy under local anaesthesia by the senior surgeon, sitting up as far as is workable, without sedation, with oxygen by nasal cannula and attention to diathermy fire risk.",
+        "I would explain my reasoning: awake bronchoscopic intubation risks total obstruction when the scope enters a pinhole lumen and risks bleeding from friable tumour; inhalational induction is slow, loses airway tone and cannot be reliably reversed; IV induction with relaxant commits us to an airway that may be impossible to mask ventilate or intubate.",
+        "Rescue during the tracheostomy: if he obstructs, surgeon proceeds immediately to complete the tracheostomy or cricothyroidotomy; I have a videolaryngoscope and size 5.0 microlaryngeal tube ready for one attempt.",
+        "Once the tracheostomy is in and position confirmed with capnography, I induce general anaesthesia for the panendoscopy.",
+        "If nasendoscopy showed a reasonable lumen and the surgeon and I agreed, an alternative would be IV induction in theatre with the surgeon scrubbed, videolaryngoscopy and a small tube, as a declared double set-up.",
+        "Post-operatively: high-dependency care, tracheostomy care bundle, documentation."
+      ],
+      "pitfalls": ["Awake fibreoptic as a reflex answer", "Inhalational induction described as 'safe'", "Surgeon not scrubbed"],
+      "followups": ["What is the 'cork in the bottle' phenomenon?", "How does heliox work?", "If he refuses awake tracheostomy?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you assess a patient with stridor? What does the character of the stridor tell you?",
+      "framework": "Define, phase and level, severity signs, investigations, immediate measures.",
+      "answer": [
+        "Stridor is a harsh, high-pitched sound from turbulent flow through a narrowed large airway; at rest in an adult it implies roughly a 50% or greater reduction in diameter.",
+        "Inspiratory stridor indicates an extrathoracic, usually supraglottic or glottic, variable lesion that collapses with negative intraluminal pressure; expiratory stridor indicates an intrathoracic tracheal or bronchial lesion; biphasic stridor suggests a fixed glottic or subglottic stenosis.",
+        "Voice gives the level: hoarseness is glottic, muffled voice is supraglottic or oropharyngeal; drooling and dysphagia suggest supraglottic or deep neck space disease.",
+        "Severity: respiratory rate, accessory muscles, tracheal tug, orthopnoea, SpO2, exhaustion, rising CO2; a quiet chest in a tiring patient is pre-terminal.",
+        "History for cause and tempo: infection, tumour, trauma, previous intubation or surgery, radiotherapy, anaphylaxis or angioedema, foreign body.",
+        "Investigations if stable: flexible nasendoscopy and CT; flow-volume loops are rarely useful acutely.",
+        "Immediate measures: sit up, oxygen, nebulised adrenaline, steroid, heliox if available, senior anaesthetist and ENT surgeon, and transfer to theatre without sedation."
+      ],
+      "pitfalls": ["Sending an unstable patient to CT", "Sedating for anxiety", "Not relating phase to level"],
+      "followups": ["Draw the flow-volume loop of a fixed obstruction", "Why does heliox help?", "What is Pemberton's sign?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 19-year-old with a large anterior mediastinal mass, orthopnoea and facial swelling is referred for a diagnostic biopsy. The CT shows 60% tracheal compression. What will you advise and how would you anaesthetise if you had to?",
+      "framework": "Risk stratify, avoid GA, pre-treatment, then GA principles and rescue including ECMO.",
+      "answer": [
+        "He is high risk: postural symptoms, SVC obstruction and tracheal compression over 50%; general anaesthesia risks irreversible airway collapse distal to a tracheal tube and cardiovascular collapse from great vessel compression.",
+        "My advice is to obtain tissue without GA: ultrasound or CT-guided core biopsy under local anaesthesia sitting up, peripheral node biopsy, pleural tap, marrow and tumour markers. I would attend to monitor but give no sedation.",
+        "If tissue cannot be obtained and he is deteriorating, discuss with oncology a short pre-biopsy course of steroid or radiotherapy.",
+        "If GA is unavoidable: multidisciplinary plan in a centre with thoracic surgery and perfusion; echo for pericardial effusion and right heart compression; IV access in a lower limb; arterial line.",
+        "Because he is high risk I would have femoral vessels cannulated under local anaesthesia with a primed ECMO or bypass circuit, since instituting it after collapse takes too long.",
+        "Induction semi-sitting, preserving spontaneous ventilation: awake bronchoscopic intubation with a long reinforced tube passed beyond the compression, or titrated ketamine or sevoflurane; no neuromuscular blocker; avoid coughing.",
+        "Rigid bronchoscope and thoracic surgeon in theatre; if obstruction occurs, turn lateral or prone, advance the tube or rigid scope beyond the narrowing, go onto extracorporeal support; for cardiovascular collapse reposition and consider sternotomy.",
+        "Emergence awake and sitting, in theatre; ICU afterwards."
+      ],
+      "pitfalls": ["'ECMO on standby' without pre-cannulation", "Planning tracheostomy or cricothyroidotomy as rescue", "Giving a muscle relaxant"],
+      "followups": ["Why does GA worsen compression?", "Upper or lower limb IV and why?", "What are the '4 Ts'?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A diabetic man with Ludwig's angina, mouth opening of one finger and a raised tongue needs incision and drainage. Describe your anaesthetic plan.",
+      "framework": "Why difficult, optimisation, primary technique in detail, back-up, post-operative airway.",
+      "answer": [
+        "Bilateral submandibular space infection displaces the tongue upward and backward, causes trismus and supraglottic oedema, and makes the floor of mouth non-compliant so laryngoscopy, mask ventilation and SGA may all fail after induction; pus rupture and sepsis add risk.",
+        "Optimise quickly: sit up, oxygen, IV antibiotics, fluids, glucose control, glycopyrrolate, nebulised adrenaline and dexamethasone if stridor; review CT for extent and airway.",
+        "Primary plan: awake nasal flexible bronchoscopic intubation sitting up, with HFNO, nasal vasoconstrictor, lidocaine topicalisation by spray or nebuliser and spray-as-you-go within dose limits, minimal remifentanil or no sedation, and a 6.0 to 6.5 mm reinforced tube.",
+        "I would not count on trismus resolving with anaesthesia.",
+        "Double set-up: ENT surgeon scrubbed, cricothyroid membrane and trachea marked, tracheostomy set open. If bronchoscopy fails or stridor is present from the outset, awake tracheostomy under local anaesthesia.",
+        "After securing the airway: induce anaesthesia, throat pack if appropriate, drainage, send pus for culture.",
+        "Do not extubate at the end: oedema peaks after drainage; ventilate in ICU for 24 to 48 hours, then cuff-leak test and extubation over an exchange catheter with the airway team present."
+      ],
+      "pitfalls": ["RSI with suxamethonium expecting trismus to relax", "Blind nasal intubation", "Extubating on the table"],
+      "followups": ["Which spaces are involved?", "How would you topicalise?", "What if the abscess ruptures during intubation?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are called to the ward six hours after a total thyroidectomy. The patient is anxious, has neck swelling and noisy breathing. What do you do?",
+      "framework": "Differential, immediate bedside action (SCOOP), then airway, then theatre.",
+      "answer": [
+        "The most likely cause at six hours is a haematoma causing venous and lymphatic congestion and laryngeal oedema; other causes are bilateral recurrent laryngeal nerve injury, laryngeal oedema and, later, hypocalcaemia.",
+        "This is an emergency: call the surgical and anaesthetic seniors, sit the patient up, give high-flow oxygen.",
+        "With signs of airway compromise I do not wait for theatre: I open the wound at the bedside following SCOOP from the DAS/BAETS/ENT-UK guidance: expose the skin, cut the sutures or remove clips, open the skin, open the strap muscle layers, and pack the wound.",
+        "This usually relieves the obstruction; if not, or if oedema persists, I prepare for intubation by the most experienced operator: videolaryngoscope, small tube (6.0 mm), bougie, FONA access is already exposed through the wound.",
+        "Avoid repeated attempts; the larynx is oedematous even after evacuation.",
+        "Transfer to theatre for haemostasis; consider steroids; keep intubated if oedema is significant and extubate later after a leak test.",
+        "System point: every post-thyroidectomy bed should have a haematoma box with scissors and clip remover, and nurses trained on the DESATS warning signs."
+      ],
+      "pitfalls": ["Taking the patient to theatre before opening the wound", "Multiple intubation attempts through an oedematous larynx"],
+      "followups": ["What does DESATS stand for?", "How would you distinguish bilateral cord palsy?", "When does hypocalcaemia present?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Is inhalational induction still the technique of choice for the adult with an obstructed airway?",
+      "framework": "Historical rationale, evidence of failure, alternatives, your position by scenario.",
+      "answer": [
+        "Traditionally it was taught as the safe option because spontaneous ventilation is preserved and the patient will supposedly wake if obstruction occurs.",
+        "The pharmacology argues otherwise: with a narrowed airway alveolar ventilation is low so uptake is slow; pharyngeal and laryngeal tone falls early, converting partial to complete obstruction during a light plane when laryngoscopy provokes coughing and laryngospasm; once obstructed, the agent cannot be exhaled, so waking is not assured.",
+        "NAP4 recorded failed inhalational inductions in head and neck cases progressing to emergency surgical airways and death.",
+        "Alternatives each have a place: awake intubation when the lesion is supraglottic with a visible lumen; awake tracheostomy for critical laryngeal obstruction; titrated IV anaesthesia with spontaneous breathing and HFNO, as in the STRIVE-Hi reports; and in expert hands IV induction with relaxant and immediate rigid bronchoscopy.",
+        "My position: it is not the technique of choice in adults. I still use sevoflurane induction in children and in selected adults with moderate, non-critical obstruction, always with CPAP, the surgeon scrubbed and a defined plan if obstruction occurs.",
+        "The more important principle is a jointly agreed strategy with back-up plans, rather than faith in any one technique."
+      ],
+      "pitfalls": ["Dogmatic endorsement or rejection without reasoning", "Not citing NAP4"],
+      "followups": ["What is STRIVE-Hi?", "How would you manage complete obstruction during inhalational induction?", "Does sevoflurane with CPAP speed induction?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a joint pathway with ENT for patients presenting to our hospital with acute upper airway obstruction?",
+      "framework": "Trigger, people, place, equipment, protocol, training, audit.",
+      "answer": [
+        "A single-call activation (for example the AIDAA 'Code D' concept extended to the emergency department and wards) that summons the on-call anaesthesia consultant or senior resident and ENT surgeon simultaneously.",
+        "Agreed place of management: the emergency theatre, not the ward or CT room; a transfer bag with oxygen, nebuliser, adrenaline, airway kit and a monitor.",
+        "A one-page protocol: sit up, oxygen, nebulised adrenaline, dexamethasone, no sedation, nasendoscopy in theatre, joint decision by level of obstruction, double set-up.",
+        "Equipment kept together in the ENT theatre: flexible and rigid bronchoscopes, videolaryngoscope, microlaryngeal tubes, HFNO, tracheostomy and cricothyroidotomy sets, portable ultrasound.",
+        "Joint training: twice-yearly simulation of the stridulous adult and child and of post-thyroidectomy haematoma with nurses; haematoma boxes on surgical wards.",
+        "Governance: log every activation in the difficult airway registry, review at a joint morbidity meeting, issue alert cards, and audit time from call to secure airway and complications."
+      ],
+      "pitfalls": ["Protocol with no surgical buy-in", "No out-of-hours provision"],
+      "followups": ["Who leads in theatre?", "How would you fund a second flexible scope?", "What would you audit?"]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "airway-obesity-osa",
+  "domain": "airway",
+  "order": 23,
+  "title": "Airway in obesity and obstructive sleep apnoea",
+  "priority": "must",
+  "summary": "Explain why obese and OSA patients are high-risk for airway management, screen with STOP-Bang, position and oxygenate correctly, dose drugs by the right weight scalar, and plan extubation and postoperative monitoring with reference to SOBA, SASM and DAS 2025.",
+  "highYield": [
+    "**NAP4**: obese patients were over-represented (about 42% of anaesthesia airway reports), with poorer outcomes, more failed rescue with SGAs and FONA, and events at emergence. NAP7 again flagged obesity in perioperative cardiac arrest from airway causes.",
+    "**The main hazard is rapid desaturation and difficult mask ventilation**, more than difficult laryngoscopy. BMI alone predicts intubation difficulty weakly; **neck circumference** (above 40 to 43 cm; Brodsky 2002: probability of problematic intubation about 5% at 40 cm and 35% at 60 cm), **Mallampati 3 or 4** and OSA are better predictors.",
+    "**STOP-Bang** (Chung): Snoring, Tired, Observed apnoea, high blood Pressure, BMI above 35, Age above 50, Neck circumference above 40 cm, male Gender. Score 0 to 2 low, 3 to 4 intermediate, **5 to 8 high** risk of moderate to severe OSA. OSA severity by AHI: mild 5 to 15, moderate 15 to 30, severe above 30 events/hour.",
+    "**Obesity hypoventilation syndrome**: BMI above 30 with awake PaCO2 above 6 kPa (45 mmHg) after excluding other causes; a serum bicarbonate of 27 mmol/L or more is a screening clue. Higher risk than OSA alone; look for pulmonary hypertension and right heart failure.",
+    "**Ramped position**: external auditory meatus level with the sternal notch, 25 to 30 degrees head-up. DAS 2025 obesity recommendations: consider awake tracheal intubation; pre-oxygenate head-up (30 degrees or more); consider managing the airway in the operating theatre; consider HFNO for peroxygenation; consider early second-generation SGA if facemask ventilation is suboptimal.",
+    "**Dosing scalars** (AAGBI/SOBA 2015): **lean body weight** for propofol induction, opioids (fentanyl, morphine), non-depolarising relaxants (rocuronium, atracurium, vecuronium), paracetamol and local anaesthetics; **adjusted body weight** (IBW + 0.4 x excess) for propofol infusion, alfentanil, neostigmine and sugammadex; **total body weight** for suxamethonium. LBW rarely exceeds 100 kg in men or 70 kg in women.",
+    "**Videolaryngoscopy** improves view and first-pass success in class 2 and 3 obesity; a second-generation SGA is a rescue device, not a primary airway for long cases in the morbidly obese.",
+    "**Extubation**: awake, sitting or head-up, fully reversed with quantitative monitoring (train-of-four ratio 0.9 or more), after recruitment; CPAP or HFNO immediately if OSA; avoid deep extubation.",
+    "**Post-operative**: opioid-sparing multimodal analgesia and regional techniques; continue the patient's own CPAP; continuous oximetry (with capnography where available) while on parenteral opioids; sleep non-supine; REM rebound and peak desaturation risk on nights 2 to 3.",
+    "**Guidance to cite**: AAGBI/SOBA 2015 perioperative management of the obese surgical patient; SOBA 2025 best-practice recommendations on airway management in patients living with obesity (Anaesthesia 2025); SASM guidelines on preoperative screening (2016) and intraoperative management (2018) of OSA; ASA OSA practice guideline 2014; DAS 2025."
+  ],
+  "deep": [
+    {
+      "h": "Pathophysiology relevant to the airway",
+      "table": {
+        "head": ["System", "Change", "Airway consequence"],
+        "rows": [
+          ["Upper airway", "Fat deposition in tongue, soft palate, lateral pharyngeal walls; reduced pharyngeal cross-section; collapsibility in sleep and under anaesthesia", "Difficult mask ventilation, obstruction on induction and emergence, OSA"],
+          ["Neck and chest", "Short thick neck, dorsocervical fat pad, large breasts, limited extension", "Poor sniffing position unless ramped; laryngoscope handle obstructed; impalpable cricothyroid membrane; deep trachea for tracheostomy"],
+          ["Lung volumes", "FRC and ERV fall exponentially with BMI, FRC below closing capacity even awake when supine; anaesthesia reduces FRC by a further 50% (versus about 20% in the lean)", "Shunt, atelectasis, safe apnoea time under 3 minutes"],
+          ["Mechanics", "Reduced chest wall and lung compliance, raised airway resistance, raised work of breathing", "High inflation pressures by mask or SGA: leak and gastric insufflation"],
+          ["Metabolism", "Raised VO2 and CO2 production", "Faster desaturation and hypercapnia"],
+          ["Gastro-oesophageal", "Hiatus hernia and reflux more frequent; gastric emptying in the otherwise well obese is usually normal; delayed with diabetes, GLP-1 agonists, post-banding", "Aspiration risk individualised; gastric ultrasound useful"],
+          ["Cardiovascular", "Hypertension, LV hypertrophy, pulmonary hypertension with OSA/OHS, arrhythmias", "Poor tolerance of hypoxia, hypercapnia and apnoea"]
+        ]
+      },
+      "p": [
+        "OSA adds chronic intermittent hypoxia, sympathetic activation and heightened sensitivity to sedatives and opioids: the arousal response that terminates an obstructive event is blunted by anaesthetic and analgesic drugs, so the patient who obstructs post-operatively may not wake."
+      ]
+    },
+    {
+      "h": "Pre-operative assessment and OSA screening",
+      "list": [
+        "**Airway**: Mallampati, mouth opening, mandibular protrusion (upper lip bite test), neck circumference and movement, beard, dentition, palpability of the cricothyroid membrane (ultrasound mark if not), previous anaesthetic records, body fat distribution (central/android obesity carries more airway and metabolic risk than gynaecoid).",
+        "**Predictors of difficult mask ventilation** (Langeron 2000; Kheterpal 2006): BMI above 26 to 30, age above 55, beard, edentulous, snoring/OSA, Mallampati 3 to 4, limited mandibular protrusion, neck radiation.",
+        "**STOP-Bang** for all obese patients. High scores (5 or more) warrant treating as moderate to severe OSA; SASM 2016 advises that surgery need not be delayed for a sleep study in most patients if comorbidities are optimised and perioperative precautions are taken, but those with evidence of uncontrolled systemic disease, hypoventilation or severe pulmonary hypertension should be evaluated first.",
+        "**Sleep study**: polysomnography is the gold standard; AHI grades severity; oximetry-based home studies (oxygen desaturation index) are practical alternatives.",
+        "**OHS screen**: bicarbonate, room-air SpO2 (below 95% is a flag), arterial blood gas if positive, echocardiography for RV function and pulmonary pressures.",
+        "**CPAP**: patients already on CPAP bring their machine and continue it; newly diagnosed severe OSA or OHS benefits from pre-operative PAP therapy where time allows.",
+        "**Other**: functional capacity, diabetes, VTE risk, drug history (GLP-1 agonists and aspiration), venous access, appropriate table, hover mattress, long instruments, large NIBP cuff or arterial line.",
+        "**Indian BMI cut-offs**: overweight from 23 and obese from 25 kg/m2 in Asian Indian consensus definitions; metabolic and OSA risk appears at lower BMI because of central adiposity and craniofacial structure."
+      ]
+    },
+    {
+      "h": "Positioning, pre-oxygenation and induction",
+      "list": [
+        "**Induce in theatre on the operating table** (DAS 2025: consider performing airway management in the operating theatre) to avoid transfer of an anaesthetised obese patient and to keep help close.",
+        "**Ramp**: blankets, a purpose-made elevation pillow or the table's back-up function until the external auditory meatus is level with the sternal notch and the face is parallel to the ceiling; then tilt the whole table 25 to 30 degrees head-up. This improves laryngoscopic view, mask ventilation, FRC and pre-oxygenation.",
+        "**Pre-oxygenation**: tight mask with CPAP 10 cmH2O or pressure support plus PEEP until EtO2 is 0.9 or more; nasal cannula at 15 L/min or HFNO for apnoeic oxygenation; evidence: Dixon 2005 (25 degrees head-up prolongs apnoea time), CPAP/NIV studies showing higher PaO2 and longer safe apnoea.",
+        "**Induction**: propofol titrated by lean body weight to effect; short-acting opioid; neuromuscular blocker in full dose before or as soon as mask ventilation is attempted (relaxation improves mask ventilation): rocuronium 1.0 to 1.2 mg/kg (lean or ideal body weight per SOBA; many use slightly more for RSI) with sugammadex available, or suxamethonium 1 to 1.5 mg/kg total body weight.",
+        "**RSI or not**: not mandatory for obesity alone; use for symptomatic reflux, hiatus hernia, diabetes with gastroparesis, previous gastric banding, GLP-1 agonist with positive gastric scan, or emergencies.",
+        "**Mask ventilation**: two-person, two-handed 'V-E' grip with jaw thrust, oral airway, PEEP; if suboptimal, move early to a second-generation SGA (DAS 2025).",
+        "**Awake tracheal intubation**: consider when obesity combines with other predictors (limited mouth opening, large neck with Mallampati 4, previous difficulty, severe OHS). HFNO makes it better tolerated. DAS 2025 asks clinicians to consider it in people living with obesity."
+      ]
+    },
+    {
+      "h": "Intubation, SGAs and rescue",
+      "list": [
+        "**Videolaryngoscopy first**: systematic reviews in class 2 and 3 obesity show better glottic view, higher first-pass success and fewer desaturations than direct laryngoscopy; use a styletted tube or bougie.",
+        "**Short-handled or stubby laryngoscope** or insertion with the blade detached helps when the chest obstructs the handle.",
+        "**Tube**: standard sizes; confirm depth, since head-up to head-down position changes and pneumoperitoneum push the carina cephalad and cause endobronchial migration.",
+        "**SGAs**: second-generation devices give higher seal pressures and gastric drainage and are essential rescue tools; as a primary airway in morbid obesity they have higher failure and leak rates with positive-pressure ventilation, laparoscopy and non-supine positions; reasonable for short peripheral procedures in selected patients with BMI below about 35 to 40.",
+        "**Plan for failure**: fewer, better attempts because desaturation is fast; early call for help (DAS 2025: call earlier in this group); SGA rescue; FONA is harder: use ultrasound marking beforehand and the vertical-incision scalpel technique if the membrane is impalpable; a longer or adjustable-flange tube may be needed.",
+        "**Ventilation after intubation**: recruitment manoeuvre then PEEP (individualised; trials such as PROBESE showed no reduction in pulmonary complications from high versus low PEEP as a fixed strategy), tidal volume 6 to 8 mL/kg **ideal** body weight, reverse Trendelenburg where surgery allows, lowest FiO2 for adequate saturation."
+      ]
+    },
+    {
+      "h": "Drug dosing in obesity",
+      "table": {
+        "head": ["Drug", "Dosing weight (AAGBI/SOBA 2015)", "Comment"],
+        "rows": [
+          ["Propofol induction", "Lean body weight, titrated", "Cardiac output correlates with LBW; TBW dosing causes hypotension"],
+          ["Propofol maintenance / TCI", "Adjusted body weight", "Marsh and Schnider models misbehave at extremes; Eleveld model accommodates obesity; use processed EEG"],
+          ["Thiopental", "Lean body weight", ""],
+          ["Fentanyl, morphine", "Lean body weight", "Titrate; increased sensitivity with OSA"],
+          ["Remifentanil", "Lean (or ideal) body weight", "Minto model entered with LBW limits"],
+          ["Alfentanil", "Adjusted body weight", ""],
+          ["Suxamethonium", "Total body weight", "Increased pseudocholinesterase activity and extracellular volume"],
+          ["Rocuronium, vecuronium, atracurium", "Lean body weight", "TBW dosing prolongs block"],
+          ["Neostigmine", "Adjusted body weight (maximum 5 mg)", ""],
+          ["Sugammadex", "Adjusted body weight (SOBA); manufacturer states actual body weight", "Dose by depth of block: 2, 4 or 16 mg/kg; confirm with quantitative monitoring"],
+          ["Paracetamol, local anaesthetics", "Lean body weight", "Do not exceed usual maxima"],
+          ["Enoxaparin and many antibiotics", "Weight-banded/adjusted regimens", "Follow local protocol"]
+        ]
+      },
+      "list": [
+        "**Ideal body weight** (Broca): height in cm minus 100 for men, minus 105 for women. **Adjusted body weight** = IBW + 0.4 x (TBW - IBW). **Lean body weight** from the Janmahasatian formula; plateaus at about 100 kg (men) and 70 kg (women).",
+        "Prefer short-acting, minimally fat-soluble agents (desflurane or sevoflurane, propofol TCI, remifentanil) and depth-of-anaesthesia monitoring to avoid both awareness and delayed recovery.",
+        "Avoid long-acting sedative premedication and background opioid infusions in OSA."
+      ]
+    },
+    {
+      "h": "OSA-specific intraoperative guidance (SASM 2018) and choice of technique",
+      "list": [
+        "OSA is associated with difficult mask ventilation, difficult intubation and post-operative respiratory complications; treat known or suspected OSA as a predicted difficult airway.",
+        "**Regional anaesthesia is preferred over general** where feasible (SASM 2018), with minimal sedation; if sedation is used, monitor capnography and consider CPAP or HFNO.",
+        "If GA: secure airway preferred to deep sedation without a secured airway for anything but minor procedures.",
+        "**Opioid sparing**: paracetamol, NSAIDs, regional/local infiltration, dexmedetomidine, ketamine, lidocaine, magnesium, dexamethasone; when opioids are needed, titrate short-acting drugs and avoid basal PCA infusions.",
+        "**Neuromuscular blockade**: residual block is especially harmful (pharyngeal dilator muscles are the most sensitive): quantitative monitoring and full reversal; sugammadex has been associated with fewer pulmonary complications than neostigmine in observational data.",
+        "**Emergence**: non-supine (head-up or lateral), awake, after return of airway reflexes and obeying commands."
+      ]
+    },
+    {
+      "h": "Extubation and post-operative care",
+      "list": [
+        "**Before extubation**: recruitment, FiO2 1.0 briefly, suction, bite block, train-of-four ratio 0.9 or more, patient awake and head-up 30 to 45 degrees, same equipment and help as at induction.",
+        "**Technique**: awake extubation; for the at-risk airway use the DAS extubation algorithm (airway exchange catheter or delayed extubation); deep extubation and SGA exchange are unsuitable in morbid obesity with OSA.",
+        "**Immediately after**: CPAP 5 to 10 cmH2O or HFNO in recovery for OSA/OHS or if SpO2 is low; sit up; incentive spirometry; early mobilisation.",
+        "**Discharge from recovery** (SOBA 2015): routine criteria plus normal respiratory rate with no hypopnoea or apnoea for at least an hour and SpO2 at pre-operative level on prescribed oxygen.",
+        "**Level of care**: ward with continuous pulse oximetry for most; high-dependency care for OHS, severe untreated OSA, significant opioid requirement, or events in recovery. Supplemental oxygen can mask hypoventilation: add capnography or respiratory-rate monitoring where possible.",
+        "**Timing of risk**: most opioid-related respiratory events occur in the first 24 hours; sleep architecture disturbance with REM rebound on nights 2 to 4 prolongs the risk of desaturation.",
+        "**Day surgery**: acceptable for treated OSA with optimised comorbidities and minimal post-operative opioid needs; not for painful airway surgery in severe OSA.",
+        "**Thromboprophylaxis and early mobilisation** as part of enhanced recovery."
+      ]
+    },
+    {
+      "h": "Guidelines and what they add",
+      "list": [
+        "**AAGBI/SOBA 2015** (Nightingale et al, Anaesthesia): organisational requirements (named lead, equipment, operating lists), STOP-Bang, the 'SOBA single-sheet guideline', dosing scalars, ramping, tracheal intubation as default airway, awake extubation, recovery criteria.",
+        "**SOBA 2025** best-practice recommendations specifically on airway management in patients living with obesity (Anaesthesia 2025;80:1103-1114), cited by DAS 2025 as describing a comprehensive package of measures: assessment and planning, facemask ventilation and peroxygenation, tracheal intubation, SGA use and extubation.",
+        "**DAS 2025**: five 'consider' recommendations for obesity (awake intubation, head-up 30 degrees or more, operating theatre location, HFNO peroxygenation, early second-generation SGA) and earlier call for help.",
+        "**SASM 2016** (Chung et al, Anesth Analg): pre-operative screening and assessment. **SASM 2018** (Memtsoudis et al, Anesth Analg): intraoperative management: difficult airway precautions, regional preferred, caution with sedatives and opioids, reversal of blockade.",
+        "**ASA 2014** practice guidelines for perioperative management of OSA: risk scoring, regional preference, CPAP, non-supine recovery, extended monitoring.",
+        "**AIDAA 2025** adult guideline: CPAP 5 to 10 cmH2O, pressure support with PEEP or HFNO for pre-oxygenation in obese patients, and nasal oxygen during intubation."
+      ]
+    }
+  ],
+  "pearls": [
+    "Obesity kills by desaturation and at emergence, not by a grade 4 view: frame your answer around oxygenation and mask ventilation.",
+    "Know one worked example of the three weights: 170 cm man, 150 kg: IBW 70, ABW 102, LBW about 85 to 90 kg.",
+    "Suxamethonium is the one common drug dosed on total body weight.",
+    "STOP-Bang 5 or more = treat as moderate to severe OSA; check bicarbonate for hypoventilation.",
+    "The five DAS 2025 obesity 'considers' are an easy recent-advance answer: awake, head-up, in theatre, HFNO, early SGA."
+  ],
+  "guidelines": [
+    { "name": "AAGBI and SOBA: Peri-operative management of the obese surgical patient (Nightingale et al, Anaesthesia)", "year": "2015", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5029585/" },
+    { "name": "Association of Anaesthetists guideline page: Peri-operative management of the obese surgical patient", "year": "2015", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Peri-operative-management-of-the-obese-surgical-patient" },
+    { "name": "Society of Anesthesia and Sleep Medicine Guideline on Intraoperative Management of Adult Patients With Obstructive Sleep Apnea (Memtsoudis et al, Anesth Analg)", "year": "2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6135479/" },
+    { "name": "Society of Anesthesia and Sleep Medicine Guidelines on Preoperative Screening and Assessment of Adult Patients With Obstructive Sleep Apnea (Chung et al, Anesth Analg)", "year": "2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4956681/" },
+    { "name": "Difficult Airway Society 2025 guidelines (obesity recommendations)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" }
+  ],
+  "videos": [
+    { "title": "Ramped position and airway management in the obese patient", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ramped+position+airway+management+obese+patient+anaesthesia", "kind": "search" },
+    { "title": "SOBA obesity anaesthesia guidance and OSA perioperative management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=SOBA+anaesthesia+obesity+guidelines+obstructive+sleep+apnoea+perioperative", "kind": "search" }
+  ],
+  "reading": [
+    "Nightingale CE et al. Peri-operative management of the obese surgical patient 2015. Anaesthesia 2015;70:859-876 (open access)",
+    "SOBA: Airway management in patients living with obesity: best practice recommendations. Anaesthesia 2025;80:1103-1114",
+    "Chung F et al. STOP-Bang questionnaire: a practical approach to screen for obstructive sleep apnea. Chest 2016",
+    "NAP4 report (RCoA/DAS 2011): chapter on obesity",
+    "Miller's Anesthesia: chapters on anesthesia for bariatric surgery and on sleep medicine; Ingrande J, Lemmens HJM. Dose adjustment of anaesthetics in the morbidly obese. Br J Anaesth 2010"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old man, BMI 48, STOP-Bang 6, not on CPAP, is listed for laparoscopic sleeve gastrectomy. Describe your airway and anaesthetic plan.",
+      "framework": "Assess and optimise, position, oxygenation, induction and dosing, intubation and rescue, ventilation, extubation, post-operative care.",
+      "answer": [
+        "He has probable moderate to severe OSA. Pre-operatively I check for hypoventilation (bicarbonate, SpO2, blood gas if abnormal), echo if there are signs of right heart strain, examine the airway including neck circumference, Mallampati and mandibular protrusion, and mark the cricothyroid membrane with ultrasound if impalpable. If time allows, sleep physician review and CPAP start; surgery need not be delayed if he is otherwise optimised.",
+        "No sedative premedication; antacid prophylaxis.",
+        "Induction in theatre on the operating table, ramped with the ear level with the sternal notch and 30 degrees head-up.",
+        "Pre-oxygenate with a tight mask and CPAP 10 cmH2O to EtO2 0.9, with nasal cannula at 15 L/min or HFNO continuing through laryngoscopy.",
+        "Propofol by lean body weight titrated, fentanyl by lean body weight, rocuronium 1 to 1.2 mg/kg with sugammadex available; two-person mask ventilation with PEEP; videolaryngoscope with styletted tube as first device.",
+        "Rescue: early second-generation SGA if mask ventilation is poor, maximum three attempts, scalpel FONA with vertical incision; help identified beforehand.",
+        "Maintenance with desflurane or TIVA with depth monitoring, opioid-sparing multimodal analgesia, recruitment and PEEP, quantitative neuromuscular monitoring.",
+        "Extubate awake, sitting, train-of-four ratio above 0.9 after sugammadex, straight onto CPAP or HFNO; recovery until no apnoeas for an hour; then a monitored bed with continuous oximetry, head-up, minimal opioids, thromboprophylaxis and early mobilisation."
+      ],
+      "pitfalls": ["Supine induction", "Dosing everything on actual weight", "Deep extubation or no post-operative monitoring plan"],
+      "followups": ["Would you do an RSI?", "Calculate his lean and adjusted body weight", "What if he had been on semaglutide?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the STOP-Bang questionnaire? How do you use the result?",
+      "framework": "Components, scoring, performance, action by risk level, limitations.",
+      "answer": [
+        "STOP-Bang is an eight-item screening tool for obstructive sleep apnoea developed by Chung: Snoring loudly, Tiredness in the daytime, Observed apnoeas, treated or untreated high blood Pressure, BMI above 35, Age over 50, Neck circumference above 40 cm, and male Gender.",
+        "Each item scores one: 0 to 2 low risk, 3 to 4 intermediate, 5 to 8 high risk of moderate to severe OSA. It is highly sensitive for severe OSA but has modest specificity; specificity improves with higher scores or with a serum bicarbonate of 28 mmol/L or more.",
+        "Low risk: routine care.",
+        "Intermediate: look at which items are positive and at comorbidity; take OSA precautions.",
+        "High: manage as moderate to severe OSA: anticipate difficult mask ventilation and intubation, prefer regional techniques, minimise sedatives and opioids, full reversal, awake non-supine extubation, continuous oximetry post-operatively and CPAP availability; refer for sleep study and PAP if surgery is elective and major or if there is hypoventilation, pulmonary hypertension or uncontrolled cardiovascular disease.",
+        "SASM 2016 states there is insufficient evidence to cancel or delay surgery solely to obtain a sleep study in otherwise optimised patients.",
+        "Limitations: it screens for OSA, not obesity hypoventilation; thresholds for BMI and neck were derived in Western populations and may under-call risk in Indians, where lower BMI cut-offs apply."
+      ],
+      "pitfalls": ["Mis-stating thresholds", "Cancelling every high scorer for polysomnography"],
+      "followups": ["How is OSA severity graded?", "What is obesity hypoventilation syndrome?", "Which patients must have pre-operative CPAP?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you dose anaesthetic drugs in a morbidly obese patient? Define the weight scalars you use.",
+      "framework": "Define TBW, IBW, LBW, ABW; pharmacokinetic rationale; then drug by drug.",
+      "answer": [
+        "Total body weight is actual weight. Ideal body weight is roughly height in centimetres minus 100 for men and minus 105 for women. Lean body weight is fat-free mass estimated by the Janmahasatian equation and rarely exceeds about 100 kg in men and 70 kg in women. Adjusted body weight is ideal plus 40% of the excess.",
+        "Rationale: cardiac output and clearance correlate with lean mass; fat is poorly perfused so early distribution is not proportional to total weight, while lipophilic drugs accumulate in fat with prolonged infusion.",
+        "Induction agents and opioids such as propofol bolus, thiopental, fentanyl and morphine: lean body weight, titrated to effect.",
+        "Propofol infusions and alfentanil: adjusted body weight, with depth-of-anaesthesia monitoring.",
+        "Non-depolarising relaxants: lean body weight; suxamethonium is the exception, dosed on total body weight because pseudocholinesterase activity and extracellular volume are increased.",
+        "Reversal: neostigmine on adjusted body weight up to 5 mg; sugammadex on adjusted body weight per SOBA although the product information says actual weight, and I confirm recovery with a quantitative monitor.",
+        "Local anaesthetics and paracetamol on lean body weight within standard maxima; low-molecular-weight heparin and antibiotics by weight bands.",
+        "For ventilation, tidal volume is set on ideal body weight."
+      ],
+      "pitfalls": ["Using ideal body weight for everything", "Forgetting suxamethonium uses total weight"],
+      "followups": ["Why not use TCI on actual weight?", "Which TCI model would you use?", "How do you dose sugammadex for immediate reversal?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do recent airway guidelines say specifically about patients living with obesity?",
+      "framework": "DAS 2025 recommendations, SOBA 2025, AIDAA 2025, and the evidence behind them.",
+      "answer": [
+        "DAS 2025 has a dedicated obesity section drawing on NAP4 and NAP7, which showed obese patients over-represented in airway complications and perioperative cardiac arrest.",
+        "It makes five recommendations, each phrased 'consider' or directive: consider awake tracheal intubation; pre-oxygenate in a head-up position of 30 degrees or more; consider performing airway management in the operating theatre rather than an anaesthetic room; consider high-flow nasal oxygen for peroxygenation; and consider early use of a second-generation SGA if facemask ventilation is suboptimal. It also advises calling for help earlier.",
+        "It introduces the term peroxygenation for continuous oxygen delivery from pre-oxygenation through to a secured airway, which is particularly relevant given the short safe apnoea time.",
+        "SOBA published best-practice recommendations in 2025 in Anaesthesia dedicated to airway management in patients living with obesity, covering assessment and planning, facemask ventilation and peroxygenation, intubation, SGA use and extubation; DAS refers readers to it for the full package.",
+        "AIDAA 2025 recommends CPAP, pressure support with PEEP or HFNO for pre-oxygenation in obese patients and nasal oxygen during intubation, with a 20-degree head-up position.",
+        "Supporting evidence includes head-up pre-oxygenation trials, meta-analyses favouring videolaryngoscopy in class 2 and 3 obesity, and physiological studies of CPAP and HFNO.",
+        "Note also the language: 'people living with obesity', reflecting a move to person-first terminology."
+      ],
+      "pitfalls": ["Quoting only the 2015 SOBA guideline", "Inventing specific SOBA 2025 numbers"],
+      "followups": ["Why manage the airway in theatre rather than the anaesthetic room?", "Is an SGA ever a primary airway in morbid obesity?", "What is the evidence for videolaryngoscopy here?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "In recovery, 20 minutes after extubation following laparoscopic hernia repair, an obese patient with known OSA is unrousable with SpO2 82% on a facemask and snoring respiration. How do you manage?",
+      "framework": "Immediate airway actions, differential, specific treatments, escalation, prevention.",
+      "answer": [
+        "Immediate: call for help, sit him up, jaw thrust and chin lift, 100% oxygen with a tight mask and CPAP via a Mapleson C or anaesthesia circuit, nasopharyngeal airway, assist ventilation; attach capnography.",
+        "Differential while supporting: residual neuromuscular blockade, opioid or sedative effect, upper airway obstruction from OSA, hypercapnic narcosis, laryngospasm, negative-pressure pulmonary oedema, bronchospasm, aspiration, and non-respiratory causes such as hypoglycaemia or a cerebral event.",
+        "Check train-of-four with a quantitative monitor: if the ratio is below 0.9 give sugammadex (or neostigmine if appropriate).",
+        "If pinpoint pupils and low respiratory rate: naloxone in titrated increments of 40 to 100 micrograms IV to restore breathing without abolishing analgesia.",
+        "If he improves but obstructs when asleep: CPAP or NIV in recovery, his own machine if available; blood gas for PaCO2.",
+        "If not improving or unable to maintain the airway: re-intubate with full precautions: ramp, videolaryngoscope, second anaesthetist; he is now a physiologically and anatomically difficult airway.",
+        "Afterwards: high-dependency care with continuous oximetry and capnography, opioid-free analgesia, head-up nursing.",
+        "Prevention for next time: quantitative monitoring before extubation, opioid-sparing technique, awake head-up extubation and prophylactic CPAP."
+      ],
+      "pitfalls": ["Only increasing oxygen flow", "Large naloxone bolus", "Not checking neuromuscular function"],
+      "followups": ["Why is residual blockade worse in OSA?", "How does supplemental oxygen mask hypoventilation?", "When is the risk period over?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Our institute is starting a bariatric surgery programme. What would you put in place from the anaesthesia and airway point of view?",
+      "framework": "People, pathway, equipment, protocols, post-operative care, training and audit.",
+      "answer": [
+        "A named consultant lead for obesity anaesthesia and a multidisciplinary pathway with surgeons, physicians, dietitians and sleep medicine, as AAGBI/SOBA 2015 recommends.",
+        "Pre-assessment clinic protocol: STOP-Bang, bicarbonate and oximetry, sleep study and CPAP initiation criteria, airway assessment with ultrasound marking where needed, diabetes and drug review including GLP-1 agonists.",
+        "Equipment: operating table and trolleys rated for weight with head-up and ramp capability, ramping pillow, large cuffs, long needles and ultrasound, videolaryngoscope, second-generation SGAs, HFNO, quantitative neuromuscular monitors, depth-of-anaesthesia monitors, hover mattress, CPAP/NIV in recovery.",
+        "Standard operating procedure: induction in theatre, ramped head-up pre-oxygenation with CPAP, dosing chart by height with lean and adjusted weights, videolaryngoscopy first, lung-protective ventilation, opioid-sparing analgesia with regional blocks, sugammadex availability, awake head-up extubation.",
+        "Post-operative: recovery discharge criteria including apnoea-free period, monitored beds with continuous oximetry, HDU access for hypoventilation syndrome, thromboprophylaxis and early mobilisation.",
+        "Training and governance: simulation for the team, resident teaching on dosing and positioning, a registry of airway events, desaturation, re-intubation and unplanned ICU admission reviewed regularly."
+      ],
+      "pitfalls": ["Only listing equipment", "Ignoring post-operative monitoring capacity"],
+      "followups": ["Which patients need HDU?", "How would you justify sugammadex cost?", "What would be on your dosing chart?"]
+    }
+  ]
+}

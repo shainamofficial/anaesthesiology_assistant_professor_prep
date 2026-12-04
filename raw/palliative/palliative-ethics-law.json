@@ -1,0 +1,324 @@
+{
+  "id": "palliative-ethics-law",
+  "domain": "palliative",
+  "order": 12,
+  "title": "Ethics and law at the end of life in India",
+  "priority": "must",
+  "summary": "Trace Indian end-of-life law from Aruna Shanbaug (2011) through Common Cause (2018), its 2023 simplification and Harish Rana (2026); know the ICMR definitions and DNAR guidelines, the MoHFW draft and ISCCM-IAPC statements; and separate euthanasia from withholding and withdrawing with clear ethical reasoning.",
+  "highYield": [
+    "**Gian Kaur v State of Punjab (1996)**: Article 21 does not include a right to die, but the right to life includes the right to live with dignity up to and including a dignified process of dying.",
+    "**Aruna Shanbaug v Union of India (7 March 2011)**: the Supreme Court refused the petition to stop her feeding but held that **withdrawal of life support for an incompetent patient is permissible** with High Court approval after an expert medical opinion; active euthanasia remained illegal.",
+    "**Common Cause v Union of India (9 March 2018)**: five-judge Constitution Bench; **right to die with dignity** is part of Article 21; **advance medical directives** are valid; laid down procedures for withholding or withdrawing life-sustaining treatment with and without a directive.",
+    "**24 January 2023 modification**: directive attested by a **notary or gazetted officer** (no Judicial Magistrate countersignature); the **hospital** constitutes a **primary medical board** (treating physician plus at least two subject experts with at least 5 years' experience) and a **secondary medical board** (a registered medical practitioner nominated by the district **Chief Medical Officer** plus at least two subject experts); each to opine preferably **within 48 hours**; the magistrate is only **informed**; refusal can be taken to the High Court.",
+    "**Harish Rana v Union of India (11 March 2026)**: first case in which the Supreme Court applied the framework to an individual; held that **clinically assisted nutrition and hydration is medical treatment** that may be withdrawn, accepted surrogate decision-making with unanimous boards, and directed that withdrawal take place within a palliative care plan at AIIMS.",
+    "**ICMR 2018** (Salins et al.): consensus definitions of end-of-life terms; advises against the phrase passive euthanasia; **euthanasia** means the intentional act of killing a terminally ill patient on voluntary request by direct intervention of a doctor.",
+    "**ICMR DNAR guidelines (2020)**: DNAR applies **only to CPR**, not to other treatment; decision by the treating physician through shared decision-making with patient or surrogate; documented on a form; reviewed if the condition changes.",
+    "**MoHFW draft guidelines on withdrawal of life support (2024)**: four conditions: brainstem death; medical prognostication that the condition is advanced and unlikely to benefit from aggressive intervention; documented informed refusal by patient or surrogate; compliance with the Supreme Court procedure. Finalisation should be checked before quoting as in force.",
+    "**ISCCM-IAPC 2024 position statement** (Mani et al., IJCCM): updates the 2014 joint statement; integrates ethics, law and bedside process for foregoing life-sustaining treatment and palliative care in Indian ICUs.",
+    "Ethically **withholding and withdrawing are equivalent**; both differ from euthanasia in intention and causation. Active euthanasia and physician-assisted suicide are illegal in India."
+  ],
+  "deep": [
+    {
+      "h": "Ethical foundations",
+      "list": [
+        "**Autonomy**: a competent adult may refuse any treatment, including life-sustaining treatment, for any reason. Autonomy is a right to refuse, not a right to demand treatment that is not indicated.",
+        "**Beneficence and non-maleficence**: treatment must offer a reasonable prospect of benefit that outweighs burden as the patient would judge it; prolonging dying is a harm.",
+        "**Justice**: fair use of scarce ICU beds and avoidance of catastrophic expenditure for families are legitimate considerations, but bedside rationing must not masquerade as futility.",
+        "**Capacity**: the ability to understand, retain, weigh and communicate a decision; decision-specific and presumed present in adults until shown otherwise.",
+        "**Surrogate decision-making**: first, the patient's known wishes (advance directive); second, **substituted judgement** (what the patient would have chosen); third, **best interests**. India has no statutory hierarchy of surrogates; in practice the next of kin, or the persons named in a directive, act with the treating team.",
+        "**Shared decision-making**: the clinician contributes medical facts and a recommendation; the patient or family contribute values; the decision is joint.",
+        "**Doctrine of double effect** and **proportionality** govern symptom control that carries risk (see sedation topic).",
+        "**Relational autonomy**: in family-centred cultures the patient may wish decisions to be made with or by the family; that is itself an exercise of autonomy when chosen."
+      ]
+    },
+    {
+      "h": "Terminology (ICMR 2018) and why words matter",
+      "p": [
+        "The ICMR expert group (Salins et al., published in the Indian Journal of Critical Care Medicine 2018 and on the ICMR website) produced consensus definitions so that clinicians, lawyers and the public mean the same thing. It recommended abandoning passive euthanasia, because the word euthanasia implies an intention to kill and so stigmatises legitimate limitation of treatment."
+      ],
+      "table": {
+        "head": ["Term", "Meaning"],
+        "rows": [
+          ["Terminal illness", "An irreversible or incurable disease condition from which death is expected in the foreseeable future"],
+          ["Life-sustaining treatment", "Any treatment that prolongs life without reversing the underlying condition: ventilation, vasopressors, dialysis, artificial nutrition and hydration, CPR"],
+          ["Potentially inappropriate (futile) treatment", "Treatment that may prolong life but offers no reasonable chance of achieving the patient's goals"],
+          ["Withholding", "A considered decision not to start or escalate a life-sustaining treatment"],
+          ["Withdrawing", "A considered decision to stop an ongoing life-sustaining treatment"],
+          ["DNAR", "A decision not to initiate CPR, on the background of terminal illness, in accordance with the patient's or surrogate's wishes"],
+          ["Euthanasia", "Intentional killing of a terminally ill patient at his or her voluntary request by the direct intervention of a doctor, for the purpose of good of the patient; illegal in India"],
+          ["Physician-assisted suicide", "The doctor provides the means and the patient performs the act; illegal in India"],
+          ["Palliative sedation", "Sedatives titrated to relieve refractory symptoms in the dying; intention is comfort"],
+          ["Advance directive; surrogate; best interests; shared decision-making", "Defined in the same document"]
+        ]
+      },
+      "list": [
+        "Voluntary, non-voluntary and involuntary describe whether the patient requested, could not express a wish, or was not asked. Active and passive describe act versus omission. The courts still use passive euthanasia; medical bodies prefer withholding and withdrawing of life-sustaining treatment.",
+        "**Futility**: physiological (cannot achieve its physiological aim), quantitative (has almost never worked in such cases) and qualitative (the outcome achieved is not a benefit to the patient). The ATS/SCCM-led multi-society statement of 2015 prefers the term potentially inappropriate and reserves futile for the rare physiological case."
+      ]
+    },
+    {
+      "h": "The case law",
+      "table": {
+        "head": ["Case / document", "Year", "Held / significance"],
+        "rows": [
+          ["P Rathinam v Union of India", "1994", "Two-judge bench struck down the offence of attempted suicide as violating Article 21"],
+          ["Gian Kaur v State of Punjab", "1996", "Constitution Bench overruled Rathinam: no right to die; but the right to live with dignity includes a dignified dying process; hinted that withdrawal of life support in the dying could be lawful"],
+          ["Law Commission 196th Report", "2006", "Recommended legislation protecting patients and doctors when life support is withheld or withdrawn from the terminally ill"],
+          ["Aruna Ramchandra Shanbaug v Union of India", "2011", "Aruna Shanbaug, a nurse at KEM Hospital, Mumbai, had been in a vegetative state since an assault in 1973. Petition by Pinki Virani as next friend refused, since the KEM nurses who cared for her were held to be her true next friend and wanted her to live. The Court nonetheless permitted non-voluntary withdrawal of life support for incompetent patients, subject to approval by the High Court (under parens patriae) after the opinion of a committee of three doctors"],
+          ["Law Commission 241st Report", "2012", "Endorsed the Shanbaug approach and proposed a draft bill"],
+          ["Mental Healthcare Act", "2017", "Section 115: a person attempting suicide is presumed to be under severe stress and is not to be tried and punished; advance directives for mental health care only"],
+          ["Common Cause v Union of India", "2018", "Constitution Bench: right to die with dignity is a fundamental right; advance medical directives valid; detailed procedural safeguards pending legislation"],
+          ["Common Cause modification order", "2023", "Simplified the unworkable 2018 procedure (see below)"],
+          ["Harish Rana v Union of India", "2026", "Applied the framework to a man in a permanent vegetative state for over 13 years; CANH is medical treatment; withdrawal permitted with palliative care plan; called attention to the absence of legislation"]
+        ]
+      },
+      "p": [
+        "There is still no statute. The Bharatiya Nyaya Sanhita 2023 replaced the Indian Penal Code: it has no general equivalent of the old section 309 on attempted suicide, while abetment of suicide and culpable homicide remain offences, which is why active euthanasia and assisted suicide stay unlawful and why following the Supreme Court procedure is the clinician's protection."
+      ]
+    },
+    {
+      "h": "The procedure after the 2023 modification",
+      "table": {
+        "head": ["Step", "2018 judgment", "After 24 January 2023"],
+        "rows": [
+          ["Executing an advance directive", "Two witnesses and countersigned by a Judicial Magistrate First Class, who kept copies and informed the family", "Two attesting witnesses, preferably independent, and attestation before a notary or gazetted officer; copies to named surrogates, family physician and local-government custodian; may be placed in digital health records"],
+          ["Surrogate", "One guardian or close relative named", "More than one person may be named"],
+          ["Primary medical board", "Hospital board of the head of the treating department and at least three experts with 20 years' standing", "Hospital constitutes: treating physician and at least two subject experts with at least 5 years' experience"],
+          ["Secondary board", "Constituted by the District Collector, headed by the Chief District Medical Officer, with three experts", "Hospital constitutes: one registered medical practitioner nominated by the district Chief Medical Officer and at least two subject experts with at least 5 years' experience, not members of the primary board"],
+          ["Time", "Not specified", "Each board to give its opinion preferably within 48 hours"],
+          ["Magistrate", "Had to visit the patient and authorise implementation", "Hospital conveys the boards' decisions and the consent of the surrogates or next of kin to the magistrate before giving effect; no visit or approval"],
+          ["No advance directive", "Similar boards and magistrate visit", "Primary board discusses with family physician and next of kin, next friend or guardian, records minutes and written consent; then the secondary board; magistrate informed"],
+          ["If a board refuses", "Approach the High Court under Article 226", "Unchanged"]
+        ]
+      },
+      "list": [
+        "The framework applies to patients who are terminally ill, or in a state with no hope of recovery, and lack decision-making capacity. A competent patient refusing treatment needs informed refusal, not a board.",
+        "The 2023 order was sought by the Indian Society of Critical Care Medicine because the 2018 process was unworkable at the bedside.",
+        "Operational gaps persist: many districts have no panel of CMO nominees and no designated custodian. Some states have issued implementing orders (Karnataka did so in early 2025) and others have named custodians; check your own state's position.",
+        "A hospital should have a written policy naming who convenes the boards, a roster of eligible experts, standard forms and a mechanism to obtain the CMO's nominee quickly."
+      ]
+    },
+    {
+      "h": "Harish Rana (2026) and its implications",
+      "p": [
+        "Harish Rana sustained a severe head injury in 2013 and remained in a permanent vegetative state at home for over 13 years, fed through a PEG tube, without a ventilator. The Delhi High Court in 2024 declined to constitute a medical board, reasoning that he was not on mechanical life support and that stopping feeding would amount to starving him. On 11 March 2026 the Supreme Court, in a judgment authored by Justice J B Pardiwala, allowed his parents' application."
+      ],
+      "list": [
+        "**CANH is medical treatment**, not basic care, whether by PEG or nasogastric tube, and can be withheld or withdrawn under the Common Cause framework when it serves no therapeutic purpose.",
+        "The framework is not limited to ventilated patients; a patient sustained only by assisted feeding falls within it.",
+        "**Surrogate consent** by next of kin together with unanimous primary and secondary boards suffices where there is no advance directive; this is not active euthanasia and attracts no criminal liability if the procedure is followed.",
+        "A doctor who withholds or withdraws in the patient's best interests and according to the procedure acts in furtherance of, not in breach of, the duty of care.",
+        "**Withdrawal must be accompanied by palliative care**: the Court directed admission to the palliative care department at AIIMS New Delhi with a structured end-of-life care plan, so that withdrawal is not abandonment.",
+        "The Court reframed the family's decision as an act of compassion, and the judgment renewed calls for legislation.",
+        "An editorial in the Indian Journal of Palliative Care (2026) summarised the lesson for clinicians: guidance now exists, and the gap is implementation."
+      ]
+    },
+    {
+      "h": "DNAR: ICMR 2020 guidelines",
+      "list": [
+        "Published as ICMR Consensus Guidelines on Do Not Attempt Resuscitation (Indian Journal of Medical Research 2020), filling a gap because Indian law and judgments did not specifically address DNAR.",
+        "**Scope**: applies to a patient with an incurable disease in whom CPR would be inappropriate or non-beneficial, or who does not want it. It concerns only CPR. All other treatment, including ICU admission, antibiotics, surgery and palliative measures, continues unless separately decided.",
+        "**Who decides**: the treating physician, who should be well versed with the patient's condition, initiates the discussion and decides together with the patient, or the surrogate if the patient lacks capacity; a senior colleague is consulted in doubt.",
+        "**Process**: explain the condition, prognosis and what CPR involves and its likely outcome; give time; document on the DNAR form with signatures; place it prominently in the notes; inform all staff.",
+        "**Review**: revisit if the clinical state changes or the patient or family ask; the patient may revoke it.",
+        "**Conflict**: seek a second opinion or the hospital ethics committee.",
+        "DNAR is the term preferred over DNR because it does not imply that resuscitation would succeed if attempted. A DNAR decision does not require the two-board court procedure, which concerns withholding or withdrawing life-sustaining treatment more broadly; hospital policy should make this explicit."
+      ]
+    },
+    {
+      "h": "MoHFW draft guidelines (2024) and professional society statements",
+      "p": [
+        "The Directorate General of Health Services released draft Guidelines for Withdrawal of Life Support in Terminally Ill Patients in 2024 for stakeholder comment. They define terminal illness, withholding and withdrawal, and state that life support may be withdrawn in a patient's best interests on four conditions: the individual has been declared brainstem dead under the Transplantation of Human Organs Act; medical prognostication and opinion that the condition is advanced and unlikely to benefit from aggressive therapeutic intervention; documented informed refusal, following prognostic awareness, by the patient or surrogate to continue life support; and compliance with the procedure prescribed by the Supreme Court. They also say that doctors should not initiate supportive measures unlikely to benefit a terminally ill patient. I have not been able to confirm that these have been notified in final form, so describe them as draft unless you have checked."
+      ],
+      "list": [
+        "**ISCCM 2005** (Mani et al.): first Indian position statement on limiting life-prolonging interventions in ICU.",
+        "**ISCCM 2012**: Guidelines for end-of-life and palliative care in Indian ICUs, consensus ethical position statement.",
+        "**ISCCM-IAPC 2014** (Myatra et al.): joint position statement and step-wise guideline: physician's objective assessment of medical futility, consensus among caregivers, honest communication with family, shared decision-making, documentation, and palliative care plan.",
+        "**ISCCM-IAPC 2024** (Mani et al., IJCCM 28:200-250): expert consensus and position statements combining contemporary evidence, ethics and the post-2023 law for bedside decision support, including recognition of dying, time-limited trials, family conferences, conflict resolution, withdrawal procedures, symptom control and after-death care.",
+        "**Brain death**: legally defined in India only in the Transplantation of Human Organs Act 1994, in the context of organ donation. Discontinuing ventilation after brainstem death when organs are not donated has been legally uncertain in many states; Kerala issued a government order to clarify it, and the MoHFW draft lists brainstem death as a ground for withdrawal."
+      ]
+    },
+    {
+      "h": "Withholding, withdrawing and euthanasia: the distinctions",
+      "table": {
+        "head": ["", "Withholding / withdrawing LST", "Palliative sedation", "Euthanasia / assisted suicide"],
+        "rows": [
+          ["Intention", "Stop a treatment that no longer benefits; allow natural death", "Relieve refractory suffering", "Cause death"],
+          ["Cause of death", "Underlying disease", "Underlying disease", "The lethal drug"],
+          ["Requires", "Capacity-based refusal, or best-interests decision via boards", "Refractoriness, proportionality, consent", "Unlawful in India"],
+          ["Legal status in India", "Lawful with the Supreme Court procedure", "Accepted practice", "Offence (culpable homicide / abetment of suicide)"]
+        ]
+      },
+      "list": [
+        "Withdrawing feels harder than withholding, but ethically and legally they are equivalent; if they were not, clinicians would be afraid to start trials of treatment that might help.",
+        "The widespread Indian practice of discharge or leaving against medical advice at the family's request, often for financial reasons, is an unregulated form of treatment limitation: it shifts responsibility to the family, usually provides no palliative care, and is not a substitute for a proper decision. Where a family takes a dying patient home, provide a palliative discharge with symptom control.",
+        "Financial exhaustion is a reality in limitation decisions in India; it should be acknowledged openly and addressed through schemes and social work, not concealed behind 'futility'.",
+        "Conscientious objection by a clinician is respected if care is handed over without abandonment."
+      ]
+    },
+    {
+      "h": "Practical safeguards for the clinician",
+      "list": [
+        "Know your hospital's end-of-life policy; if none exists, help write one based on the 2023 order, ICMR documents and ISCCM-IAPC 2024.",
+        "Establish and record: diagnosis and prognosis with the basis for it, capacity, the patient's prior wishes, who the surrogates are.",
+        "Reach consensus within the treating team before meeting the family; record dissent.",
+        "Hold and minute the family meeting; obtain written consent of surrogates for withholding or withdrawal.",
+        "Convene the primary and secondary boards; record opinions and times; intimate the magistrate as required.",
+        "Write the DNAR and limitation orders explicitly: what is and is not to be done.",
+        "Provide palliative care throughout and document symptom assessment and drug doses with indications.",
+        "For medico-legal cases (trauma, poisoning, assault), inform the police as usual and ensure the post-mortem pathway is not compromised; limitation decisions are still possible.",
+        "Use the ethics committee for conflict; never act covertly."
+      ]
+    }
+  ],
+  "pearls": [
+    "Aruna Shanbaug's own petition was dismissed; the judgment is remembered for permitting withdrawal in principle with High Court oversight.",
+    "After January 2023: notary or gazetted officer for the directive; hospital-constituted primary and secondary boards; five years' experience; 48 hours; magistrate informed, not asked.",
+    "Know Harish Rana (March 2026): CANH is medical treatment, and withdrawal must come with palliative care.",
+    "DNAR concerns CPR only and does not need the two-board process.",
+    "ICMR discourages the term passive euthanasia; the courts still use it. Use withholding and withdrawing of life-sustaining treatment in your own speech.",
+    "There is still no legislation; the Supreme Court directions are the law of the land under Article 141."
+  ],
+  "guidelines": [
+    { "name": "Supreme Court of India: Common Cause v Union of India, modification order of 24 January 2023 (M.A. 1699 of 2019)", "year": "2023", "url": "https://indiankanoon.org/doc/55919876/" },
+    { "name": "Supreme Court of India: Harish Rana v Union of India, judgment of 11 March 2026", "year": "2026", "url": "https://api.sci.gov.in/supremecourt/2025/60980/60980_2025_7_1501_69246_Judgement_11-Mar-2026.pdf" },
+    { "name": "ICMR: Definition of terms used in limitation of treatment and providing palliative care at end of life (Salins et al.)", "year": "2018", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5930529/" },
+    { "name": "ICMR Consensus Guidelines on Do Not Attempt Resuscitation (Indian J Med Res)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7371064/" },
+    { "name": "DGHS, MoHFW: Guidelines for Withdrawal of Life Support in Terminally Ill Patients (draft)", "year": "2024", "url": "https://dghs.mohfw.gov.in/uploads/assets/Ym7COsjGbBsOkMxYuLRUlrO3j3ZE0Bn7HTXpuyDV.pdf" },
+    { "name": "ISCCM and IAPC: Expert consensus and position statements for end-of-life and palliative care in the intensive care unit (Mani et al., IJCCM)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "Thota RS, Ramanjulu R. End-of-life care in India: withholding and withdrawal after the Harish Rana judgement (Indian J Palliat Care editorial)", "year": "2026", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13224294/" }
+  ],
+  "videos": [
+    { "title": "Common Cause judgment and the 2023 simplified advance directive guidelines explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Common+Cause+2023+advance+medical+directive+simplified+guidelines+explained", "kind": "search" },
+    { "title": "Harish Rana v Union of India 2026 Supreme Court judgment explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Harish+Rana+Supreme+Court+2026+passive+euthanasia+judgment+explained", "kind": "search" },
+    { "title": "End-of-life care in Indian ICUs: ISCCM IAPC position statement", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ISCCM+IAPC+end+of+life+care+position+statement+ICU+India", "kind": "search" }
+  ],
+  "reading": [
+    "Supreme Court Observer case summary: Assisted nutrition as medical treatment in passive euthanasia (Harish Rana)",
+    "Rajagopalan RE. The ISCCM/IAPC Position Statement: ending the Sisyphean struggle to practice ethical end-of-life care in India. Indian J Crit Care Med 2024 (open access)",
+    "Myatra SN et al. End-of-life care policy: an integrated care plan for the dying (ISCCM-IAPC joint position statement). Indian J Crit Care Med 2014",
+    "Beauchamp and Childress, Principles of Biomedical Ethics: chapters on autonomy and non-maleficence",
+    "Oxford Textbook of Palliative Medicine: chapters on ethics, euthanasia and withholding and withdrawing treatment"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Take me through the legal position on withdrawal of life support in India, from Aruna Shanbaug to today.",
+      "framework": "Chronological: Gian Kaur in a line, Shanbaug 2011, Common Cause 2018, the 2023 modification, Harish Rana 2026, and the absence of legislation.",
+      "answer": [
+        "In Gian Kaur in 1996 the Supreme Court held there is no right to die, but that the right to life includes dying with dignity.",
+        "In Aruna Shanbaug in 2011 the Court refused to stop her feeding because her carers at KEM Hospital wished her to live, but ruled that life support may be withdrawn from an incompetent patient with High Court approval after expert medical opinion.",
+        "In Common Cause in 2018 a Constitution Bench declared the right to die with dignity a fundamental right under Article 21, validated advance medical directives, and laid down procedures with medical boards and magistrate involvement.",
+        "Those procedures proved unworkable, and on 24 January 2023 the Court simplified them: notary or gazetted officer attestation, hospital-constituted primary and secondary boards of doctors with five years' experience, opinions preferably within 48 hours, and intimation rather than approval of the magistrate.",
+        "In March 2026, in Harish Rana, the Court applied the framework to an individual for the first time, held that clinically assisted nutrition and hydration is medical treatment that can be withdrawn, and required that withdrawal be done within a palliative care plan.",
+        "Active euthanasia and assisted suicide remain illegal.",
+        "Parliament has not legislated, so the Court's directions are binding law, supplemented by ICMR, ISCCM-IAPC and draft ministry guidance."
+      ],
+      "pitfalls": ["Saying Aruna Shanbaug was allowed to die by the Court", "Describing the 2018 magistrate procedure as current", "Not knowing the 2026 judgment"],
+      "followups": ["Who sits on the primary and secondary medical boards?", "What exactly did Harish Rana decide about feeding tubes?", "What would you do if the district CMO has no nominee available?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How is euthanasia different from withholding or withdrawing life-sustaining treatment? Is there a moral difference between withholding and withdrawing?",
+      "framework": "Define terms with ICMR, then intention, causation and legality; then the equivalence argument.",
+      "answer": [
+        "Euthanasia, as defined by the ICMR, is the intentional killing of a terminally ill patient on voluntary request by the direct act of a doctor; in assisted suicide the patient takes the lethal drug provided.",
+        "Withholding is a considered decision not to start or escalate a life-sustaining treatment; withdrawing is stopping one already in use.",
+        "In euthanasia the intention is death and the cause of death is the drug; in limitation of treatment the intention is to stop a non-beneficial intervention and the cause of death is the disease.",
+        "Euthanasia and assisted suicide are offences in India; withholding and withdrawing are lawful when the Supreme Court's procedure is followed, or when a competent patient refuses.",
+        "Ethically there is no difference between withholding and withdrawing: both rest on the judgement that the treatment's burdens outweigh its benefits for this patient.",
+        "Treating withdrawal as worse would discourage time-limited trials of treatment.",
+        "The ICMR therefore advises against the term passive euthanasia, though courts continue to use it."
+      ],
+      "pitfalls": ["Using active and passive euthanasia loosely", "Claiming withdrawal is legally riskier and therefore to be avoided"],
+      "followups": ["Where does palliative sedation fit?", "Is stopping artificial nutrition different from stopping a ventilator?", "Which countries permit euthanasia?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 68-year-old man with advanced COPD, ventilated for three weeks in your ICU with multi-organ failure, has no advance directive. His family asks that 'he should not suffer any more'. How do you proceed, step by step, so that it is ethically and legally sound?",
+      "framework": "Medical consensus, family process, the board procedure, orders, palliative plan, documentation.",
+      "answer": [
+        "I first establish with the pulmonologist and ICU team that his condition is irreversible and that continued life support will not achieve a meaningful recovery, and record the basis for that prognosis.",
+        "I confirm he lacks capacity and ask the family what he said in the past about such situations and what he would want.",
+        "I hold a family meeting, explain the prognosis, recommend a shift to comfort-focused care, and obtain their written consent as next of kin once they are ready.",
+        "I request the hospital to convene the primary medical board: myself as treating physician with at least two subject experts of five years' experience; it records its opinion, preferably within 48 hours.",
+        "The secondary board, with the CMO's nominee and two other experts, reviews and gives its opinion, again within 48 hours; the hospital informs the jurisdictional magistrate before giving effect.",
+        "I write explicit orders: DNAR, no escalation, and the plan for withdrawal with pre-emptive analgesia and sedation, and involve the palliative team.",
+        "I document every step, support the family through and after the death, and debrief staff."
+      ],
+      "pitfalls": ["Advising the family to take him 'LAMA'", "Extubating on family request without the board process", "Withdrawing without a symptom-control plan"],
+      "followups": ["What if one son objects?", "Does a DNAR order alone need the boards?", "How would you actually withdraw ventilation?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What do the ICMR guidelines say about DNAR?",
+      "framework": "Why they were needed, scope, who decides, process, review, and what DNAR does not mean.",
+      "answer": [
+        "The ICMR published consensus DNAR guidelines in 2020 because there was no specific legal or professional guidance in India on not attempting CPR.",
+        "DNAR is a decision not to initiate CPR in a patient with incurable illness for whom it would be non-beneficial or unwanted.",
+        "It relates only to CPR; all other appropriate treatment continues and the patient is not abandoned.",
+        "The treating physician initiates the discussion and decides jointly with the patient, or with the surrogate if the patient lacks capacity.",
+        "The discussion covers diagnosis, prognosis, what CPR entails and its expected outcome, and is documented on a DNAR form in the case record and communicated to all staff.",
+        "The decision is reviewed if the condition changes, and can be revoked.",
+        "Disagreement is managed by second opinion or the ethics committee."
+      ],
+      "pitfalls": ["Equating DNAR with no treatment", "Saying only the family decides"],
+      "followups": ["Why DNAR and not DNR?", "What happens to a DNAR order in the operating theatre?", "Is a verbal DNAR acceptable?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is the significance of the Harish Rana judgment for your practice?",
+      "framework": "Facts in two lines, the three or four holdings, what changes at the bedside, what remains unresolved.",
+      "answer": [
+        "Harish Rana had been in a permanent vegetative state since a head injury in 2013, cared for at home by his parents and fed through a PEG tube; the Delhi High Court had refused to set up a medical board.",
+        "On 11 March 2026 the Supreme Court permitted withdrawal of his clinically assisted nutrition and hydration.",
+        "It held that such nutrition and hydration is medical treatment, not basic care, so it falls within the Common Cause framework even without a ventilator.",
+        "It accepted surrogate decision-making by next of kin with unanimous primary and secondary boards, and confirmed that doctors following the procedure incur no criminal liability and act within their duty of care.",
+        "It directed that withdrawal occur in a palliative care setting with a structured comfort plan, linking treatment limitation to palliative care.",
+        "For my practice: feeding decisions in vegetative states and advanced dementia can be approached like other treatments, hospitals need functioning boards, and a palliative plan is integral to any withdrawal.",
+        "Unresolved are legislation, state-level custodians and CMO panels, and awareness among clinicians."
+      ],
+      "pitfalls": ["Calling it legalisation of euthanasia", "Not knowing the CANH holding"],
+      "followups": ["How does this compare with the Bland case in the UK?", "What palliative care does a patient need after CANH withdrawal?", "How would you counsel the family?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Families in our hospital often take dying ICU patients home 'against medical advice' when money runs out. Is that acceptable? What would you change?",
+      "framework": "Describe the problem honestly, why it is ethically inadequate, then a constructive institutional response.",
+      "answer": [
+        "It is common across India and reflects out-of-pocket costs, legal anxiety among doctors, and the absence of a clear institutional process for limiting treatment.",
+        "It is ethically unsatisfactory: the decision is driven by finance, not by the patient's interests or wishes, the family carries the guilt and the legal label, and the patient usually leaves without symptom control.",
+        "It also hides the true decision from audit and learning.",
+        "I would work with administration to adopt a written end-of-life policy based on the 2023 Supreme Court procedure and the ISCCM-IAPC 2024 statement, with functioning primary and secondary boards.",
+        "Earlier goals-of-care discussion and time-limited trials would reduce prolonged non-beneficial ICU stays and the costs that drive these discharges.",
+        "Where a family wants the death to occur at home, we should offer a planned palliative discharge with drugs, instructions and local follow-up, not an 'against advice' form.",
+        "Social-work support and linkage to government insurance schemes address the financial drivers."
+      ],
+      "pitfalls": ["Blaming families", "Defending LAMA as respecting autonomy"],
+      "followups": ["How would you get such a policy approved?", "How do you handle medico-legal cases?", "What indicators would show improvement?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is medical futility? Who decides that treatment is futile?",
+      "framework": "Types of futility, the problems with the concept, the preferred term, and the process for deciding.",
+      "answer": [
+        "Futility describes treatment that cannot achieve its goal; it is used in three senses.",
+        "Physiological futility: the intervention cannot produce its physiological effect, for example CPR in established rigor.",
+        "Quantitative futility: experience shows it almost never works in such patients.",
+        "Qualitative futility: it may sustain life but not in a state the patient would regard as a benefit.",
+        "Only the first is a purely medical judgement; the others involve values, so professional bodies prefer the term potentially inappropriate treatment and a process-based approach.",
+        "The treating team forms a consensus on prognosis, shares it with the patient or family, explores the patient's goals and makes a recommendation; disagreement goes to a second opinion and ethics committee.",
+        "A doctor is not obliged to provide treatment that offers no benefit, but must not decide alone or in secret, and resource scarcity should be named as such, not disguised as futility."
+      ],
+      "pitfalls": ["Treating futility as a unilateral trump card", "Confusing rationing with futility"],
+      "followups": ["How does a time-limited trial help?", "What if the family demands non-beneficial treatment?", "Is cost a legitimate consideration?"]
+    }
+  ]
+}

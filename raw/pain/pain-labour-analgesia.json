@@ -1,0 +1,294 @@
+{
+  "id": "pain-labour-analgesia",
+  "domain": "pain",
+  "order": 13,
+  "title": "Labour analgesia, post-dural puncture headache and epidural blood patch",
+  "priority": "must",
+  "summary": "Compare epidural, combined spinal-epidural and dural puncture epidural techniques, prescribe low-dose mixtures with programmed boluses, discuss alternatives and the effect on labour outcome, and manage post-dural puncture headache according to the 2023 multisociety consensus.",
+  "highYield": [
+    "Pain pathways: first stage visceral via **T10-L1**; second stage adds somatic pain via the pudendal nerve **S2-S4**.",
+    "Neuraxial analgesia is the most effective method; maternal request is sufficient indication (ACOG; ASA/SOAP 2016).",
+    "**Low-dose mixtures**: bupivacaine 0.0625-0.1% or ropivacaine 0.1% with fentanyl 2 micrograms/mL. The COMET trial (Lancet 2001) showed that low-dose and CSE 'mobile' techniques gave more spontaneous vaginal deliveries than traditional 0.25% bupivacaine.",
+    "**PIEB plus PCEA** is the preferred maintenance: less local anaesthetic, less motor block and less breakthrough pain than continuous infusion, with no difference in caesarean rate.",
+    "**CSE**: fastest onset and reliable sacral analgesia; more pruritus and transient fetal bradycardia; the catheter is initially untested. **DPE** (dural puncture with a 25G or 26G pencil-point needle, no intrathecal drug): faster sacral spread and fewer asymmetric blocks than plain epidural in some trials; evidence mixed.",
+    "Effect on labour (Cochrane, Anim-Somuah 2018): epidural does **not increase caesarean section**; modern low-dose techniques do not increase instrumental delivery; second stage is modestly longer; maternal fever is more frequent; no long-term backache.",
+    "**Remifentanil PCA**: RESPITE (Lancet 2018) halved conversion to epidural compared with intramuscular pethidine (19% versus 41%) but caused more maternal desaturation; needs one-to-one care and continuous oximetry.",
+    "**Entonox** (50% nitrous oxide in oxygen): modest analgesia, rapid on and off; environmental and occupational concerns.",
+    "Accidental dural puncture with a 16-18G Tuohy needle occurs in about 1% and is followed by PDPH in more than half.",
+    "**PDPH consensus 2023** (Uppal et al.; six societies): pencil-point needles; no bed rest or routine prophylactic blood patch; regular multimodal analgesia; caffeine may be offered early; **epidural blood patch** for headache refractory to conservative treatment and impairing daily activities; follow up until resolution."
+  ],
+  "deep": [
+    {
+      "h": "Physiology of labour pain and why to treat it",
+      "list": [
+        "First stage: uterine contraction and cervical dilatation; afferents travel with sympathetic fibres through the inferior hypogastric, hypogastric and aortic plexuses to T10-L1; pain is referred to the lower abdomen and back.",
+        "Late first and second stage: distension of the vagina and perineum; pudendal nerve S2-S4.",
+        "Effects of severe pain: hyperventilation with hypocapnia and left shift of the oxyhaemoglobin curve, alternating with hypoventilation between contractions; raised catecholamines with reduced uteroplacental flow and inco-ordinate contractions; increased cardiac output and blood pressure (dangerous in cardiac disease and pre-eclampsia); psychological trauma.",
+        "Medical indications for neuraxial analgesia beyond pain relief: pre-eclampsia, cardiac disease, anticipated difficult airway or obesity (early catheter), twins, trial of labour after caesarean, and situations where operative delivery is likely."
+      ]
+    },
+    {
+      "h": "Neuraxial techniques compared",
+      "table": {
+        "head": ["Feature", "Epidural", "Combined spinal-epidural", "Dural puncture epidural"],
+        "rows": [
+          ["Method", "Catheter in epidural space; loading dose through needle or catheter", "Needle-through-needle spinal dose, then catheter", "Dural puncture with 25G or 26G pencil-point needle, no intrathecal drug, then catheter and epidural loading dose"],
+          ["Onset", "15-20 minutes", "About 5 minutes", "Slightly faster than epidural, especially sacral"],
+          ["Typical initiation", "10-15 mL of low-dose mixture in divided doses", "Intrathecal bupivacaine about 2-2.5 mg with fentanyl 15-25 micrograms", "As for epidural"],
+          ["Advantages", "Simple, titratable, least pruritus", "Rapid, reliable sacral block, good in advanced labour; confirmation of midline by CSF", "Better sacral spread and fewer unilateral blocks in some trials (Chau et al., 2017); CSF confirms midline"],
+          ["Disadvantages", "Slower; sacral sparing and unilateral block more common", "Pruritus; fetal bradycardia from uterine hypertonus after intrathecal opioid; catheter untested until spinal wears off", "Benefit inconsistent across trials; dural hole made deliberately"],
+          ["PDPH risk", "Baseline", "Not increased with small pencil-point needles", "Not shown to be increased with 25G or smaller"]
+        ]
+      },
+      "p": [
+        "Technique points: informed consent (quote risks using the Obstetric Anaesthetists' Association information card), IV access, baseline observations and fetal heart rate, strict asepsis with chlorhexidine in alcohol allowed to dry, loss of resistance to saline, 4-5 cm of catheter in the space, aspiration and an incremental loading dose treated as a test dose, blood pressure every 5 minutes for 20 minutes, and left lateral tilt."
+      ]
+    },
+    {
+      "h": "Solutions and maintenance regimens",
+      "list": [
+        "Local anaesthetic: bupivacaine or levobupivacaine 0.0625-0.125% or ropivacaine 0.08-0.2%; adding fentanyl 2 micrograms/mL (or sufentanil 0.25-0.5 micrograms/mL where available) allows the lower concentrations.",
+        "Continuous infusion: about 8-12 mL/h; simple, but higher total dose and more motor block.",
+        "PCEA: for example 5-10 mL bolus, 10-20 minute lockout, with or without background; reduces anaesthetist interventions and dose.",
+        "**PIEB with PCEA**: a typical published regimen is about 8-10 mL every 40-45 minutes with patient boluses in between; high delivery flow rate is needed for the benefit. Meta-analyses (George et al., 2013; Cochrane review of automated mandatory bolus, 2018) show reduced breakthrough pain and local anaesthetic consumption and higher satisfaction; no effect on mode of delivery.",
+        "Top-up for breakthrough pain: assess bladder, progress and fetal position first; 5-10 mL of low-dose mixture; stronger solution for perineal pain.",
+        "Conversion to anaesthesia for caesarean: 15-20 mL of lidocaine 2% with adrenaline, with or without bicarbonate and fentanyl, in increments; a poorly working labour epidural should be replaced early, not discovered in theatre.",
+        "Monitoring during maintenance: blood pressure, pain score, sensory level and motor block hourly, fetal heart rate per obstetric protocol, and after delivery a check that motor function returns (straight-leg raise by 4 hours after the last dose, per UK safety guidance of 2020)."
+      ]
+    },
+    {
+      "h": "Non-neuraxial options",
+      "table": {
+        "head": ["Method", "Details", "Limitations"],
+        "rows": [
+          ["Non-pharmacological", "Continuous support by a birth companion, water immersion, movement and positioning, massage, breathing techniques, TENS in early labour", "Modest effect; support reduces operative delivery and is free"],
+          ["Entonox", "Self-administered 50:50 nitrous oxide and oxygen, started at the onset of each contraction", "Modest analgesia, nausea, dizziness; needs scavenging; greenhouse gas; methionine synthase inhibition with prolonged exposure; cylinders must be stored above about minus 6 C or re-mixed (Poynting effect, separation)"],
+          ["Systemic opioids", "Intramuscular pethidine, morphine or tramadol; IV fentanyl", "Sedation more than analgesia; maternal nausea; neonatal respiratory depression and impaired feeding; norpethidine accumulation in the neonate"],
+          ["Remifentanil PCA", "Small boluses (commonly 20-40 micrograms) with 2-minute lockout, no background, timed to contractions", "Maternal desaturation and rare apnoea or cardiac arrest reported: one-to-one midwifery, continuous oximetry, oxygen available, dedicated line, written protocol"],
+          ["Pudendal block and perineal infiltration", "By the obstetrician for instrumental delivery or repair", "Second stage only"]
+        ]
+      },
+      "p": [
+        "India: neuraxial labour analgesia rates are low outside large private and some teaching hospitals, owing to staffing, awareness and cultural expectations; intramuscular tramadol is widely used. A faculty answer should include how a round-the-clock service could be started with protocols, midwife training and antenatal information."
+      ]
+    },
+    {
+      "h": "Effect on labour and the fetus",
+      "list": [
+        "Caesarean section: no increase with epidural versus systemic opioids or no analgesia (Cochrane 2018; 40 trials).",
+        "Instrumental delivery: increased in older trials using concentrated solutions; not increased in trials conducted after 2005 with low-dose techniques.",
+        "Timing: early neuraxial analgesia in the latent phase does not increase caesarean rate (Wong et al., NEJM 2005; Cochrane 2014). There is no minimum cervical dilatation.",
+        "Duration: first stage little changed; second stage longer on average; guidelines allow additional time in the second stage with an epidural.",
+        "Oxytocin augmentation is used more often.",
+        "Maternal fever: epidural-related maternal fever occurs in about a fifth of nulliparous women with epidurals; it is a non-infective inflammatory phenomenon, but leads to maternal antibiotics and neonatal sepsis evaluation.",
+        "Hypotension and fetal heart rate changes after initiation, especially after intrathecal opioid; treat with position, fluids, vasopressor and, for hypertonus, tocolysis.",
+        "Neonatal outcome: Apgar scores and acid-base status are as good as or better than with systemic opioids; breastfeeding is not adversely affected in good-quality studies.",
+        "No causal association with long-term backache."
+      ]
+    },
+    {
+      "h": "Complications and the numbers to quote in consent",
+      "table": {
+        "head": ["Complication", "Approximate frequency (OAA information card)", "Comment"],
+        "rows": [
+          ["Significant fall in blood pressure", "1 in 50", "Less with low-dose solutions"],
+          ["Not working well enough, needing other pain relief", "1 in 8", "Re-site early"],
+          ["Severe headache", "1 in 100 (epidural)", "After accidental dural puncture"],
+          ["Temporary nerve damage (numb patch or weak leg)", "1 in 1,000", "Many are obstetric palsies"],
+          ["Nerve damage lasting more than 6 months", "1 in 13,000", ""],
+          ["Epidural abscess", "1 in 50,000", ""],
+          ["Meningitis", "1 in 100,000", ""],
+          ["Epidural haematoma", "1 in 170,000", ""],
+          ["Accidental unconsciousness / severe injury including paralysis", "1 in 100,000 / 1 in 250,000", ""]
+        ]
+      },
+      "list": [
+        "Other problems: pruritus, urinary retention, shivering, motor block, high or total spinal from unrecognised intrathecal catheter, subdural block, local anaesthetic toxicity from intravascular catheter.",
+        "Accidental dural puncture: options are to re-site at another space or to thread the catheter intrathecally and label it clearly; inform the woman, document, and follow up daily.",
+        "Postnatal neurological deficit: distinguish obstetric palsies (lateral femoral cutaneous, femoral, obturator, common peroneal, lumbosacral trunk) from neuraxial causes; persistent or progressive motor block needs urgent MRI.",
+        "Anticoagulants and thrombocytopenia (pre-eclampsia, HELLP): apply ASRA 2025 or ESAIC/ESRA 2022 intervals; many units accept a platelet count of 70 x 10^9/L or more if stable and no other coagulopathy (SOAP thrombocytopenia consensus, 2021)."
+      ]
+    },
+    {
+      "h": "Post-dural puncture headache: diagnosis and prevention",
+      "list": [
+        "Definition (ICHD-3): headache occurring within 5 days of a dural puncture, caused by CSF leakage, usually orthostatic, often with neck stiffness, tinnitus, hypoacusis, photophobia or nausea.",
+        "Mechanism: CSF loss with traction on pain-sensitive structures and compensatory cerebral vasodilatation.",
+        "Risk factors: young age, female sex, pregnancy, previous PDPH or chronic headache, larger and cutting needles, multiple punctures.",
+        "Differential diagnosis, to be excluded when features are atypical: pre-eclampsia, cortical or cerebral venous sinus thrombosis, subdural haematoma, subarachnoid haemorrhage, meningitis, posterior reversible encephalopathy syndrome, pituitary apoplexy, migraine and tension headache.",
+        "Consensus 2023 on prevention: use narrow-gauge **non-cutting (pencil-point) needles** for spinal anaesthesia and lumbar puncture; if a cutting needle is used, orient the bevel parallel to the long axis of the spine; routine bed rest does not prevent PDPH; evidence does not support routine prophylactic epidural blood patch; evidence is insufficient to recommend routine insertion of an intrathecal catheter purely to prevent PDPH after accidental puncture, though it may be chosen for analgesia after weighing risks; no drug prophylaxis is routinely recommended.",
+        "Complications of untreated PDPH: chronic headache, backache, cranial nerve palsy (abducens), subdural haematoma, cerebral venous thrombosis, impaired bonding and breastfeeding, postpartum depression."
+      ]
+    },
+    {
+      "h": "PDPH treatment and epidural blood patch (2023 multisociety consensus)",
+      "list": [
+        "Conservative: regular **multimodal analgesia** with paracetamol and an NSAID unless contraindicated; a short course of opioid may be considered if these fail; maintain normal hydration (no evidence for extra fluids); bed rest only for symptom relief; thromboprophylaxis if mobility is reduced.",
+        "**Caffeine** may be offered in the first 24 hours of symptoms, to a maximum of 900 mg per day, or 200-300 mg per day if breastfeeding, avoiding multiple sources.",
+        "Not routinely recommended because of insufficient evidence: hydrocortisone, theophylline, triptans, ACTH or cosyntropin, neostigmine with atropine, gabapentinoids, piritramide, methergine, abdominal binders, aromatherapy and acupuncture.",
+        "**Greater occipital nerve block** may be offered, particularly after spinal anaesthesia with a narrower-gauge needle; headache may recur and more severe cases may still need a blood patch. Evidence for sphenopalatine ganglion block is insufficient.",
+        "**Epidural blood patch**: offer when PDPH is refractory to conservative therapy and impairs activities of daily living, and to treat complications such as hearing loss or cranial neuropathy. Performing it within 48 hours of the puncture is associated with a higher failure and repeat rate, but it should not be withheld on timing alone if symptoms are severe.",
+        "Technique: full informed consent; exclude infection, coagulopathy and atypical features; two operators with strict asepsis; site at or one space below the original puncture; inject autologous blood slowly and **stop if the patient reports back pain, pressure or fullness, or at 20 mL**; lie supine for a period afterwards (optimal duration unknown, commonly 1-2 hours); advise avoiding straining and heavy lifting.",
+        "Efficacy: complete or partial relief in most patients; a second patch is needed in a minority. Complications: back pain (common), repeat dural puncture, radicular pain, rarely arachnoiditis or infection.",
+        "If headache persists or changes after a blood patch, or after two patches, or if there are focal neurological signs, non-orthostatic headache or onset more than 5 days after puncture: **neuroimaging** and neurological opinion.",
+        "Follow-up: review daily while an inpatient; give written information on red flags; inform the general practitioner or referring obstetrician; follow up until the headache resolves."
+      ]
+    }
+  ],
+  "pearls": [
+    "Epidural analgesia does not increase caesarean section; say so with the Cochrane reference.",
+    "There is no cervical dilatation before which an epidural must be withheld.",
+    "After intrathecal opioid, fetal bradycardia is from uterine hypertonus: stop oxytocin, position, treat hypotension, give a tocolytic.",
+    "A labour epidural that needs repeated top-ups will fail for caesarean section: replace it early.",
+    "PDPH 2023 consensus: no bed rest, no routine prophylactic patch, caffeine early and capped, blood patch when function is impaired, stop at 20 mL or symptoms, image if atypical.",
+    "Always give a differential diagnosis for postpartum headache before saying PDPH.",
+    "Remifentanil PCA requires one-to-one midwifery care and continuous oximetry; without that it should not be offered."
+  ],
+  "guidelines": [
+    { "name": "Multisociety international working group (ASRA, ESRA, SOAP, OAA, ASSR, AIHS): Evidence-based clinical practice guidelines on postdural puncture headache (Uppal et al., RAPM)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37582578/" },
+    { "name": "Consensus practice guidelines on post-dural puncture headache: summary report (JAMA Network Open)", "year": "2023", "url": "https://doi.org/10.1001/jamanetworkopen.2023.25387" },
+    { "name": "ASA and SOAP: Practice Guidelines for Obstetric Anesthesia", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26580836/" },
+    { "name": "NICE NG235: Intrapartum care", "year": "2023", "url": "https://www.nice.org.uk/guidance/ng235" },
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy (fifth edition)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" },
+    { "name": "RESPITE trial: intravenous remifentanil PCA versus intramuscular pethidine in labour (Lancet)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30115484/" }
+  ],
+  "videos": [
+    { "title": "Labour epidural and combined spinal-epidural technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=labour+epidural+combined+spinal+epidural+technique+obstetric+anaesthesia", "kind": "search" },
+    { "title": "Post-dural puncture headache: multisociety consensus guidelines", "source": "YouTube search (ASRA / SOAP)", "url": "https://www.youtube.com/results?search_query=postdural+puncture+headache+multisociety+consensus+guidelines+2023+Uppal", "kind": "search" },
+    { "title": "Epidural blood patch procedure", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=epidural+blood+patch+procedure+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapters on epidural and spinal analgesia for labour, on systemic analgesia, and on postpartum headache",
+    "Miller's Anesthesia: chapter on anaesthesia for obstetrics",
+    "Uppal V et al. Evidence-based clinical practice guidelines on postdural puncture headache. Regional Anesthesia and Pain Medicine 2024 and the JAMA Network Open 2023 summary (open access)",
+    "Anim-Somuah M et al. Epidural versus non-epidural or no analgesia for pain management in labour. Cochrane Database of Systematic Reviews 2018",
+    "Obstetric Anaesthetists' Association: epidural information card and LabourPains patient resources",
+    "BJA Education and WFSA ATOTW articles on labour analgesia, remifentanil PCA and PDPH (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Does epidural analgesia affect the progress and outcome of labour?",
+      "framework": "Caesarean, instrumental, duration, timing, fever, neonate; cite evidence.",
+      "answer": [
+        "The 2018 Cochrane review of 40 trials found that epidural analgesia does not increase the rate of caesarean section compared with opioids or no analgesia.",
+        "Instrumental delivery was increased in older trials using concentrated local anaesthetic, but not in trials after 2005 using low-dose mixtures.",
+        "The COMET trial showed more spontaneous vaginal deliveries with low-dose infusion or combined spinal-epidural than with 0.25% bupivacaine.",
+        "The first stage is not meaningfully prolonged; the second stage is somewhat longer and oxytocin is used more often.",
+        "Timing does not matter: starting in early labour does not increase caesarean delivery, so there is no minimum dilatation.",
+        "Maternal temperature rises in a proportion of women, which leads to more antibiotics and neonatal sepsis screens.",
+        "Neonatal condition is at least as good as with systemic opioids.",
+        "There is no causal link with long-term backache."
+      ],
+      "pitfalls": ["Saying epidurals increase caesarean section", "Insisting on 4 cm dilatation"],
+      "followups": ["What is epidural-related maternal fever?", "What did the COMET trial compare?", "How does a dense block increase instrumental delivery?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare epidural, combined spinal-epidural and dural puncture epidural for labour.",
+      "framework": "Define each, onset, quality, side effects, evidence, when you choose each.",
+      "answer": [
+        "A standard epidural places a catheter in the epidural space and loads it with 10 to 15 mL of a dilute local anaesthetic and opioid mixture; onset is 15 to 20 minutes.",
+        "A combined spinal-epidural adds a small intrathecal dose, for example bupivacaine 2 to 2.5 mg with fentanyl, through a pencil-point needle passed through the Tuohy needle; onset is within about 5 minutes with reliable sacral analgesia.",
+        "Its drawbacks are pruritus, transient fetal bradycardia related to uterine hypertonus, and a catheter whose function is unproven until the spinal recedes.",
+        "A dural puncture epidural makes the dural hole with a 25 or 26 gauge needle but gives no intrathecal drug; epidural drug passes through the hole.",
+        "Some trials show faster sacral onset and fewer one-sided blocks than a plain epidural with fewer side effects than CSE; other trials show little difference, so the evidence is mixed.",
+        "None of the three changes mode of delivery, and PDPH is not increased with small pencil-point needles.",
+        "I use a plain epidural for most women, a CSE in advanced or rapidly progressing labour or when the woman is very distressed, and a DPE when I want confirmation of midline placement, for example in obesity."
+      ],
+      "pitfalls": ["Confusing DPE with CSE", "Claiming DPE is proven superior"],
+      "followups": ["How would you manage fetal bradycardia after a CSE?", "What intrathecal dose do you use?", "Does the untested catheter matter in a high-risk parturient?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A primigravida had an accidental dural puncture with an 18G Tuohy needle yesterday. Today she has a severe frontal-occipital headache when sitting, relieved by lying down. How do you manage her?",
+      "framework": "Confirm diagnosis and exclude others, conservative measures per consensus, blood patch indication and technique, follow-up.",
+      "answer": [
+        "The story fits post-dural puncture headache: onset within 5 days of a known puncture and clearly postural.",
+        "I would still take a history and examine to exclude pre-eclampsia, infection, venous sinus thrombosis and intracranial bleeding: blood pressure, temperature, neck stiffness, focal signs, cranial nerves, hearing and vision.",
+        "I explain the diagnosis and options and document.",
+        "Conservative treatment according to the 2023 multisociety consensus: regular paracetamol and an NSAID, a short course of opioid if needed, normal hydration, rest as she finds helpful, and thromboprophylaxis if she is not mobile.",
+        "I may offer caffeine in the first 24 hours, limited to 200 to 300 mg a day because she is breastfeeding.",
+        "I would not prescribe steroids, triptans, gabapentinoids or neostigmine routinely; a greater occipital nerve block is an option although it is less likely to suffice after a large-bore puncture.",
+        "If the headache prevents her caring for her baby despite this, I offer an epidural blood patch; it is somewhat less successful within 48 hours of the puncture but I would not withhold it if she is disabled.",
+        "I would perform it with a second operator under strict asepsis at or one space below the puncture, injecting blood slowly and stopping at 20 mL or when she reports back pressure.",
+        "I review her daily, give written red-flag advice, inform her doctor, and arrange imaging if the headache changes character, persists after two patches or neurological signs develop."
+      ],
+      "pitfalls": ["No differential diagnosis", "Enforced bed rest and forced fluids", "Fixed 20 mL regardless of symptoms"],
+      "followups": ["What should you have done at the time of the dural puncture?", "What are the complications of a blood patch?", "When would you image her?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What are the key recommendations of the multisociety consensus on post-dural puncture headache?",
+      "framework": "Who wrote it and when, then prevention, conservative treatment, procedures, blood patch, follow-up.",
+      "answer": [
+        "It was produced by an international working group from six societies, including ASRA, ESRA, SOAP and the Obstetric Anaesthetists' Association, led by Uppal, with a summary in JAMA Network Open in 2023 and the full report in Regional Anesthesia and Pain Medicine.",
+        "Prevention: use narrow pencil-point needles for spinal anaesthesia and lumbar puncture; routine bed rest and prophylactic blood patch are not supported; an intrathecal catheter after accidental puncture is not recommended purely for prevention.",
+        "Assessment: consider PDPH in any headache within 5 days of a neuraxial procedure and exclude other causes when features are atypical.",
+        "Conservative treatment: regular multimodal analgesia, short-term opioid if needed, normal hydration; caffeine may be offered within the first 24 hours with a daily cap, lower in breastfeeding women.",
+        "Many drug treatments, such as hydrocortisone, triptans, gabapentinoids and neostigmine, lack sufficient evidence for routine use.",
+        "Greater occipital nerve block may be offered, mainly after narrow-gauge spinal needles; sphenopalatine ganglion block has insufficient evidence.",
+        "Epidural blood patch is recommended for refractory headache that impairs daily activities; stop injecting at 20 mL or at the onset of back pain or pressure.",
+        "Imaging is advised for non-orthostatic or changing headache, focal signs, or failure of blood patches, and patients should be followed until resolution with communication to primary care."
+      ],
+      "pitfalls": ["Quoting older practice such as mandatory bed rest", "Not knowing who issued the guideline"],
+      "followups": ["How effective is a blood patch?", "What long-term consequences of PDPH are recognised?", "Is there a role for epidural saline or fibrin glue?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Our institute does not offer a regular labour analgesia service. How would you start one?",
+      "framework": "Need and stakeholders, staffing, protocols, equipment, training, consent and information, audit.",
+      "answer": [
+        "I would meet the obstetric and nursing heads to agree that this is a shared service, and measure the baseline: deliveries per month, current analgesia, and staff available.",
+        "Staffing is the main constraint, so I would begin with a defined service, for example daytime or for medical indications, covered by the obstetric anaesthesia rota, and extend to 24 hours as the resident roster allows.",
+        "Protocols: consent and antenatal information, a standard low-dose mixture, initiation, PIEB or intermittent top-up regimen, monitoring, management of hypotension, fetal bradycardia, high block, accidental dural puncture and toxicity, and anticoagulant and platelet thresholds.",
+        "Equipment: epidural kits, pumps if available or a nurse and resident top-up system if not, monitoring, resuscitation drugs and lipid emulsion in the labour room.",
+        "Training: labour ward nurses in epidural observations and positioning, and residents in technique on a competency pathway.",
+        "Information for women in antenatal clinic in local languages, with cost kept minimal.",
+        "Non-neuraxial options alongside: birth companions and Entonox where scavenging and supply allow.",
+        "Audit uptake, effectiveness, re-site rate, dural puncture and PDPH, mode of delivery, and satisfaction; report every quarter."
+      ],
+      "pitfalls": ["Promising 24-hour cover without staff", "No obstetric and nursing buy-in", "No protocol for complications"],
+      "followups": ["What would you do without infusion pumps?", "How do you obtain consent from a woman in advanced labour?", "What is your policy after an accidental dural puncture?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Would you offer remifentanil PCA for labour in our hospital?",
+      "framework": "Efficacy, evidence, risks, conditions, your decision.",
+      "answer": [
+        "Remifentanil's rapid onset and offset suit the intermittent pain of contractions, and it is the most effective systemic opioid for labour.",
+        "The RESPITE trial showed that it halved the proportion of women converting to an epidural compared with intramuscular pethidine, 19% against 41%.",
+        "But it is less effective than an epidural, and it causes maternal sedation and desaturation; apnoea and cardiac arrest have been reported.",
+        "Safe use requires a dedicated cannula, a written protocol with a fixed small bolus and two-minute lockout without background, continuous oximetry, oxygen at hand, and a midwife or nurse continuously present.",
+        "With our current nurse-to-patient ratios in the labour room I would not offer it as a routine service.",
+        "I would reserve it for women in whom neuraxial analgesia is contraindicated, such as coagulopathy, delivered in a monitored setting with an anaesthesiologist available.",
+        "I would revisit the policy if one-to-one care becomes feasible, and audit every case."
+      ],
+      "pitfalls": ["Offering it without one-to-one monitoring", "Claiming equivalence to epidural"],
+      "followups": ["What settings would you use?", "Why is pethidine a poor choice in labour?", "What else can you offer a woman with a platelet count of 50?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Twenty minutes after you sited a labour epidural the midwife says the woman still has severe pain on the left side. What do you do?",
+      "framework": "Assess the woman and labour, assess the block, fix systematically, decide early to re-site.",
+      "answer": [
+        "I first assess her: obstetric cause such as full bladder, rapid progress, occipito-posterior position, or uterine scar pain if relevant.",
+        "I test the block to cold on both sides and check the catheter depth and connections.",
+        "With a right-sided block only, the likely cause is a laterally placed catheter.",
+        "I withdraw the catheter by 1 to 2 cm if enough length is in the space, position her with the painful side down, and give a 5 to 10 mL bolus of the dilute mixture.",
+        "I reassess in 15 to 20 minutes while monitoring blood pressure and the fetal heart.",
+        "If the block is still inadequate I re-site the epidural without delay, considering a combined spinal-epidural or dural puncture epidural for a more reliable block.",
+        "I document the events and explain to her, because an unreliable catheter is also unsafe for an emergency caesarean."
+      ],
+      "pitfalls": ["Repeated top-ups without assessing the block", "Persisting with a failed catheter"],
+      "followups": ["How would you top up for an emergency caesarean?", "What if cold sensation is lost to T4 with dense motor block after a small dose?", "What is your re-site rate target?"]
+    }
+  ]
+}

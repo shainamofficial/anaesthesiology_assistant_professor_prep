@@ -1,0 +1,282 @@
+{
+  "id": "palliative-emergencies",
+  "domain": "palliative",
+  "order": 8,
+  "title": "Palliative care emergencies",
+  "priority": "must",
+  "summary": "Recognise the emergencies where prompt action preserves function or comfort (cord compression, SVC obstruction, hypercalcaemia, haemorrhage, seizures, opioid overdose, neutropenic sepsis) and show judgement about when to treat fully and when treatment would only burden a dying patient.",
+  "highYield": [
+    "The governing question in every palliative emergency: **is it reversible, and would this patient want it reversed?** Decide by performance status, prognosis, prior wishes and burden of treatment, not by diagnosis alone.",
+    "**Metastatic spinal cord compression (MSCC)**: back pain (often band-like, worse lying down or on coughing) precedes weakness by weeks. **NICE NG234 (2023)**: whole-spine MRI within **24 hours** if neurological symptoms or signs; **dexamethasone 16 mg** as soon as possible; definitive surgery or radiotherapy ideally within 24 hours of confirmation. Outcome depends on neurological function at the start of treatment.",
+    "Surgery plus radiotherapy beats radiotherapy alone for selected patients (single level, prognosis over 3 months, paraplegia under 48 hours): **Patchell, Lancet 2005** (ambulant after treatment 84% v 57%). A **single 8 Gy fraction** is acceptable for those not having surgery (**SCORAD III**, JAMA 2019).",
+    "**SVC obstruction**: facial and arm swelling, distended neck veins, dyspnoea worse lying flat; mostly lung cancer and lymphoma. Sit up, oxygen, dexamethasone 8-16 mg; **endovascular stent** gives the fastest relief; radiotherapy or chemotherapy for the tumour. Stridor or cerebral oedema makes it urgent.",
+    "**Hypercalcaemia of malignancy**: corrected calcium above 2.6 mmol/L; severe above 3.5. Rehydrate with 0.9% saline, then **zoledronic acid 4 mg IV** (or pamidronate 60-90 mg); **denosumab 120 mg SC** for refractory disease or renal failure; **calcitonin 4 units/kg** for rapid short-lived effect. Endocrine Society 2023 guideline. Recurrence signals a prognosis of weeks.",
+    "**Massive terminal haemorrhage**: stay with the patient, dark towels, pressure, call for help; **midazolam 10 mg** IM, IV or buccal for distress. Do not leave to fetch drugs. Anticipate in advance for at-risk patients.",
+    "**Seizures**: midazolam 5-10 mg buccal, SC or IM (or lorazepam 4 mg IV, diazepam 10 mg rectal); then levetiracetam (oral, IV or by subcutaneous infusion) or midazolam 20-30 mg/24 h by infusion when the patient cannot swallow.",
+    "**Opioid overdose**: only for respiratory rate below 8/min with reduced consciousness or cyanosis: dilute **naloxone 400 micrograms in 10 mL** and give **20-40 micrograms (0.5-1 mL) IV every 2 minutes** until breathing is adequate. Sedation without respiratory depression needs dose omission, not naloxone.",
+    "**Neutropenic sepsis**: temperature over 38 C with neutrophils below 0.5 x 10^9/L (NICE): empirical broad-spectrum beta-lactam (piperacillin-tazobactam) **within one hour**; MASCC score 21 or more identifies low risk.",
+    "What not to treat: third episode of hypercalcaemia in a bed-bound patient with days to live; cord compression in a patient paraplegic for more than a week with poor prognosis (radiotherapy for pain only); bleeding in the actively dying."
+  ],
+  "deep": [
+    {
+      "h": "A decision framework before any intervention",
+      "p": [
+        "An oncological emergency in a patient with good performance status and months of expected life is treated as vigorously as in any other patient, because the pay-off is function: walking, continence, a clear mind. The same event in a patient in the last days is managed for comfort. Most patients sit between these poles, which is why earlier advance care planning matters."
+      ],
+      "list": [
+        "What is the problem, and how quickly will it cause irreversible harm?",
+        "Is it potentially reversible with treatment this patient can tolerate?",
+        "What was the patient's function and trajectory last week and last month?",
+        "What does the patient want, or what did he or she say when able? What does the family understand?",
+        "What is the burden of treatment: transfer over hill roads, admission, procedures, time away from home?",
+        "If we treat, what will count as success, and when will we review?",
+        "Document the decision and communicate it to the on-call team."
+      ]
+    },
+    {
+      "h": "Metastatic spinal cord compression",
+      "p": [
+        "MSCC complicates a few per cent of all cancers, most often lung, breast, prostate, myeloma, renal and lymphoma. The thoracic spine is involved in about two-thirds, lumbosacral in about a fifth, cervical in the rest; multiple levels are common, hence whole-spine imaging. Compression is usually from vertebral body metastasis extending into the epidural space, causing venous congestion and oedema, then arterial ischaemia and infarction.",
+        "Pain is the first symptom in the great majority, often for weeks: progressive, localised or radicular, band-like around the chest, worse on lying flat, coughing or straining, and at night. Then come leg weakness and heaviness, sensory level, and late sphincter dysfunction. Cauda equina lesions give flaccid weakness, saddle anaesthesia and retention with overflow."
+      ],
+      "list": [
+        "**Suspect and act**: NICE NG234 (2023) asks for immediate contact with the MSCC coordinator, whole-spine MRI within 24 hours for symptoms or signs suggesting cord compression, and within one week for pain suggestive of spinal metastases without neurology.",
+        "**Steroid**: dexamethasone 16 mg orally or IV as soon as MSCC is suspected (after discussion if lymphoma is possible and a biopsy is planned), with gastroprotection and glucose monitoring; taper after definitive treatment. Higher doses (96 mg) are no longer recommended because of serious adverse effects.",
+        "**Nurse flat** with neutral spine alignment if there is suspicion of instability or severe mechanical pain, until stability is assessed; then graded sitting.",
+        "**Analgesia**, bladder and bowel care, pressure area care, thromboprophylaxis.",
+        "**Surgery** (decompression and stabilisation) followed by radiotherapy: consider for spinal instability, single-level compression, radio-resistant tumour, unknown primary needing tissue, previous radiotherapy to the site, bone fragments compressing the cord, good performance status and prognosis over about three months. Patchell et al. (Lancet 2005) showed more patients walking after surgery plus radiotherapy than after radiotherapy alone (84% v 57%) and for longer.",
+        "**Radiotherapy alone** for others: SCORAD III (Hoskin et al., JAMA 2019) compared 8 Gy single fraction with 20 Gy in 5 fractions; ambulatory rates at 8 weeks were similar (about 69% v 73%) although the formal non-inferiority margin was not met. A single fraction spares a patient with short prognosis repeated transport.",
+        "**Decision aids**: Spinal Instability Neoplastic Score (SINS: location, pain, lesion type, alignment, collapse, posterolateral involvement; 13-18 unstable), revised Tokuhashi and Tomita scores for prognosis, Bilsky grade for epidural compression.",
+        "**Prognosis**: of those ambulant at treatment most remain so; of those paraplegic only a small minority regain walking. Median survival after MSCC is a few months, longer in breast, prostate and myeloma.",
+        "**When not to pursue**: established complete paraplegia for more than a few days with poor prognosis: radiotherapy only if pain is not otherwise controlled; focus on rehabilitation, bladder and bowel regimens and home adaptation."
+      ]
+    },
+    {
+      "h": "Superior vena cava obstruction",
+      "list": [
+        "**Causes**: lung cancer (small cell and non-small cell) and non-Hodgkin lymphoma account for most malignant cases; thrombosis around central lines and pacing leads is an increasing benign cause.",
+        "**Features**: facial, neck and arm swelling, plethora, distended non-pulsatile neck veins, dilated chest wall collaterals, breathlessness and cough, headache worse on bending, hoarseness; symptoms worse lying flat and in the morning. Usually develops over weeks, allowing collaterals.",
+        "**Red flags** (true emergencies): stridor from laryngeal oedema or tracheal compression, confusion or coma from cerebral oedema, haemodynamic compromise.",
+        "**Investigation**: contrast CT chest confirms site, cause and thrombus; obtain histology before treatment if the diagnosis is unknown, because small cell lung cancer, lymphoma and germ cell tumours are chemosensitive and steroids can obscure lymphoma histology.",
+        "**Initial**: sit upright, oxygen if hypoxic, analgesia, opioid for breathlessness, avoid IV lines and fluids in the arms. Dexamethasone 8-16 mg daily is widely used though evidence is weak; most useful for lymphoma and with radiotherapy.",
+        "**Stent**: endovascular stenting relieves symptoms in the great majority within 24-72 hours and is first choice for severe symptoms or when histology is pending. Anticoagulate if thrombus is present.",
+        "**Tumour-directed**: chemotherapy for small cell lung cancer, lymphoma and germ cell tumours; radiotherapy for non-small cell lung cancer (response over 1-3 weeks).",
+        "**Anaesthetic relevance**: a large mediastinal mass with SVC obstruction risks airway and cardiovascular collapse on induction: awake or spontaneous-breathing techniques, lower-limb IV access, head-up position, rigid bronchoscope and a plan for rescue.",
+        "**Not treating**: in the dying, symptom control with opioid, benzodiazepine, steroid and positioning."
+      ]
+    },
+    {
+      "h": "Hypercalcaemia of malignancy",
+      "p": [
+        "It affects a substantial minority of patients with advanced cancer, most often squamous cell cancers (lung, head and neck, oesophagus, cervix), breast, renal, myeloma and lymphoma. Mechanisms: humoral, from tumour PTH-related peptide (the commonest, about 80%, and it occurs without bone metastases); local osteolysis; calcitriol production in lymphoma; ectopic PTH rarely. PTH is suppressed.",
+        "Symptoms are easily attributed to cancer or opioids: fatigue, anorexia, nausea, constipation, polyuria and thirst, dehydration, confusion, drowsiness, and a short QT interval. Corrected calcium (mmol/L) = measured + 0.02 x (40 - albumin in g/L). Mild is below 3.0, moderate 3.0-3.5, severe above 3.5 mmol/L (14 mg/dL)."
+      ],
+      "table": {
+        "head": ["Treatment", "Dose", "Onset and notes"],
+        "rows": [
+          ["0.9% saline", "2-4 L over the first 24 h according to hydration and cardiac status (some guidance 200-300 mL/h initially)", "Lowers calcium modestly; essential before bisphosphonate; loop diuretic only for fluid overload"],
+          ["Zoledronic acid", "4 mg IV over at least 15 minutes", "Onset 2-4 days, nadir about a week, lasts 3-4 weeks; reduce dose or avoid in severe renal impairment; flu-like reaction; superior to pamidronate in pooled trials (Major 2001)"],
+          ["Pamidronate", "60-90 mg IV over 2-4 hours", "Alternative"],
+          ["Denosumab", "120 mg SC (repeat weekly doses in the first month in refractory protocols)", "Not renally cleared; for bisphosphonate-refractory hypercalcaemia or renal failure; risk of hypocalcaemia"],
+          ["Calcitonin", "4 units/kg SC or IM every 12 hours", "Works in hours; tachyphylaxis in about 48 hours; bridge in severe symptomatic cases"],
+          ["Corticosteroid", "Prednisolone 40-60 mg or dexamethasone", "Lymphoma, myeloma, calcitriol-mediated"],
+          ["Dialysis", "-", "Rarely, severe hypercalcaemia with renal failure in a patient with treatable disease"]
+        ]
+      },
+      "list": [
+        "The Endocrine Society 2023 guideline suggests an IV bisphosphonate or denosumab for hypercalcaemia of malignancy, with a conditional preference for denosumab, and adding calcitonin initially when severe.",
+        "Stop thiazides, calcium and vitamin D supplements; review lithium.",
+        "Recheck calcium at about 5-7 days; do not repeat the bisphosphonate earlier.",
+        "Median survival after a first episode is only a few months unless effective anticancer treatment exists; refractory or recurrent hypercalcaemia in a deteriorating patient may be left untreated, with the drowsiness it brings accepted and thirst, nausea and delirium palliated."
+      ]
+    },
+    {
+      "h": "Major haemorrhage",
+      "list": [
+        "**At risk**: head-and-neck cancers near the carotid (especially after radiotherapy or surgery, with a fungating or infected wound: carotid blow-out), central lung tumours, upper GI and pelvic tumours, haematological malignancy, thrombocytopenia, liver failure, anticoagulant use. A herald bleed often precedes a major one.",
+        "**Anticipate**: discuss the risk sensitively with family (and the patient if he or she wishes), review anticoagulants and NSAIDs, consider prophylactic radiotherapy or embolisation, keep dark towels and a pre-drawn or readily accessible dose of midazolam at the bedside, decide in advance whether resuscitation and transfusion are appropriate.",
+        "**Reversible and appropriate to treat**: resuscitate, tranexamic acid 1 g IV, correct coagulopathy, endoscopy, interventional radiology, surgery, haemostatic radiotherapy; topical measures for surface bleeding (pressure, tranexamic acid-soaked gauze, adrenaline 1:1,000-soaked gauze, alginate dressings, sucralfate paste).",
+        "**Terminal haemorrhage** (rapid, large, not survivable): death occurs within minutes. Stay with the patient and hold him or her, call for help, apply pressure with dark towels, lateral position, and give midazolam 10 mg IM (deltoid), IV or buccal if the patient is distressed and it can be given without leaving the bedside. Subcutaneous absorption is unreliable in shock. Opioids are for pain or breathlessness, not sedation.",
+        "**Afterwards**: support and debrief family and staff; such deaths are traumatic."
+      ]
+    },
+    {
+      "h": "Seizures",
+      "list": [
+        "**Causes**: brain primary or metastases, leptomeningeal disease, stroke, hyponatraemia, hypoglycaemia, hypocalcaemia, uraemia, hypoxia, drug toxicity (tramadol, pethidine, high-dose opioids, some antibiotics), withdrawal of alcohol, benzodiazepines or antiepileptics when the oral route is lost.",
+        "**Acute**: protect from injury, recovery position, oxygen; if lasting more than 5 minutes: midazolam 10 mg buccal or 5-10 mg SC or IM; or lorazepam 4 mg IV; or diazepam 10 mg rectally. Repeat once after 10 minutes.",
+        "**Status epilepticus where full treatment is appropriate**: standard hospital protocol with IV levetiracetam, valproate or phenytoin.",
+        "**Maintenance**: levetiracetam 250-500 mg twice daily is the usual first choice (few interactions, IV and oral 1:1); avoid enzyme inducers with chemotherapy and steroids. Prophylactic antiepileptics are not recommended for brain tumours without seizures.",
+        "**Cannot swallow, last days**: midazolam 20-30 mg/24 h by subcutaneous infusion; levetiracetam by subcutaneous infusion at the same dose as oral is increasingly used; phenobarbital 100-200 mg SC or IM stat then by separate infusion for refractory cases.",
+        "**Raised intracranial pressure**: dexamethasone 8-16 mg daily.",
+        "Teach the family what to do and provide buccal midazolam for home."
+      ]
+    },
+    {
+      "h": "Opioid overdose and toxicity",
+      "p": [
+        "True life-threatening respiratory depression is uncommon in patients on stable opioid doses. It follows prescribing or conversion errors, patch misuse or heat exposure, accumulation in new renal failure, sudden removal of the pain stimulus (after a nerve block, radiotherapy or surgery), or co-administered sedatives. Distinguish it from the dying process: a patient in the last hours with slow, irregular breathing does not need naloxone.",
+        "Complete reversal in an opioid-dependent patient causes severe pain, acute withdrawal, agitation, vomiting, hypertension and sometimes pulmonary oedema and arrhythmia."
+      ],
+      "list": [
+        "**Respiratory rate 8/min or more, rousable, not cyanosed**: omit or reduce the next dose, observe, look for a cause.",
+        "**Respiratory rate below 8/min with barely rousable or unconscious state, or cyanosis**: stop the opioid, support the airway and give oxygen; dilute naloxone 400 micrograms to 10 mL with saline and give 0.5 mL (20 micrograms) IV every 2 minutes, flushing each time, until respiration is satisfactory. Some guidance uses 40-100 microgram increments.",
+        "Naloxone's half-life (about an hour) is shorter than that of morphine, modified-release preparations, methadone and transdermal fentanyl: further boluses or an infusion (about two-thirds of the effective bolus dose per hour) may be needed, with close observation; remove the patch.",
+        "The aim is adequate breathing, not full wakefulness.",
+        "Afterwards restart analgesia at a lower dose once the cause is addressed, and report and review the incident."
+      ]
+    },
+    {
+      "h": "Neutropenic sepsis",
+      "list": [
+        "**Definition** (NICE): temperature above 38 C or other signs of sepsis in a patient with a neutrophil count of 0.5 x 10^9/L or lower on anticancer treatment. Steroids and frailty may mask fever.",
+        "**Action**: treat as an emergency: cultures and lactate without delaying antibiotics; empirical piperacillin-tazobactam (or local protocol, for example a carbapenem where resistance is prevalent) within one hour; fluids; add cover for MRSA or resistant Gram-negatives only on specific indication; reassess at 48 hours.",
+        "**Risk stratification**: MASCC score of 21 or more indicates low risk and possible early oral or outpatient therapy; CISNE for stable solid-tumour patients.",
+        "**G-CSF**: for prevention in high-risk regimens; not routine as treatment.",
+        "**Palliative judgement**: a patient on palliative chemotherapy with reasonable performance status should be treated fully, since the episode is reversible. A patient in the last days with marrow failure from disease may reasonably receive comfort care only, or oral antibiotics if they relieve symptoms. This should have been discussed when palliative chemotherapy was offered.",
+        "This is also a prompt to review whether further chemotherapy serves the patient's goals."
+      ]
+    },
+    {
+      "h": "Other acute problems worth naming",
+      "list": [
+        "Acute airway obstruction and stridor: steroids, nebulised adrenaline, heliox where available, stent or tracheostomy if appropriate; otherwise opioid and midazolam.",
+        "Pathological fracture: analgesia, regional block, fixation if prognosis exceeds a few weeks; fixation is often the best analgesic.",
+        "Acute urinary retention and bilateral ureteric obstruction: catheter; nephrostomy or stent only if it serves the patient's goals, since uraemia can be a gentle death.",
+        "Pain crisis: bedside titration of IV or SC morphine every 10-15 minutes, search for a new cause such as fracture or cord compression.",
+        "Raised intracranial pressure, pericardial tamponade, pulmonary embolism: same framework of reversibility and goals."
+      ]
+    }
+  ],
+  "pearls": [
+    "New back pain in a cancer patient is cord compression until an MRI of the whole spine says otherwise; do not wait for weakness.",
+    "Dexamethasone 16 mg for MSCC (NICE NG234); the old 96 mg regimen is obsolete.",
+    "Hypercalcaemia is driven by PTHrP in most cases and can occur without bone metastases; always rehydrate before the bisphosphonate.",
+    "In terminal haemorrhage, your presence is the treatment; do not leave the bedside to draw up drugs.",
+    "Naloxone 20 micrograms at a time for a patient on long-term opioids, not 400 micrograms.",
+    "Examiners want both halves: what to do, and when not to do it."
+  ],
+  "guidelines": [
+    { "name": "NICE NG234: Spinal metastases and metastatic spinal cord compression", "year": "2023", "url": "https://www.nice.org.uk/guidance/ng234" },
+    { "name": "Endocrine Society Clinical Practice Guideline: Treatment of Hypercalcemia of Malignancy in Adults", "year": "2023", "url": "https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia" },
+    { "name": "El-Hajj Fuleihan G et al. Treatment of Hypercalcemia of Malignancy in Adults (J Clin Endocrinol Metab)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36545746/" },
+    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index, includes febrile neutropenia and bone health)", "year": "current", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" }
+  ],
+  "videos": [
+    { "title": "Metastatic spinal cord compression: recognition and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=metastatic+spinal+cord+compression+recognition+management", "kind": "search" },
+    { "title": "Oncological and palliative care emergencies overview", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=palliative+care+emergencies+hypercalcaemia+SVC+obstruction+haemorrhage+lecture", "kind": "search" },
+    { "title": "Hypercalcaemia of malignancy management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=hypercalcaemia+of+malignancy+management+zoledronic+acid+denosumab", "kind": "search" }
+  ],
+  "reading": [
+    "Patchell RA et al. Direct decompressive surgical resection in the treatment of spinal cord compression caused by metastatic cancer. Lancet 2005",
+    "Hoskin PJ et al. Effect of single-fraction vs multifraction radiotherapy on ambulatory status among patients with spinal canal compression from metastatic cancer (SCORAD). JAMA 2019",
+    "Oxford Textbook of Palliative Medicine: chapter on emergencies in palliative medicine",
+    "Twycross, Wilcock and Howard: Palliative Care Formulary, naloxone and bisphosphonate monographs",
+    "StatPearls (NCBI Bookshelf): Superior Vena Cava Syndrome; Malignancy-Related Hypercalcemia"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60-year-old man with carcinoma prostate has had mid-thoracic back pain for three weeks and now says his legs feel heavy. You are the consultant covering the pain and palliative service. What do you do?",
+      "framework": "Recognise MSCC, act within hours: examine, steroid, immobilise if unstable, MRI, definitive treatment decision, supportive care.",
+      "answer": [
+        "This is metastatic spinal cord compression until proved otherwise, and his outcome depends on his neurology at the time treatment starts.",
+        "I examine for power, reflexes, sensory level, perianal sensation and a palpable bladder, and document it.",
+        "I give dexamethasone 16 mg straight away with gastroprotection, check glucose, provide analgesia and nurse him flat with spinal alignment until stability is assessed.",
+        "I arrange an MRI of the whole spine the same day, within 24 hours at most.",
+        "I speak to the spinal surgeon and radiation oncologist together: surgery followed by radiotherapy if there is instability, single-level disease, good performance status and prognosis over three months; otherwise urgent radiotherapy, which may be a single 8 Gy fraction.",
+        "Supportive care: catheter if retention, bowel regimen, pressure care, thromboprophylaxis, physiotherapy.",
+        "I explain the situation and realistic expectations to him and his family, and taper steroids after treatment."
+      ],
+      "pitfalls": ["Waiting for weakness or a routine MRI slot", "Imaging only the painful segment", "Forgetting the steroid"],
+      "followups": ["What did the Patchell trial show?", "What is the SINS score?", "Would you still treat if he had been paraplegic for ten days?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A woman with squamous cell carcinoma of the cervix on morphine becomes drowsy, confused, constipated and thirsty. Corrected calcium is 3.6 mmol/L. How will you manage her, and would you always treat?",
+      "framework": "Confirm, assess appropriateness, rehydrate, antiresorptive, adjuncts, review, prognosis discussion.",
+      "answer": [
+        "This is severe hypercalcaemia of malignancy, probably PTHrP-mediated; the symptoms could be mistaken for opioid toxicity, and renal impairment may make both true.",
+        "I first decide if treatment fits her situation: if this is a first episode and she was functioning reasonably last week, I treat, because it can restore clarity and comfort.",
+        "I rehydrate with 0.9% saline, 2 to 4 litres over 24 hours adjusted to cardiac and renal status, and stop thiazides and calcium or vitamin D supplements.",
+        "Once urine output is established I give zoledronic acid 4 mg IV over 15 minutes, adjusting for renal function, or denosumab 120 mg if renal function is poor.",
+        "Because she is severely symptomatic I add calcitonin 4 units/kg twelve-hourly for 48 hours for a rapid effect.",
+        "I reduce morphine in case of metabolite accumulation, recheck calcium at 5 to 7 days, and expect a response by day 3 or 4.",
+        "I tell the family that hypercalcaemia marks advanced disease with a prognosis often of weeks to a few months; if it recurs when she is bed-bound and dying, I would not treat it again but palliate symptoms."
+      ],
+      "pitfalls": ["Bisphosphonate before fluids", "Furosemide in a dry patient", "Treating every recurrence regardless of trajectory"],
+      "followups": ["What are the mechanisms of hypercalcaemia in malignancy?", "What does the Endocrine Society 2023 guideline recommend?", "What are the adverse effects of zoledronic acid?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient with recurrent carcinoma of the hypopharynx, previously irradiated, has a fungating neck wound and had a small bleed yesterday. How do you prepare, and what do you do if he bleeds massively on your ward?",
+      "framework": "Anticipation: risk discussion, reversible options, crisis plan. Then crisis actions in order.",
+      "answer": [
+        "The small bleed is a herald bleed; he is at high risk of carotid blow-out.",
+        "I review whether any intervention is appropriate: stopping antiplatelets and NSAIDs, treating wound infection, vascular or interventional radiology opinion for stenting or embolisation if his condition and wishes support it.",
+        "I talk with the family, and with him as far as he wishes, about the possibility of a sudden large bleed and agree that resuscitation and transfer to ICU would not help.",
+        "I write a crisis plan: dark towels at the bedside, midazolam 10 mg prescribed and immediately available, nurses briefed, side room if possible.",
+        "If he bleeds: someone stays with him throughout, applies pressure with towels, turns him to his side, and calls for help.",
+        "If he is conscious and distressed, midazolam 10 mg IM or IV is given by whoever can do so without leaving him alone; death usually occurs in minutes.",
+        "Afterwards I spend time with the family and debrief the staff."
+      ],
+      "pitfalls": ["No advance discussion", "Leaving the patient to fetch drugs", "Starting futile resuscitation by default"],
+      "followups": ["Why IM rather than subcutaneous midazolam?", "What topical measures control surface bleeding from a fungating wound?", "How do you support nurses after a traumatic death?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient on a fentanyl patch and morphine is found with a respiratory rate of 6 per minute and is barely rousable. How do you use naloxone in a palliative care patient?",
+      "framework": "Confirm it is overdose and not dying, supportive measures, titrated dosing with numbers, duration problem, aftermath.",
+      "answer": [
+        "I check this is opioid toxicity, with pin-point pupils and a precipitant, and not the terminal phase, in which naloxone would only cause distress.",
+        "I stop opioids, remove the patch, open the airway, give oxygen and call for help.",
+        "With a rate below 8 and reduced consciousness, I dilute naloxone 400 micrograms to 10 mL and give 0.5 mL, that is 20 micrograms, IV every two minutes until the respiratory rate is adequate.",
+        "The goal is safe breathing, not full reversal, because abrupt reversal causes severe pain and withdrawal.",
+        "Naloxone lasts about an hour, far shorter than the fentanyl depot under the skin, so I keep him under close observation and repeat boluses or run an infusion.",
+        "I look for the cause: dose error, heat or fever increasing patch absorption, new renal failure, added sedatives, or pain relieved by a recent procedure.",
+        "When he is stable I restart analgesia at a lower dose and report the incident."
+      ],
+      "pitfalls": ["A 400 microgram bolus", "Forgetting the patch depot", "Giving naloxone for drowsiness alone"],
+      "followups": ["What is the half-life of naloxone?", "How would you calculate a naloxone infusion?", "What if there is no IV access?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A bed-bound patient with metastatic gastric cancer on third-line palliative chemotherapy is brought with fever and a neutrophil count of 0.2. The family wants 'everything done'; the patient is drowsy. Should he go to ICU?",
+      "framework": "Separate the reversible event from the irreversible trajectory, clarify wishes, propose a time-limited plan with ceilings.",
+      "answer": [
+        "Neutropenic sepsis is a reversible complication of treatment, so the default is prompt full ward-level treatment: cultures and broad-spectrum antibiotics within an hour, and fluids.",
+        "Whether to escalate to organ support depends on his trajectory before this episode: bed-bound on third-line chemotherapy suggests a prognosis of weeks regardless of the infection.",
+        "I would find out what he has said about his wishes and what the oncologist has discussed.",
+        "I meet the family, explore what 'everything' means to them, and explain that we will treat the infection actively.",
+        "I recommend a time-limited trial of antibiotics and fluids with review at 48 to 72 hours, and explain that ventilation and vasopressors would be unlikely to return him to a life he would value.",
+        "If the family and team agree, I document the ceiling of treatment and resuscitation status; if they do not, I offer a second opinion and involve ICU colleagues in the discussion rather than refuse unilaterally.",
+        "In parallel I ensure symptom control and would raise stopping chemotherapy once the crisis has passed."
+      ],
+      "pitfalls": ["Denying antibiotics because he is 'palliative'", "Automatic ICU admission without a goals discussion"],
+      "followups": ["What is the MASCC score?", "How do you conduct this family meeting?", "What does Indian law say about limiting treatment here?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How does superior vena cava obstruction present and how is it managed? What matters to you as an anaesthesiologist?",
+      "framework": "Causes, features, urgency markers, investigation including histology, treatment options, anaesthetic hazards.",
+      "answer": [
+        "Most malignant cases are due to lung cancer or lymphoma compressing or invading the SVC; line-related thrombosis is the main benign cause.",
+        "It presents over days to weeks with facial and arm swelling, distended neck and chest wall veins, breathlessness, cough and headache, worse on lying flat.",
+        "Stridor, altered consciousness or haemodynamic compromise make it a true emergency.",
+        "Contrast CT confirms it; if the tumour type is unknown, histology should be obtained before radiotherapy or prolonged steroids because lymphoma, small cell and germ cell tumours are chemosensitive.",
+        "Initial care is sitting upright, oxygen, dexamethasone 8-16 mg and symptom control; endovascular stenting gives relief within a day or two and is preferred for severe symptoms.",
+        "Definitive treatment is chemotherapy or radiotherapy according to histology, and anticoagulation if there is thrombus.",
+        "For anaesthesia: lower-limb venous access, head-up position, airway oedema and possible tracheal compression from a mediastinal mass, so I would maintain spontaneous ventilation, avoid coughing and straining, and have rigid bronchoscopy and a rescue plan available."
+      ],
+      "pitfalls": ["Starting radiotherapy without histology", "Fluids and drugs through arm veins"],
+      "followups": ["How would you anaesthetise for a mediastinal biopsy in this patient?", "What is the evidence for steroids?", "When would you not treat SVC obstruction?"]
+    }
+  ]
+}
