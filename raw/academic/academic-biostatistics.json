@@ -1,0 +1,283 @@
+{
+  "id": "academic-biostatistics",
+  "domain": "academic",
+  "order": 7,
+  "title": "Biostatistics you must be able to explain aloud",
+  "priority": "must",
+  "summary": "Explain in plain words how to describe data, choose a test, interpret a p-value and confidence interval, reason about error and power, read survival curves, diagnostic metrics, ROC curves and forest plots, and say what heterogeneity, fragility and a Bayesian result mean.",
+  "highYield": [
+    "Data types decide everything: **nominal, ordinal** (categorical) and **discrete, continuous** (numerical; interval or ratio). Pain score on a 0 to 10 scale is ordinal: report median and IQR and use non-parametric tests by default.",
+    "Normal distribution: mean = median = mode; about **68%, 95% and 99.7%** of values lie within 1, 1.96 (roughly 2) and 3 SD. **SD describes spread of the data; SEM (SD/root n) describes precision of the mean**. Never use SEM to describe variability.",
+    "**p-value**: the probability of obtaining a result at least as extreme as that observed **if the null hypothesis were true**. It is not the probability that the null is true, and it says nothing about the size or importance of the effect.",
+    "**95% confidence interval**: if the study were repeated many times, 95% of such intervals would contain the true value. It shows magnitude and precision; if it excludes the null value (0 for differences, 1 for ratios), p < 0.05.",
+    "**Type I error (alpha)**: false positive, rejecting a true null. **Type II error (beta)**: false negative. **Power = 1 - beta**, conventionally 80 to 90%.",
+    "Multiple comparisons inflate type I error: familywise error = 1 - (1 - alpha)^k; with 10 tests about 40%. Control by ANOVA with post-hoc tests, Bonferroni (alpha/k), Holm, or false discovery rate.",
+    "**Correlation** measures strength and direction of linear association (r from -1 to +1; r squared = variance explained); **regression** gives an equation to predict and adjusts for confounders. Neither proves causation. Agreement between two monitors needs **Bland-Altman**, not correlation.",
+    "**Survival analysis**: Kaplan-Meier curves handle censoring; compare by **log-rank test**; **Cox regression** gives adjusted **hazard ratios** under the proportional-hazards assumption.",
+    "Sensitivity and specificity are properties of the test; **predictive values change with prevalence**; likelihood ratios convert pre-test to post-test odds; **AUC of the ROC curve** summarises discrimination (0.5 useless, 1.0 perfect).",
+    "**NNT = 1 / absolute risk reduction**. Meta-analysis: forest plot squares (study estimate, size by weight), horizontal lines (CI), diamond (pooled); **I squared** roughly 25, 50, 75% for low, moderate, high heterogeneity. **Fragility index**: number of event switches that would turn a significant result non-significant."
+  ],
+  "deep": [
+    {
+      "h": "Describing data: types, distributions and summary measures",
+      "table": {
+        "head": ["Data type", "Examples", "Summary", "Display"],
+        "rows": [
+          ["Nominal (categorical, no order)", "Sex, blood group, type of surgery, PONV yes/no", "Number and percentage; mode", "Bar chart"],
+          ["Ordinal (ordered categories)", "ASA physical status, Mallampati class, Cormack-Lehane grade, numerical rating scale for pain, Ramsay score", "Median and interquartile range", "Bar chart, box plot"],
+          ["Discrete numerical", "Number of intubation attempts, rescue analgesic doses", "Median and IQR, or mean if many values", "Bar chart, histogram"],
+          ["Continuous numerical", "Blood pressure, time to first analgesia, serum lactate", "Mean and SD if normal; median and IQR if skewed", "Histogram, box plot"],
+          ["Time-to-event", "Time to extubation, survival", "Median survival, survival proportion at fixed times", "Kaplan-Meier curve"]
+        ]
+      },
+      "list": [
+        "**Normal (Gaussian) distribution**: symmetric and bell-shaped, defined by mean and SD. Mean plus or minus 1.96 SD covers 95% of observations. The z-score is the number of SDs from the mean.",
+        "**Skew**: positive (right) skew has a long tail to the right with mean greater than median (length of ICU stay, opioid consumption); negative skew the reverse. Log transformation often normalises right-skewed data.",
+        "**Testing normality**: look at the histogram and Q-Q plot first; Shapiro-Wilk (preferred for small samples) or Kolmogorov-Smirnov tests; a quick warning sign is SD greater than half the mean for a variable that cannot be negative.",
+        "**Other distributions**: binomial (number of successes in n trials), Poisson (counts of rare events per unit time), t distribution (small samples; heavier tails), chi-square and F (test statistics).",
+        "**Central limit theorem**: means of sufficiently large samples are approximately normally distributed whatever the shape of the population, which is why parametric tests are robust with larger samples.",
+        "**SD versus SEM**: SD describes scatter of individuals; SEM = SD / square root of n describes how precisely the sample mean estimates the population mean and is used to build the confidence interval (mean plus or minus 1.96 SEM).",
+        "**Parametric tests assume** approximately normal distribution (of the data or residuals), equal variances (Levene's test) and independent observations. When assumptions fail or data are ordinal, use non-parametric (rank-based) tests."
+      ]
+    },
+    {
+      "h": "Choosing a statistical test",
+      "table": {
+        "head": ["Situation", "Continuous, normally distributed", "Ordinal or non-normal", "Categorical"],
+        "rows": [
+          ["Two independent groups", "Unpaired (Student's) t-test; Welch's t-test if variances unequal", "Mann-Whitney U (Wilcoxon rank-sum)", "Chi-square test; Fisher's exact test if any expected cell count is below 5"],
+          ["Two paired or repeated measurements", "Paired t-test", "Wilcoxon signed-rank test", "McNemar's test"],
+          ["Three or more independent groups", "One-way ANOVA, then post-hoc tests (Tukey, Bonferroni, Dunnett versus control)", "Kruskal-Wallis, then Dunn's test", "Chi-square test (r by c)"],
+          ["Three or more repeated measurements", "Repeated-measures ANOVA or linear mixed model", "Friedman test", "Cochran's Q"],
+          ["Association between two variables", "Pearson correlation coefficient", "Spearman rank correlation", "Chi-square; phi or Cramer's V"],
+          ["Predicting an outcome, adjusting for other variables", "Linear regression (continuous outcome)", "Ordinal logistic regression", "Logistic regression (binary outcome; gives odds ratios)"],
+          ["Time to event", "Kaplan-Meier with log-rank test; Cox proportional hazards regression", "Same", "Same"],
+          ["Agreement between two methods or observers", "Bland-Altman analysis; intraclass correlation coefficient", "Weighted kappa", "Cohen's kappa"]
+        ]
+      },
+      "list": [
+        "**The four questions before choosing**: what type of data is the outcome; how many groups; are the groups independent or paired; do the data meet parametric assumptions?",
+        "**Why ANOVA rather than several t-tests**: three groups need three pairwise tests, raising the chance of a false positive; ANOVA tests the global null once, and post-hoc tests control the error for pairwise comparisons.",
+        "**Repeated haemodynamic measurements over time** in two groups are best analysed by a mixed model or repeated-measures ANOVA (group, time and interaction), or by a summary measure such as area under the curve, not by a t-test at every time point.",
+        "**Chi-square** compares observed with expected frequencies; degrees of freedom = (rows - 1) x (columns - 1). For ordered categories a chi-square test for trend uses the ordering.",
+        "**Pain scores**: ordinal, usually reported as median (IQR) and compared with Mann-Whitney; with large samples and many scale points parametric analysis of means is often defensible, and you should be able to argue either way."
+      ]
+    },
+    {
+      "h": "p-values, confidence intervals, errors and power",
+      "list": [
+        "**Hypothesis testing**: assume the null hypothesis; calculate the probability of data at least as extreme as observed under that assumption (the p-value); if it is below the pre-set alpha, reject the null.",
+        "**What p is not**: not the probability that the null is true; not the probability that the result is due to chance; not a measure of effect size; 1 - p is not the probability that the treatment works. p = 0.049 and p = 0.051 are essentially the same evidence.",
+        "**Statistical versus clinical significance**: a large trial can show a statistically significant 2 mmHg difference that does not matter; a small trial can miss an important difference. Always ask for the effect size and its confidence interval against the minimal clinically important difference.",
+        "**Confidence interval**: a range of plausible values for the true effect. Width depends on sample size and variability. A non-significant result with a wide interval that includes clinically important benefit and harm is inconclusive, not negative.",
+        "**One-sided versus two-sided**: two-sided tests are standard; one-sided tests are justified in non-inferiority designs or when a difference in one direction is impossible or irrelevant.",
+        "**Errors**: type I (alpha) is claiming a difference that does not exist; type II (beta) is missing a difference that exists. Lowering alpha without increasing the sample raises beta.",
+        "**Power** rises with larger sample size, larger true effect, smaller variability and larger alpha. Post-hoc 'observed power' calculations are uninformative; interpret the confidence interval instead.",
+        "**Multiplicity**: many outcomes, time points, subgroups and interim looks each offer another chance of a false positive. Remedies: one primary outcome, pre-specification, hierarchical (gatekeeping) testing, Bonferroni or Holm adjustment, false discovery rate for large exploratory families, alpha-spending for interim analyses.",
+        "**P-hacking and HARKing**: trying analyses until one is significant, and hypothesising after results are known. Protection: registered protocol and statistical analysis plan.",
+        "The American Statistical Association's 2016 statement on p-values is the reference for these cautions."
+      ]
+    },
+    {
+      "h": "Correlation, regression and agreement",
+      "list": [
+        "**Pearson's r** measures linear association between two continuous, normally distributed variables; **Spearman's rho** is rank-based for ordinal or skewed data or monotonic non-linear relations. r squared (coefficient of determination) is the proportion of variance in one variable explained by the other.",
+        "**Cautions**: correlation is not causation; it is sensitive to outliers and to the range of values sampled; a significant r in a large sample can be trivially small; always look at the scatter plot.",
+        "**Simple linear regression**: y = a + bx; b (slope) is the change in y per unit change in x. Assumptions: linearity, independence, homoscedasticity (constant variance of residuals) and normally distributed residuals.",
+        "**Multiple regression** estimates the effect of each predictor adjusted for the others; this is the main analytic tool against confounding in observational studies.",
+        "**Logistic regression** for binary outcomes gives adjusted **odds ratios** (exponentiated coefficients). A rule of thumb to avoid overfitting is about 10 outcome events per predictor variable. The odds ratio approximates the relative risk only when the outcome is rare.",
+        "**Model checks**: collinearity between predictors, goodness of fit (Hosmer-Lemeshow), discrimination (c-statistic, equal to AUC), calibration, and validation in new data.",
+        "**Agreement is not correlation**: two cardiac output monitors can correlate perfectly yet differ systematically. **Bland-Altman analysis** plots the difference between methods against their mean, giving the **bias** (mean difference) and **limits of agreement** (bias plus or minus 1.96 SD of differences), which are then judged against a clinically acceptable limit. For cardiac output comparisons, percentage error (Critchley and Critchley criterion of 30%) and trending analysis are added.",
+        "**Kappa** measures agreement beyond chance for categorical ratings (for example two observers grading laryngeal view); values above about 0.6 are usually called substantial and above 0.8 almost perfect (Landis and Koch)."
+      ]
+    },
+    {
+      "h": "Survival analysis",
+      "list": [
+        "Used for any time-to-event outcome: death, time to first rescue analgesic, time to extubation, catheter survival.",
+        "**Censoring**: participants who are lost, withdraw, or reach study end without the event still contribute time at risk up to that point. The key assumption is that censoring is unrelated to prognosis (non-informative).",
+        "**Kaplan-Meier estimator**: survival probability recalculated at each event time, producing a step curve; tick marks show censoring; the number at risk should be shown beneath. **Median survival** is the time at which the curve crosses 50%.",
+        "**Log-rank test** compares whole curves between groups under the null of no difference; it is most powerful when hazards are proportional and loses power if curves cross.",
+        "**Hazard ratio** from **Cox proportional hazards regression**: the ratio of instantaneous event rates, adjusted for covariates. HR 0.75 means a 25% lower hazard at any time, not that patients live 25% longer. The proportional-hazards assumption is checked with log-minus-log plots or Schoenfeld residuals.",
+        "**Competing risks**: when another event prevents the event of interest (death before ICU discharge), standard Kaplan-Meier overestimates incidence; use cumulative incidence functions and Fine-Gray models.",
+        "**Immortal time bias**: misclassifying the period before treatment starts as treated survival time in observational studies creates a spurious benefit."
+      ]
+    },
+    {
+      "h": "Diagnostic tests, ROC curves and measures of effect",
+      "table": {
+        "head": ["Measure", "Formula (2 x 2 table: a = true positive, b = false positive, c = false negative, d = true negative)", "Comment"],
+        "rows": [
+          ["Sensitivity", "a / (a + c)", "Proportion of diseased who test positive; a highly sensitive test, when negative, rules out (SnNout)"],
+          ["Specificity", "d / (b + d)", "Proportion of non-diseased who test negative; a highly specific test, when positive, rules in (SpPin)"],
+          ["Positive predictive value", "a / (a + b)", "Depends on prevalence; low when the condition is rare, as with bedside difficult-airway tests"],
+          ["Negative predictive value", "d / (c + d)", "High when the condition is rare"],
+          ["Positive likelihood ratio", "sensitivity / (1 - specificity)", "Above 10 strongly rules in"],
+          ["Negative likelihood ratio", "(1 - sensitivity) / specificity", "Below 0.1 strongly rules out"],
+          ["Accuracy", "(a + d) / total", "Misleading when prevalence is low"],
+          ["Absolute risk reduction (ARR)", "control event rate - experimental event rate", "Depends on baseline risk"],
+          ["Relative risk (RR) and relative risk reduction", "EER / CER; RRR = 1 - RR", "Tends to be constant across baseline risks; sounds more impressive than ARR"],
+          ["Number needed to treat (NNT)", "1 / ARR", "Round up; always state comparator, outcome and time frame. Number needed to harm = 1 / absolute risk increase"],
+          ["Odds ratio", "(a x d) / (b x c)", "Used in case-control studies and logistic regression; approximates RR for rare outcomes"]
+        ]
+      },
+      "list": [
+        "**Worked NNT**: if PONV occurs in 40% with placebo and 30% with a drug, ARR is 10 percentage points, RR 0.75, RRR 25%, and NNT 10.",
+        "**ROC curve**: plots sensitivity (true positive rate) against 1 - specificity (false positive rate) across all thresholds of a continuous test. **AUC** is the probability that a randomly chosen diseased person has a higher test value than a non-diseased person: 0.5 is chance; conventionally 0.7 to 0.8 acceptable, 0.8 to 0.9 good, above 0.9 excellent.",
+        "**Choosing a cut-off**: the Youden index (sensitivity + specificity - 1) gives the statistically 'optimal' point, but the clinical choice depends on the relative cost of false negatives and false positives.",
+        "**Bayes in diagnosis**: post-test odds = pre-test odds x likelihood ratio. This is why a test with 90% sensitivity and specificity still yields mostly false positives when the condition has a prevalence of 1 to 2%.",
+        "**Spectrum bias and verification bias** inflate accuracy when the test is studied only in obvious cases or the reference standard is applied only to test positives."
+      ]
+    },
+    {
+      "h": "Meta-analysis, heterogeneity, fragility and Bayesian thinking",
+      "list": [
+        "**Systematic review** uses a pre-registered protocol (PROSPERO), explicit question and eligibility, comprehensive search, duplicate selection and extraction, risk-of-bias assessment and GRADE; **meta-analysis** is the statistical pooling within it. Reported by PRISMA 2020.",
+        "**Forest plot**: each row is a study; the square marks the point estimate with area proportional to weight; the horizontal line is its confidence interval; the vertical line is no effect (1 for ratios, 0 for differences); the diamond's centre is the pooled estimate and its width the pooled confidence interval. If the diamond does not touch the line of no effect, the pooled result is statistically significant.",
+        "**Fixed-effect versus random-effects**: fixed-effect assumes one true effect and weights by precision, so large studies dominate; random-effects assumes a distribution of true effects, adds between-study variance (tau squared), gives relatively more weight to small studies and wider intervals. Choose on the basis of clinical and methodological diversity, not on the result of a heterogeneity test.",
+        "**Heterogeneity**: Cochran's Q (chi-square) test has low power with few studies, so p < 0.10 is used; **I squared** is the percentage of variability due to heterogeneity rather than chance. The Cochrane Handbook gives overlapping bands (0 to 40% might not be important, 30 to 60% moderate, 50 to 90% substantial, 75 to 100% considerable); the common shorthand is 25, 50 and 75% for low, moderate and high. A **prediction interval** shows the range of effects expected in a new setting.",
+        "**Exploring heterogeneity**: check data, pre-specified subgroup analysis, meta-regression, sensitivity analysis excluding high risk-of-bias studies; if unexplained and large, do not pool.",
+        "**Publication bias**: funnel plot asymmetry and Egger's test (unreliable with fewer than about 10 studies); trim-and-fill. Small-study effects are common in anaesthesia meta-analyses of small single-centre trials.",
+        "**Trial sequential analysis** applies monitoring boundaries to cumulative meta-analysis to judge whether the required information size has been reached. **Network meta-analysis** compares several treatments through direct and indirect evidence, assuming transitivity.",
+        "**Fragility index** (Walsh and colleagues, 2014): for a trial with a significant binary outcome, the minimum number of patients in one arm whose status would have to change from non-event to event to make p exceed 0.05 (using Fisher's exact test). A fragility index smaller than the number lost to follow-up signals a fragile result. Limits: only for dichotomous outcomes, tied to the 0.05 threshold, and correlated with sample size and p-value.",
+        "**Bayesian basics**: prior belief (as a probability distribution) is combined with the data (likelihood) to give a **posterior** distribution. Results are reported as the posterior probability of benefit (for example 'a 93% probability that the treatment reduces mortality') and a 95% **credible interval**, which can be read directly as 'there is a 95% probability that the true effect lies here'. Priors may be non-informative, sceptical or enthusiastic; sensitivity to the prior should be shown. Bayesian methods underlie adaptive platform trials and are increasingly used to re-analyse large critical care trials that narrowly miss frequentist significance."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say the p-value definition slowly and exactly: 'the probability of data this extreme or more, assuming the null hypothesis is true'. Most candidates get this wrong.",
+    "Mean plus or minus SEM in a table is a red flag that the authors are making variability look small.",
+    "Two monitors compared by correlation alone: say 'Bland-Altman' before the examiner does.",
+    "Predictive values belong to the population tested; sensitivity and specificity belong (largely) to the test.",
+    "NNT without a time frame and baseline risk is meaningless.",
+    "If shown a forest plot: read the outcome and axis first, then the side of benefit, the pooled diamond, I squared, the weights, and whether one study drives the result."
+  ],
+  "guidelines": [
+    { "name": "Cochrane Handbook for Systematic Reviews of Interventions, Chapter 10: Analysing data and undertaking meta-analyses", "year": "current online version", "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10" },
+    { "name": "Hopewell S et al. CONSORT 2025 statement (statistical reporting items for trials)", "year": "2025", "url": "https://www.bmj.com/content/389/bmj-2024-081123" },
+    { "name": "GRADE Handbook (imprecision, inconsistency and rating certainty of evidence)", "year": "2013", "url": "https://gradepro.org/handbook/" }
+  ],
+  "videos": [
+    { "title": "How to interpret a forest plot", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=how+to+interpret+a+forest+plot+meta-analysis", "kind": "search" },
+    { "title": "Choosing the right statistical test", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=choosing+the+right+statistical+test+medical+research", "kind": "search" },
+    { "title": "ROC curves and AUC explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ROC+curve+AUC+explained+diagnostic+test", "kind": "search" }
+  ],
+  "reading": [
+    "Indian Journal of Anaesthesia 2016 supplement on research methodology and biostatistics (open access series: data types, tests of significance, sample size, survival analysis)",
+    "Altman DG. Practical Statistics for Medical Research (textbook)",
+    "Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. The American Statistician 2016",
+    "Bland JM, Altman DG. Statistical methods for assessing agreement between two methods of clinical measurement. Lancet 1986",
+    "Walsh M et al. The statistical significance of randomized controlled trial results is frequently fragile: a case for a Fragility Index. J Clin Epidemiol 2014",
+    "BJA Education and Anaesthesia 'statistics in anaesthesia' review articles; Miller's Anesthesia chapter on interpreting the medical literature"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is a p-value? And what is a 95% confidence interval? Which do you prefer and why?",
+      "framework": "Exact definitions, common misreadings, the link between the two, then a committed preference with reason.",
+      "answer": [
+        "The p-value is the probability of obtaining a result at least as extreme as the one observed, assuming the null hypothesis is true.",
+        "It is not the probability that the null hypothesis is true, nor the probability that the finding is due to chance, and it tells nothing about the size of the effect.",
+        "By convention we reject the null when p is below a pre-specified alpha, usually 0.05, accepting a 5 percent risk of a type I error.",
+        "A 95 percent confidence interval is a range calculated so that, if the study were repeated many times, 95 percent of such intervals would contain the true population value.",
+        "The two are linked: if the 95 percent interval for a difference excludes zero, or for a ratio excludes one, then p is below 0.05.",
+        "I prefer the confidence interval because it gives the magnitude and direction of the effect and the precision of the estimate.",
+        "It lets me judge clinical importance: I compare the whole interval with the minimal clinically important difference.",
+        "It also stops me calling a small study 'negative' when the interval is wide enough to include an important benefit."
+      ],
+      "pitfalls": ["'Probability that the null hypothesis is true'", "'95% chance the true value is in this interval' stated as the frequentist definition", "Equating statistical and clinical significance"],
+      "followups": ["What is a credible interval?", "What does p = 0.06 mean?", "What is the difference between SD and SEM?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "In a thesis, three groups receive different doses of intrathecal dexmedetomidine. Outcomes are duration of analgesia in minutes, pain score at six hours, and incidence of bradycardia. Which tests would you use?",
+      "framework": "Classify each outcome, check assumptions, choose the test and post-hoc, mention multiplicity and presentation.",
+      "answer": [
+        "I classify the outcomes: duration of analgesia is continuous, pain score is ordinal, bradycardia is categorical; the three groups are independent.",
+        "For duration of analgesia I check distribution with a histogram and Shapiro-Wilk test; if approximately normal with similar variances I use one-way ANOVA, followed by a post-hoc test such as Tukey for pairwise comparisons.",
+        "If it is skewed, which time data often are, I use Kruskal-Wallis with Dunn's post-hoc test, or analyse as time-to-event with Kaplan-Meier curves and a log-rank test if some patients are censored.",
+        "For pain score at six hours, being ordinal, I report median and interquartile range and use Kruskal-Wallis.",
+        "For bradycardia I compare proportions with a chi-square test, or Fisher's exact test if expected counts are small.",
+        "I would not run multiple t-tests between pairs, because that inflates the type I error.",
+        "I would declare one primary outcome, duration of analgesia, on which the sample size was based, and treat the rest as secondary.",
+        "Results are presented with effect sizes and 95 percent confidence intervals, not p-values alone."
+      ],
+      "pitfalls": ["t-test for three groups", "Mean and SD for pain scores without justification", "Chi-square with tiny expected cell counts"],
+      "followups": ["What are the assumptions of ANOVA?", "How does Bonferroni correction work?", "How would you analyse heart rate measured at ten time points?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A paper claims a new non-invasive cardiac output monitor is accurate because it correlates with thermodilution, r = 0.9. Are you convinced?",
+      "framework": "Why correlation fails for agreement, what Bland-Altman gives, accepted criteria for cardiac output, and what else you would want.",
+      "answer": [
+        "No. Correlation measures the strength of linear association, not agreement.",
+        "Two methods can correlate perfectly while one reads consistently 30 percent higher, and correlation is inflated when a wide range of values is sampled.",
+        "The appropriate method is Bland-Altman analysis: plot the difference between the two methods against their mean for each pair.",
+        "It gives the bias, which is the mean difference, and the limits of agreement, which are the bias plus or minus 1.96 standard deviations of the differences.",
+        "I then judge whether those limits are clinically acceptable, a decision that must be made in advance.",
+        "For cardiac output the commonly cited criterion from Critchley and Critchley is a percentage error below about 30 percent against the reference.",
+        "I would also want to see trending ability, for example four-quadrant or polar plot concordance, since we use monitors to follow change, and correction for repeated measures in the same patients.",
+        "And I would check the population studied: agreement in stable cardiac surgery patients does not guarantee agreement in septic shock on vasopressors."
+      ],
+      "pitfalls": ["Accepting r as proof of accuracy", "Not being able to describe the axes of a Bland-Altman plot", "Ignoring clinical acceptability limits"],
+      "followups": ["What is the intraclass correlation coefficient?", "What is kappa used for?", "What does r squared mean?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A bedside test for difficult intubation has a sensitivity of 60% and specificity of 90%. Difficult intubation occurs in 5% of your patients. If the test is positive, how likely is the intubation to be difficult?",
+      "framework": "Build a 2 x 2 table on 1000 patients, compute PPV and NPV, then draw the clinical lesson about prevalence.",
+      "answer": [
+        "I take 1000 patients: 50 will be difficult and 950 easy.",
+        "With 60 percent sensitivity the test is positive in 30 of the 50 difficult patients and misses 20.",
+        "With 90 percent specificity it is negative in 855 of the 950 easy patients and falsely positive in 95.",
+        "So there are 125 positive tests, of which 30 are true: the positive predictive value is 24 percent.",
+        "The negative predictive value is 855 out of 875, about 98 percent, but that mostly reflects the low prevalence, and 20 difficult airways were still missed.",
+        "The positive likelihood ratio is 0.6 divided by 0.1, which is 6, and the negative likelihood ratio is 0.4 divided by 0.9, about 0.44.",
+        "The lesson is that when the condition is uncommon, even a fairly specific test gives mostly false positives, and a modestly sensitive test cannot rule it out.",
+        "That is why airway guidelines insist on a strategy for the unanticipated difficult airway in every patient, rather than reliance on prediction."
+      ],
+      "pitfalls": ["Answering '60%' or '90%'", "Not constructing the table", "Forgetting that predictive values change with prevalence"],
+      "followups": ["What happens to PPV if prevalence is 20%?", "What is an ROC curve and how is the cut-off chosen?", "What is spectrum bias?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "I am handing you a forest plot from a meta-analysis of dexamethasone for prolonging nerve block. Talk me through how you read it, including heterogeneity.",
+      "framework": "Orientation (outcome, effect measure, axis), individual studies, pooled estimate, heterogeneity statistics and model, then bias and certainty.",
+      "answer": [
+        "First I read what is being compared, the outcome and the effect measure: here probably mean difference in duration of analgesia, so the line of no effect is zero, and I check which side favours dexamethasone.",
+        "Each row is a trial: the square is its point estimate, sized by its weight, and the horizontal line is the 95 percent confidence interval; lines crossing zero are individually non-significant.",
+        "The diamond is the pooled estimate; its width is the confidence interval, and if it does not touch the line of no effect the pooled result is significant.",
+        "I then look at heterogeneity: whether the intervals overlap, the chi-square test with its p-value, and I squared, which is the proportion of variation due to true differences between studies rather than chance.",
+        "As a shorthand, around 25 percent is low, 50 moderate and 75 high; with high heterogeneity a single pooled number may be misleading.",
+        "I check whether a random-effects model was used, which is appropriate when trials differ in block type, dose and route, and whether subgroup analyses, perineural versus intravenous for example, explain the heterogeneity.",
+        "I look at the weights to see if one trial dominates, and at risk of bias and the funnel plot for small-study effects.",
+        "Finally I ask about certainty by GRADE and clinical importance: is the pooled prolongation larger than the minimal important difference, and what are the harms?"
+      ],
+      "pitfalls": ["Reading only the diamond", "Not knowing what I squared means", "Ignoring which side of the plot favours treatment"],
+      "followups": ["Fixed or random effects: how do you decide?", "What is a prediction interval?", "What is trial sequential analysis?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Large critical care trials are now reporting Bayesian analyses and fragility indices. What do these mean and why are they used?",
+      "framework": "Explain the Bayesian framework in plain words and how results are stated; then define fragility index with its limits; end with how you would use both when appraising a paper.",
+      "answer": [
+        "A frequentist analysis asks how surprising the data are if there is no effect; a Bayesian analysis asks how probable an effect is, given the data and what was known before.",
+        "It combines a prior distribution with the likelihood from the trial to give a posterior distribution.",
+        "Results are stated as probabilities, for example the probability that the intervention reduces mortality, or that the reduction exceeds a clinically important threshold, with a 95 percent credible interval.",
+        "The credible interval can be read directly: there is a 95 percent probability that the true effect lies within it, which is how many clinicians wrongly read a confidence interval.",
+        "Priors can be neutral, sceptical or optimistic; a good paper shows that the conclusion holds across them.",
+        "The appeal is that a trial narrowly missing p of 0.05 is not forced into a 'negative' label, and that adaptive platform trials can update allocation as evidence accrues.",
+        "The fragility index is the number of patients whose outcome would need to change from non-event to event to turn a significant result non-significant; a small index, especially smaller than the number lost to follow-up, means the conclusion hangs on a few events.",
+        "Its limits are that it applies only to binary outcomes, depends on the arbitrary 0.05 threshold and largely restates the p-value; I use both tools as aids to judging robustness, alongside effect size, confidence interval and risk of bias."
+      ],
+      "pitfalls": ["Saying Bayesian analysis 'has no p-value so it is subjective and unreliable'", "Confusing credible and confidence intervals", "Treating fragility index as a validated quality score"],
+      "followups": ["Where does the prior come from?", "What is an adaptive platform trial?", "Would you change practice on a 90% posterior probability of benefit?"]
+    }
+  ]
+}
