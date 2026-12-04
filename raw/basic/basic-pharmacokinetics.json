@@ -1,0 +1,271 @@
+{
+  "id": "basic-pharmacokinetics",
+  "domain": "basic",
+  "order": 5,
+  "title": "Pharmacokinetic and pharmacodynamic principles",
+  "priority": "must",
+  "summary": "Explain compartment models, context-sensitive half-time and effect-site equilibration well enough to justify how you programme a TCI pump, and know MAC, its modifiers and the pharmacogenetic conditions that change anaesthetic drug response.",
+  "highYield": [
+    "**Elimination half-life** = 0.693 x Vd / clearance; it describes a one-compartment drug and predicts recovery poorly for multi-compartment anaesthetic drugs.",
+    "**Context-sensitive half-time** (Hughes 1992) is the time for plasma concentration to fall by 50% after stopping an infusion designed to hold a constant concentration; the 'context' is infusion duration.",
+    "Remifentanil has a context-sensitive half-time of about 3-5 minutes regardless of duration (ester hydrolysis by non-specific tissue and plasma esterases); propofol stays under about 40 minutes even after 8 hours; fentanyl rises steeply with duration and becomes long-acting after prolonged infusion.",
+    "**ke0** is the rate constant for equilibration between plasma and effect site; time to peak effect after a bolus is about 1.5 minutes for propofol and remifentanil, about 3.5 minutes for fentanyl and much longer for morphine.",
+    "**Marsh** uses weight only (central volume 0.228 L/kg); **Schnider** uses age, height, weight and lean body mass with a fixed small central volume of 4.27 L and should be used in effect-site mode; **Eleveld** (2018) is a general-purpose allometric model covering children, adults, the elderly and the obese.",
+    "**Minto** (remifentanil) uses age and lean body mass; both Schnider and Minto use the James lean body mass equation, which behaves paradoxically at high BMI (above about 42 kg/m2 in men and 37 in women), so pumps limit the input weight.",
+    "**MAC** is the minimum alveolar concentration at 1 atmosphere preventing movement to a standard skin incision in 50% of subjects; it is a spinal cord end-point. Approximate values at age 40: sevoflurane 2%, isoflurane 1.15%, desflurane 6%, halothane 0.75%, nitrous oxide 104%, xenon about 63-71%.",
+    "MAC peaks in infancy (about 6 months) and falls about 6% per decade after 40; MAC-awake is about one-third of MAC, MAC for intubation about 1.3 MAC, MAC-BAR about 1.5 MAC; MACs are additive.",
+    "Pharmacogenetics that matter: **BCHE** variants (prolonged suxamethonium and mivacurium block), **RYR1/CACNA1S/STAC3** (malignant hyperthermia), **CYP2D6** (codeine and tramadol toxicity or failure), **G6PD** deficiency, acute porphyrias, and **MC1R** red-hair phenotype (higher anaesthetic requirement).",
+    "Butyrylcholinesterase deficiency is unusually prevalent in the Arya Vysya community of South India: a point of local relevance that examiners in India ask."
+  ],
+  "deep": [
+    {
+      "h": "Core pharmacokinetic concepts",
+      "list": [
+        "**Volume of distribution**: apparent volume relating amount of drug to plasma concentration; initial (central) volume determines the bolus dose, steady-state volume the loading for infusions. Loading dose = target concentration x Vd.",
+        "**Clearance**: volume of plasma cleared of drug per unit time; maintenance infusion rate at steady state = target concentration x clearance. Hepatic clearance = flow x extraction ratio: high-extraction drugs (propofol, fentanyl, lignocaine, ketamine, morphine) are flow-limited; low-extraction drugs (thiopentone, diazepam, alfentanil, rocuronium) are capacity-limited and sensitive to enzyme activity and protein binding.",
+        "**First-order kinetics**: a constant fraction eliminated per unit time; **zero-order** (saturable): a constant amount per unit time, seen with thiopentone infusions, phenytoin, ethanol and high-dose aspirin.",
+        "**Protein binding**: acidic drugs bind albumin, basic drugs (local anaesthetics, opioids) bind alpha-1 acid glycoprotein, which rises with surgery, trauma and malignancy and is low in neonates and pregnancy.",
+        "**Ionisation**: weak bases are more ionised below their pKa and weak acids above; only the un-ionised form crosses membranes, giving ion trapping (fetal acidosis and local anaesthetics).",
+        "**Offset after a single bolus** of a lipid-soluble induction agent is by redistribution from the vessel-rich group to muscle and then fat, not by elimination."
+      ]
+    },
+    {
+      "h": "Compartment models, context-sensitive half-time and decrement times",
+      "p": [
+        "Most intravenous anaesthetics are described by a three-compartment mammillary model: a central compartment (V1) into which drug is given and from which it is eliminated, a rapidly equilibrating peripheral compartment (V2, roughly muscle) and a slowly equilibrating one (V3, roughly fat), linked by rate constants (k12, k21, k13, k31, k10). Plasma concentration after a bolus follows a tri-exponential decline: rapid distribution, slow distribution and terminal elimination.",
+        "During an infusion the peripheral compartments fill. When the infusion stops, drug returns from them to plasma and slows the decline, so the time to a 50% fall lengthens with infusion duration: this is the context-sensitive half-time. It depends on the ratio of distribution clearance to elimination clearance, not on the terminal half-life: fentanyl has a shorter elimination half-life than might be expected from its behaviour because its large peripheral stores return faster than it can be cleared.",
+        "The 50% figure is arbitrary. Clinically relevant recovery may need a 30% or an 80% fall, hence the general term **decrement time**; with deeper anaesthesia or larger opioid loads the required decrement is larger and recovery disproportionately longer. Relevant also are the effect-site decrement time and pharmacodynamic interaction: opioids reduce the propofol concentration needed for unresponsiveness synergistically."
+      ],
+      "table": {
+        "head": ["Drug", "Behaviour of context-sensitive half-time", "Why"],
+        "rows": [
+          ["Remifentanil", "About 3-5 minutes, independent of duration", "Very high clearance by non-specific esterases; small volume of distribution"],
+          ["Propofol", "Roughly 10 minutes after short infusions, under about 40 minutes after 8 hours", "Clearance exceeds hepatic blood flow (extrahepatic metabolism); slow return from fat"],
+          ["Alfentanil", "Plateaus at about an hour", "Small volume of distribution"],
+          ["Sufentanil", "Shorter than alfentanil for infusions up to several hours", "Large peripheral volume acts as a sink after stopping"],
+          ["Fentanyl", "Rises steeply after about 2 hours of infusion, to several hours", "Large peripheral stores with clearance unable to keep up"],
+          ["Thiopentone", "Rises markedly; zero-order kinetics at high dose", "Low clearance, saturable metabolism"],
+          ["Midazolam", "Intermediate, prolonged in the critically ill", "Active metabolite accumulates in renal failure"],
+          ["Dexmedetomidine", "Rises from minutes to hours with prolonged infusion", "Redistribution then hepatic elimination"]
+        ]
+      }
+    },
+    {
+      "h": "Effect-site, ke0 and target-controlled infusion",
+      "p": [
+        "The plasma is not the site of action. Hysteresis between plasma concentration and effect is modelled by adding a virtual effect compartment of negligible volume linked to plasma by ke0. A large ke0 (short t1/2 ke0) means rapid equilibration. Time to peak effect after a bolus is model-independent and is how ke0 values are best compared.",
+        "A TCI pump uses the model to give a bolus to fill V1, then a decreasing infusion that replaces drug lost by elimination and by distribution (the BET scheme: bolus, elimination, transfer). In **plasma targeting** the pump raises plasma concentration to the target and the effect site lags behind. In **effect-site targeting** the pump deliberately overshoots plasma concentration so the effect site reaches target as fast as possible; the size of the overshoot depends on V1 and ke0, so the same nominal target produces very different boluses with different models.",
+        "Models are derived from populations; median absolute performance error of about 20-30% is typical and accepted. TCI targets are therefore starting points to be titrated against clinical signs and processed EEG, not measured concentrations."
+      ],
+      "table": {
+        "head": ["Model", "Drug", "Covariates", "Key features and cautions"],
+        "rows": [
+          ["Marsh", "Propofol", "Weight only", "V1 0.228 L/kg (about 16 L at 70 kg); original ke0 0.26 per minute is slow, so used in plasma mode; 'modified Marsh' ke0 1.2 per minute for effect-site mode. Gives larger induction doses. With total body weight in the obese it overdoses at induction; many use an adjusted weight"],
+          ["Schnider", "Propofol", "Age, height, weight, lean body mass", "Fixed V1 4.27 L; ke0 0.456 per minute (time to peak about 1.7 minutes). In plasma mode gives a very small bolus, so use effect-site mode. Lean body mass by James equation fails in morbid obesity"],
+          ["Eleveld", "Propofol (and a separate remifentanil model)", "Age, weight, height, sex; allometric scaling", "Developed from pooled data across neonates to the elderly and the obese (BJA 2018) with a PK-PD link to BIS; prospectively validated; implemented in newer pumps. Induction boluses in effect-site mode are smaller than Marsh"],
+          ["Paedfusor and Kataria", "Propofol in children", "Weight (and age)", "Reflect the larger central volume and higher clearance per kilogram in children; plasma targeting"],
+          ["Minto", "Remifentanil", "Age, lean body mass", "Elderly need about half the dose; same lean body mass limitation in obesity"],
+          ["Hannivoort, Dyck", "Dexmedetomidine", "Weight (Hannivoort), height (Dyck)", "Less widely available on pumps"]
+        ]
+      },
+      "list": [
+        "Typical adult propofol effect-site targets with an opioid: about 3-6 micrograms/mL for induction and 2.5-4 micrograms/mL for maintenance; remifentanil 2-8 ng/mL according to stimulus. Elderly and frail patients need much less: start low and step up.",
+        "In India many departments still run manual TIVA: a common scheme is the Roberts (Bristol) regimen of 1 mg/kg bolus then 10, 8 and 6 mg/kg/h (each of the first two for 10 minutes), which approximates 3 micrograms/mL in a healthy adult premedicated and given nitrous oxide and opioid in the original description."
+      ]
+    },
+    {
+      "h": "Pharmacodynamics: dose-response and interactions",
+      "list": [
+        "Concentration-effect curves are sigmoid (Hill equation): **EC50** describes potency, the maximum effect describes efficacy and the slope (gamma) the steepness; a steep curve means a narrow range between no effect and full effect.",
+        "Agonists, partial agonists (buprenorphine), antagonists (competitive: rightward parallel shift; non-competitive: reduced maximum) and inverse agonists.",
+        "**Therapeutic index** = TD50/ED50; anaesthetic drugs have low indices, which is the argument for titration and monitoring.",
+        "Interactions: additive (two volatile agents; volatile plus nitrous oxide approximately), synergistic (propofol with opioid; midazolam with propofol; opioid with volatile for MAC reduction up to a ceiling), antagonistic. Response-surface models describe these and underpin 'probability of no response' displays.",
+        "Tolerance and tachyphylaxis (remifentanil-associated acute tolerance and hyperalgesia at high doses remains debated in clinical magnitude); receptor up- and down-regulation.",
+        "Stereochemistry: S-ketamine, levobupivacaine, ropivacaine (pure S-enantiomer), cisatracurium (one of ten atracurium isomers), dexmedetomidine: single isomers with a better effect or toxicity profile."
+      ]
+    },
+    {
+      "h": "MAC and its modifiers",
+      "p": [
+        "MAC (Eger, 1965) is measured at equilibrium (end-tidal held for about 15 minutes) and is a measure of potency (ED50) for immobility, mediated largely at the spinal cord; amnesia and unconsciousness occur at lower concentrations by supraspinal actions. The standard deviation is about 10%, so about 1.2-1.3 MAC prevents movement in 95%. MAC correlates with oil:gas partition coefficient (Meyer-Overton), but the current view is of specific protein targets: GABA-A and glycine receptors, two-pore potassium channels, HCN channels, and NMDA receptors for nitrous oxide, xenon and ketamine. Age-adjusted MAC is displayed by modern monitors using the Mapleson and Nickalls charts."
+      ],
+      "table": {
+        "head": ["Decrease MAC", "Increase MAC", "No significant effect"],
+        "rows": [
+          ["Increasing age (about 6% per decade)", "Infancy (peak at about 6 months)", "Sex"],
+          ["Hypothermia (roughly 5% per degree Celsius)", "Hyperthermia", "Duration of anaesthesia"],
+          ["Pregnancy (about 30% from the first trimester)", "Chronic alcohol use", "Thyroid status (indirect effects only)"],
+          ["Opioids, benzodiazepines, alpha-2 agonists, intravenous anaesthetics, lignocaine, nitrous oxide", "Acute amphetamine or cocaine, ephedrine", "PaCO2 within about 15-95 mmHg"],
+          ["Acute alcohol, chronic amphetamine use", "Hypernatraemia", "Hyperkalaemia, hypokalaemia"],
+          ["Severe hypoxaemia (PaO2 below about 40 mmHg), severe anaemia, hypotension (MAP below about 40 mmHg)", "Red hair (MC1R variants; about 19% higher desflurane requirement in one study)", "Metabolic alkalosis; hypertension"],
+          ["Hyponatraemia, lithium, severe hypercapnia", "", ""]
+        ]
+      }
+    },
+    {
+      "h": "Pharmacogenetics relevant to anaesthesia",
+      "table": {
+        "head": ["Gene or condition", "Drug", "Consequence and action"],
+        "rows": [
+          ["BCHE (butyrylcholinesterase) variants: atypical, fluoride-resistant, silent, K", "Suxamethonium, mivacurium", "Homozygous atypical (about 1 in 3,000 in Europeans; dibucaine number about 20 versus 80 normal, 40-60 heterozygous): block for hours. Manage by ventilation and sedation until recovery on the monitor; test patient and family. Acquired deficiency: pregnancy, liver disease, organophosphates, plasmapheresis"],
+          ["RYR1, CACNA1S, STAC3", "Volatile agents, suxamethonium", "Malignant hyperthermia; autosomal dominant with variable penetrance; trigger-free anaesthesia and dantrolene availability"],
+          ["CYP2D6", "Codeine, tramadol, (oxycodone, ondansetron, metoprolol)", "Poor metabolisers: no analgesia from codeine; ultra-rapid metabolisers: morphine toxicity, deaths in children after tonsillectomy and in breast-fed infants; codeine is contraindicated in children under 12 and after adenotonsillectomy under 18"],
+          ["CYP2C19, CYP2C9, CYP3A4/5, CYP2B6", "Clopidogrel, diazepam, NSAIDs, midazolam, fentanyl, methadone, ketamine", "Variable activation or clearance; CYP3A is more often altered by drug interactions than by genotype"],
+          ["OPRM1 (A118G), COMT, ABCB1", "Opioids", "Altered opioid requirement; effect sizes small and not used clinically"],
+          ["MC1R", "Volatile agents, local anaesthetics", "Red-hair phenotype: higher requirement"],
+          ["G6PD deficiency (common in parts of India)", "Methylene blue, prilocaine, dapsone, primaquine, rasburicase", "Haemolysis; methylene blue ineffective and harmful for methaemoglobinaemia"],
+          ["Acute hepatic porphyrias", "Barbiturates, etomidate (avoid), enzyme inducers", "Acute neurovisceral crisis; propofol, opioids, most relaxants and volatile agents are considered safe"],
+          ["Pseudo-allergy and others", "Aminoglycosides (MT-RNR1 ototoxicity), thiopurines (TPMT)", "Occasionally relevant in ICU"]
+        ]
+      },
+      "p": [
+        "Pre-emptive genotyping is not yet routine in anaesthesia; a careful personal and family history of anaesthetic problems remains the screening tool. CPIC guidelines exist for CYP2D6 and opioids and for RYR1/CACNA1S and volatile agents."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'why does a patient wake quickly after thiopentone despite an 11-hour half-life?', the answer is redistribution; if asked why they do not after an infusion, the answer is context-sensitive half-time and saturable metabolism.",
+    "Never state a TCI target without the model and the mode: 4 micrograms/mL Marsh plasma and 4 micrograms/mL Schnider effect-site deliver very different initial doses.",
+    "Schnider in plasma mode under-doses at induction; Marsh with total body weight in the morbidly obese over-doses.",
+    "MAC is defined at 1 atmosphere and is really a partial pressure: at altitude the required percentage rises although the partial pressure is unchanged.",
+    "Dibucaine number measures the quality of the enzyme (percentage inhibition), not the quantity; a patient with low enzyme levels in liver disease has a normal dibucaine number.",
+    "Context-sensitive half-time says nothing about the time to wake: that depends on how far the concentration must fall."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists and Society for Intravenous Anaesthesia: Guidelines for the safe practice of total intravenous anaesthesia (TIVA)", "year": "2018", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Safe-practice-of-total-intravenous-anaesthesia-TIVA-2018" }
+  ],
+  "videos": [
+    { "title": "Search: context-sensitive half-time and three-compartment model explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=context+sensitive+half+time+three+compartment+model+anaesthesia", "kind": "search" },
+    { "title": "Search: TCI models Marsh Schnider Eleveld explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=TCI+propofol+Marsh+Schnider+Eleveld+model+explained", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on basic principles of pharmacology, intravenous drug delivery systems, and inhaled anaesthetic pharmacokinetics",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice: pharmacokinetics and pharmacodynamics chapters",
+    "Hughes MA, Glass PS, Jacobs JR. Context-sensitive half-time in multicompartment pharmacokinetic models for intravenous anesthetic drugs. Anesthesiology 1992",
+    "Absalom AR et al. Target-controlled infusion: a mature technology. Anesth Analg 2016; Eleveld DJ et al. Pharmacokinetic-pharmacodynamic model for propofol for broad application in anaesthesia and sedation. Br J Anaesth 2018",
+    "Nimmo AF et al. Guidelines for the safe practice of total intravenous anaesthesia (TIVA). Anaesthesia 2019 (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is context-sensitive half-time and why is it more useful than elimination half-life?",
+      "framework": "Define, explain the mechanism with the three-compartment model, give contrasting drug examples, then state its limitations.",
+      "answer": [
+        "It is the time for the plasma concentration to fall by half after stopping an infusion that has maintained a constant concentration, the context being the duration of infusion.",
+        "Anaesthetic drugs follow three-compartment kinetics: during infusion the peripheral compartments load, and on stopping, drug returns from them to plasma while elimination proceeds.",
+        "Elimination half-life describes only the terminal phase and assumes a single compartment, so it does not predict the early, clinically important fall.",
+        "Remifentanil stays at 3-5 minutes whatever the duration because esterase clearance is so high; propofol stays under about 40 minutes even after 8 hours; fentanyl is short after a brief infusion but rises to hours after prolonged infusion, despite an elimination half-life shorter than that of some longer-acting drugs.",
+        "It therefore guides drug choice for long cases and ICU sedation, and when to stop infusions.",
+        "Limitations: 50% is arbitrary, recovery may need a different decrement; it describes plasma, not effect site; it ignores pharmacodynamic interactions and inter-individual variability.",
+        "So I think in terms of decrement times and titrate downwards towards the end of surgery, using processed EEG with TIVA."
+      ],
+      "pitfalls": [
+        "Defining it as time to wake up.",
+        "Saying fentanyl is always long-acting or always short-acting."
+      ],
+      "followups": [
+        "Draw the context-sensitive half-time curves for the opioids.",
+        "Why is propofol clearance greater than hepatic blood flow?",
+        "What is ke0 and how does it affect bolus dosing?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Compare the Marsh, Schnider and Eleveld models for propofol TCI. Which do you use?",
+      "framework": "Origin and covariates of each, the practical consequence at induction, behaviour in the elderly and obese, then a committed personal practice.",
+      "answer": [
+        "All are three-compartment models; they differ in covariates, central volume and ke0.",
+        "Marsh scales every volume to weight alone with a V1 of 0.228 L/kg and takes no account of age; it was built for plasma targeting, and a faster ke0 was added later for effect-site use.",
+        "Schnider was derived in volunteers with age, height, weight and lean body mass as covariates; V1 is fixed at 4.27 L and ke0 is 0.456 per minute, so it must be used in effect-site mode or induction is slow.",
+        "At the same target, Marsh gives a bigger initial dose and suits fit adults; Schnider gives smaller, age-adjusted doses and is gentler in the elderly.",
+        "In obesity, Marsh with total body weight overdoses at induction, and Schnider depends on the James lean body mass formula, which fails at high BMI, so pumps cap the weight; neither was validated in the morbidly obese.",
+        "Eleveld pooled data from children to the elderly and the obese, uses allometric scaling with age, weight, height and sex, includes an effect-site model linked to BIS, and has been validated prospectively; it is a single general-purpose model and is what I would choose where the pump offers it.",
+        "In my practice: Schnider effect-site for the elderly and frail, Marsh for fit adults, an adjusted body weight in obesity, and always titration to processed EEG and clinical response rather than to the number."
+      ],
+      "pitfalls": [
+        "Not knowing that Schnider needs effect-site mode.",
+        "Treating the displayed concentration as a measured value."
+      ],
+      "followups": [
+        "What weight would you enter for a patient of 150 kg?",
+        "What is the Minto model?",
+        "How would you run TIVA without a TCI pump?",
+        "What does the 2018 TIVA guideline recommend to prevent awareness?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Define MAC. What factors alter it, and what are its limitations as a guide to depth of anaesthesia?",
+      "framework": "Precise definition, derived MAC values, modifiers grouped as increase, decrease and no effect, then limitations and how you use it in practice.",
+      "answer": [
+        "MAC is the minimum alveolar concentration at one atmosphere, at equilibrium, that prevents movement in response to a standard surgical skin incision in 50% of subjects.",
+        "It is an ED50 for potency: sevoflurane about 2%, isoflurane 1.15%, desflurane 6%, nitrous oxide 104%; MACs are additive.",
+        "Derived values: MAC-awake about a third of MAC, about 1.3 MAC for immobility in 95% and for intubation, MAC-BAR about 1.5.",
+        "Decreased by increasing age, hypothermia, pregnancy, opioids, sedatives, alpha-2 agonists, acute alcohol, severe hypoxia, anaemia and hypotension, and hyponatraemia.",
+        "Increased in infancy, hyperthermia, chronic alcohol use, acute sympathomimetic use, hypernatraemia and the red-hair phenotype; unaffected by sex or duration.",
+        "Limitations: it measures immobility, a spinal end-point, not unconsciousness or amnesia; it is a population median with a 10% standard deviation; end-tidal equals brain concentration only at equilibrium; neuromuscular blockers remove the end-point altogether.",
+        "In practice I use age-adjusted end-tidal concentration with an audible low alarm at about 0.7 MAC, which in BAG-RECALL was as effective as BIS in preventing awareness in high-risk patients."
+      ],
+      "pitfalls": [
+        "Omitting 'at one atmosphere' or 'in 50% of subjects'.",
+        "Claiming MAC measures hypnosis."
+      ],
+      "followups": [
+        "How does altitude affect MAC?",
+        "What is the Meyer-Overton hypothesis and why is it no longer sufficient?",
+        "At what age is MAC highest?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you introduce TIVA with target-controlled infusion to residents in a department that has mostly used volatile anaesthesia?",
+      "framework": "Needs assessment, core knowledge, supervised practice with a checklist, safety systems from the 2018 TIVA guideline, and audit.",
+      "answer": [
+        "I start by finding out what pumps, models and syringes we actually have, and what the residents already do, so that teaching matches the equipment.",
+        "Core knowledge in two short sessions: three-compartment kinetics, context-sensitive half-time, effect-site equilibration, and what Marsh, Schnider and Eleveld each do at induction, using a free simulator to show the predicted curves.",
+        "A manual infusion scheme is taught alongside, because pumps fail and many peripheral theatres have only simple syringe drivers.",
+        "Supervised practice on straightforward cases first, with a laminated checklist: drug and concentration confirmed and labelled, correct model, mode and patient data, dedicated visible cannula, Luer-lock connections, anti-siphon and anti-reflux valves, line clamps open, pump alarms on, infusion started before the induction dose is assumed given.",
+        "Processed EEG whenever a neuromuscular blocker is used with TIVA, started before induction, as the Association of Anaesthetists and SIVA 2018 guideline and the Association's 2021 monitoring standards recommend.",
+        "I teach titration to effect rather than to a number, dose reduction in the elderly and shocked, weight input in obesity, and planned transition to analgesia because remifentanil stops abruptly.",
+        "Competence is signed off by direct observation, and I audit awareness reports, pump or line incidents and recovery times at six months and feed the results back."
+      ],
+      "pitfalls": [
+        "Teaching pump button-pressing without the pharmacology.",
+        "Omitting the line and cannula safety points, which is where NAP5 found most TIVA awareness arose."
+      ],
+      "followups": [
+        "What did NAP5 identify as the causes of awareness with TIVA?",
+        "Which patients benefit most from TIVA?",
+        "How would you justify the cost of TCI pumps and EEG sensors to the administration?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Is there a role for pharmacogenetic testing in anaesthetic practice today?",
+      "framework": "State what is established, what is available, the barriers, and a pragmatic position for an Indian teaching hospital.",
+      "answer": [
+        "Several gene-drug pairs in our specialty are well established: RYR1 and CACNA1S with volatile agents, BCHE with suxamethonium and mivacurium, CYP2D6 with codeine and tramadol, and G6PD deficiency with oxidant drugs.",
+        "For these there are published CPIC recommendations, for example avoiding codeine and tramadol in CYP2D6 ultra-rapid and poor metabolisers, and regulators have already acted at population level by contraindicating codeine in young children.",
+        "For most other candidates, such as OPRM1, COMT and ABCB1 and opioid requirement, effect sizes are small and inconsistent, and testing does not change management.",
+        "Pre-emptive panel testing is being implemented in some health systems, but in anaesthesia the turnaround time, cost and lack of outcome trials limit routine use.",
+        "So today testing is reactive: after a suspected malignant hyperthermia reaction or an unexpectedly prolonged block, the patient and family are investigated and given written documentation.",
+        "In India there are specific considerations: regional variation in G6PD deficiency, the Arya Vysya association with cholinesterase deficiency, and very limited access to malignant hyperthermia diagnostic testing, so a careful personal and family anaesthetic history remains the practical screening tool.",
+        "As faculty I would build a simple departmental register of such patients and families and link with a genetics laboratory, which is also a feasible research theme."
+      ],
+      "pitfalls": [
+        "Claiming routine genotyping is standard of care.",
+        "Being unable to name a single guideline-backed gene-drug pair."
+      ],
+      "followups": [
+        "How is malignant hyperthermia susceptibility confirmed, and what is available in India?",
+        "What does the dibucaine number measure?",
+        "Why is codeine dangerous in a breast-feeding mother who is an ultra-rapid metaboliser?"
+      ]
+    }
+  ]
+}
