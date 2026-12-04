@@ -1,0 +1,276 @@
+{
+  "id": "academic-medical-ethics-law",
+  "domain": "academic",
+  "order": 10,
+  "title": "Medical ethics and medico-legal issues for the anaesthesiologist",
+  "priority": "must",
+  "summary": "Apply the four principles to real cases, state Indian consent and negligence law accurately (Samira Kohli, Bolam, Jacob Mathew, BNS section 106, Consumer Protection Act 2019), and describe exactly what you would do after a death on the table, with a refusing Jehovah's Witness, after an error, and when faced with violence or harassment at work.",
+  "highYield": [
+    "**Four principles** (Beauchamp and Childress): autonomy, beneficence, non-maleficence, justice. Add confidentiality, veracity and fidelity as professional duties.",
+    "**Samira Kohli v Dr Prabha Manchanda (Supreme Court, 2008)**: consent must be **real and valid**: voluntary, by a competent person, with adequate information about nature, purpose, benefits, risks and alternatives. Consent for a diagnostic procedure does not cover a therapeutic one; an unconsented additional procedure is justified only to save life or preserve health in an emergency that cannot wait.",
+    "Age of consent to treatment is **18** (Indian Majority Act). **BNS section 27** (old IPC 89): for a child under 12 or a person of unsound mind, the guardian consents; **BNS section 30** (old IPC 92): good-faith treatment without consent in an emergency when no one can consent.",
+    "**Negligence** needs: a duty of care, breach of that duty, and resulting damage (causation). Standard: the **Bolam test**: the ordinary competent practitioner of that specialty, judged by a responsible body of opinion.",
+    "**Jacob Mathew v State of Punjab (Supreme Court, 2005)**: criminal liability requires **gross** negligence or recklessness; no routine arrest; a private complaint needs credible opinion from another competent doctor, and the investigating officer should obtain independent (preferably government) medical opinion.",
+    "**Bharatiya Nyaya Sanhita 2023, section 106(1)** replaced IPC 304A from **1 July 2024**: death by a rash or negligent act: up to 5 years and fine; if by a **registered medical practitioner while performing a medical procedure**: imprisonment up to **2 years** and fine.",
+    "**Consumer Protection Act 2019** (in force July 2020): medical services for payment are covered (Indian Medical Association v V.P. Shantha, 1995). Pecuniary jurisdiction by consideration paid (2021 Rules): District up to 50 lakh rupees, State above 50 lakh to 2 crore, National above 2 crore. Limitation **2 years**.",
+    "**Professional conduct**: the NMC Registered Medical Practitioner (Professional Conduct) Regulations of 2 August 2023 were put **in abeyance** on 23 August 2023; the **Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations 2002** continue to apply.",
+    "**Death on the table**: stabilise the scene, inform seniors and the family honestly with the surgeon, preserve records and equipment, write a factual contemporaneous note, follow MLC and post-mortem policy, report internally, look after the team.",
+    "**POSH Act 2013**: Internal Committee in every workplace with 10 or more employees; complaint within 3 months of the incident; inquiry completed within 90 days."
+  ],
+  "deep": [
+    {
+      "h": "Ethical principles applied to anaesthesia",
+      "table": {
+        "head": ["Principle", "Meaning", "Anaesthesia situations"],
+        "rows": [
+          ["Autonomy", "The competent adult's right to decide about their own body, including the right to refuse", "Informed consent for anaesthesia as a distinct intervention; refusal of blood or of regional anaesthesia; advance directives; do-not-attempt-resuscitation orders in theatre"],
+          ["Beneficence", "Act in the patient's best interests", "Optimising before surgery; analgesia; choosing the technique that best suits the patient rather than the list"],
+          ["Non-maleficence", "Avoid harm; risks proportionate to benefit", "Not proceeding with an unsafe list; not practising beyond competence; supervision of trainees; fatigue"],
+          ["Justice", "Fair distribution of benefits, risks and resources", "ICU bed and ventilator triage; equal care irrespective of ability to pay, ethnicity or language; fair theatre scheduling"],
+          ["Confidentiality, veracity, fidelity", "Keep secrets, tell the truth, keep promises", "Not discussing patients in corridors or on social media; honest disclosure of complications; being present as promised"]
+        ]
+      },
+      "list": [
+        "**When principles conflict** (autonomy versus beneficence in a refusing patient), work through a structure such as the four-box method (medical indications, patient preferences, quality of life, contextual features) and involve the family, a second senior opinion and the hospital ethics committee where time allows.",
+        "**DNAR in the operating theatre**: orders should not be suspended automatically; a 'required reconsideration' discussion before surgery agrees which interventions (for example intubation and vasopressors that are part of anaesthesia) are acceptable and for how long.",
+        "**End of life in India**: the Supreme Court in **Common Cause v Union of India (2018)** recognised the right to die with dignity, the validity of advance directives and withdrawal of life-sustaining treatment under safeguards; a 2023 order simplified the procedure. Decisions run through primary and secondary medical boards; know your institution's policy.",
+        "**Emergency duty**: every doctor, government or private, must give emergency care to preserve life (Parmanand Katara v Union of India, 1989); failure of a government hospital to provide timely emergency treatment violates the right to life (Paschim Banga Khet Mazdoor Samity, 1996).",
+        "**Dual loyalties** in a teaching hospital: the patient's interests come before training needs, list throughput and research recruitment."
+      ]
+    },
+    {
+      "h": "Consent law in India",
+      "list": [
+        "**Requirements of valid consent**: capacity (adult, of sound mind, not intoxicated), voluntariness (no coercion, fraud or misrepresentation), adequate information, and specificity to the procedure. Consent given under fear or misconception is not consent (BNS section 28, formerly IPC 90).",
+        "**Samira Kohli (2008)**: the patient consented to diagnostic laparoscopy; a hysterectomy with salpingo-oophorectomy was done on the mother's consent while she was anaesthetised. The Court held this unauthorised: the patient was a competent adult who could have been woken and asked, and there was no emergency. It also declined to import the American 'reasonable patient' standard wholesale, holding that the doctor must disclose what a responsible body of medical opinion would consider adequate for 'real consent', though later decisions have moved towards fuller disclosure. Blanket consent forms do not authorise additional procedures.",
+        "**What to disclose for anaesthesia**: the nature of the technique and alternatives (general, regional, sedation), common risks (sore throat, nausea, dental damage, post-dural puncture headache, failed block), serious rare risks relevant to that patient (awareness, aspiration, nerve injury, cardiac events, death), invasive monitoring, post-operative ICU or ventilation, blood transfusion, and fasting instructions. Anaesthesia consent should be documented by the anaesthesiologist, in the patient's language, ideally at the pre-anaesthesia visit and not on the table or after premedication.",
+        "**Who consents**: an adult patient for themselves. Spouse or relatives have no legal power to consent or refuse for a competent adult; they are consulted when the patient lacks capacity.",
+        "**Minors**: under 18, parent or guardian consents; involve the child and seek assent. BNS section 27 protects good-faith acts for the benefit of a child under 12 with the guardian's consent. Section 26 (old IPC 88) protects acts done in good faith for a person's benefit with consent; practice treats the mature minor's views as important but relies on parental consent for surgery and anaesthesia.",
+        "**Emergencies**: where the patient cannot consent and no guardian is available in time, life-saving treatment in good faith is protected (BNS section 30, old IPC 92). Document the emergency, the attempts to contact relatives, and ideally a second doctor's concurrence.",
+        "**Mental illness**: capacity is presumed and decision-specific; the Mental Healthcare Act 2017 provides for advance directives and nominated representatives.",
+        "**Special statutes** impose their own consent rules: Medical Termination of Pregnancy Act (the adult woman's consent alone suffices), Transplantation of Human Organs and Tissues Act, and research consent under the NDCT Rules.",
+        "**Refusal and discharge against advice**: explain consequences, document informed refusal signed by the patient, and keep the door open for return."
+      ]
+    },
+    {
+      "h": "Negligence: civil, criminal and consumer liability",
+      "table": {
+        "head": ["Forum", "Basis", "Standard and consequence", "Key authority"],
+        "rows": [
+          ["Civil court (tort)", "Breach of duty causing damage", "Balance of probabilities; damages", "Bolam v Friern Hospital Management Committee (1957); Bolitho (1997): the supporting opinion must withstand logical analysis"],
+          ["Consumer commissions", "Deficiency in service under the Consumer Protection Act 2019", "Summary procedure; compensation; no court fee of the civil-suit kind; limitation 2 years; appeals up to the Supreme Court", "Indian Medical Association v V.P. Shantha (1995): paid medical services are 'service'; services free to everyone are excluded, but hospitals that charge some patients are covered for all"],
+          ["Criminal court", "BNS section 106(1) for death; BNS sections 125 and following for endangering life or causing hurt by rash or negligent acts", "Beyond reasonable doubt; gross negligence or recklessness; imprisonment and fine", "Jacob Mathew v State of Punjab (2005)"],
+          ["State Medical Council / EMRB", "Professional misconduct", "Warning, suspension or removal from the register", "Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations 2002"],
+          ["Employer and human rights bodies", "Service rules; rights violations", "Departmental action; recommendations", "Institute conduct rules"]
+        ]
+      },
+      "list": [
+        "**Elements**: duty, dereliction, direct causation, damage. An error of judgement or an adverse outcome is not by itself negligence; a doctor is not liable merely because a different course was available, provided the course taken was accepted practice.",
+        "**Jacob Mathew** arose from an empty oxygen cylinder at a patient's bedside. The Court adopted Bolam, distinguished civil from criminal negligence (the latter needs a gross degree), cautioned against routine arrest, and laid down that a private complaint should be supported by credible opinion from another competent doctor and that the investigating officer should obtain an independent opinion, preferably from a government doctor of the same specialty.",
+        "**Kusum Sharma v Batra Hospital (2010)** restated the principles; **Martin F. D'Souza (2009)** required expert opinion before notice in consumer cases, which **V. Kishan Rao (2010)** limited: expert evidence is not needed where negligence is obvious (**res ipsa loquitur**: retained swab, wrong-side block, wrong blood).",
+        "**Section 106(1) BNS**: for the general public the maximum for causing death by negligence rose to five years; for a registered medical practitioner performing a medical procedure the maximum is two years with fine. Unlike IPC 304A ('imprisonment, or fine, or both'), the wording makes imprisonment part of the sentence on conviction, which is why professional bodies objected. The gross-negligence threshold from Jacob Mathew continues to govern prosecution. Procedure is now under the Bharatiya Nagarik Suraksha Sanhita and evidence under the Bharatiya Sakshya Adhiniyam.",
+        "**Consumer Protection Act 2019**: 'healthcare' is not named in the definition of service but the definition is inclusive and courts have held doctors remain covered. Complaints can be filed electronically and where the complainant resides; mediation cells exist. Jurisdiction under the 2021 Rules is by value of consideration paid: District Commission up to 50 lakh rupees, State Commission above 50 lakh to 2 crore, National Commission above 2 crore.",
+        "**Vicarious liability**: the hospital is liable for its employees' negligence; consultants answer for delegated tasks if delegation or supervision was inappropriate. A resident left unsupervised beyond their competence exposes the supervising faculty and the institution.",
+        "**Anaesthesia-specific risk areas**: inadequate pre-anaesthetic assessment or consent, absent monitoring, leaving the patient unattended, unsupervised trainees, drug and syringe swaps, oesophageal intubation unrecognised, dental and nerve injuries, awareness, wrong-side blocks, poor recovery handover, and missing or altered records.",
+        "**Protection**: practise to published standards (ISA monitoring standards, WHO checklist), document, communicate, hold professional indemnity cover, and know that government employment does not confer personal immunity from criminal or council proceedings."
+      ]
+    },
+    {
+      "h": "Documentation",
+      "list": [
+        "The record is the anaesthesiologist's only witness: 'not documented' is treated as 'not done'.",
+        "**Pre-anaesthetic record**: history, examination, airway assessment, investigations, ASA status, risk discussion, plan, consent, fasting and premedication instructions, signed with name, date and time.",
+        "**Intra-operative chart**: machine and equipment check, monitors applied, timed vital signs (at least every five minutes), drugs with dose and time, airway management details and grade of view, positions and pressure-point protection, lines, fluids and blood, events and actions, and a legible name and signature. Automated records print-outs should be attached where available.",
+        "**Regional anaesthesia**: consent, asepsis, awake or asleep, level or site and side, needle, ultrasound or nerve stimulator, number of attempts, paraesthesia or blood, drug and dose, onset and adequacy.",
+        "**Post-operative**: condition on handover, instructions, analgesia plan, and discharge criteria from recovery.",
+        "**After a critical incident**: write a detailed factual narrative as soon as the patient is stable, with times, in chronological order. No opinions or blame. Late entries are marked as such with the actual time of writing. **Never alter, overwrite or add retrospectively without marking**: an altered record destroys the defence.",
+        "**Retention and access** (2002 conduct regulations): maintain inpatient records for three years from commencement of treatment and furnish records within 72 hours of a request by the patient or authorised attendant or legal authority. Medico-legal case records are preserved until the case is concluded, which in practice means indefinitely; follow the institute's policy.",
+        "**Confidentiality**: disclose only with consent, by court order, statutory requirement (notifiable disease, MLC) or serious risk to others."
+      ]
+    },
+    {
+      "h": "Death on the table, medico-legal cases and post-mortem",
+      "p": [
+        "An intra-operative or immediate post-operative death is rare, devastating for the family and the team, and legally sensitive. The response should be a rehearsed departmental protocol rather than improvisation."
+      ],
+      "list": [
+        "**Immediately**: call for help early during the event; continue resuscitation to an agreed end point; note the time of death; a senior anaesthesiologist and the head of department are informed at once, as is the medical superintendent or duty administrator.",
+        "**The family**: broken to them promptly, in private, by the senior surgeon and senior anaesthesiologist together, in their language, with a nurse present. State the facts known, express sorrow, do not speculate about cause or apportion blame, do not hide, and promise to share findings. Allow them to see the patient.",
+        "**Preserve**: leave lines, tubes and catheters in place if a post-mortem is likely; retain syringes, ampoules, infusion bags, blood bags and the breathing circuit; quarantine the anaesthesia machine and vaporiser and download monitor and machine logs; do not use that theatre set-up until checked.",
+        "**Record**: each clinician writes a factual, timed, signed account the same day; the original anaesthetic chart is completed, not rewritten; photocopy and secure the case file with the medical records department.",
+        "**Medico-legal status**: follow institutional policy. If the case was already an MLC (trauma, poisoning, burns, assault), or the death is sudden, unexpected, the cause is unclear, or relatives allege negligence, the police are informed and the body is handed over through them; the police hold an inquest under BNSS section 194 (formerly CrPC 174) and may requisition a medico-legal post-mortem. Many institutions treat every death on the table or under anaesthesia as reportable. The treating team does not issue a cause-of-death certificate in a case sent for medico-legal post-mortem.",
+        "**Post-mortem**: a medico-legal autopsy is ordered by the police or magistrate and does not need the family's consent; a clinical (pathological) autopsy needs consent. An autopsy often protects the doctor by establishing a cause such as pulmonary embolism or myocardial infarction.",
+        "**Internal reporting**: incident report the same day; departmental and hospital mortality review; root-cause analysis looking at systems, not scapegoats; inform the indemnity insurer early; do not give statements to media, and give statements to the police only on formal request and preferably with advice.",
+        "**The team**: a hot debrief; assess whether those involved are fit to continue the list (generally they should be relieved); offer support in the following days. The clinician as 'second victim' is a recognised phenomenon.",
+        "**Learning**: present at the morbidity and mortality meeting with actions and follow-up.",
+        "**MLC basics**: a medico-legal case is one where the attending doctor considers that investigation by law-enforcement agencies is warranted. Treatment comes first; intimation to police is the doctor's duty and does not need the patient's consent; record identification marks and findings accurately; samples and records are handed over against receipt; a dying declaration is recorded by a magistrate where possible, or by the doctor if death is imminent, after certifying fitness of mind."
+      ]
+    },
+    {
+      "h": "Refusal of blood, error disclosure and professional conduct",
+      "list": [
+        "**Jehovah's Witness, competent adult**: an informed refusal of blood is binding even if it risks death; transfusing against it is battery and a violation of autonomy. Meet the patient alone to exclude coercion; establish exactly what is acceptable (most refuse whole blood, red cells, white cells, platelets and plasma, and pre-deposited autologous blood; many accept, as matters of personal conscience, fractions such as albumin, clotting factor concentrates and immunoglobulins, and closed-circuit cell salvage, acute normovolaemic haemodilution, cardiopulmonary bypass and dialysis). Document on a specific refusal form, signed and witnessed; confirm that the wishes apply if unconscious.",
+        "**Planning**: optimise haemoglobin (iron, erythropoiesis-stimulating agents), stop anticoagulants appropriately, senior surgeon and anaesthesiologist, regional technique and positioning, controlled hypotension where safe, tranexamic acid, cell salvage if accepted, meticulous haemostasis, minimised blood sampling, and tolerance of lower haemoglobin with oxygen delivery optimisation post-operatively. A clinician with a conscientious objection may hand over care in an elective case but not abandon a patient in an emergency.",
+        "**Unconscious adult**: follow a valid, applicable advance directive or card; if the patient's wishes are unknown or doubtful, treat in the patient's best interests to save life.",
+        "**Child of Jehovah's Witness parents**: parental refusal cannot be allowed to cost the child's life. Elective: seek consensus and, failing that, a court order through the hospital administration. Emergency: give life-saving blood in good faith, with two senior doctors documenting the necessity, and inform the administration. Indian law has no specific statute; the position rests on the best-interests principle and the court's parens patriae role.",
+        "**Disclosure of error**: tell the patient or family promptly and truthfully what happened, what it means for them, what is being done, and what will be done to prevent recurrence, with an expression of regret. The senior responsible clinician leads; document the conversation; report through the incident system; follow up. Honest disclosure is an ethical duty and is associated with less, not more, litigation; concealment and altered records are what turn an error into misconduct.",
+        "**Near misses and no-harm events** should be reported internally; disclosure to the patient of a no-harm error is generally advisable where the patient might otherwise learn of it or needs monitoring.",
+        "**Conduct regulations (2002) essentials**: maintain good medical practice and records; display registration number; prescribe generics legibly; no advertising or soliciting; no fee-splitting, commissions or 'cut practice'; restrictions on gifts, travel and hospitality from pharmaceutical and allied industry; no sex determination; consent before procedures; confidentiality; do not abandon a patient; report unethical conduct; continuing professional development. Misconduct includes adultery or improper conduct with a patient, conviction for offences involving moral turpitude, issuing false certificates, and covering for unqualified persons.",
+        "**Telemedicine**: the Telemedicine Practice Guidelines 2020 form part of the conduct regulations and govern teleconsultation, including pre-anaesthetic tele-assessment and prescribing lists.",
+        "**Social media**: no identifiable patient information or images without consent; no testimonials or self-promotion."
+      ]
+    },
+    {
+      "h": "Violence against doctors and the POSH Act",
+      "list": [
+        "**Legal position on violence**: there is no stand-alone central Act. Protection comes from (1) state 'Medicare service persons and institutions (prevention of violence and damage to property)' Acts enacted by most states, typically making violence cognisable and non-bailable with imprisonment and recovery of damages; (2) general criminal law under the Bharatiya Nyaya Sanhita (hurt, grievous hurt, criminal intimidation, assault on a public servant, mischief); and (3) the Epidemic Diseases (Amendment) Act 2020, which applies during epidemics. The Union government has told Parliament that such incidents are to be dealt with by states under BNS and BNSS provisions. Know the Act of the state you work in.",
+        "**After the R.G. Kar Medical College case (August 2024)** the Supreme Court constituted a **National Task Force** to recommend safety measures for medical professionals, and the Health Ministry directed that the head of the institution must lodge an **institutional FIR within six hours** of any violence against a health-care worker on duty.",
+        "**Prevention in a department**: good communication is the best protection: regular updates to families of critically ill patients by a senior, a designated counselling room, one spokesperson, early honest disclosure of deterioration, grief support. Systems: restricted visitor entry, security and CCTV in emergency, ICU and theatre complexes, panic alarms, adequate lighting and safe duty rooms, a code for violence with a rehearsed response, and de-escalation training.",
+        "**If it happens**: ensure safety first and withdraw; call security; treat the injured; document and preserve CCTV; inform the administration; institutional FIR; support the staff member; debrief; and do not let the patient's care lapse: hand over to another team if needed.",
+        "**POSH**: the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act 2013 followed the Supreme Court's Vishaka guidelines (1997). Sexual harassment includes unwelcome physical contact and advances, demand or request for sexual favours, sexually coloured remarks, showing pornography, and any other unwelcome physical, verbal or non-verbal conduct of a sexual nature, including implied promises or threats about employment and creating a hostile work environment.",
+        "**Mechanism**: every workplace with 10 or more employees must have an **Internal Committee**: a senior woman employee as presiding officer, at least two employee members, and one external member from an NGO or familiar with the issue, with at least half the members women. Districts have a Local Committee for smaller workplaces and complaints against the employer.",
+        "**Process**: a written complaint within **3 months** of the incident (extendable by 3 months); conciliation may be attempted at the complainant's request before inquiry (no monetary settlement); inquiry completed within **90 days**; report within 10 days; employer acts within 60 days; interim relief such as transfer or leave; confidentiality of identities is mandatory; penalties for the employer's non-compliance.",
+        "**In a hospital**, an 'aggrieved woman' includes employees, residents, students, nurses, contract staff, patients and attendants. A faculty member who receives a complaint from a resident must not investigate or mediate personally: listen, ensure safety, explain the Internal Committee route, help her file, protect against retaliation, and maintain confidentiality. Many institutes also have gender-neutral policies and anti-ragging regulations; UGC and NMC regulations require these committees to function."
+      ]
+    }
+  ],
+  "pearls": [
+    "The section is **106(1) of the Bharatiya Nyaya Sanhita**, in force from 1 July 2024, not 304A IPC. Quote the two-year limb for registered medical practitioners.",
+    "In Samira Kohli the mother's consent for a competent, anaesthetised adult was held invalid. Relatives cannot consent for a competent adult.",
+    "Jacob Mathew is an anaesthesia-relevant case (oxygen supply) and stands for gross negligence, Bolam, and independent medical opinion before prosecution.",
+    "The 2023 NMC conduct regulations are in abeyance; the 2002 regulations are the ones in force. Many candidates quote the 2023 text as law.",
+    "After a death on the table: never alter the chart, never face the family alone or junior-only, never speculate on cause.",
+    "A POSH complaint is not for the faculty member to 'sort out': direct it to the Internal Committee and protect the complainant."
+  ],
+  "guidelines": [
+    { "name": "NMC EMRB: Registered Medical Practitioner (Professional Conduct) Regulations 2023", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/42/file" },
+    { "name": "NMC EMRB: Amendment notification of 23.08.2023 keeping the 2023 conduct regulations in abeyance", "year": "2023", "url": "https://nmc.org.in/rules-regulation-nmc/43/file" },
+    { "name": "Press Information Bureau: Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021", "year": "2021", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1786342" },
+    { "name": "Department of Consumer Affairs: Consumer Protection Act 2019 and rules", "year": "2019", "url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts" },
+    { "name": "Lok Sabha: answer on prevention of violence against healthcare workers (position under BNS and BNSS)", "year": "2025", "url": "https://sansad.in/getFile/loksabhaquestions/annex/183/AU916_ucKq6d.pdf?source=pqals" }
+  ],
+  "videos": [
+    { "title": "Medical negligence law in India: Bolam, Jacob Mathew and BNS section 106", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=medical+negligence+India+Jacob+Mathew+BNS+section+106+doctors", "kind": "search" },
+    { "title": "Informed consent in anaesthesia: Indian medico-legal perspective", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=informed+consent+anaesthesia+India+medicolegal+Samira+Kohli", "kind": "search" },
+    { "title": "Death on the operating table: what the anaesthesiologist should do", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=death+on+operating+table+anaesthesiologist+medicolegal+aspects", "kind": "search" }
+  ],
+  "reading": [
+    "Supreme Court of India judgments (read the originals): Samira Kohli v Dr Prabha Manchanda (2008); Jacob Mathew v State of Punjab (2005); Indian Medical Association v V.P. Shantha (1995); Kusum Sharma v Batra Hospital (2010); Common Cause v Union of India (2018)",
+    "The Bharatiya Nyaya Sanhita 2023: sections 26 to 30 (consent and good faith), 106 (death by negligence), 125 (acts endangering life)",
+    "Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations 2002, with the Telemedicine Practice Guidelines 2020",
+    "Nair A et al. Ending violence against healthcare workers in India: a bill for a billion. 2022 (open access, PMC9630797)",
+    "Indian Journal of Anaesthesia review articles on medico-legal aspects of anaesthesia practice and on consent in anaesthesia (open access)",
+    "Association of Anaesthetists guidance on catastrophes in anaesthetic practice and on management of patients who refuse blood (check current editions)",
+    "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act 2013 (bare act) and the institute's Internal Committee policy"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What constitutes valid consent for anaesthesia in Indian law? Tell me about the Samira Kohli judgment.",
+      "framework": "Elements of valid consent, who can give it, what to disclose and when, then the facts, holding and practical lessons of the case.",
+      "answer": [
+        "Valid consent needs a competent adult, 18 years or more and of sound mind, giving it voluntarily, after adequate information, for a specific procedure.",
+        "For anaesthesia I explain the technique and alternatives, common side effects, the serious risks material to that patient, monitoring and post-operative plans, and I document it myself at the pre-anaesthesia visit in the patient's language, not on the table or after premedication.",
+        "For a child the parent or guardian consents; in a life-threatening emergency with no one available, treatment in good faith is protected under section 30 of the Bharatiya Nyaya Sanhita.",
+        "In Samira Kohli versus Dr Prabha Manchanda, decided by the Supreme Court in 2008, a woman consented to diagnostic laparoscopy; under anaesthesia a hysterectomy and salpingo-oophorectomy were performed on her mother's consent.",
+        "The Court held that consent must be real and valid; consent for a diagnostic procedure does not extend to a therapeutic one, and a relative cannot consent for a competent adult who could have been woken and asked.",
+        "An additional procedure without consent is justified only when it is necessary to save life or preserve health and cannot reasonably be deferred.",
+        "The Court applied a 'real consent' standard anchored in responsible medical opinion rather than the full American informed-consent doctrine.",
+        "The lessons for us: separate, specific, documented anaesthesia consent; no blanket forms; and if the surgical plan changes materially in a non-emergency, stop and ask the patient."
+      ],
+      "pitfalls": ["Saying the spouse or relative can consent for a competent adult", "Not knowing the facts of the case", "Consent taken in the theatre"],
+      "followups": ["At what age can a person consent?", "The surgeon finds an unexpected tumour under anaesthesia: what do you advise?", "Is consent needed for an emergency caesarean in an unconscious woman?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "When does an anaesthetic mishap become criminal negligence? Which section applies now?",
+      "framework": "Elements of negligence, civil versus criminal threshold, Bolam and Jacob Mathew guidelines, then BNS section 106(1) and what changed.",
+      "answer": [
+        "Negligence requires a duty of care, a breach of that duty and damage caused by the breach.",
+        "The standard is the Bolam test: that of an ordinary competent practitioner of the specialty; a doctor is not negligent if acting in accordance with a practice accepted by a responsible body of professional opinion.",
+        "For civil or consumer liability, ordinary negligence on the balance of probabilities is enough and leads to compensation.",
+        "For criminal liability the Supreme Court in Jacob Mathew versus State of Punjab in 2005 held that the negligence must be gross or reckless, something no reasonable doctor would have done.",
+        "That judgment also said doctors should not be arrested routinely, that a private complaint needs credible opinion from another competent doctor, and that the investigating officer should obtain independent opinion, preferably from a government doctor of the same specialty.",
+        "The applicable provision since 1 July 2024 is section 106(1) of the Bharatiya Nyaya Sanhita 2023, which replaced section 304A of the Indian Penal Code.",
+        "Causing death by a rash or negligent act now carries up to five years and fine, but for a registered medical practitioner performing a medical procedure the maximum is two years with fine.",
+        "The concern raised by the profession is that the wording makes imprisonment mandatory on conviction; the gross-negligence threshold for prosecuting, however, is unchanged."
+      ],
+      "pitfalls": ["Quoting 304A IPC as current law", "Saying any death under anaesthesia is criminal", "Not distinguishing civil from criminal standards"],
+      "followups": ["What is res ipsa loquitur? Give an anaesthesia example.", "Can a government doctor be sued under the Consumer Protection Act?", "What is vicarious liability?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant. A 35-year-old ASA I woman arrests during a laparoscopic cholecystectomy and cannot be revived. What do you do in the next two hours?",
+      "framework": "Team and scene, communication with family, preservation of evidence, documentation, medico-legal and administrative steps, care of the team, learning.",
+      "answer": [
+        "Resuscitation is continued to a decision agreed by the team, time of death is recorded, and I inform the head of department and the medical superintendent immediately.",
+        "The list stops; the team involved is relieved, and I check that everyone is safe and supported.",
+        "The surgeon and I meet the family together, in private, with a nurse: we tell them clearly that she has died, what happened in sequence as far as we know, express our sorrow, do not speculate on the cause or blame anyone, and tell them the death will be fully reviewed.",
+        "Lines and tubes are left in place; syringes, ampoules, infusions and blood bags are retained; the anaesthesia machine, vaporiser and circuit are quarantined and monitor and machine data are saved.",
+        "I complete the original anaesthetic record and write a factual, timed narrative; each team member writes their own; nothing is altered, and the file is secured with medical records.",
+        "An unexpected death of a healthy patient under anaesthesia is handled as per institute policy as a reportable death: police are intimated through the administration, an inquest follows, and a post-mortem is advised, which also helps establish causes such as gas embolism, anaphylaxis or pulmonary embolism. We do not issue the cause-of-death certificate ourselves in that case.",
+        "I file an incident report, inform my indemnity provider, and make no statements to media.",
+        "In the following days: hot and then formal debrief, root-cause analysis and mortality review, continued contact with the family through a named senior, and support for the staff."
+      ],
+      "pitfalls": ["Leaving the surgeon or a junior to face the family alone", "Removing tubes and discarding ampoules", "Rewriting the chart neatly afterwards", "Carrying on with the list"],
+      "followups": ["The relatives become violent in the corridor: what now?", "Who orders a medico-legal post-mortem and is consent needed?", "What samples would you send if you suspect anaphylaxis?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A Jehovah's Witness is posted for elective hip revision and refuses blood. How do you proceed? Would your answer change for a seven-year-old child with a ruptured spleen whose parents refuse?",
+      "framework": "Adult: autonomy, private discussion, specifics, documentation, blood-conservation plan, limits. Child: best interests, emergency action, court route.",
+      "answer": [
+        "A competent adult has the right to refuse any treatment, including life-saving blood; transfusing against a valid refusal is unlawful and unethical.",
+        "I see the patient early and alone to confirm the decision is informed and free of pressure, and explain frankly that refusal may result in death.",
+        "I establish exactly which products and techniques are acceptable, since many accept cell salvage in continuous circuit, albumin or clotting factor concentrates as a matter of conscience, and record it on a specific signed and witnessed form, including what applies if unconscious.",
+        "Then I plan: correct anaemia with iron and erythropoietin, review anticoagulants, senior surgeon, neuraxial technique, positioning, normothermia, tranexamic acid, cell salvage if accepted, meticulous haemostasis, reduced phlebotomy and a low transfusion-free haemoglobin threshold with post-operative high-dependency care.",
+        "The team is briefed so that nobody transfuses in a crisis; if I could not in conscience accept the conditions for an elective case I would hand over to a colleague who can.",
+        "For the child the position is different: parents cannot refuse life-saving treatment on a child's behalf.",
+        "In an emergency such as a ruptured spleen I would do everything to avoid transfusion, but if blood is needed to save life I would give it in the child's best interests, with a second senior doctor documenting the necessity and the administration informed.",
+        "If time permitted, the hospital would seek a court order; throughout I would treat the parents with respect and keep them informed."
+      ],
+      "pitfalls": ["Saying you would transfuse the adult secretly if needed", "Assuming all blood-derived products are refused", "Letting a child die because of parental refusal"],
+      "followups": ["What if the adult patient is brought unconscious with a blood-refusal card?", "What if the spouse says the patient had changed her mind?", "Is a pregnant Jehovah's Witness different?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Your resident has given ten times the intended dose of an opioid in recovery. The patient needed naloxone and overnight observation but is now well. Do you tell the patient? How do you handle the resident?",
+      "framework": "Patient safety first, open disclosure with its elements, documentation and reporting, then just-culture handling of the individual and system fixes.",
+      "answer": [
+        "The patient's safety comes first: ensure monitoring for re-narcotisation, as naloxone is shorter acting than most opioids, in a high-dependency setting.",
+        "Yes, I tell the patient and family, the same day, myself with the resident present: what happened, that it was our error, what effects it had, what we did and are doing, and what it means for recovery.",
+        "I express regret sincerely and answer questions; I do not blame an individual or speculate.",
+        "I document the event and the conversation factually in the notes and submit an incident report; the additional care arising from the error should not be at the patient's cost.",
+        "With the resident I use a just-culture approach: was this a slip in a badly designed system, at-risk behaviour or recklessness? Most such errors are system-induced: look-alike ampoules, concentration confusion, unlabelled syringes, fatigue.",
+        "I support the resident, who is likely distressed, and ensure supervised practice and retraining in drug preparation and double-checking.",
+        "System actions: standard concentrations and pre-printed labels, independent double check for opioids in recovery, separation of look-alike ampoules, and presentation at the morbidity meeting.",
+        "Concealment would be the real misconduct; honest disclosure preserves trust and is what the conduct regulations and good practice require."
+      ],
+      "pitfalls": ["'No harm done, so no need to tell'", "Punishing the resident as the only action", "No incident report or system change"],
+      "followups": ["What is a just culture?", "Would you disclose a near miss?", "Does an apology amount to admission of legal liability?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "A woman resident tells you in confidence that a senior colleague has been sending her inappropriate messages and making remarks in theatre. She does not want a formal complaint. What is your responsibility?",
+      "framework": "Listen and ensure safety, know the POSH Act mechanism and timelines, what you must not do, protection from retaliation, and departmental culture.",
+      "answer": [
+        "I listen without judgement, thank her for telling me, and check her immediate safety and wellbeing.",
+        "What she describes, unwelcome sexually coloured remarks and messages creating a hostile work environment, falls within sexual harassment under the 2013 Act.",
+        "I explain her options: the institute's Internal Committee, which every workplace with ten or more employees must have, chaired by a senior woman with an external member; a written complaint within three months of the last incident; an inquiry completed within ninety days; and interim relief such as change of posting.",
+        "I tell her that conciliation is possible at her request, and that her identity and the proceedings are confidential by law.",
+        "I must not investigate, confront the colleague informally on her behalf without her agreement, or try to settle it within the department; that is neither fair to her nor to him.",
+        "I advise her to preserve the messages and note dates and witnesses, and I offer to help her draft the complaint or accompany her if she wishes.",
+        "I respect her autonomy on timing but I am honest that as faculty I have a duty to ensure a safe workplace, so I would inform the head of department or the Internal Committee's presiding officer of a concern while protecting her identity as far as possible, and adjust rosters so she is not left alone with him.",
+        "I watch for retaliation, follow up with her, and use the episode to make sure the department knows the policy."
+      ],
+      "pitfalls": ["Promising absolute secrecy and doing nothing", "Mediating personally between the two", "Suggesting she avoid the senior or 'ignore it'", "Not knowing the Internal Committee and timelines"],
+      "followups": ["Who are the members of the Internal Committee?", "What if the complaint is against the head of department?", "What if a male resident reports harassment?"]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "id": "academic-eras-perioperative-medicine",
+  "domain": "academic",
+  "order": 19,
+  "title": "ERAS and the anaesthesiologist as perioperative physician",
+  "priority": "must",
+  "summary": "Be able to list ERAS elements by phase with the anaesthetic ones in detail, quote the evidence and its dependence on compliance, describe a high-risk patient pathway, and define the outcome measures (DAOH, Clavien-Dindo, QoR-15) used to judge perioperative care.",
+  "highYield": [
+    "ERAS (Kehlet's 'fast-track' concept, 1990s; ERAS Society guidelines from 2005 onwards) is a multimodal, multidisciplinary pathway to attenuate the surgical stress response, maintain physiological function and speed recovery. It is a bundle: benefit tracks **compliance**, with audit as a core element.",
+    "Evidence in colorectal surgery: meta-analyses of randomised trials show length of stay shorter by about two days and complications reduced by roughly a third to a half, without more readmissions; higher compliance (above about 70%) is associated with better outcomes in registry data.",
+    "Anaesthetic elements: pre-admission counselling and optimisation, no prolonged fasting (solids 6 hours, clear fluids 2 hours), no routine sedative premedication, PONV prophylaxis, short-acting agents with depth and neuromuscular monitoring, lung-protective ventilation, normothermia, individualised fluid therapy, opioid-sparing multimodal analgesia, early feeding and mobilisation.",
+    "ERAS Society colorectal guideline **2025 update**: carbohydrate loading downgraded to a weak recommendation, fluid goal shifted from 'near-zero' to a slightly positive balance, minimally invasive surgery as standard of care, anaemia screening with IV iron.",
+    "Thoracic epidural is no longer default for laparoscopic colorectal surgery; spinal morphine, TAP or other truncal blocks, wound infusion or IV lidocaine are alternatives. Epidural retains a role in open surgery.",
+    "Prehabilitation is multimodal (exercise, nutrition, psychological support, plus smoking and alcohol cessation and anaemia correction) over about four weeks; the PREHAB trial (2023) reduced severe complications after colorectal cancer surgery from 29.7% to 17.1%.",
+    "Enhanced recovery after caesarean (ERAS Society 2018-19; SOAP consensus 2021): neuraxial anaesthesia with long-acting intrathecal opioid, prophylactic vasopressor infusion, scheduled paracetamol and NSAID, PONV prophylaxis, early oral intake and mobilisation, early catheter removal, breastfeeding and bonding support.",
+    "High-risk surgical patient: predicted mortality of 5% or more should trigger consultant-led care and planned critical care; tools include ASA-PS, RCRI, NSQIP, SORT and P-POSSUM, functional capacity (DASI), frailty scores and biomarkers.",
+    "**Days alive and out of hospital (DAOH)** or days at home at 30 days integrates death, length of stay, readmission and discharge destination into one patient-centred number.",
+    "**Clavien-Dindo**: Grade I deviation needing no specific treatment; II drugs, transfusion or parenteral nutrition; III surgical, endoscopic or radiological intervention (IIIa without, IIIb with general anaesthesia); IV life-threatening with ICU care (IVa single-organ, IVb multi-organ); V death."
+  ],
+  "deep": [
+    {
+      "h": "ERAS elements by phase",
+      "table": {
+        "head": ["Phase", "Element", "Anaesthesiologist's part"],
+        "rows": [
+          ["Pre-admission", "Counselling and expectation setting; risk assessment; optimisation of anaemia, diabetes, nutrition; smoking and alcohol cessation; prehabilitation", "Runs the pre-anaesthetic or perioperative clinic; owns anaemia and medication pathways"],
+          ["Pre-operative", "Fasting: solids 6 h, clear fluids 2 h; carbohydrate drink (now a weak recommendation); no routine mechanical bowel preparation alone; antibiotic and thromboprophylaxis; no long-acting sedative premedication", "Fasting instructions; avoids benzodiazepines in the elderly"],
+          ["Intra-operative", "Short-acting anaesthetic agents; depth monitoring in the elderly; quantitative neuromuscular monitoring and full reversal; lung-protective ventilation; normothermia; glycaemic control; PONV prophylaxis by risk; individualised fluids; opioid-sparing analgesia with regional techniques; minimally invasive surgery; no routine drains or nasogastric tube", "Almost all of these"],
+          ["Post-operative", "Multimodal oral analgesia; early oral intake (within hours); early mobilisation (day of surgery); early removal of catheter and IV fluids; ileus prevention; thromboprophylaxis; defined discharge criteria", "Acute pain service; PONV rescue; fluid plan written in theatre"],
+          ["System", "Multidisciplinary team, written protocol, patient diary, audit of compliance and outcomes with feedback", "Often the ERAS lead or co-lead"]
+        ]
+      },
+      "p": [
+        "Kehlet's question remains the organising idea: 'Why is this patient still in hospital today?' The usual answers are pain, nausea and ileus, immobility, fluid overload, organ dysfunction and tradition; each ERAS element targets one of them."
+      ]
+    },
+    {
+      "h": "Evidence, and why compliance is the intervention",
+      "list": [
+        "Meta-analyses of randomised trials in elective colorectal surgery (for example Varadhan et al. 2010 and later updates) show shorter stay by about two to two-and-a-half days and a relative reduction in complications of roughly 40 to 50%, driven mainly by non-surgical (cardiopulmonary, infectious) complications, with no increase in readmission or mortality.",
+        "The ERAS Compliance Group's international registry and Swedish cohort data link higher protocol compliance with fewer complications, shorter stay and, in one cohort, better five-year cancer-specific survival; these are observational associations.",
+        "No single element carries the effect. Laparoscopy within ERAS adds benefit (LAFA trial). Elements most consistently linked to outcome are early feeding, early mobilisation, avoiding fluid overload and minimally invasive surgery.",
+        "What has weakened: pre-operative carbohydrate drinks (comfort and insulin-resistance benefit, no clear clinical outcome benefit; downgraded in 2025); routine oesophageal Doppler goal-directed therapy (not better than a sensible restrictive-to-balanced regimen in fit patients; OPTIMISE II 2024 showed no infection benefit and more cardiac events); 'zero-balance' fluids (the RELIEF trial showed more acute kidney injury with a restrictive regimen, hence the current 'slightly positive' target).",
+        "ERAS guidelines now exist for most specialties: oesophagectomy, gastrectomy, liver, pancreas, bariatric, gynaecological oncology, cystectomy, thoracic, cardiac, head and neck, spine, arthroplasty, caesarean, emergency laparotomy, and a version for low- and middle-income-country hospitals.",
+        "Barriers in Indian teaching hospitals: late admission and work-up, prolonged fasting by habit ('nil by mouth from midnight'), surgeon preference for drains and tubes, nurse staffing for mobilisation, lack of audit data. An ERAS programme is therefore a change-management project."
+      ]
+    },
+    {
+      "h": "The anaesthetic core: fluids, analgesia, PONV",
+      "list": [
+        "**Fluids**: arrive euvolaemic (drink to 2 hours; avoid bowel preparation dehydration); intra-operative maintenance with balanced crystalloid at about 1 to 3 mL/kg/h plus replacement of losses; treat epidural or anaesthetic vasodilation with vasopressor rather than volume; goal-directed monitoring for high-risk patients or major blood loss; aim for a slightly positive balance and weight gain under about 2.5 kg; stop IV fluids once drinking.",
+        "**Analgesia**: paracetamol and an NSAID or COX-2 inhibitor as the regular base unless contraindicated; regional technique matched to the incision (thoracic epidural for open upper abdominal and thoracic surgery; intrathecal morphine, TAP, rectus sheath, quadratus lumborum or erector spinae blocks, or wound catheters for laparoscopic and lower abdominal work); adjuncts with supporting evidence include IV lidocaine infusion in abdominal surgery, dexamethasone, and low-dose ketamine in opioid-tolerant patients; gabapentinoids are no longer routinely recommended because of sedation and respiratory depression in the elderly; opioids as oral rescue.",
+        "**PONV**: risk-score every patient; two agents for most, three for high risk; propofol-based anaesthesia and avoidance of nitrous oxide for the highest risk.",
+        "**Others**: quantitative neuromuscular monitoring with full reversal, lung-protective ventilation (tidal volume 6 to 8 mL/kg predicted body weight with PEEP), active warming, and avoiding deep anaesthesia in the elderly.",
+        "**Opioid-free anaesthesia** is not an ERAS requirement; opioid-sparing is."
+      ]
+    },
+    {
+      "h": "Prehabilitation and the perioperative medicine clinic",
+      "list": [
+        "**Rationale**: the weeks between listing and surgery are used to increase physiological reserve so that the post-operative dip does not cross the threshold of dependence.",
+        "**Components**: supervised or home-based aerobic and resistance exercise (and inspiratory muscle training before thoracic or upper abdominal surgery), nutritional screening (for example MUST or NRS-2002) with protein supplementation, psychological preparation, smoking cessation (ideally four weeks or more), alcohol reduction, anaemia treatment, and optimisation of diabetes and other comorbidity.",
+        "**Evidence**: the PREHAB trial (JAMA Surgery 2023) found fewer severe complications and better functional recovery with a four-week multimodal programme before colorectal cancer surgery; earlier trials in frail patients were neutral. Benefit is most plausible in low-fitness, high-risk patients. Cancer surgery should not be unduly delayed for it.",
+        "**Perioperative medicine clinic**: anaesthesiologist-led, multidisciplinary. Functions: risk stratification and shared decision-making (benefits, risks, alternatives, doing nothing), comorbidity optimisation, medication plans (anticoagulants, antiplatelets, SGLT2 inhibitors, GLP-1 agonists, steroids, opioids), anaemia pathway (haemoglobin below 13 g/dL in either sex investigated and treated before major surgery), frailty and cognitive screening with delirium prevention plans, advance booking of critical care, and referral to prehabilitation.",
+        "**Risk tools**: ASA-PS; Revised Cardiac Risk Index; ACS-NSQIP calculator; Surgical Outcome Risk Tool (SORT); P-POSSUM; Duke Activity Status Index (the METS study found subjective assessment unreliable and DASI predictive; a score below about 34 flags higher risk); NT-proBNP or BNP; cardiopulmonary exercise testing where available; Clinical Frailty Scale; STOP-BANG.",
+        "**Post-operative arm**: ward rounds on high-risk patients, acute pain service, troponin surveillance for myocardial injury after non-cardiac surgery in at-risk patients, and transitional pain follow-up. This is what makes the anaesthesiologist a perioperative physician rather than a theatre technician."
+      ]
+    },
+    {
+      "h": "Enhanced recovery after caesarean delivery",
+      "table": {
+        "head": ["Phase", "Recommendation", "Notes"],
+        "rows": [
+          ["Antenatal and pre-operative", "Education; haemoglobin optimisation; solids until 6 h and clear fluids until 2 h; non-particulate carbohydrate drink in non-diabetic women; antacid prophylaxis", "Scheduled caesarean is the model; elements adapt to unplanned cases"],
+          ["Intra-operative", "Neuraxial anaesthesia; intrathecal morphine 50 to 150 mcg (or epidural morphine 1 to 3 mg) with respiratory monitoring by risk; prophylactic phenylephrine infusion with co-load; two-drug PONV prophylaxis; antibiotic before incision; active warming and warmed fluids; delayed cord clamping; lowest effective oxytocin dose; skin-to-skin contact", "SOAP 2021 consensus; maintain systolic pressure at or above 90% of baseline"],
+          ["Post-operative", "Scheduled paracetamol and NSAID, opioids only as oral rescue; truncal block (TAP or quadratus lumborum) if no intrathecal morphine; oral fluids within about an hour and diet within about four hours; mobilise the same day; urinary catheter out within 6 to 12 h; thromboprophylaxis; breastfeeding support; standardised discharge planning", "Chewing gum where early feeding is delayed"]
+        ]
+      },
+      "p": [
+        "The ERAS Society published caesarean guidelines in three parts (2018-19) and the Society for Obstetric Anesthesia and Perinatology issued a consensus statement in 2021. Reported benefits are shorter stay, less opioid use and better patient-reported recovery, without more readmissions. In India the leverage points are fasting times, intrathecal morphine availability and nursing-led early mobilisation."
+      ]
+    },
+    {
+      "h": "The high-risk surgical patient pathway",
+      "list": [
+        "A small high-risk group (older, comorbid, emergency or major surgery) accounts for most post-operative deaths; in the EuSOS and ISOS cohort studies many patients who died were never admitted to critical care.",
+        "**Identify**: objective risk score documented for every major and emergency case; predicted mortality of 5% or more defines high risk, 10% or more very high risk (UK Royal College of Surgeons 'higher risk general surgical patient' standards and NELA).",
+        "**Before surgery**: consultant surgeon and anaesthesiologist involvement in the decision; shared decision-making including non-operative and palliative options; for emergencies, early antibiotics, source control within defined times, resuscitation in parallel.",
+        "**During**: consultant-delivered anaesthesia, invasive monitoring, individualised haemodynamic management, lung-protective ventilation, temperature and glucose control, blood conservation.",
+        "**After**: planned critical care or enhanced (Level 1-plus) care admission for those at 5 to 10% risk or more; early warning scores with an escalation policy ('failure to rescue' is the main determinant of mortality differences between hospitals); geriatric medicine input for the frail elderly; structured handover.",
+        "**Emergency laparotomy**: the UK NELA audit drove 30-day mortality down from about 12% towards 9% over its first years by auditing risk documentation, consultant presence, timeliness and critical care admission. An Indian department can replicate the method with a simple registry.",
+        "**Measure**: mortality, complications by Clavien-Dindo, unplanned ICU admission, length of stay, DAOH."
+      ]
+    },
+    {
+      "h": "Outcome measures in perioperative medicine",
+      "table": {
+        "head": ["Measure", "What it is", "Use and caveats"],
+        "rows": [
+          ["Days alive and out of hospital (DAOH30, DAOH90) or days at home (DAH30)", "Number of days in the window that the patient is alive and not in hospital (some definitions also exclude nursing-facility days); death usually scores zero", "Patient-centred, sensitive to complications, readmission and death; obtainable from administrative data; skewed distribution; differences of a day or more usually regarded as meaningful; primary outcome of trials such as VITAL"],
+          ["Clavien-Dindo classification", "Grades complications by the treatment needed, I to V; suffix 'd' for disability at discharge", "Simple, reproducible; ignores multiple complications (only highest is reported); grade III or more is the usual 'major complication' threshold"],
+          ["Comprehensive Complication Index", "Combines all complications weighted by Clavien-Dindo grade into a 0 to 100 score", "Captures total burden"],
+          ["Post-operative Morbidity Survey (POMS)", "Nine-domain survey of morbidity on set days", "Prospective, describes why patients remain in hospital"],
+          ["QoR-15", "15-item patient-reported quality of recovery, 0 to 150", "Validated in many languages; minimal clinically important difference about 6 to 8 points"],
+          ["WHODAS 2.0 (12-item)", "Disability score; 'disability-free survival' as an outcome", "Used in large trials such as RELIEF and METS"],
+          ["Length of stay and readmission", "Process-influenced outcomes", "Easily gamed; always report with readmission"],
+          ["StEP-COMPAC core outcome sets", "Consensus definitions of perioperative endpoints (mortality, organ-specific morbidity, patient comfort, patient-centred outcomes)", "Use when designing departmental audits and research"]
+        ]
+      }
+    }
+  ],
+  "pearls": [
+    "ERAS is audited compliance with a bundle; if you omit audit you have described a protocol, not ERAS.",
+    "Mention the 2025 colorectal update (carbohydrate loading downgraded, slightly positive balance) to show currency.",
+    "Do not say 'goal-directed fluid therapy for all'; say 'individualised, with advanced monitoring for high-risk patients'.",
+    "Thoracic epidural is not mandatory for laparoscopic surgery; hypotension and delayed mobilisation can work against recovery.",
+    "'Perioperative physician' must include the post-operative period: rounds, pain, complications, follow-up.",
+    "For Clavien-Dindo, remember the dividing line: grade III needs an intervention, grade IV needs ICU."
+  ],
+  "guidelines": [
+    { "name": "ERAS Society: Guidelines library (all specialties)", "year": "2025", "url": "https://erassociety.org/guidelines/" },
+    { "name": "ERAS Society: Guidelines for perioperative care in elective colorectal surgery, recommendations 2025", "year": "2025", "url": "https://erassociety.org/guideline/guidelines-for-preoperative-care-in-elective-colorectal-surgery-eras-society-recommendations-2025/" },
+    { "name": "ERAS Society: Guidelines for perioperative care in elective abdominal and pelvic surgery at primary and secondary hospitals in low-middle-income countries", "year": "2023", "url": "https://erassociety.org/guideline/guidelines-for-perioperative-care-in-elective-abdominal-and-pelvic-surgery-at-primary-and-secondary-hospitals-in-low-middle-income-countries-lmics-enhanced-recovery-after-surgery/" },
+    { "name": "AHA/ACC: 2024 Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (what is new)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/40169218/" }
+  ],
+  "videos": [
+    { "title": "ERAS Colorectal Surgery Guidelines 2025: key updates", "source": "Encare (ERAS implementation partner)", "url": "https://encare.net/news/eras-colorectal-surgery-guidelines-2025-key-updates/", "kind": "video" },
+    { "title": "Enhanced recovery after surgery: the anaesthetist's role", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=enhanced+recovery+after+surgery+ERAS+anaesthesia+role+lecture", "kind": "search" },
+    { "title": "Enhanced recovery after caesarean delivery (SOAP consensus)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=enhanced+recovery+after+cesarean+SOAP+consensus+statement", "kind": "search" }
+  ],
+  "reading": [
+    "Gustafsson UO et al. Guidelines for perioperative care in elective colorectal surgery: ERAS Society recommendations 2025. Surgery 2025",
+    "Bollag L et al. Society for Obstetric Anesthesia and Perinatology: Consensus statement and recommendations for enhanced recovery after cesarean. Anesthesia and Analgesia 2021",
+    "Molenaar CJL et al. Effect of multimodal prehabilitation on reducing postoperative complications and enhancing functional capacity following colorectal cancer surgery (PREHAB). JAMA Surgery 2023",
+    "Dindo D, Demartines N, Clavien PA. Classification of surgical complications. Annals of Surgery 2004",
+    "Myles PS et al. Validation of days at home as an outcome measure after surgery. BMJ Open 2017",
+    "BJA Education articles on enhanced recovery, prehabilitation and perioperative medicine; Miller's Anesthesia chapter on perioperative medicine"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is ERAS and what are the anaesthesiologist's contributions to it?",
+      "framework": "Definition and aim, phases, anaesthetic elements, evidence in one line, audit.",
+      "answer": [
+        "Enhanced Recovery After Surgery is an evidence-based multimodal perioperative pathway that reduces the surgical stress response and supports early return of function, delivered by a multidisciplinary team and audited for compliance.",
+        "Pre-operatively I contribute risk assessment and optimisation, patient education, and sensible fasting: solids to six hours and clear fluids to two.",
+        "I avoid long-acting sedative premedication and give PONV prophylaxis according to risk.",
+        "Intra-operatively: short-acting agents, depth and quantitative neuromuscular monitoring, lung-protective ventilation, normothermia, and individualised fluids aiming for a slightly positive balance.",
+        "Analgesia is opioid-sparing and multimodal, with a regional technique matched to the incision.",
+        "Post-operatively: an acute pain service that enables eating and walking on the day of surgery, and early stopping of IV fluids.",
+        "Randomised trials in colorectal surgery show hospital stay about two days shorter and fewer complications, and the benefit rises with compliance, so I would insist on a compliance audit."
+      ],
+      "pitfalls": [
+        "Reducing ERAS to 'early discharge'.",
+        "Listing elements without mentioning audit.",
+        "Quoting carbohydrate loading as a strong recommendation."
+      ],
+      "followups": [
+        "What changed in the 2025 colorectal guideline?",
+        "Is thoracic epidural still recommended?",
+        "How would you manage fluids?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you start an ERAS programme for surgical oncology patients at this institute?",
+      "framework": "Team, baseline, protocol, pilot, audit, scale. Mention local barriers.",
+      "answer": [
+        "I would start with one procedure and one willing surgical unit, for example colorectal or gynaecological cancer resections, and form a core team: surgeon, anaesthesiologist, ward and OT nurse, dietitian, physiotherapist, and a co-ordinator.",
+        "Collect a baseline for three months: fasting times, length of stay, complications, time to oral intake and mobilisation, opioid use.",
+        "Adapt the ERAS Society guideline into a two-page local protocol and patient information sheet in English, Hindi and Khasi; include a patient diary.",
+        "Fix the high-yield elements first: pre-anaesthetic clinic optimisation and anaemia treatment, clear fluids until two hours, standard anaesthetic and analgesic regimen with truncal blocks or intrathecal morphine, PONV prophylaxis, written post-operative orders for feeding, mobilisation and catheter removal.",
+        "Train ward nurses and residents; a named nurse champion is as important as the consultant lead.",
+        "Audit compliance with each element and outcomes monthly and feed back on a single chart; target 70% compliance and above.",
+        "After six months present the results to the institute, extend to other units, and use the registry for resident theses; for patients travelling long distances I would add telephone follow-up after discharge."
+      ],
+      "pitfalls": [
+        "Launching hospital-wide by circular.",
+        "No baseline data.",
+        "Ignoring nursing workload and patient travel distance when planning early discharge."
+      ],
+      "followups": [
+        "What will you do if the surgeons refuse to remove nasogastric tubes?",
+        "Which outcome measures will you report?",
+        "How does early discharge work when the patient lives 300 km away?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 74-year-old man with COPD, diabetes and a haemoglobin of 9.5 g/dL is listed for elective oesophagectomy in four weeks. You see him in the perioperative clinic. What do you do?",
+      "framework": "Risk stratify, optimise by system, prehabilitate, plan the perioperative course, share the decision.",
+      "answer": [
+        "I would establish functional capacity with the DASI, frailty with the Clinical Frailty Scale, nutritional status and weight loss, and estimate risk with a tool such as SORT or NSQIP; pulmonary function and, if available, a six-minute walk or CPET.",
+        "Anaemia: iron studies, B12 and folate; if iron-deficient, IV iron now, since four weeks allows a response; aim to avoid transfusion.",
+        "COPD: optimise inhalers, treat any exacerbation, smoking cessation, chest physiotherapy and inspiratory muscle training.",
+        "Diabetes: HbA1c, adjust therapy, plan peri-operative insulin; a plan for any SGLT2 inhibitor or GLP-1 agonist.",
+        "Nutrition: dietitian review, high-protein supplements, enteral route via feeding tube if dysphagia is severe.",
+        "Prehabilitation over the four weeks: supervised or home exercise, nutrition and psychological preparation, without delaying cancer surgery.",
+        "Plan: thoracic epidural or paravertebral analgesia, lung-protective one-lung ventilation, restrictive-to-balanced fluids, post-operative ICU bed booked; and a frank shared-decision discussion with him and the family about risks, with the surgeon."
+      ],
+      "pitfalls": [
+        "Ordering tests without changing management.",
+        "Transfusing pre-operatively as the first response to anaemia.",
+        "Leaving out the patient's own goals."
+      ],
+      "followups": [
+        "What haemoglobin would you aim for before surgery?",
+        "What is the evidence for prehabilitation?",
+        "What DASI score worries you?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are 'days alive and out of hospital' and the Clavien-Dindo classification, and why do they matter to an anaesthesiologist?",
+      "framework": "Define each, give strengths and weaknesses, link to audit and research.",
+      "answer": [
+        "Days alive and out of hospital at 30 or 90 days counts the days in that window a patient is alive and not in hospital; a death is usually scored as zero.",
+        "It integrates mortality, length of stay, readmission and, in the 'days at home' version, discharge to another facility, into one patient-centred figure available from routine data.",
+        "It is skewed and insensitive to complications that do not prolong stay, but it has become the primary outcome of major trials, including VITAL.",
+        "Clavien-Dindo grades a complication by the treatment it required: I none beyond simple measures, II drugs or transfusion, III an invasive intervention with or without general anaesthesia, IV life-threatening organ failure needing ICU, V death.",
+        "It is simple and reproducible but reports only the worst complication; the Comprehensive Complication Index sums them.",
+        "They matter because anaesthesia mortality is too rare to measure quality; these outcomes, with patient-reported recovery such as QoR-15, let us audit pathways and power research."
+      ],
+      "pitfalls": [
+        "Confusing Clavien-Dindo with ASA class.",
+        "Not knowing how death is handled in DAOH."
+      ],
+      "followups": [
+        "What is the minimal clinically important difference for QoR-15?",
+        "Which outcome would you choose for a thesis on ERAS in caesarean delivery?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe an enhanced recovery protocol for elective caesarean section.",
+      "framework": "Pre, intra, post; highlight the anaesthetic choices with doses; outcomes.",
+      "answer": [
+        "Before: counselling, haemoglobin optimisation, solids until six hours and clear fluids until two hours, a carbohydrate drink for non-diabetic women, antacid prophylaxis.",
+        "Anaesthesia: spinal with hyperbaric bupivacaine, a lipophilic opioid, and preservative-free morphine 50 to 150 micrograms for prolonged analgesia.",
+        "Haemodynamics: prophylactic phenylephrine infusion from the time of spinal injection with crystalloid co-load, keeping systolic pressure near baseline.",
+        "Two-drug PONV prophylaxis, antibiotic before incision, active warming, delayed cord clamping, a low-dose oxytocin regimen, and skin-to-skin contact in theatre.",
+        "After: regular paracetamol and an NSAID, oral opioid only for breakthrough; a TAP or quadratus lumborum block if intrathecal morphine was not given.",
+        "Oral fluids within an hour and food within about four hours, mobilisation the same day, catheter out by 6 to 12 hours, thromboprophylaxis, breastfeeding support, and respiratory monitoring appropriate to neuraxial morphine.",
+        "This follows the ERAS Society caesarean guidelines and the SOAP 2021 consensus; audits report shorter stay and lower opioid use."
+      ],
+      "pitfalls": [
+        "Omitting monitoring after intrathecal morphine.",
+        "Treating spinal hypotension with fluids alone."
+      ],
+      "followups": [
+        "How does this change for an emergency caesarean?",
+        "What if preservative-free morphine is not available?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What do you understand by 'the anaesthesiologist as a perioperative physician'? Is it realistic in our set-up?",
+      "framework": "Define, give the components, the benefit, the constraints, a realistic first step.",
+      "answer": [
+        "It means taking responsibility for the patient's medical course from the decision to operate until recovery, not only for the hours in theatre.",
+        "Components are a pre-operative assessment and optimisation clinic, risk-based shared decision-making, prehabilitation, protocol-driven intra-operative care, and post-operative involvement through pain services, high-dependency care and rounds on high-risk patients.",
+        "The rationale is that most post-operative deaths occur days later on the ward from medical complications in an identifiable high-risk group, and anaesthesiologists have the physiological and critical care training to prevent failure to rescue.",
+        "It is realistic in steps. We already have a pre-anaesthetic clinic, an acute pain service and critical care here.",
+        "The first additions I would propose are a weekly high-risk clinic, an anaemia pathway, and anaesthesia-led rounds on the first two post-operative days for patients flagged as high risk.",
+        "The constraints are faculty numbers and theatre workload, so it must be rostered and counted as clinical work, and it creates research and training opportunities that justify the time."
+      ],
+      "pitfalls": [
+        "A vague aspirational answer with no service description.",
+        "Implying surgeons are excluded."
+      ],
+      "followups": [
+        "How will you convince the physicians and surgeons?",
+        "Would you propose a fellowship in perioperative medicine?"
+      ]
+    }
+  ]
+}

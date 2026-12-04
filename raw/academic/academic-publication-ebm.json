@@ -1,0 +1,285 @@
+{
+  "id": "academic-publication-ebm",
+  "domain": "academic",
+  "order": 9,
+  "title": "Scientific writing, publication ethics and evidence-based medicine",
+  "priority": "must",
+  "summary": "Show that you can write and publish honestly (IMRAD, ICMJE authorship, plagiarism rules, avoiding predatory journals, knowing what NMC counts), appraise a paper and grade evidence, run a journal club, write a case report to CARE, and supervise a thesis.",
+  "highYield": [
+    "**IMRAD**: Introduction (why), Methods (how), Results (what was found), And Discussion (what it means). Write Methods and Results first, Abstract and Title last.",
+    "**ICMJE authorship: all four criteria**: substantial contribution to conception/design or acquisition/analysis/interpretation of data; drafting or critically revising; final approval; agreement to be accountable for all aspects of the work. Others are acknowledged.",
+    "ICMJE: **AI tools cannot be authors**; their use must be disclosed (writing assistance in acknowledgements, analytic use in methods) and humans remain responsible for accuracy and absence of plagiarism.",
+    "**UGC 2018 plagiarism regulations**: similarity up to 10% Level 0 (no penalty); above 10 to 40% Level 1; above 40 to 60% Level 2; above 60% Level 3, with escalating penalties for theses and for publications.",
+    "A similarity percentage is not a verdict: exclude references, quotes and standard methods, then read the report. Copied ideas with low similarity are still plagiarism.",
+    "**NMC (2025 faculty regulations)** counts only original papers, meta-analyses, systematic reviews and case series in journals indexed in **Medline, PubMed Central, Science Citation Index, SCIE, Embase, Scopus or DOAJ**, with the candidate among the first three authors.",
+    "**Predatory journals**: unsolicited flattering emails, promised rapid acceptance, hidden or pay-on-acceptance fees, fake indexing and impact metrics, absent peer review. Verify indexing in the database itself; use Think. Check. Submit.",
+    "**Journal Impact Factor** = citations in a year to items published in the previous two years / citable items in those two years. It measures a journal, not an article or an author. **h-index**: h papers each cited at least h times.",
+    "**EBM** = best research evidence + clinical expertise + patient values. Five steps: Ask, Acquire, Appraise, Apply, Assess.",
+    "**GRADE**: certainty high, moderate, low, very low. RCTs start high, observational studies low; five reasons to rate down (risk of bias, inconsistency, indirectness, imprecision, publication bias), three to rate up (large effect, dose-response, plausible confounding that would reduce the effect). Recommendations are strong or conditional."
+  ],
+  "deep": [
+    {
+      "h": "Writing the paper: IMRAD and the craft",
+      "table": {
+        "head": ["Section", "What it must do", "Common faults"],
+        "rows": [
+          ["Title", "Informative, concise; names population, intervention and design", "Declarative overclaim; abbreviations; no design stated"],
+          ["Abstract", "Structured mini-paper: background, methods, results with numbers and confidence intervals, conclusion supported by the data; trial registration number", "Results absent from the main text; conclusions beyond the data"],
+          ["Introduction", "Three moves: what is known, what is not known, what this study asks (objective and hypothesis); short", "A literature review; no stated primary objective"],
+          ["Methods", "Enough detail to replicate: design, setting, ethics approval and registration, eligibility, interventions, outcomes with definitions, sample size, randomisation, concealment, blinding, statistics", "Outcomes not pre-specified; vague statistics ('appropriate tests were used')"],
+          ["Results", "Participant flow, baseline table, primary outcome first with effect size and confidence interval, then secondary outcomes and harms; text, tables and figures without duplication", "Interpretation creeping in; p-values without estimates; selective outcomes"],
+          ["Discussion", "Principal finding; comparison with existing evidence; mechanisms; strengths and limitations; implications for practice and research; a measured conclusion", "Repeating results; ignoring limitations; 'further studies are needed' as the only conclusion"],
+          ["References and declarations", "Accurate, current, in journal style; funding, conflicts of interest, author contributions, data sharing", "Citing abstracts or secondary sources unread; missing declarations"]
+        ]
+      },
+      "list": [
+        "**Order of writing**: tables and figures, then methods and results, then discussion and introduction, then abstract and title.",
+        "**Choose the journal before writing**: scope, readership, indexing, article types, word limits, open-access charges and typical time to decision. Read the instructions to authors and follow the relevant reporting guideline checklist (CONSORT 2025, STROBE, PRISMA 2020, CARE, STARD, SQUIRE).",
+        "**Cover letter**: what the paper adds and why it suits the journal; declarations of originality, approvals and conflicts.",
+        "**Responding to reviewers**: point-by-point, courteous, quoting each comment, stating the change and its location; disagree with evidence where justified.",
+        "**Rejection** is normal; revise using the comments and submit elsewhere. Do not submit to two journals at once.",
+        "**Preprints** establish priority and invite comment but are not peer-reviewed; check the target journal's policy.",
+        "Anaesthesia journals an Indian candidate should know: Indian Journal of Anaesthesia and Journal of Anaesthesiology Clinical Pharmacology (both open access and indexed in PubMed Central), and internationally Anesthesiology, British Journal of Anaesthesia, Anaesthesia, Anesthesia and Analgesia, Regional Anesthesia and Pain Medicine."
+      ]
+    },
+    {
+      "h": "Authorship and publication ethics",
+      "list": [
+        "**ICMJE criteria**: all four must be met by every author, and everyone who meets them should be an author. The criteria are not to be used to exclude colleagues by denying them the chance to draft or approve.",
+        "**Not authorship**: acquisition of funding alone, general supervision, heading the department, routine technical help, writing assistance. These are acknowledged with permission.",
+        "**Misuses**: gift or honorary authorship (the head of department added by custom), guest authorship (a famous name to add weight), ghost authorship (a real contributor, often a commercial writer, omitted).",
+        "**Order**: decided by contribution and agreed early, in writing, before data collection; revisited if roles change. The corresponding author manages communication and is the guarantor of integrity. Contributor role statements (CRediT taxonomy) make contributions explicit.",
+        "**For theses**: the resident who did the work is ordinarily first author of the resulting paper; the guide is an author only if the ICMJE criteria are met, which they usually are when supervision is real. NMC's first-three-authors rule creates pressure on author order: resolve it by honest contribution, not seniority.",
+        "**Redundant publication**: duplicate submission or publication, and 'salami slicing' of one data set into minimal publishable units. Secondary publication (for example in another language) is acceptable only with both editors' agreement and clear citation.",
+        "**Conflicts of interest**: financial and non-financial relationships are disclosed using the ICMJE form.",
+        "**Fabrication, falsification and image manipulation** are misconduct leading to retraction; retraction also follows honest pervasive error. Journals follow **COPE** (Committee on Publication Ethics) flowcharts; Retraction Watch tracks retractions. Anaesthesiology has had some of the largest fraud cases in the medical literature, which is why data-integrity screening of trials is now routine at major anaesthesia journals.",
+        "**Consent to publish**: identifiable patient information, including images, needs written consent; anonymising eyes alone is not adequate."
+      ]
+    },
+    {
+      "h": "Plagiarism and similarity limits",
+      "table": {
+        "head": ["UGC level", "Similarity", "Thesis or dissertation", "Academic and research publication"],
+        "rows": [
+          ["Level 0", "Up to 10%", "Minor similarity, no penalty", "No penalty"],
+          ["Level 1", "Above 10% to 40%", "Revised script to be submitted within a stipulated period not exceeding 6 months", "Asked to withdraw the manuscript"],
+          ["Level 2", "Above 40% to 60%", "Debarred from submitting a revised script for one year", "Withdraw manuscript; denied one annual increment; not allowed to supervise new students for two years"],
+          ["Level 3", "Above 60%", "Registration for the programme cancelled", "Withdraw manuscript; denied two successive increments; not allowed to supervise new students for three years"]
+        ]
+      },
+      "list": [
+        "Source: University Grants Commission (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018. They apply to universities and their affiliated institutions; health universities adopt them or set their own (often stricter) thresholds for theses. Check the affiliating university's ordinance.",
+        "**Exclusions** under the regulations: quoted work with attribution, references and bibliography, table of contents, preface and acknowledgements, generic terms, laws, standard symbols and standard equations. Core work (abstract, hypothesis, observations, results, conclusions) is expected to be original.",
+        "**Types**: verbatim copying, mosaic or patchwriting, paraphrasing without citation, idea plagiarism, self-plagiarism (text recycling), translation plagiarism, and image or data plagiarism.",
+        "**Software** (iThenticate, Turnitin, and nationally provided tools through INFLIBNET's ShodhShuddhi programme) reports text similarity, not plagiarism. A methods section may legitimately match; a copied idea will not be detected. A human must read the report.",
+        "**Institutional mechanism** under the UGC regulations: a Departmental Academic Integrity Panel and an Institutional Academic Integrity Panel.",
+        "**AI-generated text**: disclose use; the author is responsible for originality and accuracy; undisclosed AI-written text and fabricated references are treated as integrity breaches by journals.",
+        "**Prevention**: write from your own notes, cite as you write, use a reference manager, quote sparingly, and run the check before the guide signs."
+      ]
+    },
+    {
+      "h": "Journals: indexing, predatory publishing and metrics",
+      "list": [
+        "**Indexing terms to keep straight**: **MEDLINE** is the National Library of Medicine's curated bibliographic database with MeSH indexing; **PubMed Central** is a free full-text archive; **PubMed** is the search interface covering both and more, so 'appears in PubMed' does not prove MEDLINE indexing: check the NLM Catalog. **Scopus** (Elsevier) and **Web of Science** (Clarivate: Science Citation Index Expanded, and the Emerging Sources Citation Index) are citation databases; **Embase** is Elsevier's biomedical database; **DOAJ** lists vetted open-access journals; Google Scholar is a search engine, not an index.",
+        "**What NMC accepts** for promotion is listed in the 2025 faculty regulations (see high-yield). The UGC-CARE journal list, formerly used by universities, was discontinued by UGC in 2025 in favour of suggestive parameters for institutions to judge journals; for medical faculty the NMC list governs.",
+        "**Predatory journals** exploit the author-pays model without providing peer review or editorial services. Warning signs: spam invitations, very broad scope, acceptance in days, fees revealed after acceptance, editorial boards with unverifiable or unwilling members, mimicry of established titles (hijacked journals), false claims of indexing or invented metrics, poor website and no retraction policy.",
+        "**Safeguards**: check indexing in the source database; use the Think. Check. Submit. checklist; look for DOAJ listing and COPE membership; read a few published papers; ask a senior colleague or librarian. Beall's list is historical and unofficial.",
+        "**Consequences** of publishing in a predatory journal: no credit for promotion, loss of the work (it cannot be republished), reputational damage and questions about the whole CV.",
+        "**Open access models**: gold (publisher makes it free, often with an article processing charge), green (author self-archives), diamond (free to authors and readers), hybrid. An article processing charge alone does not make a journal predatory.",
+        "**Metrics**: Journal Impact Factor (two-year citation ratio from Journal Citation Reports); CiteScore (Scopus, four-year window); SJR and SNIP (prestige- and field-weighted); **h-index** for authors (depends on database, career length and field; ignores author position); i10-index; altmetrics for online attention. The San Francisco Declaration on Research Assessment (DORA) advises against using journal metrics to judge individual scientists.",
+        "**Peer review**: single-blind (reviewers know authors), double-blind, open, and post-publication review. A reviewer assesses originality, validity of methods, whether conclusions follow, ethics and clarity; keeps the manuscript confidential; declares conflicts; is constructive and timely; and does not upload confidential manuscripts into public AI tools."
+      ]
+    },
+    {
+      "h": "Evidence-based medicine and critical appraisal",
+      "list": [
+        "**Definition** (Sackett): the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients, integrating clinical expertise and patient values.",
+        "**Five As**: Ask a focused question (PICO); Acquire the evidence (pre-appraised sources first: guidelines, Cochrane reviews, synopses; then PubMed with MeSH terms and filters); Appraise; Apply to the patient; Assess your performance.",
+        "**Three appraisal questions for any paper**: Is it valid (risk of bias)? What are the results (size and precision)? Do they apply to my patients (population, setting, feasibility, values, cost)?",
+        "**Appraising an RCT**: clear question; randomisation method and concealed allocation; baseline balance; blinding; equal treatment apart from the intervention; completeness of follow-up and intention-to-treat analysis; pre-registered primary outcome matching the report; effect size with confidence interval against the minimal important difference; harms; funding and conflicts; external validity.",
+        "**Appraising a systematic review**: focused question, registered protocol, comprehensive search, duplicate selection, risk-of-bias assessment, appropriate pooling, heterogeneity explored, publication bias, certainty rated by GRADE. AMSTAR 2 is the appraisal tool.",
+        "**Appraising a guideline**: AGREE II domains: scope and purpose, stakeholder involvement, rigour of development, clarity, applicability, editorial independence.",
+        "**Tools**: CASP checklists, Cochrane RoB 2, ROBINS-I, QUADAS-2 for diagnostic accuracy, Newcastle-Ottawa scale for observational studies.",
+        "**Spin**: reporting that makes results look more favourable than the data justify, for example emphasising a significant secondary outcome when the primary is negative."
+      ],
+      "table": {
+        "head": ["GRADE factor", "Direction", "Meaning"],
+        "rows": [
+          ["Risk of bias", "Rate down", "Limitations in design or conduct of the included studies"],
+          ["Inconsistency", "Rate down", "Unexplained heterogeneity of results across studies"],
+          ["Indirectness", "Rate down", "Evidence differs from the question in population, intervention, comparator or outcome (including surrogate outcomes)"],
+          ["Imprecision", "Rate down", "Wide confidence intervals; few events; interval crosses the decision threshold"],
+          ["Publication bias", "Rate down", "Evidence that studies are missing, typically small negative ones"],
+          ["Large magnitude of effect", "Rate up", "Applies to observational evidence without serious limitations"],
+          ["Dose-response gradient", "Rate up", "Strengthens causal inference"],
+          ["Plausible residual confounding", "Rate up", "Would reduce a demonstrated effect or suggest a spurious effect when none was seen"]
+        ]
+      }
+    },
+    {
+      "h": "Running a journal club",
+      "list": [
+        "**Purpose**: keep up with the literature, teach critical appraisal, and change departmental practice where the evidence warrants. A journal club that only summarises papers achieves none of these.",
+        "**Features associated with successful journal clubs**: a designated leader, regular predictable timing with protected time, mandatory attendance, papers circulated in advance, use of a structured appraisal checklist, clear goals, and a concluding statement of the clinical bottom line.",
+        "**Format I would use**: start from a clinical question arising from a recent case (problem-based); the resident, with a faculty mentor, selects one paper two weeks ahead; ten minutes for PICO and methods, ten for results, twenty for structured appraisal led by the resident with the audience, five for 'will this change our practice?', five for a statistics teaching point.",
+        "**Tools**: the reporting guideline matched to the design for completeness and a CASP or RoB 2 checklist for validity; a one-page critically appraised topic (CAT) filed in a shared folder.",
+        "**Faculty role**: moderate, not present; ensure a statistician or a methods-literate faculty member attends periodically; protect the presenter from humiliation.",
+        "**Variations**: landmark-paper series for first years; guideline appraisal with AGREE II; pro-con debates; virtual or hybrid sessions and social-media based discussion to include residents on district posting; inviting the surgical or medical team for shared topics.",
+        "**Assessment and evaluation**: a short rubric for the presenter (formative, entered in the log book under journal-based learning), attendance, and an annual list of practice changes or audits that arose from journal club."
+      ]
+    },
+    {
+      "h": "Case reports (CARE) and thesis supervision",
+      "list": [
+        "**When a case deserves a report**: a new or unexpected adverse event, an unreported presentation or association, a novel technique or a new use of an established one, or a case that challenges accepted teaching. 'Rare' alone is not enough; the test is the learning point.",
+        "**CARE guidelines** (13-item checklist): title (with the words 'case report'), keywords, abstract, introduction, patient information, clinical findings, timeline, diagnostic assessment, therapeutic intervention, follow-up and outcomes, discussion (strengths, limitations, literature, rationale for conclusions, take-away lessons), patient perspective, and informed consent.",
+        "**Essentials**: written patient consent for publication, de-identification, a timeline figure or table, exact drugs and doses, honest account of what went wrong, and a focused literature search. Many journals publish case reports only as letters or in sister journals; a single case report does not count for NMC promotion, a case series does.",
+        "**Thesis supervision: role of the guide**: help choose a feasible, answerable, ethical question matched to caseload; teach methodology rather than hand over a topic; ensure sample size and statistical plan with a statistician; scientific and ethics approval and CTRI registration; a written timeline with six-monthly progress reviews; periodic checks of source data and consent forms; teach scientific writing with tracked feedback on drafts; similarity check; pre-submission departmental defence; convert the thesis into a manuscript with fair authorship.",
+        "**Regulatory frame**: PGMER 2023 keeps the thesis compulsory, examined for 20 marks with viva by the external examiner; BCBR is mandatory for residents. The number of residents a teacher may guide is tied to the PG teacher-to-student ratio in the minimum standards.",
+        "**Common failures**: topic assigned late, underpowered copy of a published study, data collected by convenience, statistics outsourced without understanding, last-month writing, and theses never published. The guide owns these as much as the resident.",
+        "**Integrity**: if data look too clean or enrolment implausible, examine the source documents; a guide who signs a fabricated thesis shares responsibility."
+      ]
+    }
+  ],
+  "pearls": [
+    "All four ICMJE criteria are required. 'He is the HoD' or 'she gave the funds' is acknowledgement, not authorship; say so tactfully if asked about including the head of department.",
+    "PubMed is not an index. MEDLINE and PMC are. NMC's list names Medline and PubMed Central.",
+    "A similarity score is a screening number. Know the UGC 10, 40 and 60% bands but say that the report must be read.",
+    "Impact factor judges journals, h-index judges authors, and neither judges a paper's quality.",
+    "In GRADE the quality rating belongs to a body of evidence for an outcome, not to a single study.",
+    "Know your own publications cold: design, sample size, main result, limitations and your contribution. The committee will pick one."
+  ],
+  "guidelines": [
+    { "name": "ICMJE: Defining the Role of Authors and Contributors (authorship criteria; AI-assisted technology)", "year": "current online version", "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html" },
+    { "name": "ICMJE: Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals (PDF)", "year": "current online version", "url": "https://www.icmje.org/icmje-recommendations.pdf" },
+    { "name": "CARE Case Report Guidelines: checklist", "year": "2013", "url": "https://www.care-statement.org/checklist" },
+    { "name": "GRADE Handbook", "year": "2013", "url": "https://gradepro.org/handbook/" },
+    { "name": "NMC PGMEB: Medical Institutions (Qualifications of Faculty) Regulations (definition of research publication and accepted indexing)", "year": "2025", "url": "https://nmc.org.in/rules-regulation-nmc/11/file" },
+    { "name": "UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations 2018: summary of levels and penalties (third-party guide)", "year": "2018", "url": "https://plagiarismcheckerplus.com/guides/ugc-plagiarism-policy" },
+    { "name": "EQUATOR Network: reporting guideline library (CONSORT 2025 entry)", "year": "2025", "url": "https://equator-network.org/reporting-guidelines/consort/" },
+    { "name": "US National Library of Medicine: NLM Catalog (verify MEDLINE indexing of a journal)", "year": "current", "url": "https://www.ncbi.nlm.nih.gov/nlmcatalog/" }
+  ],
+  "videos": [
+    { "title": "How to critically appraise a randomised controlled trial", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=how+to+critically+appraise+a+randomised+controlled+trial", "kind": "search" },
+    { "title": "GRADE approach to rating certainty of evidence", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=GRADE+approach+certainty+of+evidence+explained", "kind": "search" },
+    { "title": "How to identify predatory journals and verify indexing", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=how+to+identify+predatory+journals+verify+indexing+medline+scopus", "kind": "search" }
+  ],
+  "reading": [
+    "ICMJE Recommendations (full document): sections on authorship, conflicts of interest, overlapping publications and manuscript preparation",
+    "Committee on Publication Ethics (COPE): core practices and flowcharts for suspected misconduct",
+    "Guyatt G et al. Users' Guides to the Medical Literature (JAMAevidence): chapters on therapy, harm, diagnosis and systematic reviews",
+    "Guyatt GH et al. GRADE: an emerging consensus on rating quality of evidence and strength of recommendations. BMJ 2008",
+    "Deenadayalan Y et al. How to run an effective journal club: a systematic review. J Eval Clin Pract 2008",
+    "Indian Journal of Anaesthesia special issues on research methodology and scientific writing (open access)"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Who qualifies as an author? Your head of department has asked to be added to a paper he did not contribute to. What do you do?",
+      "framework": "State the four ICMJE criteria, define gift authorship, then give a tactful, principled, practical response.",
+      "answer": [
+        "The ICMJE requires all four criteria: a substantial contribution to conception or design, or to acquisition, analysis or interpretation of data; drafting the work or revising it critically; final approval of the version to be published; and agreement to be accountable for all aspects of the work.",
+        "Providing funds, facilities or general supervision does not qualify and is acknowledged instead.",
+        "Adding someone who does not meet the criteria is gift authorship, a recognised form of publication misconduct, and it also makes that person accountable for work they do not know.",
+        "My approach would be respectful and early: authorship should be agreed at protocol stage, so this conversation ideally never arises at submission.",
+        "If it does, I would explain the journal's requirement for a signed contribution statement, and offer a genuine way to qualify: critical review of the design or manuscript and taking responsibility for the final version.",
+        "If the head truly contributed nothing and does not wish to, I would offer an acknowledgement.",
+        "I would not sign a false contribution statement, and if pressed I would seek advice from a senior mentor or the institute's research integrity mechanism.",
+        "The long-term fix is a written departmental authorship policy based on ICMJE."
+      ],
+      "pitfalls": ["Agreeing because 'that is the custom'", "Being confrontational or self-righteous", "Not knowing the fourth criterion on accountability"],
+      "followups": ["Who should be first author on a paper from a resident's thesis?", "What are ghost and guest authorship?", "Can an AI tool be an author?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you decide where to publish? How would you recognise a predatory journal, and which indexing does NMC accept?",
+      "framework": "Journal selection criteria, predatory warning signs and verification steps, NMC's accepted databases and article types, then PubMed versus MEDLINE.",
+      "answer": [
+        "I choose the journal before writing: scope and readership matching the paper, indexing, article types and word limits, quality of recently published papers, charges and time to decision.",
+        "For promotion under the NMC 2025 faculty regulations the journal must be indexed in Medline, PubMed Central, Science Citation Index, Science Citation Index Expanded, Embase, Scopus or DOAJ.",
+        "Only original papers, meta-analyses, systematic reviews and case series count, and I must be among the first three authors.",
+        "Predatory journals take publication fees without real peer review: they send unsolicited invitations, promise acceptance in days, have very broad scope, hide charges, list fake editorial boards and claim false indexing or impact factors.",
+        "I verify indexing in the database itself, the NLM Catalog for MEDLINE, the Scopus source list, the Web of Science master journal list and DOAJ, never from the journal's website.",
+        "PubMed is a search interface; a citation appearing there does not prove MEDLINE indexing.",
+        "I use the Think. Check. Submit. checklist, look for COPE membership and ask the librarian when unsure.",
+        "Publishing in a predatory journal wastes the work, earns no credit and damages credibility, so I would rather have a rejection from a good journal."
+      ],
+      "pitfalls": ["Saying 'PubMed-indexed' loosely", "Equating open-access fees with predatory publishing", "Not knowing the NMC list or article types"],
+      "followups": ["What is an impact factor? What is the impact factor of the journal you last published in?", "What is your h-index and what are its limitations?", "Do case reports count for promotion?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A resident's thesis shows 28% similarity on the plagiarism check a week before submission. How do you handle it?",
+      "framework": "Interpret the number properly, identify the source of similarity, corrective steps, the applicable rule, and prevention.",
+      "answer": [
+        "A similarity index is a screening figure, not a finding of plagiarism, so I read the full report with the resident.",
+        "I check the settings: bibliography, quoted text and small matches should be excluded as the university's policy allows.",
+        "Then I look at where the matches are: methods and standard definitions may legitimately overlap; copied paragraphs in the review of literature or discussion, or a single source contributing a large share, are the real concern.",
+        "Under the UGC 2018 regulations, above 10 and up to 40 percent is Level 1, which for a thesis requires a revised script; our university's own ordinance may set a specific limit, and I would apply whichever governs.",
+        "The resident rewrites the affected sections in her own words from her own understanding, with proper citation, not by synonym substitution or software 'paraphrasing'.",
+        "I check particularly that the results and conclusions are original and that there is no match with a previous thesis from the department, which would suggest copying of data.",
+        "We re-run the check, attach the certificate, and I sign only when satisfied.",
+        "For the future I would run similarity checks at the protocol and first-draft stages and teach citation practice in the first-year research methodology sessions."
+      ],
+      "pitfalls": ["Declaring 28% acceptable or unacceptable without reading the report", "Advising use of a paraphrasing tool", "Not knowing the UGC bands"],
+      "followups": ["What is self-plagiarism?", "What are the UGC penalties for a faculty publication at Level 2?", "How should use of AI writing tools be handled in a thesis?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Our journal club has become a monthly ritual in which a resident reads out a paper. How would you revive it?",
+      "framework": "Diagnose the problem, state goals, redesign the format with structure and roles, add teaching of appraisal, and measure impact.",
+      "answer": [
+        "The problem is that it summarises instead of appraising and has no consequence for practice.",
+        "I would restate the goals: teach critical appraisal, keep the department current and decide whether practice should change.",
+        "Papers would be chosen from a clinical question that arose from a recent case, by the resident with a faculty mentor, and circulated a week before with the relevant checklist.",
+        "Format in fifty minutes: the clinical scenario and PICO; a brief summary of methods and results; then structured appraisal for validity, results and applicability led by the resident with the audience answering; a five-minute statistics or methods teaching point; and a stated clinical bottom line.",
+        "I would use the reporting guideline for the study design and a risk-of-bias checklist, and file a one-page critically appraised topic in a shared folder.",
+        "Faculty moderate rather than present, a statistician joins periodically, and attendance is protected and recorded.",
+        "The presenter gets written feedback on a short rubric, which goes into the log book as journal-based learning.",
+        "Once or twice a year I would review what changed: protocols updated or audits started because of journal club."
+      ],
+      "pitfalls": ["Only increasing the frequency", "No appraisal tool or bottom line", "Faculty taking over the presentation"],
+      "followups": ["Which paper would you choose for the first session and why?", "What is a critically appraised topic?", "How do you involve residents on district posting?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A new meta-analysis reports that a drug reduces post-operative delirium. How will you decide whether to change departmental practice?",
+      "framework": "Appraise the review, look at size and certainty of effect with GRADE, consider applicability, harms and cost, then implementation and audit.",
+      "answer": [
+        "I would first appraise the review itself: a registered protocol, a comprehensive search, duplicate selection, risk-of-bias assessment of the included trials and appropriate pooling.",
+        "Then the result: the pooled effect size with its confidence interval, the absolute risk reduction and number needed to treat at a baseline risk like ours, not just the relative risk.",
+        "I look at heterogeneity, whether the effect is driven by small single-centre trials, and for publication bias.",
+        "I rate certainty with GRADE: starting high for randomised trials and rating down for risk of bias, inconsistency, indirectness, imprecision and publication bias.",
+        "Indirectness matters: were the patients, doses, anaesthetic techniques and delirium assessment tools similar to ours?",
+        "I weigh harms such as bradycardia, hypotension or delayed recovery, and cost, availability and monitoring needs.",
+        "If certainty is moderate or high and the balance favourable, I would bring it to the department, agree a protocol for the high-risk group, and audit delirium rates and adverse effects before and after.",
+        "If certainty is low, I would not mandate it; I would wait for a large pragmatic trial or consider whether we can contribute to one."
+      ],
+      "pitfalls": ["Changing practice on a p-value", "Ignoring absolute effect and harms", "Not mentioning certainty of evidence"],
+      "followups": ["What are the reasons to rate evidence down in GRADE?", "What is a strong versus a conditional recommendation?", "What is AMSTAR 2?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How will you supervise an MD thesis so that it is completed on time, honest, and publishable?",
+      "framework": "Topic selection, protocol and approvals, timeline with reviews, data integrity, writing and similarity check, defence and publication, with the guide's accountability.",
+      "answer": [
+        "It begins with the question: within three months I help the resident find one that is answerable with our caseload, ethical and worth publishing, using PICO and FINER, rather than assigning a recycled topic.",
+        "The resident completes BCBR early, and we design the study with a statistician: one primary outcome and a justified sample size.",
+        "Protocol through departmental presentation, scientific committee and ethics committee by six months, with CTRI registration before the first participant.",
+        "A written timeline with milestones, and a recorded progress review every three to six months.",
+        "For integrity I check consent forms and source data periodically, keep the randomisation with a third person, and have data entered contemporaneously into a locked spreadsheet.",
+        "Writing starts early: introduction and methods are drafted while data are collected, and I return drafts with tracked comments within two weeks.",
+        "Before submission there is a similarity check and a departmental defence; under PGMER 2023 the thesis is then examined by the external examiner for 20 marks.",
+        "Finally I help convert it into a manuscript using the appropriate reporting guideline, with the resident as first author, because an unpublished thesis is unfinished work."
+      ],
+      "pitfalls": ["Handing over a topic and reviewing only at the end", "No statistician, no registration", "Taking first authorship from the resident by default"],
+      "followups": ["How many theses can you guide at a time?", "What will you do if you suspect fabricated data?", "Which of your own thesis findings were published?"]
+    }
+  ]
+}

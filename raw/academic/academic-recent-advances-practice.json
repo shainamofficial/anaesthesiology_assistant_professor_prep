@@ -1,0 +1,302 @@
+{
+  "id": "academic-recent-advances-practice",
+  "domain": "academic",
+  "order": 18,
+  "title": "Recent advances II: practice-changing trials and guidelines",
+  "priority": "must",
+  "summary": "Carry six to eight trials and four or five guideline updates you can describe in PICO terms with one number each, and a rehearsed answer to 'tell us about a recent paper that changed your practice'.",
+  "highYield": [
+    "The dominant message of large pragmatic trials in the last five years is **equipoise confirmed**: spinal versus general for hip fracture (REGAIN, RAGA), TIVA versus volatile (VITAL), balanced crystalloid versus saline (PLUS, BaSICS), restrictive versus liberal fluids in septic shock (CLASSIC, CLOVERS), conservative versus liberal oxygen (HOT-ICU, UK-ROX), hypothermia versus normothermia after arrest (TTM2). 'It gives me freedom to individualise' is a legitimate change in practice.",
+    "Positive airway trials: **DEVICE** (videolaryngoscope first-pass success 85.1% vs 70.8%) and **PREOXI** (non-invasive ventilation for pre-oxygenation: hypoxaemia 9.1% vs 18.5%). **RSI** trial (NEJM 2025): ketamine did not reduce mortality compared with etomidate and caused more cardiovascular collapse.",
+    "**POISE-3** (NEJM 2022): tranexamic acid in non-cardiac surgery reduced major bleeding (9.1% vs 11.7%); non-inferiority for cardiovascular safety was not established statistically, though event rates were almost identical.",
+    "**PADDI** (NEJM 2021): dexamethasone 8 mg does not increase surgical site infection, including in diabetics.",
+    "**STOP-or-NOT** (JAMA 2024): continuing versus withholding renin-angiotensin inhibitors before major non-cardiac surgery made no difference to complications; continuation caused more intra-operative hypotension.",
+    "**OPTIMISE II** (BMJ 2024): cardiac-output-guided fluid and inotrope therapy in major GI surgery did not reduce infection and caused more acute cardiac events.",
+    "**A2B** (JAMA 2025): dexmedetomidine or clonidine was not superior to propofol for time to extubation in ventilated ICU patients.",
+    "**E-MOTIVE** (NEJM 2023): calibrated drape plus a first-response bundle for post-partum haemorrhage cut severe PPH, laparotomy or death by about 60%.",
+    "Guidelines updated: **DAS 2025** (unanticipated difficult intubation), **Surviving Sepsis Campaign 2026**, **AHA/ACC 2024** peri-operative cardiovascular guideline, **ASA 2023** neuromuscular blockade, **ASA 2023** fasting update, **ERAS colorectal 2025**, multisociety GLP-1 receptor agonist guidance 2024.",
+    "For 'a paper that changed your practice', choose a trial you have read in full, relevant to your own work, and present it in two minutes: question, design, result with one number, limitation, what you now do differently."
+  ],
+  "deep": [
+    {
+      "h": "Anaesthesia and peri-operative medicine",
+      "table": {
+        "head": ["Trial (journal, year)", "Question", "Result", "What it changed"],
+        "rows": [
+          ["VITAL (JAMA 2026)", "Propofol TIVA vs volatile maintenance in 2,508 adults aged 50 or more having major non-cardiac surgery, UK", "Days alive and at home at 30 days 22.5 vs 22.4; no difference in 90-day mortality", "Neither technique is superior for recovery; choose on patient factors, PONV risk, cost and environmental grounds"],
+          ["REGAIN (NEJM 2021)", "Spinal vs general anaesthesia for hip fracture surgery in older adults", "Death or inability to walk at 60 days 18.5% vs 18.0%; delirium similar", "Spinal is not superior; individualise and do not delay surgery to obtain one technique"],
+          ["RAGA (JAMA 2022)", "Regional vs general anaesthesia for hip fracture, outcome delirium (China)", "No significant difference in post-operative delirium", "Reinforces REGAIN"],
+          ["POISE-3 tranexamic acid (NEJM 2022)", "TXA 1 g at start and end of non-cardiac surgery in patients at risk of bleeding and cardiovascular events", "Life-threatening, major or critical-organ bleeding 9.1% vs 11.7%; cardiovascular composite 14.2% vs 13.9% (non-inferiority not established)", "Supports wider prophylactic TXA in major non-cardiac surgery with individual risk assessment"],
+          ["POISE-3 blood pressure (Ann Intern Med 2023)", "Hypotension-avoidance (MAP 80 or more, hold antihypertensives) vs hypertension-avoidance strategy", "No difference in major vascular complications", "No single MAP target strategy proven; avoid profound hypotension, individualise"],
+          ["PROTECT (Lancet 2022)", "Aggressive warming to 37 degrees C vs routine care to 35.5 degrees C in major non-cardiac surgery", "No difference in myocardial injury, infection or transfusion", "Maintain normothermia of about 36 degrees C; no gain from aiming higher"],
+          ["PADDI (NEJM 2021)", "Dexamethasone 8 mg vs placebo, surgical site infection at 30 days", "8.1% vs 9.1%, non-inferior; less PONV; transient glucose rise", "Use dexamethasone for PONV without fear of infection, including in diabetics"],
+          ["STOP-or-NOT (JAMA 2024)", "Continue vs stop ACE inhibitor or ARB 48 hours before major non-cardiac surgery", "Mortality and major complications 22% in both groups; more intra-operative hypotension with continuation", "Either strategy is acceptable; if continued, be ready with vasopressors"],
+          ["OPTIMISE II (BMJ 2024)", "Cardiac-output-guided haemodynamic therapy with dobutamine vs usual care in major GI surgery", "Post-operative infection 23.2% vs 22.7%; more acute cardiac events (tachyarrhythmia) in the intervention group", "Routine goal-directed therapy with inotrope is not supported"],
+          ["PREVENTT (Lancet 2020)", "IV iron vs placebo before major abdominal surgery in anaemic patients", "No reduction in transfusion or death; fewer readmissions", "IV iron close to surgery does not reduce transfusion; treat anaemia early and by cause"],
+          ["PREHAB (JAMA Surgery 2023)", "Four-week multimodal prehabilitation before colorectal cancer surgery", "Severe complications 17.1% vs 29.7%", "Best randomised support so far for structured prehabilitation"],
+          ["POFA (Anesthesiology 2021)", "Dexmedetomidine-based opioid-free vs remifentanil-based balanced anaesthesia", "Stopped early: more severe bradycardia, no reduction in opioid-related adverse events", "Favour opioid-sparing multimodal analgesia rather than dogmatic opioid-free anaesthesia"]
+        ]
+      }
+    },
+    {
+      "h": "Airway and emergency intubation",
+      "table": {
+        "head": ["Trial (journal, year)", "Question", "Result", "What it changed"],
+        "rows": [
+          ["DEVICE (NEJM 2023)", "Video vs direct laryngoscopy for emergency intubation of critically ill adults", "First-attempt success 85.1% vs 70.8%; stopped early for efficacy", "Videolaryngoscope first in ICU and emergency department; echoed in DAS 2025"],
+          ["PREOXI (NEJM 2024)", "Pre-oxygenation with non-invasive ventilation vs oxygen mask before emergency intubation (1,301 patients)", "Hypoxaemia during intubation 9.1% vs 18.5%; no increase in aspiration", "NIV pre-oxygenation as default for critically ill patients without contraindication"],
+          ["RSI trial (NEJM 2025)", "Ketamine vs etomidate for induction in critically ill adults", "No difference in 28-day in-hospital mortality; more cardiovascular collapse with ketamine", "Ketamine is not haemodynamically 'safer'; etomidate remains acceptable; dose and vasopressor readiness matter more than agent"],
+          ["PREPARE II (JAMA 2022)", "500 mL crystalloid bolus before induction in critically ill adults on positive-pressure ventilation", "No reduction in cardiovascular collapse", "A routine fluid bolus is not protective; consider early vasopressor instead"],
+          ["BOUGIE (JAMA 2021)", "Bougie vs tube with stylet for first-attempt emergency intubation", "No significant difference in first-attempt success", "Either is acceptable; use the one the operator is trained with"]
+        ]
+      },
+      "p": [
+        "Read these alongside the DAS 2025 guidelines, which make videolaryngoscopy routine, emphasise peroxygenation throughout airway management, and incorporate the physiologically difficult airway and human factors."
+      ]
+    },
+    {
+      "h": "Critical care",
+      "table": {
+        "head": ["Trial (journal, year)", "Question", "Result", "What it changed"],
+        "rows": [
+          ["CLASSIC (NEJM 2022) and CLOVERS (NEJM 2023)", "Restrictive vs standard or liberal IV fluid after initial resuscitation in septic shock", "No difference in 90-day mortality (CLASSIC 42.3% vs 42.1%)", "Restriction is safe but not better; individualise after initial bolus"],
+          ["PLUS (NEJM 2022) and BaSICS (JAMA 2021)", "Balanced crystalloid vs 0.9% saline in ICU patients", "No significant difference in 90-day mortality or kidney outcomes in either trial", "Either fluid acceptable; pooled analyses lean towards balanced solutions; saline preferred in traumatic brain injury"],
+          ["HOT-ICU (NEJM 2021)", "PaO2 target 60 vs 90 mmHg in acute hypoxaemic respiratory failure", "No difference in 90-day mortality", "Lower targets are safe; avoid both hypoxaemia and hyperoxia"],
+          ["UK-ROX (JAMA 2025)", "Conservative oxygen (SpO2 target 90%) vs usual therapy in ventilated ICU adults", "No significant reduction in 90-day mortality", "No mandate for a conservative target; reflected in Surviving Sepsis 2026 wording"],
+          ["TTM2 (NEJM 2021)", "Hypothermia at 33 degrees C vs normothermia with early treatment of fever after out-of-hospital cardiac arrest", "No difference in death at 6 months; more arrhythmia with hypothermia", "Shift from targeted hypothermia to active fever prevention"],
+          ["65 trial (JAMA 2020)", "Permissive hypotension (MAP 60 to 65) vs usual care in vasodilatory shock, age 65 or more", "No significant difference in 90-day mortality; less vasopressor exposure", "Basis for the SSC 2026 suggestion of an initial MAP of 60 to 65 mmHg in older adults"],
+          ["A2B (JAMA 2025)", "Dexmedetomidine or clonidine vs propofol as primary sedative in ventilated adults", "Neither alpha-2 agonist shortened time to successful extubation; more bradycardia and agitation", "Propofol remains a sound default; alpha-2 agonists for selected patients"],
+          ["REVISE (NEJM 2024)", "Pantoprazole vs placebo in invasively ventilated patients", "Clinically important upper GI bleeding 1.0% vs 3.5%; no difference in mortality", "Supports stress-ulcer prophylaxis in ventilated patients"],
+          ["BLING III (JAMA 2024)", "Continuous vs intermittent beta-lactam infusion in sepsis", "90-day mortality 24.9% vs 26.8%, not statistically significant; accompanying meta-analysis favours prolonged infusion", "Reasonable to adopt prolonged infusion after a loading dose"],
+          ["EFFORT Protein (Lancet 2023)", "Higher vs usual protein dose in ventilated patients", "No benefit; possible harm with acute kidney injury and high illness severity", "Do not chase high protein targets early"],
+          ["RECOVERY dexamethasone (NEJM 2021)", "Dexamethasone 6 mg daily in hospitalised COVID-19", "Lower 28-day mortality in patients receiving oxygen or ventilation; none in those not on oxygen", "Standard of care; a model for pragmatic platform trials"]
+        ]
+      }
+    },
+    {
+      "h": "Obstetrics, trauma, transfusion and pain",
+      "table": {
+        "head": ["Trial (journal, year)", "Question", "Result", "What it changed"],
+        "rows": [
+          ["E-MOTIVE (NEJM 2023)", "Calibrated blood-collection drape with a bundle (massage, oxytocics, TXA, IV fluids, examination and escalation) for PPH after vaginal birth", "Severe PPH, laparotomy or maternal death 1.6% vs 4.3%", "Objective measurement and bundled first response; WHO recommendation followed"],
+          ["TRAAP2 (NEJM 2021)", "Prophylactic TXA at caesarean delivery", "Calculated blood loss over 1,000 mL or transfusion 26.7% vs 31.6%; no difference in clinical haemorrhage outcomes", "Statistical but not clinically convincing benefit; not routine for all"],
+          ["TXA at caesarean, US MFMU (NEJM 2023)", "Prophylactic TXA at caesarean, 11,000 women", "No significant reduction in maternal death or transfusion", "Reserve TXA for treatment and for high-risk cases"],
+          ["WOMAN-2 (Lancet 2024)", "Prophylactic TXA in women with moderate or severe anaemia giving birth vaginally", "No reduction in PPH", "Treat anaemia antenatally; TXA remains a treatment within 3 hours (WOMAN)"],
+          ["PATCH-Trauma (NEJM 2023)", "Pre-hospital TXA in major trauma in advanced trauma systems", "No improvement in favourable functional outcome at 6 months; lower early mortality", "Supports TXA for survival, tempers expectations on functional recovery"],
+          ["MINT (NEJM 2023)", "Liberal (Hb below 10 g/dL) vs restrictive (7 to 8) transfusion in acute MI with anaemia", "Death or recurrent MI not significantly different; trend favouring liberal", "Restrictive thresholds may not be safe in acute coronary syndromes; individualise"],
+          ["HEMOTION (NEJM 2023)", "Liberal vs restrictive transfusion in traumatic brain injury", "No significant difference in unfavourable neurological outcome", "Neuro-specific threshold remains unsettled"],
+          ["OPAL (Lancet 2023)", "Oxycodone vs placebo for acute low back or neck pain", "Opioid no better than placebo for pain at 6 weeks; more misuse risk at 1 year", "Do not start opioids for acute non-specific spinal pain"]
+        ]
+      }
+    },
+    {
+      "h": "Guidelines updated in the last few years",
+      "table": {
+        "head": ["Guideline", "Year", "Headline points"],
+        "rows": [
+          ["DAS unanticipated difficult tracheal intubation in adults", "2025", "Replaces 2015. Videolaryngoscopy as default; airway assessment and planning; peroxygenation; limits on attempts; physiologically difficult airway, obesity, human factors, ultrasound and post-intubation care included"],
+          ["Surviving Sepsis Campaign (adult)", "2026", "Updates 2021. At least 30 mL/kg crystalloid retained as a suggestion with individualisation; peripheral vasopressors rather than delay; initial MAP 60 to 65 mmHg suggested for adults aged 65 or more; antimicrobials within 1 hour for shock and probable sepsis; either invasive or non-invasive BP monitoring; capillary refill time as an adjunct; active fluid removal after resuscitation; new pre-hospital and post-discharge recommendations"],
+          ["AHA/ACC peri-operative cardiovascular management for non-cardiac surgery", "2024", "Replaces 2014. Stepwise assessment with risk tools, functional capacity (DASI) and selective biomarkers; restraint in stress testing and revascularisation; guidance on SGLT2 inhibitors (stop 3 to 4 days before), GLP-1 agonists, DOACs, and myocardial injury after non-cardiac surgery"],
+          ["ESC non-cardiac surgery guideline", "2022", "Biomarker (troponin, natriuretic peptide) use before and after intermediate and high-risk surgery in at-risk patients; peri-operative myocardial injury surveillance"],
+          ["ASA monitoring and antagonism of neuromuscular blockade; ESAIC peri-operative neuromuscular blockade", "2023", "Quantitative monitoring, TOF ratio 0.9 or more, sugammadex preferred for deeper block"],
+          ["ASA pre-operative fasting (focused update); ESAIC paediatric fasting", "2023; 2022", "ASA: carbohydrate-containing clear liquids up to 2 hours; chewing gum need not delay surgery; insufficient evidence to recommend 1-hour clear fluids in children. ESAIC (children): clear fluids until 1 hour, breast milk 3 hours, formula 4 hours, light meal 4 hours, solids 6 hours"],
+          ["Multisociety guidance on GLP-1 receptor agonists (ASA and partners)", "2024", "Most patients may continue; identify higher-risk patients (dose escalation phase, GI symptoms, gastroparesis); 24-hour liquid diet and gastric ultrasound or full-stomach precautions as mitigations"],
+          ["ASA difficult airway practice guidelines", "2022", "Awake versus asleep decision tool, limit attempts, confirm with capnography, separate paediatric algorithm"],
+          ["AHA and ERC resuscitation guidelines", "2025", "Five-yearly updates; check the current adult ALS algorithm and post-resuscitation temperature control wording"],
+          ["ERAS Society colorectal", "2025", "Carbohydrate loading and some lifestyle items downgraded; slightly positive fluid balance rather than 'near zero'; minimally invasive surgery as standard"],
+          ["SCCM PADIS focused update", "2025", "Updated suggestions on sedation agent choice, anxiety, sleep (melatonin) and mobilisation; read alongside A2B"]
+        ]
+      },
+      "p": [
+        "Indian guidance to know: AIDAA difficult airway guidelines (2016 family: adult, obstetric, paediatric, ICU, extubation), ISA and ISCCM position statements, and ICMR or NTEP guidance where relevant. Check whether AIDAA has issued an update before your interview."
+      ]
+    },
+    {
+      "h": "How to answer 'tell us about a recent paper that changed your practice'",
+      "list": [
+        "**Choose well**: a randomised trial or guideline from a major journal within about three years, relevant to work you actually do, that you have read in full including the supplement. Have one anaesthesia paper, one critical care paper and one from an Indian journal or setting ready.",
+        "**Two-minute structure**: (1) why the question mattered; (2) PICO in one sentence with design and size; (3) the primary result with one number and its confidence interval or absolute difference; (4) one strength and one limitation; (5) what I did before and what I do now; (6) what I am still waiting for.",
+        "**Show appraisal**: internal validity (randomisation, blinding, protocol adherence, loss to follow-up), the primary outcome and whether it is patient-centred, effect size versus the minimal clinically important difference, external validity to Indian patients and resources, funding.",
+        "**'Changed' can mean stopped**: neutral trials legitimately change practice by removing dogma (for example, no longer insisting on spinal for every hip fracture, or no longer giving a routine fluid bolus before intubation).",
+        "**Anticipate the follow-ups**: 'What was the control group?', 'Was it blinded?', 'Would it apply here?', 'Has anything contradicted it?', 'What is the fragility of that result?'",
+        "**Avoid**: papers you know only from an abstract or social media, industry-sponsored drug launches presented uncritically, and anything you cannot place in the context of earlier trials."
+      ]
+    },
+    {
+      "h": "Worked example (personalise it)",
+      "p": [
+        "'A paper that changed my practice is PREOXI, published in the NEJM in 2024. Hypoxaemia during emergency intubation is common and is linked to cardiac arrest. The investigators randomised about 1,300 critically ill adults in emergency departments and ICUs to pre-oxygenation with non-invasive ventilation or with an oxygen mask. Hypoxaemia, defined as a saturation below 85% during intubation, occurred in 9.1% with NIV and 18.5% with mask, an absolute reduction of about 9 percentage points, with no increase in aspiration. It was pragmatic and multicentre, though unblinded, and patients at high aspiration risk were less likely to be enrolled. Earlier I pre-oxygenated ICU patients with a tight mask or a Bain circuit and reserved NIV for those already on it; now, when I intubate a hypoxaemic patient in [your ICU], I use the ventilator in NIV mode with pressure support and PEEP for three minutes unless there is vomiting or facial injury, and I teach residents the same. What I would still like to see is data in settings where only a bag-mask with a PEEP valve is available, which is the reality in many district hospitals here.'",
+        "Note how the answer ends with local relevance and a research question; that is what distinguishes a faculty candidate."
+      ]
+    }
+  ],
+  "pearls": [
+    "One number per trial is enough; a wrong number is worse than none. If unsure, give the direction and say 'the absolute difference was about X'.",
+    "Know the control arm: many 'negative' trials compared two reasonable strategies, not treatment against nothing.",
+    "POISE-3 is a favourite trap: bleeding benefit was shown, cardiovascular non-inferiority was not formally met.",
+    "Say 'not superior' rather than 'equivalent' unless the trial was designed for equivalence or non-inferiority.",
+    "Mention the newest edition by year (DAS 2025, SSC 2026, AHA/ACC 2024); panels notice out-of-date citations.",
+    "Have one Indian study or Indian-setting implication ready for each trial you quote."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society: 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (BJA)", "year": "2025", "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(25)00693-2/fulltext" },
+    { "name": "SCCM / ESICM: Surviving Sepsis Campaign International Guidelines for Management of Sepsis and Septic Shock 2026", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" },
+    { "name": "AHA/ACC: 2024 Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (summary: what is new)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/40169218/" },
+    { "name": "ASA: Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade", "year": "2023", "url": "https://www.asahq.org/standards-and-practice-parameters/practice-guideline-monitoring-and-antagonism-of-neuromuscular-blockade" },
+    { "name": "ERAS Society: Guidelines for perioperative care in elective colorectal surgery, 2025", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40783294/" }
+  ],
+  "videos": [
+    { "title": "VITAL trial: TIVA vs volatile anaesthesia (trial summary and discussion)", "source": "Critical Care Reviews", "url": "https://criticalcarereviews.com/perioperative/vital-trial", "kind": "search" },
+    { "title": "DAS 2025 difficult airway guidelines explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+2025+guidelines+unanticipated+difficult+tracheal+intubation", "kind": "search" },
+    { "title": "Surviving Sepsis Campaign 2026 guidelines: what is new", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=surviving+sepsis+campaign+2026+guidelines+what+is+new", "kind": "search" }
+  ],
+  "reading": [
+    "VITAL: Total intravenous vs volatile inhalational anaesthesia for major noncardiac surgery. JAMA 2026 (PubMed 42584898)",
+    "Gibbs KW et al. Noninvasive ventilation for preoxygenation during emergency intubation (PREOXI). NEJM 2024",
+    "Walsh TS et al. Dexmedetomidine- or clonidine-based sedation compared with propofol in critically ill patients (A2B). JAMA 2025",
+    "Insights from the 2026 Surviving Sepsis Campaign guidelines (open access, PMC) for a table of changed recommendations",
+    "Critical Care Reviews and The Bottom Line (online trial summaries) for structured appraisals",
+    "Original reports of POISE-3, REGAIN, PADDI, DEVICE, CLASSIC, PLUS, TTM2 and E-MOTIVE in NEJM"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Tell us about a recent paper that has changed your practice.",
+      "framework": "Why it mattered, PICO, one result, one limitation, before and after in your own practice, what remains unanswered. Two minutes.",
+      "answer": [
+        "I would choose PREOXI from the NEJM in 2024, because emergency intubation of hypoxaemic patients is something I do every week.",
+        "It asked whether pre-oxygenation with non-invasive ventilation rather than an oxygen mask reduces hypoxaemia during intubation in critically ill adults.",
+        "About 1,300 patients in emergency departments and ICUs were randomised in a pragmatic multicentre design.",
+        "Hypoxaemia occurred in 9.1% with NIV against 18.5% with mask, an absolute reduction of roughly 9 percentage points, without more aspiration.",
+        "Limitations: unblinded, and clinicians could exclude patients they thought unsuitable, such as those vomiting.",
+        "Before this I used a tight-fitting mask and reserved NIV for patients already on it; now NIV pre-oxygenation is my default in ICU and I teach it in our airway sessions.",
+        "The open question for us is applicability where a ventilator is not at the bedside; a bag-mask with PEEP valve may be the practical equivalent, and that is worth studying locally."
+      ],
+      "pitfalls": [
+        "Choosing a paper you cannot be questioned on.",
+        "Reciting the abstract with no personal practice change.",
+        "Quoting relative risk only."
+      ],
+      "followups": [
+        "What was the definition of hypoxaemia in that trial?",
+        "What about high-flow nasal oxygen for pre-oxygenation?",
+        "Has any trial contradicted it?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Is spinal anaesthesia better than general anaesthesia for hip fracture surgery in the elderly?",
+      "framework": "Old belief, new trials with numbers, interpretation, what you do.",
+      "answer": [
+        "Observational data and tradition favoured spinal, mainly for delirium and mortality.",
+        "REGAIN in the NEJM in 2021 randomised about 1,600 patients; death or inability to walk at 60 days was 18.5% with spinal and 18.0% with general, and delirium was similar.",
+        "RAGA in JAMA in 2022 found no difference in post-operative delirium between regional and general anaesthesia.",
+        "So spinal is not superior on outcomes that matter to patients.",
+        "What does matter is surgery within 36 to 48 hours, avoidance of hypotension, light or no sedation, nerve blocks for analgesia, and orthogeriatric care.",
+        "I individualise: spinal with a fascia iliaca or PENG block when anticoagulation and positioning allow, general anaesthesia without hesitation when they do not, and I do not delay surgery to reverse an anticoagulant only to give a spinal."
+      ],
+      "pitfalls": [
+        "Claiming spinal reduces delirium as established fact.",
+        "Ignoring sedation depth as a confounder."
+      ],
+      "followups": [
+        "What sedation was used in the spinal arm of REGAIN?",
+        "What does the VITAL trial add for general anaesthesia technique?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in the 2026 Surviving Sepsis Campaign guidelines compared with 2021?",
+      "framework": "Group by phase: recognition, resuscitation, antimicrobials, organ support, recovery. Give four or five concrete changes.",
+      "answer": [
+        "The 2026 adult guidelines update the 2021 edition with over a hundred statements, many new, and extend the scope from pre-hospital care to recovery after discharge.",
+        "Recognition: a suggestion for 'code sepsis' or sepsis-huddle protocols and for screening during ambulance transport.",
+        "Fluids and vasopressors: at least 30 mL/kg crystalloid in the first three hours remains a conditional suggestion with individualisation and reassessment; vasopressors can be started peripherally rather than waiting for central access; for adults aged 65 or more an initial MAP of 60 to 65 mmHg is suggested.",
+        "Antimicrobials: immediately, ideally within one hour, for septic shock and for probable or definite sepsis; a time-limited work-up with antimicrobials within three hours when sepsis is only possible; empirical cover tailored to risk of resistant organisms; empirical antifungals not routine.",
+        "Monitoring and support: either invasive or non-invasive blood pressure monitoring; capillary refill time as an adjunct; high-flow nasal oxygen before NIV for hypoxaemic failure; corticosteroids for septic shock; active fluid removal after the resuscitation phase.",
+        "Recovery: rehabilitation and follow-up for survivors.",
+        "The overall direction is personalisation and less invasive care; most recommendations remain conditional with low-certainty evidence, which I would stress to residents."
+      ],
+      "pitfalls": [
+        "Quoting the 2016 or 2021 bundle as current.",
+        "Presenting conditional suggestions as mandates."
+      ],
+      "followups": [
+        "Which trials underlie the fluid recommendations?",
+        "What is the evidence for the lower MAP target in older patients?",
+        "What is your first-line vasopressor and when do you add vasopressin?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Should every patient having major non-cardiac surgery receive tranexamic acid?",
+      "framework": "Evidence (POISE-3) with numbers, the safety nuance, who benefits, your practice.",
+      "answer": [
+        "POISE-3 randomised about 9,500 patients at risk of bleeding and cardiovascular events to tranexamic acid 1 g at the start and end of surgery or placebo.",
+        "Major bleeding was reduced from 11.7% to 9.1%.",
+        "The cardiovascular safety composite was 14.2% against 13.9%; the difference was tiny but the pre-specified non-inferiority margin was not met, so safety was not formally proven.",
+        "Earlier evidence in trauma, obstetric haemorrhage, cardiac and orthopaedic surgery supports efficacy with no clear thrombotic signal at standard doses.",
+        "So I use it for operations with expected significant blood loss: major orthopaedic, spine, onco-surgery, and in patients who refuse or cannot easily get blood.",
+        "I am cautious with recent thrombosis, and I reduce the dose in renal impairment because of seizures at high doses.",
+        "It is cheap and available everywhere in India, which makes it one of the most cost-effective blood-conservation measures we have."
+      ],
+      "pitfalls": [
+        "Saying POISE-3 proved cardiovascular safety.",
+        "Forgetting dose adjustment in renal failure."
+      ],
+      "followups": [
+        "What did the caesarean TXA trials show?",
+        "What is the time window for TXA in trauma and PPH?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you run a journal club so that residents learn to judge whether a trial should change practice?",
+      "framework": "Selection, preparation, structured appraisal, practice implication, follow-through.",
+      "answer": [
+        "I select recent trials relevant to our case mix, alternating anaesthesia, critical care and pain, and circulate the paper a week ahead with the supplement.",
+        "A resident presents with a faculty mentor using a fixed template: clinical question as PICO, design, primary outcome, results as absolute differences with confidence intervals.",
+        "Appraisal uses a checklist such as CONSORT or the Cochrane risk-of-bias domains, and we calculate number needed to treat and discuss clinical versus statistical significance.",
+        "A second resident presents the context: earlier trials and the relevant guideline.",
+        "We end with a vote: adopt, adapt or ignore in our department, and why, including cost and feasibility here.",
+        "Decisions that imply a protocol change go to the departmental meeting, and I keep a one-page summary of each session as a shared archive.",
+        "Twice a year we do a 'landmark trials' session so that every resident can discuss about ten trials fluently by the exit examination."
+      ],
+      "pitfalls": [
+        "A journal club that is a slide reading of the abstract.",
+        "No link to departmental practice."
+      ],
+      "followups": [
+        "What is the fragility index?",
+        "How do you interpret a non-inferiority trial?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "So many large trials are 'negative'. Does that mean anaesthetic technique does not matter?",
+      "framework": "Reframe: what the trials compared, what they could not detect, and where the gains lie.",
+      "answer": [
+        "I would say they show that choosing between two competent techniques matters less than how well either is delivered.",
+        "REGAIN, VITAL, PLUS and CLASSIC compared reasonable alternatives in broad populations, so average effects are small; that does not exclude benefit in subgroups or individuals.",
+        "Pragmatic trials also have crossover and protocol dilution, which bias towards no difference.",
+        "The outcomes chosen, such as mortality or days at home, may be insensitive to things anaesthesia does affect, like PONV, pain and early recovery; VITAL itself found differences in such secondary outcomes.",
+        "Where trials have been positive, the interventions were processes: videolaryngoscopy, better pre-oxygenation, bundles for haemorrhage, prehabilitation.",
+        "So the lesson for a department is to invest in systems, monitoring, training and pathways rather than argue about agent A versus agent B, and to use the freedom these trials give to individualise and to consider cost and environment."
+      ],
+      "pitfalls": [
+        "Nihilism.",
+        "Dismissing large trials because they contradict habit."
+      ],
+      "followups": [
+        "What is a pragmatic trial?",
+        "What is heterogeneity of treatment effect?"
+      ]
+    }
+  ]
+}

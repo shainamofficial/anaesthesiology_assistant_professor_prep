@@ -1,0 +1,239 @@
+{
+  "id": "icu-nutrition-glycaemia-prophylaxis",
+  "domain": "icu",
+  "order": 9,
+  "title": "ICU nutrition, glycaemic control, stress-ulcer and VTE prophylaxis, FAST HUGS BID",
+  "priority": "should",
+  "summary": "Give evidence-based answers on when, how much and by which route to feed, the glucose target after NICE-SUGAR, who needs stress-ulcer prophylaxis after REVISE, and how thromboprophylaxis is chosen; tie them together with the daily checklist.",
+  "highYield": [
+    "Start **enteral nutrition within 24-48 h** if the gut works and the patient is resuscitated; delay in uncontrolled shock, uncontrolled hypoxaemia or acidosis, active upper GI bleeding, bowel ischaemia or obstruction (ESPEN).",
+    "Do not chase full calories early: ESPEN advises hypocaloric feeding (not above 70% of expenditure) in the early acute phase, building to target over 3-7 days. ASPEN 2022: **12-25 kcal/kg/day** and **protein 1.2-2.0 g/kg/day** in the first 7-10 days.",
+    "Higher early doses have not helped: EFFORT Protein (2023) showed no benefit from high protein and possible harm in AKI and high organ-failure scores; NUTRIREA-3 (2023) found low calorie and protein targets in the first week gave faster recovery with fewer complications.",
+    "Route: enteral preferred, but early parenteral is not harmful when enteral is impossible (CALORIES 2014; NUTRIREA-2 2018). Supplemental parenteral nutrition is considered after 3-7 days of inadequate enteral intake (EPaNIC favoured late start).",
+    "**Refeeding syndrome**: fall in phosphate, potassium and magnesium with fluid retention after feeding starts; give thiamine before feeding, start low (about 10-20 kcal/kg/day) and advance slowly with daily electrolytes.",
+    "Glycaemia: **NICE-SUGAR (2009)** intensive control (81-108 mg/dL) increased 90-day mortality (27.5% versus 24.9%) and severe hypoglycaemia. Start insulin at **180 mg/dL or more**; target **140-180 mg/dL** (SCCM 2024, SSC 2026).",
+    "Stress-ulcer prophylaxis: only with risk factors. **REVISE (NEJM 2024)**: pantoprazole 40 mg IV in ventilated patients reduced clinically important upper GI bleeding (1.0% versus 3.5%) with no difference in mortality, pneumonia or C. difficile.",
+    "SCCM/ASHP 2024: risk factors are **coagulopathy, shock and chronic liver disease**; use a PPI or H2 blocker at low dose; enteral feeding lowers risk; stop when the risk factor resolves.",
+    "VTE: pharmacological prophylaxis for all unless contraindicated; **LMWH preferred to unfractionated heparin**; adding pneumatic compression to drugs gives no extra benefit (PREVENT 2019).",
+    "**FAST HUG** (Vincent 2005): Feeding, Analgesia, Sedation, Thromboprophylaxis, Head-up, Ulcer prophylaxis, Glucose. **BID** adds Bowel care, Indwelling catheter removal, De-escalation of antibiotics."
+  ],
+  "deep": [
+    {
+      "h": "Metabolic response and nutritional assessment",
+      "list": [
+        "Phases: early acute (days 1-2: instability, catabolism, endogenous glucose production of roughly 500-1400 kcal/day that feeding does not suppress), late acute (days 3-7), then recovery or chronic critical illness. Overfeeding during the early phase adds to endogenous substrate and may impair autophagy.",
+        "Muscle loss can reach about 1 kg/day in the first 10 days in multi-organ failure.",
+        "Every patient staying over 48 h is considered at nutritional risk (ESPEN). Tools: NUTRIC score, NRS-2002, GLIM criteria for malnutrition. Albumin and pre-albumin reflect inflammation, not nutrition.",
+        "Energy: **indirect calorimetry** is the reference; otherwise weight-based equations (20-25 kcal/kg/day), using ideal body weight in obesity. Count non-nutritional calories: propofol 1.1 kcal/mL, dextrose, citrate.",
+        "Protein: ESPEN 1.3 g/kg/day delivered progressively; ASPEN 1.2-2.0 g/kg/day. After EFFORT Protein and PRECISe (2024, worse quality of life with high protein) avoid high early doses, particularly in AKI not on RRT.",
+        "Micronutrients: thiamine, trace elements and vitamins daily with parenteral nutrition; no benefit from pharmaconutrition with high-dose glutamine (REDOXS harm), antioxidants or vitamin C (LOVIT harm in sepsis), vitamin D (VITdAL-ICU, VIOLET neutral)."
+      ]
+    },
+    {
+      "h": "Enteral and parenteral nutrition in practice",
+      "table": {
+        "head": ["Trial", "Question", "Result"],
+        "rows": [
+          ["EDEN (2012)", "Trophic versus full enteral feeding for 6 days in acute lung injury", "No difference in ventilator-free days or mortality; fewer GI problems with trophic"],
+          ["PermiT (2015)", "Permissive underfeeding with full protein versus standard", "No difference in 90-day mortality"],
+          ["TARGET (2018)", "Energy-dense (1.5 kcal/mL) versus routine feed", "No difference"],
+          ["CALORIES (2014)", "Early parenteral versus enteral route", "No difference in 30-day mortality"],
+          ["NUTRIREA-2 (2018)", "Enteral versus parenteral in ventilated shock", "No mortality difference; more bowel ischaemia and vomiting with enteral"],
+          ["EPaNIC (2011)", "Early versus late (day 8) supplemental parenteral nutrition", "Late start: faster recovery, fewer infections"],
+          ["EFFORT Protein (2023)", "High (2.2 g/kg) versus usual protein", "No benefit; harm signal in AKI"],
+          ["NUTRIREA-3 (2023)", "Low (6 kcal/kg, 0.2-0.4 g/kg protein) versus standard targets in week 1", "Same mortality; quicker readiness for discharge with low targets"]
+        ]
+      },
+      "list": [
+        "Access: nasogastric first; post-pyloric tube for persistent intolerance or high aspiration risk; consider PEG or jejunostomy if feeding beyond 4-6 weeks.",
+        "Start at 10-20 mL/h and advance by protocol; continuous rather than bolus feeding; head-up 30-45 degrees.",
+        "Intolerance: do not measure gastric residual volume routinely; if measured, delay feeding only above about 500 mL per 6 h. Prokinetics: IV erythromycin 100-250 mg three times daily for 24-48 h, or metoclopramide 10 mg three times daily, or both.",
+        "On vasopressors: begin low-dose enteral feeding once doses are stable or falling and lactate is clearing; stop for abdominal distension, rising lactate or escalating support.",
+        "Prone position and neuromuscular blockade are not contraindications.",
+        "Diarrhoea: look for C. difficile, sorbitol-containing syrups, antibiotics and hyperosmolar feeds before stopping feeding.",
+        "Parenteral nutrition: central line with a dedicated lumen; all-in-one bag; glucose no more than 5 mg/kg/min; lipid no more than 1.5 g/kg/day; monitor triglycerides, liver tests, glucose. Complications: line sepsis, hyperglycaemia, cholestasis, refeeding.",
+        "Indian practice: kitchen-blenderised feeds have unpredictable energy density and contamination risk; standardised formula with a feeding protocol is preferable where affordable, and a dietitian on the round improves delivery."
+      ]
+    },
+    {
+      "h": "Refeeding syndrome",
+      "list": [
+        "Mechanism: carbohydrate after starvation raises insulin, driving phosphate, potassium and magnesium into cells; thiamine is consumed; sodium and water are retained. Results: arrhythmia, heart failure, respiratory muscle weakness, haemolysis, seizures, Wernicke's encephalopathy.",
+        "At risk: BMI below 16-18.5, weight loss over 10-15% in 3-6 months, little intake for more than 5-10 days, alcohol dependence, low baseline electrolytes, chronic diuretic or insulin use, prolonged vomiting, malabsorption, cancer (NICE and ASPEN 2020 criteria).",
+        "ASPEN 2020 definition: a 10-20% (mild), 20-30% (moderate) or over 30% (severe) fall in phosphate, potassium or magnesium, or organ dysfunction, within 5 days of starting calories.",
+        "Prevention: thiamine 100 mg (ASPEN) or 200-300 mg daily (NICE) before and during the first days of feeding; correct electrolytes; start at 10-20 kcal/kg/day (lower in extreme risk) and advance over 4-7 days.",
+        "If phosphate falls in ICU after feeding starts, restrict calories for 48 h and replace: the Refeeding RCT (Doig, Lancet Respiratory Medicine 2015) showed better 60-day survival with caloric restriction."
+      ]
+    },
+    {
+      "h": "Glycaemic control",
+      "list": [
+        "Stress hyperglycaemia arises from counter-regulatory hormones, cytokines, insulin resistance, steroids, catecholamines and feeding. Harm: infection, osmotic diuresis, impaired healing; both hyperglycaemia and glucose variability are associated with mortality.",
+        "History: Leuven surgical ICU trial (2001) showed benefit from 80-110 mg/dL in a unit using early parenteral nutrition; the Leuven medical trial, VISEP and Glucontrol did not confirm it. **NICE-SUGAR** (6104 patients) showed higher mortality and severe hypoglycaemia of 6.8% versus 0.5% with tight control. TGC-Fast (NEJM 2023), without early parenteral nutrition and using a computer algorithm, found tight control neither helped nor harmed.",
+        "Current target: start insulin when glucose is persistently 180 mg/dL or more and keep it about **140-180 mg/dL**. SCCM 2024 suggests against the 80-139 mg/dL target, and recommends explicit decision-support tools and frequent monitoring (hourly or more when unstable).",
+        "Method: IV soluble insulin infusion by protocol in unstable patients; subcutaneous basal-bolus when stable and feeding. Avoid sliding-scale-only regimens.",
+        "Measurement: arterial or venous blood on a gas analyser or laboratory is preferred; capillary meters are inaccurate in shock, oedema and with vasopressors, and some strips over-read with maltose or icodextrin.",
+        "Hypoglycaemia below 70 mg/dL: treat with IV dextrose (for example 50 mL of 25%), find the cause (feed interrupted with insulin continuing, renal failure, sepsis, liver failure). Chronic poorly controlled diabetics may tolerate and benefit from a slightly higher range."
+      ]
+    },
+    {
+      "h": "Stress-ulcer prophylaxis",
+      "table": {
+        "head": ["Trial", "Comparison", "Bleeding", "Other outcomes"],
+        "rows": [
+          ["Cook (NEJM 1994)", "Cohort of 2252 patients", "Clinically important bleeding 1.5%", "Risk factors: mechanical ventilation over 48 h and coagulopathy"],
+          ["SUP-ICU (NEJM 2018)", "Pantoprazole versus placebo in at-risk ICU patients", "2.5% versus 4.2%", "No difference in 90-day mortality"],
+          ["PEPTIC (JAMA 2020)", "PPI versus H2 blocker strategies (cluster crossover)", "Less bleeding with PPI", "Mortality 18.3% versus 17.5%, not significant"],
+          ["REVISE (NEJM 2024)", "Pantoprazole 40 mg versus placebo, 4821 ventilated patients", "1.0% versus 3.5%", "No difference in 90-day mortality, VAP or C. difficile"]
+        ]
+      },
+      "list": [
+        "Pathophysiology: splanchnic hypoperfusion and reperfusion with loss of mucosal defence; acid is permissive.",
+        "Who gets it: SCCM/ASHP 2024 identifies coagulopathy, shock and chronic liver disease as the main risk factors; SSC 2026 suggests a PPI for septic patients with risk factors. Mechanical ventilation alone carries lower risk, though REVISE supports prophylaxis in ventilated patients.",
+        "Agent: PPI (pantoprazole 40 mg daily) or H2 blocker; low dose; enteral or IV. Sucralfate is less effective.",
+        "Enteral nutrition itself is protective; in fed, low-risk patients prophylaxis adds little.",
+        "Concerns raised by observational data (pneumonia, C. difficile) were not confirmed in SUP-ICU or REVISE, but there is no reason to continue acid suppression beyond the at-risk period. De-prescribe at ICU discharge."
+      ]
+    },
+    {
+      "h": "VTE prophylaxis and the daily checklist",
+      "list": [
+        "ICU patients have DVT rates of about 5-10% despite prophylaxis; risk factors are immobility, central lines (especially femoral), sepsis, vasopressors, cancer, trauma, obesity and previous VTE.",
+        "Drug: **LMWH** (enoxaparin 40 mg SC daily; dalteparin 5000 units daily). PROTECT (NEJM 2011): dalteparin versus unfractionated heparin gave the same rate of proximal DVT but fewer pulmonary emboli. SSC 2026 recommends LMWH over unfractionated heparin.",
+        "Renal impairment (creatinine clearance below 30 mL/min): dalteparin did not bioaccumulate in studies; alternatives are unfractionated heparin 5000 units SC 8-12 hourly or dose-reduced enoxaparin. Obesity: weight-adjusted dosing.",
+        "Mechanical: intermittent pneumatic compression when anticoagulants are contraindicated (bleeding, platelets below about 30-50 x 10^9/L, recent neurosurgery); no added benefit on top of drugs (PREVENT). Graduated stockings alone are inadequate.",
+        "Check for heparin-induced thrombocytopenia if platelets fall by more than 50% on days 5-10 (4Ts score).",
+        "Neuraxial catheters: time insertion and removal around LMWH per ASRA guidance (12 h after a prophylactic dose).",
+        "**FAST HUGS BID** is a memory aid, not a guideline: run it on each patient each day. Modern additions: daily line and catheter review, antibiotic stop date, mobilisation, delirium screen, goals of care.",
+        "Head-up 30-45 degrees reduces aspiration; bowel care means a laxative protocol and attention to opioid-induced constipation."
+      ]
+    }
+  ],
+  "pearls": [
+    "The trend of the last decade is 'less is more' in the first week: fewer calories, less protein, later parenteral nutrition.",
+    "Count propofol calories; a patient on 20 mL/h of 1% propofol receives over 500 kcal/day of lipid.",
+    "NICE-SUGAR is the answer to 'why not tight control'; quote both the mortality figures and the hypoglycaemia rate.",
+    "REVISE settled efficacy for bleeding in ventilated patients but showed no mortality benefit; prophylaxis is still risk-based, and should stop when the risk does.",
+    "Refeeding kills through hypophosphataemia; check phosphate daily for the first week of feeding in at-risk patients.",
+    "Capillary glucose in a shocked patient on noradrenaline is unreliable; use an arterial sample."
+  ],
+  "guidelines": [
+    { "name": "ESPEN practical and partially revised guideline: Clinical nutrition in the intensive care unit", "year": "2023", "url": "https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_and_partially_revised_guideline_Clinical_nutrition_in_the_intensive_care_unit.pdf" },
+    { "name": "SCCM Guidelines on Glycemic Control for Critically Ill Children and Adults", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38240484/" },
+    { "name": "SCCM and ASHP Guideline for the Prevention of Stress-Related Gastrointestinal Bleeding in Critically Ill Adults", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39007578/" },
+    { "name": "REVISE trial: Stress Ulcer Prophylaxis during Invasive Mechanical Ventilation (NEJM)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38875111/" },
+    { "name": "Surviving Sepsis Campaign 2026 (nutrition, glucose, SUP and VTE statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "ICU nutrition: ESPEN guideline and recent trials", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ICU+nutrition+ESPEN+guideline+2023+EFFORT+protein+NUTRIREA-3+lecture", "kind": "search" },
+    { "title": "REVISE trial stress ulcer prophylaxis explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=REVISE+trial+stress+ulcer+prophylaxis+pantoprazole+ventilated", "kind": "search" }
+  ],
+  "reading": [
+    "Compher C et al. Guidelines for the provision of nutrition support therapy in the adult critically ill patient: ASPEN 2022",
+    "NICE-SUGAR Study Investigators. Intensive versus conventional glucose control in critically ill patients. NEJM 2009",
+    "Vincent JL. Give your patient a fast hug (at least) once a day. Critical Care Medicine 2005",
+    "da Silva JSV et al. ASPEN consensus recommendations for refeeding syndrome. Nutrition in Clinical Practice 2020",
+    "BJA Education: nutrition in critical illness; Miller's Anesthesia, chapter on nutrition and metabolic control in critical care"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with septic shock has been intubated for 24 hours and is on noradrenaline 0.2 microgram/kg/min. When and how will you feed him?",
+      "framework": "Timing and preconditions, route, dose progression with evidence, monitoring and intolerance, when to add parenteral nutrition.",
+      "answer": [
+        "Once he is resuscitated, with a stable or falling vasopressor dose and clearing lactate, I start enteral feeding, ideally within 24-48 hours of admission.",
+        "At 0.2 micrograms/kg/min and stable I would start; I would hold off if doses were escalating, lactate rising or there were signs of bowel ischaemia.",
+        "Route is nasogastric with a standard polymeric formula, continuous, head-up 30-45 degrees.",
+        "I start low, 10-20 mL/h, and build up over several days; in the first week I aim for no more than about 70% of estimated needs, roughly 12-20 kcal/kg/day, with protein rising towards 1.2-1.3 g/kg/day.",
+        "The reason is that EDEN, PermiT, EFFORT Protein and NUTRIREA-3 showed no benefit, and some harm, from early full-dose feeding.",
+        "I monitor for distension, vomiting, large aspirates, glucose and phosphate, and use erythromycin or metoclopramide for intolerance before a post-pyloric tube.",
+        "NUTRIREA-2 reminds me that enteral feeding in shock carries a small risk of gut ischaemia, so I stop if the abdomen changes.",
+        "If enteral feeding remains inadequate after about a week I add supplemental parenteral nutrition; earlier in a previously malnourished patient."
+      ],
+      "pitfalls": [
+        "Insisting on full calories on day 1.",
+        "Withholding all feeding simply because a vasopressor is running.",
+        "Routine gastric residual checks with a low threshold."
+      ],
+      "followups": [
+        "How do you estimate energy requirement without a calorimeter?",
+        "What did EPaNIC show?",
+        "How would you feed a prone patient?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Does every ventilated patient need stress-ulcer prophylaxis? What did the REVISE trial add?",
+      "framework": "Risk factors, the three modern trials, guideline position, your practice including stopping.",
+      "answer": [
+        "Clinically important stress bleeding is now uncommon, around 1-4%, so prophylaxis should be targeted.",
+        "Classic risk factors from Cook were ventilation beyond 48 hours and coagulopathy; the SCCM/ASHP 2024 guideline emphasises coagulopathy, shock and chronic liver disease.",
+        "SUP-ICU in 2018 showed pantoprazole reduced bleeding but not mortality; PEPTIC in 2020 found slightly less bleeding with PPIs than H2 blockers with a non-significant mortality difference.",
+        "REVISE in 2024 randomised over 4800 ventilated patients to pantoprazole 40 mg or placebo: clinically important bleeding fell from 3.5% to 1.0%, with no difference in 90-day mortality and no increase in ventilator-associated pneumonia or C. difficile.",
+        "So REVISE confirms efficacy and reassures on safety, but shows no survival gain.",
+        "My practice: a low-dose PPI for ventilated patients with shock, coagulopathy or liver disease, and for others with additional risk such as high-dose steroids with anticoagulation; in fed, low-risk patients I do not prescribe it.",
+        "I review daily and stop when the risk factor has gone, and certainly at ICU discharge unless there is another indication.",
+        "The Surviving Sepsis Campaign 2026 takes the same risk-based position."
+      ],
+      "pitfalls": [
+        "Claiming PPIs reduce mortality.",
+        "Never stopping the PPI."
+      ],
+      "followups": [
+        "How is 'clinically important bleeding' defined?",
+        "Does enteral feeding replace prophylaxis?",
+        "PPI or H2 blocker in your formulary, and why?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What blood glucose do you target in the ICU, and has anything changed since NICE-SUGAR?",
+      "framework": "History of the pendulum, NICE-SUGAR numbers, later data, guideline targets, practical delivery and safety.",
+      "answer": [
+        "I start insulin when glucose is persistently above 180 mg/dL and aim for 140-180 mg/dL.",
+        "The Leuven surgical trial in 2001 suggested benefit from 80-110, but in a unit using early parenteral nutrition and intensive monitoring.",
+        "NICE-SUGAR in 2009, with over 6000 patients, found higher 90-day mortality with tight control, 27.5% against 24.9%, and severe hypoglycaemia in 6.8% against 0.5%.",
+        "The Leuven group's TGC-Fast trial in 2023, without early parenteral nutrition and with a validated computer algorithm, found tight control made no difference to outcome.",
+        "So tight control offers no benefit, and outside a research-grade system it is dangerous.",
+        "The SCCM 2024 guideline and Surviving Sepsis 2026 both support a 180 mg/dL trigger and suggest against intensive targets, with protocols or decision-support software and frequent measurement.",
+        "In practice I use a nurse-run IV insulin protocol with arterial samples in shocked patients, link insulin to feeding so that it stops when feeds stop, and move to subcutaneous basal-bolus when stable.",
+        "I individualise: slightly higher targets are acceptable in poorly controlled chronic diabetes, and I avoid large swings."
+      ],
+      "pitfalls": [
+        "Targeting 80-110 mg/dL.",
+        "Ignoring measurement error of capillary meters."
+      ],
+      "followups": [
+        "Why is hypoglycaemia harder to detect in sedated patients?",
+        "How do you manage glucose in a patient on high-dose steroids?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach interns and nurses to use FAST HUGS BID on the ward round?",
+      "framework": "Explain purpose, expand each letter with one action, embed in round and chart, audit.",
+      "answer": [
+        "I explain that checklists prevent omissions of simple, proven care when attention is taken up by the dramatic problems.",
+        "I expand each letter with one question: Feeding, is the patient fed and at what rate; Analgesia, what is the pain score; Sedation, what is the RASS target and can we lighten; Thromboprophylaxis, drug or device and why; Head-up, is the bed at 30 degrees; Ulcer prophylaxis, is there a risk factor and can it stop; Glucose, is it within 140-180.",
+        "Then BID: Bowels, when did they last open; Indwelling lines and catheters, can any come out; De-escalation of antibiotics, what are the cultures and the stop date.",
+        "I add our local extras: spontaneous breathing trial, delirium screen, mobilisation and family update.",
+        "The bedside nurse, not the doctor, reads the checklist aloud at the end of each patient's review; that gives ownership and catches gaps.",
+        "It is printed on the daily chart with tick boxes.",
+        "I would audit ten charts a week for a month and feed back the completion rates.",
+        "I remind them it is an aid to thinking, not a substitute for it."
+      ],
+      "pitfalls": [
+        "Reciting the mnemonic without actions.",
+        "Presenting it as an evidence-based guideline in itself."
+      ],
+      "followups": [
+        "Who described FAST HUG and when?",
+        "What evidence is there that checklists improve ICU outcomes?"
+      ]
+    }
+  ]
+}

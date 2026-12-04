@@ -1,0 +1,268 @@
+{
+  "id": "academic-research-ethics-regulation",
+  "domain": "academic",
+  "order": 8,
+  "title": "Research ethics and regulation in India",
+  "priority": "must",
+  "summary": "Know the two pillars (ICMR National Ethical Guidelines 2017 and the New Drugs and Clinical Trials Rules 2019), how an ethics committee is constituted and registered, CTRI, consent including vulnerable and tribal participants, compensation, GCP, what the DPDP Act 2023 changes for research data, and where a new faculty member finds funding.",
+  "highYield": [
+    "**ICMR National Ethical Guidelines for Biomedical and Health Research Involving Human Participants, 2017** is the current national code; NDCT Rules 2019 make compliance with it legally binding for all biomedical and health research.",
+    "**New Drugs and Clinical Trials Rules, 2019** (under the Drugs and Cosmetics Act; notified 19 March 2019) govern clinical trials of new drugs and investigational new drugs, BA/BE studies and ethics committees.",
+    "Two kinds of ethics committee registration: for **clinical trials** with **CDSCO** (Rule 8); for **biomedical and health research** with the **Department of Health Research** through the NAITIK portal (Rule 17). Provisional registration is valid 2 years, final registration 5 years.",
+    "EC for clinical trials (Rule 7): **at least 7 members**, including a lay person, a woman, a legal expert and an independent member from another field; **at least 50% non-affiliated**; **Chairperson from outside** the institution; Member Secretary from within. **Quorum 5**: medical scientist (preferably pharmacologist), clinician, legal expert, social scientist/NGO representative/ethicist/theologian, lay person.",
+    "**CTRI**: prospective registration before enrolling the first participant; mandatory for regulatory trials since 15 June 2009 and prospective-only since April 2018.",
+    "Consent has three elements: **information, comprehension, voluntariness**. Children: parental permission plus **assent from about 7 years** (verbal 7 to 12, written 12 to 18 under ICMR 2017).",
+    "**Audio-visual recording of consent** is required for vulnerable participants in trials of new chemical or molecular entities (audio only for anti-HIV and anti-leprosy drug trials).",
+    "Trial-related injury or death: **free medical management** and **compensation** by the sponsor using the Seventh Schedule formula; SAE reported by the investigator **within 24 hours**.",
+    "**Academic clinical trial** (Rule 28): approved drug studied for a new indication, route, dose or dosage form, investigator-initiated, data not for regulatory submission: no CDSCO permission needed, but EC approval is.",
+    "**DPDP Act 2023** with the **DPDP Rules 2025** (notified November 2025; phased commencement): consent-based processing of digital personal data, with an exemption for research and statistical purposes subject to prescribed standards."
+  ],
+  "deep": [
+    {
+      "h": "The framework: from Nuremberg to NDCT Rules",
+      "list": [
+        "**International lineage**: Nuremberg Code 1947 (voluntary consent); Declaration of Helsinki 1964, revised repeatedly, most recently in 2024 (physician-researcher's duties, ethics review, registration, post-trial provisions); Belmont Report 1979 (respect for persons, beneficence, justice); CIOMS guidelines 2016; ICH-GCP E6, of which revision 3 was finalised in 2025.",
+        "**India**: ICMR policy statement 1980; ethical guidelines 2000 and 2006; current **National Ethical Guidelines 2017**, with a companion guideline for research involving children. ICMR has since issued topic-specific guidance, including ethical guidelines for artificial intelligence in biomedical research and healthcare (2023).",
+        "**General principles in ICMR 2017** (twelve): essentiality, voluntariness, non-exploitation, social responsibility, ensuring privacy and confidentiality, risk minimisation, professional competence, maximisation of benefit, institutional arrangements, transparency and accountability, totality of responsibility, environmental protection.",
+        "**Law**: the NDCT Rules 2019 replaced Schedule Y and associated rules of the Drugs and Cosmetics Rules 1945. Chapter III covers ethics committees for clinical trials, Chapter IV ethics committees for biomedical and health research, Chapter V clinical trials, Chapter VI compensation; the Seventh Schedule has the compensation formulae.",
+        "**Indian GCP**: CDSCO's Good Clinical Practice guidelines (2001) remain the national reference alongside ICH-GCP. All investigators and EC members are expected to hold current GCP training.",
+        "**Regulators and registers**: the Drugs Controller General of India heads CDSCO, the Central Licensing Authority; DHR hosts the National Ethics Committee Registry for Biomedical and Health Research; ICMR-NIMS hosts CTRI; the Health Ministry's Screening Committee (HMSC) clears international collaborative projects."
+      ]
+    },
+    {
+      "h": "Ethics committees: composition, registration and types of review",
+      "table": {
+        "head": ["Aspect", "EC for clinical trials (NDCT Rules 7 to 14)", "EC for biomedical and health research (NDCT Rules 15 to 17; ICMR 2017)"],
+        "rows": [
+          ["Registration", "With the Central Licensing Authority (CDSCO) under Rule 8; valid 5 years", "With the designated authority in DHR (NAITIK portal) under Rule 17; provisional 2 years, final 5 years"],
+          ["Size and composition", "Minimum 7 members from medical, non-medical, scientific and non-scientific areas: at least one lay person, one woman, one legal expert, one independent member (social scientist, NGO representative, philosopher, ethicist or theologian)", "As per ICMR 2017: typically 7 to 15 members with chairperson, member secretary, basic medical scientist, clinician, legal expert, social scientist or ethicist, and lay person, with gender balance"],
+          ["Independence", "At least 50% of members not affiliated to the institution; Chairperson non-affiliated; Member Secretary affiliated", "Chairperson from outside the institution; adequate non-affiliated representation"],
+          ["Quorum", "At least 5: medical scientist (preferably pharmacologist), clinician, legal expert, social scientist or equivalent, lay person", "Minimum five including medical and non-medical, technical and non-technical members, with at least one non-affiliated member"],
+          ["Training", "Members must undergo training specified by the authority; untrained members cease to be members", "Training in research ethics and GCP; SOPs mandatory"],
+          ["Conflict of interest", "Member with a conflict withdraws and it is minuted; all sign declarations", "Same principle"]
+        ]
+      },
+      "list": [
+        "**Functions**: review scientific and ethical soundness before the study, monitor ongoing studies (continuing review at least annually, amendments, protocol deviations, SAEs), and may suspend or terminate a study. For regulated trials the EC analyses each SAE and gives its opinion on causality and compensation.",
+        "**Types of review (ICMR 2017)**: **exemption** (less than minimal risk, for example research on anonymised public data or educational evaluation), **expedited** (no more than minimal risk, minor amendments, continuing review), **full committee** (more than minimal risk, vulnerable participants, waiver requests).",
+        "**Risk categories**: less than minimal, minimal, minor increase over minimal (low), and more than minimal (high).",
+        "**Institute processes you will meet**: a Scientific Advisory or Research Committee first, then the Institutional Ethics Committee; for a PG thesis, departmental presentation precedes both. Animal work goes to the Institutional Animal Ethics Committee under CCSEA (formerly CPCSEA); stem cell work to the institutional committee for stem cell research.",
+        "**Multicentre research**: ICMR 2017 encourages a common review by a designated main EC with local ECs addressing site-specific concerns, to avoid duplication."
+      ]
+    },
+    {
+      "h": "Informed consent, vulnerable and tribal populations",
+      "list": [
+        "**Elements of the participant information sheet**: that it is research, purpose, procedures, duration, foreseeable risks and discomforts, benefits, alternatives, confidentiality and its limits, free treatment and compensation for research-related injury, voluntariness and the right to withdraw without loss of care, contacts of the investigator and the EC, storage and future use of samples and data, and plans for sharing results.",
+        "**Process, not a signature**: in a language the participant understands, with time to decide, by a member of the team who is not in a coercive position; signed and dated by participant and investigator, a copy given to the participant. For participants who cannot read: an **impartial literate witness** and a thumb impression.",
+        "**Legally authorised representative** consents for those lacking capacity; the participant's consent is sought on recovery. In emergency and critical care research where neither is possible, ICMR 2017 allows the EC to approve deferred consent or a waiver under defined conditions, with consent taken at the earliest opportunity.",
+        "**Waiver of consent** may be granted by the EC, for example for retrospective record reviews with anonymised data where the research carries no more than minimal risk and could not practicably be done otherwise.",
+        "**Re-consent**: when new information emerges, the protocol changes materially, capacity is regained, or a child reaches majority.",
+        "**Peri-operative practicalities**: never take research consent after premedication or on the operating table; approach the evening before or in the pre-anaesthesia clinic; the treating anaesthetist seeking consent from their own patient is a potential source of undue influence, so separate the roles where possible.",
+        "**Vulnerable groups (ICMR 2017)**: children; pregnant and lactating women; persons with mental illness or cognitive impairment; the economically and socially disadvantaged; **tribal and marginalised communities**; institutionalised persons; terminally ill patients; and those in dependent relationships: **students, residents, employees**, prisoners. Research is justified only if it responds to their health needs, cannot be done in a less vulnerable group, and has additional safeguards.",
+        "**Children**: parental or guardian permission plus the child's **assent**: verbal from about 7 to 12 years and written from 12 to 18 years; a child's deliberate objection should be respected unless the intervention offers direct benefit not available otherwise.",
+        "**Tribal populations**: research should be of specific benefit to the community; engage the community first and obtain permission from the appropriate gatekeepers or community leaders, which **supplements but never replaces individual consent**; use the local language and trusted interpreters; be alert to hierarchy that makes individual refusal difficult; plan benefit sharing and return of results; additional government permissions apply for protected or particularly vulnerable tribal groups. In Meghalaya this means working respectfully with traditional institutions such as the village Dorbar and its headman in Khasi and Jaintia areas and the Nokma in Garo areas, and with the district health authorities.",
+        "**Biological samples and data**: specify storage, future use, sharing and commercialisation in tiered consent; transfer of samples abroad requires the applicable government approvals."
+      ]
+    },
+    {
+      "h": "Clinical trials: permissions, CTRI, safety reporting and compensation",
+      "list": [
+        "**What needs CDSCO permission**: clinical trials of a new drug or investigational new drug (application in Form CT-04, permission in Form CT-06). Timelines under the 2019 Rules include deemed approval after 30 working days for drugs discovered and developed in India.",
+        "**New drug includes** an approved drug proposed for a new indication, dose, dosage form or route for a period after approval, and fixed-dose combinations. This matters for anaesthesia: studying an adjuvant by an unapproved route (for example an unlicensed intrathecal or perineural use) is not automatically 'just an academic study'.",
+        "**Academic clinical trial (Rule 28)**: a trial of an already approved drug for a new indication, route, dose or dosage form, initiated by an investigator or academic institution, where the results are for academic or research purposes and not for seeking regulatory approval. No permission from the Central Licensing Authority is required, but EC approval is, and the EC must inform CDSCO where there is possible overlap with a regulatory trial; ICMR guidelines apply.",
+        "**CTRI registration** is a condition of trial permission and of publication in Indian journals; register prospectively and keep the record updated. Most institutes also require PG theses with interventions to be registered.",
+        "**Serious adverse event**: death, life-threatening event, hospitalisation or its prolongation, persistent or significant disability, congenital anomaly, or another important medical event. The investigator reports to the Central Licensing Authority, sponsor and EC **within 24 hours** of occurrence, follows with an analysed report **within 14 days**, and the EC sends its opinion **within 30 days**. The authority then determines causality and the quantum of compensation.",
+        "**Compensation is due** for injury or death related to the trial, including from the investigational product, protocol violation or negligence, failure of the product to provide the intended therapeutic effect where standard care was withheld, placebo use where standard care was not provided, and adverse effects of concomitant medication required by the protocol.",
+        "**Free medical management** is provided as long as required or until the injury is established as unrelated.",
+        "**Seventh Schedule formula for trial-related death**: compensation = (B x F x R) / 99.37, with base amount B of 8 lakh rupees, F an age factor taken from the Workmen's Compensation Act table, and R a risk factor from 0.5 to 4 reflecting the seriousness of disease and expected survival. Separate formulae cover permanent disability, congenital anomaly and other injuries.",
+        "**Investigator-initiated studies**: the institution is the sponsor and carries these obligations, so the EC will ask how compensation is to be funded: institutional corpus or insurance.",
+        "**Post-trial access** to a beneficial investigational drug may be directed in defined circumstances."
+      ]
+    },
+    {
+      "h": "Data protection: the DPDP Act 2023 and research",
+      "list": [
+        "**Status**: the Digital Personal Data Protection Act received assent in August 2023. The **DPDP Rules 2025** were notified on 13-14 November 2025 with phased commencement: provisions on the Data Protection Board at once, consent-manager provisions after one year, and the main compliance obligations after eighteen months. Check the commencement position on the day of interview.",
+        "**Scope**: personal data in digital form (or digitised later). The Act does not create a separate 'sensitive personal data' category; health data are personal data like any other. Anonymised data fall outside it.",
+        "**Vocabulary**: data principal (the patient or participant), data fiduciary (the institute or investigator deciding the purpose and means), data processor, consent manager, significant data fiduciary.",
+        "**Grounds for processing**: free, specific, informed, unconditional and unambiguous **consent** with a clear notice in English or a scheduled Indian language, or specified **legitimate uses**, which include responding to a medical emergency and providing medical treatment during an epidemic or disaster.",
+        "**Rights**: access, correction and erasure, grievance redressal, nomination; withdrawal of consent must be as easy as giving it.",
+        "**Children** (under 18) and persons with a guardian: verifiable consent of the parent or guardian; restrictions on tracking and targeted advertising.",
+        "**Duties of the fiduciary**: purpose limitation, accuracy, reasonable security safeguards, intimation of personal data breaches to the Board and affected individuals, erasure when the purpose is served, and a grievance officer. Penalties are financial and can be very large (up to 250 crore rupees for failure to take reasonable security safeguards).",
+        "**Research exemption**: section 17 exempts processing necessary for **research, archiving or statistical purposes** from most obligations, provided the data are not used to take any decision specific to an individual and processing follows the standards prescribed in the Rules. This exemption does not remove the ethical requirement for consent or EC approval under ICMR 2017.",
+        "**What to do in practice**: collect the minimum identifiers; de-identify at source and keep the key separately; store on institute-controlled, access-restricted, encrypted systems rather than personal phones or consumer cloud folders; state data handling, retention and sharing in the participant information sheet; keep an audit trail; have a breach plan. Research photographs and videos of patients shared on messaging applications are a common and avoidable breach.",
+        "**Related frameworks**: confidentiality duties under the medical council conduct regulations, the Information Technology Act and rules, and the Ayushman Bharat Digital Mission's health data management policy for digital health records."
+      ]
+    },
+    {
+      "h": "Research misconduct and integrity",
+      "list": [
+        "**Fabrication** (making up data), **falsification** (manipulating data, images or processes) and **plagiarism** constitute misconduct; questionable practices include selective reporting, undeclared conflicts of interest, gift and ghost authorship, duplicate and salami publication, and failure to obtain ethics approval or to register a trial.",
+        "**Protocol deviations and violations** must be reported to the EC; changing the primary outcome after registration without disclosure is outcome switching.",
+        "**Source data** must be attributable, legible, contemporaneous, original and accurate (ALCOA). Essential documents are retained for the period specified by the regulations and the institute; ICMR 2017 asks for records to be kept for at least three years after completion, and regulated trials for longer as the Rules and sponsor require.",
+        "**Conflicts of interest**: financial and non-financial, of investigators and of EC members, are declared and managed, not hidden.",
+        "**Students as participants** and residents as investigators both need protection: a resident must not be pressured to complete a thesis by 'adjusting' data, and the guide shares responsibility for the integrity of the work.",
+        "**Institutional mechanism**: a research integrity or academic integrity committee investigates allegations with due process; journals follow COPE flowcharts."
+      ]
+    },
+    {
+      "h": "Funding sources for a new faculty member",
+      "table": {
+        "head": ["Source", "Schemes relevant to a clinician", "Notes"],
+        "rows": [
+          ["Intramural (institute) research grant", "Seed grants for new faculty; PG thesis support", "Best first step: small, quick, builds preliminary data and a track record"],
+          ["ICMR extramural programme", "Investigator-initiated **Small Grants** (up to 2 crore rupees, up to 3 years), **Intermediate Grants** (2 to 8 crore, up to 4 years), **Centres for Advanced Research** (15 crore, 5 years), national health research priority calls; short-term studentships for MBBS students; support for MD/MS/DM theses; fellowships", "Annual calls on the ICMR portal; aligned with stated national priorities; team and feasibility are scored"],
+          ["Department of Health Research (DHR)", "Grant-in-aid scheme; human resource development fellowships and training; **Multidisciplinary Research Units** in medical colleges; model rural health research units; health technology assessment", "An MRU, if the institute has one, provides laboratory infrastructure for clinical departments"],
+          ["Department of Biotechnology (DBT)", "Investigator-initiated biomedical proposals; **dedicated North Eastern Region programmes** including twinning projects that pair NE institutions with established laboratories elsewhere; BIRAC for device innovation", "DBT, like other central ministries, earmarks a share of its budget for the North-East; twinning is a practical route for a young NE investigator"],
+          ["Anusandhan National Research Foundation (ANRF) and DST", "ANRF, created by the 2023 Act, has subsumed SERB's schemes: early-career and core research grants; DST technology development programmes", "Check current scheme names on the ANRF portal; they were restructured after 2024"],
+          ["North-East specific and others", "North Eastern Council and Ministry of DoNER schemes for regional projects; state science and technology councils; ICMR's regional centre for the North-East", "Verify the live call before quoting a scheme"],
+          ["Professional and international", "Research grants of professional societies; collaborative grants (for example Wellcome Trust/DBT India Alliance fellowships); industry-sponsored trials", "International collaboration needs HMSC clearance; industry funding needs a clinical trial agreement and conflict-of-interest management"]
+        ]
+      },
+      "list": [
+        "**What reviewers fund**: an important, focused question; preliminary data; a feasible design with justified sample size; a credible team with a statistician; a realistic budget and timeline; and local relevance. For this region: high-altitude and hill-terrain peri-operative care, trauma and referral delays, tobacco-related cancers and palliative care access, tribal health and health-systems questions.",
+        "**Budget heads**: manpower, consumables, equipment, travel, contingency and institutional overheads; utilisation certificates and audited statements are required each year."
+      ]
+    }
+  ],
+  "pearls": [
+    "The Chairperson of an ethics committee must be from outside the institution; the Member Secretary is from inside. Examiners ask this constantly.",
+    "Ethics committee registration has two tracks: CDSCO for clinical trials, DHR for other biomedical and health research. Many institutes hold both.",
+    "Community or headman permission in tribal research adds to individual consent; it never substitutes for it.",
+    "An 'off-label route' study of an old drug may still fall within the definition of a new drug. Say you would check Rule 28 and ask the EC.",
+    "DPDP's research exemption is not an ethics exemption. ICMR consent and EC approval still apply.",
+    "Do not quote funding ceilings from memory beyond the ICMR small and intermediate grant figures; say you would read the current call."
+  ],
+  "guidelines": [
+    { "name": "ICMR: National Ethical Guidelines for Biomedical and Health Research Involving Human Participants", "year": "2017", "url": "https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf" },
+    { "name": "ICMR Bioethics Unit: index of ICMR ethical guidelines", "year": "2017", "url": "https://ethics.ncdirindia.org/icmr_ethical_guidelines.aspx" },
+    { "name": "Ministry of Health and Family Welfare: New Drugs and Clinical Trials Rules (full text copy)", "year": "2019", "url": "https://drugscontrol.org/pdf/New%20Drugs%20and%20Clinical%20Trials%20Rules,%202019.pdf" },
+    { "name": "DHR NAITIK portal: biomedical and health research clauses extracted from NDCT Rules 2019", "year": "2019", "url": "https://naitik.gov.in/DHR/resources/app_srv/DHR/global/pdf/downloads/NewDrugs_CTRules2019.pdf" },
+    { "name": "Press Information Bureau: DPDP Rules, 2025 notified (explainer)", "year": "2025", "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf" },
+    { "name": "ICMR: Extramural grants (Small, Intermediate, Centre for Advanced Research)", "year": "2026", "url": "https://www.icmr.gov.in/extramural-grants?q=research%20p" }
+  ],
+  "videos": [
+    { "title": "ICMR National Ethical Guidelines 2017 overview", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ICMR+national+ethical+guidelines+2017+biomedical+health+research", "kind": "search" },
+    { "title": "New Drugs and Clinical Trials Rules 2019 for investigators and ethics committees", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=New+Drugs+and+Clinical+Trials+Rules+2019+ethics+committee+investigator", "kind": "search" },
+    { "title": "DPDP Act 2023 and Rules 2025: implications for healthcare and research", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DPDP+Act+2023+Rules+2025+healthcare+research+data", "kind": "search" }
+  ],
+  "reading": [
+    "Mathur R, Swaminathan S. National ethical guidelines for biomedical and health research involving human participants, 2017: a commentary. Indian J Med Res 2018 (open access, PMC6251259)",
+    "Singh N et al. New Drugs and Clinical Trials Rules 2019: changes in responsibilities of the ethics committee. Perspect Clin Res 2020 (open access, PMC7034142)",
+    "ICMR Handbook on National Ethical Guidelines for Biomedical and Health Research Involving Human Participants (NAITIK portal)",
+    "World Medical Association. Declaration of Helsinki (2024 revision)",
+    "Clinical Trials Registry-India website: registration data set and FAQs",
+    "Data Security Council of India: summary of the Digital Personal Data Protection Rules 2025"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What is the composition of an institutional ethics committee, and with whom is it registered?",
+      "framework": "Legal basis, minimum numbers and mandatory members, independence rules, quorum, registration tracks and validity.",
+      "answer": [
+        "Ethics committees are constituted under the New Drugs and Clinical Trials Rules 2019 and function according to the ICMR National Ethical Guidelines 2017.",
+        "A committee for clinical trials must have at least seven members drawn from medical, non-medical, scientific and non-scientific backgrounds.",
+        "It must include at least one lay person, one woman, one legal expert and one independent member such as a social scientist, NGO representative, philosopher, ethicist or theologian, besides a medical scientist, preferably a pharmacologist, and a clinician.",
+        "At least half the members must be unaffiliated to the institution; the Chairperson is from outside and the Member Secretary from within.",
+        "A meeting needs a quorum of five: medical scientist, clinician, legal expert, social scientist or equivalent, and lay person.",
+        "Members must be trained, declare conflicts of interest and withdraw from decisions where they have one.",
+        "Committees reviewing clinical trials register with CDSCO under Rule 8; committees reviewing other biomedical and health research register with the Department of Health Research through the NAITIK portal under Rule 17.",
+        "DHR registration is provisional for two years and then final for five; CDSCO registration is valid for five years, renewable."
+      ],
+      "pitfalls": ["Saying the Dean or Director chairs the committee", "Not knowing the two registration authorities", "Forgetting the lay person and legal expert in the quorum"],
+      "followups": ["What are exempt, expedited and full review?", "Can a head of department sit on the committee reviewing a study from the department?", "What does the committee do after approval?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Your resident wants to study intrathecal dexmedetomidine as an adjuvant for her thesis. What regulatory and ethical steps are needed before the first patient is enrolled?",
+      "framework": "Scientific justification, regulatory status of the drug and route, committee approvals, registration, consent, safety and compensation arrangements, documentation.",
+      "answer": [
+        "First the science: a literature review to show equipoise and a justified dose, a clear primary outcome and sample size, presented at the departmental meeting.",
+        "Then the regulatory question: I would check the approved indications and routes on the product label. If intrathecal use is not an approved route, the drug by that route falls within the definition of a new drug.",
+        "As an investigator-initiated study with no regulatory intent it may qualify as an academic clinical trial under Rule 28, which needs ethics committee approval but not CDSCO permission; the committee decides and informs CDSCO if in doubt. I would also ensure a preservative-free preparation and weigh safety data on neuraxial use.",
+        "Scientific committee and then Institutional Ethics Committee approval, with the committee registered appropriately.",
+        "Prospective registration with CTRI before the first participant.",
+        "Written informed consent in the patient's language, taken in the pre-anaesthesia clinic or the evening before, not after premedication, with an impartial witness where needed.",
+        "A safety plan: defined adverse events, serious adverse event reporting within 24 hours, stopping rules, and clarity that the institution as sponsor provides free treatment and compensation for study-related injury.",
+        "Finally, GCP and BCBR training for the resident, a case record form, secure de-identified data storage and periodic progress reports to the committee."
+      ],
+      "pitfalls": ["Assuming widely published off-label use needs no scrutiny", "Forgetting CTRI or registering retrospectively", "Consent taken on the table", "No answer on who pays compensation"],
+      "followups": ["What is an academic clinical trial?", "What is a serious adverse event and what are the reporting timelines?", "What would you do if the committee asked for a DCGI opinion?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You plan a community study of chronic pain and access to palliative care in villages of the Khasi and Garo Hills. What special ethical considerations apply?",
+      "framework": "Vulnerability and justification, community engagement and gatekeepers, individual consent process, cultural and language issues, benefit and data, approvals.",
+      "answer": [
+        "Tribal communities are a vulnerable group under the ICMR 2017 guidelines, so the study must address their own health needs and offer them benefit, which this one does.",
+        "I would begin with community engagement: meet the district health authorities and the traditional institutions, the village Dorbar and headman in Khasi areas and the Nokma in Garo areas, explain the study and seek their permission and advice.",
+        "That permission supplements but does not replace voluntary consent from each individual participant.",
+        "Consent would be in the local language, Khasi or Garo, using trained local interviewers, with verbal explanation, an impartial literate witness and thumb impression where participants cannot read, and privacy so that a person can decline without community pressure.",
+        "The team needs cultural competence: appropriate interviewers for women participants, respect for local beliefs about illness and death, and sensitivity when discussing terminal illness.",
+        "Benefit sharing: people identified with uncontrolled pain are linked to treatment, and findings are returned to the community and health department in an accessible form.",
+        "Data: minimum identifiers, de-identified storage, no photographs without specific consent, and care that small-community results do not make individuals identifiable.",
+        "Approvals: full ethics committee review, any additional state or district permissions, and registration of the study; if a foreign collaborator or funder is involved, clearance through the Health Ministry's Screening Committee."
+      ],
+      "pitfalls": ["Treating the headman's permission as consent", "Using only English or Hindi forms", "Extractive 'helicopter' research with nothing returned to the community"],
+      "followups": ["How would you take consent from a participant who cannot read?", "What is benefit sharing?", "How would you handle a participant found to be in severe untreated pain?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "How does the Digital Personal Data Protection Act affect the way we collect and store research and patient data in the department?",
+      "framework": "Status, key concepts, obligations, the research exemption and its limits, then concrete departmental measures.",
+      "answer": [
+        "The DPDP Act was enacted in August 2023 and its Rules were notified in November 2025 with phased commencement, the main compliance obligations coming into force eighteen months after notification.",
+        "It covers personal data in digital form: the patient is the data principal and the institute and investigators are data fiduciaries.",
+        "Processing needs free, specific, informed consent after a clear notice, or a listed legitimate use such as a medical emergency.",
+        "Individuals have rights to access, correction, erasure and grievance redressal, and children's data need verifiable parental consent.",
+        "Fiduciaries must limit purpose, secure the data, report breaches to the Data Protection Board and affected persons, and erase data when no longer needed; penalties are heavy.",
+        "There is an exemption for research, archiving and statistical purposes when data are not used for decisions about a specific individual and prescribed standards are met, but it does not dilute ICMR requirements for consent and ethics approval.",
+        "In the department this means de-identifying at source with the key held separately, storing data on institute-controlled encrypted systems, no patient data or photographs on personal messaging apps, stating data use and retention in the consent form, and access logs.",
+        "I would ask the institute to nominate a data protection lead and include data management plans in every protocol."
+      ],
+      "pitfalls": ["Saying the Act is not yet relevant", "Claiming research is completely exempt", "Inventing a 'sensitive personal data' category under this Act"],
+      "followups": ["Is anonymised data covered?", "What would you do if a resident's phone with case photographs is lost?", "Who is the data fiduciary in a multicentre registry?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "You have joined as Assistant Professor. Where will you get funding for your research in the first three years?",
+      "framework": "Staged strategy: intramural seed, then national extramural (ICMR, DHR, DBT with NE schemes, ANRF), collaborations; what makes a proposal fundable; local priorities.",
+      "answer": [
+        "I would stage it. Year one: an intramural seed grant from the institute for a focused, feasible study that generates preliminary data, alongside unfunded audits and resident theses.",
+        "Year one to two: an ICMR investigator-initiated small extramural grant, which funds up to two crore rupees over three years, on a question aligned with national and regional priorities.",
+        "I would use the Department of Health Research schemes for training and, if the institute has a Multidisciplinary Research Unit, its laboratory support.",
+        "DBT has dedicated programmes for the North-Eastern Region, including twinning projects with established institutions, which suit a young investigator here and bring mentorship.",
+        "ANRF, which has taken over SERB's schemes, offers early-career grants, and BIRAC supports device innovation if I work with engineers.",
+        "For students, I would mentor ICMR short-term studentship projects and help residents apply for thesis support.",
+        "To be fundable I need a sharp question, a statistician and collaborators on the team, a realistic budget and evidence that I can deliver.",
+        "Themes with local relevance, such as peri-operative outcomes and referral delays in hill districts, cancer pain and palliative care access, and oxygen and critical care capacity, are where this institute has a natural advantage."
+      ],
+      "pitfalls": ["Naming only 'ICMR' with no scheme or strategy", "Quoting SERB as if unchanged", "Ignoring the North-East dimension"],
+      "followups": ["What are the usual budget heads?", "What is a utilisation certificate?", "How would you handle an industry-sponsored trial offered to you?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a funded trial, a participant develops a cardiac arrest in recovery. What are your responsibilities as principal investigator?",
+      "framework": "Patient first, then unblinding if needed, SAE reporting timelines, medical management and compensation, documentation and communication, review of the trial.",
+      "answer": [
+        "The patient comes first: resuscitation and full clinical care exactly as for any patient, with the trial secondary.",
+        "If knowledge of the allocation affects treatment, I unblind that participant through the emergency procedure and record it.",
+        "This is a serious adverse event: I report it to the ethics committee, the sponsor and, for a regulated trial, the Central Licensing Authority within 24 hours.",
+        "I submit a detailed report after due analysis within 14 days, and the ethics committee gives its opinion on relatedness and compensation within 30 days.",
+        "The participant receives free medical management for as long as required or until the event is shown to be unrelated, and compensation is paid by the sponsor, or the institution for an investigator-initiated study, if the injury is trial-related.",
+        "I speak honestly with the family, document everything contemporaneously in the clinical record and the case record form, and preserve source data.",
+        "I consider whether recruitment should pause, inform the data safety monitoring board if there is one, and review whether the protocol or consent form needs amendment.",
+        "The event is also reported through the hospital's incident system and discussed in the departmental morbidity meeting."
+      ],
+      "pitfalls": ["Not knowing the 24-hour rule", "Deciding relatedness yourself and not reporting because it is 'unrelated'", "Forgetting free treatment and compensation"],
+      "followups": ["Who decides the quantum of compensation?", "What is the role of a data safety monitoring board?", "What if the family asks to withdraw the participant's data?"]
+    }
+  ]
+}

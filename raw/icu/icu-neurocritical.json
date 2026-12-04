@@ -1,0 +1,250 @@
+{
+  "id": "icu-neurocritical",
+  "domain": "icu",
+  "order": 11,
+  "title": "Neurocritical care: coma, status epilepticus, raised ICP, stroke, neuromuscular crises and brain-stem death",
+  "priority": "must",
+  "summary": "Assess coma systematically, run the status epilepticus algorithm with doses, manage raised intracranial pressure in tiers, know the time windows in stroke, ventilate GBS and myasthenia safely, and certify brain-stem death as Indian law requires.",
+  "highYield": [
+    "Coma needs bilateral hemispheric or reticular activating system dysfunction. Assess with **GCS** (3-15) or **FOUR score** (eye, motor, brainstem reflexes, respiration; 0-16), pupils, brainstem reflexes, motor pattern; check glucose first.",
+    "**Status epilepticus**: seizure lasting 5 min or more (t1), with risk of long-term injury after 30 min (t2) for convulsive status (ILAE 2015).",
+    "First line: **lorazepam 0.1 mg/kg IV (max 4 mg, repeat once)**, or midazolam 10 mg IM (over 40 kg), or diazepam 0.15-0.2 mg/kg IV (max 10 mg). Second line (ESETT: equivalent): **levetiracetam 60 mg/kg (max 4500 mg)**, **valproate 40 mg/kg (max 3000 mg)**, or **fosphenytoin 20 mg PE/kg (max 1500 mg)**.",
+    "Refractory status (fails two drugs): intubate, anaesthetic infusion (midazolam, propofol, thiopentone or ketamine) with continuous EEG.",
+    "Raised ICP: normal 5-15 mmHg; treat sustained **above 22 mmHg** (Brain Trauma Foundation 2016); **CPP 60-70 mmHg**. Tiered therapy: head-up and basics; sedation, CSF drainage, osmotherapy, PaCO2 35-38 mmHg; then brief mild hyperventilation, paralysis; then barbiturates, decompressive craniectomy.",
+    "Osmotherapy: mannitol 0.25-1 g/kg (hold if osmolality above 320 mOsm/kg) or hypertonic saline (for example 3% 2-5 mL/kg; hold if sodium above 155-160 mmol/L).",
+    "Ischaemic stroke: IV thrombolysis within **4.5 h** (alteplase 0.9 mg/kg, max 90 mg, or tenecteplase 0.25 mg/kg, max 25 mg); mechanical thrombectomy for large-vessel occlusion up to **24 h** in selected patients; BP below 185/110 before and below 180/105 after thrombolysis.",
+    "GBS: IVIG 0.4 g/kg/day for 5 days or plasma exchange (5 sessions) are equivalent; steroids do not help. Intubate by the **20/30/40 rule** (vital capacity below 20 mL/kg, MIP weaker than -30, MEP below 40 cmH2O). Avoid suxamethonium.",
+    "Myasthenic crisis: IVIG or plasma exchange plus steroids; stop anticholinesterases while ventilated; extreme sensitivity to non-depolarising relaxants.",
+    "Brain-stem death in India: **THOTA 1994**; four-doctor board; two sets of clinical tests **at least 6 hours apart** including apnoea test; recorded on **Form 10**."
+  ],
+  "deep": [
+    {
+      "h": "Assessment of the comatose patient",
+      "list": [
+        "Immediate: airway, breathing, circulation, glucose, temperature; thiamine with glucose if malnourished or alcoholic; naloxone for suspected opioids.",
+        "Structural versus diffuse: focal signs, asymmetric pupils or abnormal eye movements suggest a structural lesion; symmetric findings with reactive pupils suggest toxic-metabolic causes (exceptions: opioids, anticholinergics, hypoglycaemia with focal signs).",
+        "Pupils: unilateral fixed dilated (uncal herniation, third nerve), pinpoint (pontine, opioid, organophosphate), mid-position fixed (midbrain), bilateral fixed dilated (severe anoxia, anticholinergic, late herniation).",
+        "Brainstem reflexes: pupillary, corneal, oculocephalic and oculovestibular, gag and cough. Respiratory patterns: Cheyne-Stokes, central neurogenic hyperventilation, apneustic, ataxic.",
+        "GCS limitations: verbal score invalid when intubated, does not test brainstem. FOUR score overcomes both.",
+        "Investigations: CT (with angiography if stroke suspected), gases, electrolytes, liver and renal function, ammonia, toxicology, lumbar puncture after imaging when infection is possible, EEG for non-convulsive status (found in a meaningful minority of unexplained ICU coma), MRI.",
+        "Regional differentials: cerebral malaria, Japanese and other viral encephalitis, scrub typhus meningoencephalitis, tuberculous meningitis, neurocysticercosis, snake envenomation mimicking coma with ptosis and areflexia.",
+        "Intubation: GCS 8 or less, loss of airway reflexes, ventilatory failure, need for transfer or imaging in an unstable patient; aim for haemodynamic stability, normocapnia and avoidance of hypoxia."
+      ]
+    },
+    {
+      "h": "Status epilepticus",
+      "table": {
+        "head": ["Phase", "Time", "Treatment (adult doses; paediatric doses are weight-based as shown)"],
+        "rows": [
+          ["Stabilisation", "0-5 min", "Airway, oxygen, monitoring, IV access, glucose (give thiamine then dextrose if low), bloods including drug levels"],
+          ["First line", "5-20 min", "Lorazepam 0.1 mg/kg IV (max 4 mg, may repeat once); or midazolam 10 mg IM if over 40 kg (5 mg if 13-40 kg); or diazepam 0.15-0.2 mg/kg IV (max 10 mg, may repeat once)"],
+          ["Second line", "20-40 min", "One of: levetiracetam 60 mg/kg (max 4500 mg); sodium valproate 40 mg/kg (max 3000 mg); fosphenytoin 20 mg PE/kg (max 1500 mg PE) or phenytoin 20 mg/kg at no more than 50 mg/min with ECG monitoring"],
+          ["Third line (refractory)", "40-60 min", "Intubate; midazolam 0.2 mg/kg bolus then 0.05-2 mg/kg/h; or propofol 1-2 mg/kg then 2-10 mg/kg/h (watch infusion syndrome); or thiopentone; ketamine as adjunct or alternative"],
+          ["Super-refractory", "Beyond 24 h of anaesthesia", "Continue EEG-guided suppression 24-48 h then wean; add maintenance antiseizure drugs; ketamine, immunotherapy for autoimmune causes, ketogenic diet, magnesium in eclampsia"]
+        ]
+      },
+      "list": [
+        "Evidence: Veterans Affairs study (lorazepam best first-line); RAMPART 2012 (IM midazolam at least as good as IV lorazepam pre-hospital); **ESETT 2019** (levetiracetam, fosphenytoin and valproate each stopped seizures in about 45-47%); AES guideline 2016.",
+        "Under-dosing benzodiazepines is the commonest error. Avoid valproate in pregnancy, liver disease and mitochondrial disorders; avoid phenytoin in heart block and with hypotension.",
+        "Find the cause: non-adherence, alcohol withdrawal, stroke, infection, metabolic (sodium, calcium, glucose), eclampsia, drugs (isoniazid: give pyridoxine), autoimmune encephalitis.",
+        "After relaxant for intubation, seizures may continue unseen: get EEG. Non-convulsive status is treated less aggressively than convulsive status, balancing sedation risk.",
+        "Systemic complications: hyperthermia, rhabdomyolysis, lactic acidosis (clears spontaneously), aspiration, neurogenic pulmonary oedema, arrhythmia."
+      ]
+    },
+    {
+      "h": "Raised intracranial pressure",
+      "p": [
+        "Monro-Kellie doctrine: brain, blood and CSF share a fixed volume; once compensation is exhausted, small volume increases cause large pressure rises. Cerebral perfusion pressure = MAP - ICP. Autoregulation holds flow constant between a MAP of roughly 50 and 150 mmHg in health and is impaired after injury. PaCO2 changes cerebral blood flow by about 3-4% per mmHg."
+      ],
+      "table": {
+        "head": ["Tier", "Measures"],
+        "rows": [
+          ["Tier 0 (all patients)", "Head-up 30 degrees, neck neutral, tube ties not tight; SpO2 above 94%, PaO2 above 80 mmHg; PaCO2 35-40 mmHg; normothermia; sodium above 140 mmol/L; glucose 140-180 mg/dL; seizure control; adequate sedation and analgesia; avoid hypotension (systolic at least 100-110 mmHg)"],
+          ["Tier 1", "CPP 60-70 mmHg; increase sedation; CSF drainage by external ventricular drain; intermittent mannitol 0.25-1 g/kg or hypertonic saline bolus; PaCO2 35-38 mmHg; consider EEG"],
+          ["Tier 2", "Mild hypocapnia 32-35 mmHg; trial of neuromuscular blockade; MAP challenge to test autoregulation and individualise CPP"],
+          ["Tier 3", "Barbiturate coma titrated to ICP (with EEG); secondary decompressive craniectomy; mild hypothermia 35-36 °C"]
+        ]
+      },
+      "list": [
+        "Tiers follow the Seattle (SIBICC 2019) consensus; thresholds follow the Brain Trauma Foundation 4th edition (2016): monitor ICP in salvageable severe TBI with an abnormal CT; treat above 22 mmHg; systolic pressure at least 100 mmHg (ages 50-69) or 110 mmHg (15-49 and over 70).",
+        "Trials to quote: CRASH (steroids increase mortality in TBI); BEST-TRIP (ICP-monitor-guided care no better than imaging and clinical examination protocol); DECRA (early bifrontal craniectomy for diffuse injury: worse functional outcome); **RESCUEicp** (craniectomy for refractory ICP: lower mortality, more survivors with severe disability); Eurotherm3235 (prophylactic hypothermia harmful); POLAR (no benefit); CRASH-3 (tranexamic acid within 3 h reduced head-injury death in mild to moderate TBI).",
+        "Hyperventilation is a bridge only: it lowers ICP by vasoconstriction and risks ischaemia; avoid PaCO2 below 30 mmHg and avoid in the first 24 h unless herniating.",
+        "Herniation emergency: hyperventilate briefly, mannitol 1 g/kg or 23.4% saline 30 mL through a central line, deepen sedation, urgent imaging and neurosurgery.",
+        "Non-invasive estimates where monitors are unavailable: optic nerve sheath diameter above about 5-6 mm, transcranial Doppler pulsatility index, pupillometry, serial CT."
+      ]
+    },
+    {
+      "h": "Stroke and subarachnoid haemorrhage in the ICU",
+      "list": [
+        "Ischaemic stroke: thrombolysis within 4.5 h of onset (imaging-selected patients beyond that); tenecteplase 0.25 mg/kg as a single bolus is an accepted alternative to alteplase in current AHA/ASA and European guidance. Thrombectomy within 6 h for anterior large-vessel occlusion and 6-24 h with favourable imaging (DAWN, DEFUSE-3); recent trials extend benefit to large-core infarcts. The AHA/ASA acute ischaemic stroke guideline was updated in 2026.",
+        "Anaesthesia for thrombectomy: general anaesthesia and conscious sedation give similar outcomes when blood pressure is controlled; avoid hypotension (keep systolic about 140-180 mmHg before reperfusion) and delay.",
+        "After thrombolysis: BP below 180/105 mmHg for 24 h, neuro-observations, no antithrombotics for 24 h; angio-oedema and haemorrhage are the complications.",
+        "Malignant middle cerebral artery infarction: decompressive hemicraniectomy within 48 h reduces mortality in patients up to 60 years (pooled DECIMAL, DESTINY, HAMLET), with benefit but more disability in older patients (DESTINY II).",
+        "Intracerebral haemorrhage: lower systolic pressure to about 140 mmHg smoothly (INTERACT2, ATACH-2; avoid below 110-120), reverse anticoagulation at once (prothrombin complex concentrate with vitamin K for warfarin; idarucizumab for dabigatran; andexanet or PCC for factor Xa inhibitors), bundle care (INTERACT3), external ventricular drain for hydrocephalus, surgery for cerebellar haemorrhage over 3 cm or with brainstem compression.",
+        "Aneurysmal subarachnoid haemorrhage: grade by WFNS or Hunt and Hess; secure the aneurysm early (coiling or clipping); **nimodipine 60 mg orally every 4 h for 21 days**; euvolaemia; delayed cerebral ischaemia peaks at days 4-14 and is treated with induced hypertension and endovascular therapy; watch for hydrocephalus, hyponatraemia, neurogenic stunned myocardium and pulmonary oedema."
+      ]
+    },
+    {
+      "h": "Guillain-Barre syndrome and myasthenic crisis",
+      "table": {
+        "head": ["Feature", "Guillain-Barre syndrome", "Myasthenic crisis"],
+        "rows": [
+          ["Lesion", "Immune polyradiculoneuropathy (AIDP, AMAN, AMSAN, Miller Fisher)", "Antibodies to the acetylcholine receptor or MuSK at the neuromuscular junction"],
+          ["Presentation", "Ascending weakness, areflexia, back pain, autonomic instability; CSF albuminocytological dissociation", "Fatigable bulbar, ocular and respiratory weakness; precipitated by infection, surgery, drugs, steroid initiation"],
+          ["Monitoring", "Vital capacity 4-6 hourly, single-breath count, bulbar function; EGRIS score predicts ventilation", "Vital capacity, bulbar function; distinguish cholinergic crisis (secretions, miosis, bradycardia)"],
+          ["Specific therapy", "IVIG 0.4 g/kg/day for 5 days or plasma exchange 4-5 exchanges; not both in sequence; no steroids", "Plasma exchange or IVIG; high-dose prednisolone started under cover; later thymectomy, rituximab, complement inhibitors"],
+          ["Airway", "Elective intubation by 20/30/40 rule, bulbar failure or rapid decline; expect prolonged ventilation and early tracheostomy", "NIV may avert intubation if bulbar function allows; withhold pyridostigmine while intubated, restart before extubation"],
+          ["Relaxants", "Suxamethonium contraindicated (hyperkalaemia); sensitive to non-depolarisers", "Resistant to suxamethonium, very sensitive to non-depolarisers; use small doses with monitoring and sugammadex"],
+          ["Other", "Autonomic dysfunction: labile pressure, arrhythmia, exaggerated drug responses; pain; DVT prophylaxis", "Avoid aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers"]
+        ]
+      }
+    },
+    {
+      "h": "Brain-stem death testing in India (cross-refer transplant domain)",
+      "list": [
+        "Law: the Transplantation of Human Organs Act 1994 (amended 2011, now THOTA) and its 2014 Rules define brain-stem death and prescribe certification on **Form 10**. India follows the UK brain-stem concept, not whole-brain death.",
+        "Board of four medical experts: (1) the registered medical practitioner in charge of the hospital; (2) an independent specialist nominated from a panel approved by the Appropriate Authority; (3) a neurologist or neurosurgeon from the panel (after the 2011 amendment, where one is unavailable, a surgeon, physician, anaesthetist or intensivist nominated from the panel may act); (4) the doctor treating the patient. None may belong to the transplant team.",
+        "Preconditions: irreversible structural brain damage of known cause; deep coma, apnoeic on a ventilator; exclusion of confounders: sedative and relaxant drugs, hypothermia (core at least about 35-36 °C), hypotension, severe electrolyte, glucose or endocrine disturbance, high cervical cord injury.",
+        "Tests: absent pupillary, corneal, oculocephalic and oculovestibular (ice-cold water, 50 mL each ear, tympanic membranes seen) reflexes; no motor response in the cranial nerve distribution to painful stimulus; absent gag and cough; then the apnoea test.",
+        "**Apnoea test**: pre-oxygenate with 100% oxygen for 10 min; baseline gas with PaCO2 about 40 mmHg; disconnect and deliver oxygen 6 L/min through a tracheal catheter (or use CPAP); observe for respiratory effort for about 8-10 min; confirm PaCO2 of 60 mmHg or more (or a rise of 20 mmHg above baseline); abort for desaturation, hypotension or arrhythmia.",
+        "Two complete sets of tests at least **6 hours apart**; the time of death is the completion of the second set. Ancillary tests (EEG, angiography, radionuclide scan) are not required by Indian law but are used when clinical tests cannot be completed.",
+        "Spinal reflexes (including Lazarus sign) can persist and should be explained to staff and family.",
+        "Legal gap: brain-stem death is defined only in the transplant Act, so practice on stopping ventilation when donation is declined varies between states (Kerala has issued a state procedure); follow institutional policy and document. Approach the family with the required-request principle, separately from the certifying discussion.",
+        "Donor care after certification: maintain MAP, treat diabetes insipidus with desmopressin or vasopressin, hormone replacement where used, lung-protective ventilation, normothermia, glucose and electrolyte control."
+      ]
+    }
+  ],
+  "pearls": [
+    "The first investigation in coma and in seizures is a bedside glucose.",
+    "In status epilepticus give the full weight-based benzodiazepine dose once, properly, then a full loading dose of a second-line agent; the three second-line drugs are equivalent (ESETT).",
+    "The ICP threshold is 22 mmHg and CPP 60-70 mmHg; prophylactic hyperventilation and steroids in TBI are wrong answers.",
+    "RESCUEicp: craniectomy saves lives at the price of more severe disability; that sentence shows you understand the ethics.",
+    "In GBS intubate electively on a falling trend; an arterial gas is a late and unsafe trigger.",
+    "Indian brain-stem death: four doctors, two sets, six hours, Form 10, apnoea test to PaCO2 60 mmHg."
+  ],
+  "guidelines": [
+    { "name": "American Epilepsy Society: Evidence-Based Guideline, Treatment of Convulsive Status Epilepticus in Children and Adults", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26900382/" },
+    { "name": "Brain Trauma Foundation: Guidelines for the Management of Severe TBI, 2020 Update of the Decompressive Craniectomy Recommendations", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32761068/" },
+    { "name": "AHA/ASA 2026 guideline updates for acute ischaemic stroke (summary for imaging specialists)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42242731/" },
+    { "name": "Review: India's medicolegal controversies related to brain death/death by neurologic criteria (Neurocritical Care)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40537723/" },
+    { "name": "ERC and ESICM Guidelines 2025: Post-Resuscitation Care (neuroprognostication)", "year": "2025", "url": "https://www.resuscitationjournal.com/article/S0300-9572(25)00321-1/fulltext" }
+  ],
+  "videos": [
+    { "title": "Brain-stem death testing and apnoea test demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=brain+stem+death+testing+apnoea+test+demonstration+India", "kind": "search" },
+    { "title": "Status epilepticus management algorithm", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=status+epilepticus+management+algorithm+ESETT+lecture", "kind": "search" },
+    { "title": "Tiered management of raised intracranial pressure (SIBICC)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=raised+intracranial+pressure+tiered+management+SIBICC", "kind": "search" }
+  ],
+  "reading": [
+    "Cottrell and Patel's Neuroanesthesia, chapters on neurocritical care, traumatic brain injury and brain death",
+    "Brain Trauma Foundation Guidelines for the Management of Severe Traumatic Brain Injury, 4th edition (braintrauma.org)",
+    "Kapur J et al. Randomized trial of three anticonvulsant medications for status epilepticus (ESETT). NEJM 2019",
+    "Transplantation of Human Organs and Tissues Act and Rules 2014, Form 10 (NOTTO website)",
+    "BJA Education: management of status epilepticus; Guillain-Barre syndrome; diagnosis of death using neurological criteria"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are called to the emergency department for a 25-year-old who has been convulsing for 15 minutes despite one dose of diazepam. Take me through your management.",
+      "framework": "Timed algorithm with doses, parallel search for cause, criteria for intubation and what follows it.",
+      "answer": [
+        "This is established status epilepticus. I secure the airway with positioning and oxygen, attach monitors, check glucose and get a second IV line and bloods.",
+        "I check what dose of diazepam was given; if it was inadequate I give a second full benzodiazepine dose, lorazepam 0.1 mg/kg up to 4 mg IV.",
+        "Without waiting I start a second-line agent: levetiracetam 60 mg/kg up to 4500 mg over 10 minutes, or valproate 40 mg/kg, or fosphenytoin 20 mg PE/kg; ESETT showed they are equally effective, so I choose by availability and contraindications.",
+        "If seizures continue at about 40 minutes this is refractory status: I intubate with a rapid-sequence technique using propofol or thiopentone or ketamine and rocuronium with sugammadex available, or suxamethonium if not contraindicated.",
+        "I then run a midazolam or propofol infusion in ICU, titrated on continuous EEG to seizure or burst suppression for 24-48 hours, with maintenance antiseizure drugs loaded.",
+        "In parallel I look for the cause: drug non-adherence, alcohol, infection including encephalitis and neurocysticercosis, stroke, metabolic causes, toxins such as isoniazid, and in a woman eclampsia.",
+        "CT brain once stable, lumbar puncture if infection is possible, and empirical antimicrobials or aciclovir where indicated.",
+        "I monitor for hyperthermia, rhabdomyolysis, acidosis and aspiration."
+      ],
+      "pitfalls": [
+        "Repeated small benzodiazepine doses.",
+        "Assuming seizures have stopped after neuromuscular blockade without EEG.",
+        "Phenytoin given fast without ECG monitoring."
+      ],
+      "followups": [
+        "What did the ESETT trial show?",
+        "How would this differ in a pregnant woman at 34 weeks?",
+        "What is super-refractory status epilepticus?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "How do you manage raised intracranial pressure in a patient with severe traumatic brain injury?",
+      "framework": "Physiology in one line, targets, then tiered escalation, naming the trials for third-tier therapies.",
+      "answer": [
+        "The aim is to prevent secondary injury by keeping cerebral perfusion pressure adequate and intracranial pressure below the treatment threshold.",
+        "Targets from the Brain Trauma Foundation are ICP below 22 mmHg, CPP 60-70 mmHg and systolic pressure at least 100-110 mmHg, with normoxia and normocapnia.",
+        "Basics for every patient: head-up 30 degrees with the neck neutral, adequate sedation and analgesia, normothermia, sodium above 140, glucose control and seizure treatment.",
+        "Tier 1: deepen sedation, drain CSF if a ventricular drain is in place, give osmotherapy with mannitol 0.25-1 g/kg or hypertonic saline, and keep PaCO2 at 35-38 mmHg; repeat CT for a surgical lesion.",
+        "Tier 2: mild hyperventilation to 32-35 mmHg, a trial of neuromuscular blockade, and a MAP challenge to find the best CPP.",
+        "Tier 3: barbiturate coma with EEG, or decompressive craniectomy, or mild hypothermia.",
+        "For craniectomy I quote RESCUEicp, which lowered mortality but increased survival with severe disability, so I involve the family in that decision; DECRA showed early craniectomy for diffuse injury worsens functional outcome.",
+        "I avoid steroids, prophylactic hyperventilation and prophylactic hypothermia, all of which trials have shown to be harmful or useless."
+      ],
+      "pitfalls": [
+        "Quoting 20 mmHg without knowing the 2016 change to 22.",
+        "Hyperventilating to 25-30 mmHg as routine.",
+        "Forgetting to look for a surgical lesion."
+      ],
+      "followups": [
+        "Mannitol or hypertonic saline: which and why?",
+        "How do you manage ICP when no monitor is available?",
+        "What is the role of tranexamic acid in head injury?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "How is brain-stem death certified in India? Describe the apnoea test.",
+      "framework": "Legal basis, board composition, preconditions and exclusions, clinical tests, apnoea test steps and end-points, repetition and documentation.",
+      "answer": [
+        "The legal basis is the Transplantation of Human Organs and Tissues Act 1994 with its 2014 Rules; certification is on Form 10.",
+        "A board of four certifies: the doctor in charge of the hospital, an independent specialist from the panel approved by the Appropriate Authority, a neurologist or neurosurgeon from that panel, or since the 2011 amendment a physician, surgeon, anaesthetist or intensivist where one is unavailable, and the treating doctor. None may be part of the transplant team.",
+        "Preconditions are a known irreversible cause of coma and an apnoeic patient on a ventilator, with reversible causes excluded: drugs, relaxants, hypothermia, shock, and metabolic or endocrine disturbance.",
+        "I test and document absent pupillary, corneal, oculocephalic and cold caloric responses, no motor response in the cranial nerve territory, and absent gag and cough.",
+        "For the apnoea test I pre-oxygenate with 100% oxygen for 10 minutes, ensure a baseline PaCO2 around 40 mmHg, then disconnect the ventilator and insufflate oxygen at 6 L/min through a catheter at the carina.",
+        "I watch the chest and abdomen for 8-10 minutes; the test supports death if there is no respiratory effort with PaCO2 at or above 60 mmHg, or a rise of 20 mmHg from baseline.",
+        "I abort and reconnect if there is desaturation, hypotension or arrhythmia.",
+        "The whole set is repeated after at least six hours; death is certified at the second set, and all four doctors sign. Ancillary tests are not legally required."
+      ],
+      "pitfalls": [
+        "Saying two doctors or one set of tests.",
+        "Performing the apnoea test without excluding confounders or without pre-oxygenation.",
+        "Having the transplant team involved in certification."
+      ],
+      "followups": [
+        "What do you do if the family refuses donation after certification?",
+        "Which spinal reflexes can persist?",
+        "How do you manage diabetes insipidus in the potential donor?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 40-year-old man with Guillain-Barre syndrome on the medical ward has a vital capacity that has fallen from 2.2 L to 1.1 L over 12 hours. He weighs 70 kg. What do you do?",
+      "framework": "Recognise impending respiratory failure, transfer and intubate electively with a safe technique, specific therapy, ICU complications.",
+      "answer": [
+        "His vital capacity is now about 16 mL/kg and falling fast, which meets the 20/30/40 rule; he needs ICU now and elective intubation rather than waiting for hypercapnia.",
+        "I assess bulbar function, cough, neck flexion and single-breath count, and check for autonomic instability on the monitor.",
+        "I intubate in a controlled setting with an arterial line or frequent pressures: modest induction doses because of autonomic dysfunction, vasopressor ready, and rocuronium rather than suxamethonium, which can cause fatal hyperkalaemia.",
+        "Non-invasive ventilation is not appropriate with bulbar weakness and a falling trend.",
+        "I confirm that IVIG 0.4 g/kg daily for five days or plasma exchange has been started; they are equally effective and steroids are not.",
+        "In ICU I anticipate weeks of ventilation: early tracheostomy discussion, thromboprophylaxis, pain control with gabapentin and opioids, bowel and bladder care, eye care for facial weakness, nutrition and physiotherapy.",
+        "Autonomic instability: avoid long-acting antihypertensives, treat bradycardia promptly, pre-treat before suctioning if vagal episodes occur.",
+        "I give the patient, who is fully conscious, a means of communication and psychological support."
+      ],
+      "pitfalls": [
+        "Waiting for an abnormal blood gas.",
+        "Suxamethonium.",
+        "Forgetting that the patient is awake and frightened."
+      ],
+      "followups": [
+        "What predicts the need for ventilation in GBS?",
+        "How would anaesthesia differ in myasthenia gravis?",
+        "What are the complications of plasma exchange?"
+      ]
+    }
+  ]
+}

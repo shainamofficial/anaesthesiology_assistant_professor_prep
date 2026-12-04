@@ -1,0 +1,295 @@
+{
+  "id": "academic-neigrihms-context",
+  "domain": "academic",
+  "order": 20,
+  "title": "NEIGRIHMS and the North-East context",
+  "priority": "must",
+  "summary": "Know the institute's origin, governance, size, courses and new facilities, what its anaesthesiology department does, and the region's disease burden and access problems, so that 'why NEIGRIHMS' and 'what gaps would you fill' are answered with facts rather than sentiment.",
+  "highYield": [
+    "**NEIGRIHMS** = North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences, Mawdiangdiang, Shillong, Meghalaya. Registered as a society on **12 January 1987**; an autonomous institute under the **Ministry of Health and Family Welfare**, Government of India; conceived as a postgraduate institute on the lines of AIIMS New Delhi and PGIMER Chandigarh.",
+    "Timeline from the institute's website: out-patient activity from 1998; in-patient services from 2001 with 30 beds; B.Sc Nursing 2006; MBBS 2008 (50 seats, now 100); MD/MS courses 2009; DM Cardiology 2012; M.Sc Nursing 2016.",
+    "Size quoted on the website: **594 beds**, with 3,87,454 out-patients and 17,146 in-patients in 2019-20, and postgraduate or post-doctoral teaching in 35 disciplines. Check the latest annual report for current figures.",
+    "October 2023: the Union Health Minister inaugurated a **252-bed Regional Cancer Centre**, a new undergraduate medical college (100 MBBS per year), nursing college building, hostels and **8 modular operation theatres**, and laid the foundation stone for a **150-bed Critical Care Block** under PM-ABHIM.",
+    "Department of Anaesthesiology (website): started February 2005; pain clinic and PAC clinic from April 2005; moved to the main campus in June 2006, with theatres and a critical care unit from August 2006; lists 8 operation theatres, a 16-bed CCU, pain OPD with intervention suite, PAC clinic, round-the-clock labour analgesia, acute pain service, cath-lab and radiology anaesthesia, hospital-wide resuscitation and palliative care.",
+    "Cancer burden (ICMR-NCDIR North East report 2021): **East Khasi Hills has the highest oesophageal cancer incidence in India** (age-adjusted rate 75.4 per 100,000 in men, 33.6 in women); Aizawl district has the highest overall male cancer incidence (269.4) and Papum Pare the highest female (219.8); about half of cancers in men in the region are tobacco-related.",
+    "Risk habits: smoked and smokeless tobacco, **areca nut (kwai) with betel leaf and lime**, alcohol, smoked and fermented foods. Areca nut causes oral submucous fibrosis and trismus: a difficult-airway population.",
+    "Financing: Ayushman Bharat PM-JAY (Rs 5 lakh per family per year; extended to all citizens aged 70 and above in 2024) is implemented in Meghalaya in convergence with the state's **Megha Health Insurance Scheme (MHIS, launched 2012)**, a near-universal scheme currently advertising cover up to Rs 5.3 lakh per family.",
+    "NFHS-5 (2019-21) showed Meghalaya with a total fertility rate of 2.9, among the highest in India, and low institutional delivery; NFHS-6 (2023-24) reports a fall to 2.2 and gains in institutional births. Quote the newer survey.",
+    "Shillong lies at about 1,500 m: barometric pressure about 630 to 640 mmHg, so inspired oxygen partial pressure is roughly 15% lower than at sea level."
+  ],
+  "deep": [
+    {
+      "h": "The institute: origin, status and governance",
+      "list": [
+        "Established by the Government of India in 1987 (society registered 12 January 1987 with the Registrar of Societies, Meghalaya) as the first postgraduate medical institute in the North-Eastern region and, in the Director's message, the third such institute set up by the Union health ministry.",
+        "Status: an autonomous society fully funded by MoHFW. In October 2023 the Union Health Minister publicly stated a plan to develop it as an institute of national importance; whether legislation has followed should be checked before the interview. Parliament has described it as a 'centre of excellence' (as stated in secondary sources).",
+        "Governance (typical for a central autonomous society, and to be confirmed from the institute's 'Councils and Committees' page): a Governing Council and Institute Body presided over by the Union Health Minister, an Executive or Standing Finance Committee chaired by the Union Health Secretary, an Academic Council, a Standing Selection Committee, and the Director as chief executive supported by the Dean, Medical Superintendent and Deputy Director (Administration).",
+        "Degrees: the institute's medical courses have been affiliated to **North-Eastern Hill University (NEHU)**, Shillong, and regulated by NMC norms; confirm current arrangements.",
+        "Mission as stated: an apex referral centre for the region through the 'trinity of training, services and research', and capacity building for the eight north-eastern states.",
+        "Faculty service conditions follow central government rules (pay matrix, NPA, GFR, CCS conduct rules, reservation roster). The 2026 faculty advertisement required, for Assistant Professor, an MD/MS and three years of teaching or research experience after the degree, with medical council registration."
+      ]
+    },
+    {
+      "h": "Facilities, courses and what is new",
+      "table": {
+        "head": ["Item", "What the official sources say", "Source and caution"],
+        "rows": [
+          ["Beds", "594 (with intensive care beds); annual load 3.87 lakh OPD and 17,146 IPD in 2019-20", "Institute website; newer blocks will have added capacity"],
+          ["Regional Cancer Centre", "252 beds, inaugurated 14 October 2023", "PIB release"],
+          ["Theatres", "8 theatres listed by the anaesthesia department; 8 modular theatres inaugurated in 2023", "Whether these are additional or replacement theatres: confirm locally"],
+          ["Critical care", "16-bed CCU run by anaesthesiology; 150-bed Critical Care Block under PM-ABHIM (foundation stone 2023)", "Commissioning status to be confirmed"],
+          ["Undergraduate", "MBBS since 2008, 50 seats rising to 100 with the new college; B.Sc Nursing since 2006", "Website and PIB"],
+          ["Postgraduate", "MD/MS since 2009 in multiple disciplines including anaesthesiology; M.Sc Nursing since 2016", "Current MD Anaesthesiology annual intake was not verifiable from the website; check the NMC seat matrix or counselling brochure"],
+          ["Super-speciality", "DM Cardiology since 2012; super-speciality departments include cardiology, CTVS, neurology, neurosurgery, urology, surgical and medical oncology", "Check which DM/MCh courses have since been added"],
+          ["Special services", "Interventional cardiology, open-heart surgery, neurosurgery, ECMO, endovascular and CT-guided interventions, telemedicine, palliative care, viral diagnostic laboratory, virtual autopsy", "Website and PIB"],
+          ["Planned or proposed", "Regional trauma centre, maternal and child health block, cardiac and neurosciences block, helipad and air ambulance, transplant services", "Director's message; aspirational, status varies"]
+        ]
+      },
+      "p": [
+        "For the interview, download the latest annual report and the department page the week before, and note the names and interests of the HOD and faculty; the selection committee includes them."
+      ]
+    },
+    {
+      "h": "The Department of Anaesthesiology: services and stated vision",
+      "list": [
+        "**Clinical services listed**: elective and emergency anaesthesia for general surgery, orthopaedics, urology, neurosurgery, surgical oncology, cardiothoracic and vascular surgery, ENT, ophthalmology; anaesthesia for cardiac catheterisation and interventional and diagnostic radiology; 24-hour resuscitation service; critical care unit; pre-anaesthesia clinic; pain clinic with interventional and non-interventional therapy; round-the-clock labour analgesia; acute pain service; palliative care.",
+        "**Teaching**: MD residents, MBBS and nursing students, and training of technical and nursing staff.",
+        "**Vision items on the department page**: fellowships or post-doctoral courses in critical care, cardiac anaesthesia, neuro-anaesthesia, pain and palliative care, and obstetric analgesia; DM courses; critical care nursing certificate; OT technician course; regular BLS and ACLS training; simulation training; increasing functional theatres from eight to sixteen; paediatric and robotic theatres; anaesthesia for transplant; outreach camps for pain and palliative care. The page may be dated, but it tells you what the department has said it wants, which is the safest foundation for your own 'vision' answer.",
+        "**Reading between the lines**: a medium-sized department covering theatres, a general ICU, remote sites, pain, palliative care and labour analgesia is stretched; new cancer and critical care blocks will increase demand for onco-anaesthesia, pain and palliative care, difficult airway expertise and intensivists. These are the gaps a new Assistant Professor can credibly offer to fill."
+      ]
+    },
+    {
+      "h": "Catchment, geography and access",
+      "list": [
+        "Catchment: Meghalaya (East and West Khasi Hills, Ri-Bhoi, Jaintia and Garo Hills) and referrals from Assam's adjoining districts, Nagaland, Manipur, Mizoram, Tripura, Arunachal Pradesh and Sikkim. The institute's own description: a region of about 46 million people, about 3.7% of India's population, with a doctor-population ratio well below the national figure.",
+        "Other tertiary centres in the region to know: AIIMS Guwahati, Gauhati Medical College, Dr B. Borooah Cancer Institute (Guwahati), RIMS Imphal, RIPANS Aizawl, LGBRIMH Tezpur. Guwahati is about 100 km and roughly three hours by road; Shillong's own airport at Umroi has limited connectivity.",
+        "Terrain and weather: hill roads, very heavy monsoon rainfall on the southern plateau, landslides and fog. Travel from Garo Hills or from other states can take a day or more, so patients present late, cannot easily return for staged work-up, and families stay for the whole admission.",
+        "Implications for anaesthesia services: one-stop pre-anaesthetic assessment with same-day investigations, tele-PAC and tele-follow-up, discharge planning that accounts for distance, safe inter-hospital transfer protocols, and outreach or tele-mentoring for district anaesthesiologists.",
+        "Referral pattern: late-stage cancers (head and neck, oesophagus, stomach, lung, cervix), trauma from road crashes on hill highways, neurosurgical and cardiac referrals, complicated obstetrics from districts with few specialists.",
+        "Altitude: Shillong is at roughly 1,500 m. Modest hypobaric hypoxia matters for patients with marginal reserve; variable-bypass vaporisers deliver a constant partial pressure (so the clinical effect is unchanged though the volume per cent is higher than dialled), whereas the desflurane Tec 6 type delivers a constant volume per cent and needs a higher setting at altitude; flowmeters and gas analysers have small altitude effects."
+      ]
+    },
+    {
+      "h": "Regional disease burden",
+      "table": {
+        "head": ["Domain", "Key facts", "Anaesthetic relevance"],
+        "rows": [
+          ["Cancer (ICMR-NCDIR NE report 2021)", "Highest age-adjusted incidence in India: men, Aizawl district 269.4 per 100,000; women, Papum Pare district 219.8. East Khasi Hills leads India for oesophageal cancer (75.4 men, 33.6 women; about ten times the rate in Delhi). High rates of hypopharynx, stomach, lung, liver, nasopharynx (Nagaland) and gall bladder (Kamrup) cancers", "Difficult airways, malnutrition and aspiration risk, one-lung ventilation for oesophagectomy, thoracic epidural and paravertebral analgesia, cancer pain and palliative care"],
+          ["Tobacco, areca nut, alcohol", "Tobacco-related cancers form about 49% of cancers in men in the region; smokeless tobacco and areca nut chewing are culturally embedded and begin young", "Trismus from oral submucous fibrosis, COPD, ischaemic heart disease; peri-operative cessation counselling"],
+          ["Trauma", "Hill-road crashes, falls, occupational and mining injuries; long pre-hospital times", "Damage control resuscitation, regional anaesthesia, trauma ICU; the planned regional trauma centre"],
+          ["Maternal and child health", "NFHS-5: Meghalaya total fertility rate 2.9; institutional births well below the national average; high anaemia. NFHS-6 (2023-24): fertility 2.2 and improved institutional delivery. Meghalaya's maternal and infant mortality have been above the national average", "Late-referred obstetric emergencies, severe anaemia, eclampsia and haemorrhage; value of labour analgesia and obstetric HDU"],
+          ["Infections and others", "Tuberculosis, malaria in parts of the region, scrub typhus, hepatitis B and C and HIV pockets linked to injecting drug use in some states (Manipur, Mizoram, Nagaland)", "Universal precautions, opioid-dependent patients on substitution therapy, infection control"],
+          ["Substance use", "Opioid and injecting drug use in some north-eastern states is among the highest in India", "Peri-operative management of opioid tolerance; careful opioid stewardship in pain clinics"]
+        ]
+      },
+      "p": [
+        "Statistics change with each registry report and survey round; cite the source and year, and say 'according to the 2021 NCDIR report' rather than presenting numbers as timeless."
+      ]
+    },
+    {
+      "h": "Health financing: PM-JAY and MHIS",
+      "list": [
+        "**Ayushman Bharat PM-JAY** (2018): cashless secondary and tertiary care of Rs 5 lakh per family per year for eligible families through empanelled public and private hospitals, with defined health benefit packages; from late 2024 all citizens aged 70 and above are covered irrespective of income.",
+        "**Megha Health Insurance Scheme**: launched by the Government of Meghalaya in 2012 as a universal scheme for residents (excluding state and central government employees); cover was progressively raised and the scheme now runs in convergence with PM-JAY, advertising up to Rs 5.3 lakh per family.",
+        "Why a faculty member needs to know: packages determine what is reimbursed (for example, interventional pain procedures, ICU days, implants), pre-authorisation delays affect scheduling, documentation by the treating team is needed for claims, and scheme funds are a revenue stream that can support consumables.",
+        "Gaps: travel, lodging and loss of wages are not covered; patients from other states need portability; high-cost items outside packages still cause out-of-pocket spending. Hospital social workers and schemes such as Rashtriya Arogya Nidhi help.",
+        "CGHS and ex-servicemen (ECHS) beneficiaries are another group at a central institute."
+      ]
+    },
+    {
+      "h": "People, languages and communication",
+      "list": [
+        "Meghalaya's three main communities are the **Khasi**, **Jaintia (Pnar)** and **Garo**; all are matrilineal, with lineage and inheritance through the mother's line. Decision-making for a patient often involves the maternal uncle and clan elders as well as the spouse; ask who the family wishes to include.",
+        "Languages: Khasi and Garo are the principal languages; **English is the state's official language** and is widely understood in Shillong; Pnar, Nepali, Bengali, Assamese and Hindi are also heard. Patients from Mizoram, Nagaland, Manipur and Arunachal speak their own languages, often with English or Nagamese as link languages.",
+        "Most of the tribal population is Christian; church networks and pastors are influential in health decisions, end-of-life care and community outreach.",
+        "Practical steps a newcomer can commit to: learn greetings and key anaesthesia phrases in Khasi ('take a deep breath', 'are you in pain'), use trained interpreters rather than relatives for consent, provide consent and fasting leaflets in Khasi, Garo, Hindi and English, and use pictorial pain scales.",
+        "Cultural competence also applies to staff: many nurses and residents are from the region; many faculty are from outside. A candidate from outside should show commitment to stay; a candidate from the region should show breadth of training.",
+        "Sixth Schedule: much of Meghalaya is administered through autonomous district councils, which matters for community programmes and land but not for clinical care."
+      ]
+    },
+    {
+      "h": "What I could not verify: check before the interview",
+      "list": [
+        "Current annual intake of MD Anaesthesiology at NEIGRIHMS (the department page mentions only a planned intake of two per year, which is likely out of date).",
+        "Current total bed strength after the Regional Cancer Centre and new blocks, and whether the 150-bed Critical Care Block is commissioned.",
+        "Exact composition of the Governing Council and the Standing Selection Committee, and whether 'institute of national importance' status has been legislated.",
+        "Current faculty list, HOD and number of functional theatres (the website lists eight theatres and names faculty, but pages are updated irregularly).",
+        "NFHS-5 state figures other than fertility (institutional births, caesarean rate, infant mortality, tobacco use) and the NFHS-6 state fact sheet: read the fact sheets directly.",
+        "The implementation status of the 2025 seismic code that places the North-East in Zone VI.",
+        "Shillong's elevation is given as approximately 1,500 m from general knowledge rather than a source opened in preparing this note."
+      ]
+    }
+  ],
+  "pearls": [
+    "The three numbers to carry: 1987, 594 beds, 252-bed cancer centre.",
+    "The single most impressive regional fact for an anaesthesiologist: East Khasi Hills has India's highest oesophageal cancer incidence, and areca-nut-related trismus makes airway work here distinctive.",
+    "Tie every gap you propose to something the institute has already said it wants (the department's own vision list, the cancer centre, the critical care block).",
+    "Never criticise the institute's present services; speak of 'building on' and 'adding'.",
+    "If you are from outside the region, expect 'will you stay?'; answer with concrete reasons (family, career plan, research interest tied to the region).",
+    "Say 'according to the institute website' or 'as per the 2023 PIB release' when quoting figures; it signals accuracy and protects you if they have changed."
+  ],
+  "guidelines": [
+    { "name": "NEIGRIHMS: About the institute (Director's message)", "year": "2020", "url": "https://neigrihms.gov.in/readmore_Eng.html" },
+    { "name": "NEIGRIHMS: Department of Anaesthesiology page", "year": "2026", "url": "https://neigrihms.gov.in/anaesthesiology.html" },
+    { "name": "PIB: Union Health Minister inaugurates new facilities at NEIGRIHMS (Regional Cancer Centre, UG college, modular OTs; Critical Care Block foundation)", "year": "2023", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1967783" },
+    { "name": "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India", "year": "2021", "url": "https://ncdirindia.org/All_Reports/NorthEast2021/resources/NE_Complete.pdf" },
+    { "name": "Megha Health Insurance Scheme (Government of Meghalaya) official site", "year": "2026", "url": "https://mhis.org.in/" },
+    { "name": "NEIGRIHMS: Detailed advertisement for faculty posts 2026", "year": "2026", "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Detailed%20Advertisment%20Faculty%20posts%20-%202026.pdf" },
+    { "name": "IIPS / MoHFW: NFHS-6 (2023-24) fact sheets", "year": "2026", "url": "https://www.nfhsiips.in/nfhsuser/assets/National%20Family%20Health%20Survey%20(NFHS-6)%202023-2024%20Fact%20Sheets.pdf" }
+  ],
+  "videos": [
+    { "title": "NEIGRIHMS Shillong: institute overview and campus", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NEIGRIHMS+Shillong+institute+overview+regional+cancer+centre", "kind": "search" },
+    { "title": "Cancer burden in North East India (ICMR-NCDIR report)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=cancer+burden+north+east+india+ICMR+NCDIR+report", "kind": "search" }
+  ],
+  "reading": [
+    "NEIGRIHMS website: At a Glance, History, Departments, Hospital Statistics and the latest Annual Report",
+    "Cancer scenario in North-East India and need for an appropriate research agenda. Indian Journal of Medical Research 2021 (open access, PMC8715693)",
+    "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India, 2021",
+    "An analysis of government-sponsored health insurance enrolment and claims data from Meghalaya (open access, PMC9165869)",
+    "NFHS-5 and NFHS-6 state fact sheets for Meghalaya (IIPS)",
+    "National Health Authority: PM-JAY health benefit packages relevant to anaesthesia, pain and critical care"
+  ],
+  "questions": [
+    {
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Why do you want to join NEIGRIHMS?",
+      "framework": "Three reasons in under two minutes: the institute, the fit with your skills, your personal commitment. End with what you will give, not what you will get.",
+      "answer": [
+        "First, the institute: NEIGRIHMS is the central referral and teaching institute for the eight north-eastern states, and it is in a growth phase, with the Regional Cancer Centre, new modular theatres and a critical care block. I want to build services, not only maintain them.",
+        "Second, the clinical fit: the region's burden of head-neck and oesophageal cancer, trauma and late-referred obstetric emergencies matches my training in [your areas, for example difficult airway, onco-anaesthesia, pain and palliative care, critical care].",
+        "Third, the academic environment: an autonomous central institute with MD residents, an ethics committee and access to ICMR and DBT funding gives me the freedom to teach and do research on questions that matter here.",
+        "On a personal level, [state your connection or commitment honestly: I am from the region and want to serve it / my family is prepared to settle in Shillong / I have worked in a hill state and understand the setting].",
+        "In the first year I would hope to contribute to [one concrete thing: the difficult airway programme, the acute pain service audit, simulation teaching].",
+        "I see this as a long-term position, and I would measure my success by the services and residents I leave stronger."
+      ],
+      "pitfalls": [
+        "Generic praise ('prestigious institute') with no facts.",
+        "Sounding as if this is a stepping stone to another city.",
+        "Mentioning salary, weather or 'peaceful life' as the reason."
+      ],
+      "followups": [
+        "You are from [other state]; will you stay here for ten years?",
+        "Why not AIIMS Guwahati?",
+        "What do you know about the people of this region?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "What do you know about this institute?",
+      "framework": "Origin and status, size, academics, recent expansion, the department. Cite sources and stop at ninety seconds.",
+      "answer": [
+        "NEIGRIHMS was established by the Government of India in 1987 as an autonomous institute under the Ministry of Health and Family Welfare, modelled on AIIMS and PGIMER, as the first postgraduate medical institute of the North-East.",
+        "Hospital services grew from 30 beds in 2001 to about 594 beds, with nearly four lakh out-patients a year before the pandemic, according to the institute's website.",
+        "Academically it runs MBBS since 2008, now 100 seats, MD and MS courses since 2009, DM Cardiology since 2012, and nursing degrees.",
+        "It has super-speciality services in cardiology, cardiothoracic surgery, neurology, neurosurgery, urology and oncology.",
+        "In October 2023 a 252-bed Regional Cancer Centre, a new undergraduate college and eight modular theatres were inaugurated, and a 150-bed critical care block was started under PM-ABHIM.",
+        "The Department of Anaesthesiology has functioned since 2005 and provides theatre anaesthesia across specialties, a critical care unit, pain and palliative care, labour analgesia and resuscitation services.",
+        "It serves a region of about 46 million people with difficult terrain and high cancer incidence, which is what makes its role distinctive."
+      ],
+      "pitfalls": [
+        "Wrong year or ministry.",
+        "Reciting a list of every department.",
+        "Stating unverified seat numbers confidently."
+      ],
+      "followups": [
+        "Who is the head of the Governing Body?",
+        "Which university awards the degrees?",
+        "How many MD seats does anaesthesiology have?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "What gaps do you see in our services, and which would you fill?",
+      "framework": "Be respectful: frame gaps as opportunities created by expansion. Pick two or three you are trained for; give a first step for each.",
+      "answer": [
+        "I would put it as opportunities that the institute's expansion has opened, rather than gaps, since I have seen the department only from outside.",
+        "First, onco-anaesthesia and difficult airway: with the cancer centre and this region's head-neck and oesophageal cancer burden, a structured difficult-airway service with awake tracheal intubation training, an airway registry and a head-neck airway clinic would add safety and teaching value. [State your experience.]",
+        "Second, cancer pain and palliative care: the department already runs these; I would help develop interventional cancer pain procedures, an opioid-availability and stewardship protocol, and a home-care or tele-follow-up link for patients who live far away.",
+        "Third, perioperative medicine for patients travelling long distances: one-stop high-risk pre-anaesthetic clinic, tele-PAC, and prehabilitation advice.",
+        "Fourth, education: simulation-based crisis training and a regional airway and regional anaesthesia workshop for district anaesthesiologists.",
+        "I would begin with whichever of these the HOD considers the priority, start small with audit data, and build from there.",
+        "I am also conscious that staffing is the main constraint, so I would not propose anything that cannot be sustained on the existing roster."
+      ],
+      "pitfalls": [
+        "Criticising the department or administration.",
+        "A wish-list of expensive equipment.",
+        "Proposing services you have never delivered."
+      ],
+      "followups": [
+        "How many awake fibreoptic intubations have you done?",
+        "What would you need from the institute to start this?",
+        "How will you find time alongside theatre duties?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is special about the cancer profile of the North-East, and how does it affect anaesthetic practice here?",
+      "framework": "Registry facts, risk factors, then airway, thoracic, nutrition, pain and palliative implications.",
+      "answer": [
+        "According to the ICMR-NCDIR North East report of 2021, the region has the highest cancer incidence in India: Aizawl district for men and Papum Pare for women.",
+        "East Khasi Hills, where we are, has the country's highest incidence of oesophageal cancer, about ten times that of Delhi, and the region has high rates of hypopharyngeal, stomach, lung and liver cancer.",
+        "About half of cancers in men are tobacco-related, and areca nut chewing, alcohol and dietary factors contribute.",
+        "For the airway this means trismus from submucous fibrosis, tumours of the tongue base and hypopharynx, post-radiation necks and stridor, so awake techniques, videolaryngoscopy, front-of-neck planning and close work with ENT.",
+        "For oesophagectomy: malnourished patients with aspiration risk, one-lung ventilation, thoracic epidural or paravertebral analgesia, restrictive fluids and post-operative ICU care.",
+        "Many present late, so cancer pain management, palliative procedures and palliative care are a large part of the workload.",
+        "It also defines a research agenda: airway registries, perioperative outcomes of oesophagectomy, and opioid access in palliative care."
+      ],
+      "pitfalls": [
+        "Vague 'cancer is common here' with no data.",
+        "Forgetting the palliative dimension."
+      ],
+      "followups": [
+        "How would you intubate a patient with a mouth opening of one finger?",
+        "What is the effect of areca nut on the oral mucosa?",
+        "How is morphine availability regulated in India?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Many of our patients are covered by MHIS and PM-JAY. Why should an anaesthesiologist know about these schemes?",
+      "framework": "What the schemes are, then four practical reasons.",
+      "answer": [
+        "PM-JAY provides cashless cover of five lakh rupees per family per year for eligible families, and since 2024 for everyone aged 70 and above; Meghalaya's Megha Health Insurance Scheme, started in 2012, is near-universal for state residents and runs in convergence with PM-JAY.",
+        "First, scheduling: pre-authorisation is needed for planned procedures, so delays in paperwork cause cancellations that the pre-anaesthetic clinic can anticipate.",
+        "Second, coverage: packages decide whether ICU days, blood products, implants or interventional pain procedures are reimbursed, which affects what I can offer a poor patient.",
+        "Third, documentation: accurate notes, procedure records and ICU charts are required for claims and audits.",
+        "Fourth, departmental resources: scheme reimbursements are institutional revenue that can support consumables and equipment maintenance.",
+        "I should also know the limits: travel, stay and lost wages are not covered, which is why tele-consultation and fewer visits matter for our patients."
+      ],
+      "pitfalls": [
+        "Saying finance is 'not the doctor's concern'."
+      ],
+      "followups": [
+        "What would you do for a patient whose scheme limit is exhausted in ICU?",
+        "Are patients from Nagaland or Manipur covered here?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Shillong is at about 1,500 metres. Does altitude change anything in your anaesthetic practice?",
+      "framework": "Physics, patient physiology, equipment, practical conclusion.",
+      "answer": [
+        "Barometric pressure here is roughly 630 to 640 mmHg, so the inspired partial pressure of oxygen breathing air is about 15% lower than at sea level.",
+        "Healthy residents are acclimatised, but patients with lung disease, anaemia or sickle disease and newly arrived lowlanders have less reserve, so I am liberal with supplemental oxygen in recovery and careful after opioids.",
+        "Anaesthetic depth depends on partial pressure. Variable-bypass vaporisers for sevoflurane and isoflurane deliver a nearly constant partial pressure at any altitude, so I use the usual dial settings even though the volume per cent delivered is higher.",
+        "The desflurane vaporiser delivers a set volume per cent, so its partial pressure falls with altitude and the dial must be set higher.",
+        "Nitrous oxide is less potent at lower barometric pressure, flowmeters under-read slightly, and gas analysers reporting volume per cent need interpretation.",
+        "At this moderate altitude the effects are small; the practical points are oxygen supplementation, correct interpretation of agent monitors, and awareness when transferring patients by air."
+      ],
+      "pitfalls": [
+        "Saying you would increase the sevoflurane dial to compensate.",
+        "Exaggerating the effect at 1,500 m."
+      ],
+      "followups": [
+        "What happens to an endotracheal tube cuff during helicopter transfer?",
+        "How does altitude affect a pulse oximeter?"
+      ]
+    }
+  ]
+}

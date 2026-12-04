@@ -1,0 +1,255 @@
+{
+  "id": "icu-toxicology-envenomation",
+  "domain": "icu",
+  "order": 12,
+  "title": "Poisoning and envenomation in India",
+  "priority": "must",
+  "summary": "Manage the poisonings an Indian intensivist actually sees (organophosphates, snake bite, aluminium phosphide, paraquat, methanol, paracetamol and, in Meghalaya, wild mushrooms) with correct antidotes, doses and end-points.",
+  "highYield": [
+    "General approach: resuscitate, identify the toxidrome, decontaminate if early and safe (activated charcoal 1 g/kg within about 1 h, airway protected), give the antidote, enhance elimination where it works, and supportive ICU care. Gastric lavage is rarely indicated and never for corrosives or hydrocarbons.",
+    "**Organophosphates** inhibit acetylcholinesterase: muscarinic (secretions, bronchospasm, bradycardia, miosis), nicotinic (fasciculation, weakness) and CNS effects. **Atropine 1.8-3 mg IV, doubling every 5 min** until chest clear, heart rate above 80 and systolic above 80 mmHg, then infuse 10-20% of the loading total per hour. Pralidoxime 30 mg/kg then 8 mg/kg/h (WHO regimen) has uncertain benefit.",
+    "**Intermediate syndrome** 24-96 h after OP exposure: proximal, neck-flexor and respiratory weakness after the cholinergic phase; needs ventilation, not more atropine.",
+    "**Snake bite** (national protocol): reassure, immobilise, no tourniquet or incision; **20-minute whole blood clotting test**; polyvalent ASV **10 vials IV over about 1 hour** for systemic envenomation, the same dose in children; neostigmine with atropine trial for neuroparalysis; adrenaline IM for ASV anaphylaxis.",
+    "Indian polyvalent ASV is raised against the 'Big Four' (spectacled cobra, common krait, Russell's viper, saw-scaled viper). In North-East India other species (monocled cobra, other kraits, green pit vipers, king cobra) cause many bites and ASV may be less effective.",
+    "**Aluminium phosphide**: phosphine blocks cytochrome c oxidase; refractory shock, myocarditis and metabolic acidosis; no antidote; mortality is very high; VA-ECMO has rescued patients in Indian series.",
+    "**Paraquat**: redox cycling and lung fibrosis; **avoid supplemental oxygen** unless hypoxaemic; early charcoal or Fuller's earth; outcome depends on dose.",
+    "**Methanol**: formic acid causes high anion-gap acidosis and blindness; treat with fomepizole (15 mg/kg loading) or ethanol, folinic acid, bicarbonate and haemodialysis.",
+    "**Paracetamol**: treat if level is above the nomogram line (150 mg/L at 4 h) or ingestion exceeds 150 mg/kg; **N-acetylcysteine** 150 mg/kg over 1 h, 50 mg/kg over 4 h, 100 mg/kg over 16 h (IV).",
+    "**Mushroom poisoning** recurs in Meghalaya and Assam from foraged wild mushrooms; onset of vomiting **more than 6 h** after the meal suggests amatoxin (Amanita) with delayed liver failure."
+  ],
+  "deep": [
+    {
+      "h": "Toxidromes, antidotes and extracorporeal removal",
+      "table": {
+        "head": ["Toxidrome", "Features", "Typical agents", "Specific treatment"],
+        "rows": [
+          ["Cholinergic", "Salivation, lacrimation, bronchorrhoea, bradycardia, miosis, fasciculation", "Organophosphates, carbamates", "Atropine, oxime"],
+          ["Anticholinergic", "Hot, dry, flushed, mydriasis, delirium, retention, tachycardia", "Datura, antihistamines, tricyclics, atropine", "Supportive, benzodiazepines; physostigmine in selected cases"],
+          ["Sympathomimetic", "Agitation, hypertension, tachycardia, hyperthermia, mydriasis, sweating", "Amphetamines, cocaine", "Benzodiazepines, cooling"],
+          ["Opioid", "Coma, respiratory depression, miosis", "Morphine, heroin, tramadol", "Naloxone 0.04-0.4 mg IV titrated"],
+          ["Sedative-hypnotic", "Coma with normal pupils, hypotension, hypothermia", "Benzodiazepines, barbiturates, alcohol", "Supportive; flumazenil rarely (seizure risk)"],
+          ["Serotonin syndrome", "Clonus, hyperreflexia, tremor, hyperthermia, agitation", "SSRIs with tramadol, linezolid, MAOIs", "Stop drugs, benzodiazepines, cyproheptadine, cooling"]
+        ]
+      },
+      "list": [
+        "Other antidotes to know: methylene blue 1-2 mg/kg (methaemoglobinaemia from nitrites, dapsone, aniline); hydroxocobalamin 5 g (cyanide); glucagon and high-dose insulin-euglycaemia (beta-blockers, calcium-channel blockers); sodium bicarbonate (tricyclics with QRS above 100 ms); digoxin-specific antibodies; pyridoxine (isoniazid); 20% lipid emulsion (local anaesthetics and some lipophilic cardiotoxins); vitamin K (superwarfarin rodenticides); desferrioxamine (iron).",
+        "Laboratory clues: anion gap, osmolar gap (toxic alcohols), lactate, methaemoglobin by co-oximetry, ECG intervals, paracetamol and salicylate levels in every deliberate ingestion.",
+        "Extracorporeal removal works for small, water-soluble, low-protein-bound, low-volume-of-distribution drugs: methanol, ethylene glycol, lithium, salicylate, metformin, valproate, theophylline, phenobarbitone, carbamazepine (EXTRIP workgroup recommendations).",
+        "Multiple-dose activated charcoal: carbamazepine, theophylline, phenobarbitone, dapsone, quinine. Urinary alkalinisation: salicylate.",
+        "Every deliberate self-harm patient needs psychiatric assessment before discharge, and medicolegal intimation as per hospital policy. The ISCCM 2024 position statement gives an Indian approach to the poisoned patient."
+      ]
+    },
+    {
+      "h": "Organophosphate and carbamate poisoning",
+      "list": [
+        "Protect staff: gloves, gown, ventilation; remove clothing and wash skin. Lavage or charcoal only if within about an hour with a protected airway.",
+        "Give oxygen and atropine together; do not wait for oxygenation before atropine. Targets of atropinisation: clear chest on auscultation, heart rate above 80/min, systolic pressure above 80 mmHg, dry axillae, pupils no longer pinpoint. Tachycardia is not a contraindication when the chest is wet.",
+        "Atropine toxicity (confusion, fever, absent bowel sounds, retention): stop the infusion, restart at a lower rate. Glycopyrrolate does not cross the blood-brain barrier and is an adjunct for secretions.",
+        "Oximes reactivate the enzyme before 'ageing'. Ageing is fast with dimethyl compounds and slower with diethyl compounds. A large Sri Lankan RCT of pralidoxime (Eddleston 2009) showed no benefit and a trend to harm; WHO still lists the regimen. State the controversy and follow local protocol. Not useful in carbamates.",
+        "Benzodiazepines for seizures and agitation. Magnesium and fresh frozen plasma are unproven.",
+        "Intubation: avoid suxamethonium (prolonged block from pseudocholinesterase inhibition; mivacurium likewise); use rocuronium.",
+        "Three phases: acute cholinergic crisis; intermediate syndrome at 24-96 h; organophosphate-induced delayed polyneuropathy at 2-3 weeks (distal, motor-predominant).",
+        "Severity: Peradeniya Organophosphorus Poisoning scale; red cell or plasma cholinesterase confirms exposure but correlates loosely with severity. Mortality in Indian series is roughly 10-20%, mostly respiratory failure."
+      ]
+    },
+    {
+      "h": "Snake envenomation: the national protocol",
+      "table": {
+        "head": ["Syndrome", "Species", "Features", "Specific points"],
+        "rows": [
+          ["Neuroparalytic", "Cobras (local pain and swelling), kraits (painless nocturnal bite, abdominal pain, minimal local signs)", "Ptosis, ophthalmoplegia, bulbar weakness, descending paralysis, respiratory failure", "Cobra venom is post-synaptic and responds to neostigmine; krait venom is pre-synaptic and responds poorly, with prolonged ventilation"],
+          ["Vasculotoxic / haemotoxic", "Russell's viper, saw-scaled viper, pit vipers", "Local swelling, bleeding, incoagulable blood, AKI (Russell's viper), capillary leak, shock", "20WBCT positive; early dialysis; fresh frozen plasma only for bleeding after ASV"],
+          ["Local", "Cobras, vipers", "Swelling, blistering, necrosis, compartment syndrome (rare)", "Elevate; fasciotomy only with measured pressure and corrected coagulation"],
+          ["Myotoxic", "Sea snakes", "Myalgia, rhabdomyolysis, hyperkalaemia", "Alkaline diuresis, dialysis"]
+        ]
+      },
+      "list": [
+        "First aid ('do it RIGHT'): Reassure, Immobilise the limb as for a fracture, Get to Hospital, Tell the doctor the signs. No tourniquet, cutting, suction, ice or herbal application.",
+        "**20WBCT**: 2 mL venous blood in a new, clean, dry glass tube left undisturbed for 20 min; unclotted blood indicates coagulopathy. Repeat 6-hourly.",
+        "ASV indications: systemic envenomation (neurological signs, coagulopathy, bleeding, shock, AKI, haemoglobinuria) or severe local swelling. Each vial neutralises about 0.6 mg of cobra and Russell's viper venom and 0.45 mg of krait and saw-scaled viper venom.",
+        "Dose (Standard Treatment Guidelines 2017 and the National Action Plan, NAPSE): **10 vials** diluted in saline and infused over about 1 h; children get the adult dose because the snake injects the same amount of venom. No test dose.",
+        "Repeat dosing: neurotoxic, a second 10 vials after 1-2 h if signs progress or do not improve (no further ASV beyond about 20 vials; ventilate); haemotoxic, repeat 20WBCT at 6 h and give a further dose if still incoagulable (usual maximum about 30 vials).",
+        "Neuroparalysis: atropine 0.6 mg then neostigmine 1.5 mg (the 'AN' trial); if there is objective improvement within 30 min continue neostigmine 0.5 mg half-hourly with atropine, otherwise stop.",
+        "ASV reactions are common (anaphylaxis, pyrogenic, late serum sickness): stop the infusion, adrenaline 0.5 mg IM (0.01 mg/kg in children), antihistamine and steroid, then restart slowly. Routine premedication is not mandated; low-dose subcutaneous adrenaline reduced reactions in a Sri Lankan trial.",
+        "A krait-bitten patient can look brain-dead (fixed dilated pupils, absent reflexes) and recover fully with ventilation: never test for brain-stem death in suspected envenomation.",
+        "North-East India caveat: published work shows venoms of regional species and geographical variants are less well neutralised by Indian polyvalent ASV; give ASV as per protocol but expect a larger role for ventilation and supportive care, and record the species when identified."
+      ]
+    },
+    {
+      "h": "Aluminium phosphide and paraquat",
+      "list": [
+        "Aluminium phosphide ('celphos', grain fumigant; a north Indian problem that is seen nationwide): tablets release phosphine on contact with gastric acid. Garlic or decaying-fish odour; severe vomiting; within hours refractory hypotension, arrhythmias, ST-T changes, pulmonary oedema and severe metabolic acidosis. Silver nitrate paper turns black with breath or gastric aspirate.",
+        "Management is supportive: early gastric decontamination according to local protocol (potassium permanganate solution, coconut or liquid paraffin oil and avoidance of water have traditional support but weak evidence), bicarbonate for acidosis, noradrenaline and inotropes, magnesium sulphate (trial results conflict), treatment of arrhythmias, and early referral for **VA-ECMO** where available, since myocardial depression is reversible if the patient is carried through. Staff should avoid inhaling the patient's exhaled gas or vomitus.",
+        "Paraquat (bipyridyl herbicide): concentrated in lung by the polyamine uptake system; generates superoxide. Oral and oesophageal burns ('paraquat tongue'), AKI and hepatitis in days, then progressive pulmonary fibrosis over 1-3 weeks. More than about 20-40 mg/kg of ion is usually fatal; fulminant multi-organ failure with large doses.",
+        "Treatment: activated charcoal or Fuller's earth as early as possible; urine dithionite test for confirmation and prognosis; oxygen only when PaO2 falls below about 50 mmHg or SpO2 below about 90%, since oxygen fuels injury; haemoperfusion or haemodialysis within the first few hours; immunosuppression with cyclophosphamide, methylprednisolone and dexamethasone is widely used with low-quality evidence; early honest prognostic discussion and palliative care. The ISCCM published a position statement on paraquat poisoning in 2026."
+      ]
+    },
+    {
+      "h": "Methanol and paracetamol",
+      "list": [
+        "Methanol (illicit liquor outbreaks): alcohol dehydrogenase converts it to formaldehyde, then formic acid, which inhibits cytochrome oxidase. Latent period 12-24 h (longer with co-ingested ethanol), then visual blurring ('snowfield'), abdominal pain, Kussmaul breathing, coma. Early raised osmolar gap; later high anion-gap acidosis. CT may show bilateral putaminal necrosis.",
+        "Treatment: block the enzyme with **fomepizole** 15 mg/kg loading, then 10 mg/kg 12-hourly for four doses, then 15 mg/kg 12-hourly (dose more often during dialysis); or **ethanol** to a blood level of about 100-150 mg/dL (loading roughly 0.6-0.8 g/kg, for example 10% ethanol 8-10 mL/kg, then a maintenance infusion or oral spirit by nasogastric tube when fomepizole is unavailable). Folinic or folic acid 1 mg/kg (up to 50 mg) 4-6 hourly speeds formate metabolism. Bicarbonate for pH below 7.3.",
+        "Haemodialysis: severe acidosis, visual symptoms, renal failure, high methanol level (above about 50 mg/dL) or deterioration; intermittent haemodialysis clears faster than CRRT. In outbreaks, triage dialysis by pH and vision.",
+        "Paracetamol: glutathione depletion lets NAPQI cause centrilobular necrosis. Four phases: 0-24 h minimal symptoms; 24-72 h rising transaminases; 72-96 h peak injury with liver failure and AKI; recovery.",
+        "Risk assessment: timed level from 4 h on the Rumack-Matthew nomogram (treatment line through 150 mg/L at 4 h); treat without a level if more than 150 mg/kg (or about 10 g) was taken and the level is unavailable within 8 h, in staggered overdose, or with late presentation and abnormal liver tests.",
+        "N-acetylcysteine: classic 21-hour IV regimen as above; the two-bag SNAP regimen (100 mg/kg over 2 h then 200 mg/kg over 10 h) causes fewer anaphylactoid reactions. Continue beyond the protocol if transaminases or INR are still rising.",
+        "**King's College criteria** for transplant referral in paracetamol-induced failure: arterial pH below 7.30 after resuscitation; or all of INR above 6.5, creatinine above 3.4 mg/dL and grade III-IV encephalopathy; lactate above 3.5 mmol/L early or above 3.0 after fluids adds sensitivity."
+      ]
+    },
+    {
+      "h": "Mushroom poisoning in Meghalaya and the North-East",
+      "p": [
+        "Foraging of wild mushrooms is part of local food culture, and clusters of poisoning occur every monsoon season in Meghalaya and Assam, often affecting whole families, including tea-garden communities. Deaths in a West Jaintia Hills village were attributed to **Amanita phalloides** (death cap). A tertiary-centre series from North-East India reported 53 admitted patients with 9 deaths (about 17%), and NEIGRIHMS authors have published amatoxin cases with combined liver and kidney failure."
+      ],
+      "table": {
+        "head": ["Syndrome", "Onset after meal", "Toxin / example", "Features and treatment"],
+        "rows": [
+          ["Gastrointestinal irritant", "Under 6 h (often 1-3 h)", "Many species", "Vomiting, diarrhoea; self-limiting; fluids"],
+          ["Muscarinic", "15 min-2 h", "Muscarine (Inocybe, Clitocybe)", "Sweating, salivation, bradycardia, miosis; atropine"],
+          ["Isoxazole / hallucinogenic", "30 min-2 h", "Ibotenic acid, muscimol; psilocybin", "Agitation, hallucinations, drowsiness; benzodiazepines, supportive"],
+          ["**Amatoxin (cyclopeptide)**", "6-24 h", "Amanita phalloides, A. virosa and related", "Profuse cholera-like diarrhoea; apparent recovery at 24-48 h; then hepatic necrosis, coagulopathy, AKI at 2-4 days"],
+          ["Delayed nephrotoxic", "Days (orellanine) or 8-24 h (Amanita nephrotoxic species)", "Cortinarius; Amanita smithiana-type", "AKI; supportive, dialysis"]
+        ]
+      },
+      "list": [
+        "Amatoxins inhibit RNA polymerase II, stopping protein synthesis in hepatocytes and renal tubules, and undergo enterohepatic recirculation. They are heat-stable: cooking does not help.",
+        "Treatment of suspected amatoxin poisoning: aggressive fluid and electrolyte replacement; multiple-dose activated charcoal to interrupt recirculation; N-acetylcysteine; silibinin where available or high-dose benzylpenicillin (both block hepatocyte uptake; evidence is observational); monitor INR, transaminases, creatinine, glucose and ammonia 12-hourly; early contact with a liver transplant centre; consider plasma exchange as a bridge.",
+        "Rule for triage in an outbreak: symptoms starting more than 6 hours after the meal mean admission and liver monitoring for at least 48-72 hours even if the patient feels better; mixed-species meals can give early symptoms and still contain amatoxin.",
+        "Public-health duty: notify district authorities, admit and test co-exposed family members, preserve mushroom samples for identification, and support community education before the monsoon."
+      ]
+    }
+  ],
+  "pearls": [
+    "In organophosphate poisoning the end-point of atropine is a dry chest, not dilated pupils or tachycardia.",
+    "Weakness on day 3 of OP poisoning with a dry chest is intermediate syndrome: ventilate; do not escalate atropine.",
+    "Children receive the same ASV dose as adults.",
+    "Krait bite can mimic brain death; envenomation must be excluded before any brain-stem testing.",
+    "Paraquat is the one poisoning where oxygen is withheld until hypoxaemia.",
+    "Late-onset vomiting after wild mushrooms is the dangerous pattern; early-onset is usually benign.",
+    "Send a paracetamol level in every deliberate overdose, whatever the patient says was taken."
+  ],
+  "guidelines": [
+    { "name": "MoHFW/NCDC: National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE)", "year": "2024", "url": "https://ncdc.mohfw.gov.in/uploads/pdf/NATIONAL-ACTION-PLAN-FOR-PREVENTION-AND-CONTROL-OF-SNAKEBITE-ENVENOMING-NAPSE.pdf" },
+    { "name": "MoHFW Standard Treatment Guidelines: Management of Snake Bite (NHSRC quick reference)", "year": "2017", "url": "https://qps.nhsrcindia.org/sites/default/files/2021-05/Management%20of%20Snake%20Bite.pdf" },
+    { "name": "WHO South-East Asia: Guidance on management of snakebites", "year": "2016", "url": "https://cdn.who.int/media/docs/default-source/searo/india/health-topic-pdf/who-guidance-on-management-of-snakebites.pdf" },
+    { "name": "ISCCM Position Statement: Approach to a Patient with Poisoning in the Emergency Room and Intensive Care Unit", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39234227/" },
+    { "name": "ISCCM Position Statement on the Management of Paraquat Poisoning", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42756941/" }
+  ],
+  "videos": [
+    { "title": "Snake bite management: Indian national protocol and ASV", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=snake+bite+management+India+national+protocol+ASV+20WBCT", "kind": "search" },
+    { "title": "Organophosphate poisoning ICU management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=organophosphate+poisoning+ICU+management+atropine+intermediate+syndrome", "kind": "search" }
+  ],
+  "reading": [
+    "Barman B et al. Mycetism: a report of three cases with review of recent literature (PubMed 36245231)",
+    "Mushroom poisoning: a case series with a literature review of cases in the Indian subcontinent (PubMed Central PMC10292043)",
+    "Eddleston M et al. Management of acute organophosphorus pesticide poisoning. Lancet 2008",
+    "EXTRIP workgroup recommendations on extracorporeal treatment in poisoning (extrip-workgroup.org)",
+    "WFSA Anaesthesia Tutorial of the Week: organophosphate poisoning; snake envenomation; BJA Education: paracetamol overdose"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 28-year-old farmer is brought in with vomiting, frothing at the mouth, pinpoint pupils, heart rate 48 and SpO2 82% after drinking an insecticide. How do you manage him?",
+      "framework": "Staff safety and resuscitation, atropinisation with end-points, airway management with drug choices, oxime controversy, later phases.",
+      "answer": [
+        "This is a cholinergic crisis from an organophosphate or carbamate. Staff wear gloves and gowns; his clothes are removed and skin washed.",
+        "I give high-flow oxygen, suction the airway and position him, and give atropine at once without waiting for oxygenation: 2-3 mg IV, doubling the dose every 5 minutes.",
+        "My end-points are a clear chest, heart rate above 80, systolic pressure above 80 mmHg, dry axillae and pupils no longer pinpoint; then I start an infusion at 10-20% of the total loading dose per hour.",
+        "If he cannot protect his airway or remains hypoxic I intubate, using rocuronium and avoiding suxamethonium because its action is greatly prolonged.",
+        "Gastric lavage or charcoal only if he arrived within about an hour and the airway is secure.",
+        "Pralidoxime 30 mg/kg over 30 minutes then 8 mg/kg/h is the WHO regimen; I would give it early for a diethyl compound as per our protocol, while acknowledging that the largest trial showed no benefit.",
+        "Diazepam for seizures or agitation; monitor for atropine toxicity and adjust.",
+        "In ICU I watch daily for neck-flexor and proximal weakness signalling intermediate syndrome, and arrange psychiatric review and medicolegal documentation."
+      ],
+      "pitfalls": [
+        "Under-dosing atropine or stopping because of tachycardia.",
+        "Suxamethonium for intubation.",
+        "No staff protection."
+      ],
+      "followups": [
+        "How do you distinguish intermediate syndrome from atropine under-dosing?",
+        "Why is the benefit of oximes disputed?",
+        "How does carbamate poisoning differ?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 10-year-old child from a village is brought at dawn with abdominal pain, drooping eyelids and difficulty swallowing. There is no clear bite mark. What is your diagnosis and management?",
+      "framework": "Recognise krait envenomation, airway first, ASV by national protocol with paediatric dose, neostigmine trial, ventilation and pitfalls.",
+      "answer": [
+        "A child sleeping on the floor who wakes with abdominal pain and descending paralysis without a visible bite has common krait envenomation until proved otherwise.",
+        "Airway and breathing first: bulbar weakness means aspiration risk; I assess neck lift, single-breath count and saturation, and intubate early if they are failing.",
+        "I send a 20-minute whole blood clotting test, which is usually normal in krait bite, plus renal function and potassium.",
+        "I give polyvalent ASV 10 vials in saline IV over an hour; the dose is the same as for an adult because it is matched to the venom, not the child. Adrenaline is drawn up for anaphylaxis.",
+        "I give atropine followed by neostigmine as a trial and continue only if there is clear improvement within 30 minutes; krait venom acts pre-synaptically so the response is often poor.",
+        "A second 10 vials at 1-2 hours if signs progress; beyond about 20 vials more ASV does not reverse established paralysis, and ventilation is the treatment.",
+        "Ventilation may be needed for days; the child may appear deeply comatose with fixed pupils and still recover fully, so I would never consider brain-stem testing and I explain this to the parents.",
+        "I notify the bite as required and give tetanus prophylaxis."
+      ],
+      "pitfalls": [
+        "Reducing the ASV dose for a child.",
+        "Dismissing envenomation because there are no fang marks.",
+        "Giving ever more ASV instead of ventilating."
+      ],
+      "followups": [
+        "Why might ASV be less effective in North-East India?",
+        "How do you manage an anaphylactic reaction to ASV?",
+        "How does Russell's viper bite differ?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During the monsoon, six members of a family from a village near Shillong arrive with profuse vomiting and diarrhoea that began about 10 hours after a meal of wild mushrooms. How will you manage this as the ICU consultant on call?",
+      "framework": "Recognise delayed-onset (amatoxin) pattern, triage all exposed, specific and supportive treatment, monitoring timeline, transplant referral and public-health action.",
+      "answer": [
+        "Onset more than six hours after the meal points to amatoxin-containing Amanita, which is documented in Meghalaya; I treat all six as potentially lethal poisonings even if some look well.",
+        "I admit everyone who ate the meal, including the asymptomatic, and ask for any leftover mushrooms to be kept for identification.",
+        "Resuscitation: the diarrhoea is cholera-like, so large-volume balanced crystalloid with potassium and glucose monitoring.",
+        "I start multiple-dose activated charcoal to interrupt enterohepatic recirculation and N-acetylcysteine by the paracetamol protocol; silibinin if we can obtain it, otherwise high-dose benzylpenicillin.",
+        "Baseline and 12-hourly INR, transaminases, bilirubin, creatinine, glucose, lactate and ammonia for at least 72 hours.",
+        "I warn the team and family about the false recovery at 24-48 hours; liver and kidney failure declare themselves on days 2-4.",
+        "Anyone with a rising INR, encephalopathy, acidosis or renal failure moves to ICU for acute liver failure care, and I contact a transplant centre early; plasma exchange is a bridging option.",
+        "I inform the hospital administration and district health authorities so that others who shared the mushrooms are traced, and we use the event for community warning."
+      ],
+      "pitfalls": [
+        "Discharging patients when gastrointestinal symptoms settle.",
+        "Treating only the sickest and not screening co-exposed relatives.",
+        "Assuming cooking destroys the toxin."
+      ],
+      "followups": [
+        "What is the mechanism of amatoxin toxicity?",
+        "Which criteria would make you refer for liver transplantation?",
+        "How would you organise the unit if twenty patients arrived?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about methanol poisoning and its treatment when fomepizole is not available.",
+      "framework": "Metabolism and toxicity, clinical and laboratory picture, four-part treatment, dialysis indications, outbreak considerations.",
+      "answer": [
+        "Methanol itself is only an intoxicant; alcohol dehydrogenase converts it to formaldehyde and then formic acid, which poisons mitochondria and the optic nerve.",
+        "After a latent period of 12-24 hours patients develop blurred vision, abdominal pain, deep breathing and coma, with a high anion-gap acidosis; an osmolar gap is present early before the acidosis.",
+        "Treatment has four parts. First, block the enzyme: without fomepizole I use ethanol, loading about 0.6-0.8 g/kg IV as a 10% solution or orally by nasogastric tube, then an infusion to keep the level around 100-150 mg/dL, with glucose monitoring.",
+        "Second, correct acidosis with sodium bicarbonate, which also reduces formate penetration into tissues.",
+        "Third, folinic or folic acid 1 mg/kg up to 50 mg every 4-6 hours to enhance formate breakdown.",
+        "Fourth, haemodialysis, which removes both methanol and formate: indicated for severe acidosis, any visual disturbance, renal failure, a high level or deterioration; intermittent dialysis is faster than CRRT, and the ethanol rate must be increased during it.",
+        "Supportive care includes airway protection, maintaining hyperventilation if intubated, and ophthalmology review.",
+        "In an outbreak I triage dialysis by pH and visual symptoms and alert public-health and police authorities."
+      ],
+      "pitfalls": [
+        "Waiting for a methanol level before treating.",
+        "Forgetting folinic acid.",
+        "Not increasing ethanol dosing during dialysis."
+      ],
+      "followups": [
+        "How do you calculate the osmolar gap?",
+        "How does ethylene glycol poisoning differ?",
+        "What CT finding is characteristic?"
+      ]
+    }
+  ]
+}

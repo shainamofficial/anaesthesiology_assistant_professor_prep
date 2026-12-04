@@ -1,0 +1,233 @@
+{
+  "id": "icu-infection-control-antibiotics",
+  "domain": "icu",
+  "order": 10,
+  "title": "Hospital-acquired infection, MDR organisms and antimicrobial stewardship",
+  "priority": "must",
+  "summary": "Define, diagnose and prevent VAP, CLABSI and CAUTI with bundles, treat MDR Gram-negative and fungal infection as seen in Indian ICUs, and describe how you would run stewardship and hand-hygiene audit.",
+  "highYield": [
+    "**VAP**: pneumonia arising more than 48 h after intubation. Clinical diagnosis = new or progressive infiltrate plus two of fever, leucocytosis or leucopenia, purulent secretions, worsening oxygenation; confirm with lower respiratory tract culture before antibiotics.",
+    "Quantitative thresholds: endotracheal aspirate 10^5-10^6, BAL 10^4, protected specimen brush 10^3 CFU/mL. IDSA/ATS 2016 accepts non-invasive sampling with semi-quantitative culture and a **7-day course**.",
+    "**SHEA/IDSA/APIC 2022** essential VAP prevention: avoid intubation (HFNO/NIV), minimise sedation, daily awakening and breathing trials, early mobilisation, head-up 30-45 degrees, **oral care with toothbrushing but without chlorhexidine**, early enteral nutrition, change circuits only when soiled.",
+    "**CLABSI**: laboratory-confirmed bloodstream infection with a central line in place for more than 2 calendar days and no other source; reported per 1000 catheter-days. Insertion bundle: hand hygiene, maximal barrier precautions, alcoholic chlorhexidine skin preparation, optimal site (avoid femoral), daily review of need.",
+    "**CAUTI**: catheter in place more than 2 days with symptoms or signs and 10^5 CFU/mL or more; asymptomatic bacteriuria is not treated. Prevention is avoiding and removing catheters.",
+    "Indian ICUs: ICMR surveillance (AMRSN) reports high carbapenem resistance in **Klebsiella pneumoniae and Acinetobacter baumannii**, with NDM and OXA-48-like carbapenemases predominant; MRSA and **Candida auris** are established problems.",
+    "MDR Gram-negative options: **ceftazidime-avibactam** (OXA-48, KPC), **ceftazidime-avibactam plus aztreonam** (metallo-beta-lactamase/NDM), polymyxins, high-dose sulbactam-based combinations for Acinetobacter, fosfomycin, tigecycline or minocycline as partners.",
+    "Stewardship: right drug, dose, route and duration; core tools are **prospective audit with feedback**, formulary restriction/pre-authorisation, local antibiogram-based guidelines, de-escalation at 48-72 h, and measurement in days of therapy or defined daily doses per 1000 patient-days. WHO **AWaRe**: Access, Watch, Reserve.",
+    "Candidaemia: **echinocandin** first line, remove the central line, repeat cultures, treat for 14 days after the first negative culture, examine the fundi.",
+    "Hand hygiene: WHO **Five Moments**; alcohol rub 20-30 s, soap and water 40-60 s; audit by direct observation, compliance = actions / opportunities."
+  ],
+  "deep": [
+    {
+      "h": "Ventilator-associated pneumonia: diagnosis and treatment",
+      "list": [
+        "Pathogenesis: micro-aspiration of oropharyngeal and gastric secretions around the cuff, biofilm in the tube, impaired mucociliary clearance. Incidence roughly 5-15% of ventilated patients; attributable mortality about 10%.",
+        "Early-onset (within 4 days) is more often due to sensitive community organisms; late-onset to Pseudomonas, Acinetobacter, Klebsiella and MRSA. In India MDR Gram-negatives are common even in early VAP, so local data override the textbook rule.",
+        "Diagnosis is imperfect: CPIS (above 6) has poor accuracy; chest radiography is non-specific; lung ultrasound (dynamic air bronchograms, sub-pleural consolidation) adds. Biomarkers do not diagnose VAP; procalcitonin helps stopping.",
+        "Surveillance uses CDC **ventilator-associated events**: VAC = after 2 or more days of stability, a sustained rise in daily minimum PEEP of 3 cmH2O or FiO2 of 0.20 for 2 days; IVAC adds signs of infection and a new antimicrobial for 4 days; possible VAP adds microbiological evidence.",
+        "Treatment principles (IDSA/ATS 2016): culture first; empirical cover for Staphylococcus aureus, Pseudomonas and other Gram-negatives guided by the unit antibiogram; two anti-pseudomonal classes only with risk factors for resistance or shock; MRSA cover if unit prevalence is high or the patient is colonised; de-escalate on culture; **7 days** for most, including non-fermenters when response is good; stop if cultures are negative and an alternative diagnosis is likely.",
+        "Dosing: loading doses, prolonged infusion of beta-lactams (SSC 2026 strong recommendation), therapeutic drug monitoring for vancomycin and aminoglycosides. Nebulised colistin or aminoglycoside is an adjunct for MDR Gram-negative VAP, not a routine addition.",
+        "Ventilator-associated tracheobronchitis (purulent secretions and fever without infiltrate) does not routinely need antibiotics."
+      ]
+    },
+    {
+      "h": "Prevention bundles",
+      "table": {
+        "head": ["Infection", "Essential practices", "Additional or not recommended"],
+        "rows": [
+          ["VAP (SHEA 2022)", "Avoid intubation and reintubation; minimise sedation; SAT and SBT; early mobility; head-up 30-45 degrees; daily toothbrushing; early enteral rather than parenteral nutrition; change circuit only if soiled", "Additional: subglottic secretion drainage tubes for expected ventilation over 48-72 h, early tracheostomy, selective decontamination where resistance is low. Not recommended: **oral chlorhexidine** (possible mortality signal), probiotics, stress-ulcer prophylaxis for VAP prevention, ultrathin cuffs, routine gastric residual monitoring"],
+          ["CLABSI", "Insertion checklist with stop authority; hand hygiene; cap, mask, sterile gown, gloves and full drape; 2% chlorhexidine in 70% alcohol, allow to dry; ultrasound guidance; subclavian or internal jugular preferred to femoral; chlorhexidine-impregnated dressing; scrub the hub; daily review and prompt removal", "Do not replace lines routinely on a schedule; no routine guidewire exchange for suspected infection; antimicrobial-impregnated catheters if rates stay high; daily chlorhexidine bathing"],
+          ["CAUTI", "Insert only for clear indication; aseptic insertion; closed drainage; bag below bladder and off the floor; secure the catheter; daily review with nurse-driven removal protocol", "No routine antibiotic prophylaxis, bladder washouts or scheduled changes; consider condom or intermittent catheterisation"],
+          ["Surgical site and general", "Hand hygiene; contact precautions and cohorting for MDR organisms; environmental cleaning; appropriate surgical prophylaxis for 24 h or less", "Screening for carbapenemase producers and Candida auris in outbreaks"]
+        ]
+      },
+      "list": [
+        "CLABSI diagnosis when the line stays in: paired cultures with **differential time to positivity of 2 hours or more** (line before peripheral). Remove the line for S. aureus, Candida, Pseudomonas, tunnel infection, sepsis or persistent bacteraemia.",
+        "Pronovost's Michigan Keystone project (NEJM 2006) showed that a five-item bundle with a checklist cut CLABSI to a median of zero and sustained it; the lesson is culture and measurement as much as technique.",
+        "Device utilisation ratio (device-days / patient-days) should be reported alongside infection rates."
+      ]
+    },
+    {
+      "h": "MDR organisms in Indian ICUs and their treatment",
+      "table": {
+        "head": ["Organism / mechanism", "Preferred options", "Notes"],
+        "rows": [
+          ["ESBL Enterobacterales", "Carbapenem for serious infection; piperacillin-tazobactam is inferior for bacteraemia (MERINO)", "Step down to oral agents by sensitivity"],
+          ["Carbapenem-resistant Enterobacterales, OXA-48-like or KPC", "Ceftazidime-avibactam", "Test for the carbapenemase gene; resistance emerges"],
+          ["Carbapenem-resistant Enterobacterales, NDM (metallo-beta-lactamase)", "Ceftazidime-avibactam plus aztreonam given together; aztreonam-avibactam or cefiderocol where available", "NDM is the commonest carbapenemase in India, often with OXA-48"],
+          ["Carbapenem-resistant Acinetobacter baumannii", "Combination therapy built on high-dose sulbactam (as ampicillin-sulbactam or cefoperazone-sulbactam) with a polymyxin, minocycline or tigecycline; sulbactam-durlobactam where available (IDSA guidance)", "Colonisation is common: treat infection, not a culture"],
+          ["Difficult-to-treat Pseudomonas", "Ceftolozane-tazobactam, ceftazidime-avibactam, or a polymyxin according to sensitivity", "Prolonged infusion beta-lactams"],
+          ["MRSA", "Vancomycin (AUC-guided or trough 15-20 mg/L), teicoplanin, linezolid for pneumonia, daptomycin for bacteraemia (not pneumonia)", "Source control, echo for S. aureus bacteraemia, 14 days minimum"],
+          ["VRE", "Linezolid, daptomycin", ""],
+          ["Clostridioides difficile", "Oral vancomycin 125 mg four times daily or fidaxomicin; stop the inciting antibiotic", "Soap-and-water hand washing; spores resist alcohol"]
+        ]
+      },
+      "list": [
+        "Polymyxins: colistin (as colistimethate) needs a loading dose of 9 million units then 4.5 million units 12-hourly adjusted for renal function; polymyxin B is dosed by weight with a loading dose and is not adjusted for renal function. Both are nephrotoxic; polymyxin B is preferred for systemic infection other than urinary tract, colistin for urinary infection.",
+        "Indian reference documents: the **ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes** and ICMR guidance on carbapenem-resistant Gram-negative infections, the annual ICMR AMRSN report, the National Centre for Disease Control national treatment guidelines, and ISCCM position statements. Quote your own hospital antibiogram first.",
+        "Drivers of resistance in India: over-the-counter access, high empirical carbapenem and colistin use, crowding, poor nurse ratios, weak environmental cleaning, and inter-hospital transfer of colonised patients."
+      ]
+    },
+    {
+      "h": "Antimicrobial stewardship programme",
+      "list": [
+        "Aim: best clinical outcome with least toxicity, cost and resistance.",
+        "Team: infectious diseases physician or interested clinician lead, clinical microbiologist, clinical pharmacist, infection-control nurse, intensivist, with administrative backing and IT support. It reports to the hospital infection control committee.",
+        "Core strategies (IDSA/SHEA 2016): **prospective audit and feedback** (most acceptable in ICU), **pre-authorisation** of restricted agents (carbapenems, colistin, ceftazidime-avibactam, echinocandins, linezolid), and syndrome-specific local guidelines.",
+        "Supplementary: antibiotic time-out at 48-72 h, IV-to-oral switch, dose optimisation and prolonged infusions, therapeutic drug monitoring, automatic stop dates, surgical prophylaxis limited to 24 h, rapid diagnostics, procalcitonin-supported discontinuation, allergy de-labelling.",
+        "Metrics: process (days of therapy or defined daily doses per 1000 patient-days, proportion of prescriptions compliant, time to de-escalation, culture-before-antibiotic rate), outcome (C. difficile and MDR rates, mortality, length of stay), balancing (readmission, relapse), and cost.",
+        "Microbiology: cumulative antibiogram at least yearly, unit-specific, first isolate per patient; diagnostic stewardship (do not culture catheter tips or urine without indication).",
+        "WHO AWaRe classification guides formulary: Access first-line narrow agents, Watch higher resistance potential (third-generation cephalosporins, fluoroquinolones, carbapenems), Reserve last-resort (colistin, ceftazidime-avibactam, linezolid in some lists). WHO target: at least 60% of consumption from Access.",
+        "National frame: India's National Action Plan on AMR, NABH accreditation standards and NMC requirements make an infection control committee and antibiotic policy mandatory."
+      ]
+    },
+    {
+      "h": "Invasive fungal infection",
+      "list": [
+        "Risk factors for invasive candidiasis: broad-spectrum antibiotics, central lines, parenteral nutrition, abdominal surgery or perforation, pancreatitis, renal replacement, multifocal colonisation, immunosuppression. **Candida score** (parenteral nutrition 1, surgery 1, multifocal colonisation 1, severe sepsis 2; 3 or more suggests risk) and beta-D-glucan have good negative predictive value.",
+        "Indian epidemiology: non-albicans species predominate (C. tropicalis commonest in many series) and **C. auris** causes outbreaks, is often fluconazole resistant, survives on surfaces and is misidentified by some automated systems; needs contact isolation and chlorine-based or sporicidal cleaning.",
+        "Treatment: echinocandin first (caspofungin 70 mg loading then 50 mg daily; anidulafungin 200 mg then 100 mg; micafungin 100 mg); step down to fluconazole if sensitive and stable; remove lines; daily cultures to clearance; 14 days after first negative culture without metastatic focus; ophthalmic examination; echo if persistently positive.",
+        "SSC 2026 suggests against routine empirical antifungals in sepsis and against using Candida biomarkers to start them, except case by case in high-risk patients.",
+        "Moulds: invasive pulmonary aspergillosis occurs in non-neutropenic ICU patients with severe influenza, COVID-19, COPD on steroids and cirrhosis; voriconazole or isavuconazole is first line. Mucormycosis (diabetes, steroids; the Indian COVID-19 epidemic) needs urgent surgical debridement and liposomal amphotericin B 5 mg/kg/day with control of ketoacidosis."
+      ]
+    },
+    {
+      "h": "Hand hygiene and its audit",
+      "list": [
+        "WHO Five Moments: before touching a patient, before a clean or aseptic procedure, after body-fluid exposure risk, after touching a patient, after touching patient surroundings.",
+        "Technique: alcohol-based rub covering all surfaces for 20-30 s; soap and water 40-60 s when visibly soiled or with spore-forming organisms; surgical scrub separately. Gloves do not replace hand hygiene.",
+        "WHO multimodal strategy: system change (rub at the point of care), training, monitoring with feedback, reminders in the workplace, and institutional safety climate.",
+        "Audit: **direct observation** by trained auditors using the WHO form is the reference: record opportunities by moment and by staff category in 20-minute sessions; compliance (%) = actions performed / opportunities x 100. Aim for at least 200 opportunities per unit per audit period.",
+        "Limitations: Hawthorne effect (observed staff perform better), observer bias, labour. Complement with alcohol-rub consumption (litres per 1000 patient-days), covert or electronic monitoring, and patient feedback.",
+        "Close the loop: display results by staff group, link with CLABSI and VAP rates, and act on barriers such as empty dispensers or skin irritation."
+      ]
+    }
+  ],
+  "pearls": [
+    "Chlorhexidine mouth care was removed from the VAP bundle in SHEA 2022; toothbrushing stayed. This is a favourite 'what has changed' question.",
+    "VAP is treated for 7 days; longer courses select resistance without benefit.",
+    "Acinetobacter in a tracheal aspirate without clinical pneumonia is colonisation; treating it breeds pan-resistance.",
+    "Know which carbapenemase each new agent covers: ceftazidime-avibactam does not cover NDM unless combined with aztreonam.",
+    "Daptomycin is inactivated by surfactant: never for pneumonia.",
+    "Hand-hygiene compliance is a ratio of actions to opportunities, not of people observed."
+  ],
+  "guidelines": [
+    { "name": "SHEA/IDSA/APIC: Strategies to prevent ventilator-associated pneumonia, ventilator-associated events, and nonventilator hospital-acquired pneumonia in acute-care hospitals: 2022 Update", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35589091/" },
+    { "name": "Surviving Sepsis Campaign 2026 (antimicrobial statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" },
+    { "name": "ISCCM Position Statement on the Management of Sepsis in Resource-limited Settings", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39234230/" }
+  ],
+  "videos": [
+    { "title": "WHO hand hygiene technique and Five Moments", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=WHO+hand+hygiene+technique+five+moments", "kind": "search" },
+    { "title": "Central line insertion bundle and CLABSI prevention", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=central+line+insertion+bundle+CLABSI+prevention", "kind": "search" },
+    { "title": "Antimicrobial stewardship in the ICU", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=antimicrobial+stewardship+ICU+lecture+India", "kind": "search" }
+  ],
+  "reading": [
+    "Kalil AC et al. Management of adults with hospital-acquired and ventilator-associated pneumonia: IDSA/ATS clinical practice guidelines. Clinical Infectious Diseases 2016",
+    "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes, and ICMR AMRSN annual reports (icmr.gov.in)",
+    "IDSA Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (idsociety.org)",
+    "WHO Guidelines on Hand Hygiene in Health Care and the WHO hand hygiene observation tool",
+    "Pronovost P et al. An intervention to decrease catheter-related bloodstream infections in the ICU. NEJM 2006"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you diagnose and treat ventilator-associated pneumonia?",
+      "framework": "Definition, clinical plus microbiological diagnosis and its limits, empirical therapy based on local flora, de-escalation and duration.",
+      "answer": [
+        "VAP is pneumonia developing more than 48 hours after intubation.",
+        "I suspect it with a new or progressive infiltrate plus at least two of fever, abnormal white count, purulent secretions and worsening oxygenation, and I use lung ultrasound to support the radiograph.",
+        "No single test is accurate, so before starting antibiotics I send a lower respiratory sample, an endotracheal aspirate or mini-BAL, for Gram stain and semi-quantitative or quantitative culture, with blood cultures.",
+        "I consider mimics: atelectasis, pulmonary oedema, ARDS, embolism, haemorrhage.",
+        "Empirical therapy follows our antibiogram: an anti-pseudomonal beta-lactam, with a second agent or a carbapenem-sparing or carbapenem-resistant regimen if the patient is in shock or has risk factors for MDR organisms, and MRSA cover only if colonised or prevalence is high.",
+        "I give loading doses and prolonged infusions and reassess at 48-72 hours with cultures: narrow to the organism, or stop if cultures are negative and the patient has improved.",
+        "Duration is 7 days for most, guided by clinical response and procalcitonin.",
+        "Alongside I reinforce the prevention bundle for the rest of the unit."
+      ],
+      "pitfalls": [
+        "Starting antibiotics without a culture.",
+        "Treating colonisation or giving 14-day courses by default."
+      ],
+      "followups": [
+        "What are ventilator-associated events?",
+        "What changed in the 2022 prevention guideline?",
+        "When would you use nebulised colistin?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A post-laparotomy patient in your ICU grows carbapenem-resistant Klebsiella pneumoniae from blood on day 9. How do you manage the patient and the unit?",
+      "framework": "Patient: source, susceptibility and mechanism, targeted drug, duration. Unit: isolation, screening, cleaning, stewardship review.",
+      "answer": [
+        "For the patient I first look for the source: intra-abdominal collection or leak, central line, urinary tract, lung; I arrange CT and remove or change the central line.",
+        "I ask the microbiologist for the carbapenemase type by molecular or phenotypic test and for sensitivities to ceftazidime-avibactam, aztreonam, polymyxins, fosfomycin, tigecycline and aminoglycosides.",
+        "If it is OXA-48-like or KPC I use ceftazidime-avibactam; if it is NDM, which is the commonest in India, ceftazidime-avibactam with aztreonam given together.",
+        "If those are unavailable I use a polymyxin-based combination with correct loading doses and renal monitoring.",
+        "Source control is as important as the drug; I repeat blood cultures and treat for 7-14 days from control according to response.",
+        "For the unit: contact precautions with a single room or cohorting and dedicated equipment and, if possible, staff; strict hand hygiene and enhanced environmental cleaning.",
+        "I inform infection control, and consider rectal screening of contacts if there is more than one case.",
+        "I review our carbapenem consumption and empirical policy with the stewardship team, because this is usually the outcome of selection pressure."
+      ],
+      "pitfalls": [
+        "Colistin monotherapy without a loading dose.",
+        "Using ceftazidime-avibactam alone for an NDM producer.",
+        "Ignoring source control and infection-control actions."
+      ],
+      "followups": [
+        "How does aztreonam overcome a metallo-beta-lactamase and why is avibactam needed?",
+        "How do you dose polymyxin B versus colistin?",
+        "What defines an outbreak?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you set up an antimicrobial stewardship programme for the ICUs of this institute?",
+      "framework": "Leadership and team, baseline data, interventions (core and supplementary), measurement, education, sustainability.",
+      "answer": [
+        "I would obtain a mandate from the Director and the hospital infection control committee, and form a team: clinician lead, clinical microbiologist, pharmacist, infection-control nurse and an intensivist from each unit.",
+        "Baseline: a point-prevalence survey of antibiotic use and a unit-specific antibiogram from the last year.",
+        "Write short local empirical guidelines for the common syndromes, built on our antibiogram and ICMR guidance, including tropical infections relevant to Meghalaya.",
+        "Core intervention in ICU: prospective audit and feedback on a twice-weekly stewardship round, with a 48-72 hour antibiotic time-out documented in the chart.",
+        "Pre-authorisation with a simple form for reserve agents such as colistin, ceftazidime-avibactam, carbapenems and echinocandins, valid for 72 hours pending culture review.",
+        "Supportive measures: culture before antibiotics, stop dates on every prescription, surgical prophylaxis capped at 24 hours, IV-to-oral switch, dose optimisation with prolonged infusions.",
+        "Measure days of therapy per 1000 patient-days, compliance with guidelines, de-escalation rate, MDR and C. difficile rates, and cost, and present them quarterly.",
+        "Teach residents and nurses, integrate with infection prevention and hand-hygiene audit, and report nationally through ICMR or NCDC surveillance networks."
+      ],
+      "pitfalls": [
+        "A restrictive policy without feedback or clinician ownership.",
+        "No baseline data or outcome metrics."
+      ],
+      "followups": [
+        "What is the AWaRe classification?",
+        "How do you handle a senior colleague who ignores the policy?",
+        "What role does procalcitonin play?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How do you conduct a hand-hygiene audit, and what are its limitations?",
+      "framework": "Standard (WHO Five Moments), method, calculation, feedback, limitations and complementary measures.",
+      "answer": [
+        "The standard is the WHO Five Moments for hand hygiene.",
+        "Trained auditors observe openly in 20-minute sessions at different times and shifts, using the WHO observation form.",
+        "They record each opportunity, the moment it corresponds to, the professional category, and whether rub, wash or nothing was done.",
+        "Compliance is actions divided by opportunities, reported overall, by moment and by staff group; I aim for at least 200 opportunities per unit per period.",
+        "Results are fed back promptly and visibly, with specific targets, for example 'before aseptic procedure' among doctors.",
+        "The main limitation is the Hawthorne effect, so figures overestimate true practice; others are observer variability and the small sample of total activity.",
+        "I therefore add alcohol-rub consumption per 1000 patient-days and occasional covert observation, and correlate with device-infection rates.",
+        "Audit is one part of the WHO multimodal strategy alongside availability of rub at the bedside, training, reminders and leadership."
+      ],
+      "pitfalls": [
+        "Counting people rather than opportunities.",
+        "Auditing without feedback."
+      ],
+      "followups": [
+        "When must you use soap and water rather than alcohol rub?",
+        "How long should each technique take?"
+      ]
+    }
+  ]
+}
