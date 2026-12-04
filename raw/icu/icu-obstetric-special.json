@@ -1,0 +1,245 @@
+{
+  "id": "icu-obstetric-special",
+  "domain": "icu",
+  "order": 13,
+  "title": "Critical illness in special groups: obstetric, immunocompromised, liver failure, pancreatitis, heat stroke, tetanus",
+  "priority": "should",
+  "summary": "Adapt ICU care to the pregnant patient and the immunocompromised host, and give structured management of acute liver failure, severe acute pancreatitis, heat stroke and tetanus, with burns cross-referenced.",
+  "highYield": [
+    "Obstetric ICU admissions are mostly **haemorrhage, hypertensive disorders and sepsis**. Normal pregnancy values: PaCO2 28-32 mmHg, bicarbonate 18-21 mmol/L, lower creatinine, raised fibrinogen; a 'normal' non-pregnant PaCO2 or creatinine is abnormal.",
+    "Eclampsia: **magnesium sulphate 4 g IV loading then 1 g/h** (or Pritchard IM regimen); monitor reflexes, respiratory rate and urine output; antidote calcium gluconate 1 g IV. Treat BP of 160/110 mmHg or more urgently (labetalol, nifedipine, hydralazine).",
+    "Maternal arrest: manual left uterine displacement from 20 weeks; resuscitative delivery by 5 minutes (AHA 2025).",
+    "Febrile neutropenia (neutrophils below 0.5 x 10^9/L with fever): anti-pseudomonal beta-lactam **within 1 hour**; think of fungi and Pneumocystis in prolonged immunosuppression; do not delay intubation after failed non-invasive support.",
+    "Acute liver failure: INR 1.5 or more with encephalopathy and no prior liver disease, within 26 weeks. Indian causes: hepatitis E and A, antituberculous drugs, rodenticide (yellow phosphorus), paracetamol. Give N-acetylcysteine, control cerebral oedema (sodium 145-155 mmol/L), early CRRT for ammonia, and refer for transplant by King's College criteria.",
+    "Acute pancreatitis: Revised Atlanta: mild, moderately severe (transient organ failure under 48 h or local complications), severe (**persistent organ failure over 48 h**). **WATERFALL (2022)**: aggressive fluids caused fluid overload without benefit.",
+    "Pancreatitis care (ACG 2024): moderate goal-directed lactated Ringer's, early oral or enteral feeding, no prophylactic antibiotics, ERCP only for cholangitis, step-up approach to infected necrosis with intervention delayed about 4 weeks.",
+    "Heat stroke: core above 40 °C with CNS dysfunction; cool fast (ice-water immersion, at least 0.15 °C/min per AHA 2025) to about 39 °C; antipyretics and dantrolene do not work.",
+    "Tetanus: tetanospasmin blocks inhibitory (GABA, glycine) release; treat with human tetanus immunoglobulin, wound debridement, metronidazole, benzodiazepines, magnesium, early tracheostomy and ventilation; immunise on recovery.",
+    "Burns (cross-refer): Parkland 2-4 mL/kg/%TBSA in 24 h, half in the first 8 h, titrated to urine 0.5 mL/kg/h; suspect inhalation injury and intubate early."
+  ],
+  "deep": [
+    {
+      "h": "Obstetric critical care",
+      "list": [
+        "Physiology that changes management: cardiac output up 40-50%, reduced SVR, aortocaval compression after 20 weeks, reduced FRC and raised oxygen consumption (rapid desaturation), airway oedema, delayed gastric emptying in labour, hypercoagulability, compensated respiratory alkalosis.",
+        "Targets: SpO2 95% or more (PaO2 above 70 mmHg) for fetal oxygenation; PaCO2 30-32 mmHg on the ventilator, avoiding both alkalosis (uterine vasoconstriction) and marked hypercapnia; left lateral tilt or displacement; MAP sufficient for placental flow, which has no autoregulation.",
+        "Recognition: modified obstetric early warning scores; in sepsis, pregnancy-adjusted thresholds.",
+        "Hypertensive disorders: severe pre-eclampsia, eclampsia, HELLP, posterior reversible encephalopathy, pulmonary oedema. Magnesium therapeutic range about 4-7 mEq/L (2-3.5 mmol/L); patellar reflex lost around 7-10 mEq/L; respiratory depression above about 12; reduce dose in renal impairment. Restrict fluids (about 80 mL/h) because pulmonary oedema is a leading cause of death. Definitive treatment is delivery.",
+        "Haemorrhage: early tranexamic acid 1 g (WOMAN trial: within 3 h), uterotonics, balanced transfusion, fibrinogen replacement when below 2 g/L, viscoelastic testing, surgical or radiological control. See obstetric anaesthesia domain.",
+        "Other entities: acute fatty liver of pregnancy (Swansea criteria; hypoglycaemia, coagulopathy; deliver), peripartum cardiomyopathy, amniotic fluid embolism (sudden collapse, hypoxia, coagulopathy; supportive, massive transfusion, consider ECMO), thrombotic microangiopathies, puerperal and group A streptococcal sepsis, pulmonary embolism.",
+        "Tropical infections are worse in pregnancy: hepatitis E (high maternal mortality from liver failure in the third trimester), falciparum malaria (hypoglycaemia, pulmonary oedema), scrub typhus (azithromycin), influenza, dengue.",
+        "Drugs: most ICU drugs can be used when maternal benefit is clear; avoid ACE inhibitors, warfarin in the first trimester and near term, tetracyclines, fluoroquinolones where alternatives exist. Imaging should not be withheld when indicated.",
+        "Team: obstetrician, neonatologist, intensivist and anaesthetist plan timing and mode of delivery; fetal monitoring from viability; antenatal steroids before 34 weeks; lactation support; thromboprophylaxis."
+      ]
+    },
+    {
+      "h": "The immunocompromised patient",
+      "table": {
+        "head": ["Defect", "Typical setting", "Characteristic pathogens"],
+        "rows": [
+          ["Neutropenia", "Chemotherapy, leukaemia, aplastic anaemia", "Gram-negative bacilli including Pseudomonas, staphylococci, streptococci; after 7-10 days Candida and Aspergillus"],
+          ["Cell-mediated", "HIV, steroids, transplant, lymphoma, biologics", "Pneumocystis, tuberculosis, CMV, herpes viruses, Cryptococcus, Nocardia, Toxoplasma, Strongyloides hyperinfection"],
+          ["Humoral / asplenia", "Myeloma, CLL, splenectomy, rituximab", "Encapsulated bacteria: pneumococcus, Haemophilus, meningococcus"],
+          ["Barrier", "Central lines, mucositis, burns", "Skin and gut flora, Candida"]
+        ]
+      },
+      "list": [
+        "Febrile neutropenia: single oral-equivalent temperature of 38.3 °C or sustained 38.0 °C for an hour. Cultures, then piperacillin-tazobactam, cefepime or a carbapenem according to local resistance, within the hour; add a glycopeptide for line infection, skin or soft tissue infection or shock; add empirical antifungal if fever persists 4-7 days; G-CSF in selected cases.",
+        "Respiratory failure: broad differential including infection, drug toxicity, fluid overload, haemorrhage and disease infiltration; early CT and bronchoscopy with lavage when safe; non-invasive tests (PCR, galactomannan, beta-D-glucan, urine antigens). Pneumocystis: co-trimoxazole 15-20 mg/kg/day of trimethoprim in divided doses for 21 days, with prednisolone if PaO2 is below 70 mmHg on air (established in HIV).",
+        "Oxygen strategy: HFNO did not reduce mortality compared with standard oxygen in the HIGH trial; failure of NIV followed by late intubation carries high mortality, so monitor closely and intubate in time.",
+        "Oncological emergencies: tumour lysis syndrome (hyperkalaemia, hyperphosphataemia, hyperuricaemia, AKI: hydration, rasburicase, dialysis), hyperleucocytosis, neutropenic enterocolitis, cytokine release and neurotoxicity after CAR-T therapy (tocilizumab, steroids), immune checkpoint inhibitor toxicities.",
+        "Steroid-treated patients: cover adrenal insufficiency with stress-dose hydrocortisone; screen for Strongyloides before high-dose steroids in endemic areas.",
+        "Outcomes for cancer patients in ICU have improved markedly; refusal on diagnosis alone is not justified. Use time-limited trials with clear review points.",
+        "Protective isolation, strict line care, and avoidance of rectal procedures in neutropenia."
+      ]
+    },
+    {
+      "h": "Acute liver failure",
+      "list": [
+        "Classification (O'Grady) by jaundice-to-encephalopathy interval: hyperacute under 7 days (paracetamol, hepatitis A and E; most cerebral oedema but best spontaneous survival), acute 8-28 days, subacute 5-12 weeks (least oedema, worst prognosis without transplant).",
+        "Investigations: paracetamol level, viral serology (A, B, E, also HSV), autoimmune markers, caeruloplasmin in the young, pregnancy test, ultrasound with Doppler for Budd-Chiari, drug and herbal history, arterial ammonia and lactate.",
+        "Specific therapy: N-acetylcysteine for paracetamol and, on trial evidence, for early-grade non-paracetamol failure; antivirals for hepatitis B and HSV; delivery for pregnancy-related failure; steroids for autoimmune hepatitis; silibinin or penicillin for Amanita.",
+        "Brain: encephalopathy grades I-IV (West Haven). Intubate at grade III. Risk of intracranial hypertension rises with arterial ammonia above about 150-200 micromol/L, young age, vasopressor need and renal failure. Measures: head-up, minimal stimulation, propofol sedation, normocapnia, **hypertonic saline to sodium 145-155 mmol/L**, mannitol for surges, temperature control avoiding fever, early **CRRT** to lower ammonia; avoid lactulose-induced bowel distension in advanced grades.",
+        "Circulation: vasodilated, high-output shock; fluids then noradrenaline; hydrocortisone for refractory hypotension. Renal: AKI is common; CRRT preferred to intermittent dialysis; citrate can be used with monitoring.",
+        "Coagulation: INR is a prognostic marker and overall haemostasis is rebalanced; do not correct routinely; treat bleeding or cover high-risk procedures guided by viscoelastic tests, fibrinogen and platelets. Give vitamin K once.",
+        "Metabolic: hourly glucose with dextrose infusion; phosphate, magnesium, potassium replacement; enteral nutrition with normal protein. Infection: low threshold for antibacterial and antifungal therapy; surveillance cultures.",
+        "Prognosis and transplant: King's College criteria (paracetamol: pH below 7.30, or INR above 6.5 with creatinine above 3.4 mg/dL and grade III-IV encephalopathy; non-paracetamol: INR above 6.5, or three of age under 10 or over 40, unfavourable aetiology, jaundice-to-encephalopathy over 7 days, INR above 3.5, bilirubin above 17.5 mg/dL). MELD and Clichy criteria are alternatives. Refer early; living-donor transplant is the usual route in India.",
+        "High-volume plasma exchange improved transplant-free survival in an RCT (Larsen 2016) and is recommended by EASL 2017 as an option; liver assist devices (MARS) have not shown survival benefit."
+      ]
+    },
+    {
+      "h": "Severe acute pancreatitis",
+      "list": [
+        "Diagnosis: two of three: typical pain, lipase or amylase more than three times the upper limit, characteristic imaging. Causes: gallstones, alcohol, hypertriglyceridaemia (above 1000 mg/dL), post-ERCP, drugs, hypercalcaemia, trauma.",
+        "Severity (Revised Atlanta 2012) uses the modified Marshall score for respiratory, cardiovascular and renal failure. Predictors at admission: persistent SIRS, BISAP 3 or more, rising urea and haematocrit, APACHE II. CT severity index is assessed after 72-96 h; early CT only for diagnostic doubt.",
+        "Fluids: **WATERFALL** (NEJM 2022) compared aggressive (20 mL/kg bolus then 3 mL/kg/h) with moderate (10 mL/kg bolus only if hypovolaemic, then 1.5 mL/kg/h) lactated Ringer's: no reduction in moderately severe or severe disease and fluid overload in 20.5% versus 6.3%. ACG 2024 recommends moderately aggressive, goal-directed resuscitation with lactated Ringer's and frequent reassessment in the first 24 h.",
+        "Analgesia: opioids are safe; epidural analgesia is an option in ICU.",
+        "Nutrition: oral feeding as soon as tolerated in mild disease; enteral tube feeding (gastric or jejunal) within 24-72 h in severe disease; parenteral only if enteral fails.",
+        "Antibiotics: no prophylaxis even with sterile necrosis; treat proven or strongly suspected infected necrosis (gas on CT, clinical deterioration after the first week, positive culture) with agents that penetrate necrosis.",
+        "Gallstone pancreatitis: ERCP within 24 h only with cholangitis; cholecystectomy on the same admission in mild disease.",
+        "Infected necrosis: **step-up approach** (PANTER 2010): antibiotics, percutaneous or endoscopic drainage, then minimally invasive necrosectomy if needed, deferring intervention to about 4 weeks when collections wall off. Endoscopic step-up is at least equivalent (TENSION).",
+        "Complications in ICU: ARDS, AKI, **abdominal compartment syndrome** (intra-abdominal pressure above 20 mmHg with new organ failure: sedation, relaxant, gastric and colonic decompression, negative fluid balance, percutaneous drainage, decompressive laparotomy last), haemorrhage from pseudoaneurysm (angio-embolisation), splanchnic venous thrombosis, hypocalcaemia, hyperglycaemia.",
+        "Hypertriglyceridaemic pancreatitis: insulin infusion; plasma exchange in selected severe cases."
+      ]
+    },
+    {
+      "h": "Heat stroke",
+      "list": [
+        "Definition: core temperature above 40 °C with central nervous system dysfunction (delirium, seizures, coma). **Classic** (elderly, chronic illness, heat waves, often anhidrotic) versus **exertional** (young labourers, soldiers, athletes; sweating, rhabdomyolysis, DIC). Heat-wave deaths are a recurring Indian public-health problem and state heat action plans exist.",
+        "Pathophysiology: thermoregulatory failure, direct cytotoxicity, gut barrier breakdown with endotoxaemia, systemic inflammation and coagulopathy.",
+        "Differential: sepsis and meningitis, cerebral malaria, thyroid storm, neuroleptic malignant and serotonin syndromes, malignant hyperthermia, anticholinergic or sympathomimetic poisoning, pontine haemorrhage.",
+        "Treatment is cooling first, tests second. **Ice- or cold-water immersion** is fastest (AHA 2025: reasonable to choose immersion at 1-5 °C and to cool at 0.15 °C/min or faster); where impractical use evaporative cooling (tepid water spray with fans), ice packs to neck, axillae and groins, cold IV fluid, cooling blankets. Stop active cooling at about 38.5-39 °C to avoid overshoot. Continuous core (rectal or oesophageal) temperature.",
+        "Control shivering and seizures with benzodiazepines; intubate if comatose.",
+        "No role for paracetamol, NSAIDs or dantrolene.",
+        "Organ support: cautious fluids guided by perfusion (classic heat stroke patients are often not very hypovolaemic); monitor creatine kinase, potassium, calcium, phosphate, liver enzymes (peak at 24-72 h), coagulation and renal function; treat rhabdomyolysis with fluids and early dialysis; DIC supportively.",
+        "Prognosis depends on the duration of hyperthermia; the 'cool first, transport second' rule applies in the field."
+      ]
+    },
+    {
+      "h": "Tetanus (and burns cross-reference)",
+      "list": [
+        "Clostridium tetani spores enter wounds; tetanospasmin travels retrogradely to inhibitory interneurons and cleaves synaptobrevin, blocking GABA and glycine release: rigidity, spasms and autonomic over-activity. Diagnosis is clinical: trismus, risus sardonicus, opisthotonus, spasms provoked by stimuli, clear sensorium. Incubation under 7 days and onset period under 48 h predict severity.",
+        "Severity (Ablett): I mild trismus without spasms; II moderate with short spasms and dysphagia; III severe with prolonged spasms and respiratory embarrassment; IV with autonomic instability.",
+        "Neutralise toxin: human tetanus immunoglobulin (WHO recommends 500 IU IM as a single dose; some protocols use 3000-6000 IU; equine antitoxin where human is unavailable). Intrathecal immunoglobulin has supportive trial data and is used in some centres.",
+        "Remove the source: wound debridement; **metronidazole** 500 mg 6-8 hourly for 7-10 days (preferred to penicillin, a GABA antagonist).",
+        "Control spasms: quiet dark room, benzodiazepines in large titrated doses (diazepam or midazolam infusion), **magnesium sulphate** (loading about 40 mg/kg then 2 g/h, titrated to loss of patellar reflex; Thwaites 2006 showed less need for other drugs and better autonomic control but no reduction in ventilation), baclofen; neuromuscular blockade with ventilation for severe disease.",
+        "Airway: early tracheostomy for grade III-IV because laryngospasm can be fatal and ventilation lasts weeks.",
+        "Autonomic storms (labile hypertension, tachycardia, arrhythmia, then hypotension and bradycardia): deep sedation, magnesium, morphine, dexmedetomidine or clonidine; avoid unopposed beta-blockade; short-acting agents only.",
+        "Supportive: high-calorie nutrition, thromboprophylaxis, pressure-area and bowel care. Disease does not confer immunity: start active immunisation before discharge. Neonatal and maternal tetanus have been eliminated as a public-health problem in India, but adult cases still occur in the unvaccinated.",
+        "Burns in ICU (see trauma and burns topic): fluid by Parkland or modified Brooke formula titrated to urine output, avoiding 'fluid creep'; inhalation injury (facial burns, soot, hoarseness, stridor: early intubation; carbon monoxide: 100% oxygen; cyanide: hydroxocobalamin); escharotomy for circumferential burns; early excision and grafting; hypermetabolism (nutrition, propranolol, temperature); no suxamethonium after 24-48 h; resistance to non-depolarising relaxants."
+      ]
+    }
+  ],
+  "pearls": [
+    "In pregnancy a PaCO2 of 40 mmHg is respiratory failure and a creatinine of 1.0 mg/dL is renal impairment.",
+    "Magnesium toxicity is monitored clinically with the patellar reflex; the antidote is calcium.",
+    "In acute liver failure do not chase the INR with plasma: it is your prognostic marker and the patient is usually not bleeding.",
+    "WATERFALL ended the era of 250-500 mL/h for every pancreatitis.",
+    "No prophylactic antibiotics in pancreatitis; delay, drain, debride for infected necrosis.",
+    "Heat stroke: the temperature and the time above it decide outcome; antipyretics are useless.",
+    "Tetanus patients are awake; sedate and treat pain. Penicillin is no longer first choice."
+  ],
+  "guidelines": [
+    { "name": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38857482/" },
+    { "name": "EASL Clinical Practical Guidelines on the management of acute (fulminant) liver failure", "year": "2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28417882/" },
+    { "name": "AHA Highlights of the 2025 Guidelines for CPR and ECC (pregnancy and hyperthermia sections)", "year": "2025", "url": "https://cpr.heart.org/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Resuscitation-Science/252500_Hghlghts_2025ECCGuidelines.pdf?sc_lang=en" },
+    { "name": "Surviving Sepsis Campaign 2026", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" }
+  ],
+  "videos": [
+    { "title": "Critical care of the obstetric patient", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=obstetric+critical+care+lecture+eclampsia+ICU+management", "kind": "search" },
+    { "title": "Acute liver failure ICU management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=acute+liver+failure+ICU+management+cerebral+oedema+lecture", "kind": "search" },
+    { "title": "Acute pancreatitis: WATERFALL trial and ACG 2024 guideline", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=acute+pancreatitis+WATERFALL+trial+ACG+2024+guideline", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia, chapters on hypertensive disorders, haemorrhage and the critically ill parturient",
+    "de-Madaria E et al. Aggressive or moderate fluid resuscitation in acute pancreatitis (WATERFALL). NEJM 2022",
+    "StatPearls (NCBI Bookshelf): Heat Stroke; Tetanus; Acute Liver Failure; Neutropenic Fever",
+    "BJA Education: management of acute liver failure in critical care; tetanus; the critically ill obstetric patient",
+    "WHO technical note: current recommendations for treatment of tetanus during humanitarian emergencies"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 26-year-old primigravida at 35 weeks is admitted to your ICU after two seizures, BP 180/115, platelets 60,000 and SpO2 90% on oxygen. How do you manage her?",
+      "framework": "Diagnosis (eclampsia with HELLP and pulmonary oedema), simultaneous seizure prophylaxis, BP control, respiratory support, delivery planning, postpartum ICU care.",
+      "answer": [
+        "This is eclampsia with probable HELLP syndrome and pulmonary oedema; the priorities are to stop further seizures, control blood pressure, oxygenate and deliver.",
+        "Left lateral position, oxygen, monitoring and two cannulae; bloods for full count, liver enzymes, LDH, creatinine, coagulation, group and cross-match.",
+        "Magnesium sulphate 4 g IV over 10-15 minutes, then 1 g/h, with hourly patellar reflexes, respiratory rate and urine output, and calcium gluconate at the bedside; I reduce the dose if urine output is low.",
+        "Blood pressure: labetalol 20 mg IV in escalating doses or oral nifedipine, aiming for below 160/110 and around 140-150/90-100 without abrupt falls; an arterial line.",
+        "Hypoxia: sit her up, restrict fluids to about 80 mL/h, give furosemide, and use CPAP; if intubation is needed I anticipate a difficult oedematous airway, blunt the pressor response with opioid or labetalol, and remember magnesium potentiates relaxants.",
+        "I do a bedside ultrasound of lungs and heart, and exclude other causes of seizures if there are focal signs or no recovery, with CT.",
+        "Delivery after stabilisation, decided with the obstetrician; with platelets of 60,000 and seizures I would favour general anaesthesia for caesarean section, with platelets available, and neonatology present.",
+        "Postpartum she stays in ICU: magnesium for 24 hours, strict fluid balance, watch for worsening HELLP, renal failure, haemorrhage and PRES, and start thromboprophylaxis when safe."
+      ],
+      "pitfalls": [
+        "Diazepam instead of magnesium as first line.",
+        "Fluid loading an oliguric pre-eclamptic patient.",
+        "Forgetting the pressor response at laryngoscopy."
+      ],
+      "followups": [
+        "How do you recognise and treat magnesium toxicity?",
+        "What platelet count do you accept for neuraxial block?",
+        "How do you differentiate HELLP from acute fatty liver and TTP?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "A 22-year-old on antituberculous therapy develops jaundice and becomes drowsy with an INR of 4. Outline your ICU management.",
+      "framework": "Confirm acute liver failure and cause, stop the drug, organ-by-organ support with emphasis on brain, prognostic criteria and transplant referral.",
+      "answer": [
+        "This is acute liver failure from drug-induced liver injury, an unfavourable aetiology; I stop all hepatotoxic drugs and discuss a liver-safe antituberculous regimen later.",
+        "I exclude other causes: viral serology including hepatitis E, paracetamol level, autoimmune screen, ultrasound.",
+        "I start N-acetylcysteine, which improves transplant-free survival in early-grade non-paracetamol failure.",
+        "Brain: I grade encephalopathy, nurse head-up in a quiet room, and intubate at grade III with propofol sedation; I measure arterial ammonia, start hypertonic saline to a sodium of 145-155, keep PaCO2 normal, treat fever, and start CRRT early if ammonia is above about 150 micromol/L or there is renal failure.",
+        "Circulation and kidneys: fluids and noradrenaline for vasodilatory shock, avoid nephrotoxins.",
+        "Coagulation: one dose of vitamin K; no plasma unless bleeding or for a high-risk procedure, because INR is my prognostic marker.",
+        "Metabolic and infection: hourly glucose with dextrose infusion, phosphate replacement, enteral feeding, surveillance cultures and a low threshold for antibiotics and antifungals.",
+        "I apply King's College non-paracetamol criteria daily and contact a transplant centre on day one; plasma exchange is a bridging option. I speak to the family early about the seriousness and about living donation."
+      ],
+      "pitfalls": [
+        "Correcting INR with FFP routinely.",
+        "Late transplant referral.",
+        "Sedating a grade II patient with benzodiazepines."
+      ],
+      "followups": [
+        "What are the King's College criteria?",
+        "How do you treat a surge of intracranial pressure?",
+        "Which antituberculous drugs can be continued?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "How has fluid management in acute pancreatitis changed, and what else does the ACG 2024 guideline recommend?",
+      "framework": "Old practice, WATERFALL design and result, current fluid advice, then the other headline recommendations.",
+      "answer": [
+        "For years the teaching was early aggressive hydration, 250-500 mL/h, on the theory that it preserved pancreatic microcirculation.",
+        "WATERFALL in 2022 randomised patients to aggressive lactated Ringer's, a 20 mL/kg bolus then 3 mL/kg/h, or moderate, 1.5 mL/kg/h with a bolus only if hypovolaemic.",
+        "It was stopped early: fluid overload occurred in about 20% versus 6%, with no reduction in moderately severe or severe pancreatitis.",
+        "The ACG 2024 guideline therefore advises moderately aggressive, goal-directed fluid with lactated Ringer's, reassessed frequently against heart rate, urine output, urea and haematocrit, especially in the first 24 hours.",
+        "It recommends early oral feeding within 24-48 hours as tolerated, and enteral rather than parenteral nutrition in severe disease.",
+        "No prophylactic antibiotics in severe or necrotising pancreatitis; antibiotics only for infected necrosis or extra-pancreatic infection.",
+        "ERCP early only when cholangitis coexists; same-admission cholecystectomy for mild gallstone pancreatitis.",
+        "For infected necrosis, delay intervention to about four weeks when possible and use a minimally invasive step-up approach."
+      ],
+      "pitfalls": [
+        "Still advocating 5-10 L in the first day.",
+        "Recommending prophylactic carbapenems."
+      ],
+      "followups": [
+        "How do you diagnose and manage abdominal compartment syndrome?",
+        "Why lactated Ringer's rather than saline?",
+        "When would you CT the patient?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 35-year-old construction worker is brought in May, comatose, with a rectal temperature of 41.8 °C, hot skin and a heart rate of 150. What do you do in the first hour?",
+      "framework": "Diagnosis and differential in one line, immediate cooling method and target, airway and seizures, fluids and tests, what to avoid, complications to anticipate.",
+      "answer": [
+        "This is exertional heat stroke until proved otherwise; the single determinant of outcome is how fast I bring the core temperature down.",
+        "I start cooling immediately, before investigations: if a tub is available, immersion in ice-water up to the neck with continuous rectal temperature; otherwise strip him, spray with tepid water under strong fans, pack ice to neck, axillae and groins, and run cold IV crystalloid.",
+        "I aim for at least 0.15 °C a minute and stop active cooling at about 39 °C to avoid overshoot.",
+        "Airway: he is comatose, so I intubate, using rocuronium rather than suxamethonium because of likely rhabdomyolysis and hyperkalaemia; benzodiazepines for seizures and shivering.",
+        "Fluids: 1-2 L of crystalloid guided by perfusion and ultrasound, then titrated; urinary catheter.",
+        "Bloods: glucose, electrolytes, creatine kinase, renal and liver function, coagulation, lactate, blood gas, malaria test and cultures because sepsis and cerebral malaria are the main mimics; CT head if no rapid recovery with cooling.",
+        "I do not give paracetamol, NSAIDs or dantrolene.",
+        "In ICU I anticipate rhabdomyolysis with AKI, DIC, liver injury peaking at 48-72 hours, and ARDS, and I notify the authorities if this is part of a heat-wave cluster."
+      ],
+      "pitfalls": [
+        "Delaying cooling for CT or lumbar puncture.",
+        "Antipyretics.",
+        "Suxamethonium."
+      ],
+      "followups": [
+        "How do you distinguish heat stroke from neuroleptic malignant syndrome?",
+        "What is the evidence base for immersion cooling?",
+        "How would you prepare the hospital for a heat wave?"
+      ]
+    }
+  ]
+}
