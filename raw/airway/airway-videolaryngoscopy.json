@@ -21,12 +21,42 @@
     {
       "h": "Classification and how each design works",
       "table": {
-        "head": ["Design", "Examples", "How the view is obtained", "Tube delivery", "Best use"],
+        "head": [
+          "Design",
+          "Examples",
+          "How the view is obtained",
+          "Tube delivery",
+          "Best use"
+        ],
         "rows": [
-          ["Macintosh-type (standard geometry)", "C-MAC with Macintosh blade, McGrath MAC, GlideScope with Mac-style blade, several low-cost Indian and imported devices", "Tongue displaced to the left and tissues lifted as in direct laryngoscopy; camera near the tip adds a wider angle of view. Both a direct line of sight and a screen view are available", "As for direct laryngoscopy; bougie or stylet optional", "Routine first-line use; teaching; first choice when blood or secretions threaten the camera because a direct view remains"],
-          ["Hyperangulated (acute-angle)", "GlideScope LoPro, C-MAC D-Blade, McGrath X-blade", "Blade follows the curve of the tongue with a distal angulation of about 60 degrees; the camera looks 'around the corner'. No direct line of sight", "Requires a stylet shaped to the blade, a bougie or a flexible scope", "Predicted or encountered difficult laryngoscopy: limited neck extension, anterior larynx, cervical spine immobilisation"],
-          ["Channelled", "Airtraq (optical, with optional camera), King Vision channelled blade, Pentax Airway Scope", "Anatomically shaped blade placed in the midline; the glottis is centred on the target", "Tube preloaded in a guiding channel and advanced towards the centred glottis", "Limited neck movement; operators with less experience; needs more mouth opening because of blade bulk"],
-          ["Optical and video stylets (related devices)", "Bonfils, Shikani, C-MAC video stylet", "Rigid or semi-rigid stylet with the tube loaded over it, passed in the midline or retromolar", "Tube railroaded off the stylet", "Limited mouth opening; adjunct to a videolaryngoscope"]
+          [
+            "Macintosh-type (standard geometry)",
+            "C-MAC with Macintosh blade, McGrath MAC, GlideScope with Mac-style blade, several low-cost Indian and imported devices",
+            "Tongue displaced to the left and tissues lifted as in direct laryngoscopy; camera near the tip adds a wider angle of view. Both a direct line of sight and a screen view are available",
+            "As for direct laryngoscopy; bougie or stylet optional",
+            "Routine first-line use; teaching; first choice when blood or secretions threaten the camera because a direct view remains"
+          ],
+          [
+            "Hyperangulated (acute-angle)",
+            "GlideScope LoPro, C-MAC D-Blade, McGrath X-blade",
+            "Blade follows the curve of the tongue with a distal angulation of about 60 degrees; the camera looks 'around the corner'. No direct line of sight",
+            "Requires a stylet shaped to the blade, a bougie or a flexible scope",
+            "Predicted or encountered difficult laryngoscopy: limited neck extension, anterior larynx, cervical spine immobilisation"
+          ],
+          [
+            "Channelled",
+            "Airtraq (optical, with optional camera), King Vision channelled blade, Pentax Airway Scope",
+            "Anatomically shaped blade placed in the midline; the glottis is centred on the target",
+            "Tube preloaded in a guiding channel and advanced towards the centred glottis",
+            "Limited neck movement; operators with less experience; needs more mouth opening because of blade bulk"
+          ],
+          [
+            "Optical and video stylets (related devices)",
+            "Bonfils, Shikani, C-MAC video stylet",
+            "Rigid or semi-rigid stylet with the tube loaded over it, passed in the midline or retromolar",
+            "Tube railroaded off the stylet",
+            "Limited mouth opening; adjunct to a videolaryngoscope"
+          ]
         ]
       },
       "list": [
@@ -50,13 +80,37 @@
     {
       "h": "The evidence",
       "table": {
-        "head": ["Study", "Population", "Main result"],
+        "head": [
+          "Study",
+          "Population",
+          "Main result"
+        ],
         "rows": [
-          ["Cochrane review, Hansel et al. 2022 (update of Lewis 2016)", "222 randomised and quasi-randomised studies, adults in any setting, about 26,000 participants", "Compared with direct laryngoscopy, Macintosh-type, hyperangulated and channelled VL each reduced failed intubation (relative risks of roughly 0.4 to 0.5) and improved glottic view; hyperangulated reduced oesophageal intubation; Macintosh-type and channelled reduced hypoxaemia; first-attempt success was higher. Conclusion: VL likely provides a safer risk profile for all adults undergoing intubation"],
-          ["DEVICE, Prekker et al., NEJM 2023", "1,417 critically ill adults, 17 emergency departments and ICUs in the USA; mostly Macintosh-type and hyperangulated VL", "First-attempt success 85.1% versus 70.8%; benefit greatest in less experienced operators; not powered for complications"],
-          ["MACMAN, Lascarrou et al., JAMA 2017", "371 ICU patients in France; McGrath MAC versus Macintosh; mostly non-expert operators", "No difference in first-pass success (about 68% versus 70%); more severe life-threatening complications with VL in a post-hoc analysis. Shows that a better view without tube-delivery skill does not help"],
-          ["Ruetzler et al., JAMA 2024", "Cluster-randomised crossover in operating theatres at one US centre; hyperangulated VL versus direct laryngoscopy for elective surgery", "Fewer patients needed more than one attempt with VL (about 1.7% versus 7.6%)"],
-          ["Garcia-Marcinkiewicz et al., Lancet 2020", "Infants in theatre; standard-blade VL versus direct laryngoscopy", "Higher first-attempt success with VL (about 93% versus 88%) and fewer oesophageal intubations. Cross-refer to paediatric airway"]
+          [
+            "Cochrane review, Hansel et al. 2022 (update of Lewis 2016)",
+            "222 randomised and quasi-randomised studies, adults in any setting, about 26,000 participants",
+            "Compared with direct laryngoscopy, Macintosh-type, hyperangulated and channelled VL each reduced failed intubation (relative risks of roughly 0.4 to 0.5) and improved glottic view; hyperangulated reduced oesophageal intubation; Macintosh-type and channelled reduced hypoxaemia; first-attempt success was higher. Conclusion: VL likely provides a safer risk profile for all adults undergoing intubation"
+          ],
+          [
+            "DEVICE, Prekker et al., NEJM 2023",
+            "1,417 critically ill adults, 17 emergency departments and ICUs in the USA; mostly Macintosh-type and hyperangulated VL",
+            "First-attempt success 85.1% versus 70.8%; benefit greatest in less experienced operators; not powered for complications"
+          ],
+          [
+            "MACMAN, Lascarrou et al., JAMA 2017",
+            "371 ICU patients in France; McGrath MAC versus Macintosh; mostly non-expert operators",
+            "No difference in first-pass success (about 68% versus 70%); more severe life-threatening complications with VL in a post-hoc analysis. Shows that a better view without tube-delivery skill does not help"
+          ],
+          [
+            "Ruetzler et al., JAMA 2024",
+            "Cluster-randomised crossover in operating theatres at one US centre; hyperangulated VL versus direct laryngoscopy for elective surgery",
+            "Fewer patients needed more than one attempt with VL (about 1.7% versus 7.6%)"
+          ],
+          [
+            "Garcia-Marcinkiewicz et al., Lancet 2020",
+            "Infants in theatre; standard-blade VL versus direct laryngoscopy",
+            "Higher first-attempt success with VL (about 93% versus 88%) and fewer oesophageal intubations. Cross-refer to paediatric airway"
+          ]
         ]
       },
       "p": [
@@ -66,14 +120,35 @@
     {
       "h": "The universal videolaryngoscopy debate",
       "table": {
-        "head": ["For universal VL", "Against, or cautions"],
+        "head": [
+          "For universal VL",
+          "Against, or cautions"
+        ],
         "rows": [
-          ["Consistent reduction in failed intubation and oesophageal intubation; most difficult airways are unanticipated, so selective use misses them", "Number needed to treat is large in elective low-risk patients; cost per intubation is higher"],
-          ["Shared view improves teaching, supervision and assistant performance", "Risk of losing direct laryngoscopy skill for when the device fails or is unavailable"],
-          ["Familiarity from daily use makes the device effective when it is really needed; occasional use performs poorly (MACMAN)", "Hyperangulated blades as routine may prolong tube delivery and cause palatal injury if technique is poor"],
-          ["Supports the two-point check and documentation by image capture", "Reprocessing, battery, screen and supply-chain dependence; environmental cost of single-use blades"],
-          ["Hospitals that adopted universal VL report fewer difficult airway escalations", "Observational, before-and-after data with confounding"],
-          ["Guideline support: DAS 2025, AIDAA 2025; ASA 2022 and CAFG 2021 favour VL when difficulty is predicted", "Guidelines acknowledge resource limits; 'whenever possible' and 'where expertise is available'"]
+          [
+            "Consistent reduction in failed intubation and oesophageal intubation; most difficult airways are unanticipated, so selective use misses them",
+            "Number needed to treat is large in elective low-risk patients; cost per intubation is higher"
+          ],
+          [
+            "Shared view improves teaching, supervision and assistant performance",
+            "Risk of losing direct laryngoscopy skill for when the device fails or is unavailable"
+          ],
+          [
+            "Familiarity from daily use makes the device effective when it is really needed; occasional use performs poorly (MACMAN)",
+            "Hyperangulated blades as routine may prolong tube delivery and cause palatal injury if technique is poor"
+          ],
+          [
+            "Supports the two-point check and documentation by image capture",
+            "Reprocessing, battery, screen and supply-chain dependence; environmental cost of single-use blades"
+          ],
+          [
+            "Hospitals that adopted universal VL report fewer difficult airway escalations",
+            "Observational, before-and-after data with confounding"
+          ],
+          [
+            "Guideline support: DAS 2025, AIDAA 2025; ASA 2022 and CAFG 2021 favour VL when difficulty is predicted",
+            "Guidelines acknowledge resource limits; 'whenever possible' and 'where expertise is available'"
+          ]
         ]
       },
       "p": [
@@ -125,21 +200,51 @@
     "For the de-skilling question, the answer is a Macintosh-type videolaryngoscope used to teach direct laryngoscopy."
   ],
   "guidelines": [
-    { "name": "Cochrane review: Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation (Hansel et al.), PubMed record", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35373840/" },
-    { "name": "DEVICE trial: Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (NEJM)", "year": "2023", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2301601" },
-    { "name": "Difficult Airway Society 2025 guidelines (videolaryngoscope first-line; stylet or bougie with hyperangulated blades)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
-    { "name": "All India Difficult Airway Association 2025 adult guideline (videolaryngoscopy: class 1, level A)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
-    { "name": "DAS and partner societies: airway management in patients with suspected or confirmed cervical spine injury", "year": "2024", "url": "https://das.uk.com/guidelines/cervical-spine-injury/" }
+    {
+      "name": "Cochrane review: Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation (Hansel et al.), PubMed record",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35373840/"
+    },
+    {
+      "name": "DEVICE trial: Video versus Direct Laryngoscopy for Tracheal Intubation of Critically Ill Adults (NEJM)",
+      "year": "2023",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2301601"
+    },
+    {
+      "name": "Difficult Airway Society 2025 guidelines (videolaryngoscope first-line; stylet or bougie with hyperangulated blades)",
+      "year": "2025",
+      "url": "https://das.uk.com/guidelines/das_intubation_guidelines/"
+    },
+    {
+      "name": "All India Difficult Airway Association 2025 adult guideline (videolaryngoscopy: class 1, level A)",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/"
+    },
+    {
+      "name": "DAS and partner societies: airway management in patients with suspected or confirmed cervical spine injury",
+      "year": "2024",
+      "url": "https://das.uk.com/guidelines/cervical-spine-injury/"
+    }
   ],
   "videos": [
-    { "title": "Hyperangulated videolaryngoscopy technique and stylet shaping (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=hyperangulated+videolaryngoscopy+technique+stylet+tube+delivery", "kind": "search" },
-    { "title": "Videolaryngoscope types Macintosh hyperangulated channelled explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=videolaryngoscope+types+Macintosh+hyperangulated+channelled+anaesthesia", "kind": "search" }
+    {
+      "title": "Hyperangulated videolaryngoscopy technique and stylet shaping (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=hyperangulated+videolaryngoscopy+technique+stylet+tube+delivery",
+      "kind": "search"
+    },
+    {
+      "title": "Videolaryngoscope types Macintosh hyperangulated channelled explained (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=videolaryngoscope+types+Macintosh+hyperangulated+channelled+anaesthesia",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Hansel J, Rogers AM, Lewis SR, Cook TM, Smith AF. Videolaryngoscopy versus direct laryngoscopy for adults undergoing tracheal intubation. Cochrane Database Syst Rev 2022; summary also in Br J Anaesth 2022",
     "Prekker ME, Driver BE, Trent SA, et al. Video versus direct laryngoscopy for tracheal intubation of critically ill adults (DEVICE). N Engl J Med 2023",
     "Lascarrou JB, et al. Video laryngoscopy vs direct laryngoscopy on successful first-pass orotracheal intubation among ICU patients (MACMAN). JAMA 2017",
-    "Kohse EK, et al. A model to predict difficult airway alerts after videolaryngoscopy in adults with anticipated difficult airways: the VIDIAC score. Anaesthesia 2022",
+    "Kohse EK, et al. The VIDIAC score for classifying difficulty of videolaryngoscopic intubation. Anaesthesia 2022",
     "BJA Education: Videolaryngoscopy (review article)",
     "Hagberg and Benumof's Airway Management, chapter on video laryngoscopes"
   ],

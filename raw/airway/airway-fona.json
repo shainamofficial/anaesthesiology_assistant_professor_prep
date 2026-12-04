@@ -53,15 +53,47 @@
     {
       "h": "Variants and other surgical techniques",
       "table": {
-        "head": ["Technique", "Description", "Comment"],
+        "head": [
+          "Technique",
+          "Description",
+          "Comment"
+        ],
         "rows": [
-          ["Stab-twist-bougie-tube (AIDAA 2025)", "Laryngeal handshake; horizontal stab through skin and membrane; rotate blade 90 degrees caudally; pull towards the operator; bougie 7 to 10 cm; size 6 cuffed tube until the cuff just disappears", "Same principle as DAS; chosen for universally available equipment"],
-          ["Scalpel-finger-bougie (vertical incision)", "Vertical incision, finger dissection and palpation of the membrane, then stab and bougie", "For impalpable anatomy; now the DAS 2025 default"],
-          ["Rapid four-step technique (Brofeldt)", "Palpate; horizontal stab; caudal traction on the cricoid with a tracheal hook; intubate", "Fast; needs a hook; risk of cricoid injury"],
-          ["Standard open cricothyroidotomy", "Vertical skin incision, horizontal membrane incision, tracheal hook and dilator, tracheostomy tube", "Surgical teaching; slower; more instruments"],
-          ["Seldinger kits (for example Melker)", "Needle, wire, dilator and cuffed airway over the wire", "Familiar to anaesthetists but slower with more steps and more failure in studies; wire kinking"],
-          ["Cannula-over-trocar wide-bore kits (for example Quicktrach)", "Preassembled device inserted in one movement, 4 mm or larger internal diameter, some cuffed", "Allows conventional ventilation; force required risks posterior wall injury; cost and availability"],
-          ["Emergency tracheostomy", "Surgical airway below the cricoid", "Slower and more vascular; reserved for surgeons, laryngeal pathology or trauma at the cricothyroid level, and small children"]
+          [
+            "Stab-twist-bougie-tube (AIDAA 2025)",
+            "Laryngeal handshake; horizontal stab through skin and membrane; rotate blade 90 degrees caudally; pull towards the operator; bougie 7 to 10 cm; size 6 cuffed tube until the cuff just disappears",
+            "Same principle as DAS; chosen for universally available equipment"
+          ],
+          [
+            "Scalpel-finger-bougie (vertical incision)",
+            "Vertical incision, finger dissection and palpation of the membrane, then stab and bougie",
+            "For impalpable anatomy; now the DAS 2025 default"
+          ],
+          [
+            "Rapid four-step technique (Brofeldt)",
+            "Palpate; horizontal stab; caudal traction on the cricoid with a tracheal hook; intubate",
+            "Fast; needs a hook; risk of cricoid injury"
+          ],
+          [
+            "Standard open cricothyroidotomy",
+            "Vertical skin incision, horizontal membrane incision, tracheal hook and dilator, tracheostomy tube",
+            "Surgical teaching; slower; more instruments"
+          ],
+          [
+            "Seldinger kits (for example Melker)",
+            "Needle, wire, dilator and cuffed airway over the wire",
+            "Familiar to anaesthetists but slower with more steps and more failure in studies; wire kinking"
+          ],
+          [
+            "Cannula-over-trocar wide-bore kits (for example Quicktrach)",
+            "Preassembled device inserted in one movement, 4 mm or larger internal diameter, some cuffed",
+            "Allows conventional ventilation; force required risks posterior wall injury; cost and availability"
+          ],
+          [
+            "Emergency tracheostomy",
+            "Surgical airway below the cricoid",
+            "Slower and more vascular; reserved for surgeons, laryngeal pathology or trauma at the cricothyroid level, and small children"
+          ]
         ]
       },
       "list": [
@@ -135,21 +167,59 @@
     "DAS 2025 default is a vertical incision unless the membrane was identified beforehand; AIDAA 2025 describes a horizontal stab after a laryngeal handshake. Know both.",
     "Full neuromuscular block before eFONA; after sugammadex, rocuronium will not work.",
     "Cannula techniques oxygenate through the cannula but exhale through the upper airway; complete obstruction plus jet ventilation equals barotrauma.",
-    "Ultrasound marks the membrane before induction; it has no place once CICO is declared.",
-    "Do not offer scalpel-bougie-tube for a 2-year-old."
+    "Ultrasound marks the membrane before induction; it has no place once CICO is declared."
   ],
   "guidelines": [
-    { "name": "Difficult Airway Society 2025 guidelines (Plan D: emergency front-of-neck airway)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
-    { "name": "All India Difficult Airway Association 2025 adult guideline (complete ventilation failure and emergency cricothyroidotomy)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
-    { "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (emergency invasive airway options)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
-    { "name": "Canadian Airway Focus Group recommendations, Part 1: the unconscious patient (emergency front-of-neck access)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/" },
-    { "name": "APA/DAS paediatric difficult airway guidelines (CICO in children aged 1 to 8 years)", "year": "2015", "url": "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/" },
-    { "name": "NAP4 report (emergency surgical airway findings)", "year": "2011", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap4-major-complications-airway-management" }
+    {
+      "name": "Difficult Airway Society 2025 guidelines (Plan D: emergency front-of-neck airway)",
+      "year": "2025",
+      "url": "https://das.uk.com/guidelines/das_intubation_guidelines/"
+    },
+    {
+      "name": "All India Difficult Airway Association 2025 adult guideline (complete ventilation failure and emergency cricothyroidotomy)",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/"
+    },
+    {
+      "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (emergency invasive airway options)",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/"
+    },
+    {
+      "name": "Canadian Airway Focus Group recommendations, Part 1: the unconscious patient (emergency front-of-neck access)",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+    },
+    {
+      "name": "APA/DAS paediatric difficult airway guidelines (CICO in children aged 1 to 8 years)",
+      "year": "2015",
+      "url": "https://das.uk.com/guidelines/paediatric-difficult-airway-guidelines/"
+    },
+    {
+      "name": "NAP4 report (emergency surgical airway findings)",
+      "year": "2011",
+      "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap4-major-complications-airway-management"
+    }
   ],
   "videos": [
-    { "title": "DAS scalpel-bougie-tube cricothyroidotomy demonstration (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+scalpel+bougie+tube+cricothyroidotomy+demonstration", "kind": "search" },
-    { "title": "Ultrasound identification of the cricothyroid membrane: TACA and string of pearls (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+cricothyroid+membrane+TACA+string+of+pearls+Kristensen", "kind": "search" },
-    { "title": "Low-cost cricothyroidotomy trainer / sheep trachea workshop (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=low+cost+cricothyroidotomy+trainer+sheep+trachea+workshop", "kind": "search" }
+    {
+      "title": "DAS scalpel-bougie-tube cricothyroidotomy demonstration (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=DAS+scalpel+bougie+tube+cricothyroidotomy+demonstration",
+      "kind": "search"
+    },
+    {
+      "title": "Ultrasound identification of the cricothyroid membrane: TACA and string of pearls (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=ultrasound+cricothyroid+membrane+TACA+string+of+pearls+Kristensen",
+      "kind": "search"
+    },
+    {
+      "title": "Low-cost cricothyroidotomy trainer / sheep trachea workshop (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=low+cost+cricothyroidotomy+trainer+sheep+trachea+workshop",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Ahmad I, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. Br J Anaesth 2026; 136: 283-307 (Plan D and supplementary eFONA techniques)",

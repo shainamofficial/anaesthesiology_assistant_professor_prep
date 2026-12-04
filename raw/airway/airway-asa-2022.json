@@ -53,21 +53,41 @@
     {
       "h": "The adult algorithm after induction",
       "table": {
-        "head": ["Situation", "ASA 2022 guidance"],
+        "head": [
+          "Situation",
+          "ASA 2022 guidance"
+        ],
         "rows": [
-          ["Awake pathway", "Awake intubation by flexible scope, videolaryngoscope or other technique; if it fails, options are to postpone, use an alternative approach, or perform an awake or emergency invasive airway"],
-          ["Intubation attempt after induction succeeds", "Confirm with capnography or end-tidal CO2"],
-          ["Intubation fails, ventilation adequate (non-emergency pathway)", "Call for help or consider it; choose among alternative approaches: videolaryngoscope, different blade, supraglottic airway, flexible scope, introducer, lighted stylet, combinations (for example flexible intubation through a supraglottic airway); limit attempts; consider awakening; reassess ventilation after each attempt"],
-          ["Ventilation becomes or is inadequate (emergency pathway)", "Call for help; optimise oxygenation; attempt facemask, supraglottic airway and intubation as appropriate while equipment and a competent operator for the invasive airway are assembled"],
-          ["Cannot intubate, cannot ventilate", "Emergency invasive airway without delay"],
-          ["After any difficult airway", "Extubation strategy, steroid or adrenaline for oedema as indicated, documentation and patient information"]
+          [
+            "Awake pathway",
+            "Awake intubation by flexible scope, videolaryngoscope or other technique; if it fails, options are to postpone, use an alternative approach, or perform an awake or emergency invasive airway"
+          ],
+          [
+            "Intubation attempt after induction succeeds",
+            "Confirm with capnography or end-tidal CO2"
+          ],
+          [
+            "Intubation fails, ventilation adequate (non-emergency pathway)",
+            "Call for help or consider it; choose among alternative approaches: videolaryngoscope, different blade, supraglottic airway, flexible scope, introducer, lighted stylet, combinations (for example flexible intubation through a supraglottic airway); limit attempts; consider awakening; reassess ventilation after each attempt"
+          ],
+          [
+            "Ventilation becomes or is inadequate (emergency pathway)",
+            "Call for help; optimise oxygenation; attempt facemask, supraglottic airway and intubation as appropriate while equipment and a competent operator for the invasive airway are assembled"
+          ],
+          [
+            "Cannot intubate, cannot ventilate",
+            "Emergency invasive airway without delay"
+          ],
+          [
+            "After any difficult airway",
+            "Extubation strategy, steroid or adrenaline for oedema as indicated, documentation and patient information"
+          ]
         ]
       },
       "list": [
         "The algorithm repeatedly instructs: **limit attempts** at intubation and supraglottic insertion, **be aware of time passing and of saturation**, and move on.",
         "Invasive airway options are listed without a single preferred technique: surgical cricothyrotomy (for example scalpel-bougie-tube), needle cricothyrotomy with a **pressure-regulated** device, large-bore cannula cricothyrotomy, or surgical tracheostomy. Retrograde wire intubation and percutaneous tracheostomy are options in elective settings. It should be done by the person most trained in the technique.",
-        "Rigid bronchoscopy and extracorporeal membrane oxygenation are named as rescue or pre-emptive alternatives where available, for example in central airway obstruction.",
-        "Neuromuscular block: the guideline does not mandate testing mask ventilation first; it notes that sugammadex availability should be considered when rocuronium is used."
+        "Rigid bronchoscopy and extracorporeal membrane oxygenation are named as rescue or pre-emptive alternatives where available, for example in central airway obstruction."
       ]
     },
     {
@@ -100,19 +120,91 @@
     {
       "h": "Side-by-side comparison",
       "table": {
-        "head": ["Feature", "DAS 2025", "ASA 2022", "AIDAA 2025", "CAFG 2021"],
+        "head": [
+          "Feature",
+          "DAS 2025",
+          "ASA 2022",
+          "AIDAA 2025",
+          "CAFG 2021"
+        ],
         "rows": [
-          ["Population and scope", "Adults; unanticipated difficult intubation; includes assessment and planning", "Adults and children; anticipated and unanticipated; extubation", "Adults (separate obstetric, paediatric, extubation papers); failure of any primary plan", "Adults mainly; unconscious patient and anticipated difficulty; multi-specialty"],
-          ["Style", "Single linear algorithm, prescriptive", "Decision tree plus menu of options", "Circular three-device algorithm, prescriptive on limits", "Narrative recommendations with flow diagrams"],
-          ["When to go awake", "Consider if difficulty anticipated in any of Plans A to D", "Difficult intubation plus difficult ventilation, aspiration risk, apnoea intolerance or difficult invasive airway", "Not the focus (unanticipated difficulty)", "Impossible laryngoscopy, more than one mode difficult, or added physiological or contextual issues"],
-          ["First-line laryngoscope", "Videolaryngoscope whenever possible", "Videolaryngoscope favoured when difficulty predicted", "Videolaryngoscope where expertise exists (class 1, level A)", "Videolaryngoscope encouraged"],
-          ["Intubation attempts", "3 + 1", "Limit; no fixed number", "Up to 3 failed, SpO2 95% or more", "Limited (three commonly cited)"],
-          ["Supraglottic rescue", "Plan B, second generation, 3 attempts", "One of several options in both pathways", "Any order with tube and mask; up to 3 failed attempts", "Exit strategy and rescue; limited attempts"],
-          ["Default after rescue ventilation", "Wake the patient", "Consider awakening", "Wake if not an emergency", "Choose an exit strategy"],
-          ["Crisis term", "Cannot intubate, cannot oxygenate (CICO)", "Cannot intubate, cannot ventilate", "Complete ventilation failure", "Cannot ventilate, cannot oxygenate"],
-          ["Invasive airway", "Scalpel-bougie-tube, vertical incision default, 6.0 tube", "Operator choice: surgical, needle with regulated jet, large-bore cannula, tracheostomy; ECMO and rigid bronchoscopy mentioned", "Surgical stab-twist-bougie-tube preferred; others permitted", "Scalpel-bougie technique"],
-          ["Human factors", "Priming, transitioning, assistant empowered, psychological support", "Awareness of time, limit attempts, call for help", "Code D, timekeeper, critical language, debrief and team support", "Briefing with triggers, airway lead, cognitive aids"],
-          ["Evidence grading", "Delphi consensus strength", "Evidence categories and survey agreement", "AHA class and level plus Delphi", "Consensus with evidence review"]
+          [
+            "Population and scope",
+            "Adults; unanticipated difficult intubation; includes assessment and planning",
+            "Adults and children; anticipated and unanticipated; extubation",
+            "Adults (separate obstetric, paediatric, extubation papers); failure of any primary plan",
+            "Adults mainly; unconscious patient and anticipated difficulty; multi-specialty"
+          ],
+          [
+            "Style",
+            "Single linear algorithm, prescriptive",
+            "Decision tree plus menu of options",
+            "Circular three-device algorithm, prescriptive on limits",
+            "Narrative recommendations with flow diagrams"
+          ],
+          [
+            "When to go awake",
+            "Consider if difficulty anticipated in any of Plans A to D",
+            "Difficult intubation plus difficult ventilation, aspiration risk, apnoea intolerance or difficult invasive airway",
+            "Not the focus (unanticipated difficulty)",
+            "Impossible laryngoscopy, more than one mode difficult, or added physiological or contextual issues"
+          ],
+          [
+            "First-line laryngoscope",
+            "Videolaryngoscope whenever possible",
+            "Videolaryngoscope favoured when difficulty predicted",
+            "Videolaryngoscope where expertise exists (class 1, level A)",
+            "Videolaryngoscope encouraged"
+          ],
+          [
+            "Intubation attempts",
+            "3 + 1",
+            "Limit; no fixed number",
+            "Up to 3 failed, SpO2 95% or more",
+            "Limited (three commonly cited)"
+          ],
+          [
+            "Supraglottic rescue",
+            "Plan B, second generation, 3 attempts",
+            "One of several options in both pathways",
+            "Any order with tube and mask; up to 3 failed attempts",
+            "Exit strategy and rescue; limited attempts"
+          ],
+          [
+            "Default after rescue ventilation",
+            "Wake the patient",
+            "Consider awakening",
+            "Wake if not an emergency",
+            "Choose an exit strategy"
+          ],
+          [
+            "Crisis term",
+            "Cannot intubate, cannot oxygenate (CICO)",
+            "Cannot intubate, cannot ventilate",
+            "Complete ventilation failure",
+            "Cannot ventilate, cannot oxygenate"
+          ],
+          [
+            "Invasive airway",
+            "Scalpel-bougie-tube, vertical incision default, 6.0 tube",
+            "Operator choice: surgical, needle with regulated jet, large-bore cannula, tracheostomy; ECMO and rigid bronchoscopy mentioned",
+            "Surgical stab-twist-bougie-tube preferred; others permitted",
+            "Scalpel-bougie technique"
+          ],
+          [
+            "Human factors",
+            "Priming, transitioning, assistant empowered, psychological support",
+            "Awareness of time, limit attempts, call for help",
+            "Code D, timekeeper, critical language, debrief and team support",
+            "Briefing with triggers, airway lead, cognitive aids"
+          ],
+          [
+            "Evidence grading",
+            "Delphi consensus strength",
+            "Evidence categories and survey agreement",
+            "AHA class and level plus Delphi",
+            "Consensus with evidence review"
+          ]
         ]
       }
     },
@@ -135,15 +227,45 @@
     "ECMO and rigid bronchoscopy appear in ASA 2022; this is a useful hook into the obstructed airway and mediastinal mass discussions."
   ],
   "guidelines": [
-    { "name": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway (Anesthesiology 2022; 136: 31-81)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
-    { "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 1: difficult airway management encountered in an unconscious patient", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/" },
-    { "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 2: planning and implementing safe management of the patient with an anticipated difficult airway", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/" },
-    { "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
-    { "name": "All India Difficult Airway Association 2025 adult guideline", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" }
+    {
+      "name": "2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway (Anesthesiology 2022; 136: 31-81)",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/"
+    },
+    {
+      "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 1: difficult airway management encountered in an unconscious patient",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+    },
+    {
+      "name": "Canadian Airway Focus Group updated consensus-based recommendations, Part 2: planning and implementing safe management of the patient with an anticipated difficult airway",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+    },
+    {
+      "name": "Difficult Airway Society 2025 guidelines for unanticipated difficult tracheal intubation in adults",
+      "year": "2025",
+      "url": "https://das.uk.com/guidelines/das_intubation_guidelines/"
+    },
+    {
+      "name": "All India Difficult Airway Association 2025 adult guideline",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/"
+    }
   ],
   "videos": [
-    { "title": "ASA 2022 difficult airway algorithm explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ASA+2022+difficult+airway+guidelines+algorithm+explained", "kind": "search" },
-    { "title": "Comparison of difficult airway guidelines DAS ASA AIDAA (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=difficult+airway+guidelines+comparison+DAS+ASA+AIDAA+Canadian", "kind": "search" }
+    {
+      "title": "ASA 2022 difficult airway algorithm explained (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=ASA+2022+difficult+airway+guidelines+algorithm+explained",
+      "kind": "search"
+    },
+    {
+      "title": "Comparison of difficult airway guidelines DAS ASA AIDAA (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=difficult+airway+guidelines+comparison+DAS+ASA+AIDAA+Canadian",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Apfelbaum JL, Hagberg CA, Connis RT, et al. 2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway. Anesthesiology 2022; 136: 31-81 (free full text)",

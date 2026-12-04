@@ -25,31 +25,92 @@
         "The classic 'at-risk' gastric thresholds of volume over 25 mL (0.4 mL/kg) and pH under 2.5 derive from animal work (Roberts and Shirley) and are not validated in humans; many fasted healthy patients exceed them without harm. Mendelson's original description (1946) was of acid aspiration in obstetric patients."
       ],
       "table": {
-        "head": ["Mechanism", "Examples"],
+        "head": [
+          "Mechanism",
+          "Examples"
+        ],
         "rows": [
-          ["Full stomach", "Inadequate fasting, emergency surgery, trauma (gastric emptying stops at the time of injury), pain and opioids, bowel obstruction, upper gastrointestinal bleeding"],
-          ["Delayed gastric emptying", "Diabetic autonomic neuropathy, GLP-1 receptor agonists, opioids, labour, renal failure, critical illness, raised intracranial pressure"],
-          ["Incompetent lower oesophageal sphincter or raised intra-abdominal pressure", "Symptomatic reflux, hiatus hernia, pregnancy beyond the first trimester, morbid obesity, ascites, pneumoperitoneum, lithotomy and head-down positions"],
-          ["Oesophageal disease", "Achalasia, pharyngeal pouch, stricture, previous oesophagectomy or bariatric surgery (banding, sleeve)"],
-          ["Impaired airway reflexes", "Reduced consciousness, bulbar palsy, topical anaesthesia of the airway, residual neuromuscular block"],
-          ["Anaesthetic factors", "Light anaesthesia with airway stimulation, difficult airway with prolonged mask ventilation and gastric insufflation, first-generation supraglottic airway in an unsuitable patient, extubation before return of reflexes"]
+          [
+            "Full stomach",
+            "Inadequate fasting, emergency surgery, trauma (gastric emptying stops at the time of injury), pain and opioids, bowel obstruction, upper gastrointestinal bleeding"
+          ],
+          [
+            "Delayed gastric emptying",
+            "Diabetic autonomic neuropathy, GLP-1 receptor agonists, opioids, labour, renal failure, critical illness, raised intracranial pressure"
+          ],
+          [
+            "Incompetent lower oesophageal sphincter or raised intra-abdominal pressure",
+            "Symptomatic reflux, hiatus hernia, pregnancy beyond the first trimester, morbid obesity, ascites, pneumoperitoneum, lithotomy and head-down positions"
+          ],
+          [
+            "Oesophageal disease",
+            "Achalasia, pharyngeal pouch, stricture, previous oesophagectomy or bariatric surgery (banding, sleeve)"
+          ],
+          [
+            "Impaired airway reflexes",
+            "Reduced consciousness, bulbar palsy, topical anaesthesia of the airway, residual neuromuscular block"
+          ],
+          [
+            "Anaesthetic factors",
+            "Light anaesthesia with airway stimulation, difficult airway with prolonged mask ventilation and gastric insufflation, first-generation supraglottic airway in an unsuitable patient, extubation before return of reflexes"
+          ]
         ]
       }
     },
     {
       "h": "Classic versus modified (controlled) RSI",
       "table": {
-        "head": ["Component", "Classic RSI", "Contemporary modified or controlled RSI"],
+        "head": [
+          "Component",
+          "Classic RSI",
+          "Contemporary modified or controlled RSI"
+        ],
         "rows": [
-          ["Preparation", "Suction on, tipping trolley, trained assistant", "Same, plus checklist, team brief, airway plan A to D, gastric tube aspirated if present, gastric ultrasound where useful"],
-          ["Position", "Supine; some taught head-down", "Head-up 20 to 30 degrees (reduces passive regurgitation, improves pre-oxygenation); ramped in obesity"],
-          ["Pre-oxygenation", "3 minutes tidal breathing of 100% oxygen", "To end-tidal oxygen 0.9 or more; tight mask with CPAP or pressure support; high-flow nasal oxygen or nasal cannula left on for apnoeic oxygenation"],
-          ["Induction agent", "Predetermined thiopentone dose", "Agent and dose chosen for physiology: propofol, ketamine or etomidate; opioid co-induction common to blunt the pressor response"],
-          ["Relaxant", "Suxamethonium 1 mg/kg immediately after induction agent", "Rocuronium 1.0 to 1.2 mg/kg or suxamethonium 1 to 1.5 mg/kg, without delay after the induction agent; onset confirmed by timing or nerve stimulator"],
-          ["Cricoid pressure", "Mandatory, 10 N then 30 N", "Selective; released readily"],
-          ["Mask ventilation", "Avoided", "Gentle ventilation with low inflation pressure accepted, particularly in hypoxaemic, obese, pregnant, paediatric and critically ill patients"],
-          ["Laryngoscopy", "Direct", "Videolaryngoscope first-line with bougie or stylet; first-attempt success is the aim"],
-          ["Confirmation", "Clinical, later capnography", "Waveform capnography and visualisation (two-point check) before releasing cricoid force"]
+          [
+            "Preparation",
+            "Suction on, tipping trolley, trained assistant",
+            "Same, plus checklist, team brief, airway plan A to D, gastric tube aspirated if present, gastric ultrasound where useful"
+          ],
+          [
+            "Position",
+            "Supine; some taught head-down",
+            "Head-up 20 to 30 degrees (reduces passive regurgitation, improves pre-oxygenation); ramped in obesity"
+          ],
+          [
+            "Pre-oxygenation",
+            "3 minutes tidal breathing of 100% oxygen",
+            "To end-tidal oxygen 0.9 or more; tight mask with CPAP or pressure support; high-flow nasal oxygen or nasal cannula left on for apnoeic oxygenation"
+          ],
+          [
+            "Induction agent",
+            "Predetermined thiopentone dose",
+            "Agent and dose chosen for physiology: propofol, ketamine or etomidate; opioid co-induction common to blunt the pressor response"
+          ],
+          [
+            "Relaxant",
+            "Suxamethonium 1 mg/kg immediately after induction agent",
+            "Rocuronium 1.0 to 1.2 mg/kg or suxamethonium 1 to 1.5 mg/kg, without delay after the induction agent; onset confirmed by timing or nerve stimulator"
+          ],
+          [
+            "Cricoid pressure",
+            "Mandatory, 10 N then 30 N",
+            "Selective; released readily"
+          ],
+          [
+            "Mask ventilation",
+            "Avoided",
+            "Gentle ventilation with low inflation pressure accepted, particularly in hypoxaemic, obese, pregnant, paediatric and critically ill patients"
+          ],
+          [
+            "Laryngoscopy",
+            "Direct",
+            "Videolaryngoscope first-line with bougie or stylet; first-attempt success is the aim"
+          ],
+          [
+            "Confirmation",
+            "Clinical, later capnography",
+            "Waveform capnography and visualisation (two-point check) before releasing cricoid force"
+          ]
         ]
       },
       "list": [
@@ -74,16 +135,52 @@
     {
       "h": "Suxamethonium or rocuronium",
       "table": {
-        "head": ["Aspect", "Suxamethonium", "Rocuronium"],
+        "head": [
+          "Aspect",
+          "Suxamethonium",
+          "Rocuronium"
+        ],
         "rows": [
-          ["Dose for RSI", "1 to 1.5 mg/kg total body weight (DAS 2025 quotes 1.5 mg/kg)", "1.0 to 1.2 mg/kg (DAS 2025 quotes 1.2 mg/kg)"],
-          ["Onset", "About 45 to 60 seconds; fasciculations signal onset", "About 60 seconds at 1.2 mg/kg; slower and less reliable at 0.6 mg/kg"],
-          ["Duration", "5 to 10 minutes", "45 to 70 minutes or more at RSI doses, unless reversed"],
-          ["Intubating conditions", "Reference standard", "Cochrane 2015 (Tran et al.): suxamethonium superior overall, no statistically significant difference versus rocuronium 1.2 mg/kg"],
-          ["Oxygenation", "Fasciculations increase oxygen consumption; faster desaturation in some studies", "No fasciculations; longer safe apnoea time"],
-          ["Adverse effects", "Hyperkalaemia (rise of about 0.5 mmol/L normally; life-threatening after burns, denervation, prolonged immobility, crush from about 24 to 48 hours onwards), bradycardia, myalgia, raised intragastric and intraocular pressure, malignant hyperthermia trigger, prolonged block in pseudocholinesterase deficiency, anaphylaxis", "Anaphylaxis (rates comparable to suxamethonium in some national datasets), prolonged block if not reversed; dose on ideal or lean body weight for maintenance, though higher scalars are often used for RSI"],
-          ["Reversal", "Spontaneous; but return of breathing takes longer than time to critical desaturation in many patients", "Sugammadex 16 mg/kg total body weight for immediate reversal, about 3 minutes from administration"],
-          ["Trial in emergency use", "CURASMUR (Guihard et al., JAMA 2019, prehospital, 1,248 patients): first-pass success 79.4%", "74.6% with rocuronium 1.2 mg/kg; non-inferiority not shown"]
+          [
+            "Dose for RSI",
+            "1 to 1.5 mg/kg total body weight (DAS 2025 quotes 1.5 mg/kg)",
+            "1.0 to 1.2 mg/kg (DAS 2025 quotes 1.2 mg/kg)"
+          ],
+          [
+            "Onset",
+            "About 45 to 60 seconds; fasciculations signal onset",
+            "About 60 seconds at 1.2 mg/kg; slower and less reliable at 0.6 mg/kg"
+          ],
+          [
+            "Duration",
+            "5 to 10 minutes",
+            "45 to 70 minutes or more at RSI doses, unless reversed"
+          ],
+          [
+            "Intubating conditions",
+            "Reference standard",
+            "Cochrane 2015 (Tran et al.): suxamethonium superior overall, no statistically significant difference versus rocuronium 1.2 mg/kg"
+          ],
+          [
+            "Oxygenation",
+            "Fasciculations increase oxygen consumption; faster desaturation in some studies",
+            "No fasciculations; longer safe apnoea time"
+          ],
+          [
+            "Adverse effects",
+            "Hyperkalaemia (rise of about 0.5 mmol/L normally; life-threatening after burns, denervation, prolonged immobility, crush from about 24 to 48 hours onwards), bradycardia, myalgia, raised intragastric and intraocular pressure, malignant hyperthermia trigger, prolonged block in pseudocholinesterase deficiency, anaphylaxis",
+            "Anaphylaxis (rates comparable to suxamethonium in some national datasets), prolonged block if not reversed; dose on ideal or lean body weight for maintenance, though higher scalars are often used for RSI"
+          ],
+          [
+            "Reversal",
+            "Spontaneous; but return of breathing takes longer than time to critical desaturation in many patients",
+            "Sugammadex 16 mg/kg total body weight for immediate reversal, about 3 minutes from administration"
+          ],
+          [
+            "Trial in emergency use",
+            "CURASMUR (Guihard et al., JAMA 2019, prehospital, 1,248 patients): first-pass success 79.4%",
+            "74.6% with rocuronium 1.2 mg/kg; non-inferiority not shown"
+          ]
         ]
       },
       "list": [
@@ -109,15 +206,47 @@
     {
       "h": "Fasting and pharmacological prophylaxis",
       "table": {
-        "head": ["Intake", "Minimum fasting (ASA)", "Comment"],
+        "head": [
+          "Intake",
+          "Minimum fasting (ASA)",
+          "Comment"
+        ],
         "rows": [
-          ["Clear fluids (water, pulp-free juice, black tea or coffee, carbohydrate drinks)", "2 hours", "ASA 2023 modular update: simple or complex carbohydrate-containing clear liquids up to 2 hours are recommended for healthy adults; encouraging drinking reduces thirst and hunger. Tea or coffee with a little milk is accepted by some European guidance"],
-          ["Breast milk", "4 hours", "European paediatric guidance (ESAIC 2022) allows 3 hours"],
-          ["Infant formula, non-human milk", "6 hours", "European paediatric guidance allows 4 hours for formula"],
-          ["Light meal (toast, clear fluids)", "6 hours", ""],
-          ["Fried or fatty food, meat", "8 hours or more", ""],
-          ["Chewing gum", "Do not delay surgery", "ASA 2023: remove before induction"],
-          ["Children, clear fluids", "ASA 2023: insufficient evidence to recommend 1 hour over 2 hours", "European and several national paediatric societies recommend clear fluids until 1 hour before"]
+          [
+            "Clear fluids (water, pulp-free juice, black tea or coffee, carbohydrate drinks)",
+            "2 hours",
+            "ASA 2023 modular update: simple or complex carbohydrate-containing clear liquids up to 2 hours are recommended for healthy adults; encouraging drinking reduces thirst and hunger. Tea or coffee with a little milk is accepted by some European guidance"
+          ],
+          [
+            "Breast milk",
+            "4 hours",
+            "European paediatric guidance (ESAIC 2022) allows 3 hours"
+          ],
+          [
+            "Infant formula, non-human milk",
+            "6 hours",
+            "European paediatric guidance allows 4 hours for formula"
+          ],
+          [
+            "Light meal (toast, clear fluids)",
+            "6 hours",
+            ""
+          ],
+          [
+            "Fried or fatty food, meat",
+            "8 hours or more",
+            ""
+          ],
+          [
+            "Chewing gum",
+            "Do not delay surgery",
+            "ASA 2023: remove before induction"
+          ],
+          [
+            "Children, clear fluids",
+            "ASA 2023: insufficient evidence to recommend 1 hour over 2 hours",
+            "European and several national paediatric societies recommend clear fluids until 1 hour before"
+          ]
         ]
       },
       "list": [
@@ -174,21 +303,59 @@
     "Hypoxia kills faster than aspiration: gentle mask ventilation is acceptable (PREVENT), and cricoid force is released when intubation is difficult.",
     "Sugammadex 16 mg/kg must be available and calculated in advance, and still is not an airway rescue.",
     "For GLP-1 agonists quote the October 2024 multi-society guidance: usually continue, individualise, liquid diet 24 hours for higher risk, gastric ultrasound, full-stomach precautions if in doubt.",
-    "After aspiration: suction before ventilating if you can, bronchoscopy for solids, no routine steroids or antibiotics.",
-    "Gastric ultrasound threshold to remember: clear fluid over 1.5 mL/kg, or any solid, is a full stomach."
+    "After aspiration: suction before ventilating if you can, bronchoscopy for solids, no routine steroids or antibiotics."
   ],
   "guidelines": [
-    { "name": "Difficult Airway Society 2025 guidelines (rapid sequence induction and intubation, cricoid force, gastric ultrasound)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
-    { "name": "2023 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting: carbohydrate-containing clear liquids, chewing gum and paediatric fasting duration (modular update)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36629465/" },
-    { "name": "Multi-society clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period (ASA, AGA, ASMBS, ISPCOP, SAGES)", "year": "2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/" },
-    { "name": "ASA news release summarising the multi-society GLP-1 guidance", "year": "2024", "url": "https://www.asahq.org/about-asa/newsroom/news-releases/2024/10/new-multi-society-glp-1-guidance" },
-    { "name": "Elective peri-operative management of adults taking GLP-1 receptor agonists, GIP agonists and SGLT2 inhibitors: multidisciplinary consensus statement (Anaesthesia; hosted by CPOC)", "year": "2025", "url": "https://cpoc.org.uk/media/4751" },
-    { "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics (RSI and cricoid pressure in obstetrics)", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" }
+    {
+      "name": "Difficult Airway Society 2025 guidelines (rapid sequence induction and intubation, cricoid force, gastric ultrasound)",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/"
+    },
+    {
+      "name": "2023 American Society of Anesthesiologists Practice Guidelines for Preoperative Fasting: carbohydrate-containing clear liquids, chewing gum and paediatric fasting duration (modular update)",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36629465/"
+    },
+    {
+      "name": "Multi-society clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period (ASA, AGA, ASMBS, ISPCOP, SAGES)",
+      "year": "2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/"
+    },
+    {
+      "name": "ASA news release summarising the multi-society GLP-1 guidance",
+      "year": "2024",
+      "url": "https://www.asahq.org/about-asa/newsroom/news-releases/2024/10/new-multi-society-glp-1-guidance"
+    },
+    {
+      "name": "Elective peri-operative management of adults taking GLP-1 receptor agonists, GIP agonists and SGLT2 inhibitors: multidisciplinary consensus statement (Anaesthesia; hosted by CPOC)",
+      "year": "2025",
+      "url": "https://cpoc.org.uk/media/4751"
+    },
+    {
+      "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics (RSI and cricoid pressure in obstetrics)",
+      "year": "2015",
+      "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/"
+    }
   ],
   "videos": [
-    { "title": "Gastric ultrasound for aspiration risk assessment (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+aspiration+risk+Perlas+antrum+technique", "kind": "search" },
-    { "title": "Rapid sequence induction: modern approach and cricoid pressure debate (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=rapid+sequence+induction+modified+RSI+cricoid+pressure+evidence+anaesthesia", "kind": "search" },
-    { "title": "GLP-1 receptor agonists and anaesthesia: perioperative guidance (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=GLP-1+receptor+agonists+anaesthesia+perioperative+guidance+aspiration", "kind": "search" }
+    {
+      "title": "Gastric ultrasound for aspiration risk assessment (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=gastric+ultrasound+aspiration+risk+Perlas+antrum+technique",
+      "kind": "search"
+    },
+    {
+      "title": "Rapid sequence induction: modern approach and cricoid pressure debate (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=rapid+sequence+induction+modified+RSI+cricoid+pressure+evidence+anaesthesia",
+      "kind": "search"
+    },
+    {
+      "title": "GLP-1 receptor agonists and anaesthesia: perioperative guidance (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=GLP-1+receptor+agonists+anaesthesia+perioperative+guidance+aspiration",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Birenbaum A, Hajage D, Roche S, et al. Effect of cricoid pressure compared with a sham procedure in the rapid sequence induction of anesthesia: the IRIS randomized clinical trial. JAMA Surg 2019",

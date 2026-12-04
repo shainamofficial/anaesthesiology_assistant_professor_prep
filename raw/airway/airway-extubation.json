@@ -31,12 +31,27 @@
     {
       "h": "DAS 2012: the four steps",
       "table": {
-        "head": ["Step", "Content"],
+        "head": [
+          "Step",
+          "Content"
+        ],
         "rows": [
-          ["1. Plan", "Assess airway risk factors (was it difficult, has it changed, is access restricted) and general risk factors (cardiovascular, respiratory, neurological, metabolic, surgical, temperature, aspiration). Classify as low-risk or at-risk"],
-          ["2. Prepare", "Optimise the patient: reverse neuromuscular block with objective monitoring, haemodynamic stability, normothermia, analgesia, empty stomach if indicated. Assess the airway again: laryngoscopy or videolaryngoscopy for oedema and clot, cuff-leak test, lower airway. Optimise logistics: location, skilled help, equipment for re-intubation, communication with surgeon"],
-          ["3. Perform", "Pre-oxygenate with 100% oxygen; suction under direct vision; bite block; position (head-up for most, especially the obese; left lateral head-down traditional for the unfasted); awake or deep; apply positive pressure, deflate the cuff and remove the tube at end-inspiration; confirm airway patency and breathing; continue oxygen"],
-          ["4. Post-extubation care", "Safe transfer with oxygen; handover including the re-intubation plan; monitoring (consciousness, respiratory rate, saturation, capnography where available, warning signs: stridor, agitation, obstructed pattern); head-up; analgesia; steroids if oedema; where to nurse (recovery, HDU, ICU); documentation"]
+          [
+            "1. Plan",
+            "Assess airway risk factors (was it difficult, has it changed, is access restricted) and general risk factors (cardiovascular, respiratory, neurological, metabolic, surgical, temperature, aspiration). Classify as low-risk or at-risk"
+          ],
+          [
+            "2. Prepare",
+            "Optimise the patient: reverse neuromuscular block with objective monitoring, haemodynamic stability, normothermia, analgesia, empty stomach if indicated. Assess the airway again: laryngoscopy or videolaryngoscopy for oedema and clot, cuff-leak test, lower airway. Optimise logistics: location, skilled help, equipment for re-intubation, communication with surgeon"
+          ],
+          [
+            "3. Perform",
+            "Pre-oxygenate with 100% oxygen; suction under direct vision; bite block; position (head-up for most, especially the obese; left lateral head-down traditional for the unfasted); awake or deep; apply positive pressure, deflate the cuff and remove the tube at end-inspiration; confirm airway patency and breathing; continue oxygen"
+          ],
+          [
+            "4. Post-extubation care",
+            "Safe transfer with oxygen; handover including the re-intubation plan; monitoring (consciousness, respiratory rate, saturation, capnography where available, warning signs: stridor, agitation, obstructed pattern); head-up; analgesia; steroids if oedema; where to nurse (recovery, HDU, ICU); documentation"
+          ]
         ]
       },
       "list": [
@@ -74,16 +89,43 @@
     {
       "h": "AIDAA 2025: extubation of the at-risk airway",
       "table": {
-        "head": ["Element", "Content"],
+        "head": [
+          "Element",
+          "Content"
+        ],
         "rows": [
-          ["S: Stratify risk", "Structured assessment using the at-risk framework: 3 Ds (Distortion, Difficulty, Disease) and 3 Ss (Secretions, Swelling, Stenosis); also identify situations needing a smooth extubation"],
-          ["A: Assemble and anticipate", "Airway expert and support staff with defined roles; difficult airway cart; bite block; best location (operating room, with close monitoring in recovery); final airway inspection; suction; train-of-four ratio above 0.9; fully awake, warm, comfortable, stable"],
-          ["F: Facilitate extubation", "Peri-extubation oxygenation maintained throughout; awake or deep; pharmacological agents, supraglottic exchange or staged sequential extubation as appropriate"],
-          ["E: Evaluate and escalate", "Close monitoring; early recognition of laryngospasm, stridor, obstruction, apnoea, negative-pressure pulmonary oedema, aspiration; oxygen during transfer; handover with re-intubation plan"],
-          ["Limb 1", "Suppression of cardiovascular, cerebrovascular and intraocular responses in patients whose airway is not itself at risk: pharmacological attenuation or exchange to a supraglottic device"],
-          ["Limb 2", "Difficult airway (anticipated or unanticipated): extubate fully awake; staged sequential extubation over an AEC or wire"],
-          ["Limb 3", "Risk of airway collapse, oedema or surgical compromise: delayed extubation in ICU or HDU, later staged extubation; upfront tracheostomy in selected head and neck resections"],
-          ["Special situations", "Stuck tracheal tube; unanticipated extubation failure without an AEC in place; paediatric extubation"]
+          [
+            "S: Stratify risk",
+            "Structured assessment using the at-risk framework: 3 Ds (Distortion, Difficulty, Disease) and 3 Ss (Secretions, Swelling, Stenosis); also identify situations needing a smooth extubation"
+          ],
+          [
+            "A: Assemble and anticipate",
+            "Airway expert and support staff with defined roles; difficult airway cart; bite block; best location (operating room, with close monitoring in recovery); final airway inspection; suction; train-of-four ratio above 0.9; fully awake, warm, comfortable, stable"
+          ],
+          [
+            "F: Facilitate extubation",
+            "Peri-extubation oxygenation maintained throughout; awake or deep; pharmacological agents, supraglottic exchange or staged sequential extubation as appropriate"
+          ],
+          [
+            "E: Evaluate and escalate",
+            "Close monitoring; early recognition of laryngospasm, stridor, obstruction, apnoea, negative-pressure pulmonary oedema, aspiration; oxygen during transfer; handover with re-intubation plan"
+          ],
+          [
+            "Limb 1",
+            "Suppression of cardiovascular, cerebrovascular and intraocular responses in patients whose airway is not itself at risk: pharmacological attenuation or exchange to a supraglottic device"
+          ],
+          [
+            "Limb 2",
+            "Difficult airway (anticipated or unanticipated): extubate fully awake; staged sequential extubation over an AEC or wire"
+          ],
+          [
+            "Limb 3",
+            "Risk of airway collapse, oedema or surgical compromise: delayed extubation in ICU or HDU, later staged extubation; upfront tracheostomy in selected head and neck resections"
+          ],
+          [
+            "Special situations",
+            "Stuck tracheal tube; unanticipated extubation failure without an AEC in place; paediatric extubation"
+          ]
         ]
       },
       "list": [
@@ -107,14 +149,42 @@
     {
       "h": "Managing post-extubation airway problems",
       "table": {
-        "head": ["Problem", "Recognition", "Management"],
+        "head": [
+          "Problem",
+          "Recognition",
+          "Management"
+        ],
         "rows": [
-          ["Laryngospasm", "Inspiratory stridor progressing to silent chest with tracheal tug and paradoxical movement, soon after extubation in a light plane", "Call for help; 100% oxygen with CPAP by tight facemask; jaw thrust and Larson's manoeuvre (firm pressure in the laryngospasm notch behind the earlobe); clear the pharynx; deepen with a small dose of propofol (about 0.5 mg/kg); if persisting or saturation falling, suxamethonium (1 mg/kg IV; lower doses of 0.1 to 0.5 mg/kg often break the spasm; 4 mg/kg IM if no access) with atropine available; re-intubate if needed"],
-          ["Negative-pressure pulmonary oedema", "Follows forceful inspiration against a closed glottis: hypoxia, pink frothy sputum, bilateral infiltrates, within minutes to an hour", "Relieve obstruction; oxygen and CPAP or re-intubation with PEEP; supportive; diuretics are of uncertain benefit; usually resolves in 24 to 48 hours"],
-          ["Laryngeal oedema (post-extubation stridor)", "Stridor, hoarseness, increased work of breathing within minutes to hours", "Sit up; humidified oxygen or high-flow nasal oxygen; nebulised adrenaline (1 mg, that is 1 mL of 1:1000, diluted to 5 mL; repeat as needed; observe for rebound); intravenous dexamethasone (for example 8 mg in adults); heliox to reduce the work of breathing as a temporising measure; early re-intubation with a smaller tube if tiring. Non-invasive ventilation should not delay re-intubation"],
-          ["Residual neuromuscular block", "Uncoordinated movements, weak cough, obstruction, desaturation", "Support ventilation; quantitative monitoring; neostigmine or sugammadex (2 mg/kg for a train-of-four count of 2 or more; 4 mg/kg for post-tetanic count 1 to 2)"],
-          ["Bleeding or haematoma (thyroid, neck dissection, carotid)", "Neck swelling, tightness, stridor, agitation; venous congestion causes laryngeal oedema before visible compression", "Oxygen, head-up, senior help; open the wound at the bedside: SCOOP (Skin exposure, Cut sutures, Open skin, Open muscles, Pack wound) per DAS/BAETS/ENT UK 2021; early intubation by the most experienced operator with a small tube"],
-          ["Vocal cord palsy, tracheomalacia, foreign body or clot, opioid or sedative excess", "By context and examination", "Treat the cause; flexible nasendoscopy; re-intubation or tracheostomy as indicated"]
+          [
+            "Laryngospasm",
+            "Inspiratory stridor progressing to silent chest with tracheal tug and paradoxical movement, soon after extubation in a light plane",
+            "Call for help; 100% oxygen with CPAP by tight facemask; jaw thrust and Larson's manoeuvre (firm pressure in the laryngospasm notch behind the earlobe); clear the pharynx; deepen with a small dose of propofol (about 0.5 mg/kg); if persisting or saturation falling, suxamethonium (1 mg/kg IV; lower doses of 0.1 to 0.5 mg/kg often break the spasm; 4 mg/kg IM if no access) with atropine available; re-intubate if needed"
+          ],
+          [
+            "Negative-pressure pulmonary oedema",
+            "Follows forceful inspiration against a closed glottis: hypoxia, pink frothy sputum, bilateral infiltrates, within minutes to an hour",
+            "Relieve obstruction; oxygen and CPAP or re-intubation with PEEP; supportive; diuretics are of uncertain benefit; usually resolves in 24 to 48 hours"
+          ],
+          [
+            "Laryngeal oedema (post-extubation stridor)",
+            "Stridor, hoarseness, increased work of breathing within minutes to hours",
+            "Sit up; humidified oxygen or high-flow nasal oxygen; nebulised adrenaline (1 mg, that is 1 mL of 1:1000, diluted to 5 mL; repeat as needed; observe for rebound); intravenous dexamethasone (for example 8 mg in adults); heliox to reduce the work of breathing as a temporising measure; early re-intubation with a smaller tube if tiring. Non-invasive ventilation should not delay re-intubation"
+          ],
+          [
+            "Residual neuromuscular block",
+            "Uncoordinated movements, weak cough, obstruction, desaturation",
+            "Support ventilation; quantitative monitoring; neostigmine or sugammadex (2 mg/kg for a train-of-four count of 2 or more; 4 mg/kg for post-tetanic count 1 to 2)"
+          ],
+          [
+            "Bleeding or haematoma (thyroid, neck dissection, carotid)",
+            "Neck swelling, tightness, stridor, agitation; venous congestion causes laryngeal oedema before visible compression",
+            "Oxygen, head-up, senior help; open the wound at the bedside: SCOOP (Skin exposure, Cut sutures, Open skin, Open muscles, Pack wound) per DAS/BAETS/ENT UK 2021; early intubation by the most experienced operator with a small tube"
+          ],
+          [
+            "Vocal cord palsy, tracheomalacia, foreign body or clot, opioid or sedative excess",
+            "By context and examination",
+            "Treat the cause; flexible nasendoscopy; re-intubation or tracheostomy as indicated"
+          ]
         ]
       }
     },
@@ -147,21 +217,59 @@
     "Bailey manoeuvre is for smooth emergence in an airway that is easy to re-secure; the AEC is for an airway that is difficult to re-secure. Do not swap their indications.",
     "Never routinely oxygenate through an airway exchange catheter.",
     "The cuff-leak test is specific, not sensitive; a failed test in a high-risk patient means steroids hours in advance, not at the moment of extubation.",
-    "Know AIDAA 2025 terms: SAFE, 3 Ds, 3 Ss, PerEOx, staged sequential extubation, delayed extubation.",
-    "Post-thyroidectomy stridor: think haematoma first and know SCOOP."
+    "Know AIDAA 2025 terms: SAFE, 3 Ds, 3 Ss, PerEOx, staged sequential extubation, delayed extubation."
   ],
   "guidelines": [
-    { "name": "Difficult Airway Society guidelines for the management of tracheal extubation (Popat et al., Anaesthesia 2012; 67: 318-340)", "year": "2012", "url": "https://das.uk.com/guidelines/das-extubation-guidelines1/" },
-    { "name": "All India Difficult Airway Association 2025 guidelines for extubation of the at-risk airway (Kundra et al., Indian J Anaesth)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643154/" },
-    { "name": "Project for Universal Management of Airways: guidelines for tracheal extubation (Anaesthesia), PubMed record", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/42644413/" },
-    { "name": "DAS, BAETS and ENT UK consensus guidelines for management of haematoma after thyroid surgery (SCOOP)", "year": "2021", "url": "https://das.uk.com/guidelines/haematoma/" },
-    { "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (extubation strategy section)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/" },
-    { "name": "Canadian Airway Focus Group recommendations, Part 2 (extubation of the at-risk patient)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/" }
+    {
+      "name": "Difficult Airway Society guidelines for the management of tracheal extubation (Popat et al., Anaesthesia 2012; 67: 318-340)",
+      "year": "2012",
+      "url": "https://das.uk.com/guidelines/das-extubation-guidelines1/"
+    },
+    {
+      "name": "All India Difficult Airway Association 2025 guidelines for extubation of the at-risk airway (Kundra et al., Indian J Anaesth)",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643154/"
+    },
+    {
+      "name": "Project for Universal Management of Airways: guidelines for tracheal extubation (Anaesthesia), PubMed record",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42644413/"
+    },
+    {
+      "name": "DAS, BAETS and ENT UK consensus guidelines for management of haematoma after thyroid surgery (SCOOP)",
+      "year": "2021",
+      "url": "https://das.uk.com/guidelines/haematoma/"
+    },
+    {
+      "name": "2022 ASA Practice Guidelines for Management of the Difficult Airway (extubation strategy section)",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34762729/"
+    },
+    {
+      "name": "Canadian Airway Focus Group recommendations, Part 2 (extubation of the at-risk patient)",
+      "year": "2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+    }
   ],
   "videos": [
-    { "title": "DAS extubation guidelines explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+extubation+guidelines+at+risk+extubation+explained", "kind": "search" },
-    { "title": "Airway exchange catheter and staged extubation technique (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+exchange+catheter+staged+extubation+set+technique", "kind": "search" },
-    { "title": "Bailey manoeuvre: tracheal tube to laryngeal mask exchange (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Bailey+manoeuvre+laryngeal+mask+exchange+extubation", "kind": "search" }
+    {
+      "title": "DAS extubation guidelines explained (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=DAS+extubation+guidelines+at+risk+extubation+explained",
+      "kind": "search"
+    },
+    {
+      "title": "Airway exchange catheter and staged extubation technique (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=airway+exchange+catheter+staged+extubation+set+technique",
+      "kind": "search"
+    },
+    {
+      "title": "Bailey manoeuvre: tracheal tube to laryngeal mask exchange (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=Bailey+manoeuvre+laryngeal+mask+exchange+extubation",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Popat M, Mitchell V, Dravid R, Patel A, Swampillai C, Higgs A. Difficult Airway Society Guidelines for the management of tracheal extubation. Anaesthesia 2012; 67: 318-340 (open access)",

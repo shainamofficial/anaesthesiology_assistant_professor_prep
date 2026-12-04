@@ -15,8 +15,7 @@
     "**'Code D'** is proposed as the hospital emergency call for a difficult airway, declared at the first difficulty.",
     "**Complete ventilation failure**: ventilation by tracheal tube, SAD and facemask have all failed after best attempts, **even if oxygenation is still maintained**. It triggers emergency cricothyroidotomy and a call for additional help.",
     "2025 prefers **surgical cricothyroidotomy** ('stab-twist-bougie-tube': size 10 blade, bougie, size 6 cuffed tube); in 2016 needle, wide-bore cannula or surgical techniques were all acceptable according to familiarity.",
-    "Videolaryngoscopy as primary or rescue device where expertise exists is a class 1, level A recommendation in AIDAA 2025.",
-    "The **ICU intubation guideline (2016)** was not part of the 2025 set and remains the current AIDAA ICU document."
+    "Videolaryngoscopy as primary or rescue device where expertise exists is a class 1, level A recommendation in AIDAA 2025."
   ],
   "deep": [
     {
@@ -29,13 +28,37 @@
     {
       "h": "AIDAA 2016 adult algorithm",
       "table": {
-        "head": ["Step", "Action", "Limits and notes"],
+        "head": [
+          "Step",
+          "Action",
+          "Limits and notes"
+        ],
         "rows": [
-          ["Before induction", "Assessment, positioning, pre-oxygenation, nasal oxygen cannula in place", "Nasal oxygen 15 L/min continued during apnoea"],
-          ["Step 1: laryngoscopy and intubation", "Optimise position, use bougie or stylet, external laryngeal manipulation, videolaryngoscope if available; release cricoid pressure if it impairs the view", "Maximum 3 attempts; mask ventilate between attempts; re-attempt only if SpO2 is 95% or more; confirm with capnography"],
-          ["Step 2: SAD", "Insert a SAD, preferably second-generation, to maintain oxygenation", "Maximum 2 attempts. If successful consider: wake the patient, continue with the SAD if safe, intubate through the SAD with a flexible scope, or tracheostomy"],
-          ["Step 3: rescue facemask ventilation", "One final attempt with adjuncts after ensuring neuromuscular blockade", "If successful, wake the patient"],
-          ["Step 4: complete ventilation failure", "Call for additional help; emergency cricothyroidotomy", "Needle with pressure-regulated jet ventilation, wide-bore cannula or surgical technique according to familiarity and equipment"]
+          [
+            "Before induction",
+            "Assessment, positioning, pre-oxygenation, nasal oxygen cannula in place",
+            "Nasal oxygen 15 L/min continued during apnoea"
+          ],
+          [
+            "Step 1: laryngoscopy and intubation",
+            "Optimise position, use bougie or stylet, external laryngeal manipulation, videolaryngoscope if available; release cricoid pressure if it impairs the view",
+            "Maximum 3 attempts; mask ventilate between attempts; re-attempt only if SpO2 is 95% or more; confirm with capnography"
+          ],
+          [
+            "Step 2: SAD",
+            "Insert a SAD, preferably second-generation, to maintain oxygenation",
+            "Maximum 2 attempts. If successful consider: wake the patient, continue with the SAD if safe, intubate through the SAD with a flexible scope, or tracheostomy"
+          ],
+          [
+            "Step 3: rescue facemask ventilation",
+            "One final attempt with adjuncts after ensuring neuromuscular blockade",
+            "If successful, wake the patient"
+          ],
+          [
+            "Step 4: complete ventilation failure",
+            "Call for additional help; emergency cricothyroidotomy",
+            "Needle with pressure-regulated jet ventilation, wide-bore cannula or surgical technique according to familiarity and equipment"
+          ]
         ]
       },
       "list": [
@@ -83,31 +106,119 @@
     {
       "h": "The companion guidelines",
       "table": {
-        "head": ["Guideline", "2016", "2025 status and key points"],
+        "head": [
+          "Guideline",
+          "2016",
+          "2025 status and key points"
+        ],
         "rows": [
-          ["Adult unanticipated difficult airway", "Linear four-step algorithm", "Revised: circular three-device approach, Code D, surgical cricothyroidotomy preferred, graded recommendations"],
-          ["Obstetrics", "Algorithm for failed intubation at caesarean section with decision to wake or proceed", "Revised 2025 (Ramkumar et al.); covers unanticipated difficult airway under general anaesthesia in obstetrics. Cross-refer to the obstetric airway topic"],
-          ["Paediatrics", "Algorithm for children with emphasis on oxygenation and depth of anaesthesia", "Revised 2025 (Doctor et al.). Cross-refer to the paediatric airway topic"],
-          ["Extubation", "Risk-stratified extubation algorithm", "Revised 2025 (Kundra et al.) as 'extubation of the at-risk airway': SAFE strategy, three limbs, peri-extubation oxygenation, staged sequential extubation. Covered in the extubation topic"],
-          ["Tracheal intubation in the ICU", "Published 2016: pre-oxygenation with NIV, modified RSI, haemodynamic optimisation, intubation checklist", "Not part of the 2025 set; 2016 remains current. Cross-refer to the ICU airway topic"],
-          ["Methodology", "No graded recommendations", "Separate 2025 methodology paper describing the AHA grading and Delphi process"]
+          [
+            "Adult unanticipated difficult airway",
+            "Linear four-step algorithm",
+            "Revised: circular three-device approach, Code D, surgical cricothyroidotomy preferred, graded recommendations"
+          ],
+          [
+            "Obstetrics",
+            "Algorithm for failed intubation at caesarean section with decision to wake or proceed",
+            "Revised 2025 (Ramkumar et al.); covers unanticipated difficult airway under general anaesthesia in obstetrics. Cross-refer to the obstetric airway topic"
+          ],
+          [
+            "Paediatrics",
+            "Algorithm for children with emphasis on oxygenation and depth of anaesthesia",
+            "Revised 2025 (Doctor et al.). Cross-refer to the paediatric airway topic"
+          ],
+          [
+            "Extubation",
+            "Risk-stratified extubation algorithm",
+            "Revised 2025 (Kundra et al.) as 'extubation of the at-risk airway': SAFE strategy, three limbs, peri-extubation oxygenation, staged sequential extubation. Covered in the extubation topic"
+          ],
+          [
+            "Tracheal intubation in the ICU",
+            "Published 2016: pre-oxygenation with NIV, modified RSI, haemodynamic optimisation, intubation checklist",
+            "Not part of the 2025 set; 2016 remains current. Cross-refer to the ICU airway topic"
+          ],
+          [
+            "Methodology",
+            "No graded recommendations",
+            "Separate 2025 methodology paper describing the AHA grading and Delphi process"
+          ]
         ]
       }
     },
     {
       "h": "How AIDAA differs from DAS, ASA and CAFG",
       "table": {
-        "head": ["Feature", "AIDAA 2025", "DAS 2025", "ASA 2022", "CAFG 2021"],
+        "head": [
+          "Feature",
+          "AIDAA 2025",
+          "DAS 2025",
+          "ASA 2022",
+          "CAFG 2021"
+        ],
         "rows": [
-          ["Structure", "Circular, three devices, no hierarchy", "Linear Plans A to D", "Decision tree plus awake and asleep pathways", "Flow from primary approach to exit strategies"],
-          ["Entry point", "Failure of any primary plan", "Failed intubation", "Any difficulty", "Failed intubation or SGA"],
-          ["Intubation attempts", "Up to 3 failed", "3 + 1", "Limit attempts; no fixed number in the recommendations", "Limit, commonly quoted as 3"],
-          ["SAD attempts", "Up to 3 failed (2 in 2016)", "3", "Limit attempts", "Limited"],
-          ["Oxygen during attempts", "Nasal cannula 10 to 15 L/min or HFNO", "Peroxygenation, ideally HFNO", "Low- or high-flow nasal oxygen", "Apnoeic oxygenation recommended"],
-          ["SpO2 threshold for re-attempt", "95% or more", "Abandon attempt if hypoxaemia", "Not specified", "Not a single number"],
-          ["Trigger for front-of-neck access", "Complete ventilation failure, even if SpO2 maintained", "CICO after Plan C", "Cannot intubate, cannot ventilate", "Cannot ventilate, cannot oxygenate"],
-          ["Preferred technique", "Surgical stab-twist-bougie-tube; others allowed", "Scalpel-bougie-tube, vertical incision default", "Operator's choice among surgical, needle with regulated jet, large-bore cannula, tracheostomy", "Scalpel-bougie technique"],
-          ["Emergency call", "Code D", "Declare failed intubation, then CICO", "Call for help", "Call for help"]
+          [
+            "Structure",
+            "Circular, three devices, no hierarchy",
+            "Linear Plans A to D",
+            "Decision tree plus awake and asleep pathways",
+            "Flow from primary approach to exit strategies"
+          ],
+          [
+            "Entry point",
+            "Failure of any primary plan",
+            "Failed intubation",
+            "Any difficulty",
+            "Failed intubation or SGA"
+          ],
+          [
+            "Intubation attempts",
+            "Up to 3 failed",
+            "3 + 1",
+            "Limit attempts; no fixed number in the recommendations",
+            "Limit, commonly quoted as 3"
+          ],
+          [
+            "SAD attempts",
+            "Up to 3 failed (2 in 2016)",
+            "3",
+            "Limit attempts",
+            "Limited"
+          ],
+          [
+            "Oxygen during attempts",
+            "Nasal cannula 10 to 15 L/min or HFNO",
+            "Peroxygenation, ideally HFNO",
+            "Low- or high-flow nasal oxygen",
+            "Apnoeic oxygenation recommended"
+          ],
+          [
+            "SpO2 threshold for re-attempt",
+            "95% or more",
+            "Abandon attempt if hypoxaemia",
+            "Not specified",
+            "Not a single number"
+          ],
+          [
+            "Trigger for front-of-neck access",
+            "Complete ventilation failure, even if SpO2 maintained",
+            "CICO after Plan C",
+            "Cannot intubate, cannot ventilate",
+            "Cannot ventilate, cannot oxygenate"
+          ],
+          [
+            "Preferred technique",
+            "Surgical stab-twist-bougie-tube; others allowed",
+            "Scalpel-bougie-tube, vertical incision default",
+            "Operator's choice among surgical, needle with regulated jet, large-bore cannula, tracheostomy",
+            "Scalpel-bougie technique"
+          ],
+          [
+            "Emergency call",
+            "Code D",
+            "Declare failed intubation, then CICO",
+            "Call for help",
+            "Call for help"
+          ]
         ]
       }
     },
@@ -132,17 +243,55 @@
     "The ICU guideline was not revised in 2025."
   ],
   "guidelines": [
-    { "name": "All India Difficult Airway Association 2025 guidelines for the management of unanticipated difficult airway in adults under general anaesthesia (Indian J Anaesth)", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/" },
-    { "name": "AIDAA 2025 guidelines: methodology document for the adult, obstetric, paediatric and at-risk extubation guidelines", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643129/" },
-    { "name": "AIDAA 2025 guidelines for the management of unanticipated difficult airway in obstetrics under general anaesthesia", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153/" },
-    { "name": "AIDAA 2025 guidelines for extubation of the at-risk airway", "year": "2025", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643154/" },
-    { "name": "AIDAA 2016 guidelines for the management of unanticipated difficult tracheal intubation in adults", "year": "2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168891/" },
-    { "name": "AIDAA 2016 guidelines for tracheal intubation in the Intensive Care Unit", "year": "2016", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168895/" },
-    { "name": "AIDAA algorithms page", "year": "2025", "url": "https://www.aidaa.in/aidaa_algorithms.html" }
+    {
+      "name": "All India Difficult Airway Association 2025 guidelines for the management of unanticipated difficult airway in adults under general anaesthesia (Indian J Anaesth)",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643155/"
+    },
+    {
+      "name": "AIDAA 2025 guidelines: methodology document for the adult, obstetric, paediatric and at-risk extubation guidelines",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643129/"
+    },
+    {
+      "name": "AIDAA 2025 guidelines for the management of unanticipated difficult airway in obstetrics under general anaesthesia",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643153/"
+    },
+    {
+      "name": "AIDAA 2025 guidelines for extubation of the at-risk airway",
+      "year": "2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643154/"
+    },
+    {
+      "name": "AIDAA 2016 guidelines for the management of unanticipated difficult tracheal intubation in adults",
+      "year": "2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168891/"
+    },
+    {
+      "name": "AIDAA 2016 guidelines for tracheal intubation in the Intensive Care Unit",
+      "year": "2016",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5168895/"
+    },
+    {
+      "name": "AIDAA algorithms page",
+      "year": "2025",
+      "url": "https://www.aidaa.in/aidaa_algorithms.html"
+    }
   ],
   "videos": [
-    { "title": "AIDAA 2025 airway guidelines algorithm explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=AIDAA+2025+guidelines+unanticipated+difficult+airway+adults", "kind": "search" },
-    { "title": "AIDAA difficult airway guidelines lecture (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=All+India+Difficult+Airway+Association+guidelines+lecture+complete+ventilation+failure", "kind": "search" }
+    {
+      "title": "AIDAA 2025 airway guidelines algorithm explained (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=AIDAA+2025+guidelines+unanticipated+difficult+airway+adults",
+      "kind": "search"
+    },
+    {
+      "title": "AIDAA difficult airway guidelines lecture (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=All+India+Difficult+Airway+Association+guidelines+lecture+complete+ventilation+failure",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Myatra SN, Shah AP, Ramkumar V, Kundra P, et al. AIDAA 2025 Guidelines for the management of unanticipated difficult airway in adults under general anaesthesia. Indian J Anaesth 2025; 69 (open access via PMC)",
