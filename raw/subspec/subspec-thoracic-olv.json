@@ -1,0 +1,281 @@
+{
+  "id": "subspec-thoracic-olv",
+  "domain": "subspec",
+  "order": 18,
+  "title": "Thoracic anaesthesia and one-lung ventilation",
+  "priority": "must",
+  "summary": "Assess fitness for lung resection with predicted post-operative values, explain the physiology of the lateral position and one-lung ventilation, manage hypoxaemia stepwise, ventilate protectively and choose analgesia on current evidence.",
+  "highYield": [
+    "Slinger's three-legged stool: respiratory mechanics (**ppoFEV1 above 40%**), parenchymal function (**ppoDLCO above 40%**) and cardiopulmonary reserve (**VO2max above 15 mL/kg/min**). Below 30%, below 30% and below 10 mL/kg/min respectively mark very high risk.",
+    "ppoFEV1 = pre-operative FEV1 x (1 - functioning segments removed / total functioning segments). Segment counts: right upper 3, middle 2, right lower 5, left upper 5, left lower 4 (total 19).",
+    "ERS/ESTS 2009: if FEV1 and DLCO are both above 80% predicted, no further testing; otherwise exercise testing. VO2peak above 20 mL/kg/min (75% predicted) permits pneumonectomy; below 10 mL/kg/min (35%) is high risk for any major resection. An updated ERS/ESTS guideline was published in 2025.",
+    "Lateral position, anaesthetised and paralysed: the non-dependent lung is better ventilated, the dependent lung better perfused. Opening the chest worsens the mismatch.",
+    "On one-lung ventilation the non-ventilated lung is a true shunt, limited to about 20-30% by hypoxic pulmonary vasoconstriction, gravity and surgical compression.",
+    "Left-sided double-lumen tube for almost all cases; typical sizes 37 Fr for women and 39 Fr for men; depth roughly 12 + height/10 cm at the teeth. Always confirm with a fibreoptic bronchoscope, and again after positioning.",
+    "Hypoxaemia on OLV: FiO2 1.0, check tube position, recruit and apply PEEP to the ventilated lung, then CPAP or oxygen insufflation to the operative lung, intermittent two-lung ventilation, and pulmonary artery clamping in pneumonectomy.",
+    "Protective OLV: tidal volume 4-6 mL/kg predicted body weight, PEEP 5-10 cmH2O, recruitment, lowest plateau and driving pressures, permissive hypercapnia, and the lowest FiO2 that keeps saturation above about 92%.",
+    "**PROSPECT VATS (2022)**: paracetamol plus NSAID or COX-2 inhibitor, with paravertebral or erector spinae plane block first-line and serratus anterior plane block second-line; thoracic epidural is not recommended for VATS.",
+    "For open thoracotomy, paravertebral block gives analgesia comparable to thoracic epidural with less hypotension, urinary retention, nausea and pruritus."
+  ],
+  "deep": [
+    {
+      "h": "Pre-operative assessment for lung resection",
+      "p": [
+        "The questions are whether the patient can survive the operation, and whether they will have an acceptable quality of life with what remains. Every patient needs spirometry and DLCO; DLCO predicts complications even when FEV1 is normal. Predicted post-operative values are calculated by segment counting for lobectomy and, for pneumonectomy or when function is unevenly distributed, from quantitative perfusion scanning."
+      ],
+      "table": {
+        "head": ["Algorithm", "Step 1", "Step 2", "Step 3"],
+        "rows": [
+          ["ERS/ESTS 2009 (Brunelli)", "Cardiac assessment; FEV1 and DLCO. Both above 80%: proceed up to pneumonectomy", "Either below 80%: formal exercise test. VO2peak above 75% or 20 mL/kg/min: proceed. Below 35% or 10 mL/kg/min: lobectomy or pneumonectomy not recommended", "Between: calculate ppoFEV1 and ppoDLCO. Both above 30%: resection up to calculated extent. Either below 30%: calculate ppoVO2peak; below 35% or 10 mL/kg/min is prohibitive"],
+          ["ACCP 2013 (Brunelli)", "Cardiac risk (ThRCRI), then ppoFEV1 and ppoDLCO. Both above 60%: low risk", "Either 30-60%: low-technology exercise test (stair climb above 22 m or shuttle walk above 400 m is acceptable)", "Either below 30%, or poor low-technology test: CPET. VO2max above 20 low risk, 10-20 moderate, below 10 mL/kg/min high risk"]
+        ]
+      },
+      "list": [
+        "Thoracic Revised Cardiac Risk Index: pneumonectomy, ischaemic heart disease, previous stroke or TIA (1.5 points each) and creatinine above 2 mg/dL (1 point); a score of 2 or more merits cardiology review.",
+        "Stair climbing is a useful bedside screen: five flights suggests VO2max above 20 mL/kg/min, inability to climb two flights suggests high risk.",
+        "The 2025 ERS/ESTS guideline retains DLCO and ppoFEV1 for stratification and adds recommendations on split function, cardiological testing, risk scores, sublobar resection and prehabilitation; read its thresholds before the interview.",
+        "Other items: smoking cessation (ideally more than 4 weeks), treatment of COPD and infection, nutrition, anaemia, the '4 Ms' of lung cancer (mass effects, metabolic effects, metastases, medications such as bleomycin and cisplatin).",
+        "In India a large share of thoracic surgery is for tuberculosis sequelae, bronchiectasis, aspergilloma, hydatid disease and empyema: expect destroyed lung, dense adhesions, bleeding and a real need for lung isolation to prevent contamination."
+      ]
+    },
+    {
+      "h": "Physiology of the lateral position and one-lung ventilation",
+      "list": [
+        "Awake, lateral: the dependent lung is both better perfused (gravity) and better ventilated (dependent hemidiaphragm is stretched and contracts more effectively; the lung sits on the steep part of its compliance curve). Matching is preserved.",
+        "Anaesthetised, spontaneous: FRC falls, the dependent lung moves to the flat lower part of the curve, and ventilation shifts to the non-dependent lung.",
+        "Paralysed and ventilated: the dependent diaphragm is pushed up by abdominal contents, and the mediastinum compresses the dependent lung; ventilation goes preferentially to the upper lung while perfusion remains dependent.",
+        "Open chest: compliance of the upper lung rises further; mismatch is maximal.",
+        "One-lung ventilation: all ventilation goes to the dependent lung; the non-dependent lung continues to be perfused and becomes a right-to-left shunt.",
+        "Hypoxic pulmonary vasoconstriction diverts roughly half of the blood flow of the non-ventilated lung. It is triggered mainly by alveolar oxygen tension, begins within seconds, and has a second slower phase reaching a maximum over about two hours.",
+        "HPV is inhibited by volatile agents in a dose-dependent manner (modest at 1 MAC or less), vasodilators such as nitroprusside and nitroglycerin, hypocapnia and alkalosis, hypothermia, and both very high and very low pulmonary artery pressures or cardiac output. Intravenous agents do not inhibit it, but clinical trials have not shown a meaningful oxygenation advantage of propofol over modern volatile agents.",
+        "CO2 elimination is usually maintained because the ventilated lung can compensate; oxygenation cannot, because of the shape of the oxyhaemoglobin curve."
+      ]
+    },
+    {
+      "h": "Lung isolation: indications and devices",
+      "table": {
+        "head": ["Device", "Advantages", "Disadvantages"],
+        "rows": [
+          ["Left double-lumen tube", "Rapid, reliable isolation; suction and CPAP to either lung; bronchoscopy of either lung; easy conversion between one- and two-lung ventilation", "Large and rigid; harder with a difficult airway; must be changed if post-operative ventilation is needed; airway trauma"],
+          ["Right double-lumen tube", "Needed when the left main bronchus is involved (left pneumonectomy with proximal tumour, sleeve resection, distorted left bronchus)", "Short right main bronchus with early upper lobe take-off: the ventilating slot is easily malpositioned"],
+          ["Bronchial blocker (Arndt, Cohen, Uniblocker, EZ-Blocker)", "Uses a standard tube: good for difficult airway, nasal intubation, tracheostomy, children, need for post-operative ventilation, selective lobar blockade", "Slower lung collapse, more displacement, limited suction, cannot bronchoscope the blocked lung"],
+          ["Endobronchial single-lumen tube", "Emergency (massive haemoptysis) and small children", "No access to the other lung"]
+        ]
+      },
+      "list": [
+        "Indications in the classical 'absolute' group: protecting one lung from the other (pus, blood), controlling the distribution of ventilation (bronchopleural fistula, giant bulla, tracheobronchial disruption) and unilateral lung lavage. Surgical exposure is the commonest indication and for VATS is effectively mandatory.",
+        "Bronchoscopic check of a left tube through the tracheal lumen: carina in view, a rim of blue bronchial cuff just below the carina in the left main bronchus, right upper lobe orifice identified (three segmental openings) to confirm orientation. Through the bronchial lumen: left upper and lower lobe orifices both visible.",
+        "Malposition presents as high airway pressure, failure of lung collapse, or hypoxaemia; it is the first thing to exclude in any problem during OLV.",
+        "Children: the smallest double-lumen tube is 26 Fr, suitable from about 8 years; below that use a blocker or endobronchial intubation."
+      ]
+    },
+    {
+      "h": "Hypoxaemia during one-lung ventilation",
+      "p": [
+        "With fibreoptic confirmation and protective ventilation, clinically important hypoxaemia now occurs in fewer than one in ten cases. Predictors are right-sided surgery, supine position, good pre-operative spirometry (no intrinsic PEEP in the ventilated lung), a high proportion of perfusion to the operative lung, low PaO2 during two-lung ventilation, and obesity."
+      ],
+      "list": [
+        "Severe or sudden desaturation: tell the surgeon, 100% oxygen, re-inflate and resume two-lung ventilation, then find the cause.",
+        "Gradual desaturation, in order: increase FiO2 to 1.0; check tube or blocker position with the bronchoscope and suction secretions; make sure cardiac output and haemoglobin are adequate.",
+        "Recruitment manoeuvre to the ventilated lung followed by PEEP (5-10 cmH2O); too much PEEP diverts blood to the non-ventilated lung.",
+        "Oxygen to the non-ventilated lung: CPAP of 2-5 cmH2O after a partial re-inflation, or simple oxygen insufflation; in VATS, where any inflation obstructs the view, use bronchoscope-guided segmental insufflation or intermittent brief re-inflation.",
+        "Intermittent two-lung ventilation by agreement with the surgeon.",
+        "Reduce shunt flow mechanically: early clamping of the pulmonary artery in pneumonectomy.",
+        "Review drugs: reduce volatile to 1 MAC or less, stop vasodilators.",
+        "Refractory cases in special circumstances: ECMO."
+      ]
+    },
+    {
+      "h": "Protective one-lung ventilation and fluids",
+      "list": [
+        "Acute lung injury after lung resection is uncommon but carries high mortality; risk factors are pneumonectomy (especially right), high airway pressures, large fluid loads, alcohol use and prior chemoradiation.",
+        "Tidal volume 4-6 mL/kg predicted body weight with PEEP; plateau pressure below about 25 cmH2O; attention to driving pressure; pressure- or volume-controlled modes are both acceptable.",
+        "Recruit the ventilated lung after starting OLV; re-expand the operative lung gently under vision at the end, with low FiO2 where possible.",
+        "Accept moderate hypercapnia unless there is pulmonary hypertension or raised intracranial pressure.",
+        "Evidence is still evolving: individualised open-lung strategies reduced post-operative pulmonary complications in the iPROVE-OLV trial, whereas the large PROTHOR trial comparing higher PEEP with recruitment against lower PEEP did not show fewer pulmonary complications. Check the final publications before quoting figures.",
+        "Fluids: aim for euvolaemia, avoiding the positive balances associated with post-pneumonectomy pulmonary oedema; hypotension from epidural or deep anaesthesia is treated with vasopressor, not litres of crystalloid. Over-restriction risks AKI.",
+        "Post-operative: early extubation, sitting position, chest drain on underwater seal without suction after pneumonectomy, physiotherapy, and prophylaxis and early treatment of atrial fibrillation."
+      ]
+    },
+    {
+      "h": "VATS, robotic and non-intubated surgery",
+      "list": [
+        "VATS lobectomy gives less pain, fewer pulmonary complications and shorter stay than thoracotomy, with equivalent oncological outcome, but needs perfect lung collapse and tolerates CPAP poorly.",
+        "Robotic surgery adds CO2 insufflation into the chest (acts like a tension pneumothorax: watch venous return and airway pressures), restricted access to the patient and long operating times.",
+        "Non-intubated VATS uses spontaneous ventilation under sedation or light general anaesthesia with a supraglottic airway, plus regional anaesthesia (thoracic epidural, paravertebral or intercostal blocks) and usually an intrathoracic vagal block to suppress cough. The open hemithorax produces a surgical pneumothorax, with hypercapnia and paradoxical respiration that are usually tolerated.",
+        "Relative contraindications: obesity, anticipated difficult airway, dense adhesions, large central tumours, haemodynamic instability, an inexperienced team.",
+        "A conversion plan must be rehearsed: intubation in the lateral position with a single-lumen tube and blocker, or a double-lumen tube using a videolaryngoscope.",
+        "Benefits claimed are faster recovery and fewer airway complications; high-quality outcome evidence remains limited."
+      ]
+    },
+    {
+      "h": "Analgesia after thoracic surgery",
+      "table": {
+        "head": ["Technique", "For", "Against"],
+        "rows": [
+          ["Thoracic epidural", "Long regarded as the standard for thoracotomy; bilateral; titratable", "Hypotension, urinary retention, pruritus, motor block, failure rate, anticoagulant constraints; not recommended by PROSPECT for VATS"],
+          ["Paravertebral block or catheter", "Analgesia comparable to epidural for thoracotomy with fewer minor side effects (Cochrane review, Yeung 2016); can be placed by the surgeon under vision; recommended first-line by PROSPECT for VATS", "Unilateral; local anaesthetic toxicity with large doses; pleural puncture"],
+          ["Erector spinae plane block", "Simple, superficial, safe with anticoagulants; recommended first-line by PROSPECT for VATS", "Variable spread; evidence against epidural for open surgery is limited"],
+          ["Serratus anterior plane block", "Easy in the lateral position; second-line in PROSPECT", "Covers lateral chest wall only; not posterior ports or drain sites reliably"],
+          ["Intercostal blocks, intrathecal morphine, cryoanalgesia", "Useful alternatives when catheters are not possible", "Short duration (intercostals); delayed respiratory depression (intrathecal); neuralgia (cryo)"]
+        ]
+      },
+      "list": [
+        "PROSPECT VATS (Feray, Anaesthesia 2022): basic analgesia with paracetamol and NSAID or COX-2 inhibitor started before or during surgery and continued; intra-operative dexmedetomidine when basic analgesia cannot be given; regional block as above; opioids for rescue.",
+        "Chronic post-thoracotomy pain affects a large minority at 6 months; it is mostly neuropathic from intercostal nerve injury. Good acute analgesia has not been shown conclusively to prevent it.",
+        "Ipsilateral shoulder pain after thoracotomy is phrenic-mediated and is not covered by an epidural; paracetamol and NSAIDs help, and phrenic nerve infiltration by the surgeon is effective."
+      ]
+    }
+  ],
+  "pearls": [
+    "Examiners want the formula and a worked example: pre-operative FEV1 70% with right lower lobectomy gives 70 x (1 - 5/19), about 52%.",
+    "A patient with COPD may have a better-than-predicted post-operative FEV1 after resecting a hyperinflated lobe (the lung volume reduction effect).",
+    "First step in almost every OLV problem is the bronchoscope, not the ventilator.",
+    "CPAP to the non-dependent lung works only if that lung has been partially inflated first; applied to a fully collapsed lung it does nothing.",
+    "HPV inhibition by volatile agents is a favourite question; the honest answer is that it is real in the laboratory and clinically minor at 1 MAC.",
+    "After pneumonectomy the drain is never put on suction, and sudden cardiovascular collapse on turning the patient should make you think of cardiac herniation."
+  ],
+  "guidelines": [
+    { "name": "PROSPECT guideline for video-assisted thoracoscopic surgery (Feray et al., Anaesthesia)", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9297998/" },
+    { "name": "ERS/ESTS clinical guidelines on fitness for radical therapy in lung cancer patients (Brunelli et al.)", "year": "2009", "url": "https://pubmed.ncbi.nlm.nih.gov/19567600/" },
+    { "name": "ERS/ESTS clinical practice guideline on fitness for curative intent treatment of lung cancer", "year": "2025", "url": "https://publications.ersnet.org/content/erj/66/5/2500156" }
+  ],
+  "videos": [
+    { "title": "Double-lumen tube placement and fibreoptic confirmation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=double+lumen+tube+placement+fibreoptic+confirmation", "kind": "search" },
+    { "title": "One-lung ventilation physiology and hypoxaemia management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=one+lung+ventilation+physiology+hypoxemia+management+Slinger", "kind": "search" },
+    { "title": "Thoracic paravertebral and erector spinae plane block", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NYSORA+thoracic+paravertebral+block+erector+spinae+plane+block", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on anesthesia for thoracic surgery (Slinger and Campos)",
+    "Slinger: Principles and Practice of Anesthesia for Thoracic Surgery",
+    "Barash Clinical Anesthesia: chapter on anesthesia for thoracic surgery",
+    "PROSPECT VATS recommendations (open access, Anaesthesia 2022, and esraeurope.org/prospect)",
+    "BJA Education articles on one-lung ventilation, pre-operative assessment for lung resection and non-intubated thoracic surgery",
+    "thoracic-anesthesia.com bronchoscopy simulator (University of Toronto) for bronchial anatomy"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 64-year-old smoker with a right upper lobe carcinoma has an FEV1 of 58% predicted and a DLCO of 55% predicted. The surgeon asks you whether he is fit for lobectomy. How do you decide?",
+      "framework": "Three-legged stool, calculate predicted post-operative values, apply a named algorithm, then cardiac risk and optimisation.",
+      "answer": [
+        "I assess three things: respiratory mechanics, gas exchange and cardiopulmonary reserve, alongside cardiac risk.",
+        "Right upper lobectomy removes 3 of 19 segments, so ppoFEV1 is 58 x 16/19, about 49%, and ppoDLCO about 46%.",
+        "Both are above 40%, which by Slinger's approach predicts an acceptable risk, and above 30%, the ERS/ESTS lower limit.",
+        "Because his baseline values are below 80%, the ERS/ESTS algorithm asks for exercise testing; under ACCP 2013, values between 30 and 60% call for a stair climb or shuttle walk, with formal CPET if he does poorly.",
+        "A VO2max above 15-20 mL/kg/min would confirm fitness; below 10 would make me advise against lobectomy and discuss sublobar resection or stereotactic radiotherapy.",
+        "I calculate the thoracic revised cardiac risk index and look for ischaemic heart disease.",
+        "I use the waiting time for smoking cessation, bronchodilator optimisation, physiotherapy and prehabilitation.",
+        "My answer to the surgeon is that he is likely to be fit for lobectomy but not for pneumonectomy, and I would say so explicitly in case the operation has to be extended."
+      ],
+      "pitfalls": [
+        "Quoting absolute FEV1 in litres rather than percentage predicted.",
+        "Ignoring DLCO.",
+        "Not considering what happens if the surgeon needs to convert to pneumonectomy."
+      ],
+      "followups": [
+        "How would a perfusion scan change your calculation?",
+        "What has changed in the 2025 ERS/ESTS guideline?",
+        "How would you prehabilitate this patient?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a right VATS lobectomy on one-lung ventilation, the saturation drifts down to 86% over ten minutes. Talk me through your management.",
+      "framework": "Severity first, then a fixed stepwise sequence, mentioning the limits imposed by VATS.",
+      "answer": [
+        "I inform the surgeon and increase the FiO2 to 1.0; if the fall were rapid or below about 85% I would ask for the lung to be re-inflated straight away.",
+        "I check the double-lumen tube with the bronchoscope, since malposition and secretions are the commonest causes, and I confirm adequate ventilation of all left lobes.",
+        "I check the circulation: blood pressure, cardiac output, haemoglobin; a low mixed venous saturation makes any shunt worse.",
+        "I perform a recruitment manoeuvre on the left lung and apply or adjust PEEP.",
+        "If that is insufficient I deliver oxygen to the operative lung. In VATS, CPAP obscures the field, so I use low-flow oxygen insufflation or bronchoscope-guided insufflation to a non-operative segment, or brief intermittent re-inflation agreed with the surgeon.",
+        "I reduce the volatile concentration to 1 MAC or less or change to propofol, and stop any vasodilator.",
+        "If the problem persists I ask whether the surgeon can clamp the pulmonary artery branch early, or we continue with intermittent two-lung ventilation."
+      ],
+      "pitfalls": [
+        "Jumping to CPAP without checking tube position.",
+        "Applying high PEEP repeatedly and worsening shunt.",
+        "Failing to communicate with the surgeon before re-inflating the lung."
+      ],
+      "followups": [
+        "What are the predictors of hypoxaemia during OLV?",
+        "What factors inhibit hypoxic pulmonary vasoconstriction?",
+        "What ventilator settings do you use for one-lung ventilation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Explain the changes in ventilation and perfusion when a patient is turned lateral, anaesthetised, paralysed and then has one lung collapsed.",
+      "framework": "Go through the states in sequence, each time stating where ventilation and perfusion go and why.",
+      "answer": [
+        "Awake in the lateral position, the dependent lung receives more perfusion because of gravity and more ventilation because it lies on the steep part of the compliance curve and its hemidiaphragm contracts more effectively, so matching is good.",
+        "With induction of anaesthesia FRC falls; the dependent lung moves to the flat part of the curve and the upper lung to the steep part, so ventilation shifts upward while perfusion stays dependent.",
+        "With paralysis and positive pressure, abdominal contents push the dependent hemidiaphragm cephalad and the mediastinum compresses the lower lung, increasing the mismatch.",
+        "Opening the chest removes the chest wall restraint on the upper lung, which becomes even more compliant.",
+        "On one-lung ventilation the upper lung is not ventilated but still perfused: a true shunt.",
+        "The shunt is limited to about 20-30% by hypoxic pulmonary vasoconstriction, gravity and surgical retraction, with any disease in the operative lung reducing its perfusion further.",
+        "The dependent lung now takes the whole tidal volume and must not be allowed to become atelectatic, which is why PEEP and recruitment matter."
+      ],
+      "pitfalls": [
+        "Confusing awake and anaesthetised states.",
+        "Not being able to draw the compliance curve."
+      ],
+      "followups": [
+        "What is hypoxic pulmonary vasoconstriction and what is its time course?",
+        "Why is PaCO2 maintained while PaO2 falls?",
+        "How does the supine position differ during OLV?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in analgesia for thoracic surgery? Is the thoracic epidural still the gold standard?",
+      "framework": "Separate thoracotomy from VATS, quote PROSPECT and Cochrane, give a personal protocol.",
+      "answer": [
+        "The picture has changed with minimally invasive surgery. For VATS, the 2022 PROSPECT recommendations no longer recommend a thoracic epidural.",
+        "They recommend paracetamol with an NSAID or COX-2 inhibitor as the base, a paravertebral or erector spinae plane block as first-choice regional technique, serratus anterior plane block as second choice, and opioids only as rescue.",
+        "For open thoracotomy the epidural remains effective, but paravertebral block gives equivalent pain relief with less hypotension, urinary retention, nausea and itching.",
+        "Fascial plane blocks are attractive because they are simple, can be done after induction in the lateral position and are safer in anticoagulated patients; their evidence against epidural for open surgery is still limited.",
+        "Dexmedetomidine has a role as an adjunct; gabapentinoids and ketamine are not routinely recommended.",
+        "In my practice: VATS gets an ultrasound-guided erector spinae or paravertebral block with multimodal oral analgesia; thoracotomy gets a paravertebral catheter or a thoracic epidural depending on anticoagulation and the patient.",
+        "I would audit pain scores and opioid use in the department to check that the change is working."
+      ],
+      "pitfalls": [
+        "Saying epidural is mandatory for all thoracic surgery.",
+        "Not distinguishing VATS from thoracotomy."
+      ],
+      "followups": [
+        "How do you perform an erector spinae plane block and what is the proposed mechanism?",
+        "How would you manage ipsilateral shoulder pain?",
+        "What is the incidence and nature of chronic post-thoracotomy pain?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach a resident to place and confirm a left-sided double-lumen tube?",
+      "framework": "Pre-reading of anatomy, skills station, supervised practice with a checklist, and troubleshooting.",
+      "answer": [
+        "I start with bronchial anatomy on a simulator or the Toronto online bronchoscopy tool: the resident must recognise the carina, the right upper lobe with its three segments, and the left upper and lower lobe division.",
+        "On a manikin I teach size selection, stylet handling, insertion with the bronchial curve anterior, rotation 90 degrees to the left once the cuff passes the cords, and advancing to about 12 plus height divided by 10 centimetres.",
+        "I teach clinical confirmation by sequential clamping, but stress that it is unreliable and that bronchoscopy is mandatory.",
+        "Bronchoscopy through the tracheal lumen shows the carina with a rim of blue cuff in the left main bronchus; through the bronchial lumen both left lobar orifices are visible.",
+        "They repeat the check after lateral positioning, since the tube usually moves outward with neck extension.",
+        "I then cover what to do when it goes wrong: tube in the wrong side, too deep, too shallow, cuff herniation, and the alternative of a bronchial blocker in a difficult airway.",
+        "Competence is signed off after a set number of supervised placements using a direct observation checklist."
+      ],
+      "pitfalls": [
+        "Relying on auscultation alone.",
+        "Not rechecking after positioning."
+      ],
+      "followups": [
+        "When would you choose a right-sided tube?",
+        "How would you isolate the lung in a patient with a known difficult airway?",
+        "What are the complications of double-lumen tubes?"
+      ]
+    }
+  ]
+}

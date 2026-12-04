@@ -1,0 +1,249 @@
+{
+  "id": "clinical-fluids",
+  "domain": "clinical",
+  "order": 19,
+  "title": "Perioperative fluid therapy",
+  "priority": "must",
+  "summary": "Explain fluid physiology with the revised Starling model, choose the fluid and the amount on trial evidence (SMART, PLUS, RELIEF, OPTIMISE II), and apply a practical perioperative strategy.",
+  "highYield": [
+    "Revised Starling principle: the **endothelial glycocalyx** is the semipermeable layer; filtration is opposed by the oncotic pressure of the sub-glycocalyx space, not the interstitium, so there is **no steady-state reabsorption** at the venular end. Filtered fluid returns via lymph.",
+    "Volume effect is **context-sensitive**: a colloid or crystalloid bolus stays intravascular longer in a hypovolaemic, low capillary pressure state and leaks rapidly in a normovolaemic or inflamed patient.",
+    "0.9% saline: Na 154, Cl 154 mmol/L, strong ion difference zero: causes **hyperchloraemic metabolic acidosis** and reduces renal blood flow in volunteers. Ringer's lactate: Na about 130, Cl about 110, K 4, Ca about 1.5-2, lactate 28 mmol/L, slightly hypotonic. Plasma-Lyte 148: Na 140, Cl 98, K 5, Mg 1.5, acetate 27, gluconate 23 mmol/L.",
+    "Balanced versus saline: SMART (2018) found a small reduction in major adverse kidney events with balanced crystalloids in ICU; **BaSICS (2021) and PLUS (2022)** found no significant mortality difference. Pooled analysis suggests a probable small benefit of balanced solutions; saline remains preferred in traumatic brain injury and hypochloraemic alkalosis.",
+    "Hydroxyethyl starch causes kidney injury and increased mortality in sepsis (6S, VISEP, CHEST) and should not be used in critically ill patients; its marketing authorisation was suspended in the European Union in 2022. Albumin is safe except in traumatic brain injury (SAFE).",
+    "**RELIEF (NEJM 2018)**: 3,000 major abdominal surgery patients; restrictive (median 3.7 L in 24 h) versus liberal (6.1 L). No difference in disability-free survival at 1 year, but **more acute kidney injury** with restriction (8.6% versus 5.0%).",
+    "Practical target after RELIEF: a **moderately liberal** regimen with a positive balance of about 1-2 L at the end of major surgery, not 'zero balance'.",
+    "Goal-directed therapy: **OPTIMISE II (2023)** found no reduction in postoperative infection with cardiac output-guided fluid and low-dose inotrope in major gastrointestinal surgery, with more acute cardiac events; routine use is not supported.",
+    "Fluid responsiveness: pulse pressure or stroke volume variation above about 12-13% predicts response only with controlled ventilation, tidal volume 8 mL/kg or more, sinus rhythm and a closed chest. Otherwise use a passive leg raise or a measured fluid challenge.",
+    "Maintenance needs in adults (NICE CG174): 25-30 mL/kg/day water, about 1 mmol/kg/day each of sodium, potassium and chloride, and 50-100 g/day glucose."
+  ],
+  "deep": [
+    {
+      "h": "Physiology: compartments, glycocalyx and the fate of infused fluid",
+      "p": [
+        "Total body water is about 60% of body weight in a young adult male: two-thirds intracellular, one-third extracellular, of which about a quarter is plasma. Sodium-containing isotonic fluids distribute through the extracellular space; glucose solutions distribute through total body water once the glucose is metabolised.",
+        "The glycocalyx is a gel of proteoglycans and glycosaminoglycans on the luminal endothelium that binds plasma proteins to form the endothelial surface layer. It is shed by ischaemia-reperfusion, sepsis and inflammation, hyperglycaemia, surgical trauma and, experimentally, by acute hypervolaemia via atrial natriuretic peptide. Shedding increases capillary leak, tissue oedema and leucocyte adhesion."
+      ],
+      "list": [
+        "Consequences of the revised model (Woodcock and Woodcock 2012): colloids cannot draw fluid back from the interstitium; in a leaky state colloid escapes too; crystalloid given to an anaesthetised vasodilated patient with low capillary pressure has a greater volume effect than the traditional '3 to 1' rule suggests.",
+        "The stress response retains sodium and water (ADH, aldosterone), so postoperative patients excrete a salt and water load slowly; hypotonic maintenance risks hyponatraemia.",
+        "The 'third space' as a sequestered non-functional compartment is not supported by tracer studies; losses are to interstitial oedema driven by fluid excess and inflammation.",
+        "Preoperative deficit after modern fasting is small: clear fluids are allowed up to 2 hours (1 hour in children), and prolonged fasting should be avoided rather than replaced."
+      ]
+    },
+    {
+      "h": "Crystalloids",
+      "table": {
+        "head": ["Fluid", "Na", "Cl", "K", "Buffer", "Osmolarity (mOsm/L)", "Notes"],
+        "rows": [
+          ["Plasma", "135-145", "95-105", "3.5-5", "Bicarbonate 24", "about 285-295", "Reference"],
+          ["0.9% saline", "154", "154", "0", "None", "308", "Hyperchloraemic acidosis; compatible with blood; use in brain injury, hypochloraemia"],
+          ["Ringer's lactate / Hartmann's", "130-131", "109-111", "4-5", "Lactate 28-29", "about 273-278", "Contains calcium; slightly hypotonic, avoid large volumes in raised intracranial pressure"],
+          ["Plasma-Lyte 148 and similar acetate solutions", "140", "98", "5", "Acetate 27, gluconate 23", "about 294", "Calcium-free, isotonic; costlier"],
+          ["5% dextrose", "0", "0", "0", "None", "278 (free water after metabolism)", "Not a resuscitation fluid"],
+          ["0.45% saline with 5% dextrose", "77", "77", "0", "None", "Hypotonic in effect", "Risk of hyponatraemia, especially in children"]
+        ]
+      },
+      "list": [
+        "**Saline versus balanced**: SMART and SALT-ED (single-centre cluster-crossover, 2018) showed about a 1% absolute reduction in major adverse kidney events at 30 days with balanced crystalloids. BaSICS (Brazil, about 11,000 ICU patients) and PLUS (Australia and New Zealand, about 5,000) found no significant difference in 90-day mortality. A patient-level meta-analysis concluded a high probability that balanced crystalloids reduce mortality slightly, with possible harm in traumatic brain injury.",
+        "**Surgical data**: saline produced more hyperchloraemic acidosis and, in some studies, more renal replacement therapy; in deceased-donor kidney transplantation, BEST-Fluids (Lancet 2023) showed less delayed graft function with a balanced crystalloid than with saline.",
+        "**Potassium myth**: balanced fluids containing 4-5 mmol/L potassium do not cause hyperkalaemia in renal failure; saline-induced acidosis shifts potassium out of cells and has produced higher potassium levels in renal transplant studies.",
+        "**Lactate**: metabolised mainly by the liver to bicarbonate; in severe liver failure or shock lactate clearance is slowed but lactated solutions are not contraindicated; they do confound lactate interpretation slightly.",
+        "**Calcium and blood**: Ringer's lactate should not be co-infused slowly through the same line as citrated blood; this is not a concern with rapid transfusion."
+      ]
+    },
+    {
+      "h": "Colloids",
+      "list": [
+        "**Hydroxyethyl starch**: VISEP and 6S (sepsis) showed more renal replacement therapy and, in 6S, higher mortality; CHEST (ICU) showed more renal replacement therapy. In elective abdominal surgery, FLASH (JAMA 2020) showed no benefit of starch over saline for death or major complications. Regulators have issued boxed warnings and the European marketing authorisations were suspended in 2022. Starch is still sold in India; there is no indication for it that cannot be met by a safer fluid.",
+        "**Gelatins**: short intravascular persistence, the highest rate of anaphylaxis among colloids, no outcome benefit shown, and concern about kidney injury in observational data.",
+        "**Albumin**: SAFE (2004) showed 4% albumin equivalent to saline in ICU, with higher mortality in traumatic brain injury. ALBIOS (2014) found no mortality benefit from 20% albumin in sepsis. Accepted uses: large-volume paracentesis, spontaneous bacterial peritonitis, hepatorenal syndrome, plasma exchange, and as a second-line fluid in septic shock needing large crystalloid volumes (Surviving Sepsis 2021).",
+        "**Dextrans**: now largely obsolete: anaphylaxis, interference with cross-matching and haemostasis.",
+        "The traditional argument that colloids restore volume with a third of the crystalloid volume is not borne out: observed ratios in the large trials were about 1 to 1.2-1.4."
+      ]
+    },
+    {
+      "h": "How much: restrictive, liberal and goal-directed",
+      "list": [
+        "**The curve**: both hypovolaemia (hypoperfusion, acute kidney injury) and overload (pulmonary and gut oedema, ileus, anastomotic leak, impaired wound healing) cause harm; the aim is the flat part of the U-shaped curve.",
+        "**Brandstrup 2003** and other small trials found fewer complications with restrictive regimens after colorectal surgery, leading enhanced recovery programmes to advocate 'zero balance'.",
+        "**RELIEF 2018**: restrictive arm received a bolus of 5 mL/kg or less at induction then 5 mL/kg/h intraoperatively and 0.8 mL/kg/h afterwards; liberal arm 10 mL/kg then 8 mL/kg/h, and 1.5 mL/kg/h afterwards. Primary outcome (disability-free survival at 1 year) 81.9% versus 82.3%. Acute kidney injury 8.6% versus 5.0%; surgical site infection and renal replacement therapy were numerically higher with restriction.",
+        "**Interpretation**: for major abdominal surgery give a balanced crystalloid at about 10-12 mL/kg/h during open surgery (less for laparoscopy) aiming for 1-2 L positive at the end; treat hypotension from anaesthetic vasodilatation with vasopressors rather than litres of fluid, but do not use vasopressors to mask hypovolaemia.",
+        "**Goal-directed therapy**: stroke volume optimisation with repeated 200-250 mL challenges until the rise is under 10%. Early single-centre trials were positive; OPTIMISE (2014) did not reach significance (36.6% versus 43.4% complications); OPTIMISE II (2,498 patients, published in BMJ) showed no reduction in postoperative infection (about 23% in each arm) and more acute cardiac events with the intervention, attributed to the dopexamine component and fluid loading; a FEDORA-type benefit has not been reproduced at scale.",
+        "**Where monitoring still helps**: high-risk patients and operations with large fluid shifts or blood loss, where dynamic indices or cardiac output trends identify non-responders and prevent unnecessary fluid."
+      ]
+    },
+    {
+      "h": "Assessing fluid responsiveness",
+      "table": {
+        "head": ["Method", "Threshold", "Limitations"],
+        "rows": [
+          ["Pulse pressure variation / stroke volume variation", "Above 12-13% suggests responder; below 9% non-responder; grey zone between", "Needs controlled ventilation with tidal volume 8 mL/kg or more, regular rhythm, closed chest, normal intra-abdominal pressure, no right heart failure"],
+          ["Passive leg raise", "Stroke volume or cardiac output rise of 10% or more within 1-2 min", "Needs a real-time flow monitor; unreliable with intra-abdominal hypertension; impractical intraoperatively"],
+          ["Fluid challenge", "250 mL (or about 3-4 mL/kg) over 5-10 min; stroke volume rise 10% or more", "It is fluid administration; repeated challenges accumulate"],
+          ["End-expiratory occlusion, tidal volume challenge", "Cardiac output rise 5% or more; change in PPV when tidal volume raised from 6 to 8 mL/kg", "ICU techniques"],
+          ["Static pressures (CVP)", "Poor predictors", "Trends and extremes only"]
+        ]
+      },
+      "p": [
+        "Being fluid-responsive is physiological and not an indication for fluid in itself: give fluid only if there is also evidence of inadequate perfusion."
+      ]
+    },
+    {
+      "h": "Special situations and the paediatric cross-reference",
+      "list": [
+        "**Neurosurgery and brain injury**: isotonic fluids only; 0.9% saline is the default; avoid hypotonic solutions and albumin; treat hyponatraemia actively.",
+        "**Renal transplant and chronic kidney disease**: balanced crystalloid is at least as safe as saline; avoid starch.",
+        "**Sepsis**: balanced crystalloid 30 mL/kg initial resuscitation as suggested by Surviving Sepsis 2021, then reassess dynamically; early vasopressor.",
+        "**Haemorrhage**: blood products early, crystalloid restricted until control of bleeding (see transfusion topic).",
+        "**Liver resection**: low central venous pressure technique during transection, then replacement.",
+        "**Free flap and bowel anastomosis**: avoid both extremes; excess crystalloid worsens flap and anastomotic oedema.",
+        "**Postoperative**: stop intravenous fluid as soon as oral intake is adequate; if needed, maintenance at 25-30 mL/kg/day with electrolytes and replacement of measured losses with matching fluid (gastric losses with saline plus potassium).",
+        "**Children (see paediatric domain)**: intraoperative isotonic balanced solution, with 1-2.5% glucose for neonates and infants at risk of hypoglycaemia; Holliday-Segar 4-2-1 rule for maintenance requirement but isotonic fluids and often reduced rates postoperatively because of non-osmotic ADH secretion; hypotonic fluids have caused fatal hyponatraemic encephalopathy."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'saline or Ringer's lactate?', commit: balanced crystalloid by default; saline for brain injury, hypochloraemic alkalosis (vomiting) and as a drug diluent.",
+    "RELIEF did not show that liberal is better for its primary outcome; it showed restriction to zero balance causes kidney injury. Quote it accurately.",
+    "The acidosis after saline is explained by the Stewart approach: a fluid with a strong ion difference of zero lowers the plasma strong ion difference.",
+    "PPV is invalid in a spontaneously breathing patient, in atrial fibrillation, with low tidal volumes and with an open chest: expect this follow-up every time.",
+    "Urine output of 0.5 mL/kg/h is not a valid intraoperative target: oliguria under anaesthesia is largely a neurohormonal response and chasing it with fluid causes overload."
+  ],
+  "guidelines": [
+    { "name": "RELIEF trial: Restrictive versus liberal fluid therapy for major abdominal surgery (Myles et al., N Engl J Med) - landmark trial rather than guideline", "year": "2018", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1801601" },
+    { "name": "RELIEF trial PubMed record", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29742967/" }
+  ],
+  "videos": [
+    { "title": "Revised Starling principle and the glycocalyx", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=revised+Starling+principle+glycocalyx+fluid+therapy+anaesthesia", "kind": "search" },
+    { "title": "Perioperative fluid therapy: RELIEF trial and goal-directed therapy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+fluid+therapy+RELIEF+trial+goal+directed+therapy+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Perioperative Fluid and Electrolyte Therapy",
+    "Woodcock TE, Woodcock TM. Revised Starling equation and the glycocalyx model of transvascular fluid exchange. Br J Anaesth 2012",
+    "NICE clinical guideline CG174: Intravenous fluid therapy in adults in hospital",
+    "Finfer S et al. (PLUS), N Engl J Med 2022; Zampieri FG et al. (BaSICS), JAMA 2021; Semler MW et al. (SMART), N Engl J Med 2018",
+    "OPTIMISE II trial report (BMJ) on cardiac output-guided haemodynamic therapy in major gastrointestinal surgery",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on perioperative fluid management and on fluid responsiveness"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Tell me about the endothelial glycocalyx and why it matters to an anaesthesiologist.",
+      "framework": "Structure, function, revised Starling model, what damages it, clinical implications.",
+      "answer": [
+        "The glycocalyx is a carbohydrate-rich layer of proteoglycans (syndecan, glypican) and glycosaminoglycans (heparan sulphate, hyaluronan) lining the luminal surface of the endothelium; with bound plasma proteins it forms the endothelial surface layer.",
+        "Functions: it is the principal barrier to protein and water flux, a mechanotransducer for shear stress and nitric oxide release, and it prevents leucocyte and platelet adhesion.",
+        "The revised Starling principle places the oncotic gradient across the glycocalyx, between plasma and the protein-poor sub-glycocalyx space. Net filtration is therefore lower than classically calculated, and fluid is not reabsorbed at the venular end in steady state; it returns via lymphatics.",
+        "It is degraded by sepsis, trauma, ischaemia-reperfusion, hyperglycaemia, major surgery and possibly hypervolaemia through natriuretic peptides.",
+        "Implications: colloids do not pull oedema fluid back into the circulation; the plasma-expanding effect of any fluid depends on capillary pressure and glycocalyx integrity, the idea of context sensitivity; avoiding fluid excess is itself endothelial protection.",
+        "Markers such as syndecan-1 are research tools; no therapy to restore the glycocalyx is proven, though several agents (albumin, steroids, sevoflurane) show experimental protection."
+      ],
+      "pitfalls": [
+        "Drawing the classical Starling diagram with venular reabsorption",
+        "Overclaiming clinical therapies that 'protect the glycocalyx'"
+      ],
+      "followups": [
+        "How does this change your view of colloids?",
+        "What is context-sensitive volume effect?",
+        "Does hypervolaemia really shed the glycocalyx in humans?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What did the RELIEF trial show, and how has it changed your intraoperative fluid practice?",
+      "framework": "PICO in two sentences, results with numbers, interpretation, your practice.",
+      "answer": [
+        "RELIEF, by Myles and colleagues in the New England Journal of Medicine in 2018, randomised 3,000 patients at increased risk of complications having major abdominal surgery to a restrictive regimen aiming at zero balance or a liberal regimen, during and for 24 hours after surgery.",
+        "The restrictive group received a median of 3.7 L and the liberal group 6.1 L in that period; weight gain was 0.3 kg versus 1.6 kg.",
+        "The primary outcome, disability-free survival at one year, was the same: about 82% in both groups.",
+        "Acute kidney injury was more frequent with restriction, 8.6% versus 5.0%, and surgical site infection and renal replacement therapy were also more frequent although not all remained significant after adjustment.",
+        "The message is not that liberal is better but that strict restriction is harmful to the kidney; the 'liberal' arm was in fact moderate by older standards.",
+        "My practice: a balanced crystalloid at roughly 10-12 mL/kg/h in open major abdominal surgery, less in laparoscopic work, aiming to finish 1-2 L positive; replace blood loss; use vasopressors for anaesthetic-induced vasodilatation; and continue modest maintenance postoperatively until drinking.",
+        "I individualise further with dynamic indices in high-risk cases, recognising that OPTIMISE II did not support routine protocolised cardiac-output-guided therapy."
+      ],
+      "pitfalls": [
+        "Saying RELIEF proved liberal fluids improve survival",
+        "No numbers"
+      ],
+      "followups": [
+        "What were the criticisms of RELIEF?",
+        "How does this fit with enhanced recovery protocols?",
+        "What did OPTIMISE II add?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Two hours into a laparotomy for bowel obstruction in a 65-year-old man, blood pressure is 80/45 mmHg, heart rate 110/min, urine output 10 mL in the last hour and the surgeon says the bowel looks oedematous. He has received 3.5 L of saline. How do you decide what to give next?",
+      "framework": "Assess cause of hypotension, test fluid responsiveness, choose fluid and vasopressor, monitor targets.",
+      "answer": [
+        "I first look for causes other than hypovolaemia: bleeding, sepsis with vasodilatation, depth of anaesthesia, surgical compression of the vena cava, pneumothorax, myocardial ischaemia, anaphylaxis.",
+        "Check objective data: arterial blood gas with lactate, haemoglobin, chloride and base deficit; after 3.5 L of saline I expect a hyperchloraemic acidosis that must not be mistaken for hypoperfusion.",
+        "Assess fluid responsiveness: with an arterial line, controlled ventilation at 8 mL/kg and sinus rhythm I would use pulse pressure variation; a value above about 13% supports a fluid challenge, below 9% argues against.",
+        "If responsive, give 250 mL of balanced crystalloid over 5-10 minutes and reassess stroke volume or blood pressure and PPV; repeat only while he responds and perfusion is inadequate.",
+        "Start a noradrenaline infusion early for septic vasodilatation rather than continuing litres of fluid into oedematous bowel; target mean arterial pressure of 65 mmHg or more.",
+        "Change from saline to a balanced solution; consider albumin as second-line in septic shock after large crystalloid volumes; transfuse if haemoglobin is low.",
+        "I would not use urine output alone as a trigger, and I would plan for postoperative ICU care, with source control, antibiotics and reassessment of lactate."
+      ],
+      "pitfalls": [
+        "Reflex further boluses of saline for low urine output",
+        "Using PPV without checking its validity conditions"
+      ],
+      "followups": [
+        "What are the conditions for PPV to be valid?",
+        "Why not give starch here?",
+        "What vasopressor and by which route?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is there any place for colloids in modern perioperative practice?",
+      "framework": "Commit to a position, deal with each colloid by evidence, acknowledge the narrow exceptions.",
+      "answer": [
+        "My position is that crystalloids are the default for both maintenance and resuscitation, and synthetic colloids have no routine role.",
+        "Hydroxyethyl starch increases kidney injury and mortality in sepsis and critical illness; in elective surgery FLASH showed no benefit, and European authorisations were suspended in 2022. I do not use it.",
+        "Gelatins have a short effect, the highest anaphylaxis rate, and no outcome data in their favour.",
+        "Albumin is safe outside traumatic brain injury but costly and of no proven superiority; I reserve it for specific hepatology indications and for septic shock needing large volumes.",
+        "The physiological argument has also weakened: with the revised Starling model and a damaged glycocalyx, colloids leak, and trial volume ratios were only about 1.2-1.4 to 1.",
+        "For bleeding, the right 'colloid' is blood and plasma.",
+        "The 2019 ASA advisory on visual loss in spine surgery still recommends using colloids along with crystalloids in substantial blood loss; if one is to be used there, albumin is the defensible choice."
+      ],
+      "pitfalls": [
+        "Sitting on the fence",
+        "Unaware that starch is still on Indian shelves and why it should not be used"
+      ],
+      "followups": [
+        "What did the SAFE study show in brain injury?",
+        "What would you use for a patient with burns?",
+        "How would you remove starch from your theatre formulary?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach interns to prescribe postoperative maintenance fluids safely?",
+      "framework": "Use the NICE '5 Rs', give numbers, a worked example and common errors.",
+      "answer": [
+        "I use the five Rs: resuscitation, routine maintenance, replacement, redistribution and reassessment; the intern must decide which of these the patient needs before writing anything.",
+        "Routine maintenance for an adult: 25-30 mL/kg/day of water, about 1 mmol/kg/day of sodium, potassium and chloride, and 50-100 g of glucose to limit ketosis; less in the elderly, frail and those with heart or kidney failure.",
+        "Worked example for a 60 kg patient: about 1.5-1.8 L per day, 60 mmol sodium and potassium; I show how different bag combinations meet this and why 3 L of saline does not.",
+        "Replacement: measure drains, nasogastric and stoma losses and replace with a fluid of similar composition, with potassium.",
+        "Reassess daily: weight, fluid balance chart, electrolytes; stop intravenous fluid as soon as the patient drinks.",
+        "Common errors I demonstrate with real charts: prescribing by habit, hypotonic fluids causing hyponatraemia, forgetting potassium, and treating postoperative oliguria with boluses."
+      ],
+      "pitfalls": [
+        "Giving a lecture without a worked example",
+        "Recommending hypotonic maintenance for children"
+      ],
+      "followups": [
+        "What is different in children?",
+        "How does the stress response alter water handling?",
+        "How would you audit fluid prescribing on the surgical wards?"
+      ]
+    }
+  ]
+}

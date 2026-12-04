@@ -1,0 +1,289 @@
+{
+  "id": "palliative-icu-perioperative",
+  "domain": "palliative",
+  "order": 13,
+  "title": "Palliative care in the ICU and the perioperative period",
+  "priority": "must",
+  "summary": "Integrate palliative care into ICU practice (triggers, family meetings, time-limited trials), conduct withdrawal of ventilation humanely and lawfully, anaesthetise patients for palliative procedures with goal-concordant plans, and handle DNAR orders in theatre by required reconsideration.",
+  "highYield": [
+    "ICU palliative care is delivered by the ICU team (**integrative model**), by a consulting palliative team (**consultative model**), or both; triggers for referral include metastatic cancer with organ failure, prolonged ventilation, cardiac arrest survivors with poor neurology, and family conflict.",
+    "**Time-limited trial (TLT)**: an agreement between clinicians and patient or family to use specified treatments for a defined period and to judge response against pre-agreed markers; if the patient improves treatment continues, if not it is withdrawn in favour of comfort care (Quill and Holloway, JAMA 2011).",
+    "**Withdrawal of ventilation**: **terminal extubation** (removal of the tube) or **terminal weaning** (stepwise reduction of support with the tube in place); choice depends on secretions, airway patency and family preference. Neither is superior for comfort if symptoms are anticipated and treated.",
+    "Before withdrawal: legal process complete (boards under the 2023 Supreme Court order), family prepared, **neuromuscular blockers stopped and worn off**, analgesia and sedation given **before** and titrated to signs of distress, monitors and alarms off, DNAR documented.",
+    "Opioid and benzodiazepine doses are titrated to distress with no arbitrary ceiling; document the indication for each increment. Doses used at withdrawal are not associated with earlier death in observational studies.",
+    "**Perioperative DNAR**: do not automatically suspend or automatically continue. **Required reconsideration** (ASA statement, reaffirmed 2023; American College of Surgeons): discuss before the procedure and choose **full resuscitation**, **procedure-directed limits**, or **goal-directed limits**; document, and specify when the original order resumes.",
+    "Intra-operative arrests are often witnessed, reversible and iatrogenic, with far better survival than ward arrests, which is the reason to revisit DNAR for theatre.",
+    "Palliative procedures an anaesthesiologist meets: stents (oesophageal, biliary, colonic, airway, ureteric), feeding access, fixation of pathological fractures, diversion stomas, pleural and pericardial drainage, tracheostomy, neurolytic blocks and intrathecal pumps, radiotherapy under sedation.",
+    "**Best case/worst case** (Schwarze) is a structured way for surgeon and anaesthetist to discuss high-risk palliative surgery.",
+    "Anaesthesiologist's roles: pain and symptom expert, intensivist making end-of-life decisions, perioperative physician for palliative surgery, teacher of communication, and member of the hospital ethics and end-of-life policy group."
+  ],
+  "deep": [
+    {
+      "h": "Why palliative care belongs in the ICU",
+      "p": [
+        "A sizeable proportion of ICU patients die there or soon after, most after a decision to limit treatment. Survivors and families carry burdens: post-intensive care syndrome in patients and anxiety, depression, post-traumatic stress and complicated grief in relatives (PICS-family). Symptoms in ICU patients are common and under-recognised: thirst, pain, dyspnoea, delirium, sleeplessness and inability to communicate.",
+        "Palliative care in ICU is not only end-of-life care. Its domains (from the US Improving Palliative Care in the ICU project and the ISCCM-IAPC 2024 statement) are symptom management, communication and shared decision-making, emotional and practical support for families, spiritual support, continuity of care, support for clinicians, and care at the end of life."
+      ],
+      "list": [
+        "**Integrative model**: palliative principles embedded in routine ICU care by the ICU team: daily symptom assessment, family meeting within 72 hours, documented goals.",
+        "**Consultative model**: specialist palliative team invited for defined triggers or complex cases.",
+        "**Triggers** used in published programmes: ICU stay beyond about 7-10 days, age over 80 with multiple comorbidities, stage IV malignancy, cardiac arrest, intracerebral haemorrhage needing ventilation, advanced dementia, multi-organ failure, repeated ICU admissions, a surprise-question answer of 'no'.",
+        "Evidence: proactive communication strategies shorten ICU stay among those who die and reduce family distress (Lautrette, NEJM 2007); results for routine palliative-specialist-led meetings in chronic critical illness were neutral or negative for family outcomes (Carson, JAMA 2016), which argues for skilled, integrated communication by the ICU team itself."
+      ]
+    },
+    {
+      "h": "Prognostication and time-limited trials",
+      "list": [
+        "ICU scores (APACHE, SOFA) describe populations; trajectory over days, the nature of the underlying disease and pre-admission function predict individual outcome better. Frailty (Clinical Frailty Scale) is a strong predictor in the elderly.",
+        "A **time-limited trial** handles uncertainty honestly. Components: define the clinical problem and prognosis; clarify the patient's goals; agree the treatments to be tried and those excluded; set objective markers of improvement or deterioration; set a time-frame (commonly 3-5 days for critical illness, shorter for acute events, longer for neurological injury); meet at the end and act on the result.",
+        "A quality-improvement study training ICU clinicians to use TLTs was associated with more family meetings and shorter ICU stays without a change in mortality (Chang et al., JAMA Internal Medicine 2021).",
+        "Pitfalls: the trial that is never reviewed; moving goalposts; families hearing only 'trial' and not 'limited'.",
+        "Admission decisions for patients with advanced cancer: admit for a reversible complication with a defined review; do not admit to prolong an established dying process. An ICU trial with reassessment at about day 3-5 is better than refusal based on diagnosis alone.",
+        "Alternatives to ICU: ward-based ceiling-of-care plans, high-dependency care with NIV or HFNO as comfort measures, direct palliative admission."
+      ]
+    },
+    {
+      "h": "The process of limiting treatment in an Indian ICU",
+      "p": [
+        "The ISCCM-IAPC statements describe a stepwise pathway. The 2023 Supreme Court order supplies the legal procedure; the hospital policy should bind them together."
+      ],
+      "list": [
+        "**1. Recognise** medical futility or a dying trajectory, objectively, and reach consensus within the treating team including the primary physician or surgeon.",
+        "**2. Communicate** honestly and early with the family (and patient if capable); explore the patient's values and any advance directive.",
+        "**3. Shared decision** and recommendation: full treatment, time-limited trial, withholding of escalation, DNAR, or withdrawal.",
+        "**4. Legal process** for withholding or withdrawal in a patient without capacity: primary medical board, secondary medical board with the CMO's nominee, written consent of surrogates, intimation to the magistrate.",
+        "**5. Document**: prognosis, meetings, decisions, forms, explicit orders.",
+        "**6. Palliative plan**: symptoms, withdrawal procedure, place (ICU, side room, ward, home), family presence, spiritual needs.",
+        "**7. After death**: certification, bereavement support, staff debrief, audit.",
+        "Medico-legal cases follow the same ethics; inform the police as required and preserve the post-mortem pathway."
+      ]
+    },
+    {
+      "h": "Withdrawing mechanical ventilation",
+      "table": {
+        "head": ["", "Terminal extubation", "Terminal weaning"],
+        "rows": [
+          ["Method", "Reduce to minimal settings or directly remove the tube; humidified air or low-flow oxygen only if it comforts", "Stepwise reduction of FiO2, PEEP and pressure support over minutes to hours with the tube in place"],
+          ["Advantages", "Removes all artificial devices; face visible; patient may speak; unambiguous", "Avoids stridor and noisy secretions; allows drug titration against emerging distress"],
+          ["Disadvantages", "Stridor, secretions and gasping may distress the family", "Can prolong dying if done slowly; tube remains; may be perceived as ambiguous"],
+          ["Suits", "Patients likely to maintain an airway, families who want the tube out", "Heavy secretions, airway oedema, anticipated obstruction"]
+        ]
+      },
+      "list": [
+        "**Prepare the family**: what will be done, what they may see and hear (gasping is a brainstem reflex, not suffering, in a deeply unconscious patient), that timing of death is uncertain (minutes to days), who wishes to be present, rituals.",
+        "**Prepare the patient**: stop neuromuscular blockers and confirm return of function (train-of-four if recently given) because paralysis masks distress; stop vasopressors, dialysis, feeds, blood tests and non-comfort drugs, usually vasopressors first or simultaneously; reduce IV fluids to limit secretions; give glycopyrronium or hyoscine butylbromide if secretions are heavy; consider dexamethasone beforehand if post-extubation stridor is likely.",
+        "**Anticipatory dosing**: give an opioid and benzodiazepine bolus before reducing support. Opioid-naive patient: morphine 2-5 mg IV or fentanyl 25-50 micrograms IV with midazolam 1-2 mg IV, then infusions; patient already on infusions: bolus of about one to two times the hourly rate and increase the infusion by a quarter to a half. Titrate every few minutes to signs of distress: respiratory rate above about 30, accessory muscle use, grimacing, agitation (RDOS helps).",
+        "**Environment**: silence alarms, remove monitors from the family's view, lower bed rails, chairs and tissues, privacy, a nurse and doctor present throughout.",
+        "**Extubate** after suctioning, with a towel; do not routinely give supplemental oxygen or NIV, which only prolong dying unless used for comfort.",
+        "**After**: continue to treat distress; if the patient survives hours, move to a side room or ward with the palliative plan and anticipatory prescriptions; offer transfer home if that is the family's wish and feasible.",
+        "**Documentation**: each dose with its indication ('tachypnoea and grimacing'); this demonstrates intention and proportionality.",
+        "Evidence: sedative and opioid doses given during withdrawal have not been shown to hasten death (for example Chan et al., Chest 2004); time to death after withdrawal is typically under an hour to a few hours but varies widely.",
+        "Organ donation after circulatory death is governed separately and is at an early stage in India; donation discussions must be kept independent of the withdrawal decision."
+      ]
+    },
+    {
+      "h": "Symptom management in ICU patients not yet dying",
+      "list": [
+        "Pain: assess with the Critical-Care Pain Observation Tool or Behavioural Pain Scale; analgesia-first sedation.",
+        "Dyspnoea: ask ventilated patients directly; adjust ventilator synchrony; opioids.",
+        "Thirst: one of the most intense ICU symptoms; mouth care, ice chips, cold water sprays where safe.",
+        "Delirium: CAM-ICU screening; non-drug prevention bundles; avoid benzodiazepines.",
+        "Communication aids: boards, lip-reading, speaking valves; interpreter for family meetings.",
+        "Family: open visiting, daily updates by a consistent clinician, a brochure, involvement in simple care."
+      ]
+    },
+    {
+      "h": "Anaesthesia for palliative surgery and procedures",
+      "p": [
+        "Palliative surgery aims to relieve symptoms or improve function, not to cure. The risk-benefit threshold differs: recovery time is taken from limited remaining life, and 30-day mortality after emergency surgery in patients with disseminated cancer is high. The anaesthetist should be part of the decision, not only its executor."
+      ],
+      "list": [
+        "**Pre-operative questions**: What symptom is this procedure meant to relieve, and how likely is it to succeed? What is the prognosis without and with it? Is there a less invasive alternative (stent, drain, block, radiotherapy)? What does the patient understand and want? What are the limits of treatment if things go wrong: ICU, ventilation, CPR, re-operation?",
+        "**Best case/worst case** (Schwarze et al.): surgeon and anaesthetist describe in narrative the best, worst and most likely outcomes with and without surgery, to support a values-based choice.",
+        "**Assessment**: performance status, cachexia and albumin, anaemia, effusions and ascites, airway distortion or radiation fibrosis, SVC obstruction or mediastinal mass, raised intracranial pressure, hypercalcaemia and electrolytes, adrenal suppression from steroids, thromboembolism and anticoagulants, cardiotoxic or pulmonary-toxic chemotherapy (anthracyclines, bleomycin), bone metastases and positioning, pathological fracture risk.",
+        "**Opioid-tolerant patient**: continue baseline opioid (including patches) through the perioperative period; expect requirements two to several times those of opioid-naive patients; use regional techniques and multimodal adjuncts (paracetamol, ketamine, dexmedetomidine, lidocaine); convert carefully between routes; watch for withdrawal if baseline is interrupted; reduce dose if the operation or a block removes the pain source.",
+        "**Technique**: the least invasive anaesthetic that achieves the goal: local or regional with light sedation where possible; avoid prolonged post-operative ventilation; plan post-operative destination and analgesia in advance; early mobilisation and oral intake.",
+        "**Intrathecal pumps, spinal neurolysis, long-term epidurals**: check coagulation, infection and life expectancy against device cost; MRI compatibility.",
+        "**Procedural sedation outside theatre** (endoscopy, interventional radiology, radiotherapy): frail patients with full stomach risk from obstruction; standard monitoring and a recovery plan still apply.",
+        "**Post-operative**: early palliative team involvement, clear ceilings of care, discharge planning to home or district hospital."
+      ]
+    },
+    {
+      "h": "DNAR and other treatment limitations in the operating theatre",
+      "p": [
+        "Patients with DNAR decisions still need procedures: a tracheostomy, a PEG, fixation of a fracture, a stent. Anaesthesia itself involves interventions (intubation, ventilation, vasopressors) that would count as resuscitation elsewhere, and arrests in theatre are usually witnessed, promptly treated and often due to reversible causes such as drugs, bleeding or airway events, with outcomes much better than for ward arrests. Blanket policies in either direction are wrong: automatic suspension disregards autonomy; rigid continuation may deny a patient the benefit of the procedure.",
+        "The ASA Statement on Ethical Guidelines for the Anesthesia Care of Patients with Do-Not-Resuscitate Orders (first approved 2001, reaffirmed 2023) and the American College of Surgeons statement call for required reconsideration. The Association of Anaesthetists (2009) guidance on DNAR in the perioperative period is similar. The ICMR DNAR guideline does not address theatre specifically, so an institutional policy should."
+      ],
+      "table": {
+        "head": ["Option", "Meaning", "Example"],
+        "rows": [
+          ["Full attempt at resuscitation", "DNAR fully suspended for the anaesthetic and immediate post-operative period", "Patient with metastatic cancer having fixation of a femoral fracture who wants every chance of leaving theatre alive"],
+          ["Limited: procedure-directed", "Patient refuses specified interventions (for example chest compressions, defibrillation) and accepts others essential to anaesthesia (intubation, vasopressors)", "Anaesthetist explains which are essential to the procedure and which can be declined"],
+          ["Limited: goal-directed", "Anaesthetist and surgeon use judgement guided by the patient's stated goals and values", "Treat events that are quickly and easily reversible; do not pursue interventions likely to leave permanent dependence or neurological injury"]
+        ]
+      },
+      "list": [
+        "The discussion is held by the anaesthetist and surgeon with the patient or surrogate, ideally together, and is not delegated to a junior.",
+        "Document what was agreed, the exceptions, and when the original DNAR resumes: usually on leaving the recovery area or when the acute effects of anaesthesia have worn off. A time- or event-limited post-operative trial of therapy may be agreed.",
+        "Brief the whole theatre team at the WHO checklist time-out.",
+        "A clinician with a conscientious objection should hand over to a colleague in a timely manner; in an emergency, proceed with reasonable adherence to the patient's directive.",
+        "If arrest occurs: follow the agreed plan; an iatrogenic, immediately reversible cause (for example anaphylaxis, high spinal, vagal arrest) is generally within what patients accept having treated under the goal-directed option."
+      ]
+    },
+    {
+      "h": "The anaesthesiologist's wider role",
+      "list": [
+        "**Pain and symptom specialist**: opioid titration, interventional techniques, acute-on-chronic pain service for palliative inpatients.",
+        "**Intensivist**: triage, time-limited trials, family meetings, withdrawal of life support, organ donation conversations.",
+        "**Perioperative physician**: honest risk communication, shared decisions about palliative surgery, goal-concordant anaesthesia, DNAR reconsideration.",
+        "**Proceduralist**: vascular access, pleural and ascitic drainage, tracheostomy, sedation for procedures and for refractory symptoms.",
+        "**Educator and leader**: teaching residents and nurses, writing hospital policy on end-of-life care, DNAR and opioid stewardship, sitting on the ethics committee.",
+        "**Self-care and team care**: moral distress and burnout are high in ICU and palliative work; debriefing and peer support are part of the job."
+      ]
+    },
+    {
+      "h": "Quality indicators for ICU palliative care",
+      "list": [
+        "Family meeting held and documented within 72 hours of admission for patients meeting triggers.",
+        "Goals of care and resuscitation status documented.",
+        "Pain and distress scores recorded each shift.",
+        "Proportion of ICU deaths preceded by a documented limitation decision and palliative plan.",
+        "Time from recognition of dying to comfort-focused orders.",
+        "Family satisfaction (for example FS-ICU) and bereavement follow-up.",
+        "Proportion of terminal discharges that leave with symptom-control medication and written advice."
+      ]
+    }
+  ],
+  "pearls": [
+    "A time-limited trial has four parts: treatments, time-frame, markers and a meeting at the end.",
+    "Before terminal extubation, neuromuscular blockade must have worn off; never extubate a paralysed patient.",
+    "Give the opioid and sedative before withdrawing support, and write the indication for every dose.",
+    "Required reconsideration: three options for DNAR in theatre, and state when the order resumes.",
+    "Theatre arrests are different: witnessed, often iatrogenic and reversible.",
+    "'Withdrawal of life-sustaining treatment', never 'withdrawal of care'."
+  ],
+  "guidelines": [
+    { "name": "ISCCM and IAPC: Expert consensus and position statements for end-of-life and palliative care in the intensive care unit (Mani et al.)", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/38477011/" },
+    { "name": "ISCCM: Guidelines for end-of-life and palliative care in Indian intensive care units, consensus ethical position statement", "year": "2012", "url": "https://ijccm.org/journal/IJCCM/guidelines-for-endoflife-and-palliative-care-in-indian-intensive-care-to-units-isccm-consensus-ethical-position-statement-10.5005_ijccm-17-5-26/full" },
+    { "name": "ASA: Statement on Ethical Guidelines for the Anesthesia Care of Patients with Do-Not-Resuscitate Orders (reaffirmed 2023)", "year": "2023", "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-ethical-guidelines-for-the-anesthesia-care-of-patients-with-do-not-resuscitate-orders" },
+    { "name": "American College of Surgeons: Statement on Advance Directives by Patients: Do Not Resuscitate in the Operating Room", "year": "2014", "url": "https://www.facs.org/about-acs/statements/advance-directives-by-patients-do-not-resuscitate-in-the-operating-room/" },
+    { "name": "ICMR Consensus Guidelines on Do Not Attempt Resuscitation", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7371064/" },
+    { "name": "StatPearls: Termination of Life Support (NCBI Bookshelf)", "year": "2024", "url": "https://www.ncbi.nlm.nih.gov/books/NBK564312/" }
+  ],
+  "videos": [
+    { "title": "Terminal extubation and withdrawal of mechanical ventilation: how to do it well", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=terminal+extubation+withdrawal+of+mechanical+ventilation+palliative+ICU", "kind": "search" },
+    { "title": "Perioperative DNR orders and required reconsideration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+DNR+orders+required+reconsideration+anesthesia", "kind": "search" },
+    { "title": "Time-limited trials in the ICU", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=time+limited+trial+ICU+goals+of+care", "kind": "search" }
+  ],
+  "reading": [
+    "Quill TE, Holloway R. Time-limited trials near the end of life. JAMA 2011",
+    "Sumrall WD et al. Do not resuscitate, anesthesia, and perioperative care: a not so clear order. Ochsner J 2016 (open access, PMC4896664)",
+    "Miller's Anesthesia: chapters on palliative medicine and on ethical aspects of anaesthesia care",
+    "Cook D, Rocker G. Dying with dignity in the intensive care unit. N Engl J Med 2014",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week: articles on end-of-life care in ICU and DNACPR in the perioperative period"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "The decision to withdraw ventilation has been made, with all legal formalities complete, for a 60-year-old man with hypoxic brain injury after cardiac arrest. You are the consultant. Describe exactly how you will conduct the withdrawal.",
+      "framework": "Family preparation, patient preparation, drugs before and during, the act itself, environment, aftercare and documentation.",
+      "answer": [
+        "I meet the family again, explain the sequence, what they may see, that timing of death is unpredictable, and ask who wants to be present and what rituals they wish.",
+        "I check the notes for documented decisions, DNAR and board opinions, and brief the nurses and residents so that everyone has the same understanding.",
+        "I confirm no neuromuscular blocker is active, stop vasopressors, feeds, dialysis and routine tests, and reduce fluids; I give an antisecretory if secretions are heavy.",
+        "I give anticipatory morphine or fentanyl and midazolam by bolus and continue or start infusions, so that he is comfortable before support is reduced.",
+        "I choose terminal extubation or weaning according to his airway and secretions and the family's preference; I reduce support over a few minutes, watching for distress, and treat any tachypnoea, grimacing or agitation with further boluses.",
+        "Alarms are silenced, monitors turned away, and the family brought close; I extubate after suctioning and stay at the bedside.",
+        "I document each dose with its indication, continue comfort care for as long as he lives, move him to a private space if death is not rapid, and support the family and staff afterwards."
+      ],
+      "pitfalls": ["Extubating with residual paralysis", "Waiting for distress before giving any drug", "Leaving the nurse alone at the bedside", "Poor documentation of indications"],
+      "followups": ["Terminal extubation or terminal wean: which do you prefer and why?", "Is there a maximum dose of morphine?", "What if he is still breathing comfortably twelve hours later?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 74-year-old woman with metastatic breast cancer and a documented DNAR order is posted for fixation of a pathological fracture of the femur. The surgical resident says the DNAR 'is automatically cancelled in theatre'. What is your approach?",
+      "framework": "State the principle, hold the conversation, choose among three options, document, brief the team, plan post-operatively.",
+      "answer": [
+        "A DNAR order is neither automatically suspended nor automatically binding in theatre; the accepted approach is required reconsideration before the procedure.",
+        "I see the patient, with her family if she wishes and ideally with the surgeon, and confirm her understanding of the operation, which is palliative, for pain relief and mobility.",
+        "I explain that anaesthesia involves airway and blood pressure support that might otherwise be called resuscitation, and that problems in theatre are often quickly reversible.",
+        "I offer the three options: full resuscitation during the perioperative period; specified limits such as no chest compressions; or goal-directed limits where we treat readily reversible events but do not pursue measures likely to leave her dependent on machines.",
+        "I document her choice, any exceptions, and that the original DNAR resumes when she leaves recovery, or after an agreed period.",
+        "I tell the whole team at the time-out, and plan an anaesthetic that minimises risk: regional technique if possible, continued baseline opioids, and a clear post-operative destination.",
+        "If I had a conscientious objection to her wishes, I would hand over to a colleague without delaying her surgery."
+      ],
+      "pitfalls": ["Accepting automatic suspension", "Refusing to anaesthetise because of the DNAR", "Not documenting when the order is reinstated"],
+      "followups": ["Which guidelines support required reconsideration?", "She arrests from a high spinal. What do you do?", "What does the ICMR DNAR guideline say about theatre?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is a time-limited trial of intensive care? Give an example of how you would set one up.",
+      "framework": "Definition, components, worked example, pitfalls and evidence.",
+      "answer": [
+        "A time-limited trial is an agreement between the team and the patient or family to give defined treatments for a defined period, and to judge the response against markers agreed in advance.",
+        "It is used when prognosis is uncertain and the patient's goals would support treatment only if recovery is plausible.",
+        "Components are the treatments to be tried and any that are excluded, the time-frame, objective markers of improvement or worsening, and a scheduled meeting at the end.",
+        "Example: an 80-year-old frail man with pneumonia and septic shock: we agree to ventilation, antibiotics and vasopressors for 72 hours, no dialysis or CPR; improvement would be falling vasopressor and oxygen needs.",
+        "At 72 hours we meet the family: if he is better we continue; if he is worse or unchanged we recommend withdrawal and comfort care, following the legal process.",
+        "Pitfalls are failing to hold the review, shifting the goalposts, and families not hearing the word 'limited'.",
+        "Training ICU teams to use such trials has been associated with shorter ICU stay and better-documented goals without higher mortality."
+      ],
+      "pitfalls": ["No stopping rule", "Presenting it as a promise of improvement"],
+      "followups": ["How long should the trial be for different conditions?", "What if the family asks for 'a few more days'?", "How does this fit with the Supreme Court procedure?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "How would you integrate palliative care into our ICU?",
+      "framework": "Model, triggers, processes, training, policy, measurement, in phases.",
+      "answer": [
+        "I would adopt a mixed model: basic palliative care delivered by the ICU team for every patient, and specialist consultation for defined triggers.",
+        "Processes for all patients: symptom scores each shift, a family meeting within 72 hours, documented goals of care and resuscitation status, and open visiting where infection control allows.",
+        "Triggers for palliative referral: metastatic cancer with organ failure, ventilation beyond about ten days, poor neurological prognosis, advanced organ failure with repeated admissions, and family conflict.",
+        "A written end-of-life policy aligned with the 2023 Supreme Court order and the ISCCM-IAPC 2024 statement: forms, a roster for primary and secondary boards, a withdrawal protocol and a palliative order set.",
+        "Training: communication skills workshops for residents and nurses, and a short module on symptom control and withdrawal.",
+        "A step-down pathway to a palliative bed or to home with a discharge kit and follow-up.",
+        "Measurement: family meetings held, limitation decisions documented, terminal discharges with medication, family satisfaction; reviewed quarterly."
+      ],
+      "pitfalls": ["Proposing only a referral service", "No legal process or documentation", "No metrics"],
+      "followups": ["What resistance do you expect from colleagues and how will you handle it?", "Who convenes the secondary board at night?", "How would you fund a nurse coordinator?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are asked to anaesthetise a cachectic man with oesophageal cancer, on a 50 microgram/hour fentanyl patch and morphine for breakthrough, for a feeding jejunostomy. What are your concerns and plan?",
+      "framework": "Is the procedure right; pre-operative assessment specific to advanced cancer; opioid-tolerant analgesia plan; technique; post-operative care and limits.",
+      "answer": [
+        "I first check the purpose and alternatives with the surgeon and patient: prognosis, whether a stent would serve better, and what he wants if complications occur.",
+        "Assessment: nutritional state and albumin, dehydration and electrolytes including refeeding risk, aspiration risk from obstruction or fistula, chest status after chemoradiation, anaemia, and airway.",
+        "I keep the fentanyl patch on, note its site to avoid warming devices over it, and record his baseline opioid use.",
+        "Technique: a regional approach such as bilateral TAP or rectus sheath blocks or a thoracic epidural with light general anaesthesia or sedation, rapid-sequence precautions, and short-acting agents.",
+        "Analgesia is multimodal with paracetamol and regional block; intra- and post-operative opioid requirements will be higher than in an opioid-naive patient, and breakthrough doses are given parenterally in proportion to his baseline.",
+        "Post-operatively: avoid ventilation if possible, early feeding with refeeding precautions, thromboprophylaxis and pressure care.",
+        "I agree ceilings of care and resuscitation status beforehand and involve the palliative team for discharge planning."
+      ],
+      "pitfalls": ["Removing the patch and under-dosing opioids", "Ignoring aspiration risk", "No discussion of goals"],
+      "followups": ["How do you calculate his post-operative opioid needs?", "What is refeeding syndrome?", "Would a stent be better than a jejunostomy?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What is the role of the anaesthesiologist in palliative care? Why should this department invest in it?",
+      "framework": "Roles across four settings, then the case for the department: patients, training, institution.",
+      "answer": [
+        "Anaesthesiologists founded most pain and palliative services in India because of their skills in opioid pharmacology and interventions.",
+        "In the pain clinic: titration of opioids and adjuvants, neurolytic blocks, intrathecal therapy.",
+        "In the ICU: honest prognostication, family meetings, time-limited trials and humane withdrawal of life support.",
+        "In theatre: shared decisions about palliative surgery, goal-concordant anaesthesia, and DNAR reconsideration.",
+        "On the wards and at home: support for symptom control, procedural sedation and palliative sedation in refractory cases.",
+        "For the department it adds a clinical service with high need in this region's cancer burden, training opportunities and research questions, and it improves ICU bed use.",
+        "It requires protected time and additional training in communication and psychosocial care, which I am prepared to undertake and to teach."
+      ],
+      "pitfalls": ["Reducing palliative care to nerve blocks", "Overclaiming without mentioning training needs"],
+      "followups": ["What additional training have you had or would you seek?", "How would you divide your time?", "Should palliative medicine be a separate department here?"]
+    }
+  ]
+}

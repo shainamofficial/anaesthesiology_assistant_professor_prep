@@ -1,0 +1,288 @@
+{
+  "id": "clinical-diabetes-endocrine",
+  "domain": "clinical",
+  "order": 7,
+  "title": "Diabetes and endocrine disease: thyroid, adrenal, phaeochromocytoma and carcinoid",
+  "priority": "must",
+  "summary": "Give glucose targets and a workable insulin plan, know the SGLT2 inhibitor and GLP-1 agonist rules, and manage the four endocrine emergencies an anaesthetist must not miss: ketoacidosis, thyroid storm, adrenal crisis and catecholamine or carcinoid crisis.",
+  "highYield": [
+    "**Glucose target** perioperatively is 6 to 10 mmol/L (108 to 180 mg/dL); up to 12 mmol/L is acceptable (CPOC 2021). ADA standards use 100 to 180 mg/dL. Tight control (4.4 to 6.1 mmol/L) increases hypoglycaemia and mortality in the critically ill (NICE-SUGAR).",
+    "**HbA1c**: CPOC advises optimising before elective surgery if above 69 mmol/mol (8.5%); ADA suggests below 8% where possible. Postponement must be balanced against surgical urgency.",
+    "First on the list, minimise fasting, hourly capillary glucose under anaesthesia. Use a **variable-rate insulin infusion** if more than one meal will be missed, in type 1 diabetes having major surgery, or with persistent hyperglycaemia above 12 mmol/L.",
+    "**Never stop basal insulin in type 1 diabetes**. Long-acting analogues are continued, commonly at 80% of the dose.",
+    "**SGLT2 inhibitors** (the gliflozins): risk of euglycaemic ketoacidosis. Stop 3 days before surgery (ertugliflozin 4 days) per FDA and ACC/AHA 2024; UK CPOC guidance omits the day before and the day of surgery. Check ketones in any unwell patient even with normal glucose.",
+    "**GLP-1 receptor agonists**: 2024 multisociety guidance: continue in most; assess risk of retained gastric contents; 24-hour liquid diet and gastric ultrasound for higher-risk patients; full-stomach precautions if in doubt.",
+    "**Steroid cover (Association of Anaesthetists 2020)**: adults on prednisolone 5 mg or more daily (or equivalent) for 4 weeks or longer are at risk. Major surgery: hydrocortisone 100 mg IV at induction, then 200 mg per 24 hours by infusion (or 50 mg 6-hourly). Dexamethasone 6 to 8 mg IV covers 24 hours.",
+    "**Thyroid storm**: beta-blocker, thionamide (propylthiouracil preferred), then iodine at least 1 hour after the thionamide, hydrocortisone, cooling and supportive care. Render the patient euthyroid before elective surgery.",
+    "**Phaeochromocytoma**: alpha-blockade first for 10 to 14 days, then beta-blockade; volume restore. Hypertension before tumour vein ligation, hypotension and hypoglycaemia after.",
+    "**Carcinoid crisis**: octreotide is prevention and treatment; avoid histamine-releasing drugs; treat hypotension with fluids, octreotide and vasopressin or phenylephrine."
+  ],
+  "deep": [
+    {
+      "h": "Diabetes: assessment and planning",
+      "p": [
+        "India has one of the largest populations with diabetes in the world, much of it undiagnosed or poorly controlled, with onset at a younger age and lower body mass index than in Western populations. The surgical stress response (cortisol, catecholamines, glucagon, cytokines) produces insulin resistance and hyperglycaemia; fasting adds ketosis in the insulin deficient. Perioperative hyperglycaemia is associated with infection, poor wound healing, acute kidney injury and longer stay, in people both with and without known diabetes."
+      ],
+      "list": [
+        "**History**: type, duration, treatment, hypoglycaemia awareness, usual control and HbA1c, previous ketoacidosis.",
+        "**Complications that change anaesthesia**: coronary disease (often silent), autonomic neuropathy (resting tachycardia, orthostatic hypotension, loss of heart rate variability, gastroparesis, haemodynamic instability, silent hypoglycaemia), nephropathy, peripheral neuropathy (document before regional blocks; pressure-area care), retinopathy, stiff joint syndrome with limited neck and jaw mobility (positive prayer sign) making intubation difficult.",
+        "**Investigations**: HbA1c, creatinine and electrolytes, ECG, urine for albumin and ketones where indicated.",
+        "**Scheduling**: first on the morning list; allow clear fluids to 2 hours; avoid carbohydrate loading drinks in insulin-treated patients unless within a protocol.",
+        "**Oral agents on the day**: metformin can be continued if renal function is adequate and no contrast is planned (many units omit the morning dose); sulfonylureas and meglitinides are omitted (hypoglycaemia); pioglitazone and DPP-4 inhibitors may be continued; SGLT2 inhibitors are stopped in advance.",
+        "**Insulin**: long-acting basal analogue continued (about 80% of dose the evening before or the morning of surgery); premixed insulin halved on the morning; short-acting mealtime insulin omitted while fasting; pump patients continue basal rate for short procedures by agreement with the diabetes team.",
+        "**Anaesthetic technique**: regional anaesthesia blunts the stress response and allows early eating, but check for autonomic neuropathy and document neurology. Dexamethasone for PONV raises glucose modestly for about 24 hours; PONV prevention usually justifies a single 4 mg dose with glucose monitoring (the PADDI trial found no increase in surgical site infection with 8 mg, including in patients with diabetes)."
+      ]
+    },
+    {
+      "h": "Insulin regimens and hypo- and hyperglycaemia",
+      "list": [
+        "**Variable-rate intravenous insulin infusion (VRIII)**: 50 units of soluble human insulin in 50 mL of 0.9% saline (1 unit/mL) with a rate adjusted hourly to capillary glucose, always co-infused with a glucose-containing substrate fluid through a one-way valve on the same cannula. CPOC and JBDS recommend 5% glucose in 0.45% saline with potassium chloride as the substrate; where this is not stocked, as in most Indian hospitals, 5% dextrose with potassium alongside balanced crystalloid for volume is the practical alternative.",
+        "Monitor glucose hourly and potassium regularly; hypokalaemia and hyponatraemia are the main metabolic risks. Stop the infusion only 30 to 60 minutes after subcutaneous insulin has been given with a meal.",
+        "**GIK (Alberti) regimen**: glucose, insulin and potassium in one bag; safe against unopposed insulin but inflexible. Still used where infusion pumps are scarce.",
+        "**Correction doses**: for a patient not on an infusion with glucose above 12 mmol/L, subcutaneous rapid-acting insulin by a correction scale (assume 1 unit lowers glucose by about 3 mmol/L in type 1 diabetes), rechecking hourly; check ketones.",
+        "**Hypoglycaemia** (below 4 mmol/L, 72 mg/dL): signs are masked under anaesthesia and by beta-blockers. Give 75 to 100 mL of 20% glucose or 150 to 200 mL of 10% glucose IV over 10 to 15 minutes and recheck; do not stop basal insulin permanently in type 1 diabetes.",
+        "**Diabetic ketoacidosis**: fluid resuscitation with crystalloid, fixed-rate insulin infusion at 0.1 unit/kg/h, potassium replacement once the level is known and urine output established, add 10% glucose when glucose falls below 14 mmol/L, and treat the precipitant. Surgery other than life-saving is delayed until acidosis has improved.",
+        "**Hyperosmolar hyperglycaemic state**: severe dehydration and hyperosmolality without significant ketosis; gradual fluid replacement, low-dose insulin only after initial fluids, and thromboprophylaxis."
+      ]
+    },
+    {
+      "h": "SGLT2 inhibitors and GLP-1 receptor agonists",
+      "p": [
+        "SGLT2 inhibitors block proximal tubular glucose reabsorption. They lower the insulin-to-glucagon ratio and promote lipolysis and ketogenesis while glycosuria keeps plasma glucose near normal, so ketoacidosis can develop with glucose below 11 to 14 mmol/L (euglycaemic ketoacidosis). Fasting, dehydration, surgical stress, reduced insulin doses, low-carbohydrate diets and acute illness are the triggers. Because these drugs are now prescribed for heart failure and chronic kidney disease in people without diabetes, the anaesthetist must ask about them in every patient.",
+        "Presentation is non-specific: nausea, vomiting, abdominal pain, tachypnoea, malaise and an unexplained high anion gap metabolic acidosis after surgery. Urine ketone strips are unreliable (they detect acetoacetate, and the drug causes glycosuria); measure blood beta-hydroxybutyrate. Treatment is as for ketoacidosis, with early glucose infusion alongside insulin."
+      ],
+      "list": [
+        "Stopping interval: FDA labelling and ACC/AHA 2024 advise 3 days (canagliflozin, dapagliflozin, empagliflozin) or 4 days (ertugliflozin); CPOC 2021 advises omitting the day before and the day of surgery. Either may be quoted with its source.",
+        "If not stopped: for minor surgery, proceed with ketone and blood gas monitoring; for major surgery, weigh postponement; check ketones before and after and keep the patient hydrated and fed early.",
+        "Restart only when eating and drinking normally and clinically well, typically 24 to 48 hours or more after major surgery.",
+        "GLP-1 receptor agonists (liraglutide, dulaglutide, semaglutide) and the dual GIP/GLP-1 agonist tirzepatide delay gastric emptying; case reports and endoscopy series show retained solids despite standard fasting.",
+        "ASA 2023 consensus advice was to hold weekly agents for a week and daily agents on the day. The 2024 multisociety guidance (ASA, AGA, ASMBS, ISPCOP, SAGES) advises continuing in most patients with shared decision-making, identifying higher-risk patients (dose escalation phase, higher doses, weekly formulations, gastrointestinal symptoms, other causes of gastroparesis), and mitigating risk with a liquid diet for 24 hours, point-of-care gastric ultrasound and full-stomach precautions.",
+        "If the drug is stopped for longer than the dosing interval in a person with diabetes, bridging glycaemic therapy is needed."
+      ]
+    },
+    {
+      "h": "Thyroid disease",
+      "list": [
+        "**Hyperthyroidism**: elective surgery only when clinically and biochemically euthyroid (resting heart rate below about 80 to 90, normal free T4 and T3; TSH may remain suppressed for weeks). Preparation: carbimazole (or propylthiouracil), beta-blocker, and for thyroidectomy in Graves' disease potassium iodide or Lugol's iodine for 7 to 10 days to reduce vascularity.",
+        "**Urgent surgery in a thyrotoxic patient**: rapid preparation with beta-blocker (propranolol or esmolol infusion), thionamide, iodine, corticosteroid (hydrocortisone or dexamethasone, which also reduce T4 to T3 conversion), and sometimes cholestyramine; invasive monitoring and avoidance of sympathomimetics and ketamine.",
+        "**Thyroid storm**: fever, tachyarrhythmia, agitation or coma, heart failure, gastrointestinal and hepatic dysfunction, usually 6 to 24 hours after surgery; a Burch-Wartofsky score of 45 or more is highly suggestive. Differentiate from malignant hyperthermia (rigidity, marked hypercarbia and acidosis, raised creatine kinase), phaeochromocytoma, sepsis and neuroleptic malignant syndrome.",
+        "**Storm treatment (American Thyroid Association 2016 doses)**: propranolol 60 to 80 mg orally every 4 hours or esmolol infusion; propylthiouracil 500 to 1000 mg load then 250 mg every 4 hours (or carbimazole or methimazole 60 to 80 mg daily); iodine (Lugol's or saturated potassium iodide) starting at least 1 hour after the thionamide; hydrocortisone 300 mg IV load then 100 mg every 8 hours; active cooling and paracetamol (avoid aspirin, which displaces thyroid hormone from binding proteins); fluids, glucose, treatment of the precipitant; ICU care.",
+        "**Hypothyroidism**: mild to moderate disease is not a contraindication to necessary surgery. Severe or symptomatic hypothyroidism should be corrected before elective surgery: risks are myocardial depression, hypotension, bradycardia, hypoventilation with blunted responses to hypoxia and hypercarbia, hypothermia, hyponatraemia, hypoglycaemia, delayed emergence and sensitivity to depressants. Levothyroxine has a half-life of about a week, so a missed dose on the day is unimportant.",
+        "**Myxoedema coma**: intravenous levothyroxine (or liothyronine), hydrocortisone until adrenal insufficiency is excluded, passive rewarming, ventilatory support.",
+        "**Goitre and the airway**: assess for compression and retrosternal extension (dyspnoea lying flat, stridor, CT of neck and chest for tracheal diameter and deviation), vocal cord function by nasendoscopy. Most large goitres can be intubated after intravenous induction with videolaryngoscopy; awake tracheal intubation is for significant stridor or severe narrowing. Tracheomalacia is rare.",
+        "**After thyroidectomy**: haematoma (remove sutures and evacuate at the bedside; follow the SCOOP approach of the DAS, BAETS and ENT UK 2022 guideline), recurrent laryngeal nerve palsy (bilateral causes stridor), hypocalcaemia from hypoparathyroidism at 24 to 72 hours (perioral tingling, tetany, laryngospasm, prolonged QT; treat with intravenous calcium gluconate 10 mL of 10% over 10 minutes), and thyroid storm."
+      ]
+    },
+    {
+      "h": "Adrenal insufficiency and steroid supplementation",
+      "p": [
+        "The normal adrenal secretes the equivalent of about 20 to 30 mg of hydrocortisone per day, rising several-fold after major surgery for 24 to 72 hours. Exogenous glucocorticoid suppresses the hypothalamic-pituitary-adrenal axis in a dose- and duration-dependent but unpredictable way, and recovery after stopping can take up to a year. The Association of Anaesthetists, Royal College of Physicians and Society for Endocrinology 2020 guideline treats as at risk: adults taking prednisolone 5 mg or more per day (or equivalent) for 4 weeks or more, and also patients on high-dose inhaled or potent topical or repeated intra-articular steroids, in addition to primary and secondary adrenal insufficiency.",
+        "Equivalent anti-inflammatory doses: hydrocortisone 20 mg is roughly prednisolone 5 mg, methylprednisolone 4 mg and dexamethasone 0.75 mg."
+      ],
+      "table": {
+        "head": ["Setting", "Intraoperative", "Postoperative"],
+        "rows": [
+          ["Major surgery", "Hydrocortisone 100 mg IV at induction, then infusion of 200 mg over 24 h (alternative: 50 mg IV or IM every 6 h)", "Continue infusion or 6-hourly doses while nil by mouth; then double the usual oral dose for 48 h or up to a week, and taper to usual"],
+          ["Intermediate or body-surface surgery", "Hydrocortisone 100 mg IV at induction, then infusion or 6-hourly doses as above", "Double the oral dose for 48 h, then usual dose"],
+          ["Minor procedures and procedures with rapid recovery", "Hydrocortisone 100 mg IV at induction (or usual morning dose taken)", "Double oral dose for 24 h or resume usual dose"],
+          ["Labour and caesarean section", "Hydrocortisone 100 mg IV at onset of labour or induction, then 200 mg per 24 h", "Double oral dose for 48 h"]
+        ]
+      },
+      "list": [
+        "Dexamethasone 6 to 8 mg IV given for PONV provides adequate glucocorticoid cover for 24 hours but has no mineralocorticoid activity, which matters in primary adrenal insufficiency.",
+        "Etomidate inhibits 11-beta-hydroxylase and suppresses cortisol synthesis for up to 24 hours or more after a single dose; avoid in patients at risk or give cover.",
+        "**Adrenal crisis**: unexplained hypotension resistant to fluids and vasopressors, hyponatraemia, hyperkalaemia (primary), hypoglycaemia, fever, abdominal pain. Treat immediately with hydrocortisone 100 mg IV followed by 200 mg per 24 hours and rapid saline resuscitation with glucose; do not wait for cortisol results.",
+        "In India long-term use of unlabelled steroid-containing indigenous preparations is a recognised cause of iatrogenic Cushing's syndrome and adrenal suppression; ask specifically.",
+        "Cushing's syndrome: hypertension, hyperglycaemia, hypokalaemia, obesity with difficult airway and access, fragile skin and bones, thromboembolic risk, infection; steroid replacement after adrenalectomy or pituitary surgery.",
+        "Conn's syndrome: hypertension with hypokalaemic alkalosis; correct potassium and give spironolactone before surgery."
+      ]
+    },
+    {
+      "h": "Phaeochromocytoma and paraganglioma",
+      "list": [
+        "**Presentation**: paroxysmal headache, sweating and palpitations with hypertension; may present as an unexplained intraoperative hypertensive crisis. Diagnosis by plasma free or urinary fractionated metanephrines, then imaging. Associations: MEN 2, von Hippel-Lindau, neurofibromatosis type 1, SDH mutations.",
+        "**Catecholamine cardiomyopathy** and arrhythmias: echocardiography for all.",
+        "**Alpha-blockade first**, for at least 10 to 14 days: phenoxybenzamine (non-selective, non-competitive, long-acting; start 10 mg twice daily and titrate) or selective alpha-1 blockers such as prazosin or doxazosin (less reflex tachycardia and less postoperative hypotension). Calcium-channel blockers are an add-on or alternative.",
+        "**Beta-blockade only after adequate alpha-blockade**, for tachycardia or arrhythmia; beta-blockade first causes unopposed alpha vasoconstriction with hypertensive crisis and pulmonary oedema. Labetalol alone is unsuitable as its beta effect predominates.",
+        "**Volume**: liberal salt and fluid intake restores the contracted intravascular volume; a fall in haematocrit and mild postural hypotension indicate adequacy.",
+        "**Roizen criteria** of adequate preparation: blood pressure below 160/90 mmHg for 24 hours, orthostatic hypotension present but not below 80/45 mmHg, no ST-T changes for a week, and no more than one ventricular ectopic every 5 minutes.",
+        "**Intraoperative**: arterial line before induction, central access, deep smooth induction; avoid histamine releasers and drugs that provoke catecholamine release or sensitise (ketamine, ephedrine, pancuronium, desflurane, droperidol, metoclopramide, suxamethonium fasciculations are a theoretical concern). Hypertensive surges at intubation, pneumoperitoneum and tumour handling: phentolamine 1 to 5 mg IV, sodium nitroprusside or glyceryl trinitrate infusion, nicardipine, magnesium sulphate (bolus 40 to 60 mg/kg then infusion), and esmolol for tachycardia.",
+        "**After vein ligation**: abrupt fall in catecholamines with alpha-blockade still active causes hypotension; stop vasodilators, give fluid, then noradrenaline or vasopressin (useful because adrenoceptors are down-regulated and blocked).",
+        "**Postoperative**: hypoglycaemia from rebound hyperinsulinaemia (monitor glucose for 24 to 48 hours), persistent hypotension, steroid replacement after bilateral adrenalectomy; HDU care."
+      ]
+    },
+    {
+      "h": "Carcinoid tumours and syndrome",
+      "list": [
+        "Neuroendocrine tumours, most often midgut, secrete serotonin, histamine, kallikrein and other mediators. **Carcinoid syndrome** (flushing, diarrhoea, bronchospasm, right-sided valve lesions) occurs when mediators bypass hepatic metabolism: liver metastases, or bronchial and ovarian primaries.",
+        "**Carcinoid heart disease**: tricuspid regurgitation and pulmonary stenosis from endocardial plaques; echocardiography is mandatory in patients with the syndrome.",
+        "**Diagnosis and markers**: urinary 5-HIAA, chromogranin A.",
+        "**Preoperative**: correct dehydration and electrolytes from diarrhoea, treat hypoproteinaemia; octreotide (somatostatin analogue) subcutaneously, for example 100 micrograms three times daily for 2 weeks, or continue long-acting analogue; an intravenous octreotide infusion (50 to 100 micrograms/h) may be started before surgery in symptomatic patients. Anxiolysis, since stress triggers release.",
+        "**Triggers of crisis**: tumour handling, catecholamines, histamine-releasing drugs (morphine, atracurium, thiopental), suxamethonium fasciculations, hypotension, hypercapnia, hypothermia.",
+        "**Carcinoid crisis**: profound flushing, hypotension or less often hypertension, bronchospasm, tachyarrhythmia. Treatment: stop surgical manipulation, intravenous octreotide bolus 20 to 100 micrograms repeated and titrated (larger doses are used in refractory crisis), fluids, and vasopressin or phenylephrine. Indirect sympathomimetics may release further mediators. Bronchospasm is treated with octreotide and ipratropium; beta-agonists are used if needed. Note that recent series question how reliably octreotide prevents or reverses crisis, so vasopressors and fluid should not be delayed.",
+        "**Monitoring**: arterial line before induction, central access, glucose (octreotide suppresses insulin), and postoperative HDU with a tapering octreotide infusion."
+      ]
+    }
+  ],
+  "pearls": [
+    "State a number and a source for glucose: 6 to 10 mmol/L, CPOC 2021. Then convert to mg/dL, because Indian examiners think in mg/dL.",
+    "Any insulin infusion needs glucose and potassium running with it; unopposed insulin and hypokalaemia are the classic errors.",
+    "Normal glucose does not exclude ketoacidosis in a patient on a gliflozin: ask for blood ketones and a gas.",
+    "In thyroid storm give iodine after, not before, the thionamide; otherwise it provides substrate for hormone synthesis.",
+    "Alpha before beta in phaeochromocytoma; and expect hypotension and hypoglycaemia after the tumour is out.",
+    "Dexamethasone 8 mg is already more than adequate glucocorticoid cover for 24 hours; do not add hydrocortisone reflexively."
+  ],
+  "guidelines": [
+    { "name": "Centre for Perioperative Care: Guideline for Perioperative Care for People with Diabetes Mellitus Undergoing Elective and Emergency Surgery", "year": "2021", "url": "https://cpoc.org.uk/guidelines-and-resources/guidelines/perioperative-care-diabetes" },
+    { "name": "Association of Anaesthetists, Royal College of Physicians and Society for Endocrinology: Management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency", "year": "2020", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Management-of-glucocorticoids-during-the-peri-operative-period-for-patients-with-adrenal-insufficiency" },
+    { "name": "Multisociety clinical practice guidance for the safe use of GLP-1 receptor agonists in the perioperative period", "year": "2024", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666732/" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (SGLT2 inhibitor and glucose recommendations)", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" },
+    { "name": "Grant and Chowdhury: New guidance on the perioperative management of diabetes (summary of CPOC guideline, Clinical Medicine)", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8813019/" }
+  ],
+  "videos": [
+    { "title": "Perioperative management of diabetes: insulin regimens and targets", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+management+of+diabetes+anaesthesia+variable+rate+insulin+infusion", "kind": "search" },
+    { "title": "Anaesthesia for phaeochromocytoma", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+phaeochromocytoma+lecture", "kind": "search" },
+    { "title": "SGLT2 inhibitors and euglycaemic ketoacidosis in the perioperative period", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=SGLT2+inhibitor+euglycemic+ketoacidosis+perioperative", "kind": "search" }
+  ],
+  "reading": [
+    "Stoelting's Anesthesia and Co-Existing Disease: endocrine disease chapter",
+    "Miller's Anesthesia: anaesthetic implications of concurrent diseases (endocrine sections)",
+    "Yao & Artusio's Anesthesiology: cases on diabetes mellitus, thyrotoxicosis and phaeochromocytoma",
+    "Joint British Diabetes Societies for Inpatient Care: guidelines on perioperative diabetes and on diabetic ketoacidosis (open access)",
+    "BJA Education articles on perioperative diabetes, thyroid disease and thyroid surgery, phaeochromocytoma, carcinoid and perioperative steroid management",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on diabetes, thyroid and adrenal disease"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old woman with type 1 diabetes on a basal-bolus regimen is listed for an open hysterectomy. Her HbA1c is 9.2%. How will you manage her diabetes perioperatively?",
+      "framework": "Decide about timing, then preoperative instructions, intraoperative regimen with monitoring, and transition back to subcutaneous insulin.",
+      "answer": [
+        "Her HbA1c is above the CPOC threshold of 8.5%, so for a truly elective operation I would refer to the diabetes team and defer for a few weeks to improve control; if the surgery is for cancer or bleeding I would proceed and optimise around it.",
+        "I screen for complications: cardiac disease, autonomic neuropathy, gastroparesis, nephropathy, and I examine the airway for limited joint mobility.",
+        "Instructions: first on the morning list; continue her basal analogue the night before at about 80% of the dose; omit the morning rapid-acting insulin; clear fluids until two hours before.",
+        "She will miss more than one meal after a laparotomy and has type 1 diabetes, so I start a variable-rate insulin infusion on the morning with a glucose and potassium-containing substrate fluid, both through one cannula with a one-way valve.",
+        "Capillary glucose hourly, target 6 to 10 mmol/L or 108 to 180 mg/dL, potassium checked; I treat any value below 4 mmol/L promptly with intravenous glucose.",
+        "Anaesthesia: general with regional analgesia; antiemetics so that she eats early; a single dose of dexamethasone is acceptable with glucose monitoring; antibiotic prophylaxis, normothermia and careful pressure-area care.",
+        "Her basal insulin continues throughout, which protects against ketoacidosis if the infusion is interrupted.",
+        "When she is eating, I give her usual rapid-acting insulin with the meal and stop the infusion 30 to 60 minutes later; the diabetes team reviews doses before discharge.",
+        "Throughout, I check ketones if glucose stays above 12 mmol/L or she is unwell."
+      ],
+      "pitfalls": [
+        "Stopping basal insulin in a type 1 diabetic.",
+        "Insulin infusion without glucose and potassium.",
+        "A sliding scale of subcutaneous insulin alone for major surgery."
+      ],
+      "followups": [
+        "How do you make up and run a variable-rate insulin infusion?",
+        "What would you do if her glucose is 3.2 mmol/L in recovery?",
+        "What are the signs of autonomic neuropathy and why do they matter?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "On the first day after a laparoscopic cholecystectomy, a 58-year-old man with type 2 diabetes is nauseated and tachypnoeic. Glucose is 9 mmol/L. A blood gas shows pH 7.18, bicarbonate 10 mmol/L and a high anion gap. His drug list includes empagliflozin, which he took until yesterday. What is happening?",
+      "framework": "Recognise the pattern, confirm, exclude other causes, treat, and prevent recurrence at system level.",
+      "answer": [
+        "A high anion gap metabolic acidosis with near-normal glucose in a patient on an SGLT2 inhibitor after fasting and surgery is euglycaemic diabetic ketoacidosis until proven otherwise.",
+        "The mechanism: glycosuria keeps glucose low while a low insulin-to-glucagon ratio drives lipolysis and ketone production; fasting, dehydration and surgical stress precipitate it.",
+        "I confirm with blood beta-hydroxybutyrate, which will be above 3 mmol/L, and I check lactate, renal function and electrolytes to exclude lactic acidosis, renal failure and sepsis; I also examine the abdomen for a surgical complication such as bile leak.",
+        "Urine ketone strips are unreliable for this purpose, and a normal glucose must not reassure anyone.",
+        "Treatment in HDU: intravenous crystalloid resuscitation; fixed-rate insulin infusion at 0.1 unit per kg per hour with 10% glucose started at the same time because his glucose is already low; potassium replacement guided by hourly measurement.",
+        "I monitor ketones, bicarbonate and potassium until ketones are below 0.6 mmol/L and the acidosis has resolved, then convert to subcutaneous therapy once he is eating.",
+        "The gliflozin is stopped and not restarted until he is well and eating; the diabetes team decides whether to resume it at all.",
+        "System level: this was preventable. The drug should have been stopped in advance, three days by FDA and ACC/AHA advice, so I would report it, and add a specific gliflozin question and instruction to our pre-anaesthetic proforma."
+      ],
+      "pitfalls": [
+        "Excluding ketoacidosis because glucose is normal.",
+        "Giving insulin without glucose and causing hypoglycaemia.",
+        "Missing a concurrent surgical cause."
+      ],
+      "followups": [
+        "For which indications other than diabetes are these drugs prescribed?",
+        "What would you do if a patient for major surgery took the drug this morning?",
+        "How do UK and US recommendations on stopping differ?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which patients need perioperative steroid supplementation, and what regimen do you use?",
+      "framework": "Physiology, who is at risk, regimen by magnitude of surgery, special points.",
+      "answer": [
+        "Normal cortisol output rises several-fold with major surgery; patients with a suppressed or absent axis cannot mount this and risk adrenal crisis.",
+        "At risk: primary adrenal insufficiency, pituitary disease, and tertiary suppression from exogenous steroids. The 2020 Association of Anaesthetists guideline uses prednisolone 5 mg or more a day for four weeks or more in adults, and includes high-dose inhaled, topical and intra-articular steroids.",
+        "Suppression is unpredictable in the individual and testing is impractical, while short-term hydrocortisone is safe, so the threshold to give cover is low.",
+        "For major surgery I give hydrocortisone 100 mg intravenously at induction followed by an infusion of 200 mg over 24 hours, or 50 mg six-hourly if an infusion is not practical, continued until the patient can take double the usual oral dose, then taper over days.",
+        "For minor procedures the usual dose plus 100 mg at induction is sufficient.",
+        "Dexamethasone 6 to 8 mg intravenously is adequate glucocorticoid cover for 24 hours, but it has no mineralocorticoid effect for patients with Addison's disease.",
+        "Patients on doses below the threshold or on short courses just take their usual dose.",
+        "I avoid etomidate in these patients, and I treat unexplained refractory hypotension as adrenal crisis with immediate hydrocortisone and fluids."
+      ],
+      "pitfalls": [
+        "Quoting the old 'rule of 25, 50 to 75, 100 to 150 mg' without knowing the 2020 guideline.",
+        "Forgetting non-oral routes and indigenous medicines as causes of suppression."
+      ],
+      "followups": [
+        "How does adrenal crisis present under anaesthesia?",
+        "What are the equivalent doses of the common glucocorticoids?",
+        "Does a single induction dose of etomidate matter in sepsis?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are anaesthetising a 38-year-old for laparoscopic adrenalectomy for phaeochromocytoma. Tell me how you judge adequacy of preparation, and then how you would manage a blood pressure of 240/130 mmHg during tumour handling and 70/40 mmHg after the adrenal vein is clipped.",
+      "framework": "Preparation criteria, then two opposite crises with mechanism and drug sequence.",
+      "answer": [
+        "Preparation aims to block alpha receptors and re-expand volume over 10 to 14 days: phenoxybenzamine or a selective alpha-1 blocker titrated up, a beta-blocker added only afterwards for tachycardia, and high salt and fluid intake.",
+        "I judge adequacy by the Roizen criteria: pressure below 160/90 for 24 hours, mild postural hypotension, no recent ST changes and minimal ectopy; plus a nasal stuffiness history, a falling haematocrit and a normal echo.",
+        "Before induction: arterial line, good venous access and central line, vasodilator and vasopressor infusions prepared, magnesium available; a deep, smooth induction avoiding histamine release and sympathomimetics.",
+        "Hypertensive crisis during handling: I ask the surgeon to stop manipulating, deepen anaesthesia, and give a rapidly titratable vasodilator: phentolamine 1 to 5 mg boluses, or a nitroprusside, glyceryl trinitrate or nicardipine infusion; magnesium bolus and infusion as an adjunct; esmolol for tachycardia or arrhythmia once pressure is coming down.",
+        "I look at the ECG and treat ventricular arrhythmia with lidocaine or esmolol.",
+        "After vein ligation: catecholamine levels fall abruptly while alpha blockade persists and volume is relatively depleted. I stop all vasodilators, lighten the anaesthetic, give fluid boluses, and start noradrenaline; if response is poor, vasopressin, because adrenoceptors are blocked and down-regulated.",
+        "I check blood glucose now and hourly afterwards, since insulin secretion rebounds and hypoglycaemia is common.",
+        "Postoperative HDU with arterial monitoring for 24 hours; if both adrenals were removed, steroid replacement."
+      ],
+      "pitfalls": [
+        "Starting a beta-blocker first.",
+        "Treating the post-ligation hypotension with large doses of adrenaline alone and no fluid.",
+        "Forgetting hypoglycaemia."
+      ],
+      "followups": [
+        "Why is labetalol not suitable as sole preparation?",
+        "What is the role of magnesium?",
+        "How would you manage an undiagnosed phaeochromocytoma discovered during another operation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A thyrotoxic patient develops a temperature of 40 degrees and a heart rate of 170 six hours after emergency surgery. How do you distinguish thyroid storm from malignant hyperthermia and how do you treat it?",
+      "framework": "Differential with discriminating features, then treatment in the correct order with doses.",
+      "answer": [
+        "Thyroid storm typically appears hours after surgery with fever, tachyarrhythmia often AF, agitation or delirium, vomiting or diarrhoea and heart failure. Malignant hyperthermia usually starts during or soon after a triggering anaesthetic with rising end-tidal carbon dioxide, muscle rigidity, severe mixed acidosis, hyperkalaemia and raised creatine kinase.",
+        "Other differentials: sepsis, phaeochromocytoma, neuroleptic malignant and serotonin syndromes, transfusion reaction.",
+        "I send a blood gas, electrolytes, creatine kinase and thyroid function, but treatment is clinical and immediate, supported by a Burch-Wartofsky score of 45 or more.",
+        "Supportive care in ICU: oxygen, cooling, paracetamol, fluids with glucose, and treatment of the precipitant.",
+        "Beta-blockade to control the adrenergic effects: esmolol infusion or propranolol 60 to 80 mg every four hours by nasogastric tube; cautiously if in heart failure.",
+        "Block synthesis: propylthiouracil 500 to 1000 mg loading dose then 250 mg four-hourly; it also reduces peripheral conversion.",
+        "Block release: iodine, Lugol's solution or potassium iodide, started at least one hour after the thionamide.",
+        "Hydrocortisone 300 mg intravenously then 100 mg eight-hourly reduces conversion of T4 to T3 and treats relative adrenal insufficiency.",
+        "If malignant hyperthermia cannot be excluded, I give dantrolene as well; it does no harm and has been used in storm."
+      ],
+      "pitfalls": [
+        "Giving iodine before the thionamide.",
+        "Using aspirin as the antipyretic.",
+        "Delaying treatment for laboratory confirmation."
+      ],
+      "followups": [
+        "How would you prepare a thyrotoxic patient for emergency surgery in a few hours?",
+        "What are the complications in the first 72 hours after thyroidectomy?",
+        "How do you manage a neck haematoma on the ward?"
+      ]
+    }
+  ]
+}

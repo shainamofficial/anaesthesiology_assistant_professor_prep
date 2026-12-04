@@ -1,0 +1,268 @@
+{
+  "id": "subspec-tee-cardiac-monitoring",
+  "domain": "subspec",
+  "order": 17,
+  "title": "TEE and advanced haemodynamic monitoring",
+  "priority": "should",
+  "summary": "Describe the basic TEE views and what each tells you, the indications and contraindications, how to read a pulmonary artery catheter, how an intra-aortic balloon pump is timed, and the essentials of temporary mechanical circulatory support.",
+  "highYield": [
+    "ASE/SCA 2013: the comprehensive examination has **28 views**; the basic perioperative TEE examination has **11 views** aimed at diagnosing the cause of haemodynamic instability.",
+    "The single most useful monitoring view is the **transgastric mid-papillary short axis**: it shows the territories of all three coronary arteries and LV filling at a glance.",
+    "Absolute contraindications to TEE: perforated viscus, oesophageal stricture, tumour, perforation or laceration, diverticulum, and active upper GI bleeding. Varices, recent upper GI surgery and coagulopathy are relative.",
+    "Major complications of intraoperative TEE are rare (about 0.2% in the large Kallmeyer series); most are oropharyngeal or oesophageal injury.",
+    "PA catheter from the right internal jugular: RA at about 20-25 cm, RV 30-35 cm, PA 40-45 cm, wedge 45-55 cm. Normal PA pressure about 25/10 mmHg, wedge 6-12 mmHg.",
+    "PA catheter trials (PAC-Man, ESCAPE, Sandham) showed no mortality benefit from routine use; it remains useful for pulmonary hypertension, RV failure and mixed shock.",
+    "Dynamic indices (PPV, SVV above about 12-13%) predict fluid responsiveness only with controlled ventilation, tidal volume of at least 8 mL/kg, sinus rhythm and a closed chest.",
+    "**IABP**: inflates at the dicrotic notch, deflates just before systole. It raises diastolic (coronary) pressure and lowers afterload. Contraindicated in significant aortic regurgitation and aortic dissection.",
+    "IABP-SHOCK II: no mortality benefit from IABP in infarct-related cardiogenic shock. ECLS-SHOCK (2023): no benefit from routine VA-ECMO. DanGer Shock (2024): a microaxial flow pump reduced 180-day mortality in selected STEMI shock, with more complications.",
+    "VA-ECMO problems to name: LV distension, differential hypoxia (Harlequin or north-south syndrome), limb ischaemia, bleeding."
+  ],
+  "deep": [
+    {
+      "h": "TEE: probe movements and the basic views",
+      "p": [
+        "The probe is advanced or withdrawn, turned left or right, anteflexed or retroflexed and flexed sideways, and the imaging plane is rotated electronically from 0 to 180 degrees. Views are named by window (upper oesophageal, mid-oesophageal, transgastric), then structure and plane. The ASE/SCA basic perioperative examination (Reeves 2013) uses 11 views and is intended for monitoring and rescue rather than for surgical decision-making, which requires the comprehensive examination and advanced training."
+      ],
+      "table": {
+        "head": ["Basic view", "Approximate angle", "What you look for"],
+        "rows": [
+          ["ME four-chamber", "0-10", "Chamber sizes, LV and RV function, mitral and tricuspid valves, septum"],
+          ["ME two-chamber", "80-100", "Anterior and inferior LV walls, left atrial appendage"],
+          ["ME long-axis", "120-140", "LV outflow tract, aortic and mitral valves, anteroseptal and inferolateral walls"],
+          ["ME ascending aortic long- and short-axis", "100 and 0-30", "Ascending aorta, dissection flap, pulmonary artery (embolus)"],
+          ["ME aortic valve short-axis", "30-60", "Cusps, stenosis, interatrial septum"],
+          ["ME RV inflow-outflow", "60-90", "Tricuspid valve, RV free wall and outflow, pulmonary valve"],
+          ["ME bicaval", "90-110", "Interatrial septum, PFO, cavae, line and cannula position"],
+          ["Transgastric mid-papillary short-axis", "0-20", "Filling, global function, regional wall motion in LAD, circumflex and right coronary territories"],
+          ["Descending aortic short- and long-axis", "0 and 90", "Atheroma, dissection, left pleural effusion, IABP position"]
+        ]
+      }
+    },
+    {
+      "h": "Indications, contraindications and safety",
+      "list": [
+        "ASA/SCA practice guidelines (2010): TEE should be used in all open-heart and thoracic aortic surgery, considered in CABG, used in non-cardiac surgery when known or suspected cardiovascular pathology may cause severe compromise, and used as a rescue tool for unexplained life-threatening hypotension or hypoxaemia.",
+        "Rescue TEE answers five questions quickly: is the LV empty, is it failing, is the RV failing, is there tamponade, is there a gross valve lesion or dissection.",
+        "Absolute contraindications: perforated viscus, oesophageal stricture, tumour, perforation or laceration, diverticulum, active upper GI bleed.",
+        "Relative: oesophageal varices, recent oesophageal or gastric surgery, symptomatic hiatus hernia, previous mediastinal radiation, restricted cervical mobility or atlantoaxial disease, coagulopathy, dysphagia not yet investigated.",
+        "Complications: lip and dental injury, sore throat and dysphagia, oesophageal or gastric bleeding and perforation, tube displacement, recurrent laryngeal nerve palsy, and distraction of the anaesthetist from the patient.",
+        "Infection control: probe disinfection and sheath use follow manufacturer and institutional policy; document each study and store the images.",
+        "Training in India: fellowships and the Indian Association of Cardiovascular Thoracic Anaesthesiologists run accreditation; a faculty member setting up a service must address training, credentialing, image storage and audit."
+      ]
+    },
+    {
+      "h": "Pulmonary artery catheter",
+      "p": [
+        "A 7-7.5 Fr balloon-tipped, flow-directed catheter is floated with the balloon inflated (1.5 mL air) and identified by its waveforms: the RA trace with a, c and v waves, the RV trace with a systolic step-up and a diastolic pressure near zero, the PA trace with a dicrotic notch and a diastolic step-up, and the wedge trace resembling the atrial trace. The tip should lie in West zone 3 for the wedge pressure to reflect left atrial pressure."
+      ],
+      "table": {
+        "head": ["Variable", "Normal", "Formula or note"],
+        "rows": [
+          ["RA pressure", "0-8 mmHg", ""],
+          ["RV pressure", "15-30 / 0-8 mmHg", ""],
+          ["PA pressure", "15-30 / 5-15 mmHg, mean below 20", "Pulmonary hypertension is now defined as mean PA pressure above 20 mmHg"],
+          ["Wedge pressure", "6-12 mmHg", "Overestimates LVEDP in mitral stenosis, high PEEP, non-zone 3 position"],
+          ["Cardiac index", "2.5-4 L/min/m2", "Thermodilution (Stewart-Hamilton); unreliable with tricuspid regurgitation and intracardiac shunt"],
+          ["SVR", "800-1200 dyn.s/cm5", "(MAP minus CVP) divided by CO, times 80"],
+          ["PVR", "below 250 dyn.s/cm5", "(mean PAP minus wedge) divided by CO, times 80"],
+          ["Mixed venous saturation", "65-75%", "Falls with low output, anaemia, hypoxaemia or high oxygen consumption"]
+        ]
+      },
+      "list": [
+        "Complications: arrhythmias on passage, right bundle branch block (complete heart block if there is pre-existing left bundle branch block), pulmonary artery rupture (rare, high mortality; risk rises with pulmonary hypertension, age, anticoagulation and distal balloon inflation), pulmonary infarction, knotting, valve damage, infection and thrombosis.",
+        "PA rupture presents as haemoptysis: give 100% oxygen, isolate the lungs with the bleeding side dependent, apply PEEP, reverse anticoagulation, and arrange bronchoscopy, embolisation or surgery.",
+        "Evidence: Sandham (NEJM 2003, high-risk surgery), PAC-Man (Lancet 2005, ICU) and ESCAPE (JAMA 2005, heart failure) found no outcome benefit from routine use. The catheter is a monitor: benefit depends on what is done with the data."
+      ]
+    },
+    {
+      "h": "Less invasive cardiac output and fluid responsiveness",
+      "list": [
+        "Transpulmonary thermodilution with pulse contour analysis (PiCCO) adds global end-diastolic volume and extravascular lung water (normally below about 10 mL/kg).",
+        "Lithium dilution with pulse power analysis (LiDCO) and uncalibrated arterial waveform devices (FloTrac) trend well in stable vasomotor tone and poorly in vasoplegia, arrhythmia and with an IABP.",
+        "Oesophageal Doppler measures descending aortic velocity; corrected flow time and stroke distance guide fluid.",
+        "Pulse pressure and stroke volume variation rely on heart-lung interaction; they fail with spontaneous breaths, low tidal volume, arrhythmia, open chest, RV failure and raised intra-abdominal pressure. A passive leg raise or a mini fluid challenge with a stroke volume measurement is the alternative.",
+        "Outcome evidence for goal-directed haemodynamic therapy has weakened: OPTIMISE II did not show a reduction in post-operative infection with cardiac-output-guided therapy in major gastrointestinal surgery.",
+        "Central venous saturation and lactate are global markers of adequacy; near-infrared cerebral oximetry is a regional trend monitor used in cardiac, carotid and beach-chair surgery."
+      ]
+    },
+    {
+      "h": "Intra-aortic balloon pump",
+      "p": [
+        "A 30-50 mL helium-filled balloon (40 mL for most adults) is placed through the femoral artery with its tip about 2 cm distal to the left subclavian artery, at the level of the carina on a chest radiograph and above the renal arteries. It is triggered from the ECG or the arterial pressure trace. Helium is used because its low density allows rapid shuttling."
+      ],
+      "table": {
+        "head": ["Timing", "Appearance on a 1:2 trace", "Consequence"],
+        "rows": [
+          ["Correct", "Inflation at the dicrotic notch producing a sharp V; augmented diastolic pressure higher than unassisted systolic; assisted end-diastolic and next systolic pressures lower", "Better coronary perfusion, lower afterload and myocardial oxygen demand"],
+          ["Early inflation", "Inflation before the notch", "Premature aortic valve closure, higher LV wall stress, reduced stroke volume"],
+          ["Late inflation", "Inflation well after the notch", "Suboptimal diastolic augmentation"],
+          ["Early deflation", "Sharp drop after augmentation, no fall in assisted systole", "Loss of afterload reduction; possible retrograde coronary flow"],
+          ["Late deflation", "Assisted end-diastolic pressure equal to or above unassisted", "Ventricle ejects against an inflated balloon: the most harmful error"]
+        ]
+      },
+      "list": [
+        "Indications in current practice: mechanical complications of infarction (acute mitral regurgitation, ventricular septal rupture) as a bridge, refractory ischaemia, weaning from bypass, and high-risk coronary intervention.",
+        "Contraindications: moderate or severe aortic regurgitation, aortic dissection, significant aortic aneurysm, severe peripheral vascular disease, uncontrolled sepsis or bleeding.",
+        "Complications: limb ischaemia, vascular injury, thrombocytopenia, balloon rupture (blood in the helium line: stop and remove), infection, renal or mesenteric ischaemia from malposition.",
+        "During transfer or CPR switch to pressure trigger or internal mode; in theatre diathermy may force pressure triggering."
+      ]
+    },
+    {
+      "h": "Mechanical circulatory support: what the anaesthesiologist needs",
+      "table": {
+        "head": ["Device", "How it works", "Anaesthetic and ICU points"],
+        "rows": [
+          ["Microaxial flow pump (Impella)", "Catheter-mounted axial pump draws blood from the LV into the aorta", "Unloads the LV; haemolysis, limb ischaemia and bleeding are common; position checked by echo. DanGer Shock (NEJM 2024) showed lower 180-day mortality in STEMI with cardiogenic shock."],
+          ["VA-ECMO", "Venous drainage, pump, oxygenator, arterial return (peripheral femoral or central)", "Supports heart and lungs but raises LV afterload: watch for LV distension and need for venting; differential hypoxia with peripheral cannulation (monitor right radial saturation); distal limb perfusion cannula. ECLS-SHOCK (NEJM 2023): no reduction in 30-day mortality with routine early use."],
+          ["VV-ECMO", "Venous drainage and venous return", "Respiratory support only; relevant as standby for whole-lung lavage, tracheal surgery and severe ARDS"],
+          ["Durable LVAD", "Continuous-flow pump from LV apex to aorta", "Preload-dependent and afterload-sensitive; pulse may be absent, so use Doppler or arterial line and target MAP about 70-80 mmHg; RV failure is the main threat; anticoagulated; avoid hypovolaemia (suction events); external chest compressions are permitted if there is no effective flow."]
+        ]
+      }
+    }
+  ],
+  "pearls": [
+    "Regional wall motion abnormality on TEE precedes ECG change in ischaemia, but only if you were watching the right view beforehand: record a baseline.",
+    "Large v waves on the wedge trace suggest mitral regurgitation or a stiff left atrium; read the wedge at end-expiration on the a wave.",
+    "Never leave the PA catheter balloon inflated, never inflate against resistance, and never flush in the wedged position.",
+    "Check IABP timing on a 1:2 ratio; a balloon that looks effective on 1:1 can hide late deflation.",
+    "A north-south (Harlequin) picture means the heart is recovering while the lungs are not: the fix is better ventilation, a venous return limb (VAV) or central cannulation, not more ECMO flow.",
+    "Echocardiography is a diagnostic tool, a PA catheter is a continuous monitor: in a shocked post-cardiac patient they complement each other."
+  ],
+  "guidelines": [
+    { "name": "ASE/SCA Guidelines for Performing a Comprehensive Transesophageal Echocardiographic Examination", "year": "2013", "url": "https://www.asecho.org/wp-content/uploads/2014/05/2013_Performing-Comprehensive-TEE.pdf" },
+    { "name": "ASE/SCA Basic Perioperative Transesophageal Echocardiography Examination: Consensus Statement", "year": "2013", "url": "https://www.asecho.org/wp-content/uploads/2013/05/Basic-Perioperative-TEE-Exam.pdf" }
+  ],
+  "videos": [
+    { "title": "Basic perioperative TEE views", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=basic+perioperative+TEE+11+views", "kind": "search" },
+    { "title": "IABP timing and waveform interpretation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intra+aortic+balloon+pump+timing+waveforms", "kind": "search" },
+    { "title": "Pulmonary artery catheter waveforms", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=pulmonary+artery+catheter+waveforms+insertion", "kind": "search" }
+  ],
+  "reading": [
+    "Kaplan's Cardiac Anesthesia: chapters on intraoperative transoesophageal echocardiography and on monitoring of the heart and vascular system",
+    "Miller's Anesthesia: chapters on cardiovascular monitoring and perioperative echocardiography",
+    "ASE/SCA 2013 basic and comprehensive TEE documents (free PDFs on asecho.org)",
+    "University of Toronto Virtual TEE (pie.med.utoronto.ca) for standard views",
+    "BJA Education articles on the intra-aortic balloon pump and on mechanical circulatory support"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the indications and contraindications for intraoperative TEE, and which views would you obtain in a patient who suddenly becomes hypotensive during a laparotomy?",
+      "framework": "Indications by category, contraindications split absolute and relative, then a focused rescue protocol and what each view answers.",
+      "answer": [
+        "TEE is indicated in all open-heart and thoracic aortic surgery, is considered in coronary surgery, and in non-cardiac surgery is used when cardiovascular pathology may cause severe compromise or when there is unexplained persistent hypotension or hypoxaemia.",
+        "Absolute contraindications are a perforated viscus, oesophageal stricture, tumour, tear or diverticulum and active upper GI bleeding; varices, recent upper GI surgery, neck instability and coagulopathy are relative and need a risk-benefit decision.",
+        "In the hypotensive patient I do a focused rescue study rather than a full examination.",
+        "The transgastric mid-papillary short-axis view shows whether the LV is empty, hyperdynamic or failing, and any new regional wall motion abnormality.",
+        "The mid-oesophageal four-chamber view compares RV and LV size: a dilated RV with a flattened septum suggests pulmonary embolism or RV failure; I also see pericardial effusion.",
+        "The long-axis view shows the outflow tract, systolic anterior motion and gross valve lesions; the bicaval view shows the cavae and atrial septum; the descending aortic view shows dissection and pleural fluid.",
+        "I act on the finding and record the images and a brief report."
+      ],
+      "pitfalls": [
+        "Listing 28 views instead of answering the clinical question.",
+        "Forgetting that probe insertion itself needs a check of contraindications, even in an emergency."
+      ],
+      "followups": [
+        "What are the complications of TEE and how often do they occur?",
+        "How do you differentiate hypovolaemia from low SVR on echo?",
+        "What training would you require before a colleague performs TEE independently?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Explain how an intra-aortic balloon pump works and how you would recognise wrong timing.",
+      "framework": "Principle of counterpulsation, physiological effects, placement, then the four timing errors and which matter most.",
+      "answer": [
+        "The balloon sits in the descending thoracic aorta just below the left subclavian artery and is inflated with helium in diastole and deflated in systole.",
+        "Diastolic inflation raises aortic diastolic pressure and therefore coronary perfusion; deflation just before ejection lowers end-diastolic aortic pressure and so afterload and myocardial oxygen demand.",
+        "The net gain in cardiac output is modest, of the order of half a litre per minute.",
+        "I assess timing on a 1:2 ratio using the arterial trace: inflation should occur at the dicrotic notch, and the assisted end-diastolic pressure and the following systolic peak should be lower than the unassisted ones.",
+        "Early inflation closes the aortic valve prematurely; late inflation wastes augmentation; early deflation loses afterload reduction.",
+        "Late deflation is the most dangerous because the ventricle ejects against an inflated balloon.",
+        "It is contraindicated in significant aortic regurgitation and dissection, and its main complication is limb ischaemia."
+      ],
+      "pitfalls": [
+        "Saying the balloon is filled with air or carbon dioxide without knowing why helium is used.",
+        "Unable to draw the augmented waveform."
+      ],
+      "followups": [
+        "What did IABP-SHOCK II show?",
+        "How do you wean an IABP?",
+        "What would you do if blood appears in the helium tubing?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Is there still a role for the pulmonary artery catheter?",
+      "framework": "Acknowledge the negative trials, explain why, then define the patients in whom you would still use one.",
+      "answer": [
+        "Routine use is not supported: Sandham in high-risk surgery, PAC-Man in intensive care and ESCAPE in heart failure showed no mortality benefit.",
+        "Those trials tested a monitor without a mandated treatment protocol, in unselected patients, with variable skill in interpretation.",
+        "The catheter still provides data that no other single bedside device gives continuously: pulmonary artery pressure, wedge pressure, cardiac output and mixed venous saturation.",
+        "I would use it in pulmonary hypertension and RV failure, in cardiac surgery with poor ventricular function, in liver and lung transplantation, and in mixed or undifferentiated shock not resolved by echocardiography.",
+        "It complements echocardiography, which is intermittent and operator-dependent.",
+        "The requirement is competence: correct zeroing, waveform reading at end-expiration and knowing the complications, especially pulmonary artery rupture.",
+        "As faculty I would preserve the skill by structured teaching, since residents now insert very few."
+      ],
+      "pitfalls": [
+        "Declaring the PA catheter obsolete.",
+        "Quoting numbers without understanding sources of error."
+      ],
+      "followups": [
+        "How do you manage pulmonary artery rupture?",
+        "What are the limitations of thermodilution cardiac output?",
+        "When does the wedge pressure not reflect LV end-diastolic pressure?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient on peripheral femoro-femoral VA-ECMO after cardiac arrest has a right radial PaO2 of 45 mmHg while the post-oxygenator gas is excellent. What is going on and what will you do?",
+      "framework": "Name differential hypoxia, explain the mixing point, give immediate and definitive options.",
+      "answer": [
+        "This is differential hypoxia, also called north-south or Harlequin syndrome.",
+        "The native heart has recovered enough to eject, but the lungs are not oxygenating, so deoxygenated blood from the LV perfuses the coronaries and the right arm and brain, while retrograde ECMO flow oxygenates only the lower body.",
+        "That is why monitoring must be from the right radial artery and with cerebral oximetry.",
+        "Immediately I optimise the lungs: raise FiO2 and PEEP on the ventilator, recruit, suction and treat pulmonary oedema, and check for LV distension on echo.",
+        "Increasing ECMO flow moves the mixing point proximally but raises LV afterload, so it is a temporary measure.",
+        "Definitive options are to add a venous return limb to give veno-arterio-venous support, to move the arterial cannula centrally or to the axillary artery, or to convert to VV-ECMO if cardiac function has fully recovered.",
+        "I discuss this with the ECMO team and document the plan."
+      ],
+      "pitfalls": [
+        "Sampling from the left radial or femoral line and missing the diagnosis.",
+        "Treating it as oxygenator failure."
+      ],
+      "followups": [
+        "How do you recognise and treat LV distension on VA-ECMO?",
+        "How do you prevent limb ischaemia?",
+        "What did the ECLS-SHOCK trial show?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a perioperative echocardiography and haemodynamic monitoring teaching programme in this department?",
+      "framework": "Needs assessment, equipment, curriculum, credentialing, governance and audit, within the resources of a government institute.",
+      "answer": [
+        "I would start with an audit of what we have: machines, probes, trained faculty, and case mix including cardiac, major oncological and trauma work.",
+        "I would prioritise point-of-care transthoracic and lung ultrasound for all residents, because it needs only an existing machine, and offer basic TEE to senior residents and faculty with cardiac exposure.",
+        "The curriculum would combine a short structured course, online simulators, supervised studies with a logbook, and a weekly image review meeting.",
+        "I would define credentialing levels, for example a minimum number of supervised and reported studies before independent rescue echo, in line with ASE/SCA and Indian society recommendations.",
+        "Governance needs written protocols for probe decontamination, image storage, reporting and consent.",
+        "For invasive monitoring I would run skills stations for arterial waveform analysis, PA catheter waveforms and IABP timing using recorded traces.",
+        "I would audit use, complications and change in management, and use the data to justify equipment requests through the institute's procurement process."
+      ],
+      "pitfalls": [
+        "Proposing expensive equipment without a training and maintenance plan.",
+        "Ignoring probe decontamination and record-keeping."
+      ],
+      "followups": [
+        "How would you fund a TEE probe in a government institute?",
+        "How would you assess competence?"
+      ]
+    }
+  ]
+}

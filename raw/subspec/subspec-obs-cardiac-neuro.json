@@ -1,0 +1,247 @@
+{
+  "id": "subspec-obs-cardiac-neuro",
+  "domain": "subspec",
+  "order": 4,
+  "title": "The parturient with cardiac or intracranial disease",
+  "priority": "must",
+  "summary": "Risk-stratify with the modified WHO classification, state haemodynamic goals lesion by lesion, and reason aloud between neuraxial and general anaesthesia for both cardiac and intracranial pathology, including uterotonic choice and the second stage.",
+  "highYield": [
+    "Cardiac disease is a leading indirect cause of maternal death; in India rheumatic mitral stenosis still dominates, alongside congenital disease and peripartum cardiomyopathy.",
+    "Modified WHO classes I to IV estimate maternal cardiac event risk from about 2.5-5% (class I) to 40-100% (class IV). Class IV includes pulmonary arterial hypertension, systemic ventricular EF below 30% or NYHA III-IV, severe mitral stenosis, severe symptomatic aortic stenosis, severe aortic dilatation and severe coarctation.",
+    "ESC 2025 (replacing 2018) uses an updated mWHO 2.0 classification, mandates a Pregnancy Heart Team for class II-III and above, and replaces the blanket 'pregnancy contraindicated' advice for class IV with shared decision-making after counselling.",
+    "The dangerous periods are the second stage and the first 24-72 h postpartum: autotransfusion from the contracting uterus and relief of caval compression raise preload abruptly.",
+    "Vaginal delivery with early, carefully titrated epidural analgesia and an assisted second stage is preferred for most lesions; caesarean section is for obstetric indications and a short list of cardiac ones (for example labour on oral anticoagulants, severe aortic dilatation or dissection, intractable heart failure, severe pulmonary hypertension in some centres).",
+    "Stenotic lesions: avoid tachycardia, maintain sinus rhythm, preload and SVR. Use slow incremental epidural or low-dose CSE rather than a single-shot spinal; treat hypotension with phenylephrine.",
+    "Oxytocin only by slow dilute infusion; avoid ergometrine (vasoconstriction, coronary spasm) and carboprost (pulmonary vasoconstriction, bronchospasm) in most cardiac disease.",
+    "Peripartum cardiomyopathy: heart failure with EF below 45% towards the end of pregnancy or in the months after delivery with no other cause; bromocriptine is an adjunct recommended at a weak level by ESC, always with anticoagulation.",
+    "Intracranial disease: the question is whether dural puncture risks herniation (mass effect, obstructive hydrocephalus) and whether hypertension or Valsalva risks haemorrhage; with no mass effect and a secured lesion, neuraxial block and obstetric management are usually normal.",
+    "For caesarean under GA with raised ICP or an unsecured aneurysm: opioid-based induction with pressor response control, avoid hypercapnia and coughing, and remember that normal PaCO2 in pregnancy is already about 30-32 mmHg."
+  ],
+  "deep": [
+    {
+      "h": "Risk stratification and the Pregnancy Heart Team",
+      "table": {
+        "head": ["mWHO class", "Typical conditions (2018 table; refined as mWHO 2.0 in 2025)", "Maternal cardiac event risk"],
+        "rows": [
+          ["I", "Small or mild pulmonary stenosis, PDA, mitral valve prolapse; successfully repaired simple lesions; isolated ectopics", "2.5-5%"],
+          ["II", "Unoperated ASD or VSD, repaired tetralogy of Fallot, most arrhythmias", "5.7-10.5%"],
+          ["II-III", "Mild LV impairment (EF above 45%), hypertrophic cardiomyopathy, native or tissue valve disease not in I or IV (mild mitral stenosis, moderate aortic stenosis), Marfan without aortic dilatation, repaired coarctation", "10-19%"],
+          ["III", "EF 30-45%, mechanical valve, systemic right ventricle with good or mildly reduced function, Fontan circulation, unrepaired cyanotic disease, moderate mitral stenosis, severe asymptomatic aortic stenosis, moderate aortic dilatation", "19-27%"],
+          ["IV", "Pulmonary arterial hypertension, EF below 30% or NYHA III-IV, previous peripartum cardiomyopathy with residual impairment, severe mitral stenosis, severe symptomatic aortic stenosis, severe aortic dilatation, vascular Ehlers-Danlos, severe (re)coarctation, Fontan with complications", "40-100%"]
+        ]
+      },
+      "p": [
+        "Other scores: CARPREG II (points for prior events or arrhythmia, NYHA III-IV or cyanosis, mechanical valve, ventricular dysfunction, high-risk left-sided obstruction, pulmonary hypertension, aortopathy, late first assessment) and ZAHARA for congenital disease. The anaesthetist should see class II-III and above antenatally, review a recent echocardiogram, agree a written delivery plan (place, mode, monitoring, analgesia, uterotonic, anticoagulation bridging, postpartum location) and make sure it is in the notes for out-of-hours staff."
+      ]
+    },
+    {
+      "h": "Lesion-specific goals",
+      "table": {
+        "head": ["Lesion", "Goals", "Preferred technique and traps"],
+        "rows": [
+          ["Mitral stenosis", "Slow heart rate (beta-blocker continued), sinus rhythm, maintain SVR and preload without overload, avoid rises in PVR (hypoxia, hypercapnia, pain)", "Early epidural for labour; slow titrated epidural or low-dose CSE for caesarean; phenylephrine; treat AF promptly (cardioversion if unstable); pulmonary oedema risk peaks just after delivery: head-up, furosemide ready"],
+          ["Aortic stenosis", "Sinus rhythm, rate 60-80, maintain SVR and diastolic pressure for coronary perfusion, adequate preload", "Titrated epidural or CSE is acceptable in experienced hands, or opioid-based GA; arterial line; avoid single-shot spinal in severe disease"],
+          ["Regurgitant lesions", "Faster rate, lower SVR, maintain preload", "Well tolerated; neuraxial block is beneficial"],
+          ["Pulmonary hypertension and Eisenmenger syndrome", "Avoid any rise in PVR and any fall in SVR; maintain RV preload and contractility; sinus rhythm", "Specialist centre; arterial line with or without central access; slow incremental epidural or careful GA: no evidence one is superior; pulmonary vasodilators continued (sildenafil, prostacyclin, inhaled nitric oxide available); deaths cluster in the first postpartum week: ICU for several days"],
+          ["Hypertrophic obstructive cardiomyopathy", "Slow rate, full ventricle, high SVR, avoid inotropes", "Phenylephrine, not ephedrine; oxytocin very slowly; titrated neuraxial"],
+          ["Peripartum cardiomyopathy and low EF", "Reduce afterload, avoid myocardial depression and fluid overload, maintain rhythm", "Incremental epidural reduces afterload usefully; inotrope or levosimendan and mechanical support discussed in advance for severe cases"],
+          ["Aortopathy (Marfan, bicuspid valve)", "Avoid surges in BP and dP/dt; beta-blockade", "Epidural for labour with assisted second stage, or caesarean when aortic root is severely dilated; dural ectasia can cause patchy spinal block"]
+        ]
+      }
+    },
+    {
+      "h": "Conduct of labour analgesia and caesarean section in cardiac disease",
+      "list": [
+        "Labour: epidural sited early with normal coagulation; low-concentration mixture (for example 0.0625-0.1% bupivacaine with fentanyl 2 micrograms/mL); no adrenaline-containing test dose in tachycardia-intolerant lesions; passive descent and assisted second stage to limit Valsalva.",
+        "Monitoring by risk: continuous ECG and pulse oximetry for all; arterial line for class III-IV; central line rarely needed; bedside echocardiography is more useful than a pulmonary artery catheter.",
+        "Graded epidural for caesarean: 2% lignocaine or 0.5% bupivacaine in 3-5 mL increments over 20-30 minutes, with invasive pressure and phenylephrine infusion titrated; or CSE with intrathecal bupivacaine 4-5 mg plus opioid and epidural top-ups.",
+        "GA when indicated (anticoagulated, decompensated heart failure needing ventilation, patient unable to lie flat): etomidate or carefully titrated propofol with remifentanil or fentanyl, rocuronium, pressor response blunted; neonatal team warned about opioid.",
+        "Left uterine displacement, cautious fluids, slow oxytocin infusion (for example 5 IU over 20-30 minutes or 2.5-7.5 IU/h); avoid bolus. Carbetocin has the same vasodilator effects and should be given very slowly or avoided in fixed-output states.",
+        "Atony despite oxytocin: mechanical measures early (massage, balloon, compression suture); misoprostol is the least haemodynamically active drug; ergometrine and carboprost only after weighing the lesion.",
+        "Anticoagulation: follow ASRA timing (prophylactic LMWH 12 h, therapeutic 24 h before neuraxial); mechanical valves are switched to heparin near term with a planned delivery.",
+        "Antibiotic prophylaxis for endocarditis is not routinely recommended for delivery; postpartum care in HDU or ICU for 24-72 h for class III-IV."
+      ]
+    },
+    {
+      "h": "Peripartum cardiomyopathy",
+      "p": [
+        "Definition (ESC Heart Failure Association 2010): idiopathic cardiomyopathy presenting with heart failure secondary to LV systolic dysfunction (EF nearly always below 45%) towards the end of pregnancy or in the months after delivery, where no other cause is found. Risk factors include multiparity, older age, multiple pregnancy, pre-eclampsia and African ancestry. A 16-kDa prolactin fragment and anti-angiogenic factors are implicated.",
+        "Treatment is standard heart failure therapy adapted to pregnancy: before delivery beta-blocker, hydralazine with nitrates, diuretics for congestion (ACE inhibitors, ARBs, ARNI and mineralocorticoid antagonists are contraindicated antepartum); after delivery full guideline-directed therapy. Anticoagulate when EF is very low because of thrombus risk. Bromocriptine (2.5 mg daily for a week in uncomplicated cases, longer in severe disease) is supported by small trials and must be combined with at least prophylactic anticoagulation. About half recover EF; recurrence risk in a subsequent pregnancy is high if EF has not normalised."
+      ]
+    },
+    {
+      "h": "Intracranial disease: the reasoning framework",
+      "p": [
+        "Three questions decide the anaesthetic. First, is there a pressure gradient across the foramen magnum or tentorium (mass effect, midline shift, effaced cisterns, obstructive hydrocephalus)? If so, a dural puncture, including an accidental one during epidural placement, risks herniation. Second, is there a lesion that may bleed with acute hypertension (unsecured aneurysm, AVM, recent haemorrhage)? Third, what does the neurosurgeon plan and in what order? The decision algorithm of Leffert and Schwamm (Anesthesiology 2013) formalises this and shows that most women with intracranial lesions and no mass effect can safely have neuraxial anaesthesia.",
+        "Valsalva in the second stage raises intrathoracic pressure, CSF pressure and arterial pressure together, so aneurysm transmural pressure changes little; the evidence that pushing causes rupture is weak, and observational data show no excess haemorrhage with vaginal delivery in unruptured or treated lesions. Nevertheless many units limit pushing with an epidural and assisted delivery in untreated or recently bled lesions, and caesarean section is chosen for obstetric reasons or when the mother is neurologically unstable."
+      ],
+      "table": {
+        "head": ["Situation", "Usual approach"],
+        "rows": [
+          ["Treated aneurysm or AVM, or incidental small unruptured lesion", "Obstetric management as normal; neuraxial analgesia and anaesthesia; avoid hypertension"],
+          ["Untreated or recently ruptured aneurysm or AVM", "Neurosurgical treatment first if indicated, as in the non-pregnant patient; delivery by caesarean or by epidural with assisted second stage; tight BP control with arterial line"],
+          ["Tumour without mass effect or hydrocephalus", "Neuraxial acceptable; continue steroids and anticonvulsants"],
+          ["Tumour or bleed with mass effect, or obstructive hydrocephalus", "Avoid dural puncture; GA for caesarean with neuroanaesthetic principles; consider combined caesarean and craniotomy near term if deteriorating"],
+          ["Idiopathic intracranial hypertension", "Neuraxial is safe (uniform pressure, no herniation gradient); CSF drainage is therapeutic"],
+          ["Ventriculoperitoneal shunt", "Neuraxial acceptable if shunt is working; antibiotic prophylaxis for caesarean"],
+          ["Chiari I malformation", "Individualise: neuraxial has been used safely when there are no signs of raised ICP; avoid accidental dural puncture"]
+        ]
+      }
+    },
+    {
+      "h": "GA for caesarean section with raised ICP or an unsecured lesion",
+      "list": [
+        "Arterial line before induction; head-up 15-20 degrees with left uterine displacement; aspiration prophylaxis.",
+        "Induction: propofol or thiopentone with remifentanil 1 microgram/kg or fentanyl, plus lignocaine or a short-acting beta-blocker; rocuronium 1.0-1.2 mg/kg (suxamethonium is acceptable if the airway dictates, the ICP rise is small and transient).",
+        "Ventilate to PaCO2 about 30-32 mmHg (normal for pregnancy); marked hyperventilation reduces uteroplacental flow and shifts the maternal oxyhaemoglobin curve to the left.",
+        "Maintenance: propofol infusion or volatile below 1 MAC; avoid nitrous oxide if pneumocephalus is possible.",
+        "Mannitol 0.25-0.5 g/kg crosses the placenta and can dehydrate the fetus in animal data, but is acceptable for life-threatening intracranial hypertension; furosemide is an alternative.",
+        "Uterotonic: oxytocin slow infusion; avoid ergometrine (hypertension) and be cautious with carboprost; treat hypotension promptly to protect cerebral perfusion.",
+        "Smooth emergence without coughing if she is to be woken, or keep ventilated for craniotomy or ICU.",
+        "Anticonvulsants and steroids continued; plan postpartum thromboprophylaxis with the neurosurgeon."
+      ]
+    }
+  ],
+  "pearls": [
+    "For mitral stenosis the examiner wants 'slow, sinus, full enough, tight' and the statement that the worst moment is immediately after delivery.",
+    "No technique is proven superior in pulmonary hypertension: the answer is slow titration, invasive monitoring, a specialist centre and prolonged postpartum ICU.",
+    "Do not offer a 'test dose with adrenaline' in a tachycardia-intolerant lesion.",
+    "An accidental dural puncture with a 16-18 G Tuohy needle is the real hazard of epidural placement when there is mass effect.",
+    "Idiopathic intracranial hypertension is raised ICP in which lumbar puncture is treatment, not a contraindication."
+  ],
+  "guidelines": [
+    { "name": "ESC Guidelines for the management of cardiovascular disease and pregnancy", "year": "2025", "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/cardiovascular-diseases-during-pregnancy-management-of/" },
+    { "name": "ESC Guidelines for the management of cardiovascular disease and pregnancy (PubMed record)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/40878294/" },
+    { "name": "Kinsella et al. International consensus statement on vasopressors during caesarean section under spinal anaesthesia", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29090733/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for the pregnant patient with cardiac disease", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+pregnant+patient+cardiac+disease+mitral+stenosis+lecture", "kind": "search" },
+    { "title": "Neuraxial anaesthesia in parturients with intracranial pathology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=neuraxial+anesthesia+parturient+intracranial+lesion", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapters on cardiovascular disease and on neurologic and neuromuscular disease",
+    "Leffert LR, Schwamm LH. Neuraxial anesthesia in parturients with intracranial pathology: a comprehensive review and reassessment of risk. Anesthesiology 2013",
+    "Kaplan's Cardiac Anesthesia: section on the pregnant patient with heart disease",
+    "BJA Education: articles on cardiac disease in pregnancy and on pulmonary hypertension in pregnancy",
+    "Sliwa et al. ESC Heart Failure Association position statements on peripartum cardiomyopathy (2010, updated 2019)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 24-year-old primigravida at 37 weeks with severe rheumatic mitral stenosis (valve area 0.9 cm2), in sinus rhythm on metoprolol, NYHA II, needs a caesarean section for breech presentation. How will you anaesthetise her?",
+      "framework": "Risk class, optimisation, goals, technique with justification, uterotonic, postpartum plan.",
+      "answer": [
+        "Severe mitral stenosis is mWHO class IV: this is a Pregnancy Heart Team case done electively in daylight with cardiology informed and an HDU or ICU bed booked.",
+        "I review echo (valve area, gradient, pulmonary artery pressure, LA clot, RV function), rhythm, signs of congestion, and continue the beta-blocker on the morning of surgery; anticoagulant timing checked if she is on any.",
+        "Goals: heart rate 60-80 in sinus rhythm, maintain SVR and preload without overloading, avoid hypoxia, hypercapnia and pain that raise PVR.",
+        "Monitoring: five-lead ECG, arterial line before the block, large-bore access, minimal pre-load.",
+        "Technique: epidural or low-dose CSE titrated over 20-30 minutes to T4, with a phenylephrine infusion started early; I avoid a full-dose single-shot spinal because of the abrupt fall in SVR and reflex tachycardia.",
+        "At delivery: head-up slightly, oxytocin as a slow infusion only, no ergometrine or carboprost; furosemide 20 mg ready for the autotransfusion.",
+        "New AF: esmolol or cardioversion if unstable. Pulmonary oedema: sit up, oxygen or CPAP, diuretic, rate control.",
+        "Postoperatively HDU for 24-48 h with epidural analgesia, careful fluid balance and thromboprophylaxis."
+      ],
+      "pitfalls": [
+        "Treating hypotension with ephedrine or fluid boluses.",
+        "Relaxing after delivery, when decompensation is most likely."
+      ],
+      "followups": [
+        "She arrives in labour in pulmonary oedema with a heart rate of 140: what now?",
+        "Is there a role for balloon mitral valvotomy during pregnancy?",
+        "How would GA differ if she were on therapeutic heparin?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A woman at 34 weeks presents with headache and vomiting; MRI shows a large frontal tumour with midline shift. The obstetricians and neurosurgeons want delivery by caesarean section before craniotomy. What is your anaesthetic plan?",
+      "framework": "Why neuraxial is unsafe here, GA built on neuroanaesthetic and obstetric principles, compromises between the two, sequencing.",
+      "answer": [
+        "Midline shift means a supratentorial pressure gradient: a dural puncture, deliberate or accidental, risks herniation, so I plan GA.",
+        "MDT decision on sequence: caesarean then immediate craniotomy under the same anaesthetic, or interval craniotomy; steroids (which also help fetal lungs), anticonvulsant, and neonatal team present.",
+        "Pre-induction arterial line, head-up with left tilt, antacid prophylaxis, pre-oxygenation.",
+        "Modified RSI: propofol, remifentanil 1 microgram/kg or fentanyl, rocuronium 1.2 mg/kg, with lignocaine or esmolol to prevent a pressor response; videolaryngoscope.",
+        "Ventilate to PaCO2 about 30 mmHg, propofol-based or low-dose volatile maintenance, maintain MAP for cerebral and uteroplacental perfusion with phenylephrine.",
+        "After delivery: oxytocin by slow infusion, no ergometrine; opioid and paracetamol; mannitol 0.5 g/kg can now be given freely if the brain is tight.",
+        "If craniotomy follows: reposition, pins with scalp block, standard neuroanaesthesia, watching uterine tone and bleeding under the drapes with the obstetrician on standby.",
+        "ICU postoperatively, with thromboprophylaxis agreed and lactation advice on drugs."
+      ],
+      "pitfalls": [
+        "Offering a spinal because 'regional is safer in pregnancy'.",
+        "Hyperventilating to a PaCO2 of 25 mmHg before delivery."
+      ],
+      "followups": [
+        "Would your answer change for a small meningioma without mass effect?",
+        "Is mannitol safe before delivery?",
+        "How would you manage an accidental dural puncture in a woman with a posterior fossa lesion?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you classify maternal cardiac risk, and what changed in the 2025 ESC guideline?",
+      "framework": "mWHO classes with examples and risks, other scores, 2025 changes, how it alters your service.",
+      "answer": [
+        "The modified WHO classification groups lesions into classes I, II, II-III, III and IV with maternal cardiac event rates from under 5% to over 40%.",
+        "Examples: class I repaired simple lesions; class II unoperated ASD or repaired Fallot; class III mechanical valve, Fontan, moderate mitral stenosis; class IV pulmonary arterial hypertension, EF below 30%, severe mitral stenosis, severe symptomatic aortic stenosis, severe aortopathy.",
+        "CARPREG II and ZAHARA are complementary point scores using clinical predictors.",
+        "ESC 2025 updates the table as mWHO 2.0, gives the Pregnancy Heart Team its own section and recommends that team for class II-III and above from pre-conception to postpartum.",
+        "For class IV the previous statement that pregnancy is contraindicated has been replaced by structured counselling and shared decision-making with psychological support.",
+        "It expands sections on cardiomyopathies and arrhythmia syndromes, gives peripartum cardiomyopathy and pulmonary arterial hypertension their own sections, and adds long-term follow-up after adverse pregnancy outcomes.",
+        "For us this means a joint cardiac-obstetric-anaesthesia clinic and written delivery plans for every class II-III and above patient."
+      ],
+      "pitfalls": [
+        "Using NYHA class alone as the risk tool."
+      ],
+      "followups": [
+        "Which patients should deliver by caesarean for cardiac reasons?",
+        "How do you manage anticoagulation for a mechanical mitral valve around delivery?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are asked to see a 30-week pregnant woman with idiopathic pulmonary arterial hypertension, RV systolic pressure 85 mmHg, who wishes to continue the pregnancy. What will you tell the team, and how would you manage delivery?",
+      "framework": "Risk and counselling, where and when, monitoring, technique options, drugs to avoid, postpartum.",
+      "answer": [
+        "This is mWHO class IV with maternal mortality still in double figures even in expert centres; she needs transfer to a pulmonary hypertension centre and a multidisciplinary plan, with her wishes respected after counselling.",
+        "Optimise: continue or start sildenafil and prostacyclin analogues (endothelin antagonists are teratogenic), oxygen, anticoagulation as advised, treat anaemia.",
+        "Planned delivery around 34-36 weeks, usually by caesarean in the cardiac theatre with ECMO or at least inhaled nitric oxide available.",
+        "Monitoring: arterial line, central venous access, echocardiography; avoid pulmonary artery catheter complications unless the team is familiar.",
+        "Technique: slowly titrated epidural or low-dose CSE keeping SVR up with phenylephrine or noradrenaline and vasopressin; or meticulous GA avoiding hypoxia, hypercapnia, acidosis, high airway pressures and light anaesthesia. Neither is proven better; abrupt single-shot spinal is avoided.",
+        "Oxytocin by very slow infusion; no carboprost or ergometrine; mechanical measures for atony.",
+        "RV failure: inhaled nitric oxide or prostacyclin, dobutamine or milrinone with vasopressor, avoid fluid loading, early ECMO referral.",
+        "ICU for several days: most deaths occur postpartum from RV failure, arrhythmia or thromboembolism."
+      ],
+      "pitfalls": [
+        "Saying GA is contraindicated or that neuraxial is always safer.",
+        "Planning routine postnatal ward care."
+      ],
+      "followups": [
+        "Why is vasopressin attractive in pulmonary hypertension?",
+        "How does Eisenmenger syndrome differ from idiopathic PAH in your management?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you organise an obstetric cardiac anaesthesia service in this institute?",
+      "framework": "Team, clinic, documentation, location of delivery, training, audit.",
+      "answer": [
+        "Establish a Pregnancy Heart Team: cardiologist, obstetrician, anaesthetist, neonatologist, with cardiac surgery and ICU on call, as ESC 2025 recommends.",
+        "A monthly joint clinic where every woman in mWHO class II-III or above is seen by anaesthesia by 28-32 weeks with an up-to-date echo.",
+        "A one-page delivery plan in the notes and on the labour-ward board covering mode and place of delivery, monitoring, analgesia, uterotonic, anticoagulation and escalation contacts.",
+        "Agree where class IV patients deliver (cardiac theatre or main theatre with perfusion support) and guarantee HDU or ICU beds postpartum.",
+        "Stock phenylephrine, dilute noradrenaline, vasopressin and inhaled nitric oxide access; arterial line kits in the labour theatre.",
+        "Teaching: simulation of decompensated mitral stenosis and peripartum arrest; resident rotation through the clinic.",
+        "A registry of cardiac pregnancies with outcomes reported annually and linked to maternal near-miss review."
+      ],
+      "pitfalls": [
+        "Describing only what the anaesthetist does in theatre."
+      ],
+      "followups": [
+        "How would you handle an unbooked woman with severe mitral stenosis arriving in labour at night?"
+      ]
+    }
+  ]
+}

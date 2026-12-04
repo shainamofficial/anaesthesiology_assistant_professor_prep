@@ -1,0 +1,275 @@
+{
+  "id": "airway-flexible-scope",
+  "domain": "airway",
+  "order": 24,
+  "title": "Flexible bronchoscopes and airway adjuncts: optics, care and techniques",
+  "priority": "should",
+  "summary": "Understand how fibreoptic and video bronchoscopes work, how they are cleaned and looked after, and the adjunct techniques built around them: intubation through an SGA with an Aintree catheter, combined videolaryngoscope plus scope, retrograde intubation, lighted stylets and bougies.",
+  "highYield": [
+    "**Fibreoptic principle**: light travels down a glass fibre by **total internal reflection** because the core has a higher refractive index than the cladding. The **image bundle is coherent** (fibres keep the same spatial arrangement at both ends); the **light bundle is incoherent**. Each fibre is roughly 8 to 10 micrometres; a broken fibre shows as a black dot.",
+    "**Video (chip-on-tip) scopes** have a CMOS/CCD sensor and LED at the tip and transmit an electrical signal: better resolution, no black dots or honeycomb pattern, image shared on a screen for teaching and team awareness, less fragile. Almost all single-use scopes are video scopes.",
+    "**Parts**: control body (tip-deflection lever, suction valve, working channel port), insertion cord (image and light bundles or chip wiring, working channel, two angulation wires giving movement in one plane only), light guide/universal cord. Three movements: advance/withdraw, tip flexion up/down, and rotation of the whole scope.",
+    "**Size matters**: an adult intubating scope is about 3.8 to 4.2 mm with a 1.2 to 2.2 mm channel and takes a 5.5 to 6.0 mm tube or larger; keep the tube-to-scope gap small to avoid hold-up at the arytenoids; use a soft-tipped or reinforced tube with the bevel facing posteriorly (rotate 90 degrees anticlockwise).",
+    "**Single-use scopes** remove cross-infection and reprocessing delay, are always available and need no repair contracts; trade-offs are per-use cost, plastic waste and slightly inferior suction and handling. Cost-effectiveness depends on case volume and local repair and reprocessing costs.",
+    "**Reprocessing reusable scopes** (Spaulding **semi-critical** device = high-level disinfection at minimum): bedside pre-clean, leak test, manual clean with enzymatic detergent and channel brushing, high-level disinfection in an automated endoscope reprocessor (peracetic acid or ortho-phthalaldehyde), rinse, dry with forced air, hang vertically in a ventilated cabinet, record traceability.",
+    "**Aintree intubation catheter**: 56 cm, internal diameter 4.7 mm, external 6.5 mm (19 Fr); loaded over a scope of about 4 mm or less so the tip of the scope remains free; passed through an SGA into the trachea, the SGA and scope are removed and a tube of 7.0 mm or more is railroaded. This is the DAS-described low-skill fibreoptic technique for Plan B.",
+    "**Combined videolaryngoscope plus flexible scope**: the VL opens the airway and shows the glottis and tube passage, the scope acts as a steerable stylet. Useful for restricted mouth opening with a hyperangulated view but difficult tube delivery, airway soiling, tumours and awake intubation.",
+    "**Retrograde intubation**: cricothyroid (or cricotracheal) puncture, J-tip guidewire passed cephalad to mouth or nose, antegrade guide catheter (11 Fr in the Cook kit) and then the tube. A slow elective or semi-urgent technique for cannot-see situations with blood or trauma where a scope is unavailable or defeated; not a CICO rescue.",
+    "**Bougies and catheters**: Eschmann gum elastic bougie 15 Fr, 60 cm, coudé tip 35 to 40 degrees; Frova 14 Fr, 70 cm, hollow with stiffening stylet; Cook airway exchange catheters 11, 14 and 19 Fr, 83 cm. Signs of tracheal placement: clicks and hold-up at 30 to 40 cm. Bougies can perforate: never advance against resistance."
+  ],
+  "deep": [
+    {
+      "h": "Physics and construction",
+      "p": [
+        "A glass fibre consists of a core of high refractive index surrounded by cladding of lower refractive index. Light striking the core-cladding interface at an angle greater than the critical angle is totally internally reflected and propagates along the fibre even when it is bent. Cladding prevents light leaking between adjacent fibres (cross-talk) which would degrade the image.",
+        "Thousands of fibres (typically 10,000 or more in an intubating scope) are bundled. In the image bundle the fibres are arranged identically at the objective and eyepiece ends (coherent), so each fibre carries one pixel; resolution is limited by the number of fibres. The light-transmission bundle does not need ordering. Lenses at the distal tip (objective) and eyepiece focus the image; a dioptre ring adjusts focus.",
+        "Video bronchoscopes place a miniature sensor at the tip and use LEDs or a light bundle for illumination. They need a processor/monitor. Hybrid scopes carry a fibre bundle in the cord with a camera in the handle."
+      ],
+      "table": {
+        "head": ["Feature", "Fibreoptic scope", "Video (chip-on-tip) scope"],
+        "rows": [
+          ["Image transmission", "Coherent glass fibre bundle", "Electrical signal from distal sensor"],
+          ["Image quality", "Pixelated honeycomb, black dots with broken fibres", "High resolution, wider field"],
+          ["Viewing", "Eyepiece (camera can be attached)", "Screen: shared view, recording"],
+          ["Fragility", "Fibres break with sharp bends, bites, crushing", "More robust cord, electronics vulnerable to fluid ingress"],
+          ["Portability", "Battery light source possible", "Needs monitor; single-use systems have compact screens"],
+          ["Cost and repair", "High purchase, expensive repairs", "Reusable video most expensive; single-use low capital, per-use cost"]
+        ]
+      }
+    },
+    {
+      "h": "Single-use versus reusable scopes",
+      "list": [
+        "**For single-use**: sterile and immediately available at any hour (important for a difficult airway trolley, ICU and remote sites); no cross-contamination risk (reusable bronchoscopes have been linked to outbreaks including multidrug-resistant organisms and pseudo-outbreaks from contaminated reprocessors); no downtime for reprocessing or repair; lightweight portable monitor; consistent performance; ideal for infectious patients as learned in COVID-19.",
+        "**Against**: recurring cost, environmental burden of plastic and electronics, suction and image quality may be inferior to high-end reusable video scopes for therapeutic bronchoscopy, supply-chain dependence.",
+        "**Economics**: the true cost of a reusable scope per use includes purchase, repairs, reprocessing staff and consumables, and the cost of treating infections; published cost analyses generally find single-use scopes competitive in low-volume, out-of-hours and airway (rather than diagnostic bronchoscopy) settings.",
+        "**Pragmatic Indian model**: a small pool of reusable scopes for elective awake intubation lists and training where central reprocessing exists, plus single-use scopes stocked on the difficult airway trolley, ICU and emergency for guaranteed availability. DAS ATI 2019 notes single-use scopes may be considered; DAS ICU guidance requires a bronchoscope to be immediately available.",
+        "**Sizes**: single-use ranges typically include slim (about 3.8 mm), regular (about 5.0 mm) and large (about 5.8 mm) for adults and slimmer options for paediatric tubes and double-lumen tubes; check minimum tube size on the pack."
+      ]
+    },
+    {
+      "h": "Care, decontamination and storage",
+      "list": [
+        "**Classification**: Spaulding semi-critical (contacts mucous membranes) so requires at least high-level disinfection; sterilisation (ethylene oxide or low-temperature hydrogen peroxide plasma, if manufacturer-validated) where the scope enters sterile sites or as local policy for bronchoscopes.",
+        "**1. Bedside pre-clean** immediately after use: wipe insertion cord, aspirate enzymatic detergent then air through the channel so secretions do not dry. Transport in a closed labelled container.",
+        "**2. Leak test** before immersion: pressurise and look for bubbles or pressure drop; a leaking scope must not be immersed further and goes for repair.",
+        "**3. Manual cleaning**: the most important step. Dismantle valves, immerse in enzymatic detergent, brush every channel and port with correct single-use brushes, flush, rinse.",
+        "**4. High-level disinfection** in an automated endoscope reprocessor with peracetic acid, ortho-phthalaldehyde or 2% glutaraldehyde (less favoured: sensitiser, fixes protein, about 20 minutes contact) for the validated contact time; machines themselves need self-disinfection and microbiological surveillance.",
+        "**5. Rinse** with sterile or filtered water, flush channels with 70% alcohol where recommended, and **dry** with forced medical air: moisture promotes Pseudomonas and biofilm.",
+        "**6. Store** hanging vertically, valves removed, in a ventilated or drying cabinet, not coiled in the carrying case; respect the maximum storage time before reprocessing is required as per local policy.",
+        "**7. Traceability**: log scope serial number, patient, operator, reprocessing cycle and operator. Routine surveillance cultures as per infection control policy.",
+        "**Prion disease**: scopes used in suspected CJD are quarantined; single-use preferred.",
+        "**Avoiding damage**: bite block always in awake oral intubation, lubricate the tube not the lens, never force the tube over an acutely angled scope, do not flex the tip inside the tube, do not kink the cord, keep the lever neutral when withdrawing. Repairs commonly cost a significant fraction of a new scope.",
+        "**Staff safety**: glutaraldehyde and OPA exposure limits, ventilation, PPE; reprocessing by trained designated staff rather than ad hoc by residents."
+      ]
+    },
+    {
+      "h": "Technique essentials for scope-guided intubation",
+      "list": [
+        "**Preparation** (DAS ATI 2019 'sTOP'): sedation (optional, minimal: remifentanil effect-site 1 to 3 ng/mL or dexmedetomidine), Topicalisation (lidocaine total not exceeding 9 mg/kg lean body weight), Oxygenation (HFNO throughout), Performance (two-point check: tracheal lumen seen then capnography before induction). Detailed awake technique is cross-referred to the awake intubation topic.",
+        "**Set-up**: operator facing the patient who is sitting up, or behind the supine patient; screen in line of sight; scope held straight (slack makes rotation ineffective); tube pre-loaded and secured at the handle; antisialogogue (glycopyrrolate 4 micrograms/kg IM/IV) helps.",
+        "**Navigation**: keep the target in the centre, advance only when you see lumen; white-out or red-out means withdraw until anatomy is recognised; landmarks are base of tongue/uvula, epiglottis, cords, tracheal rings, carina.",
+        "**Railroading**: hold-up usually at the right arytenoid or epiglottis: withdraw the tube 1 to 2 cm, rotate 90 degrees anticlockwise so the bevel faces posteriorly, re-advance; use a small scope-to-tube gap, a flexible-tipped tube (for example the tube from an intubating LMA or a Parker-tip tube), jaw thrust or laryngoscope assistance.",
+        "**Confirm**: carina seen beyond tube tip 2 to 3 cm (adults: tube tip 3 to 5 cm above carina), capnography.",
+        "**Asleep fibreoptic intubation**: tissue collapse narrows the pharyngeal space: jaw thrust or tongue traction by an assistant, conduit airway (Berman, Ovassapian, VBM), or via an SGA. Oxygenate with a mask with an endoscopy port or nasal oxygen.",
+        "**Nasal route**: easier angle to the glottis; prepare with vasoconstrictor (xylometazoline or phenylephrine with lidocaine), choose the more patent nostril, small lubricated tube; avoid in base-of-skull fracture and coagulopathy.",
+        "**Limitations**: blood and secretions, distorted anatomy, need for skill and time, cannot be used as a rescue in a rapidly desaturating patient."
+      ]
+    },
+    {
+      "h": "Intubation through a supraglottic airway and the Aintree catheter",
+      "list": [
+        "**Why**: after failed intubation with successful SGA ventilation (Plan B), the SGA is a ventilating conduit that sits facing the glottis. DAS 2025 retains scope-guided intubation through the SGA as one of the options after the 'stop and think' step, but calls it an advanced, high-risk technique: consider one attempt only if intubation is essential, the patient is stable and well oxygenated and the airway manager and assistant are trained; it can be done with or without an Aintree catheter but always under vision, and blind techniques should not be performed. The default after successful SGA rescue is to wake the patient.",
+        "**Direct technique**: with an intubating SGA or a wide-bore second-generation device (for example i-gel, Ambu AuraGain, LMA Protector, air-Q), pass a tube loaded on the scope straight through; check the largest tube each device size accepts; SGA removal needs a stabilising rod or a second tube as a pusher.",
+        "**Aintree technique** (for devices or tubes that will not allow direct passage): (1) load the Aintree catheter on a scope of 4 mm or less, leaving the distal 3 to 4 cm of scope free to flex; (2) attach a swivel bronchoscopy connector to the SGA and continue ventilation; (3) pass scope and catheter through the SGA bars/aperture and cords to above the carina; (4) remove the scope, leaving the catheter; (5) remove the SGA over the catheter, holding the catheter still; (6) railroad a lubricated tube of 7.0 mm or more, bevel rotated; (7) remove catheter, confirm with capnography. Rapi-Fit connectors allow oxygenation through the catheter but DAS cautions about barotrauma: low-pressure only, and insertion no deeper than about 26 cm at the lips.",
+        "**Advantages**: oxygenation and anaesthesia continue throughout, low-skill, works with most SGAs, proven in rescue.",
+        "**Problems**: epiglottic down-folding obstructing view, catheter dislodgement while removing the SGA, tube hold-up, airway trauma, time; classic LMA aperture bars and small airway tubes limit direct tube passage.",
+        "**Paediatrics**: the air-Q and similar devices allow direct scope-guided intubation; this is the PeDI registry's favoured rescue because oxygenation continues (covered in the paediatric topic)."
+      ]
+    },
+    {
+      "h": "Combined and alternative techniques",
+      "table": {
+        "head": ["Technique", "How", "Best use", "Limitations"],
+        "rows": [
+          ["Videolaryngoscope + flexible scope", "Operator 1 gets best VL view, operator 2 steers scope through cords under screen view; tube railroaded under vision", "Hyperangulated view without tube delivery, tumours, limited neck movement, awake cases, soiled airway", "Two operators, two screens, practice needed"],
+          ["Retrograde intubation", "Needle through cricothyroid membrane angled cephalad, J-wire to mouth/nose, guide catheter over wire, tube over catheter; wire removed and tube advanced", "Trauma with blood, trismus-limited access when scope unavailable, resource-limited settings", "Slow (minutes), bleeding, subcutaneous emphysema, tube hang-up at cords (short distance below cords), contraindicated with local tumour, infection, coagulopathy, unidentifiable anatomy"],
+          ["Lighted stylet (lightwand, e.g. Trachlight)", "Transillumination: bright well-circumscribed glow at the sternal notch/cricothyroid region when tip is in trachea; diffuse glow if oesophageal", "Limited mouth opening or neck movement with normal anatomy, blood in airway (not dependent on view)", "Blind: avoid with tumours, foreign bodies, trauma, infection; unreliable in obesity and bright ambient light"],
+          ["Optical/video stylets (Bonfils, Shikani, C-MAC VS)", "Rigid or semi-rigid stylet with distal optics, tube pre-loaded, retromolar or midline approach", "Limited mouth opening, cervical immobility", "Fogging, secretions, learning curve, oral route only"],
+          ["Bougie-assisted", "Coudé tip under epiglottis when grade 2b to 3a view; feel clicks and hold-up; railroad tube with laryngoscope in place and 90 degree anticlockwise rotation", "Restricted view at direct laryngoscopy, hyperangulated VL with preshaped bougie, scalpel-bougie FONA", "Blind passage in grade 3b to 4 has low success and trauma risk"],
+          ["Airway exchange catheter", "Long hollow catheter left in trachea at extubation or for tube change; reintubation over it with VL assistance", "At-risk extubation, tube exchange", "Barotrauma with jet oxygenation, perforation if beyond 25 cm at lips"]
+        ]
+      }
+    },
+    {
+      "h": "Bougies, stylets and exchange catheters in detail",
+      "list": [
+        "**Eschmann tracheal tube introducer** ('gum elastic bougie'): 15 Fr, 60 cm, woven polyester with resin coat, coudé tip angled about 35 to 40 degrees starting 2.5 cm from the tip; reusable for a limited number of uses; best evidence for success at first pass among traditional introducers.",
+        "**Single-use bougies** (Frova 14 Fr 70 cm hollow with removable stiffener and Rapi-Fit adaptor; 8 Fr 35 cm paediatric; various solid plastic introducers): stiffer, with higher tip pressures in bench studies, so greater potential for trauma.",
+        "**Signs of tracheal placement**: clicks over tracheal rings (present in about 90%), hold-up at small bronchi at 30 to 40 cm (do not seek this deliberately with stiff single-use devices), cough in the unparalysed patient.",
+        "**Stylets**: malleable, kept inside the tube tip; 'hockey-stick' shape (straight to cuff, 35 degree bend) for direct and Macintosh-type VL; hyperangulated blades need a matching rigid stylet (about 60 to 70 degrees) withdrawn 3 to 5 cm once the tip passes the cords.",
+        "**Evidence**: the BEAM trial (Driver, JAMA 2018) showed higher first-attempt success with a bougie in a single emergency department; the multicentre BOUGIE trial (Driver, JAMA 2021) found no significant difference between bougie and stylet-loaded tube for first-attempt success in critically ill adults. DAS 2025 states the evidence favouring one introducer over the other is unclear, and that with a hyperangulated videolaryngoscope blade a stylet, bougie or flexible bronchoscope should be used, shaped appropriately before use.",
+        "**Airway exchange catheters** (Cook 11, 14, 19 Fr; 83 cm; minimum tube internal diameters about 4, 5 and 7 mm respectively): depth markings; never beyond 25 to 26 cm at the lips in adults; oxygen insufflation or jet ventilation through them carries a serious barotrauma risk and is reserved for life-threatening hypoxia.",
+        "**Staged extubation sets**: a soft-tipped guidewire left in the trachea, better tolerated than a catheter, with a reintubation catheter passed over it if needed."
+      ]
+    },
+    {
+      "h": "Training and competence",
+      "list": [
+        "Scope handling is a psychomotor skill with a learning curve: manikins and part-task trainers (for example a 'choose the hole' box, ORSIM-type virtual reality simulators), then asleep elective patients through an SGA or with a conduit, then awake cases under supervision.",
+        "DAS ATI 2019 recommends that all anaesthetists should be able to perform awake tracheal intubation and that departments support attaining and maintaining competence. Asleep scope-guided intubation through an SGA on routine lists is an ethical, low-risk way to build numbers with consent and senior supervision.",
+        "Video scopes with a shared screen transform teaching: the trainer sees what the trainee sees.",
+        "Teach care of the scope alongside its use: most damage is caused by untrained handling.",
+        "Lung isolation (double-lumen tube and blocker position checks), percutaneous tracheostomy guidance, ICU toilet bronchoscopy and tube position checks are additional uses that maintain skills."
+      ]
+    }
+  ],
+  "pearls": [
+    "Coherent bundle for image, incoherent for light; cladding has the lower refractive index: a classic one-line viva answer.",
+    "Manual cleaning with channel brushing is the most important reprocessing step; disinfectant cannot penetrate dried debris or biofilm.",
+    "Aintree numbers: 56 cm long, 4.7 mm internal diameter, 6.5 mm external; needs a tube of 7.0 mm or larger.",
+    "A flexible scope is a tool for planned or stable situations, not a rescue for a desaturating patient.",
+    "If the tube will not railroad: withdraw, rotate 90 degrees anticlockwise, re-advance; do not push."
+  ],
+  "guidelines": [
+    { "name": "Difficult Airway Society guidelines for awake tracheal intubation (ATI) in adults", "year": "2019", "url": "https://das.uk.com/guidelines/das-guidelines-for-awake-tracheal-intubation-ati-in-adults/" },
+    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (Plan B and intubation via SGA)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "Difficult Airway Society extubation guidelines (airway exchange catheters)", "year": "2012", "url": "https://das.uk.com/guidelines/das-extubation-guidelines1/" },
+    { "name": "All India Difficult Airway Association 2025 guidelines: adult unanticipated difficult intubation", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293142/" }
+  ],
+  "videos": [
+    { "title": "Aintree intubation catheter technique via supraglottic airway", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Aintree+intubation+catheter+fibreoptic+intubation+through+supraglottic+airway", "kind": "search" },
+    { "title": "Flexible bronchoscope handling, cleaning and reprocessing", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=flexible+bronchoscope+reprocessing+leak+test+cleaning+steps", "kind": "search" },
+    { "title": "Retrograde intubation technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=retrograde+intubation+technique+guidewire+cricothyroid", "kind": "search" }
+  ],
+  "reading": [
+    "Hagberg and Benumof's Airway Management: chapters on flexible scope intubation, retrograde intubation, lighted stylets and intubating introducers",
+    "Dorsch and Dorsch, Understanding Anesthesia Equipment: chapters on laryngoscopes, flexible endoscopes and cleaning and sterilisation",
+    "Ahmad I et al. Difficult Airway Society guidelines for awake tracheal intubation in adults. Anaesthesia 2020;75:509-528 (open access)",
+    "Al-Shaikh and Stacey, Essentials of Equipment in Anaesthesia, Critical Care and Perioperative Medicine: chapter on laryngoscopes and tracheal intubation equipment",
+    "Driver BE et al. Effect of use of a bougie vs endotracheal tube with stylet on successful intubation on the first attempt (BOUGIE trial). JAMA 2021"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Explain the working principle of a fibreoptic bronchoscope. How does a video bronchoscope differ?",
+      "framework": "Total internal reflection, fibre structure, bundles, parts of the scope, then video scope differences and implications.",
+      "answer": [
+        "A fibreoptic scope transmits light and image along flexible glass fibres using total internal reflection: light in a medium of higher refractive index striking the boundary with a lower-index medium at more than the critical angle is completely reflected.",
+        "Each fibre, around 8 to 10 micrometres across, has a glass core and a lower-index cladding that keeps light in and prevents cross-talk.",
+        "The image bundle is coherent: the fibres have the same relative position at both ends, each carrying one picture element, with an objective lens distally and an eyepiece with dioptre adjustment proximally. The light bundle is incoherent and carries illumination from the source.",
+        "The insertion cord also contains a working channel for suction, oxygen, drugs or wires and two angulation wires that flex the tip in one plane; rotation of the whole instrument provides the third dimension.",
+        "Broken fibres appear as black dots and reduce image quality; the honeycomb appearance is inherent.",
+        "A video bronchoscope has a miniature camera chip and LED at the tip and sends an electrical signal to a processor and screen: higher resolution, no fibre artefacts, a shared view for the team and for teaching, and it enables single-use designs.",
+        "Practical implications: video scopes need a monitor and power; fibreoptic scopes can be used with a battery light source but are fragile and costly to repair."
+      ],
+      "pitfalls": ["Saying both bundles are coherent", "Confusing refractive index of core and cladding"],
+      "followups": ["What limits the resolution?", "Why can the tip flex in only one plane?", "What sizes of tube fit an adult intubating scope?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How is a reusable flexible bronchoscope decontaminated after use?",
+      "framework": "Spaulding class, then steps in order, storage, documentation, hazards.",
+      "answer": [
+        "It is a semi-critical device under the Spaulding classification, so it needs at least high-level disinfection after thorough cleaning; some institutions sterilise with low-temperature methods validated by the manufacturer.",
+        "Bedside: wipe the cord and suction enzymatic detergent through the channel immediately so material does not dry; transport in a closed container.",
+        "Leak test before immersion; a failed test means repair, not immersion.",
+        "Manual cleaning in enzymatic detergent with brushing of all channels and ports using the correct brushes: this is the key step since organic matter protects organisms from disinfectant.",
+        "High-level disinfection in an automated endoscope reprocessor using peracetic acid or ortho-phthalaldehyde, or glutaraldehyde where still used, for the validated contact time.",
+        "Rinse with sterile or filtered water, alcohol flush if recommended, then forced-air drying of channels.",
+        "Store hanging vertically in a ventilated cabinet with valves detached; record scope, patient and cycle for traceability; periodic surveillance cultures according to infection control policy.",
+        "Staff protection from chemical exposure, and designated trained personnel."
+      ],
+      "pitfalls": ["Omitting leak test and manual cleaning", "Storing coiled in the case"],
+      "followups": ["What organisms are implicated in bronchoscope-related outbreaks?", "How long does glutaraldehyde need?", "What would you do after use in a patient with tuberculosis?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Should our department move to single-use flexible bronchoscopes?",
+      "framework": "State a position; availability, infection, cost, quality, environment; a mixed model for an Indian institute.",
+      "answer": [
+        "My position is a mixed fleet: single-use scopes where guaranteed immediate availability matters, reusable scopes where volume is high and reprocessing is robust.",
+        "Single-use strengths: always sterile and ready on the difficult airway trolley, ICU and emergency at night; no cross-infection or reprocessing failures; no repair downtime; portable screens; consistent quality.",
+        "Weaknesses: recurring consumable cost, waste, and somewhat lower suction and image quality than premium reusable video scopes.",
+        "Cost comparison must include repairs, reprocessing staff, consumables and downtime for reusable scopes: for low-volume airway use, the per-use cost of a reusable scope is often higher than it looks.",
+        "In a government institute, recurring consumables can be harder to fund than capital purchases, so I would make the case with local data: number of uses per year, repair bills, days scopes were unavailable and any incidents where a scope was not ready.",
+        "I would keep reusable video scopes for elective awake intubation lists, thoracic lists and resident training, with a proper reprocessing pathway, and stock two sizes of single-use scopes at each emergency airway location.",
+        "I would audit use, wastage and cost annually and adjust the mix."
+      ],
+      "pitfalls": ["Answering purely on purchase price", "Ignoring out-of-hours availability"],
+      "followups": ["How would you calculate cost per use?", "How do you address the environmental concern?", "Who should reprocess scopes at night?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "After failed intubation in an elective patient you are ventilating well through a second-generation SGA. Surgery requires a tracheal tube. Describe how you would intubate through the SGA.",
+      "framework": "Stop and think, options, conditions, direct versus Aintree technique step by step, limits, alternatives.",
+      "answer": [
+        "First I stop and think with the team: oxygenation is secure. Options are to wake the patient, proceed with the SGA if appropriate, intubate through the SGA, or rarely a front-of-neck airway. I intubate through it only if the patient is stable and well oxygenated, I and my assistant are trained in the technique, and I make one attempt as DAS 2025 advises; the default option is to wake the patient.",
+        "Ensure adequate depth and neuromuscular blockade, 100% oxygen, and attach a swivel connector with a bronchoscopy port so ventilation continues.",
+        "If the device allows direct passage of an adequate tube, I load a lubricated tube on the scope, pass the scope through the device and cords to the mid-trachea, railroad the tube with rotation, confirm rings and carina and capnography, and leave the SGA in place deflated or remove it with a pusher.",
+        "Otherwise I use an Aintree catheter: loaded over a 4 mm scope with the tip free, passed together through the SGA into the trachea; scope out; SGA out over the catheter while holding the catheter at a fixed depth; 7.0 mm tube railroaded over the catheter with a laryngoscope lifting the tongue; catheter out; capnography.",
+        "Oxygenation between steps is brief; I do not jet through the catheter.",
+        "If the view through the SGA is poor (epiglottis down-folded), I reposition or change the SGA rather than push blindly; blind attempts are not recommended.",
+        "If it fails and ventilation remains adequate, I wake the patient and plan awake intubation another day; document, explain to the patient and issue an airway alert."
+      ],
+      "pitfalls": ["Blind bougie or tube passage through the SGA", "Losing the catheter while removing the SGA", "Persisting with repeated attempts"],
+      "followups": ["What are the dimensions of the Aintree catheter?", "Which SGAs allow direct intubation?", "What does DAS 2025 say about this step?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe retrograde intubation. Does it still have a place?",
+      "framework": "Indications, contraindications, technique, complications, role today.",
+      "answer": [
+        "Retrograde intubation is guided intubation over a wire passed from the trachea up through the larynx.",
+        "Technique: with the neck extended if possible, infiltrate and puncture the cricothyroid membrane (or cricotracheal space, which gives more length below the cords) with the needle angled cephalad; confirm air aspiration; pass a J-tip guidewire until it emerges from mouth or nose; clamp the wire at the skin; pass the tapered guide catheter antegrade over the wire until it stops at the puncture site; railroad the tube; release the wire, remove it from above and advance the tube; confirm with capnography.",
+        "Variations: passing the wire up the working channel of a flexible scope to combine guidance with vision.",
+        "Indications: cannot-see situations with adequate oxygenation: maxillofacial trauma with blood, trismus or cervical pathology when a scope is unavailable or failed.",
+        "Contraindications: inability to identify landmarks, infection or tumour at the puncture site or in the larynx, coagulopathy, and any situation needing an airway in seconds.",
+        "Complications: bleeding, subcutaneous emphysema, sore throat, tube hang-up on the epiglottis or cords and accidental extubation as the wire is removed.",
+        "Role now: largely displaced by videolaryngoscopy and flexible scopes and absent from the main algorithms, but it remains a legitimate technique in low-resource settings and in the ASA 2022 list of alternative approaches; I would maintain the kit and teach it on manikins."
+      ],
+      "pitfalls": ["Presenting it as a CICO rescue", "Forgetting tube hang-up"],
+      "followups": ["How does a lightwand work?", "Why is the cricotracheal puncture sometimes preferred?", "What size is the guide catheter?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach flexible scope-guided intubation to first-year residents?",
+      "framework": "Objectives, stepwise curriculum from knowledge to manikin to patients, assessment, scope care.",
+      "answer": [
+        "Objectives: by the end of the posting the resident can set up, handle and care for a scope, navigate to the carina on a manikin within a set time, and perform supervised asleep scope-guided intubation.",
+        "Knowledge: a short session on optics, parts, sizes, topical anaesthesia doses and the sTOP framework from DAS.",
+        "Dexterity: part-task trainers such as a choose-the-hole box and airway manikins, then a virtual reality simulator if available; deliberate practice with feedback until a time and error threshold is met.",
+        "Scope care: each resident performs pre-use checks and bedside pre-clean and observes reprocessing, since misuse is the commonest cause of damage.",
+        "Clinical: asleep intubation through an SGA or with an oral conduit in consented elective patients with normal airways, under direct supervision, with a time limit and oxygenation rules.",
+        "Then nasal intubations on dental or maxillofacial lists, and assisting before performing awake intubation.",
+        "Assessment: DOPS with a checklist and global rating, logbook target numbers, and a refresher each year.",
+        "Using a video scope with a screen lets me coach in real time and lets the whole team learn."
+      ],
+      "pitfalls": ["Starting on difficult awake patients", "No objective assessment"],
+      "followups": ["Is it ethical to practise on patients who do not need it?", "How many cases to competence?", "How would you run this with one scope?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Tell me about bougies. How do you confirm a bougie is in the trachea?",
+      "framework": "Types and dimensions, indication, technique, confirmation signs, evidence, complications.",
+      "answer": [
+        "A bougie is a tracheal tube introducer. The original Eschmann is 15 Fr and 60 cm with a coudé tip angled at about 35 to 40 degrees; single-use versions include the hollow 14 Fr 70 cm Frova with a stiffening stylet and an adaptor for oxygenation.",
+        "It is best used when the view is restricted but the epiglottis or posterior glottis can be seen: the angled tip is passed under the epiglottis and anteriorly.",
+        "Tracheal placement is suggested by clicks as the tip runs over tracheal rings and by hold-up at 30 to 40 cm as it reaches a small bronchus; in the oesophagus it passes smoothly without either.",
+        "The laryngoscope stays in place, an assistant threads the tube, and I rotate it 90 degrees anticlockwise to pass the cords; capnography confirms.",
+        "With hyperangulated videolaryngoscopes a pre-shaped bougie or a matching rigid stylet is needed.",
+        "Evidence: a single-centre trial (BEAM) favoured the bougie for first-pass success, but the multicentre BOUGIE trial showed no significant difference from a styletted tube, so either is acceptable and familiarity matters.",
+        "Complications: airway perforation, bleeding and pneumothorax, more with stiff single-use devices, so I do not force it or deliberately seek hold-up with those. It is also central to scalpel-bougie-tube front-of-neck access."
+      ],
+      "pitfalls": ["Blind use in grade 4 views", "Using clicks alone as confirmation of tube position"],
+      "followups": ["What is an airway exchange catheter?", "How deep can you safely insert it?", "Describe the scalpel-bougie technique"]
+    }
+  ]
+}

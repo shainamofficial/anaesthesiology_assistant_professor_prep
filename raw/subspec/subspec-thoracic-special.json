@@ -1,0 +1,251 @@
+{
+  "id": "subspec-thoracic-special",
+  "domain": "subspec",
+  "order": 19,
+  "title": "Special thoracic problems: mediastinal mass, fistula, tracheal surgery, myasthenia, whole-lung lavage",
+  "priority": "should",
+  "summary": "For each high-risk thoracic problem, state the specific danger and the plan that avoids it: loss of airway with a mediastinal mass, contamination and air leak with a bronchopleural fistula, shared airway in tracheal resection, weakness in myasthenia, and flooding and hypoxaemia in whole-lung lavage.",
+  "highYield": [
+    "Anterior mediastinal mass: orthopnoea, stridor, SVC obstruction, tracheal cross-section reduced by more than 50% on CT, or pericardial effusion mean high risk. Biopsy under local anaesthesia if at all possible.",
+    "If general anaesthesia is unavoidable: maintain spontaneous ventilation, avoid muscle relaxants, have a rigid bronchoscope and the ability to turn the patient lateral or prone, and in the highest-risk patients cannulate femoral vessels for ECMO before induction.",
+    "Bronchopleural fistula: chest drain in before induction, healthy lung protected by early lung isolation, and no positive-pressure ventilation through the fistula.",
+    "Tracheal resection: plan the airway for each phase with the surgeon (above, through, cross-field or jet ventilation, ECMO); aim to extubate at the end with the neck held in flexion.",
+    "Myasthenia gravis: resistant to suxamethonium, very sensitive to non-depolarising relaxants. Use a tenth to a fifth of the usual dose with quantitative monitoring, or avoid relaxants; sugammadex makes rocuronium a reasonable choice.",
+    "Leventhal criteria for post-operative ventilation after transsternal thymectomy: disease for more than 6 years, chronic respiratory disease, pyridostigmine above 750 mg/day, vital capacity below 2.9 L.",
+    "Pulmonary alveolar proteinosis is autoimmune (anti-GM-CSF antibodies) in about 90% of cases; whole-lung lavage is the standard treatment for symptomatic disease.",
+    "Whole-lung lavage: left double-lumen tube with perfect isolation, 100% oxygen, worse lung first, warmed saline in aliquots of about 500-1000 mL by gravity with chest percussion, typically 10-20 L per lung until the effluent clears.",
+    "During lavage, oxygenation improves on filling (blood is squeezed out of the lavaged lung) and worsens on drainage.",
+    "Spillage into the ventilated lung is the critical complication: stop, drain, lavaged side down, suction, re-check the tube. VV-ECMO is the rescue and is planned in advance for the most hypoxaemic patients."
+  ],
+  "deep": [
+    {
+      "h": "Anterior mediastinal mass",
+      "p": [
+        "Lymphoma, thymoma, germ cell tumour and retrosternal thyroid are the usual causes. Under anaesthesia, loss of chest wall tone and of the negative intrapleural pressure that holds the airway open, a cephalad diaphragm and supine posture can convert partial compression of the trachea, bronchi, heart, pulmonary artery or SVC into complete obstruction that an endotracheal tube does not bypass, because the obstruction is often distal to its tip."
+      ],
+      "list": [
+        "History: orthopnoea, positional breathlessness or cough, stridor, syncope on Valsalva, facial swelling. Ask in which position the patient is most comfortable: that is the rescue position.",
+        "Investigations: CT (tracheal and bronchial cross-sectional area, great vessel and cardiac compression), echocardiography for pericardial effusion and RV outflow compression. Flow-volume loops add little to CT.",
+        "Risk stratification (Blank and de Souza): low risk if asymptomatic with tracheal compression under 50%; high risk with severe postural symptoms, stridor, cyanosis, tracheal compression above 50% or with bronchial compression, pericardial effusion or SVC syndrome.",
+        "Options before anaesthesia: tissue diagnosis under local anaesthesia (peripheral node, CT-guided or anterior mediastinotomy), and pre-treatment with steroids, chemotherapy or radiotherapy in discussion with the oncologist, accepting some loss of histological accuracy.",
+        "If anaesthesia is needed: sitting or semi-recumbent position, lower-limb IV access when the SVC is obstructed, awake fibreoptic intubation or inhalational or ketamine or dexmedetomidine induction keeping spontaneous breathing, a long or reinforced tube that can be passed beyond the narrowing, and no neuromuscular blocker until control of ventilation has been demonstrated.",
+        "Rescue for airway collapse: reposition lateral or prone, rigid bronchoscopy to stent the airway open, sternotomy and lifting the mass. ECMO 'on standby' is not a rescue: it takes minutes to establish, so in the highest-risk adult the femoral vessels are cannulated under local anaesthesia before induction.",
+        "Obstruction can recur at emergence and in recovery; these patients need monitored post-operative care."
+      ]
+    },
+    {
+      "h": "Bronchopleural fistula, empyema and bullae",
+      "table": {
+        "head": ["Problem", "Specific danger", "Anaesthetic approach"],
+        "rows": [
+          ["Bronchopleural fistula (after pneumonectomy or lobectomy, trauma, tuberculosis, necrotising infection)", "Soiling of the good lung with empyema fluid; loss of tidal volume through the fistula; tension pneumothorax if there is no drain", "Functioning chest drain before induction and never clamped; patient sitting, affected side down; secure isolation of the healthy lung before positive pressure: awake fibreoptic placement of a double-lumen tube, or inhalational or IV induction with spontaneous breathing and bronchoscope-guided placement; tube or blocker to the bronchus opposite the fistula; low pressures; high-frequency ventilation as an alternative"],
+          ["Empyema and decortication", "Sepsis, hypoalbuminaemia, anaemia; major blood loss and air leak from the raw lung; re-expansion pulmonary oedema; often tuberculous in India", "Optimise sepsis and nutrition; large-bore access and blood available; lung isolation to protect the other side and to test air leaks; analgesia by paravertebral or erector spinae block, since epidural placement in sepsis needs judgement"],
+          ["Giant bullae, bullectomy, lung volume reduction", "Positive pressure enlarges or ruptures a bulla: tension pneumothorax or gas trapping with hypotension", "Avoid nitrous oxide; spontaneous ventilation until the chest is open if feasible, otherwise small tidal volumes, low pressures, long expiratory time; chest drain set and surgeon ready at induction; early extubation with excellent regional analgesia"]
+        ]
+      },
+      "p": [
+        "Hydatid cyst of the lung, common in parts of India, adds the risks of rupture with anaphylaxis and of flooding of the airway: lung isolation and avoidance of coughing are the priorities."
+      ]
+    },
+    {
+      "h": "Tracheal resection and reconstruction",
+      "list": [
+        "Causes: post-intubation or post-tracheostomy stenosis (commonest), tumours. Symptoms at rest suggest a lumen of about 5 mm or less.",
+        "Assessment: CT with reconstruction, bronchoscopy, the exact site and length of the lesion and distance from the cords and carina.",
+        "Induction: keep spontaneous ventilation until the airway is secured; inhalational or carefully titrated intravenous induction; rigid bronchoscopy with dilatation often precedes resection. Steroid and nebulised adrenaline help temporarily; heliox reduces work of breathing.",
+        "Airway options: small tube passed through the stenosis; tube or supraglottic airway kept above the lesion; once the trachea is opened, a sterile armoured tube placed by the surgeon into the distal trachea with a sterile circuit passed over the drapes (cross-field ventilation); jet ventilation through a catheter across the anastomosis; ECMO or bypass for carinal or very complex lesions.",
+        "Total intravenous anaesthesia is preferred because the airway is intermittently open.",
+        "At the end the oral tube is advanced past the anastomosis under vision, the neck is flexed and held by a chin-to-chest stitch, and the patient is extubated awake and smoothly; coughing and reintubation threaten the anastomosis.",
+        "Post-operative: head-of-bed elevation, humidified oxygen, low threshold for bronchoscopy; if reintubation is needed use a small tube under fibreoptic guidance with the neck flexed."
+      ]
+    },
+    {
+      "h": "Oesophagectomy",
+      "list": [
+        "Approaches: transhiatal, Ivor Lewis (laparotomy and right thoracotomy with chest anastomosis), McKeown three-stage (neck anastomosis), and minimally invasive or robotic variants. The thoracic phase needs one-lung ventilation.",
+        "Patients are often malnourished smokers and drinkers who have had neoadjuvant chemoradiation; pulmonary complications and anastomotic leak drive mortality.",
+        "Airway: full stomach precautions if there is dysphagia or a dilated oesophagus.",
+        "Ventilation: protective one-lung strategy; early extubation is the aim.",
+        "Fluids: avoid both overload, which worsens pulmonary complications and anastomotic oedema, and hypovolaemia with hypotension, which threatens conduit perfusion. Maintain mean arterial pressure with a vasopressor once the patient is euvolaemic: moderate-dose noradrenaline is acceptable.",
+        "Analgesia: thoracic epidural has been standard for open surgery; paravertebral catheters are an established alternative and reduce hypotension.",
+        "Complications to mention: atrial fibrillation, recurrent laryngeal nerve palsy (neck anastomosis), chyle leak, anastomotic leak, pneumonia.",
+        "ERAS Society oesophagectomy guidelines (2019) cover prehabilitation, nutrition, goal-directed fluid therapy and early mobilisation. Oesophageal cancer is especially common in North-East India, so this is core work for a department in Shillong."
+      ]
+    },
+    {
+      "h": "Myasthenia gravis and thymectomy",
+      "p": [
+        "Antibodies to the post-synaptic acetylcholine receptor (or to MuSK) reduce the number of functional receptors. The MGTX trial (NEJM 2016) showed that thymectomy improves outcomes in non-thymomatous generalised disease with acetylcholine receptor antibodies; thymoma is an indication in itself. Surgery is elective and should be done in remission or at best possible control."
+      ],
+      "list": [
+        "Pre-operative: grade severity (Osserman or MGFA classification), bulbar and respiratory involvement, vital capacity, current drugs. Optimise with steroids, and with IV immunoglobulin or plasma exchange if there is significant weakness.",
+        "Pyridostigmine: continuing it maintains strength but increases secretions and alters relaxant and reversal responses; many continue it, some omit the morning dose in mild disease. Either is defensible if explained.",
+        "Avoid sedative premedication in those with poor reserve.",
+        "Relaxants: suxamethonium requirement is increased (roughly 1.5-2 mg/kg) and its duration may be prolonged if cholinesterase is inhibited by pyridostigmine. Non-depolarising drugs are needed in a fraction of the usual dose and must be titrated with quantitative monitoring, preferably with a baseline before the drug.",
+        "Relaxant-free techniques using propofol, remifentanil and volatile agent are widely used. Rocuronium with sugammadex reversal is a good alternative; neostigmine reversal is unpredictable in a patient already on an anticholinesterase.",
+        "Drugs that worsen weakness: aminoglycosides, magnesium, some antiarrhythmics and beta-blockers, large doses of volatile agent.",
+        "Post-operative ventilation: the Leventhal score was derived for transsternal surgery and over-predicts for thoracoscopic or robotic thymectomy; decide on bulbar function, vital capacity and train-of-four at the end.",
+        "Weakness after surgery: myasthenic crisis (under-treatment, infection, stress) versus cholinergic crisis (excess anticholinesterase, with muscarinic signs). If in doubt, support ventilation and withhold anticholinesterase."
+      ]
+    },
+    {
+      "h": "Whole-lung lavage for pulmonary alveolar proteinosis",
+      "p": [
+        "In alveolar proteinosis, impaired macrophage clearance (most often from antibodies to GM-CSF) lets surfactant lipoprotein fill the alveoli, producing shunt, restrictive mechanics and the 'crazy paving' CT pattern. Lavage physically washes this material out. Usual indications are limiting breathlessness, resting PaO2 below about 65-70 mmHg, a widened alveolar-arterial gradient or exertional desaturation. Inhaled GM-CSF is an emerging medical alternative."
+      ],
+      "list": [
+        "Preparation: recent CT and, if available, a perfusion scan to identify the worse lung, which is lavaged first so that the better lung supports gas exchange. Arterial line, large-bore access, warming, an experienced physiotherapist and a clear team brief. For patients who are severely hypoxaemic on room air, plan VV-ECMO in advance.",
+        "Anaesthesia: thorough pre-oxygenation, total intravenous anaesthesia with muscle relaxation, and the largest left double-lumen tube that fits. Position is confirmed bronchoscopically and isolation is tested (for example a leak test at 40-50 cmH2O). The tube is fixed firmly and re-checked after any position change.",
+        "Ventilate both lungs with 100% oxygen for several minutes to remove nitrogen, so that the lavage lung becomes gas-free and fluid reaches the alveoli, then begin one-lung ventilation and confirm that it is tolerated before any fluid is instilled.",
+        "Position: supine is the usual compromise. Lavaged lung dependent minimises spillage but sends more blood to it; lavaged lung uppermost improves matching but makes spillage more likely.",
+        "Lavage: warmed (37 C) normal saline hung about 30-40 cm above the mid-axillary line runs in by gravity through a Y-connector in aliquots of about 500-1000 mL in adults (roughly the FRC of that lung), followed by passive drainage assisted by manual or mechanical chest percussion. The first returns are milky and sediment on standing; cycles are repeated until the effluent is clear, typically 10-20 L per lung and sometimes much more.",
+        "Keep a running balance of volume in and out for each cycle. A deficit of more than about 500 mL (or failure to drain) suggests leakage into the other lung or the pleura.",
+        "Gas exchange: on filling, raised alveolar pressure diverts blood to the ventilated lung and saturation improves; on drainage, perfusion returns to a non-ventilated lung and saturation falls. Brief partial refilling or slowing the drainage helps.",
+        "At the end: suction thoroughly, re-ventilate the lavaged lung with recruitment and PEEP, consider a small dose of furosemide, and either extubate when gas exchange and temperature allow or change to a single-lumen tube for a short period of ventilation. The second lung is usually done after an interval of days to two weeks; some centres do both in one session.",
+        "Complications: hypoxaemia, spillage and flooding of the ventilated lung, hydropneumothorax and pleural effusion, hypothermia, bronchospasm, haemodynamic instability, pneumonia and fluid absorption."
+      ]
+    },
+    {
+      "h": "Rigid bronchoscopy, EBUS and airway interventions",
+      "list": [
+        "Rigid bronchoscopy: shared, unprotected airway; total intravenous anaesthesia with short-acting relaxation or spontaneous breathing for foreign bodies; depth must be profound because stimulation is intense and intermittent.",
+        "Ventilation options: apnoeic oxygenation, spontaneous ventilation, intermittent positive pressure through the side arm with pharyngeal packing, manual low-frequency jet (Sanders) ventilation, or high-frequency jet ventilation. Jet techniques need an open expiratory pathway: barotrauma is the hazard.",
+        "Laser or diathermy in the airway: keep FiO2 at or below 0.3-0.4 and stop nitrous oxide; agree a fire drill.",
+        "Massive haemoptysis: bleeding side down, isolate the lungs with a blocker or endobronchial tube, then bronchial artery embolisation.",
+        "EBUS-TBNA: can be done under conscious or deep sedation, or under general anaesthesia with a supraglottic airway (which lets the scope reach high paratracheal nodes) or a tube of at least 8.0 mm. Cough suppression with topical lidocaine and a short-acting opioid matters more than the choice of hypnotic.",
+        "Stent insertion and tumour debulking for central airway obstruction follow the principles for a mediastinal mass: spontaneous ventilation until the airway is proven."
+      ]
+    }
+  ],
+  "pearls": [
+    "With a mediastinal mass, ask 'what position can you not lie in?' and 'can a biopsy be done under local anaesthesia?' before you ask anything else.",
+    "In a bronchopleural fistula a bubbling drain means the fistula is patent: bagging the patient before the lungs are isolated sends the tidal volume into the drain.",
+    "A tracheal stenosis patient who is stridulous at rest has almost no reserve: sedation can obstruct them completely.",
+    "A myasthenic who is weak after surgery and has received neostigmine could be in either crisis: ventilate first, diagnose later.",
+    "During whole-lung lavage, a sudden rise in airway pressure with fluid or bubbles in the ventilated lumen means spillage until proven otherwise.",
+    "The worse lung is lavaged first; expect the second-side lavage to be better tolerated because the first lung has improved."
+  ],
+  "guidelines": [
+    { "name": "PROSPECT recommendations for video-assisted thoracoscopic surgery (analgesia applicable to thoracic procedures)", "year": "2022", "url": "https://esraeurope.org/prospect/procedures/video-assisted-thoracoscopic-surgery-2021/prospect-publications-vats/" },
+    { "name": "ERAS Society guidelines library (includes oesophagectomy recommendations, 2019)", "year": "2019", "url": "https://erassociety.org/guidelines/" }
+  ],
+  "videos": [
+    { "title": "Whole lung lavage for pulmonary alveolar proteinosis: technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=whole+lung+lavage+pulmonary+alveolar+proteinosis+technique", "kind": "search" },
+    { "title": "Anaesthesia for anterior mediastinal mass", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+anterior+mediastinal+mass+management", "kind": "search" },
+    { "title": "Tracheal resection: cross-field ventilation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=tracheal+resection+anaesthesia+cross+field+ventilation", "kind": "search" }
+  ],
+  "reading": [
+    "Slinger: Principles and Practice of Anesthesia for Thoracic Surgery, chapters on mediastinal masses, tracheal resection, bronchopleural fistula and whole-lung lavage",
+    "Miller's Anesthesia: chapter on anesthesia for thoracic surgery",
+    "Stoelting's Anesthesia and Co-Existing Disease: section on myasthenia gravis",
+    "Journal of Thoracic Disease: 'Whole lung lavage - technical details, challenges and management of complications' (open access)",
+    "Blank RS, de Souza DG. Anesthetic management of patients with an anterior mediastinal mass. Canadian Journal of Anesthesia 2011",
+    "BJA Education articles on myasthenia gravis, anaesthesia for tracheal surgery and anaesthesia for oesophagectomy"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 19-year-old with a large anterior mediastinal mass, who cannot lie flat and has facial swelling, is posted for a diagnostic biopsy under general anaesthesia. You are the consultant. What do you do?",
+      "framework": "Refuse the default plan, risk-stratify, offer alternatives, and only then describe the safest anaesthetic with rescue.",
+      "answer": [
+        "Orthopnoea and SVC obstruction put him in the highest risk group for airway and cardiovascular collapse on induction, so my first act is to question the need for general anaesthesia.",
+        "I review the CT for tracheal and bronchial cross-section and great vessel compression, and get an echo for pericardial effusion.",
+        "I ask the surgeon and radiologist for a biopsy under local anaesthesia: a peripheral node, CT-guided core biopsy or anterior mediastinotomy in the sitting position with minimal or no sedation.",
+        "If tissue cannot be obtained that way I discuss empirical steroids or chemotherapy with the oncologist to shrink the mass first.",
+        "If general anaesthesia is truly unavoidable I plan it in a cardiothoracic theatre: sitting position, IV access in a lower limb, arterial line, rigid bronchoscope and surgeon scrubbed, and femoral vessels cannulated under local anaesthesia for ECMO before induction.",
+        "I keep him breathing spontaneously, with awake fibreoptic intubation or a gradual induction using ketamine or dexmedetomidine or sevoflurane, and I avoid muscle relaxants.",
+        "If the airway collapses I turn him lateral or prone and the surgeon passes the rigid bronchoscope.",
+        "He goes to a monitored bed afterwards because obstruction can recur at emergence, and I document the discussion and consent."
+      ],
+      "pitfalls": [
+        "Describing an elegant anaesthetic without first challenging the plan.",
+        "Relying on ECMO 'standby' in another room.",
+        "Giving a muscle relaxant before proving ventilation."
+      ],
+      "followups": [
+        "Why does an endotracheal tube not guarantee the airway here?",
+        "How does pre-treatment with steroids affect the diagnosis?",
+        "How would your plan differ in a 4-year-old?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "Describe how you would anaesthetise a patient with pulmonary alveolar proteinosis for whole-lung lavage.",
+      "framework": "Indication and preparation, lung isolation, the lavage cycle with volumes, monitoring of balance and gas exchange, complications and rescue, end of procedure.",
+      "answer": [
+        "I confirm the indication, review the CT and gases, identify the worse lung to lavage first, and hold a team brief with the pulmonologist, physiotherapist and perfusionist if ECMO may be needed.",
+        "Monitoring includes an arterial line and temperature; I use total intravenous anaesthesia with relaxation.",
+        "I place the largest suitable left double-lumen tube, confirm position with the bronchoscope and test the bronchial cuff seal, because isolation must be absolute.",
+        "After several minutes of 100% oxygen to both lungs I start one-lung ventilation of the better lung and confirm it is tolerated.",
+        "With the patient supine, warmed saline from a bag about 30-40 cm above the chest runs in by gravity in aliquots of roughly 500 mL to a litre, then drains passively while the physiotherapist percusses the chest.",
+        "We repeat until the effluent turns from milky to clear, usually 10-20 litres, and record in and out volumes for every cycle; a deficit of more than about half a litre makes me look for a leak.",
+        "I expect saturation to rise on filling and fall on drainage, and I respond to hypoxaemia by slowing drainage or partially refilling.",
+        "If fluid spills into the ventilated lung I stop, drain, tilt lavaged side down, suction and re-check the tube; refractory hypoxaemia is managed with VV-ECMO.",
+        "At the end I suction, recruit and re-ventilate the lavaged lung, and extubate when gas exchange and temperature permit; the other lung is done after an interval."
+      ],
+      "pitfalls": [
+        "Not knowing which lung is lavaged first or why.",
+        "No mention of fluid balance tracking or of the leak test.",
+        "Using unwarmed fluid."
+      ],
+      "followups": [
+        "Why does oxygenation improve during the filling phase?",
+        "What position would you choose and why?",
+        "What is the pathogenesis of alveolar proteinosis and are there medical treatments?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A man who had a right pneumonectomy three weeks ago presents coughing up large amounts of brown fluid, with a falling fluid level on chest X-ray. He needs surgery. How do you induce anaesthesia?",
+      "framework": "Diagnosis and the two dangers, pre-induction steps, technique for securing lung isolation, ventilation.",
+      "answer": [
+        "This is a bronchopleural fistula with empyema; the dangers are flooding of his only lung and loss of ventilation through the stump.",
+        "Before anything else I ensure a functioning chest drain on the right, left unclamped, and I keep him sitting up and tilted right side down.",
+        "I give oxygen, treat sepsis, and have suction, a bronchoscope and a second anaesthetist ready.",
+        "My aim is to place a tube in the left main bronchus before applying positive pressure.",
+        "I would do this with an awake fibreoptic-guided left double-lumen tube or single-lumen tube advanced into the left bronchus under good topical anaesthesia, or alternatively a careful inhalational or intravenous induction preserving spontaneous breathing and placing the tube over a bronchoscope.",
+        "Once the left lung is isolated and the cuff sealed, I can paralyse and ventilate with low pressures.",
+        "Analgesia is with a paravertebral or erector spinae block; I plan early extubation to avoid positive pressure on the repaired stump."
+      ],
+      "pitfalls": [
+        "Rapid sequence induction with bag-mask ventilation before isolation.",
+        "Clamping the chest drain for transfer.",
+        "Laying the patient flat or good side down."
+      ],
+      "followups": [
+        "How would you manage this if the fistula were on the left?",
+        "What is the role of high-frequency jet ventilation?",
+        "What are the risk factors for a post-pneumonectomy fistula?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 30-year-old woman with generalised myasthenia gravis on pyridostigmine 60 mg four times daily and prednisolone is listed for thoracoscopic thymectomy. How will you manage muscle relaxation and extubation?",
+      "framework": "Pre-operative optimisation, drug plan with doses relative to normal, monitoring, criteria for extubation and post-operative care.",
+      "answer": [
+        "I confirm she is at her best: no bulbar symptoms, acceptable vital capacity, and I ask the neurologist about immunoglobulin or plasma exchange if not.",
+        "I continue her steroid with supplementation and continue pyridostigmine, avoiding sedative premedication.",
+        "I attach a quantitative neuromuscular monitor and record a baseline before any relaxant.",
+        "My preference is a low dose of rocuronium, about a tenth to a fifth of the normal intubating dose titrated to the monitor, or no relaxant with propofol and remifentanil and topical lidocaine.",
+        "I avoid suxamethonium because the dose is unpredictable and block may be prolonged with anticholinesterase therapy.",
+        "At the end I reverse rocuronium with sugammadex to a train-of-four ratio of at least 0.9, rather than neostigmine.",
+        "I extubate awake if she has good tidal volumes, head lift and intact bulbar function, and observe her in a high-dependency area with pyridostigmine restarted early.",
+        "I avoid aminoglycosides and magnesium and use regional blocks to limit opioids."
+      ],
+      "pitfalls": [
+        "Giving standard doses of non-depolarising relaxant.",
+        "Applying the Leventhal criteria uncritically to thoracoscopic surgery.",
+        "Not knowing how to tell myasthenic from cholinergic crisis."
+      ],
+      "followups": [
+        "How does Lambert-Eaton syndrome differ in its response to relaxants?",
+        "Which drugs exacerbate myasthenia?",
+        "What did the MGTX trial show?"
+      ]
+    }
+  ]
+}

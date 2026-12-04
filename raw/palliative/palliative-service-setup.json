@@ -1,0 +1,532 @@
+{
+  "id": "palliative-service-setup",
+  "domain": "palliative",
+  "order": 15,
+  "title": "Building a palliative care service in a teaching institute with a hilly, rural, tribal catchment",
+  "priority": "must",
+  "summary": "Present a credible, phased plan to strengthen and extend an institute palliative care unit: inpatient consultation, OPD, beds, home-based care, community volunteers, telemedicine, opioid availability, training, quality indicators, funding and research, adapted to the terrain and culture of the North-East.",
+  "highYield": [
+    "Start from what exists. The NEIGRIHMS website records palliative care services from **March 2014**, organised as a **Unit under Anaesthesiology and Critical Care from March 2016**, with an OPD, **free home care with NGO volunteers**, free oral morphine and training of state NPPC doctors and nurses. A candidate should propose to **strengthen and extend**, not to 'start' a service; check the current position before the interview.",
+    "Use the WHO public health model: **policy, drug availability, education, implementation**. Every plan should name actions under each.",
+    "Service components: **inpatient consultation** service, **OPD** (with same-day walk-in access), **dedicated beds**, **home-based care**, **day care**, **24-hour telephone advice**, **bereavement support**, and **outreach links** to district hospitals and Health and Wellness Centres.",
+    "Hub-and-spoke: the institute is the hub for specialist care, training and opioid supply systems; district hospitals (NPPC units) and CHCs or HWCs are spokes; trained community volunteers are the base.",
+    "Terrain dictates the model: long travel times, landslides and monsoon closures, scattered villages, out-of-pocket travel costs. Hence **care close to home, longer dispensing intervals, tele-consultation, and local nurse or ASHA-led follow-up**.",
+    "Community structures in Meghalaya to engage: traditional village councils (**dorbar shnong** and equivalents), church and faith organisations, women's and youth groups, and NGOs. The Kerala **Neighbourhood Network in Palliative Care** is the reference model for volunteer-led home care.",
+    "**Opioid availability** is the rate-limiting step: Recognised Medical Institution status for partner hospitals, annual estimates, a second trained prescriber, stock registers, and zero stock-out days as an indicator.",
+    "**Funding**: institute budget, NPPC under the National Health Mission (state Programme Implementation Plan), state schemes, PM-JAY packages, CSR and NGO partnership, research grants.",
+    "**Indicators**: structure (trained staff, morphine availability), process (time to first assessment, pain scored and reassessed, family meetings, home visits), outcome (symptom scores such as ESAS or IPOS, place of death, caregiver satisfaction), plus opioid consumption in morphine equivalents.",
+    "PIB reported in October 2025 that Meghalaya ranked second nationally in NPPC performance; the state has momentum that an institute can build on."
+  ],
+  "deep": [
+    {
+      "h": "Needs assessment: know the catchment before you plan",
+      "list": [
+        "**Burden**: the North-East has the highest cancer incidence rates in India (National Cancer Registry Programme North-East report 2021): for example an age-adjusted rate of 269.4 per 100,000 in men in Aizawl district and 219.8 in women in Papumpare district; in East Khasi Hills, oesophageal cancer has an age-adjusted rate of 75.4 in men and 33.6 in women, among the highest recorded. Tobacco-related cancers dominate, and many patients present late.",
+        "**Non-cancer need**: end-stage organ failure, stroke, HIV in some districts, drug-resistant TB, elderly frailty; unmeasured and probably larger than cancer need.",
+        "**Access barriers**: distance and terrain, cost of travel and lodging, loss of wages for the accompanying relative, language (Khasi, Garo, Pnar and others; patients referred from neighbouring states), use of traditional healers, fatalism or stigma around cancer, fear of morphine.",
+        "**Existing assets**: the institute unit and its trained staff, the regional cancer centre function, the state NPPC units in district hospitals, the Health and Wellness Centre network with ASHAs and community health officers, NGOs, and faith-based hospitals.",
+        "**Methods**: audit one year of hospital deaths and oncology registrations; map patients' home districts; survey district hospitals for trained staff and morphine availability; hold meetings with community leaders. A simple situational analysis of this kind is itself a publishable first project.",
+        "**Estimate numbers**: WHO and the Lancet Commission on Palliative Care and Pain Relief use mortality-based estimates of serious health-related suffering; a working rule is that a majority of those dying of cancer and a sizeable proportion of those dying of other chronic disease need palliative care."
+      ]
+    },
+    {
+      "h": "The service model: components and what each needs",
+      "table": {
+        "head": [
+          "Component",
+          "What it does",
+          "Minimum requirements"
+        ],
+        "rows": [
+          [
+            "Inpatient consultation service",
+            "Sees referred patients on wards and ICU within 24 hours; symptom control, goals-of-care meetings, discharge planning",
+            "One doctor and one nurse on a daily roster; referral form or e-referral; agreed triggers with oncology, medicine, surgery, ICU"
+          ],
+          [
+            "Outpatient clinic",
+            "New and follow-up patients; opioid titration and dispensing; procedures such as paracentesis; counselling",
+            "Daily or at least thrice-weekly clinic near oncology; walk-in slot for uncontrolled symptoms; pharmacy with oral morphine on site"
+          ],
+          [
+            "Dedicated beds",
+            "Symptom crises, end-of-life care, respite, caregiver training before discharge",
+            "Even 4-6 beds with a family-friendly room; nursing ratio adequate for dying patients; open visiting"
+          ],
+          [
+            "Home-based care",
+            "Nurse-led visits for bedbound patients within a defined radius; links with local volunteers beyond it",
+            "Vehicle and driver, home-care kit, nurse, visiting doctor weekly, telephone triage, route planning"
+          ],
+          [
+            "Telephone and tele-consultation",
+            "24-hour advice line; video follow-up for distant patients; support to district doctors",
+            "Dedicated mobile number held by a nurse with doctor backup; eSanjeevani or similar platform; documentation"
+          ],
+          [
+            "Day care",
+            "Procedures, physiotherapy, peer support, respite",
+            "Space and volunteer time; can be added in a later phase"
+          ],
+          [
+            "Bereavement support",
+            "Condolence call, identification of complicated grief, annual remembrance meeting",
+            "Social worker or trained volunteer; register of deaths"
+          ],
+          [
+            "Outreach and link clinics",
+            "Periodic clinics at district hospitals; mentoring of NPPC staff",
+            "MoU with state health department; shared protocols; morphine at the spoke"
+          ]
+        ]
+      },
+      "list": [
+        "**Team**: doctors (anaesthesiology faculty and residents on rotation, with a medical officer for continuity), nurses with palliative training, a medical social worker, a counsellor or psychologist, physiotherapist, pharmacist, and volunteers; chaplaincy and faith leaders on call.",
+        "**Governance**: a designated faculty in charge, a multidisciplinary steering group (oncology, medicine, nursing, pharmacy, administration, an NGO representative), standard operating procedures, and a monthly review meeting.",
+        "**Integration**: a seat in the tumour board; joint clinics with oncology and radiotherapy; ICU triggers; emergency department pathway for known palliative patients."
+      ]
+    },
+    {
+      "h": "Home-based care and community participation in hill districts",
+      "list": [
+        "**Tiered home care**: within about an hour's drive, the institute team visits; beyond that, care is delivered by the nearest trained nurse, community health officer or volunteer with tele-support from the hub. The HWC operational guidelines for palliative care describe the roles of ASHA, multipurpose worker and community health officer, including home visits and a palliative care kit.",
+        "**Home-care kit**: dressings, catheters, nasogastric tubes, SC cannulae, syringe driver if available, essential drugs (oral morphine under the institute's licence and documentation, haloperidol, metoclopramide, hyoscine butylbromide, midazolam, dexamethasone, laxatives), gloves, glucometer, pulse oximeter.",
+        "**What the visit does**: symptom review, medication check and refill, wound and stoma care, catheter change, caregiver training, psychosocial review, anticipatory guidance about dying at home, death verification guidance and bereavement visit.",
+        "**Volunteers**: recruit through village councils, churches, women's and youth groups, students and survivors' families; train with a short structured course (communication, basic nursing, what not to do, confidentiality); supervise through the nurse; do not use volunteers as unpaid staff or let them handle opioids.",
+        "**The Kerala lesson**: community ownership, local fund-raising and local-government involvement made coverage possible; the Kerala policy places home care within panchayat-level primary care. The equivalent in Meghalaya is engagement with autonomous district councils and village institutions; the model must be adapted, not copied.",
+        "**Cultural competence**: staff who speak the patient's language; respect for matrilineal family structures in Khasi, Jaintia and Garo society when identifying decision-makers and caregivers; collaboration with church pastoral care; non-confrontational attitude to traditional healers while steering patients away from harmful delays.",
+        "**Practicalities**: winter and monsoon contingency (advance refills before road closures), safe morphine storage at home, return of unused opioids after death, staff safety and travel allowances."
+      ]
+    },
+    {
+      "h": "Tele-palliative care and the hub-and-spoke network",
+      "list": [
+        "**Tele-consultation with patients and caregivers**: video or telephone follow-up reduces travel; suitable for stable patients, medication titration, caregiver support and bereavement calls; first assessment and opioid initiation are better in person or with a local clinician present.",
+        "**Legal position**: the Telemedicine Practice Guidelines 2020 restrict prescription of NDPS Schedule drugs through teleconsultation; morphine therefore has to be prescribed and dispensed through an in-person route, a local registered practitioner at a spoke with RMI status, or the home-care visit. State this limitation in the plan.",
+        "**Provider-to-provider**: tele-mentoring of district doctors and nurses using the Project ECHO format (short didactic plus case presentations from the spokes), which has been used for palliative care training in India by national centres; weekly or fortnightly sessions build a community of practice.",
+        "**Spokes**: district hospital NPPC units with a trained doctor and nurse, oral morphine and a few beds; CHCs and HWCs for follow-up and home visits. The hub provides training, protocols, a helpline for clinicians, and back-referral letters.",
+        "**Information system**: a simple shared register or app with patient ID, diagnosis, symptom scores, opioid dose, last contact and place of death; a patient-held record in the local language.",
+        "**Connectivity**: plan for poor networks: telephone first, asynchronous messaging, and scheduled calls from the health centre where signal exists."
+      ]
+    },
+    {
+      "h": "Opioid availability and safe systems",
+      "list": [
+        "Confirm the institute's status and paperwork as a **Recognised Medical Institution** under the NDPS (Amendment) Act 2014 framework and state rules; maintain the prescribed registers, annual estimate and returns.",
+        "Keep **at least two trained, designated prescribers** so that leave or transfer does not stop supply.",
+        "Stock oral morphine in immediate-release tablets and, where possible, liquid and sustained-release forms; injectable morphine; fentanyl patches; methadone only with trained prescribers.",
+        "Help district hospitals obtain RMI recognition and train their staff; propose a state-level annual estimate that anticipates growth.",
+        "Dispensing interval suited to distance (for example up to a month for stable patients, within what state rules permit) with a caregiver's identity record and a returns policy.",
+        "Stewardship: assessment and documentation at each refill, naloxone availability, audit of consumption, and a clear response to diversion concerns.",
+        "Indicator: number of stock-out days per year, target zero. Cross-reference: details of forms and law are in the opioid law topic."
+      ]
+    },
+    {
+      "h": "Education and training",
+      "table": {
+        "head": [
+          "Audience",
+          "Level",
+          "What to offer"
+        ],
+        "rows": [
+          [
+            "MBBS students and interns",
+            "Awareness",
+            "Lectures aligned to competency-based curriculum; a clinic or home-visit posting; AETCOM communication sessions"
+          ],
+          [
+            "Nursing students and staff nurses",
+            "Primary palliative care",
+            "Symptom assessment, SC route and syringe drivers, mouth and wound care, communication; link nurses in every ward"
+          ],
+          [
+            "MD anaesthesiology residents",
+            "Core competency",
+            "Rotation of 2-4 weeks with logbook: opioid titration, breaking bad news under supervision, a family meeting, home visit, end-of-life prescribing"
+          ],
+          [
+            "Medical officers and nurses of the state NPPC",
+            "Generalist with opioid prescribing",
+            "Short residential courses (the institute already hosts such training); IAPC Certificate Course in Essentials of Palliative Care as a recognised entry qualification; tele-mentoring afterwards"
+          ],
+          [
+            "ASHAs, CHOs, volunteers",
+            "Community level",
+            "Modules from the HWC palliative care guidelines; local-language materials"
+          ],
+          [
+            "Future specialists",
+            "Specialist",
+            "Explore a post-doctoral fellowship or, in time, an MD in Palliative Medicine as per National Medical Commission norms, once faculty, beds and caseload justify it"
+          ]
+        ]
+      },
+      "list": [
+        "Faculty development: the candidate's own training plan (for example a recognised fellowship or national certificate course) should be stated.",
+        "Teaching methods: bedside teaching, role-play and simulated patients for communication, case-based discussions, mortality and morbidity meetings that include quality of dying.",
+        "Assessment: OSCE stations on breaking bad news and opioid prescribing; workplace-based assessment."
+      ]
+    },
+    {
+      "h": "Quality indicators and audit",
+      "table": {
+        "head": [
+          "Domain",
+          "Indicator",
+          "Source"
+        ],
+        "rows": [
+          [
+            "Structure",
+            "Trained doctors and nurses in post; morphine stock-out days; SOPs in place; 24-hour phone line functioning",
+            "Unit records, pharmacy register"
+          ],
+          [
+            "Access",
+            "New patients per year; proportion of eligible oncology and ICU patients referred; median time from referral to first assessment; proportion non-cancer; proportion from outside the district",
+            "Referral register"
+          ],
+          [
+            "Process",
+            "Pain score recorded at first visit and reassessed within 48 hours; laxative co-prescribed with opioid; goals-of-care discussion documented; family meeting held; home visits per month",
+            "Case-note audit"
+          ],
+          [
+            "Outcome",
+            "Change in ESAS-r or IPOS scores at one week; proportion with pain controlled within 72 hours; place of death and whether it matched preference; hospital deaths with a palliative plan",
+            "Patient register"
+          ],
+          [
+            "Experience",
+            "Caregiver satisfaction or a brief post-bereavement questionnaire; complaints",
+            "Survey"
+          ],
+          [
+            "Opioid",
+            "Annual consumption in oral morphine equivalents per patient and for the institution",
+            "Pharmacy returns"
+          ],
+          [
+            "Education and research",
+            "People trained by cadre; publications and projects",
+            "Unit report"
+          ]
+        ]
+      },
+      "list": [
+        "WHO's 2021 publication on assessing the development of palliative care worldwide gives national-level indicator domains (policy, medicines, education, services, research, community empowerment) that can be adapted to a state or institution.",
+        "Start with five or six indicators that the team can collect reliably; present them quarterly; run one audit cycle per year (for example laxative co-prescription or documentation of resuscitation status).",
+        "Accreditation standards (for example NABH) and the IAPC's standards audit tool provide external benchmarks."
+      ]
+    },
+    {
+      "h": "Funding, sustainability and research ideas",
+      "list": [
+        "**Institute budget**: staff posts, beds, drugs and vehicle through the usual proposal to the standing finance and academic committees; write a concise proposal with need, costs and indicators.",
+        "**NPPC under the National Health Mission**: funds flow through the state Programme Implementation Plan for district-level units, training and drugs; the institute can be the state's training and referral centre under an MoU.",
+        "**Insurance and schemes**: Ayushman Bharat PM-JAY includes palliative packages; state health insurance in Meghalaya; drug availability through free-drug schemes and Jan Aushadhi outlets.",
+        "**Partnerships**: NGOs for home care and volunteers; national organisations for training support; CSR funding for a vehicle or equipment; donations handled through the institute's approved mechanism.",
+        "**Research grants**: ICMR and DBT calls for the North-East, extramural projects on implementation research.",
+        "**Cost argument**: palliative involvement is associated with fewer ICU days and admissions at the end of life in international studies; collect local data to make the case.",
+        "**Sustainability risks**: dependence on one champion, staff transfers, burnout, vehicle breakdown, morphine paperwork lapses. Mitigate with a second-in-command, written procedures, rota-based home care, staff support meetings, and calendar reminders for licences and estimates.",
+        "**Research idea**: Situational analysis: palliative need, place of death and opioid access across districts of Meghalaya (cross-sectional, mixed methods).",
+        "**Research idea**: Oesophageal and head-and-neck cancer cohort: symptom burden, dysphagia palliation choices (stent versus radiotherapy versus feeding access) and quality of life.",
+        "**Research idea**: Tele-palliative follow-up versus usual clinic follow-up for patients living more than a set distance away: feasibility, symptom control, cost to families.",
+        "**Research idea**: Nurse-led or community-health-officer-led home care with hub tele-support: implementation study.",
+        "**Research idea**: Validation of symptom tools (ESAS-r, IPOS, distress thermometer) in Khasi and Garo.",
+        "**Research idea**: Qualitative work on beliefs about death, disclosure and morphine among tribal communities and faith leaders.",
+        "**Research idea**: ICU: audit of end-of-life decisions before and after introduction of a policy aligned with the 2023 Supreme Court procedure.",
+        "**Research idea**: Perioperative: outcomes of palliative surgery and use of DNAR reconsideration; opioid-tolerant patients' postoperative analgesia.",
+        "**Research idea**: Registry: a prospective palliative care database feeding all of the above, with ethics approval and data governance from the start."
+      ]
+    },
+    {
+      "h": "A phased plan to present at interview",
+      "table": {
+        "head": [
+          "Phase",
+          "Time-frame",
+          "Actions",
+          "Deliverable"
+        ],
+        "rows": [
+          [
+            "1. Consolidate",
+            "0-6 months",
+            "Review existing unit data and SOPs; fix referral pathway and triggers; ensure morphine supply and second prescriber; daily inpatient consult roster; start a patient register; resident rotation",
+            "Baseline report; referral numbers; zero stock-outs"
+          ],
+          [
+            "2. Extend",
+            "6-18 months",
+            "Dedicated beds or a defined bay; structured home-care rota; 24-hour phone line; ICU end-of-life policy; link-nurse scheme; ECHO-style sessions for district units; first audit",
+            "Indicators reported quarterly; trained cadre in each partner district"
+          ],
+          [
+            "3. Network",
+            "18-36 months",
+            "Outreach clinics; RMI status for spokes; volunteer programme with village and church bodies; non-cancer and paediatric pathways; research grant",
+            "Hub-and-spoke network functioning; publications"
+          ],
+          [
+            "4. Academic maturity",
+            "3-5 years",
+            "Fellowship or MD proposal; regional training centre status; registry-based research",
+            "Recognised training programme"
+          ]
+        ]
+      },
+      "p": [
+        "Keep the plan modest and honest: say what you will do in the first hundred days, what depends on others, and how you will know it is working."
+      ]
+    }
+  ],
+  "pearls": [
+    "Acknowledge the existing unit and its founders before proposing anything new.",
+    "Policy, drugs, education, implementation: hang every answer on the WHO public health model.",
+    "In hill districts, bring care to the patient: local nurse, volunteer and telephone before ambulance.",
+    "Tele-consultation cannot be used to prescribe morphine under the 2020 telemedicine guidelines; plan the supply route.",
+    "Zero morphine stock-out days is the single most telling indicator.",
+    "Volunteers add reach and trust; they do not replace nurses and never handle opioids."
+  ],
+  "guidelines": [
+    {
+      "name": "WHO: Planning and implementing palliative care services: a guide for programme managers",
+      "year": "2016",
+      "url": "https://www.who.int/publications/i/item/planning-and-implementing-palliative-care-services-a-guide-for-programme-managers"
+    },
+    {
+      "name": "WHO: Assessing the development of palliative care worldwide: a set of actionable indicators",
+      "year": "2021",
+      "url": "https://www.who.int/publications/b/58923"
+    },
+    {
+      "name": "National Programme for Palliative Care (DGHS, MoHFW)",
+      "year": "2012",
+      "url": "https://dghs.mohfw.gov.in/nppc.php"
+    },
+    {
+      "name": "MoHFW/NHSRC: Operational Guidelines for Palliative Care at Health and Wellness Centres",
+      "year": "2021",
+      "url": "https://nhsrcindia.org/sites/default/files/2021-06/Operational%20Guidelines%20for%20Palliative%20Care%20at%20HWC.pdf"
+    },
+    {
+      "name": "Government of Kerala: State Palliative Care Policy",
+      "year": "2019",
+      "url": "https://palliumindia.org/wp-content/uploads/2020/05/Kerala-State-Palliative-Care-Policy-2019.pdf"
+    },
+    {
+      "name": "NEIGRIHMS: Palliative Care Services (institute web page)",
+      "year": "2024",
+      "url": "https://neigrihms.gov.in/palliative.html"
+    },
+    {
+      "name": "National Cancer Grid/Pallium India: Guidelines for stocking and dispensing essential narcotic drugs in medical institutions",
+      "year": "2020",
+      "url": "https://palliumindia.org/wp-content/uploads/2020/05/Guidelines-for-stocking-and-Dispensing-ENDs-in-Medical-Institutions.pdf"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Kerala model of community-based palliative care (Neighbourhood Network in Palliative Care)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=Kerala+model+community+palliative+care+neighbourhood+network",
+      "kind": "search"
+    },
+    {
+      "title": "Setting up a hospital palliative care service in India",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=setting+up+palliative+care+service+hospital+India",
+      "kind": "search"
+    },
+    {
+      "title": "Project ECHO palliative care India tele-mentoring",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=Project+ECHO+palliative+care+India",
+      "kind": "search"
+    }
+  ],
+  "reading": [
+    "WHO guide for programme managers on planning and implementing palliative care services (chapters on service models, home care and indicators)",
+    "Indian Association of Palliative Care: Palliative care status update, North-East zone (IAPC website, 2021)",
+    "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India 2021",
+    "Review of the Kerala model of community palliative care (open access, PMC12149619)",
+    "Knaul FM et al. Alleviating the access abyss in palliative care and pain relief: the Lancet Commission report. Lancet 2018",
+    "Oxford Textbook of Palliative Medicine: chapters on building services, education and quality improvement"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "If selected, how would you develop palliative care services at our institute over the next three years?",
+      "framework": "Acknowledge what exists; needs; phased plan (consolidate, extend, network); resources; indicators; your own role.",
+      "answer": [
+        "I would begin by learning what the existing palliative care unit in this department already does, its data and its constraints, and work under its faculty in charge; my aim is to strengthen and extend it.",
+        "In the first six months: a clear referral pathway with triggers agreed with oncology, medicine and ICU; a daily inpatient consultation roster; a patient register; secure morphine supply with a second designated prescriber; and a resident rotation.",
+        "From six to eighteen months: a defined bay or beds for symptom crises and end-of-life care, a structured home-care rota, a 24-hour phone line held by a nurse, a link nurse in every ward, and an ICU end-of-life policy.",
+        "From eighteen months: a hub-and-spoke network with district NPPC units through outreach clinics and fortnightly tele-mentoring, help with their RMI recognition, and a volunteer programme through village councils and church groups.",
+        "Resources would come from the institute budget for core staff, NHM and NPPC funds through the state for district work, and NGO or CSR support for home-care transport.",
+        "I would report a small set of indicators each quarter: referrals, time to first assessment, pain controlled within 72 hours, morphine stock-out days, home visits and place of death.",
+        "My own contribution would be the inpatient and ICU interface, teaching residents and nurses, and one registry-based research project in the first year."
+      ],
+      "pitfalls": [
+        "Speaking as if no service exists",
+        "A wish list without phases, people or money",
+        "No indicators"
+      ],
+      "followups": [
+        "What will you do in the first hundred days?",
+        "What if no new posts are sanctioned?",
+        "Which indicator matters most to you and why?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Many of our patients live six to eight hours away over hill roads. How would you make palliative care reach them?",
+      "framework": "Principle of care close to home; tiers; drugs; tele-support; community; contingency.",
+      "answer": [
+        "The principle is that the patient should not travel for what can be done near home; the hub sees the patient once well and then supports local care.",
+        "At the first visit we do a full assessment, stabilise symptoms, teach the caregiver, give a written plan in the family's language and dispense for the longest interval the rules allow.",
+        "We identify the nearest trained contact: the district hospital NPPC unit, or the community health officer and ASHA at the Health and Wellness Centre, and send a back-referral note.",
+        "Follow-up is by scheduled telephone or video calls from our nurse, with a 24-hour number for crises; the local doctor can call the hub for advice.",
+        "Morphine cannot be prescribed by teleconsultation, so refills come through an RMI-recognised district hospital or a caregiver's visit; I would work with the state to get spokes recognised.",
+        "Trained village volunteers from church and community groups provide practical and emotional support and alert the nurse to problems.",
+        "We plan for monsoon and winter closures with advance refills and anticipatory medicines, and we audit how many distant patients had contact in their last month of life."
+      ],
+      "pitfalls": [
+        "Proposing a home-care van for the whole state",
+        "Ignoring the legal limit on tele-prescribing opioids",
+        "No role for the primary care system"
+      ],
+      "followups": [
+        "What would be in a caregiver's written plan?",
+        "How would you train an ASHA for this?",
+        "How do you ensure morphine is not misused at home?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you organise a home-based palliative care programme from this institute?",
+      "framework": "Eligibility and radius; team and vehicle; kit; visit content; documentation; safety; links.",
+      "answer": [
+        "I would define eligibility: bedbound or housebound patients registered with the unit, living within about an hour's travel for direct visits.",
+        "The team is nurse-led with a doctor visiting weekly and a social worker as needed; a dedicated vehicle and driver; routes planned by locality to cover several homes per day.",
+        "A standard kit carries dressings, catheters, SC infusion supplies and essential drugs, with opioids carried and recorded under the institute's procedures.",
+        "Each visit covers symptoms, medicines, nursing procedures, caregiver training, psychosocial review and anticipatory guidance, and is documented in the register and a patient-held card.",
+        "Telephone triage decides visit priority; unstable or dying patients are seen more often, and a bereavement visit follows a death.",
+        "Beyond the radius, care is shared with district units, health centre staff and trained volunteers with tele-support.",
+        "I would monitor visits per month, unplanned admissions, home deaths as preferred, and caregiver feedback; and protect staff with travel safety rules and debriefing."
+      ],
+      "pitfalls": [
+        "Doctor-dependent model that cannot be sustained",
+        "No documentation or opioid accounting"
+      ],
+      "followups": [
+        "How many patients can one team handle?",
+        "What is the role of volunteers on a visit?",
+        "How will you fund the vehicle?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you involve the community and volunteers in palliative care here?",
+      "framework": "Why; who; how to recruit, train and supervise; boundaries; cultural fit; sustainability.",
+      "answer": [
+        "Most care for the chronically ill is given at home by families and neighbours; organised volunteers extend reach, build trust and reduce stigma, as the Kerala Neighbourhood Network showed.",
+        "I would approach existing institutions: village councils such as the dorbar shnong, churches and their women's and youth fellowships, college students and bereaved families.",
+        "Awareness meetings come first, in the local language, followed by a short structured course on communication, basic care, confidentiality and limits.",
+        "Volunteers visit, listen, help with practical needs, identify new patients and alert the nurse; they do not prescribe, perform procedures or handle opioids.",
+        "Each group is linked to a nurse coordinator, meets monthly and is recognised publicly; expenses are reimbursed where possible.",
+        "The model respects local culture, including family structure and faith; I would learn from NGOs already working with the unit.",
+        "I would evaluate numbers trained and active, patients supported and retention at one year."
+      ],
+      "pitfalls": [
+        "Copying Kerala without adaptation",
+        "Using volunteers as substitute staff",
+        "No supervision"
+      ],
+      "followups": [
+        "What are the risks of volunteer programmes?",
+        "How does the Kerala model fund itself?",
+        "How would you engage traditional healers?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you use telemedicine for palliative care in this region? What are its limits?",
+      "framework": "Two uses (patient-facing, provider-facing); platform; what suits and what does not; legal limit; evaluation.",
+      "answer": [
+        "There are two uses: follow-up consultations with patients and caregivers, and tele-mentoring of district doctors and nurses.",
+        "For patients: scheduled calls for symptom review, dose adjustment of non-scheduled drugs, caregiver support and bereavement follow-up, using the government platform or telephone where networks are poor.",
+        "For providers: a fortnightly ECHO-format session with a brief teaching point and case presentations from the spokes, plus a helpline for clinicians.",
+        "It suits stable patients with a capable caregiver; it is not adequate for first assessment, emergencies such as cord compression, or the actively dying patient without a local carer.",
+        "Under the Telemedicine Practice Guidelines 2020, NDPS-scheduled drugs such as morphine cannot be prescribed by teleconsultation, so an in-person route through a recognised institution is built into the plan.",
+        "Records, consent and privacy are maintained as for any consultation.",
+        "I would evaluate travel saved, symptom scores, unplanned admissions and satisfaction, and publish the experience."
+      ],
+      "pitfalls": [
+        "Assuming smartphones and bandwidth everywhere",
+        "Prescribing morphine by video call"
+      ],
+      "followups": [
+        "What is Project ECHO?",
+        "How do you examine a patient remotely?",
+        "How would you document a tele-consult?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train nurses and medical officers of the state in palliative care, and how would you teach it to our MD residents?",
+      "framework": "Needs by cadre; content; methods; follow-up mentoring; assessment; evaluation.",
+      "answer": [
+        "I would build on the training this unit already provides for state programme staff and make it competency-based with follow-up.",
+        "For medical officers: a short residential course covering pain assessment, oral morphine titration and legal record-keeping, common symptoms, communication and end-of-life care, with clinic and home-visit exposure.",
+        "For nurses: assessment, SC route, wound and mouth care, catheter and stoma care, caregiver teaching and communication; they are the backbone of home care.",
+        "After the course, mentoring continues through tele-sessions and a helpline; trainees are encouraged to complete a recognised national certificate course.",
+        "For MD residents: a two-to-four-week rotation with a logbook: opioid conversions, an observed bad-news conversation, a family meeting, a home visit and end-of-life prescribing, linked to their ICU posting.",
+        "Methods include bedside teaching, role-play with feedback and case discussions; assessment by OSCE stations and workplace-based assessment.",
+        "I would track numbers trained, whether trainees' hospitals now stock and prescribe morphine, and resident feedback."
+      ],
+      "pitfalls": [
+        "Lecture-only teaching",
+        "One-off courses without follow-up",
+        "No outcome measure"
+      ],
+      "followups": [
+        "How do you teach breaking bad news?",
+        "Which national courses would you recommend?",
+        "Should we start a fellowship?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "What quality indicators would you use for the palliative care service, and what research would you propose from it?",
+      "framework": "Structure-process-outcome indicators; how collected; then three or four feasible studies.",
+      "answer": [
+        "I would use a small set across structure, process and outcome that the team can collect from a register.",
+        "Structure: trained staff in post and morphine stock-out days, target zero.",
+        "Process: time from referral to first assessment, pain score recorded and reassessed within 48 hours, laxative with every opioid, documented goals-of-care discussion.",
+        "Outcome: change in ESAS or IPOS at one week, pain controlled within 72 hours, place of death against preference, and caregiver feedback.",
+        "These are reviewed quarterly, with one audit cycle each year.",
+        "Research would start with a situational analysis of need and opioid access across districts, and a prospective registry.",
+        "Next I would propose a study of tele-supported follow-up for distant patients, validation of symptom tools in Khasi and Garo, and outcomes of dysphagia palliation in oesophageal cancer, seeking ICMR funding."
+      ],
+      "pitfalls": [
+        "Listing twenty indicators nobody will collect",
+        "Research ideas unrelated to local burden"
+      ],
+      "followups": [
+        "How is opioid consumption expressed?",
+        "What study design would you use for the tele-palliative project?",
+        "What ethical issues arise in research on dying patients?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "clinical-hypertension-vascular",
+  "domain": "clinical",
+  "order": 5,
+  "title": "Hypertension, carotid and peripheral vascular disease, and aortic surgery basics",
+  "priority": "must",
+  "summary": "Know when a raised blood pressure justifies postponement, what the evidence says about intraoperative hypotension thresholds and targets, and the core physiology and anaesthetic plan for carotid endarterectomy, peripheral revascularisation and aortic surgery.",
+  "highYield": [
+    "**AAGBI/British Hypertension Society 2016**: proceed with elective surgery if primary-care pressure in the last 12 months is below 160/100 mmHg; if no reading is available, proceed if the pre-assessment clinic pressure is below 180/110 mmHg. A single high reading on the day should not cancel surgery by itself.",
+    "Stage 1 and 2 hypertension without target-organ damage is not an independent predictor of perioperative cardiac events; the risk lies in organ damage (LVH, CKD, IHD, stroke) and in intraoperative lability.",
+    "**Intraoperative hypotension**: harm is associated with MAP below about 60 to 70 mmHg or SBP below 100 mmHg, and increases with duration (POQI consensus, BJA 2019). These are associations from observational data.",
+    "**INPRESS (JAMA 2017)**: in high-risk patients having major surgery, keeping systolic pressure within 10% of the resting value with noradrenaline reduced postoperative organ dysfunction compared with standard care.",
+    "**POISE-3 blood pressure arm (Ann Intern Med 2023)**: a hypotension-avoidance strategy (intraoperative MAP 80 mmHg or more, withholding RAAS inhibitors) versus a hypertension-avoidance strategy (MAP 60 mmHg or more, continue drugs) in about 7500 patients showed no difference in major vascular complications.",
+    "**Stop-or-Not (JAMA 2024)**: continuing versus stopping RAAS inhibitors 48 hours before major surgery made no difference to mortality and major complications; continuation caused more intraoperative hypotension.",
+    "**ACC/AHA 2024**: maintaining intraoperative MAP at 60 to 65 mmHg or more, or SBP at 90 mmHg or more, is reasonable.",
+    "**Carotid endarterectomy**: greatest benefit in symptomatic 70 to 99% stenosis, operated within 2 weeks of symptoms. **GALA (Lancet 2008)**: no difference in stroke, MI or death between general and local anaesthesia.",
+    "**Aortic cross-clamp**: sudden rise in afterload and proximal pressure, with distal ischaemia; unclamping causes hypotension from reactive hyperaemia, washout of metabolites and central hypovolaemia. Level of clamp determines severity.",
+    "Vascular patients have diffuse atherosclerosis: assume coronary, cerebrovascular and renal disease, continue aspirin and statin, and plan for postoperative troponin surveillance."
+  ],
+  "deep": [
+    {
+      "h": "Preoperative hypertension: when to postpone",
+      "p": [
+        "The question the examiner is really asking is whether postponing reduces risk. There is no trial evidence that deferring elective surgery to treat stage 1 or 2 hypertension improves outcome. The AAGBI/BHS 2016 guideline therefore set pragmatic thresholds designed to stop unnecessary cancellations: general practitioners should refer patients with documented pressure below 160/100 mmHg, and the pre-assessment clinic need not re-measure if this is documented. If no reading exists, the clinic may proceed below 180/110 mmHg. ACC/AHA 2024 similarly suggests that deferring elective elevated-risk surgery may be considered when systolic pressure is 180 mmHg or more or diastolic 110 mmHg or more.",
+        "Emergency and urgent surgery proceeds regardless, with careful control. Hypertensive emergency (severe hypertension with acute organ damage) must be treated first, unless the surgery itself is the treatment."
+      ],
+      "list": [
+        "Measure properly: seated, rested, correct cuff size, both arms once, repeat readings; white-coat effect is common in the pre-anaesthetic clinic.",
+        "Look for target-organ damage: ECG for LVH and ischaemia, creatinine and urinalysis, fundi where relevant, history of stroke or heart failure.",
+        "Think of secondary causes in the young, the resistant and the paroxysmal: phaeochromocytoma, primary aldosteronism (hypokalaemia), renal artery stenosis, coarctation, Cushing's, obstructive sleep apnoea, drugs.",
+        "Do not lower pressure acutely with sublingual nifedipine or intravenous agents just to meet a number; precipitous falls cause stroke and myocardial ischaemia.",
+        "Drugs: continue beta-blockers, calcium-channel blockers and clonidine (withdrawal causes rebound). ACE inhibitors and ARBs may be omitted for 24 hours or continued; diuretics are usually omitted on the morning. Restart oral drugs early after surgery.",
+        "If postponed, give a clear plan: start or intensify treatment in primary care and review in 4 to 6 weeks; abrupt control in days does not restore autoregulation."
+      ]
+    },
+    {
+      "h": "Intraoperative blood pressure: physiology, thresholds and trials",
+      "p": [
+        "Chronic hypertension shifts the autoregulatory curves of the brain and kidney to the right and produces a stiff, vasoconstricted, volume-contracted circulation with left ventricular hypertrophy and diastolic dysfunction. The result is exaggerated hypotension at induction (worse with RAAS inhibitors and with neuraxial block) and exaggerated hypertension at laryngoscopy, incision and emergence.",
+        "Large database studies link intraoperative hypotension to myocardial injury, acute kidney injury and mortality, with risk beginning at a MAP of around 65 mmHg and rising steeply below 55 mmHg and with longer exposure. Absolute and relative thresholds (a 20 to 30% fall from baseline) perform similarly in these analyses. These data cannot prove causation: hypotension may be a marker of a sicker patient."
+      ],
+      "table": {
+        "head": ["Trial", "Design", "Result", "Message"],
+        "rows": [
+          ["INPRESS, JAMA 2017", "About 300 high-risk patients, major abdominal surgery; individualised SBP within 10% of baseline with noradrenaline versus standard (treat SBP below 80 mmHg or 40% fall)", "Less systemic inflammatory response and organ dysfunction at day 7 in the individualised group", "Tight individualised control may help in high-risk patients; a small trial with a composite outcome"],
+          ["POISE-3 BP arm, Ann Intern Med 2023", "About 7500 patients on chronic antihypertensives; hypotension-avoidance (MAP 80 or more, hold RAAS inhibitors) versus hypertension-avoidance (MAP 60 or more, continue drugs)", "No difference in major vascular complications at 30 days", "A higher MAP target in a broad population did not improve outcome; achieved pressure separation was modest"],
+          ["Stop-or-Not, JAMA 2024", "About 2200 patients on RAAS inhibitors, major non-cardiac surgery; continue versus stop 48 h before", "No difference in death or major complications; more intraoperative hypotension with continuation", "Either strategy is acceptable"]
+        ]
+      },
+      "list": [
+        "A defensible practice statement: keep MAP at or above 65 mmHg in everyone, aim to stay within about 20% of a reliable baseline in patients with chronic hypertension or high risk, treat promptly, and treat the cause (depth, volume, vasodilatation, cardiac output) rather than the number alone.",
+        "Use continuous or frequent measurement in high-risk cases; an arterial line detects hypotension that 5-minute cuff cycles miss.",
+        "Postoperative ward hypotension is common, prolonged and under-detected, and is also associated with myocardial injury."
+      ]
+    },
+    {
+      "h": "Perioperative hypertensive episodes",
+      "list": [
+        "Causes in theatre: light anaesthesia, pain, laryngoscopy, hypercarbia, hypoxia, full bladder, tourniquet pain, drug error (vasopressor, adrenaline-containing local anaesthetic), raised intracranial pressure, omitted medication or clonidine withdrawal, and rare causes such as phaeochromocytoma, thyroid storm, malignant hyperthermia and autonomic dysreflexia.",
+        "Treat the cause first, then titrate: labetalol 5 to 20 mg IV increments, esmolol 0.5 to 1 mg/kg IV, glyceryl trinitrate infusion, hydralazine 5 to 10 mg IV, or nicardipine or clevidipine where available.",
+        "Postoperative hypertension: pain, urinary retention, hypoxia, hypercarbia, anxiety, shivering, fluid overload, missed drugs. Risks are bleeding, myocardial ischaemia, pulmonary oedema and stroke.",
+        "Aim to reduce MAP by no more than about 20 to 25% in the first hour in a hypertensive emergency, except in aortic dissection, where rapid control is required."
+      ]
+    },
+    {
+      "h": "Carotid endarterectomy",
+      "p": [
+        "Indication and timing: the pooled NASCET and ECST data show a large absolute benefit for symptomatic 70 to 99% stenosis and a moderate benefit for 50 to 69%, greatest when surgery is done within two weeks of the index event. Benefit in asymptomatic stenosis is smaller and depends on low operative risk and on modern medical therapy. The anaesthetist therefore meets patients with a recent TIA or stroke, coronary disease and labile pressure, on antiplatelet therapy that should be continued."
+      ],
+      "list": [
+        "**Goals**: maintain cerebral perfusion during cross-clamping (pressure at or up to 20% above baseline), avoid tachycardia, have the patient awake and assessable at the end, and control pressure tightly afterwards.",
+        "**General versus regional**: GALA randomised over 3500 patients and found no significant difference in stroke, MI or death at 30 days. Choice depends on surgeon, patient and anaesthetist. Regional anaesthesia (superficial or intermediate cervical plexus block with local infiltration; deep block adds risk without clear benefit) allows direct neurological monitoring and selective shunting.",
+        "**Cerebral monitoring under general anaesthesia**: stump pressure (a value below about 40 to 50 mmHg suggests inadequate collateral flow), transcranial Doppler of the middle cerebral artery, EEG or processed EEG, somatosensory evoked potentials, near-infrared spectroscopy (a relative fall of about 20% from baseline is a commonly used trigger). None is perfectly sensitive; awake testing is the reference standard.",
+        "**Shunting**: routine, selective or none, according to surgeon and monitoring.",
+        "**Baroreceptor effects**: surgical manipulation of the carotid sinus causes bradycardia and hypotension; infiltration with lidocaine by the surgeon blunts this. After surgery baroreceptor dysfunction causes lability in either direction.",
+        "**Postoperative problems**: stroke (embolic or thrombotic; new deficit needs immediate surgical review), neck haematoma with airway compromise (open the wound at the bedside; intubation may be very difficult because of oedema), cerebral hyperperfusion syndrome (ipsilateral headache, seizures, haemorrhage, typically days later, after severe stenosis and with uncontrolled hypertension), cranial nerve injury, myocardial infarction.",
+        "Keep systolic pressure in an agreed range (often 100 to 160 mmHg) with an arterial line in a monitored area for the first hours."
+      ]
+    },
+    {
+      "h": "Peripheral arterial disease and lower-limb revascularisation",
+      "list": [
+        "Patients have the highest cardiac event rates of any elective surgical group: long-standing smoking, diabetes, CKD, COPD and coronary disease. Functional capacity is unmeasurable because of claudication.",
+        "Continue aspirin and statin; manage clopidogrel and anticoagulants jointly with the surgeon; these determine whether neuraxial block is possible.",
+        "Neuraxial versus general anaesthesia: no consistent difference in mortality or cardiac outcome; older trials suggested better early graft patency with regional techniques, but this has not been confirmed consistently. Intraoperative heparin after a neuraxial needle is acceptable if at least one hour has elapsed (ASRA).",
+        "Endovascular procedures are often done under local anaesthesia with sedation; concerns are contrast load, long immobile procedures, radiation and access-site bleeding.",
+        "Amputation: frail, septic, in pain. Regional techniques (spinal, or sciatic and femoral blocks or catheters) give good analgesia; evidence that any technique prevents phantom limb pain is inconsistent.",
+        "Acute limb ischaemia and reperfusion: hyperkalaemia, acidosis, myoglobinuria and compartment syndrome after revascularisation.",
+        "Indian context: thromboangiitis obliterans in young smokers and bidi users; tobacco cessation is the key intervention."
+      ]
+    },
+    {
+      "h": "Aortic surgery basics",
+      "p": [
+        "Open abdominal aortic aneurysm repair is a model of controlled haemodynamic stress. With an infrarenal clamp, afterload rises acutely and proximal pressure increases; a healthy ventricle tolerates it, a diseased one may dilate, become ischaemic and fail. The higher the clamp, the greater the effect: supracoeliac clamping also causes visceral and renal ischaemia and redistributes splanchnic blood centrally. During clamping, vasodilators or deeper anaesthesia control proximal pressure and volume is given before release. On unclamping, SVR falls, blood pools in reperfused beds, and acid, potassium, lactate and carbon dioxide return to the circulation: hypotension, a rise in end-tidal carbon dioxide and myocardial depression follow. Preventing it requires volume loading, lightening anaesthesia, a vasopressor ready, and gradual release by the surgeon with warning."
+      ],
+      "list": [
+        "**Monitoring and access**: arterial line, large-bore access and rapid infuser, central line, temperature, urinary catheter, cell salvage, point-of-care coagulation and blood gas; cardiac output monitoring or TOE in poor ventricles.",
+        "**Analgesia**: thoracic epidural for open repair improves analgesia and respiratory outcomes; time catheter placement and removal around heparin.",
+        "**Renal protection**: the only proven measures are maintaining perfusion and volume and minimising clamp time and suprarenal clamping; mannitol, dopamine and furosemide have no proven benefit.",
+        "**EVAR**: lower early mortality than open repair in the randomised trials, with the advantage lost over long-term follow-up because of reinterventions and late rupture; can be done under local, regional or general anaesthesia. Hazards are contrast nephropathy, access vessel injury, endoleak, and conversion to open with major bleeding.",
+        "**Ruptured aneurysm**: do not delay for imaging beyond what is essential; permissive hypotension (accept a low systolic pressure as long as the patient is conscious) until the aorta is controlled; prepare and drape before induction for open repair because loss of abdominal wall tone and sympathetic drive causes collapse; activate the massive transfusion protocol. In the IMPROVE trial an endovascular strategy gave similar 30-day mortality to open repair, and local anaesthesia for EVAR was associated with lower mortality.",
+        "**Thoracoabdominal surgery and TEVAR, spinal cord protection**: spinal cord perfusion pressure equals MAP minus CSF (or central venous) pressure. Measures: raise MAP (commonly 80 to 100 mmHg), CSF drainage to keep CSF pressure around 10 mmHg, avoid hypotension and anaemia, mild hypothermia and distal perfusion in open surgery, reimplantation of intercostals, and neurological checks to detect delayed paraplegia."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'will you cancel at 170/100?', answer no for elective surgery, quote AAGBI/BHS 2016, and say what you would check: target-organ damage, repeat reading, drugs taken.",
+    "Do not present MAP 65 mmHg as proven by trials; it comes from observational associations, and POISE-3 found no benefit from a higher target strategy.",
+    "INPRESS is the trial to quote in favour of individualised targets; POISE-3 is the counterweight. Knowing both shows balance.",
+    "After carotid surgery a neck haematoma is an airway emergency first and a surgical problem second.",
+    "At aortic unclamping the three words are volume, vasopressor and communication.",
+    "Never treat an asymptomatic high preoperative reading with sublingual nifedipine."
+  ],
+  "guidelines": [
+    { "name": "AAGBI and British Hypertension Society: The measurement of adult blood pressure and management of hypertension before elective surgery", "year": "2016", "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.13348" },
+    { "name": "Perioperative Quality Initiative consensus statement on intraoperative blood pressure, risk and outcomes for elective surgery", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30916004/" },
+    { "name": "POISE-3: Hypotension-avoidance versus hypertension-avoidance strategies in noncardiac surgery (Annals of Internal Medicine)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37094336/" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (hypertension and blood pressure sections)", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" },
+    { "name": "ESC Guidelines on cardiovascular assessment and management of patients undergoing non-cardiac surgery", "year": "2022", "url": "https://academic.oup.com/eurheartj/article/43/39/3826/6675076" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for carotid endarterectomy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+carotid+endarterectomy+cerebral+monitoring", "kind": "search" },
+    { "title": "Aortic cross-clamping and unclamping physiology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=aortic+cross+clamp+unclamping+physiology+anesthesia", "kind": "search" },
+    { "title": "Intraoperative hypotension: evidence and targets", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intraoperative+hypotension+evidence+targets+POISE-3+INPRESS", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on anaesthesia for vascular surgery",
+    "Kaplan's Cardiac Anesthesia: thoracic aorta chapter",
+    "Stoelting's Anesthesia and Co-Existing Disease: systemic and pulmonary arterial hypertension; vascular disease",
+    "Yao & Artusio's Anesthesiology: cases on hypertension, carotid endarterectomy and abdominal aortic aneurysm",
+    "BJA Education articles on carotid endarterectomy, abdominal aortic aneurysm repair and perioperative blood pressure management",
+    "Futier et al., INPRESS, JAMA 2017; Legrand et al., Stop-or-Not, JAMA 2024; GALA trial, Lancet 2008"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 55-year-old man for elective inguinal hernia repair has a blood pressure of 176/104 mmHg in the preoperative room. He takes amlodipine irregularly. Your resident asks whether to cancel. What do you say?",
+      "framework": "Verify the reading, assess organ damage and urgency, apply the guideline thresholds, decide and give a plan.",
+      "answer": [
+        "I first verify the reading: correct cuff, seated and rested, repeated two or three times, and I ask about pain, anxiety and whether he took his tablet today.",
+        "I look for a reason to worry beyond the number: symptoms of headache, chest pain or breathlessness, target-organ damage on ECG and creatinine, and features of a secondary cause.",
+        "By the AAGBI and British Hypertension Society 2016 guideline a patient with no documented primary-care reading can proceed if the clinic pressure is below 180/110 mmHg. He is below that.",
+        "There is no evidence that postponing surgery at this level reduces perioperative risk, and cancellation has costs for the patient.",
+        "So if repeat readings remain below 180/110 and there is no acute organ damage, I proceed. I give his amlodipine, consider a small dose of anxiolytic, and plan an anaesthetic that avoids swings: a regional technique such as a spinal or an ilioinguinal block with sedation suits this operation.",
+        "I anticipate lability: careful titration, vasopressor ready, treat pain and bladder distension postoperatively.",
+        "I write to his physician about adherence and follow-up; the perioperative encounter is an opportunity to improve long-term control.",
+        "If repeated readings were 180/110 or higher, I would postpone this non-urgent operation and arrange treatment and review in four to six weeks, not acute lowering."
+      ],
+      "pitfalls": [
+        "Cancelling on a single reading.",
+        "Giving sublingual nifedipine to bring the number down.",
+        "Not asking about medication adherence."
+      ],
+      "followups": [
+        "Why is hypertension a problem for the anaesthetist if it is not an independent risk factor?",
+        "What would make you suspect a phaeochromocytoma?",
+        "Would you continue his ACE inhibitor if he were on one?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What blood pressure should we target during anaesthesia? Take me through the evidence, including POISE-3.",
+      "framework": "Observational associations, then the randomised trials, then guideline statements, then your practice.",
+      "answer": [
+        "Large retrospective studies show a graded association between intraoperative hypotension and myocardial injury, kidney injury and death, beginning at a MAP of about 65 mmHg and worse below 55 mmHg and with longer duration.",
+        "The Perioperative Quality Initiative consensus in 2019 summarised this as harm with MAP below 60 to 70 mmHg or systolic below 100 mmHg.",
+        "Association is not causation, so the randomised trials matter. INPRESS in 2017 randomised about 300 high-risk patients to systolic pressure within 10% of baseline using noradrenaline or to standard care, and showed less postoperative organ dysfunction.",
+        "POISE-3, published in 2023, compared a hypotension-avoidance strategy, with a MAP target of at least 80 mmHg and RAAS inhibitors withheld, against a hypertension-avoidance strategy with a MAP target of at least 60 mmHg in about 7500 patients. There was no difference in major vascular complications.",
+        "Interpretation: the achieved difference in pressure between groups was small, and the population was broad; the trial shows that a blanket higher target does not help, not that hypotension is harmless.",
+        "The Stop-or-Not trial in 2024 found no outcome difference from continuing or stopping RAAS inhibitors.",
+        "ACC/AHA 2024 states that maintaining MAP of at least 60 to 65 mmHg or systolic of at least 90 mmHg is reasonable.",
+        "My practice: MAP not below 65 mmHg in any patient, closer to baseline in chronic hypertensives, the elderly and those with carotid or renal disease, continuous measurement in high-risk surgery, and prompt treatment directed at the cause."
+      ],
+      "pitfalls": [
+        "Claiming MAP 65 is proven by randomised trials.",
+        "Misquoting POISE-3 as showing that higher targets are beneficial or harmful."
+      ],
+      "followups": [
+        "Why might INPRESS and POISE-3 differ?",
+        "Absolute or relative thresholds: which do you use?",
+        "What is the role of hypotension prediction software?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are anaesthetising a 70-year-old for carotid endarterectomy two weeks after a TIA. Describe your technique. Forty minutes after extubation the recovery nurse calls: the neck is swelling and he is stridulous.",
+      "framework": "Goals and technique briefly, then the emergency in priority order: airway, decompression, definitive control.",
+      "answer": [
+        "Goals: preserve cerebral and myocardial perfusion, keep pressure at or slightly above baseline during clamping, and have him awake for neurological assessment at the end.",
+        "I continue aspirin and statin, place an arterial line before induction, and discuss shunt policy and monitoring with the surgeon.",
+        "Either technique is acceptable given GALA. I would offer an ultrasound-guided intermediate cervical plexus block with light sedation if he can lie still and communicate; otherwise general anaesthesia with remifentanil, a vasopressor infusion, and cerebral monitoring such as near-infrared spectroscopy and stump pressure.",
+        "At emergence I avoid coughing and hypertension and check a full neurological examination before leaving theatre; pressure is kept in an agreed range in recovery.",
+        "The swelling with stridor is an expanding haematoma compromising the airway. I go immediately, call the surgeon and for skilled help, give high-flow oxygen and sit him up.",
+        "If he is deteriorating I open the wound at the bedside, skin and deeper layers, to release the haematoma; this may relieve the obstruction partly, although laryngeal oedema from venous and lymphatic congestion persists.",
+        "I prepare for a difficult airway: videolaryngoscope, small tubes, front-of-neck access kit open and the surgeon scrubbed. I prefer to secure the airway early, by awake or inhalational technique if time allows, and not to give a muscle relaxant until I am confident.",
+        "He then returns to theatre for exploration; I control blood pressure, review antiplatelet and heparin reversal with the surgeon, and plan ICU care with delayed extubation after a leak test."
+      ],
+      "pitfalls": [
+        "Waiting for the surgeon while the airway is lost.",
+        "Rapid sequence induction with paralysis as the first move in a distorted, oedematous airway.",
+        "Forgetting blood pressure control as a cause of the bleed."
+      ],
+      "followups": [
+        "What is cerebral hyperperfusion syndrome?",
+        "How do you interpret a stump pressure of 35 mmHg?",
+        "What did the GALA trial show and what were its limitations?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Explain the haemodynamic changes of aortic cross-clamping and unclamping and how you manage them.",
+      "framework": "Clamp: effects and determinants, management. Unclamp: mechanisms, prevention, treatment.",
+      "answer": [
+        "Clamping suddenly increases afterload: arterial pressure above the clamp and left ventricular wall tension rise, and there is ischaemia below the clamp.",
+        "The response depends on clamp level, ventricular reserve, collateral circulation and volume status. Infrarenal clamping in a patient with occlusive disease and good collaterals causes little change; supracoeliac clamping causes severe proximal hypertension, redistribution of splanchnic volume centrally, and renal, gut and spinal cord ischaemia.",
+        "A diseased ventricle may show rising filling pressures, new wall motion abnormalities and a fall in output.",
+        "Management during clamping: deepen anaesthesia, use a vasodilator such as glyceryl trinitrate if needed, avoid excessive pressure reduction that would compromise collateral perfusion, and use the clamp period to restore volume.",
+        "Unclamping causes hypotension through three mechanisms: a sudden fall in vascular resistance with reactive hyperaemia, pooling of blood in the reperfused limbs with reduced venous return, and washout of lactate, potassium, carbon dioxide and vasoactive mediators causing vasodilatation and myocardial depression.",
+        "Prevention: volume load before release, stop vasodilators, lighten the anaesthetic, have a vasopressor running or drawn up, correct acidosis and calcium, increase ventilation for the carbon dioxide load, and ask the surgeon to release gradually, one limb at a time.",
+        "If severe hypotension persists the surgeon can partially reapply the clamp while I give volume and vasopressor.",
+        "I also watch for hyperkalaemia, coagulopathy and hypothermia at this stage."
+      ],
+      "pitfalls": [
+        "Describing only pressure changes without mechanisms.",
+        "Not mentioning communication with the surgeon about timing of release."
+      ],
+      "followups": [
+        "How do you protect the kidneys in aortic surgery?",
+        "How do you protect the spinal cord in thoracoabdominal repair?",
+        "How does your management differ for a ruptured aneurysm?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "A resident asks you: 'Sir, we were taught to keep MAP above 65. Is that right?' How would you use this as a teaching moment on appraising evidence?",
+      "framework": "Start from the claim, classify the evidence, show a confounded association, then a trial, then a nuanced conclusion.",
+      "answer": [
+        "I ask the resident where the number comes from and what kind of study produced it.",
+        "We look together at one of the large database papers and identify the design: retrospective, observational, with hypotension defined after the fact.",
+        "I ask what else could explain the association: sicker patients, bleeding, sepsis and deeper anaesthesia all cause both hypotension and bad outcomes. That is confounding by indication.",
+        "Then we read the abstracts of INPRESS and POISE-3 and compare populations, interventions, achieved separation and outcomes.",
+        "I ask the resident to state in one sentence what each trial does and does not show.",
+        "We conclude that 65 mmHg is a reasonable safety floor supported by association and guideline consensus, that individual patients may need more, and that the best target is still uncertain.",
+        "I then set a task: present this as a ten-minute journal club using a critical appraisal checklist, which also teaches presentation skills."
+      ],
+      "pitfalls": [
+        "Simply answering yes or no.",
+        "Overwhelming the resident with trial names without the appraisal principle."
+      ],
+      "followups": [
+        "What is confounding by indication?",
+        "How would you design a trial to answer this question?",
+        "Which appraisal checklist would you use for an RCT?"
+      ]
+    }
+  ]
+}

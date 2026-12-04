@@ -1,0 +1,306 @@
+{
+  "id": "palliative-nonmalignant-paediatric",
+  "domain": "palliative",
+  "order": 14,
+  "title": "Palliative care in non-malignant disease, the elderly and children",
+  "priority": "should",
+  "summary": "Apply palliative principles beyond cancer: end-stage heart, lung, kidney and liver disease, neurological disease, HIV, frailty and dementia, with drug choices adjusted to organ failure; and know the principles, categories and dosing cautions of paediatric palliative care.",
+  "highYield": [
+    "Most people who need palliative care do not have cancer. The WHO fact sheet lists cardiovascular disease, cancer, chronic respiratory disease, AIDS and diabetes as the leading adult conditions, with kidney failure, liver disease, neurological disease, dementia and drug-resistant TB among others.",
+    "Three **illness trajectories** (Lynn and Adams; Murray): short period of evident decline (cancer); long-term limitation with intermittent serious episodes (organ failure); prolonged dwindling (frailty and dementia). Prognostic uncertainty in the second and third is the main barrier to referral, so refer on **need, not prognosis**.",
+    "**Heart failure**: disease-directed drugs are also symptom drugs and are continued while tolerated; diuretics by SC or IV route for congestion; low-dose opioids for dyspnoea; discuss **deactivation of ICD shock therapy** before the terminal phase.",
+    "**Renal failure**: avoid morphine and codeine (active metabolites accumulate); prefer **fentanyl, buprenorphine**, alfentanil; hydromorphone with caution; gabapentinoids at much reduced doses; **conservative kidney management** is a legitimate alternative to dialysis in the frail elderly.",
+    "**Liver failure**: reduce dose and extend the interval of all opioids; avoid NSAIDs; paracetamol is acceptable at a reduced maximum (commonly 2-3 g/day); avoid benzodiazepines in encephalopathy; palliative care can run alongside transplant listing.",
+    "**Advanced dementia**: tube feeding does not prolong life, prevent aspiration or heal pressure sores; careful hand feeding is recommended (American Geriatrics Society). Pain is assessed by observation (PAINAD, Abbey).",
+    "**Motor neurone disease**: NIV improves survival and quality of life in those with good bulbar function; gastrostomy timing, secretion control, and planned withdrawal of NIV at the patient's request are core skills.",
+    "**Paediatric palliative care** begins at diagnosis of a life-limiting condition and continues whether or not disease-directed treatment is given (WHO). Four categories of conditions (Together for Short Lives, formerly ACT).",
+    "Paediatric analgesia: the WHO 2012 two-step guideline was **withdrawn in 2019**; the current reference is the WHO 2020 guideline on chronic pain in children. **Codeine and tramadol are avoided in children under 12** (ultra-rapid CYP2D6 metabolism). Doses are by weight; neonates and infants need lower starting doses and closer monitoring.",
+    "The unit of care in paediatrics is the family: parents, siblings, school; the child's own developmental understanding of death guides communication."
+  ],
+  "deep": [
+    {
+      "h": "Why non-malignant palliative care is different",
+      "table": {
+        "head": ["Trajectory", "Typical diseases", "Pattern", "Implication"],
+        "rows": [
+          ["Short period of evident decline", "Most solid cancers", "Good function until a relatively predictable decline over weeks to months", "Prognosis-based planning feasible; services were built around this model"],
+          ["Long-term limitation with intermittent serious episodes", "Heart failure, COPD, cirrhosis, ESRD", "Gradual decline punctuated by exacerbations, each of which may be fatal or reversible; death often seems 'sudden'", "Parallel planning: treat the exacerbation and prepare for death; use each admission as a trigger for discussion"],
+          ["Prolonged dwindling", "Dementia, frailty, post-stroke disability, Parkinson's disease", "Low baseline function with slow decline over years; death from pneumonia, fracture or 'minor' events", "Long caregiver burden; advance care planning early while capacity exists"]
+        ]
+      },
+      "list": [
+        "Disease-specific treatment and palliation overlap: an ACE inhibitor, a bronchodilator or lactulose is both.",
+        "Indicators for palliative review (SPICT, GSF): two or more unplanned admissions in six months, symptoms at rest despite optimal therapy, declining function, weight loss, dependence, patient or family request, clinician would not be surprised by death within a year.",
+        "Access in India is even poorer than for cancer: services, drug availability and funding have been cancer-centred. The National Health Policy 2017 and the Health and Wellness Centre package list palliative care as a service for all life-limiting illness."
+      ]
+    },
+    {
+      "h": "Advanced heart failure",
+      "list": [
+        "**Recognise**: NYHA IV, repeated admissions, intolerance of guideline drugs because of hypotension or renal dysfunction, cardiac cachexia, inotrope dependence, not a candidate for transplant or mechanical support.",
+        "**Dyspnoea and congestion**: diuretics are the main palliative drug; furosemide can be given by SC infusion at home when oral absorption fails; low-dose opioid (morphine 2.5 mg oral four-hourly as needed, lower in renal impairment); fan; oxygen only if hypoxaemic.",
+        "**Pain**: common and under-recognised; avoid NSAIDs (fluid retention, renal injury); paracetamol and opioids.",
+        "**Fatigue, depression, anorexia**: treat anaemia and iron deficiency where appropriate; sertraline or mirtazapine; avoid tricyclics.",
+        "**Rationalise drugs** as death approaches: stop statins and drugs for long-term prognosis; continue those giving symptom relief while swallowing and blood pressure allow.",
+        "**Devices**: discuss ICD shock deactivation ahead of time; shocks in a dying patient are painful and futile. Pacing function is usually left on; cardiac resynchronisation is continued for symptoms. In an emergency a ring magnet over the generator suspends tachy-therapies in most devices.",
+        "**Inotropes** at home or in hospital may be used as palliation in selected patients with an explicit stopping plan.",
+        "Evidence: the PAL-HF trial (Rogers et al., J Am Coll Cardiol 2017) showed improved quality of life, anxiety, depression and spiritual wellbeing with an interdisciplinary palliative intervention added to cardiology care."
+      ]
+    },
+    {
+      "h": "Advanced respiratory disease",
+      "list": [
+        "**COPD**: severe breathlessness, panic, social isolation and depression for years; prognosis hard to judge (BODE index helps). Management: optimise inhalers and pulmonary rehabilitation; breathing techniques, hand-held fan, pacing; low-dose sustained-release morphine for refractory breathlessness in selected patients after discussion of uncertain benefit (the BEAMS trial, JAMA 2022, did not show improvement in worst breathlessness); treat anxiety and depression; long-term oxygen only for those meeting hypoxaemia criteria.",
+        "**NIV**: decide before the next exacerbation whether NIV is the ceiling; NIV may be used as a comfort measure or to buy time for a family to gather, with agreed stopping rules.",
+        "**Interstitial lung disease**: rapid decline, severe exertional desaturation and cough; opioids for dyspnoea and cough, oxygen for exertional hypoxaemia, early planning because the terminal phase is often short.",
+        "**Post-tuberculous lung disease and drug-resistant TB**: relevant in India; WHO lists DR-TB as a condition needing palliative care; infection control at home is part of the plan.",
+        "Cross-reference: detailed dyspnoea management is in the respiratory symptoms topic."
+      ]
+    },
+    {
+      "h": "End-stage kidney disease",
+      "p": [
+        "Symptom burden in ESRD equals that of advanced cancer: fatigue, pruritus, pain, restless legs, anorexia, nausea, breathlessness and depression. Palliative ('kidney supportive') care applies to patients on dialysis, those choosing conservative kidney management, and those withdrawing from dialysis."
+      ],
+      "table": {
+        "head": ["Problem", "Preferred", "Avoid or adjust"],
+        "rows": [
+          ["Opioid for pain or dyspnoea", "Fentanyl (SC, IV, transdermal), buprenorphine (transdermal, sublingual), alfentanil; methadone by experienced prescribers", "Morphine and codeine (morphine-6-glucuronide and morphine-3-glucuronide accumulate: sedation, myoclonus, respiratory depression); pethidine (norpethidine: seizures); tramadol only at reduced dose and interval"],
+          ["Neuropathic pain, restless legs, pruritus", "Gabapentin 100 mg after dialysis or 100 mg at night; pregabalin 25 mg at night", "Usual doses cause sedation, ataxia and myoclonus"],
+          ["Uraemic pruritus", "Emollients, gabapentinoids at low dose; difelikefalin where available; sertraline", "Sedating antihistamines have little effect"],
+          ["Nausea", "Haloperidol at half dose, ondansetron", "Metoclopramide at half dose (extrapyramidal effects)"],
+          ["Terminal agitation and secretions", "Midazolam at reduced dose; hyoscine butylbromide or glycopyrronium at reduced dose", "Accumulation of midazolam metabolites"],
+          ["Simple analgesia", "Paracetamol", "NSAIDs if any residual function matters; acceptable in the anuric dying patient with gastroprotection"]
+        ]
+      },
+      "list": [
+        "**Conservative kidney management**: active medical care without dialysis: fluid balance, anaemia, acidosis, symptom control, advance care planning. In frail patients over about 75-80 with high comorbidity, observational data suggest dialysis may give little or no survival advantage and more hospital days.",
+        "**Withdrawal of dialysis**: death usually follows in about 7-10 days (longer with residual function). Anticipate fluid overload, uraemic symptoms and myoclonus; ultrafiltration alone can be used for dyspnoea.",
+        "In India dialysis is often stopped for financial reasons; these patients need the same palliative plan, and the conversation should be without blame."
+      ]
+    },
+    {
+      "h": "End-stage liver disease",
+      "list": [
+        "Unpredictable course with sudden decompensation; candidates for transplant benefit from parallel planning rather than a choice between transplant and palliation.",
+        "**Ascites**: diuretics, repeated large-volume paracentesis with albumin, or a long-term tunnelled drain near the end of life.",
+        "**Encephalopathy**: lactulose to two or three soft stools daily, rifaximin; avoid benzodiazepines; haloperidol in small doses for agitation.",
+        "**Pain**: paracetamol to 2-3 g/day; avoid NSAIDs (renal failure, bleeding); opioids at reduced dose and longer interval with laxatives to prevent encephalopathy; fentanyl is less affected by hepatic dysfunction for short-term use; avoid codeine and tramadol (unreliable activation, seizure risk).",
+        "**Pruritus**: cholestyramine, rifampicin, sertraline, naltrexone by specialists.",
+        "**Variceal bleeding** as a terminal event: decide in advance whether endoscopy and ICU are wanted; crisis sedation plan if not.",
+        "**Alcohol**: manage withdrawal and dependence without judgement; family distress and stigma are prominent."
+      ]
+    },
+    {
+      "h": "Neurological disease",
+      "list": [
+        "**Motor neurone disease (ALS)**: tell the diagnosis with a plan. Respiratory: monitor symptoms, sleep and vital capacity; NIV improves survival and quality of life in patients without severe bulbar dysfunction (Bourke et al., Lancet Neurology 2006); discuss tracheostomy ventilation honestly including the risk of a locked-in state. Nutrition: gastrostomy before vital capacity falls too low. Symptoms: sialorrhoea (glycopyrronium, hyoscine, amitriptyline, botulinum toxin to salivary glands), cramps and spasticity (baclofen), emotional lability, pain from immobility, choking fears (most patients die peacefully of hypercapnic respiratory failure, not choking). Withdrawal of NIV at the patient's request: anticipatory opioid and benzodiazepine, as for ventilator withdrawal.",
+        "**Stroke**: early prognostic honesty, swallowing decisions, time-limited trial of tube feeding, family support.",
+        "**Parkinson's disease**: maintain dopaminergic therapy as long as possible; rotigotine patch when swallowing fails; avoid haloperidol and metoclopramide (use domperidone, ondansetron; quetiapine for psychosis; midazolam in the terminal phase).",
+        "**Multiple sclerosis and other progressive disorders**: spasticity, pain, bladder and bowel care, pressure areas, caregiver respite.",
+        "**Brain tumours** and prolonged disorders of consciousness: seizure plans (buccal or SC midazolam, SC levetiracetam), steroid stewardship, and decisions about clinically assisted nutrition and hydration within the legal framework discussed in the ethics topic."
+      ]
+    },
+    {
+      "h": "Frailty, dementia and geriatric palliative care",
+      "list": [
+        "**Frailty**: loss of physiological reserve; measured with the Clinical Frailty Scale (1 very fit to 9 terminally ill). Scores of 7 or more predict poor outcomes from surgery and ICU and should prompt a goals discussion.",
+        "**Dementia staging**: Functional Assessment Staging (FAST) stage 7 (speech limited to a few words, loss of ambulation, incontinence) marks advanced disease. In a prospective nursing-home cohort (Mitchell et al., N Engl J Med 2009), pneumonia, febrile episodes and eating problems were common and carried high six-month mortality.",
+        "**Feeding**: tube feeding is not recommended in advanced dementia; offer careful hand feeding, favoured foods, upright positioning and mouth care; explain to families that loss of appetite is part of the disease and not starvation.",
+        "**Pain**: under-treated because not reported; use PAINAD or the Abbey scale; agitation may be pain: trial of regular paracetamol first.",
+        "**Behavioural symptoms**: look for pain, constipation, retention, infection; non-drug measures first; antipsychotics increase stroke and mortality risk and are used briefly at low dose.",
+        "**Polypharmacy**: deprescribe (STOPP/START, STOPPFrail); avoid anticholinergic burden; 'start low, go slow' for opioids with reduced renal clearance.",
+        "**Infections and hospital transfer**: agree in advance whether to treat pneumonia with oral antibiotics at home, IV in hospital, or symptom control only.",
+        "**Caregivers**: usually an elderly spouse or a daughter-in-law; respite and practical help prevent crisis admissions."
+      ]
+    },
+    {
+      "h": "HIV and other chronic infections",
+      "list": [
+        "Antiretroviral therapy has turned HIV into a chronic illness; palliative needs persist: neuropathic pain (HIV neuropathy, older stavudine-type regimens), cancers, opportunistic infections in late presenters, co-infection with TB and hepatitis, mental health and stigma.",
+        "Drug interactions: ritonavir and cobicistat inhibit CYP3A4 and raise fentanyl, midazolam and many others; efavirenz and rifampicin induce metabolism and lower methadone levels (withdrawal). Check interactions before prescribing.",
+        "Continue ART until the last days unless burdensome; disclosure and confidentiality issues with family require care.",
+        "Injecting drug use is a relevant route of HIV transmission in parts of the North-East; pain management in people on opioid substitution therapy (buprenorphine or methadone) requires continuation of maintenance plus additional analgesia."
+      ]
+    },
+    {
+      "h": "Paediatric palliative care",
+      "p": [
+        "WHO defines palliative care for children as the active total care of the child's body, mind and spirit, and support to the family; it begins when illness is diagnosed and continues regardless of whether the child receives disease-directed treatment. Conditions are far more varied than in adults, many are rare and genetic, the course may last years, and the child continues to develop."
+      ],
+      "table": {
+        "head": ["Category (Together for Short Lives)", "Description", "Examples"],
+        "rows": [
+          ["1", "Life-threatening conditions for which curative treatment may be feasible but can fail", "Cancer, complex congenital heart disease, organ failure awaiting transplant"],
+          ["2", "Conditions where premature death is inevitable but long periods of intensive treatment prolong life and allow normal activities", "Duchenne muscular dystrophy, thalassaemia major with poor access to transfusion and chelation, cystic fibrosis"],
+          ["3", "Progressive conditions without curative options; treatment is exclusively palliative and may extend over years", "Mucopolysaccharidoses, Batten disease, spinal muscular atrophy type 1 without disease-modifying therapy"],
+          ["4", "Irreversible but non-progressive conditions causing severe disability and susceptibility to complications", "Severe cerebral palsy, sequelae of brain injury or infection"]
+        ]
+      },
+      "list": [
+        "**Assessment of pain by age**: neonates and infants: behavioural-physiological scales (for example NIPS, FLACC); about 3-7 years: faces scales (Wong-Baker, Faces Pain Scale-Revised); older children: numerical scale. Non-verbal children with neurological impairment: revised FLACC or the Paediatric Pain Profile, relying on the parent's knowledge of the child.",
+        "**WHO guidance**: the 2012 guideline on persisting pain in children (two-step approach: non-opioid for mild pain, strong opioid for moderate to severe) was withdrawn in 2019; the 2020 WHO guideline on management of chronic pain in children recommends a biopsychosocial approach with physical, psychological and pharmacological therapy, and supports morphine under opioid stewardship for end-of-life care and for life-limiting conditions.",
+        "**Principles that still hold**: by the clock, by the appropriate route (oral where possible; avoid intramuscular injections), by the child (individual titration).",
+        "**Paediatric doses (starting, opioid-naive; verify against a current paediatric formulary such as the APPM Master Formulary or BNF for Children)**: paracetamol oral 15 mg/kg every 6 hours (maximum 60 mg/kg/day, not above adult dose; lower in neonates); ibuprofen oral 5-10 mg/kg every 6-8 hours (over 3 months of age); oral morphine immediate-release for children over 1 year about 0.1-0.2 mg/kg every 4 hours (usual maximum starting dose 5 mg); infants 1-12 months about 0.05-0.1 mg/kg every 4-6 hours; neonates lower doses and longer intervals, with monitoring. Parenteral morphine is roughly one-third to one-half of the oral dose.",
+        "**Avoid**: codeine and tramadol under 12 years and in adolescents after tonsillectomy or with obstructive sleep apnoea (regulatory warnings on ultra-rapid CYP2D6 metabolisers); pethidine; aspirin (Reye syndrome).",
+        "**Seizure rescue (paediatric)**: buccal midazolam about 0.3 mg/kg (maximum 10 mg), or age-banded doses per formulary.",
+        "**Other symptoms**: dystonia and spasticity in neurological disease (baclofen, gabapentin), secretions, feeding intolerance, sleep disturbance; laxatives with every opioid.",
+        "**Communication**: understanding of death develops with age (irreversibility and universality are usually grasped by about 5-7 years); children often know more than adults assume; honest, age-appropriate information through play and drawing; include siblings.",
+        "**Decision-making**: parents decide in the child's best interests; the older child's assent matters; conflicts are resolved by time, second opinion and ethics review.",
+        "**Perinatal palliative care**: planning for lethal fetal anomalies and for extremely preterm or severely asphyxiated neonates: comfort care, kangaroo contact, memory-making.",
+        "**Family**: financial collapse, parental mental health, sibling neglect, schooling; bereavement follow-up for parents is longer and more intensive than after an adult death.",
+        "India: the Indian Association of Palliative Care and Indian Academy of Paediatrics have training initiatives, and state-level children's palliative care projects have run in Maharashtra; paediatric formulations of morphine (oral liquid) may need to be prepared by the hospital pharmacy."
+      ]
+    }
+  ],
+  "pearls": [
+    "Refer on need, not on prognosis: organ failure rarely announces the last year of life.",
+    "ESRD: fentanyl or buprenorphine, not morphine; gabapentin 100 mg, not 300 mg.",
+    "Ask about the ICD before the patient is dying.",
+    "Advanced dementia: hand feeding, not a PEG.",
+    "No codeine or tramadol under 12; every paediatric dose in mg/kg with a ceiling at the adult dose.",
+    "The WHO 2012 two-step ladder for children has been withdrawn; quote the 2020 chronic pain guideline."
+  ],
+  "guidelines": [
+    { "name": "WHO fact sheet: Palliative care (conditions requiring palliative care; definition for children)", "year": "2020", "url": "https://www.who.int/news-room/fact-sheets/detail/palliative-care" },
+    { "name": "WHO: Guidelines on the management of chronic pain in children", "year": "2020", "url": "https://pesquisa.bvsalud.org/portal/resource/pt/biblio-1151352" },
+    { "name": "Supportive and Palliative Care Indicators Tool (SPICT)", "year": "2019", "url": "https://www.spict.org.uk/the-spict/" },
+    { "name": "NICE NG31: Care of dying adults in the last days of life", "year": "2015", "url": "https://www.nice.org.uk/guidance/ng31" },
+    { "name": "MoHFW/NHSRC: Operational Guidelines for Palliative Care at Health and Wellness Centres", "year": "2021", "url": "https://nhsrcindia.org/sites/default/files/2021-06/Operational%20Guidelines%20for%20Palliative%20Care%20at%20HWC.pdf" },
+    { "name": "Together for Short Lives: publications catalogue (categories of life-limiting conditions, core care pathway)", "year": "2021", "url": "https://www.togetherforshortlives.org.uk/app/uploads/2021/12/Publication-catalogue_2.pdf" }
+  ],
+  "videos": [
+    { "title": "Palliative care in heart failure and ICD deactivation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=palliative+care+heart+failure+ICD+deactivation+lecture", "kind": "search" },
+    { "title": "Opioids and symptom control in end-stage kidney disease", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opioids+renal+failure+palliative+care+kidney+supportive+care", "kind": "search" },
+    { "title": "Paediatric palliative care: principles and pain management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=paediatric+palliative+care+principles+pain+management+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Oxford Textbook of Palliative Medicine: sections on non-malignant disease (heart, lung, renal, liver, neurological) and on paediatric palliative medicine",
+    "Oxford Handbook of Palliative Care: chapters on non-malignant palliative care and paediatric palliative care",
+    "Murray SA et al. Illness trajectories and palliative care. BMJ 2005",
+    "Mitchell SL et al. The clinical course of advanced dementia. N Engl J Med 2009",
+    "Association for Paediatric Palliative Medicine Master Formulary (for paediatric doses)",
+    "Indian Primer of Palliative Care (IAPC): sections on non-cancer conditions and children"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How does palliative care in organ failure differ from palliative care in cancer?",
+      "framework": "Trajectory, prognostic uncertainty, overlap of disease-directed and palliative treatment, drug handling, service access; then what to do about it.",
+      "answer": [
+        "The trajectory differs: cancer usually shows a short, evident decline; organ failure runs for years with exacerbations, any of which may be fatal; frailty and dementia dwindle slowly.",
+        "Prognosis is therefore uncertain, so referral should be triggered by need: repeated admissions, symptoms at rest on optimal therapy, declining function.",
+        "Disease-directed drugs are also symptom drugs: diuretics, bronchodilators and lactulose are continued, unlike chemotherapy.",
+        "Planning is parallel: we treat the exacerbation actively and prepare for the possibility of death in the same admission.",
+        "Drug handling changes: no morphine in renal failure, reduced doses in liver failure, no NSAIDs in heart or kidney failure.",
+        "There are disease-specific decisions: ICD deactivation, NIV ceilings, dialysis withdrawal, tube feeding in dementia.",
+        "Access is poorer because services in India grew around cancer, which is why I would set triggers jointly with cardiology, nephrology and medicine."
+      ],
+      "pitfalls": ["Waiting for a clear prognosis before referral", "Stopping all disease-directed drugs on referral"],
+      "followups": ["Draw the three illness trajectories.", "Which tools identify these patients?", "How would you begin a heart failure palliative clinic?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 68-year-old man on maintenance haemodialysis for diabetic nephropathy, with metastatic prostate cancer and severe bone pain, is on morphine 10 mg four-hourly and is drowsy with jerky movements. He also says he wants to stop dialysis. How do you manage him?",
+      "framework": "Recognise opioid toxicity from metabolite accumulation; switch opioid; treat pain by other means; then address the dialysis decision properly.",
+      "answer": [
+        "Drowsiness with myoclonus on morphine in a dialysis patient is opioid toxicity from accumulation of morphine glucuronides until proved otherwise; I also check calcium, glucose, sepsis and uraemia.",
+        "I stop morphine and switch to an opioid without active renally cleared metabolites: fentanyl by SC infusion or patch once stable, or transdermal buprenorphine, at a reduced equianalgesic dose with fentanyl breakthrough doses.",
+        "For bone pain I add paracetamol, ask for single-fraction radiotherapy, and consider a short steroid course; I avoid NSAIDs unless he is anuric and near the end of life; gabapentin, if needed, at 100 mg after dialysis.",
+        "On dialysis, I explore why he wants to stop: pain, burden, depression, family finances. Uncontrolled pain and depression are treated first because they may change his view.",
+        "If his wish is settled and he has capacity, stopping dialysis is his right; I explain that death usually follows in about a week to ten days and what symptoms we will prevent.",
+        "I involve his nephrologist and family, document the decision and a DNAR discussion, and write anticipatory prescriptions adjusted for renal failure.",
+        "I plan the place of care and keep the option of isolated ultrafiltration if breathlessness from fluid overload becomes troublesome."
+      ],
+      "pitfalls": ["Reducing morphine instead of switching", "Using full-dose gabapentin or pregabalin", "Treating the dialysis request as a psychiatric symptom or accepting it without exploring"],
+      "followups": ["Which opioids are safe in renal failure and why?", "Is fentanyl removed by dialysis?", "What is conservative kidney management?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "The cardiology team refers a 72-year-old man with end-stage ischaemic cardiomyopathy, NYHA IV, with an ICD, on his fourth admission in six months. What can palliative care offer?",
+      "framework": "Symptoms, drugs, device, planning, family, coordination with cardiology.",
+      "answer": [
+        "I assess symptoms systematically: breathlessness, oedema, pain, fatigue, sleep, mood and appetite.",
+        "For congestion I work with cardiology on diuretic dosing, including IV or SC furosemide; for refractory dyspnoea I add low-dose oral morphine adjusted to his renal function, a fan and positioning.",
+        "I avoid NSAIDs and tricyclics, and review drugs: continue those helping symptoms, stop those aimed only at long-term prognosis as he declines.",
+        "I raise the ICD: its shocks will not prolong good-quality life in the terminal phase and can be painful, so we agree when shock therapy will be deactivated and record it.",
+        "I explore what he understands and wants: preferred place of care, readmission, ICU, CPR; and document a plan with the cardiologist.",
+        "I support the family: what to do in a crisis at home, a contact number, anticipatory medicines.",
+        "I arrange follow-up through home care or telephone and stay involved alongside cardiology; this is shared care."
+      ],
+      "pitfalls": ["Forgetting the ICD", "Taking over and stopping heart failure drugs wholesale", "NSAIDs for his pain"],
+      "followups": ["What is the evidence for palliative care in heart failure?", "How is an ICD deactivated in an emergency?", "Would you use home inotropes?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "The family of an 84-year-old woman with advanced dementia, bedbound and now refusing food, demands a feeding tube. The physician asks your opinion. What do you say?",
+      "framework": "Confirm stage and reversible causes; state evidence; explore the meaning of feeding; offer an alternative plan; handle disagreement.",
+      "answer": [
+        "I confirm that this is advanced dementia (FAST 7) and look for reversible causes of poor intake: oral thrush, dental pain, constipation, infection, sedating drugs, depression.",
+        "I explain the evidence: in advanced dementia, tube feeding has not been shown to prolong life, prevent aspiration, improve nutrition or heal pressure sores, and it brings restraints, infections and transfers to hospital.",
+        "I explore what feeding means to them: love, duty, fear of starving her; and I say plainly that loss of appetite is part of the disease, and that she is not suffering from hunger.",
+        "I offer the alternative: careful hand feeding of what she enjoys, in small amounts, upright, with good mouth care; taught to the family so that they continue to care for her through feeding.",
+        "I address pain and comfort, review drugs and agree a plan for infections and hospital admission.",
+        "If they still wish it after understanding this, a time-limited trial of nasogastric feeding with defined goals is preferable to conflict; I would not recommend a PEG.",
+        "I document the discussion and the plan, and offer follow-up."
+      ],
+      "pitfalls": ["Quoting evidence without acknowledging the family's meaning of food", "Calling it 'withdrawal of care'", "Agreeing to a PEG to end the conversation"],
+      "followups": ["How do you assess pain in a person with advanced dementia?", "What does Indian law say about withholding artificial nutrition?", "What is the Clinical Frailty Scale?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the principles of paediatric palliative care, and how does it differ from adult practice?",
+      "framework": "Definition, categories, differences (conditions, duration, development, family, dosing, decision-making), services.",
+      "answer": [
+        "WHO defines it as the active total care of the child's body, mind and spirit with support to the family, starting at diagnosis and continuing alongside disease-directed treatment.",
+        "Conditions fall into four categories: potentially curable but may fail; long intensive treatment with inevitable early death; progressive without cure; and non-progressive severe disability with complications.",
+        "Compared with adults, cancer is a minority; genetic, neurological and congenital conditions dominate, and care may last years.",
+        "The child is developing: assessment tools, communication and the understanding of death are age-dependent, and schooling and play are part of care.",
+        "The family is the unit of care: parents as decision-makers and caregivers, siblings, and a long bereavement.",
+        "Pharmacology differs: weight-based dosing, immature clearance in neonates and infants, limited formulations, no codeine or tramadol under 12.",
+        "Services need paediatricians, nurses trained in children's care, and links to home and school; in our setting I would build this jointly with paediatrics."
+      ],
+      "pitfalls": ["Treating children as small adults", "Quoting the withdrawn WHO 2012 two-step guideline as current"],
+      "followups": ["How do you assess pain in a 2-year-old and in a non-verbal child with cerebral palsy?", "What starting dose of oral morphine would you give a 20 kg child?", "How do you talk to a 7-year-old about dying?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 6-year-old, 18 kg child with relapsed neuroblastoma has severe bone pain. The parents fear morphine. Outline your management.",
+      "framework": "Assess, address fears, prescribe by weight with breakthrough and laxative, adjuncts, non-drug measures, family and home plan.",
+      "answer": [
+        "I assess the pain with a faces scale and the parents' report, examine for fracture or cord compression, and ask what the child and parents understand.",
+        "I address the fears directly: morphine given by mouth in the right dose relieves pain, does not cause addiction in this setting and does not shorten life.",
+        "Paediatric dosing: oral immediate-release morphine about 0.1-0.2 mg/kg every 4 hours, so roughly 2-3 mg for this child, with the same dose for breakthrough, titrated daily; I check the figure against a paediatric formulary and convert to a sustained-release form or infusion when stable.",
+        "I add regular paracetamol 15 mg/kg every 6 hours; NSAIDs only if platelets and renal function allow; a laxative from the first day.",
+        "For bone pain I request palliative radiotherapy and consider adjuvants with the oncologist; for procedures I use topical anaesthetic and avoid intramuscular injections.",
+        "Non-drug measures: parental presence, play, distraction, comfort positioning, and honest explanation in the child's own words.",
+        "I plan home care: written doses in millilitres with an oral syringe, a contact number, a plan for a pain crisis, and support for parents and siblings."
+      ],
+      "pitfalls": ["Using codeine or tramadol", "Prescribing 'as required' only", "Not giving the dose in millilitres of the actual preparation"],
+      "followups": ["How would you convert to a subcutaneous infusion?", "What would you do for neuropathic pain in this child?", "What if the child cannot swallow and you have no patches?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Our palliative clinic sees almost only cancer patients. Should it extend to non-cancer disease, and how would you do it without being overwhelmed?",
+      "framework": "Position, justification, phased approach by triggers, shared-care model, training, measurement.",
+      "answer": [
+        "Yes: the larger share of serious health-related suffering is non-malignant, and national policy treats palliative care as a service for all life-limiting illness.",
+        "I would not open the door all at once; I would start with one or two partner departments where need and willingness are greatest, for example nephrology for patients on or stopping dialysis and medicine for advanced COPD and heart failure.",
+        "We agree referral triggers: repeated admissions, refractory symptoms, decisions about dialysis, NIV or ICU.",
+        "The model is shared care: the parent team continues disease management; we add symptom control, communication and planning.",
+        "Capacity is protected by teaching primary palliative care to those teams through short courses and joint rounds, so that only complex patients need us.",
+        "I would prepare organ-failure prescribing guides for the wards, such as an opioid chart for renal and hepatic impairment.",
+        "I would audit referrals, symptom scores and admissions in the first year and use the data to argue for staff."
+      ],
+      "pitfalls": ["Saying no because of workload", "Promising to see everyone", "Ignoring the parent specialty"],
+      "followups": ["Which department would you approach first and why?", "What would your renal opioid chart contain?", "How would you include children?"]
+    }
+  ]
+}

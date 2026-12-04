@@ -1,0 +1,235 @@
+{
+  "id": "subspec-neonatal-emergencies",
+  "domain": "subspec",
+  "order": 7,
+  "title": "Neonatal surgical emergencies and the ex-premature infant",
+  "priority": "must",
+  "summary": "For each classic neonatal lesion know the pathophysiology that dictates timing, the one airway or ventilation trap, and the postoperative plan; and know who is at risk of postoperative apnoea and how long to monitor them.",
+  "highYield": [
+    "Tracheo-oesophageal fistula: the common type (Gross C, about 85%) is proximal oesophageal atresia with a distal fistula. The trap is gastric insufflation through the fistula: place the tube tip beyond the fistula but above the carina and keep airway pressures low.",
+    "About half of babies with oesophageal atresia have other anomalies (VACTERL); echocardiography before surgery identifies cardiac lesions and a right-sided aortic arch, which changes the side of thoracotomy.",
+    "Congenital diaphragmatic hernia is a physiological, not a surgical, emergency: stabilise pulmonary hypertension first, intubate without bag-mask ventilation, and ventilate gently (peak pressure 25 cmH2O or less, permissive hypercapnia, pre-ductal SpO2 85-95%).",
+    "Pyloric stenosis is a medical emergency: hypochloraemic, hypokalaemic metabolic alkalosis with paradoxical aciduria. Operate only after chloride is above about 100 mmol/L and bicarbonate below about 28-30 mmol/L.",
+    "Gastroschisis: no sac, to the right of the cord, usually isolated; omphalocele: midline with a sac and associated anomalies in more than half (cardiac, Beckwith-Wiedemann, trisomies). Both lose heat and fluid massively; tight closure causes abdominal compartment syndrome.",
+    "Necrotising enterocolitis: a septic, coagulopathic preterm baby; opioid-based anaesthesia, inotropes, blood products, often operated on in the NICU.",
+    "Meningomyelocele: closure within 24-72 hours, latex-free environment, careful positioning for intubation, Chiari II malformation with hydrocephalus and brainstem dysfunction.",
+    "Postoperative apnoea in ex-premature infants is inversely related to gestational and post-conceptional age and worsened by anaemia (haematocrit below 30%). Admit and monitor infants under 60 weeks post-conceptional age for at least 12 apnoea-free hours.",
+    "Oxygen in preterm babies: avoid hyperoxia (retinopathy) but targets of 85-89% increased mortality in the NeOProM trials; aim for about 91-95%."
+  ],
+  "deep": [
+    {
+      "h": "Tracheo-oesophageal fistula and oesophageal atresia",
+      "p": [
+        "Presentation is with polyhydramnios antenatally, then frothing, choking and cyanosis with feeds and a nasogastric tube that coils in the upper pouch; gas in the stomach confirms a distal fistula. Risk is graded by the Spitz classification: group I birth weight over 1500 g with no major cardiac disease, group II weight under 1500 g or major cardiac disease, group III both, with progressively lower survival. Pre-operative care: nurse head-up, continuous suction of the upper pouch with a Replogle tube, avoid bag-mask and CPAP, IV glucose-containing fluid, antibiotics, echo and renal ultrasound. Repair is urgent rather than immediate except in the preterm baby with respiratory distress syndrome, where ventilation through a large fistula can make the stomach the path of least resistance and emergency ligation or gastric decompression is needed."
+      ],
+      "list": [
+        "Induction: the traditional approach is inhalational or IV induction preserving spontaneous ventilation until the fistula is controlled; many centres now use muscle relaxation with gentle low-pressure ventilation once tube position is confirmed. State your method and why.",
+        "Rigid or flexible bronchoscopy by the surgeon at the start defines the level and number of fistulae and allows a Fogarty catheter to occlude a large one.",
+        "Tube position: advance into the right main bronchus then withdraw until bilateral air entry returns, bevel facing anteriorly so the posterior wall of the tube covers the fistula; confirm no gastric distension; fix securely and re-check after positioning.",
+        "Surgery: right thoracotomy in the left lateral position with extrapleural approach, or thoracoscopy, which adds carbon dioxide insufflation, hypercapnia and acidosis.",
+        "Intra-operative problems: sudden desaturation from lung retraction, tube migration into the fistula or bronchus, tracheal kinking, secretions or clot; ask the surgeon to release retraction and re-check the tube. An arterial line and good venous access are needed.",
+        "Analgesia: fentanyl, paracetamol, caudal-thoracic epidural catheter in expert hands or wound infiltration.",
+        "Postoperative: extubate if term, well and the anastomosis is not under tension; otherwise ventilate, with neck flexion maintained for a tight anastomosis. Mark the suction catheter so it stops short of the anastomosis; avoid re-intubation and mask ventilation where possible.",
+        "Late problems: tracheomalacia, anastomotic leak and stricture, gastro-oesophageal reflux, recurrent fistula, recurrent laryngeal nerve injury."
+      ]
+    },
+    {
+      "h": "Congenital diaphragmatic hernia",
+      "p": [
+        "Incidence is about 1 in 2500-3000 births; 85% are left posterolateral (Bochdalek). The problem is bilateral pulmonary hypoplasia with a reduced, abnormally muscularised pulmonary vascular bed, causing persistent pulmonary hypertension with right-to-left shunting, and often LV hypoplasia and dysfunction. Prognostic markers: observed to expected lung-to-head ratio, liver herniation, associated cardiac or chromosomal anomalies. The TOTAL trial (NEJM 2021) showed that fetoscopic endoluminal tracheal occlusion improved survival in severe isolated left-sided hernia, at the cost of more preterm birth.",
+        "The CDH EURO Consortium consensus (2015 update) sets the resuscitation and ventilation standard: immediate intubation at birth without bag-mask ventilation, a large-bore nasogastric tube on suction, pre-ductal saturation 80-95% in the delivery room and 85-95% thereafter, PaCO2 50-70 mmHg, peak inspiratory pressure 25 cmH2O or less with PEEP 3-5 cmH2O. The VICI trial (2016) found no significant difference between conventional ventilation and high-frequency oscillation as the initial mode for death or bronchopulmonary dysplasia, but conventional ventilation gave shorter ventilation and less need for ECMO, so it is the first choice. Inhaled nitric oxide, milrinone, prostaglandin E1 to keep the duct open and offload the right ventricle, and ECMO are escalation steps."
+      ],
+      "list": [
+        "Timing: repair after physiological stabilisation (commonly: mean arterial pressure normal for gestation, pre-ductal saturation 85-95% on FiO2 below 0.5, lactate below 3 mmol/L, urine output above 1 mL/kg/h), often at 2-7 days; repair is sometimes done in the NICU or on ECMO.",
+        "Anaesthesia: continue the NICU ventilator strategy and ventilator if possible; pre- and post-ductal saturation probes, arterial line (ideally right radial or umbilical with pre-ductal reference); opioid-relaxant technique with low-dose volatile; no nitrous oxide.",
+        "Avoid triggers of pulmonary hypertensive crisis: hypoxia, acidosis, hypothermia, light anaesthesia, high airway pressures.",
+        "Sudden deterioration: think contralateral pneumothorax first, then pulmonary hypertensive crisis, tube displacement or bleeding.",
+        "Do not try to expand the hypoplastic lung after reduction. Abdominal closure can raise intra-abdominal pressure: a patch or silo may be needed.",
+        "Thoracoscopic repair increases hypercapnia and acidosis and has a higher recurrence rate: reserve for stable babies.",
+        "Postoperative ventilation is routine."
+      ]
+    },
+    {
+      "h": "Hypertrophic pyloric stenosis",
+      "p": [
+        "Typically a first-born male at 2-8 weeks with non-bilious projectile vomiting. Loss of gastric hydrogen and chloride causes metabolic alkalosis; volume depletion drives aldosterone secretion, so the kidney retains sodium at the expense of potassium and then hydrogen ions, producing paradoxical aciduria and worsening alkalosis and hypokalaemia. Correction needs chloride and volume: boluses of 0.9% saline 10-20 mL/kg for shock, then 0.9% or 0.45% saline with 5% dextrose at about 1.5 times maintenance, adding potassium 10-20 mmol/L once urine flows. CSF alkalosis depresses respiratory drive and lags behind plasma correction, which is why uncorrected babies and those given opioids have postoperative apnoea."
+      ],
+      "list": [
+        "Fit for theatre when clinically hydrated with chloride above about 100 mmol/L, bicarbonate below 28-30 mmol/L, sodium above 135 mmol/L, potassium above 3.5 mmol/L and normal pH.",
+        "Full stomach despite fasting: aspirate the nasogastric or orogastric tube in supine, left and right lateral positions just before induction.",
+        "Induction: atropine optional; classical or modified rapid sequence with gentle mask ventilation (propofol and rocuronium or suxamethonium); inhalational induction after gastric emptying is used safely by some centres. Pre-oxygenate as well as a struggling infant allows.",
+        "Maintenance with sevoflurane or desflurane in air and oxygen; avoid opioids; paracetamol 15 mg/kg IV (dose-adjusted for age) and wound infiltration or rectus sheath or TAP block.",
+        "Open (Ramstedt) or laparoscopic pyloromyotomy lasts 20-40 minutes: choose the relaxant dose accordingly; sugammadex is useful.",
+        "Extubate fully awake; apnoea monitoring for 12-24 hours; continue glucose-containing fluid until feeding, as hypoglycaemia occurs."
+      ]
+    },
+    {
+      "h": "Abdominal wall defects and necrotising enterocolitis",
+      "table": {
+        "head": ["Feature", "Gastroschisis", "Omphalocele (exomphalos)"],
+        "rows": [
+          ["Defect", "Small, to the right of an intact umbilical cord, no sac; bowel exposed, thickened and inflamed", "Central, through the umbilical ring, covered by a sac (may rupture); may contain liver"],
+          ["Associations", "Young maternal age, prematurity and growth restriction; intestinal atresia in about 10-15%; other anomalies uncommon", "Cardiac defects, Beckwith-Wiedemann syndrome (macroglossia, hypoglycaemia, organomegaly), trisomies 13, 18 and 21, pentalogy of Cantrell, pulmonary hypoplasia with giant defects"],
+          ["Urgency", "Emergency coverage: fluid, heat and protein loss, bowel ischaemia", "Less urgent if the sac is intact: time to investigate (echo, karyotype, glucose)"],
+          ["Pre-operative care", "Bowel bag or cling film, nurse on the right side to avoid kinking the mesentery, large-bore gastric tube, fluids 2-4 times maintenance with boluses, antibiotics", "Protect the sac, gastric decompression, glucose monitoring"]
+        ]
+      },
+      "list": [
+        "Anaesthesia for closure: rapid sequence or modified induction after gastric aspiration, full relaxation, no nitrous oxide, aggressive warming, generous isotonic fluid and colloid or blood, glucose monitoring, arterial line for large defects.",
+        "Primary closure versus staged silo reduction: closure is too tight if peak airway pressure rises above about 25-30 cmH2O, intragastric or bladder pressure exceeds 20 mmHg, or there is loss of lower limb saturation trace, falling urine output or hypotension from caval compression. Tell the surgeon early.",
+        "Postoperative ventilation after tight primary closure; prolonged ileus needs parenteral nutrition via central access.",
+        "Necrotising enterocolitis: predominantly preterm, with feed intolerance, distension, bloody stools, pneumatosis intestinalis or portal venous gas (Bell staging); surgery for perforation or failure of medical therapy.",
+        "These babies have sepsis, DIC, thrombocytopenia, metabolic acidosis and are often on inotropes and high-frequency ventilation: transfer is hazardous, so laparotomy or peritoneal drain insertion in the NICU is common.",
+        "Technique: high-dose fentanyl with relaxant and minimal volatile; maintain the NICU ventilator settings; red cells, plasma and platelets available; large third-space losses; hourly glucose, calcium and gases; meticulous temperature control; avoid nitrous oxide."
+      ]
+    },
+    {
+      "h": "Meningomyelocele",
+      "list": [
+        "Failure of caudal neural tube closure; nearly all have a Chiari II malformation and most develop hydrocephalus needing a shunt. Brainstem compression can cause stridor from vocal cord palsy, central apnoea, bradycardia and swallowing dysfunction.",
+        "Early closure (within 24-72 hours) reduces infection. Prenatal repair (MOMS trial) reduces shunting and improves motor function at the price of prematurity and maternal morbidity.",
+        "Latex precautions from birth: these children are at high risk of sensitisation.",
+        "Intubation: supine with the defect protected in a foam doughnut or supported on rolls, or in the left lateral position; awake intubation is no longer favoured.",
+        "Prone surgery with bolsters leaving the abdomen free; blood loss is usually small but significant with large defects needing skin flaps; evaporative and CSF losses add to fluid needs.",
+        "Suxamethonium does not cause hyperkalaemia in these neonates; surgeons may request no relaxant for nerve stimulation.",
+        "Postoperative: nurse prone or lateral, apnoea monitoring, watch head circumference and fontanelle for hydrocephalus; analgesia with paracetamol and local infiltration, opioid sparingly."
+      ]
+    },
+    {
+      "h": "The premature and ex-premature infant",
+      "p": [
+        "Prematurity is birth before 37 weeks; post-conceptional (post-menstrual) age is gestational age plus postnatal age. Relevant comorbidity: respiratory distress syndrome and bronchopulmonary dysplasia (oxygen dependence, reactive airways, pulmonary hypertension), apnoea of prematurity, patent ductus arteriosus, intraventricular haemorrhage (fragile germinal matrix: avoid swings in blood pressure, carbon dioxide and osmolarity), retinopathy of prematurity, necrotising enterocolitis, anaemia, hypoglycaemia, hypocalcaemia and impaired thermoregulation.",
+        "Postoperative apnoea (pause longer than 15-20 seconds, or shorter with bradycardia or desaturation) is central, obstructive or mixed, and peaks in the first 12 hours but can occur up to 48 hours. The combined analysis by Cote (Anesthesiology 1995) of infants after hernia repair found risk fell below 1% (with 95% confidence) only at 54 weeks post-conceptional age for those born at 35 weeks and 56 weeks for those born at 32 weeks, and that anaemia was an independent risk factor. Practice therefore varies between 44 and 60 weeks; a conservative and defensible policy is overnight monitored admission under 60 weeks for ex-premature infants and under about 44-46 weeks for term infants.",
+        "Spinal anaesthesia without sedation reduces early apnoea: in the GAS trial early apnoea (within 30 minutes) was 1% after awake regional against 3% after GA, with no difference in overall apnoea to 12 hours and a failure rate for spinal of roughly one in five. IV caffeine 10 mg/kg reduces postoperative apnoea in small trials. Any sedation (ketamine, midazolam) removes the advantage of the spinal."
+      ],
+      "list": [
+        "Elective surgery such as hernia repair: balance incarceration risk against apnoea risk; many centres repair before discharge from NICU.",
+        "Keep saturation about 91-95% with the lowest FiO2; avoid hypocapnia and hyperoxia.",
+        "Glucose-containing maintenance fluid and regular glucose checks; maintain the neutral thermal environment.",
+        "Transfusion thresholds are higher in ventilated or oxygen-dependent preterm infants; use irradiated, CMV-safe, small-volume aliquots."
+      ]
+    }
+  ],
+  "pearls": [
+    "For each lesion, start with 'is this a surgical or a physiological emergency?': diaphragmatic hernia and pyloric stenosis are physiological.",
+    "Desaturation during fistula repair: ask the surgeon to stop retracting before you touch the tube.",
+    "Deterioration in a diaphragmatic hernia baby: contralateral pneumothorax until excluded.",
+    "Paradoxical aciduria is the favourite pyloric stenosis question: sodium is conserved in exchange for hydrogen once potassium is depleted.",
+    "A spinal with sedation is not a spinal for apnoea purposes."
+  ],
+  "guidelines": [
+    { "name": "CDH EURO Consortium Consensus: Standardized postnatal management of infants with congenital diaphragmatic hernia, 2015 update", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/27077664/" },
+    { "name": "ESAIC guideline: Pre-operative fasting in children", "year": "2022", "url": "https://esaic.org/guideline/pre-operative-fasting-in-children/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for tracheo-oesophageal fistula repair", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+tracheoesophageal+fistula+repair+neonate", "kind": "search" },
+    { "title": "Anaesthesia for congenital diaphragmatic hernia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anesthesia+congenital+diaphragmatic+hernia+neonate+lecture", "kind": "search" },
+    { "title": "Anaesthesia for pyloric stenosis", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+pyloric+stenosis+pyloromyotomy", "kind": "search" }
+  ],
+  "reading": [
+    "Smith's Anesthesia for Infants and Children: chapters on neonatal surgical emergencies and anesthesia for the premature infant",
+    "Gregory's Pediatric Anesthesia: chapter on anesthesia for general, urologic and neonatal surgery",
+    "Cote CJ et al. Postoperative apnea in former preterm infants after inguinal herniorrhaphy: a combined analysis. Anesthesiology 1995",
+    "Davidson AJ et al. Apnea after awake regional and general anesthesia in infants (GAS secondary outcome). Anesthesiology 2015",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on tracheo-oesophageal fistula, congenital diaphragmatic hernia and pyloric stenosis",
+    "BJA Education: articles on anaesthesia for neonatal emergency laparotomy and on the ex-premature infant"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 2.4 kg term neonate, day 2 of life, with oesophageal atresia and a distal tracheo-oesophageal fistula is listed for repair. Describe your anaesthetic.",
+      "framework": "Pre-operative assessment and risk grouping, the airway plan, intra-operative problems, postoperative plan.",
+      "answer": [
+        "Pre-operatively I confirm the type, look for VACTERL anomalies, review the echo for cardiac disease and arch side, check gases, glucose, haemoglobin and crossmatch, and make sure the Replogle tube is on suction and the baby is head-up.",
+        "In theatre: warm environment, monitoring including pre-ductal saturation, atropine available, suction the pouch.",
+        "My airway plan avoids gastric insufflation: IV or inhalational induction, keeping spontaneous breathing or using minimal pressures; surgeon performs bronchoscopy to define the fistula; I then intubate, advance into the right bronchus and withdraw until both lungs ventilate, with the bevel anterior, and confirm that the stomach does not distend.",
+        "Once position is confirmed I give a relaxant and ventilate with low pressures; arterial line and second cannula.",
+        "Left lateral position for right thoracotomy: I re-check the tube, expect desaturation with lung retraction and ask the surgeon to release if it persists; I watch for tube obstruction by secretions or blood.",
+        "Analgesia with fentanyl 2-5 micrograms/kg in increments, paracetamol and surgeon-placed local infiltration or a paravertebral catheter.",
+        "If the baby is well and the anastomosis is not under tension I extubate awake; otherwise I transfer ventilated to NICU with neck flexion and a marked suction catheter.",
+        "I hand over the specific instruction to avoid blind re-intubation and vigorous mask ventilation."
+      ],
+      "pitfalls": [
+        "Vigorous bag-mask ventilation at induction.",
+        "Not having a plan for a fistula at the carina where the tube cannot be placed beyond it."
+      ],
+      "followups": [
+        "The stomach distends and ventilation becomes impossible: what are your options?",
+        "How does a thoracoscopic repair change your management?",
+        "What is the Spitz classification?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 5-week-old boy with pyloric stenosis has sodium 131, potassium 3.0, chloride 86 and bicarbonate 36 mmol/L. The surgeon wants to operate this afternoon. What do you say and do?",
+      "framework": "Not a surgical emergency, explain the derangement, resuscitation plan and targets, then the anaesthetic.",
+      "answer": [
+        "I tell the surgeon that pyloromyotomy is never an emergency and that operating with this alkalosis risks postoperative apnoea and arrhythmia; we will operate when the chemistry is corrected, usually in 24-48 hours.",
+        "The picture is hypochloraemic hypokalaemic metabolic alkalosis with hyponatraemia from vomiting and volume depletion.",
+        "Resuscitation: saline bolus 20 mL/kg if shocked, then 0.9% or 0.45% saline with 5% dextrose at 1.5 times maintenance, potassium chloride added once passing urine; nasogastric tube on free drainage with losses replaced; repeat electrolytes 6-12 hourly.",
+        "Targets: chloride above 100, bicarbonate below 30 (ideally 28), potassium above 3.5, sodium above 135 mmol/L, good urine output.",
+        "On the day: aspirate the stomach in three positions, pre-oxygenate, modified rapid sequence induction with propofol and rocuronium and gentle ventilation, tube secured.",
+        "Sevoflurane in air and oxygen, no opioid, paracetamol and local anaesthetic to the wound.",
+        "Reverse fully (sugammadex), extubate awake, apnoea and saturation monitoring overnight, glucose-containing fluid until feeds are established."
+      ],
+      "pitfalls": [
+        "Agreeing to proceed with bicarbonate of 36.",
+        "Giving fentanyl or morphine."
+      ],
+      "followups": [
+        "Explain paradoxical aciduria.",
+        "Why is the baby at risk of apnoea after surgery?",
+        "Would you do an inhalational induction?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How is the modern management of congenital diaphragmatic hernia different from what you were taught as a student?",
+      "framework": "Shift from emergency surgery to stabilisation, gentle ventilation evidence, adjuncts, timing and anaesthetic consequences.",
+      "answer": [
+        "It was once treated as a surgical emergency to decompress the chest; we now understand that the lung is hypoplastic with pulmonary hypertension and that repair does not improve gas exchange acutely.",
+        "The standard is delayed repair after stabilisation, following the CDH EURO Consortium protocol.",
+        "Gentle ventilation: peak pressure 25 cmH2O or less, PEEP 3-5, permissive hypercapnia with PaCO2 50-70 mmHg and pre-ductal saturation 85-95%, accepting lower post-ductal values; this has improved survival by reducing barotrauma.",
+        "Conventional ventilation is first-line after the VICI trial; oscillation is rescue therapy.",
+        "Pulmonary hypertension is treated with inhaled nitric oxide, milrinone, sildenafil and prostaglandin to keep the duct open; ECMO for refractory cases.",
+        "Antenatally, lung-to-head ratio stratifies severity and FETO improves survival in severe left-sided cases (TOTAL trial).",
+        "For the anaesthetist this means bringing NICU care into theatre or operating in the NICU: same ventilator and targets, opioid-relaxant technique, no nitrous oxide, readiness for pneumothorax and pulmonary hypertensive crisis."
+      ],
+      "pitfalls": [
+        "Saying the aim is to expand the ipsilateral lung.",
+        "Hyperventilating to treat pulmonary hypertension."
+      ],
+      "followups": [
+        "How do you manage a pulmonary hypertensive crisis on the table?",
+        "Why measure pre- and post-ductal saturation?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A baby born at 30 weeks, now 8 weeks old and 2.6 kg, is listed as a day case for bilateral inguinal hernia repair. What are your concerns and how will you proceed?",
+      "framework": "Calculate post-conceptional age, apnoea risk and other prematurity issues, technique options with evidence, postoperative disposition.",
+      "answer": [
+        "Post-conceptional age is 38 weeks: this is a high-risk ex-premature infant and cannot be a day case.",
+        "I assess for bronchopulmonary dysplasia and oxygen requirement, previous apnoeas and caffeine therapy, cardiac lesions, intraventricular haemorrhage, and check haemoglobin, since haematocrit below 30% increases apnoea risk.",
+        "I schedule the baby first on the list in a centre with neonatal back-up, with glucose-containing fluid during fasting.",
+        "Options: awake spinal with hyperbaric bupivacaine 0.5% about 1 mg/kg (0.2 mL/kg), with or without caudal supplementation, which reduces early apnoea and avoids airway instrumentation; or GA with sevoflurane or desflurane, a caudal or ilioinguinal block, no opioid and no long-acting sedative.",
+        "For bilateral repair the 60-90 minute duration of a spinal may be marginal, so I agree timing with the surgeon and have GA ready; the failure rate of awake spinal is appreciable.",
+        "I would give IV caffeine 10 mg/kg if not already on it.",
+        "Postoperatively: monitored bed with apnoea and saturation monitoring for at least 12 apnoea-free hours, and discharge only after that."
+      ],
+      "pitfalls": [
+        "Accepting day-case listing.",
+        "Giving sedation to supplement a spinal and then claiming reduced apnoea risk."
+      ],
+      "followups": [
+        "What did the GAS study show about apnoea?",
+        "At what age would you accept this infant as a day case?",
+        "What saturation would you target and why?"
+      ]
+    }
+  ]
+}

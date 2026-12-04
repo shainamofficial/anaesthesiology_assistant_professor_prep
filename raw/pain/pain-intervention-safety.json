@@ -1,0 +1,276 @@
+{
+  "id": "pain-intervention-safety",
+  "domain": "pain",
+  "order": 29,
+  "title": "Safety in pain interventions: antithrombotics, radiation, contrast, steroids, infection, LAST, sedation and consent",
+  "priority": "must",
+  "summary": "Run a safe procedure list: stratify bleeding risk by the ASRA interventional pain guideline, protect staff and patients from radiation within AERB and ICRP limits, handle contrast allergy without resorting to gadolinium, dose steroids rationally, prevent infection, treat local anaesthetic toxicity, sedate lightly and consent properly.",
+  "highYield": [
+    "**Antithrombotics for pain procedures**: the current document is the **ASRA-led multisociety guideline, second edition (Narouze et al., RAPM 2018)**. The separate ASRA regional anaesthesia guideline is now in its **fifth edition (2025)**, which re-labels anticoagulant doses as 'low' and 'high' rather than prophylactic and therapeutic. No third edition of the pain guideline was listed on the ASRA site at the time of writing.",
+    "Procedures are stratified **low, intermediate, high** bleeding risk. **High**: spinal cord stimulator trial and implant, DRG stimulation, intrathecal catheter and pump, vertebral augmentation, percutaneous decompression, epiduroscopy. **Intermediate**: interlaminar and transforaminal epidurals, cervical facet blocks and RF, intradiscal procedures, sympathetic and visceral plexus blocks, trigeminal and sphenopalatine ganglion procedures. **Low**: peripheral nerve blocks, joint and musculoskeletal injections, trigger points, sacroiliac joint, thoracic and lumbar facet blocks and RF, peripheral nerve stimulation.",
+    "Patients at high bleeding risk (old age, renal or liver disease, bleeding history, multiple antithrombotics) move **up one category**.",
+    "Key intervals for intermediate and high-risk procedures (ASRA 2018): **clopidogrel 7 days, prasugrel 7-10 days, ticagrelor 5 days, warfarin 5 days with normal INR, apixaban and rivaroxaban 3 days, dabigatran 4 days (5-6 with renal impairment), prophylactic LMWH 12 h, therapeutic LMWH 24 h, IV heparin 6 h**; aspirin for primary prevention stopped 6 days before high-risk procedures; restart generally at 24 h. Always decide jointly with the prescribing physician.",
+    "**ALARA**: time, distance (inverse square law), shielding. Scatter from the patient is the main source of staff dose: keep the **X-ray tube under the table and the image intensifier close to the patient**; in lateral views stand on the detector side.",
+    "**Dose limits**: ICRP: 20 mSv/year averaged over 5 years, no more than 50 mSv in one year; lens 20 mSv/year (2011 revision); public 1 mSv/year. **AERB (India)**: 20 mSv/year averaged over 5 consecutive years and **no more than 30 mSv in any single year**; lens currently listed at 150 mSv/year; pregnant worker: embryo or fetus dose not to exceed 1 mSv after declaration.",
+    "**Contrast**: use non-ionic low- or iso-osmolar iodinated agents approved for intrathecal use (iohexol, iopamidol) for neuraxial work. **Gadolinium is not a safe substitute near the neuraxis**: inadvertent intrathecal injection can cause encephalopathy, seizures and death (ASRA practice advisory 2021).",
+    "**Steroids**: use the lowest effective dose (for epidurals methylprednisolone or triamcinolone 40 mg is as effective as 80 mg; dexamethasone 4-10 mg), no routine 'series of three', and space injections; expect hyperglycaemia for days in diabetics and HPA suppression for weeks.",
+    "**Infection**: chlorhexidine in alcohol skin preparation, mask, cap, sterile gloves, sterile probe cover and gel; single-dose vials; full surgical asepsis and antibiotic prophylaxis for implants (ASRA infection control guideline 2025).",
+    "**LAST**: 20% lipid emulsion **1.5 mL/kg bolus then 0.25 mL/kg/min** (if over 70 kg: 100 mL bolus then 200-250 mL over 15-20 min); maximum about 12 mL/kg; adrenaline in small doses (1 microgram/kg or less); avoid vasopressin, calcium channel blockers, beta blockers and lidocaine."
+  ],
+  "deep": [
+    {
+      "h": "ASRA interventional pain antithrombotic guidance: why a separate guideline",
+      "list": [
+        "Pain procedures differ from perioperative regional anaesthesia: larger needles and leads, repeated epidural access, cervical and thoracic levels with narrow canals, patients who are older with spinal stenosis and scarring, frequent NSAID, SSRI and herbal medication use, and elective timing. Epidural haematomas have occurred in pain patients who were compliant with the regional guideline, particularly on aspirin or NSAIDs.",
+        "The first edition (2015) and second edition (2018) were issued by ASRA with ESRA, AAPM, INS, NANS and WIP. The second edition aligned low and intermediate categories more closely with the regional guideline and refined the high-risk category.",
+        "**Principles**: stratify the procedure, stratify the patient, weigh thrombotic risk of stopping against bleeding risk of continuing, involve the cardiologist, neurologist or haematologist, document shared decision-making, and monitor neurologically afterwards.",
+        "Never stop dual antiplatelet therapy within the mandatory period after coronary stenting for an elective pain procedure; postpone or choose a low-risk alternative.",
+        "The **fifth edition of the regional anaesthesia guideline** (Kopp et al., RAPM 2025) is the companion document: condensed, with 'low-dose' and 'high-dose' categories defined by drug and dose rather than indication, and drug-level thresholds as an option for DOACs and LMWH. Until the pain guideline is updated, many clinicians apply the 2018 pain document for stratification and consult the 2025 regional document for drug-specific detail; say you would check the ASRA Coags application for the current intervals."
+      ]
+    },
+    {
+      "h": "Drug intervals (ASRA pain guideline, second edition 2018)",
+      "table": {
+        "head": ["Drug", "Low-risk procedure", "Intermediate / high-risk procedure", "Restart"],
+        "rows": [
+          ["Aspirin", "Continue", "Intermediate: shared decision, generally continue for secondary prevention. High: primary prevention stop 6 days; secondary prevention shared decision", "24 h"],
+          ["Non-aspirin NSAIDs", "Continue", "Consider stopping for 5 half-lives before high-risk procedures (ibuprofen and diclofenac about 1 day, naproxen about 4 days, piroxicam about 10 days)", "24 h"],
+          ["Clopidogrel", "Continue (shared decision)", "Stop 7 days", "12-24 h"],
+          ["Prasugrel", "Continue (shared decision)", "Stop 7-10 days", "24 h"],
+          ["Ticagrelor", "Continue (shared decision)", "Stop 5 days", "24 h"],
+          ["Warfarin", "INR 3.0 or less acceptable (shared decision)", "Stop 5 days and confirm INR is normal (1.2 or less)", "6-24 h"],
+          ["Dabigatran", "Shared decision (about 2 half-lives)", "Stop 4 days; 5-6 days with impaired renal function", "24 h"],
+          ["Rivaroxaban, apixaban, edoxaban", "Shared decision (about 2 half-lives)", "Stop 3 days", "24 h"],
+          ["LMWH prophylactic", "12 h", "12 h", "At least 4 h after low-risk, 12-24 h after higher-risk procedures"],
+          ["LMWH therapeutic", "24 h", "24 h", "As above"],
+          ["IV unfractionated heparin", "6 h", "6 h (check aPTT)", "At least 2 h, later after high-risk"],
+          ["Fondaparinux", "Shared decision", "Stop 4 days", "24 h"]
+        ]
+      },
+      "p": [
+        "Also consider: SSRIs and SNRIs (impair platelet serotonin uptake; consider stopping before high-risk procedures in patients with other bleeding risk factors, with a psychiatric opinion), and herbal agents (garlic, ginkgo, ginseng, fish oil, high-dose vitamin E). Bridging with LMWH is individualised for high thrombotic risk. These figures are from the 2018 edition as generally taught; verify against the current ASRA resource before the interview and at the bedside."
+      ]
+    },
+    {
+      "h": "Radiation protection",
+      "list": [
+        "**Effects**: **deterministic (tissue reactions)** have a threshold and severity rises with dose: skin erythema at about 2 Gy, epilation, cataract (ICRP 2011 lowered the lens threshold to about 0.5 Gy). **Stochastic** effects (cancer, heritable effects) have no threshold; probability rises with dose (linear no-threshold model).",
+        "**ALARA** (as low as reasonably achievable) through **time** (short taps, pulsed fluoroscopy, last-image hold, plan before screening), **distance** (dose falls with the square of distance; stepping back from 0.5 m to 1 m quarters the dose; use extension tubing) and **shielding** (lead apron 0.25-0.5 mm lead equivalent, the thicker attenuating well over 90% of scattered radiation at fluoroscopic energies; thyroid collar; leaded glasses; table skirts and mobile shields).",
+        "**Geometry**: tube below the table, detector as close to the patient as possible, patient as far from the tube as possible; collimate tightly; avoid magnification and steep oblique angles; in lateral projection stand on the image-intensifier side because backscatter is highest on the tube side; keep hands out of the beam; do not rely on lead gloves in the primary beam (automatic exposure control increases output).",
+        "**Monitoring**: personal dosimeters (TLD badge under the apron at chest level, a second at collar level outside the apron where provided), read quarterly; records retained.",
+        "**Limits**: see high-yield. Apprentices and students 16-18 years: 6 mSv/year. Extremities and skin: 500 mSv/year. In India, AERB also sets the cumulative block limit of 100 mSv in 5 years.",
+        "**Pregnancy**: staff should declare pregnancy; the fetal dose limit thereafter is 1 mSv, usually achievable with an abdominal dosimeter, wrap-around apron and reassignment from high-volume lists if desired; exclude pregnancy in patients of child-bearing age before fluoroscopy.",
+        "**Regulation in India**: every C-arm must be type-approved and licensed with AERB through the **eLORA** portal, with a nominated radiological safety officer, layout approval, quality assurance testing and personnel monitoring. **Ultrasound machines** must be registered under the **PCPNDT Act** even when used only for nerve blocks, with the required record-keeping."
+      ]
+    },
+    {
+      "h": "Contrast media",
+      "list": [
+        "**Why use contrast**: confirms epidural, intra-articular or perineural position, and detects intravascular, intrathecal, subdural and intradiscal placement. Real-time injection (and digital subtraction for transforaminal work) is more sensitive than aspiration.",
+        "**Agents**: non-ionic low-osmolar (iohexol, iopamidol) or iso-osmolar (iodixanol). Only preparations labelled for intrathecal use should be used near the neuraxis; **ionic contrast is contraindicated intrathecally** (seizures, myoclonus, death).",
+        "**Hypersensitivity reactions**: immediate (within 1 h; mild urticaria to anaphylaxis) and delayed (rash days later). Risk factors: previous contrast reaction (the strongest), asthma, atopy. **Shellfish or povidone-iodine allergy is not a contraindication**; iodine is not an allergen.",
+        "**Previous reaction**: avoid contrast if the procedure allows (ultrasound guidance, non-contrast confirmation for low-risk targets); switch to a different agent; premedicate (a widely published regimen is prednisone 50 mg orally at 13, 7 and 1 hour before plus an antihistamine at 1 hour), accepting that breakthrough reactions occur; be equipped to treat anaphylaxis.",
+        "**Gadolinium-based agents** were adopted as substitutes in iodinated contrast allergy, but they are poorly radio-opaque and **neurotoxic if they reach the CSF**: case reports describe encephalopathy, seizures, coma and death after inadvertent intrathecal injection. The **ASRA 2021 practice advisory** concludes that risk of a hypersensitivity reaction to iodinated contrast in pain procedures is very low, that premedication and alternative strategies are preferable, and that gadolinium should be avoided or used with great caution for neuraxial procedures.",
+        "**Renal**: volumes used in pain procedures (a few millilitres) are rarely nephrotoxic; metformin need not be stopped for such doses unless given intra-arterially in significant renal impairment.",
+        "A 2022 global shortage of iodinated contrast prompted ASRA recommendations on conserving contrast (multi-patient aliquoting under sterile pharmacy conditions, prioritising high-risk procedures)."
+      ]
+    },
+    {
+      "h": "Corticosteroid dose, frequency and systemic effects",
+      "list": [
+        "**No steroid is licensed for epidural use**; all carry the 2014 FDA class warning. Choose **non-particulate dexamethasone** for transforaminal and cervical work (see the low back pain topic).",
+        "**Dose**: trials comparing epidural methylprednisolone or triamcinolone 40 mg with 80 mg show no advantage of the higher dose; dexamethasone 4 mg appears as effective as 8-12 mg for transforaminal injection. Typical single doses: methylprednisolone acetate or triamcinolone 40-80 mg, betamethasone 6-12 mg, dexamethasone 4-10 mg. Large joints 40 mg triamcinolone or less; small joints proportionately less.",
+        "**Frequency**: repeat only if the previous injection gave meaningful benefit; allow at least 2-3 weeks between epidurals to judge effect; a common ceiling is three to four injections per region per year, which is convention, not evidence. Count the cumulative dose from all prescribers and sites.",
+        "**Systemic effects**: HPA axis suppression for about 1-4 weeks after a single depot injection (longer with repeated or higher doses); hyperglycaemia in diabetics peaking in the first 1-3 days and lasting up to a week or more (warn patients, increase monitoring); facial flushing, insomnia, mood change, fluid retention, hypertension, menstrual irregularity; reduced bone mineral density with repeated injections, especially in post-menopausal women; Cushingoid features with frequent dosing or with CYP3A4 inhibitors such as ritonavir (triamcinolone interaction); immunosuppression.",
+        "**Local effects**: fat atrophy and skin depigmentation (superficial injections, especially with triamcinolone), tendon rupture, post-injection flare, cartilage loss with repeated intra-articular injection (McAlindon, JAMA 2017: 3-monthly triamcinolone for 2 years increased cartilage volume loss without better pain than saline).",
+        "**Timing around surgery and vaccination**: intra-articular steroid within about 3 months before joint replacement is associated with higher prosthetic infection rates and is avoided; the effect on vaccine response is uncertain, and many separate elective steroid injections from vaccination by one to two weeks.",
+        "ASRA with partner societies published a series of steroid practice guidelines in 2024-2025 covering sympathetic and peripheral blocks and trigger points (little evidence for adding steroid), joints and soft tissue, and neuraxial use."
+      ]
+    },
+    {
+      "h": "Infection prevention",
+      "list": [
+        "Serious infections (epidural abscess, meningitis, discitis, septic arthritis) are rare but devastating. The 2012 United States outbreak of fungal meningitis from contaminated compounded preservative-free methylprednisolone caused several hundred cases and many deaths: the lesson is to use licensed, single-dose products from reliable sources.",
+        "**Standard for all injections**: hand hygiene, removal of jewellery, surgical mask and cap, sterile gloves, skin preparation with **2% chlorhexidine in 70% alcohol** allowed to dry (keep chlorhexidine away from needles and neuraxial drugs because of neurotoxicity), sterile drape, no-touch technique, **single-dose vials, one needle and one syringe per patient**, drugs drawn up immediately before use.",
+        "**Ultrasound**: sterile probe cover and single-use sterile gel for all percutaneous procedures; probe decontamination between patients.",
+        "**Implants (SCS, pumps) and discography**: operating-theatre conditions, full gown and double gloves, weight-based antibiotic prophylaxis (cefazolin within 60 minutes of incision; vancomycin or clindamycin for beta-lactam allergy or MRSA carriers), limited traffic, good haemostasis, occlusive dressings. Routine antibiotics are not indicated for simple injections.",
+        "**Patient factors**: defer in systemic or local infection; optimise glucose; caution in immunosuppression, including biologics and chemotherapy nadirs.",
+        "The **ASRA 2025 consensus infection control guideline** for regional anaesthesia and pain medicine consolidates these recommendations.",
+        "Recognise infection early: fever, new back pain, neurological change after a neuraxial procedure need urgent MRI with contrast and inflammatory markers."
+      ]
+    },
+    {
+      "h": "Local anaesthetic systemic toxicity and other acute emergencies",
+      "list": [
+        "**Prevention**: lowest effective dose, awareness of total dose across multiple injection sites, aspiration, incremental injection, image guidance, vasoconstrictor marker where appropriate; extra caution in the elderly, low body mass, cardiac, hepatic and renal disease.",
+        "**Features**: perioral numbness, tinnitus, metallic taste, agitation, seizures, then coma; arrhythmias, conduction block, hypotension, cardiac arrest; may present atypically with isolated cardiovascular collapse; onset may be delayed.",
+        "**Management (ASRA checklist 2020)**: stop injection, call for help and the lipid rescue kit, 100% oxygen and airway control, treat seizures with benzodiazepine; **20% lipid emulsion**: over 70 kg give 100 mL bolus over 2-3 minutes then 200-250 mL over 15-20 minutes; under 70 kg 1.5 mL/kg bolus then 0.25 mL/kg/min; repeat bolus or double infusion if unstable; continue for at least 15 minutes after stability; maximum about 12 mL/kg. CPR with **adrenaline boluses of 1 microgram/kg or less**; amiodarone for arrhythmia; **avoid vasopressin, calcium channel blockers, beta blockers and local anaesthetics**; avoid large propofol doses. Prolonged monitoring; consider cardiopulmonary bypass or ECMO if refractory.",
+        "**Other emergencies to drill**: vasovagal syncope (commonest; position supine, legs raised, atropine if needed), high spinal or subdural block, anaphylaxis (adrenaline 0.5 mg IM), pneumothorax, intravascular steroid with neurological deficit, hypotension after sympathetic or coeliac block, seizure after stellate block.",
+        "The procedure room must have oxygen, suction, airway equipment, defibrillator, emergency drugs including lipid emulsion, and staff trained in resuscitation."
+      ]
+    },
+    {
+      "h": "Sedation, monitoring, consent and checklists",
+      "list": [
+        "**Sedation**: most pain procedures need only local anaesthesia with reassurance. For neuraxial and cervical procedures the patient should remain **responsive and able to report paraesthesia or pain** (Rathmell 2015 safeguards; ASA statements on anaesthetic care during interventional pain procedures); deep sedation or GA is reserved for specific indications (children, uncooperative patients, balloon compression, some RF lesions) with full anaesthesia standards. Sedation also invalidates diagnostic blocks by confounding pain reports.",
+        "**Monitoring**: pulse oximetry, ECG and blood pressure for any neuraxial, sympathetic, head and neck or sedated procedure; IV access for these; fasting as per sedation guidelines; recovery area observation with documented discharge criteria and an escort.",
+        "**Consent**: an explained, documented, procedure-specific process covering nature and purpose, expected benefit including the chance of no benefit, alternatives including no treatment, common and serious risks (bleeding, infection, nerve injury, dural puncture, steroid effects, and for transforaminal or cervical procedures paralysis and stroke), off-label use of epidural steroids, and sedation. The Indian reference case is **Samira Kohli v Dr Prabha Manchanda (Supreme Court, 2008)**: consent must be 'real', specific to the procedure, with adequate information; internationally, **Montgomery v Lanarkshire (UK Supreme Court, 2015)** set the patient-centred materiality standard. Consent in the patient's language, with an interpreter and witness where needed.",
+        "**Checklists and time-out**: correct patient, procedure, side and level (use imaging to count levels; wrong-side and wrong-level blocks are the commonest preventable errors: 'stop before you block'), allergies, antithrombotics, diabetes and steroid plan, pregnancy, implanted devices, equipment and emergency drugs.",
+        "**After-care**: written instructions about expected numbness, when to seek help (new weakness, bladder dysfunction, fever, severe headache, swelling), glucose monitoring, driving, and a contact number; pain diary for diagnostic blocks."
+      ]
+    }
+  ],
+  "pearls": [
+    "There are two ASRA antithrombotic documents: regional anaesthesia (fifth edition, 2025) and interventional pain (second edition, 2018). Say which you are quoting.",
+    "Thoracic and lumbar facet procedures are low risk; cervical facet procedures are intermediate; SCS is high risk.",
+    "Scatter is highest on the X-ray tube side: in a lateral view stand next to the image intensifier.",
+    "AERB allows a maximum of 30 mSv in any one year (ICRP allows 50), with the same 100 mSv per 5-year block.",
+    "'Seafood allergy' does not predict contrast reaction, and gadolinium is not a safe neuraxial alternative.",
+    "Epidural steroid 40 mg is as good as 80 mg; warn every diabetic about glucose for a week.",
+    "For LAST: lipid early, small-dose adrenaline, no vasopressin.",
+    "An ultrasound machine used only for nerve blocks still needs PCPNDT registration in India."
+  ],
+  "guidelines": [
+    { "name": "ASRA, ESRA, AAPM, INS, NANS, WIP: Interventional spine and pain procedures in patients on antiplatelet and anticoagulant medications, second edition (Narouze et al.)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29278603/" },
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, evidence-based guidelines, fifth edition (Kopp et al.)", "year": "2025", "url": "https://rapm.bmj.com/content/early/2025/01/21/rapm-2024-105766" },
+    { "name": "Atomic Energy Regulatory Board (India): Radiation protection principle and dose limits", "year": "current", "url": "https://www.aerb.gov.in/english/radiation-protection-principle" },
+    { "name": "ASRA Pain Medicine practice advisory: Use of gadolinium-based contrast agents in interventional pain procedures", "year": "2021", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2021/03/26/practice-advisory-use-of-gadolinium-based-contrast-agents-in-interventional-pain-procedures" },
+    { "name": "ASRA Pain Medicine consensus practice infection control guidelines for regional anesthesia and pain medicine", "year": "2025", "url": "https://rapm.bmj.com/content/early/2025/07/17/rapm-2024-105651" },
+    { "name": "ASRA: Checklist for treatment of local anesthetic systemic toxicity", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity" },
+    { "name": "Rathmell JP et al. Safeguards to prevent neurologic complications after epidural steroid injections (Anesthesiology)", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25668411/" },
+    { "name": "ASRA Pain Medicine guidelines index (steroid guidelines 2024-2025, contrast shortage recommendations 2022)", "year": "2026", "url": "https://asra.com/guidelines-articles/guidelines" }
+  ],
+  "videos": [
+    { "title": "Radiation safety for fluoroscopy in pain procedures, ALARA (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=radiation+safety+fluoroscopy+C-arm+interventional+pain+ALARA+scatter", "kind": "search" },
+    { "title": "ASRA anticoagulation guidelines for interventional pain procedures explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ASRA+anticoagulation+guidelines+interventional+pain+procedures+risk+stratification", "kind": "search" },
+    { "title": "Local anaesthetic systemic toxicity management, lipid emulsion (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=local+anesthetic+systemic+toxicity+management+ASRA+checklist+lipid+emulsion", "kind": "search" }
+  ],
+  "reading": [
+    "Narouze S et al. Interventional spine and pain procedures in patients on antiplatelet and anticoagulant medications (second edition). Reg Anesth Pain Med 2018 (PDF hosted by ESRA)",
+    "Kopp SL et al. ASRA regional anaesthesia antithrombotic guidelines, fifth edition. Reg Anesth Pain Med 2025",
+    "AERB safety codes and the e-LORA guidance for diagnostic X-ray equipment (aerb.gov.in)",
+    "ICRP Publication 103 (2007 recommendations) and ICRP Statement on Tissue Reactions (2011)",
+    "BJA Education: articles on radiation safety for anaesthetists and on local anaesthetic systemic toxicity; Miller's Anesthesia: chapter on chronic pain interventions and on local anaesthetics"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 66-year-old man with a drug-eluting coronary stent placed 4 months ago, on aspirin and ticagrelor, is referred for a lumbar interlaminar epidural steroid injection for sciatica. How do you proceed?",
+      "framework": "Classify procedure and patient, state the rule, weigh thrombotic risk, give the decision and alternatives, document.",
+      "answer": [
+        "A lumbar interlaminar epidural is an intermediate bleeding-risk procedure under the ASRA interventional pain guideline, second edition.",
+        "For intermediate-risk procedures ticagrelor should be stopped for 5 days; aspirin for secondary prevention is generally continued after shared assessment.",
+        "However, he is 4 months after a drug-eluting stent, within the period when dual antiplatelet therapy should not be interrupted for an elective procedure; stent thrombosis carries high mortality.",
+        "So I would not stop ticagrelor and would not perform the epidural now. I discuss with his cardiologist when P2Y12 therapy can safely be paused.",
+        "Meanwhile I optimise conservative treatment: neuropathic analgesics, physiotherapy, short opioid course if needed, and reassess for red flags or surgical indications.",
+        "If the cardiologist later permits a 5-day pause, I would do the injection with aspirin continued, under fluoroscopy, and restart ticagrelor 24 hours later, with neurological monitoring and written warning signs.",
+        "I document the discussion and shared decision."
+      ],
+      "pitfalls": ["Stopping dual antiplatelets on your own authority", "Proceeding on ticagrelor because 'it is only a lumbar epidural'", "Quoting the regional guideline without noting the pain-specific one"],
+      "followups": ["Would a caudal or transforaminal route change the category?", "What if the procedure were a lumbar medial branch block?", "How would an epidural haematoma present and what would you do?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the current ASRA guidance on antithrombotics for interventional pain procedures, and how does it differ from the regional anaesthesia guideline?",
+      "framework": "Name editions, rationale for separation, three risk tiers with examples, key drug intervals, the patient-risk modifier.",
+      "answer": [
+        "For pain procedures the current document is the multisociety guideline led by ASRA, second edition, published in 2018; the regional anaesthesia guideline is separate and reached its fifth edition in 2025.",
+        "A separate guideline exists because pain procedures involve larger needles and leads, cervical and thoracic levels, elderly patients with stenosis, and frequent NSAID and SSRI use; haematomas have occurred despite compliance with the regional guideline.",
+        "Procedures are classified as high risk, such as spinal cord stimulator trial and implant, intrathecal pumps and vertebral augmentation; intermediate, such as epidural injections, cervical facet procedures, sympathetic and visceral plexus blocks; and low, such as peripheral nerve and joint injections, sacroiliac and lumbar facet procedures.",
+        "Patients with high bleeding risk are moved up a category.",
+        "For intermediate and high-risk procedures: clopidogrel 7 days, prasugrel 7-10, ticagrelor 5, warfarin 5 days with a normal INR, factor Xa inhibitors 3 days, dabigatran 4 days and longer with renal impairment, therapeutic LMWH 24 hours.",
+        "A distinctive feature is attention to aspirin and NSAIDs before high-risk procedures: aspirin for primary prevention is stopped for 6 days.",
+        "The fifth-edition regional guideline reclassifies anticoagulant dosing as low or high dose; I would check the ASRA Coags app for current figures and decide with the prescribing physician."
+      ],
+      "pitfalls": ["Believing one guideline covers both", "Not being able to give a single example in each risk tier"],
+      "followups": ["Why are thoracic and lumbar facet procedures low risk but cervical ones intermediate?", "Do SSRIs matter?", "When do you restart after an SCS implant?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you minimise radiation exposure to yourself, your staff and the patient during fluoroscopic procedures? What are the dose limits?",
+      "framework": "ALARA triad, machine geometry and settings, protective equipment, monitoring, limits (ICRP and AERB), regulation.",
+      "answer": [
+        "The principle is ALARA, achieved through time, distance and shielding.",
+        "Time: plan the view before screening, use short taps, pulsed mode and last-image hold, and avoid continuous fluoroscopy.",
+        "Distance: dose falls with the square of distance, so I step back and use extension tubing during contrast injection.",
+        "Geometry: tube under the table, detector close to the patient, tight collimation, minimal magnification; in lateral views I stand on the detector side because scatter is greatest on the tube side.",
+        "Shielding: 0.25-0.5 mm lead-equivalent apron, thyroid collar, leaded glasses, table skirt; hands out of the beam.",
+        "Monitoring with personal TLD badges under the apron, reviewed quarterly.",
+        "Limits: ICRP recommends 20 mSv a year averaged over 5 years with a maximum of 50 in any year, and 20 mSv a year to the lens; AERB in India uses the same 5-year average but a maximum of 30 mSv in any year; the public limit is 1 mSv, and the fetus of a declared pregnant worker 1 mSv. The C-arm must be licensed with AERB through eLORA with a radiological safety officer."
+      ],
+      "pitfalls": ["Standing on the tube side in lateral views", "Not knowing the Indian regulator", "Thinking lead gloves in the beam protect the hands"],
+      "followups": ["What are deterministic and stochastic effects?", "How does a thyroid collar matter?", "What would you advise a pregnant resident?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient booked for cervical interlaminar epidural steroid injection says she had 'severe allergy to dye' during a CT scan, with facial swelling and wheeze. A colleague suggests using gadolinium instead. What do you do?",
+      "framework": "Clarify the reaction, options, why not gadolinium, your plan, readiness for anaphylaxis.",
+      "answer": [
+        "I clarify what happened: timing, features, agent used, and treatment; this sounds like a moderate to severe immediate hypersensitivity reaction to iodinated contrast.",
+        "I would not use gadolinium for a cervical epidural: it is poorly visible on fluoroscopy and is neurotoxic if injected intrathecally, with reported encephalopathy, seizures and death; the ASRA 2021 advisory advises against it as a routine substitute.",
+        "Options are to reconsider the need for the procedure, to choose a route or technique that does not depend on contrast, or to use iodinated contrast with precautions.",
+        "A cervical interlaminar injection without contrast confirmation is less safe, so if the procedure is indicated I would use a different non-ionic agent from the one that caused the reaction, with steroid and antihistamine premedication starting 13 hours before, after discussing residual risk.",
+        "Alternatively I could confirm epidural position by lateral or contralateral oblique imaging and loss of resistance with a small local anaesthetic test dose, accepting less certainty; for this high-consequence level I prefer contrast.",
+        "The procedure is done with IV access, full monitoring, adrenaline drawn up and staff ready for anaphylaxis.",
+        "I record the reaction and, where available, refer for allergy assessment."
+      ],
+      "pitfalls": ["Substituting gadolinium", "Dismissing the history because 'pain procedures use small volumes'", "No anaphylaxis preparation"],
+      "followups": ["Does shellfish allergy matter?", "What contrast agents are safe intrathecally?", "How do you treat anaphylaxis?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A diabetic patient asks how many steroid injections he can have in a year and whether they will affect his sugar. What do you tell him?",
+      "framework": "Dose, frequency logic, systemic effects with timings, specific advice for diabetes, alternatives.",
+      "answer": [
+        "I use the lowest effective dose: for epidurals 40 mg of methylprednisolone or triamcinolone is as effective as 80 mg, and dexamethasone 4-10 mg for transforaminal injections.",
+        "There is no evidence-based annual maximum; I repeat an injection only if the last one gave worthwhile relief, leave at least a few weeks between injections, and by convention do not exceed three or four in a region per year. A fixed series of three is not justified.",
+        "I count steroid from all sources, including joint injections and oral courses.",
+        "Blood glucose rises within hours, peaks over the first one to three days and can stay elevated for about a week; he should monitor more often and adjust treatment with his physician, and I would postpone if his control is very poor.",
+        "The adrenal axis is suppressed for one to four weeks, relevant if he becomes ill or needs surgery.",
+        "Repeated injections reduce bone density and may cause flushing, insomnia and weight gain.",
+        "If he needs frequent repeats, the treatment is not working and I would look for alternatives such as radiofrequency procedures, rehabilitation or surgical opinion."
+      ],
+      "pitfalls": ["Quoting 'three per year' as an evidence-based rule", "Not warning about hyperglycaemia"],
+      "followups": ["Which steroid would you choose for a transforaminal injection and why?", "What did the McAlindon knee injection trial show?", "How long before a knee replacement would you avoid intra-articular steroid?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "You are asked to write the safety protocol for a new pain procedure room in this department. What would it contain?",
+      "framework": "Organise by before, during and after the procedure, plus equipment, regulatory compliance, training and audit.",
+      "answer": [
+        "Pre-procedure: a standard assessment form covering indication, red flags, antithrombotics with ASRA risk category, diabetes, allergy, infection, pregnancy and implanted devices; procedure-specific written consent in the patient's language.",
+        "A time-out checklist: patient, procedure, side and level confirmed by imaging, allergies, anticoagulants, steroid and contrast plan, equipment and emergency drugs.",
+        "Asepsis standards: chlorhexidine-alcohol preparation, mask, cap, sterile gloves, single-dose vials, sterile probe covers; theatre conditions and antibiotic prophylaxis for implants.",
+        "Radiation: AERB-licensed C-arm, radiological safety officer, lead aprons and thyroid shields checked annually, TLD badges for all staff, pregnancy policy, dose logging.",
+        "Monitoring and sedation policy: pulse oximetry, ECG and blood pressure for neuraxial, sympathetic and head and neck procedures; conscious sedation only, with the patient responsive.",
+        "Emergency readiness: oxygen, suction, airway kit, defibrillator, anaphylaxis and LAST boxes with lipid emulsion and laminated algorithms; quarterly simulation drills.",
+        "Post-procedure: observation with discharge criteria, written advice and helpline number, follow-up call; incident reporting and a prospective complications register reviewed at monthly audit meetings."
+      ],
+      "pitfalls": ["Listing equipment only, with no process", "Forgetting regulatory items (AERB, PCPNDT, biomedical waste)"],
+      "followups": ["Who would be the radiological safety officer?", "How would you audit compliance?", "What discharge criteria would you set after a lumbar sympathetic block?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During bilateral multi-level ultrasound-guided blocks in the pain clinic, a 50 kg elderly woman becomes agitated, complains of ringing in her ears and then has a seizure. Manage this.",
+      "framework": "Recognise LAST, immediate actions, lipid dosing by weight, cardiovascular support specifics, after-care and prevention.",
+      "answer": [
+        "This is local anaesthetic systemic toxicity, probably from cumulative dose in a small elderly patient or intravascular injection.",
+        "I stop injecting, call for help and the lipid rescue kit, give 100% oxygen and support the airway and ventilation to prevent hypoxia and acidosis.",
+        "I stop the seizure with midazolam; small-dose propofol only if benzodiazepine is unavailable and she is haemodynamically stable.",
+        "I give 20% lipid emulsion: at 50 kg, a bolus of 1.5 mL/kg, that is 75 mL, over 2-3 minutes, then an infusion at 0.25 mL/kg/min; repeat the bolus or double the rate if she remains unstable, to a maximum of about 12 mL/kg.",
+        "ECG and blood pressure monitoring; if cardiac arrest occurs, CPR with adrenaline in doses of 1 microgram/kg or less, avoiding vasopressin, calcium channel blockers, beta blockers and lidocaine; amiodarone for ventricular arrhythmia.",
+        "Continue lipid for at least 15 minutes after stability and observe in a monitored area for several hours, as recurrence can occur.",
+        "Afterwards I explain to the patient and family, document, report the incident, and review dose calculation practice for multi-site injections."
+      ],
+      "pitfalls": ["Delaying lipid until cardiac arrest", "Standard 1 mg adrenaline boluses", "Not calculating a weight-based maximum dose beforehand"],
+      "followups": ["How does lipid emulsion work?", "What is the maximum dose of bupivacaine for this patient?", "Where should the lipid be stored in your clinic?"]
+    }
+  ]
+}

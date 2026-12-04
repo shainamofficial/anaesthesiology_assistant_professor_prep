@@ -1,0 +1,257 @@
+{
+  "id": "pain-chronic-opioids",
+  "domain": "pain",
+  "order": 28,
+  "title": "Opioids in chronic non-cancer pain",
+  "priority": "must",
+  "summary": "Know that long-term opioids give small benefits and dose-dependent harms in chronic non-cancer pain, apply the CDC 2022 guideline (individualised, no rigid dose caps, no abrupt tapering), assess and monitor risk, taper safely, recognise opioid use disorder, and place all this in the Indian context of tramadol and tapentadol misuse and NDPS regulation.",
+  "highYield": [
+    "**Evidence**: the **SPACE trial** (Krebs, JAMA 2018) found opioids no better than non-opioid drugs for pain-related function over 12 months in chronic back or osteoarthritis pain, with slightly worse pain intensity and more adverse effects. A JAMA 2018 meta-analysis (Busse) found opioids give statistically significant but small improvements in pain and function versus placebo, below minimal important difference.",
+    "**Harms are dose-dependent**: overdose, opioid use disorder, falls and fractures, hypogonadism, sleep-disordered breathing, constipation, immunosuppression, opioid-induced hyperalgesia, road accidents, neonatal abstinence syndrome.",
+    "**CDC 2022** (replaces 2016): 12 recommendations in 4 groups; applies to acute, subacute and chronic pain in outpatients aged 18 and over; **excludes** sickle cell disease, cancer pain, palliative and end-of-life care. Voluntary, not a rigid standard.",
+    "CDC 2022 key points: **non-opioid therapies preferred** for subacute and chronic pain; set functional goals and an exit plan before starting; **immediate-release, lowest effective dose**; pause and reassess before going to **50 MME/day or more** (no hard cap; the 2016 '90 MME' threshold language was removed); review within 1-4 weeks and regularly; **do not abruptly discontinue or rapidly taper**; offer naloxone; check prescription monitoring data; consider toxicology testing; caution with benzodiazepines; offer medication for opioid use disorder.",
+    "**Risk tools**: Opioid Risk Tool (ORT: 0-3 low, 4-7 moderate, 8 or more high), SOAPP-R, DIRE before starting; COMM and the **'4 As'** (analgesia, activities, adverse effects, aberrant behaviour) during treatment. Their predictive accuracy is limited; they support, not replace, clinical judgement.",
+    "**Universal precautions** (Gourlay 2005): diagnosis, psychological and addiction risk assessment, informed consent, treatment agreement, pre- and post-treatment pain and function assessment, time-limited trial, regular review of the 4 As, periodic review of diagnosis, documentation.",
+    "**Tapering**: for long-term users reduce by about **10% of the dose per month** (or slower); faster (10% a week) only after short use; pause when withdrawal or distress appears; abrupt cessation risks withdrawal, pain crisis, illicit use and suicide (FDA safety communication 2019).",
+    "**Opioid use disorder (DSM-5)**: 2 or more of 11 criteria in 12 months; mild 2-3, moderate 4-5, severe 6 or more. Tolerance and withdrawal do **not** count when opioids are taken as prescribed. Treat with buprenorphine or methadone.",
+    "**India**: national survey 2019 found 2.1% of the population using opioids (heroin 1.14%, pharmaceutical opioids 0.96%, opium 0.52%), with the highest prevalence in several north-eastern states and Punjab. **Tramadol** was notified as a psychotropic substance under the NDPS Act in **April 2018**. **Tapentadol** misuse is widely reported; in June 2026 the Department of Revenue stated it was in the process of scheduling tapentadol under the NDPS Act (confirm current status). **Pregabalin** was placed in Schedule H1 in 2026.",
+    "India's paradox: gross under-treatment of cancer pain with morphine coexists with diversion of pharmaceutical opioids."
+  ],
+  "deep": [
+    {
+      "h": "What the evidence shows",
+      "list": [
+        "Most opioid trials in chronic non-cancer pain lasted 12 weeks or less, used enriched-enrolment designs, and excluded high-risk patients; long-term efficacy data are sparse while long-term harm data from cohorts are consistent.",
+        "**Busse et al., JAMA 2018** (96 RCTs): versus placebo, opioids reduced pain by under 1 point on a 10-point scale and improved function marginally; versus NSAIDs, TCAs and anticonvulsants, similar benefit; more vomiting.",
+        "**SPACE** (Krebs et al., JAMA 2018): 240 veterans with chronic back, hip or knee pain randomised to opioid or non-opioid stepped strategies for 12 months; function equal, pain intensity better with non-opioids (4.0 versus 3.5), more medication-related symptoms with opioids.",
+        "**Dose-response for harm**: cohort studies (Dunn 2010; Bohnert 2011; Gomes 2011) show overdose risk rises progressively with dose, roughly doubling to quadrupling by 50-100 MME/day and higher still above 100 MME, and markedly with co-prescribed benzodiazepines or gabapentinoids.",
+        "**Opioid-induced hyperalgesia**: paradoxical increase in pain sensitivity with diffuse pain and allodynia, worse with dose escalation; mechanisms include NMDA activation, spinal dynorphin and glial TLR4 signalling; managed by dose reduction, rotation (buprenorphine, methadone) or NMDA antagonists.",
+        "**Endocrine**: hypogonadotrophic hypogonadism (low libido, fatigue, osteoporosis), adrenal insufficiency.",
+        "Indications where a cautious trial may still be reasonable: well-defined nociceptive or neuropathic pain with objective pathology, failure of other treatments, low risk profile, clear functional goals. Conditions where opioids are generally unhelpful: fibromyalgia and chronic primary pain, headache, non-specific low back pain, chronic pelvic pain."
+      ]
+    },
+    {
+      "h": "CDC Clinical Practice Guideline 2022",
+      "table": {
+        "head": ["Area", "Recommendations (abridged)"],
+        "rows": [
+          ["1. Whether to start opioids", "(1) Non-opioid therapies are at least as effective for many acute pains; maximise them. (2) Non-opioid therapies are preferred for subacute and chronic pain; consider opioids only if expected benefits for pain and function outweigh risks; establish goals and how opioids will be stopped."],
+          ["2. Selection and dose", "(3) Start with immediate-release, not extended-release or long-acting, opioids. (4) Prescribe the lowest effective dose; evaluate carefully before increasing; avoid raising above levels likely to give diminishing returns (benefit often plateaus at about 50 MME/day while risk continues to rise). (5) For patients already on opioids, weigh benefits and risks; if tapering, do it gradually; do not discontinue abruptly or reduce rapidly from higher doses unless there are warning signs of imminent overdose."],
+          ["3. Duration and follow-up", "(6) For acute pain, prescribe no more than needed for the expected duration of severe pain. (7) Evaluate benefits and risks within 1-4 weeks of starting or escalating, and regularly thereafter."],
+          ["4. Risk and harm reduction", "(8) Assess risk and discuss it; offer naloxone, especially with previous overdose, substance use disorder, doses of 50 MME/day or more, or concurrent benzodiazepines. (9) Review prescription drug monitoring programme data. (10) Consider toxicology testing. (11) Particular caution with concurrent benzodiazepines and other CNS depressants. (12) Offer or arrange evidence-based medication (buprenorphine, methadone) for opioid use disorder; detoxification alone is not recommended."]
+        ]
+      },
+      "list": [
+        "**What changed from 2016**: scope widened to acute and subacute pain; specific day limits for acute pain and the 'avoid or justify 90 MME/day' statement removed; emphasis that thresholds are guideposts, not limits; explicit warnings against misapplication (forced tapers, patient abandonment, use by insurers and regulators as rigid rules); stronger emphasis on shared decision-making and health equity.",
+        "It is a US document reflecting a US epidemic; in India there are no prescription monitoring programmes and naloxone is a hospital drug, so the principles rather than the mechanics transfer.",
+        "Other frameworks: the UK Faculty of Pain Medicine 'Opioids Aware' resource (harm increases substantially above about 120 mg oral morphine equivalent a day with no added benefit); Canadian 2017 guideline (suggest restricting to under 90 MME, ideally under 50); NICE NG193 (do not start opioids for chronic primary pain); NICE NG215 on safe prescribing and withdrawal of dependence-forming medicines."
+      ]
+    },
+    {
+      "h": "Starting and monitoring an opioid trial",
+      "list": [
+        "**Before**: confirm diagnosis and that non-opioid and non-drug treatments have been optimised; screen for depression, PTSD, sleep apnoea, substance use (including alcohol, tobacco and family history); check renal and hepatic function, pregnancy potential, concurrent sedatives; calculate risk (ORT or SOAPP-R).",
+        "**Agree**: specific functional goals (SMART), a trial period (for example 4-8 weeks), single prescriber and pharmacy, no early refills, safe storage, criteria for stopping, and document this as a written treatment agreement with informed consent.",
+        "**Choose**: immediate-release at the lowest dose; avoid parenteral and short-acting high-potency formulations; avoid pethidine; avoid methadone and fentanyl patches for initiation in the opioid-naive.",
+        "**Review** at 1-4 weeks, then at least every 3 months with the **4 As**: analgesia, activities of daily living, adverse effects, aberrant drug-related behaviour (a fifth 'A', affect, is often added).",
+        "**Aberrant behaviours**: more predictive (selling, forging prescriptions, injecting oral formulations, obtaining from non-medical sources, repeated loss of prescriptions, multiple unsanctioned dose escalations) versus less predictive (requesting a specific drug, occasional unsanctioned escalation, hoarding during good periods).",
+        "**Urine drug testing**: immunoassay screens detect morphine-class opiates well but may miss synthetic and semi-synthetic opioids (tramadol, tapentadol, fentanyl, buprenorphine, methadone need specific assays); confirm unexpected results by chromatography before acting; an unexpectedly negative test can indicate diversion.",
+        "**Differential for an escalating patient**: disease progression, tolerance, hyperalgesia, pseudoaddiction (drug-seeking driven by under-treated pain that resolves with adequate analgesia; a contested concept), psychological distress ('chemical coping'), opioid use disorder, diversion.",
+        "Stop the trial if goals are not met."
+      ]
+    },
+    {
+      "h": "Risk assessment tools",
+      "table": {
+        "head": ["Tool", "When", "Content", "Comment"],
+        "rows": [
+          ["Opioid Risk Tool (ORT, Webster 2005)", "Before starting", "5 items: family and personal history of substance abuse, age 16-45, history of preadolescent sexual abuse, psychological disease; sex-specific weights", "0-3 low, 4-7 moderate, 8 or more high; quick; a revised ORT removes the sex-specific abuse item"],
+          ["SOAPP-R", "Before starting", "24 self-report items", "Score of 18 or more positive; less transparent, harder to fake"],
+          ["DIRE", "Before starting", "Clinician-rated: diagnosis, intractability, risk, efficacy", "Predicts suitability and compliance"],
+          ["COMM", "During therapy", "17 self-report items on current misuse behaviours", "Score of 9 or more positive"],
+          ["PDUQ, ABC checklist", "During therapy", "Structured interview or checklist of aberrant behaviours", "Research and specialist use"],
+          ["CAGE-AID, AUDIT", "Any time", "Alcohol and drug screening", "Useful in Indian clinics where alcohol is the commoner comorbidity"]
+        ]
+      },
+      "p": [
+        "Systematic reviews (including the evidence reviews behind the CDC guideline) find these tools have inconsistent and often poor accuracy for predicting misuse. Use them to structure the conversation and documentation, and to stratify monitoring intensity, not to deny treatment mechanically."
+      ]
+    },
+    {
+      "h": "Tapering and discontinuation",
+      "list": [
+        "**Indications**: patient request, no meaningful improvement in pain or function, adverse effects, high dose without benefit, hazardous co-prescription, evidence of misuse (in which case assess for opioid use disorder rather than simply stopping), overdose or warning signs.",
+        "**Principles** (US HHS 2019 guide, CDC 2022): shared decision wherever possible; individualise speed; for long-term therapy a reduction of about 10% a month is better tolerated; 10% a week may be acceptable after shorter use; reduce the dose before the interval; pauses are acceptable, reversals are not; once at the smallest unit dose, extend the interval.",
+        "**Support**: optimise non-opioid and psychological treatment, treat anxiety, depression and insomnia, involve family, review frequently; clonidine or lofexidine for autonomic symptoms, loperamide, antiemetics, NSAIDs for aches.",
+        "**Withdrawal syndrome**: anxiety, yawning, lacrimation, rhinorrhoea, sweating, piloerection, mydriasis, myalgia, cramps, diarrhoea, insomnia; measured by the Clinical Opiate Withdrawal Scale (COWS); unpleasant but rarely dangerous in adults; dangerous in pregnancy.",
+        "**Harms of forced or rapid tapers**: observational studies after the 2016 guideline associated dose tapering with overdose and mental health crises; hence the 2019 FDA warning and the 2022 guideline language.",
+        "**When tapering fails or OUD is present**: rotate to buprenorphine (partial agonist with ceiling on respiratory depression; start when in mild to moderate withdrawal to avoid precipitated withdrawal, or use micro-induction) and continue as maintenance.",
+        "**Perioperative care of the opioid-tolerant patient**: continue baseline opioid, regional and multimodal analgesia, expect higher requirements, continue buprenorphine in most cases (multisociety 2021 advice), plan discharge and follow-up."
+      ]
+    },
+    {
+      "h": "Opioid use disorder: definitions and treatment",
+      "list": [
+        "**Tolerance**: reduced effect at the same dose. **Physical dependence**: withdrawal on cessation or antagonist. Both are expected pharmacology. **Addiction / opioid use disorder**: a behavioural syndrome of impaired control, compulsive use, craving and continued use despite harm.",
+        "**DSM-5 criteria (11)**: larger amounts or longer than intended; unsuccessful efforts to cut down; much time spent obtaining or using; craving; failure in role obligations; continued use despite social problems; activities given up; use in hazardous situations; continued use despite physical or psychological problems; tolerance; withdrawal. The last two are not counted in those taking opioids solely under appropriate medical supervision.",
+        "Incidence of OUD in patients prescribed long-term opioids for pain varies widely by definition; pooled estimates suggest misuse in roughly a fifth to a quarter and addiction in under about a tenth (Vowles 2015).",
+        "**Treatment**: opioid agonist therapy with **buprenorphine** (with or without naloxone) or **methadone** reduces mortality; naltrexone after detoxification for selected motivated patients; psychosocial interventions; harm reduction (naloxone, needle and syringe programmes, hepatitis and HIV screening).",
+        "**India**: opioid substitution therapy is delivered through NACO-supported OST centres for people who inject drugs and through the Drug De-addiction Programme and Addiction Treatment Facilities (ATFs) under the Ministry of Health and the Ministry of Social Justice and Empowerment; buprenorphine is the mainstay, methadone in selected centres.",
+        "A pain physician's duty is to recognise OUD, not to discharge the patient, and to arrange treatment jointly with psychiatry."
+      ]
+    },
+    {
+      "h": "The Indian context: law, tramadol, tapentadol",
+      "list": [
+        "**NDPS Act 1985** regulates narcotic drugs and psychotropic substances; the **2014 amendment** created the category of **essential narcotic drugs** (morphine, fentanyl, methadone, oxycodone, codeine, hydrocodone) under uniform central rules, with a single-window **Recognised Medical Institution (RMI)** system through the State Drug Controller, to improve medical access. Details of the legal framework are covered in the palliative care domain.",
+        "**Tramadol**: weak mu agonist plus serotonin and noradrenaline reuptake inhibition; CYP2D6 prodrug with variable effect; seizures and serotonin syndrome; widely misused and trafficked. It was declared a **psychotropic substance under the NDPS Act in April 2018**; it had already been a Schedule H1 drug. Possession and sale without prescription now attract NDPS penalties; hospitals must keep accounts.",
+        "**Tapentadol**: mu agonist plus noradrenaline reuptake inhibition, not a prodrug, more potent than tramadol; after tramadol's scheduling, tapentadol diversion and injection use rose in several states, with seizures reported by enforcement agencies. Courts have noted that tapentadol was not listed in the NDPS schedule; in June 2026 the Department of Revenue wrote to industry that it was in the process of scheduling tapentadol as a psychotropic substance. Check the gazette for the current position before the interview.",
+        "**Pregabalin** misuse (often with opioids) led to its inclusion in **Schedule H1** in 2026: prescription in duplicate-recorded register, with the red-boxed warning label.",
+        "**Epidemiology** (Magnitude of Substance Use in India, 2019, Ministry of Social Justice and Empowerment with NDDTC AIIMS): about 2.1% of people aged 10-75 use opioids, about three times the global average; heroin is now the commonest; an estimated 8.5 lakh people inject drugs. States with the highest prevalence include Mizoram, Nagaland, Arunachal Pradesh, Sikkim and Manipur in the north-east, and Punjab. This is directly relevant to practice in Shillong: injecting drug use, HIV and hepatitis C comorbidity, and patients on buprenorphine presenting for anaesthesia and pain care.",
+        "**Balance**: the principle endorsed by WHO and the International Narcotics Control Board is to ensure availability for medical use while preventing diversion. In practice: prescribe morphine properly for cancer and acute pain; avoid long-term tramadol or tapentadol for chronic non-cancer pain; document; secure storage; registers; education of residents."
+      ]
+    },
+    {
+      "h": "Special populations and situations",
+      "list": [
+        "**Elderly**: start at 25-50% of adult doses; falls, delirium, constipation; avoid tramadol with SSRIs.",
+        "**Renal impairment**: avoid morphine and codeine; tramadol and tapentadol need dose reduction; buprenorphine and fentanyl safer.",
+        "**Pregnancy**: neonatal opioid withdrawal syndrome; do not withdraw abruptly; buprenorphine or methadone maintenance for OUD.",
+        "**Sleep apnoea and co-prescribed sedatives**: major risk factors for fatal respiratory depression; screen with STOP-Bang.",
+        "**Driving and work**: advise not to drive at initiation and dose changes.",
+        "**Chronic pain patient on high-dose opioids presenting for surgery**: see acute pain topics for perioperative strategy."
+      ]
+    }
+  ],
+  "pearls": [
+    "CDC 2022 has no dose ceiling: 50 MME/day is a point to pause and reassess, not a limit. Saying '90 MME is the CDC limit' dates you to 2016.",
+    "Do not abruptly stop long-term opioids: this is now an explicit recommendation backed by an FDA warning.",
+    "Tolerance and withdrawal do not define addiction in a patient taking opioids as prescribed.",
+    "Risk tools such as ORT have weak predictive validity; say you use them to structure assessment.",
+    "Standard urine opiate immunoassays can miss tramadol, tapentadol, fentanyl and buprenorphine.",
+    "Know the dates: tramadol under NDPS in April 2018; essential narcotic drugs and RMI in the 2014 amendment.",
+    "North-eastern states have among the highest opioid use prevalence in India: expect the panel at NEIGRIHMS to ask how you would balance access and misuse."
+  ],
+  "guidelines": [
+    { "name": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain, United States (Dowell et al., MMWR Recomm Rep)", "year": "2022", "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm" },
+    { "name": "Ministry of Social Justice and Empowerment / NDDTC AIIMS: Magnitude of Substance Use in India", "year": "2019", "url": "https://www.aiims.edu/images/pdf/Departments_Centers/NDDTC/Magnitude_Substance_Use_India_REPORT.pdf" },
+    { "name": "Central Bureau of Narcotics: notifications page (includes S.O. 1761(E) and 1762(E), inclusion of tramadol as a psychotropic substance)", "year": "2018", "url": "https://www.cbn.gov.in/hi/notifications/circulars_notifications/" },
+    { "name": "NICE NG193: Chronic pain (primary and secondary) in over 16s (do not start opioids for chronic primary pain)", "year": "2021", "url": "https://www.nice.org.uk/guidance/ng193" },
+    { "name": "ASRA multisociety expert panel: Buprenorphine management in the perioperative period", "year": "2021", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2021/08/12/buprenorphine-management-in-the-perioperative-period" }
+  ],
+  "videos": [
+    { "title": "CDC 2022 opioid prescribing guideline overview (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CDC+2022+clinical+practice+guideline+prescribing+opioids+for+pain+overview", "kind": "search" },
+    { "title": "Opioid tapering and opioid use disorder in chronic pain (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opioid+tapering+chronic+pain+opioid+use+disorder+buprenorphine+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Dowell D et al. CDC Clinical Practice Guideline for Prescribing Opioids for Pain, 2022 (free full text)",
+    "Krebs EE et al. SPACE randomized clinical trial. JAMA 2018; Busse JW et al. Opioids for chronic noncancer pain: systematic review and meta-analysis. JAMA 2018",
+    "Singh OP. Substance use in India: policy implications. Indian J Psychiatry 2020 (open access on PMC)",
+    "Faculty of Pain Medicine (UK): Opioids Aware online resource",
+    "Bonica's Management of Pain: chapter on opioid therapy for chronic non-cancer pain; Stoelting's Pharmacology and Physiology: opioid agonists and antagonists"
+  ],
+  "questions": [
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Do opioids have a role in chronic non-cancer pain?",
+      "framework": "Position, evidence for benefit, evidence for harm, the narrow role, how you would do it safely.",
+      "answer": [
+        "A limited one. They should not be first-line and for many chronic pain conditions they should not be used at all.",
+        "Randomised trials show small average improvements in pain and function over placebo, below clinically important thresholds, with most trials lasting under three months.",
+        "The SPACE trial showed that over a year an opioid strategy was no better for function than non-opioid drugs and slightly worse for pain.",
+        "Harms rise with dose and duration: dependence and addiction, overdose particularly with benzodiazepines, falls, endocrine suppression, hyperalgesia.",
+        "I would consider a time-limited trial in a patient with a clear nociceptive or neuropathic diagnosis who has failed other treatment, has low risk, and has defined functional goals.",
+        "I would use universal precautions: risk assessment, written agreement, immediate-release low dose, review of the 4 As, and stop if goals are not met.",
+        "I would not start opioids for fibromyalgia, non-specific back pain, headache or pelvic pain."
+      ],
+      "pitfalls": ["An absolute 'never' or an uncritical 'yes'", "No mention of how to monitor or stop"],
+      "followups": ["What did the SPACE trial find?", "What is opioid-induced hyperalgesia?", "How does this differ for cancer pain?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What are the main features of the CDC 2022 opioid guideline, and how does it differ from 2016?",
+      "framework": "Scope, the four areas, the specific numbers, what was removed, relevance to India.",
+      "answer": [
+        "The 2022 CDC guideline has 12 recommendations for outpatients aged 18 and over with acute, subacute or chronic pain, excluding sickle cell disease, cancer, palliative and end-of-life care.",
+        "They fall in four areas: whether to start opioids, which opioid and dose, duration and follow-up, and risk assessment and harm reduction.",
+        "Non-opioid therapy is preferred for subacute and chronic pain; when opioids are used, start immediate-release at the lowest effective dose with agreed goals.",
+        "Clinicians should reassess carefully before reaching 50 MME a day, review within 1-4 weeks, co-prescribe naloxone for higher-risk patients, be cautious with benzodiazepines, and offer buprenorphine or methadone for opioid use disorder.",
+        "Compared with 2016, it removes the fixed duration limits for acute pain and the 90 MME ceiling language, and stresses that numbers are not rigid limits.",
+        "It adds an explicit recommendation not to stop or rapidly taper long-term opioids, because forced tapers caused harm.",
+        "For India, the principles apply but we lack prescription monitoring and community naloxone, and our dominant problem is unequal access alongside tramadol and tapentadol misuse."
+      ],
+      "pitfalls": ["Quoting a 90 MME cap as current", "Applying the guideline to cancer pain"],
+      "followups": ["What is an MME and what are its limitations?", "Why were the 2016 thresholds harmful?", "What does the UK Faculty of Pain Medicine say about dose?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 34-year-old man with chronic low back pain has been buying tapentadol 100 mg tablets over the counter and now takes 10-12 a day. He comes to your clinic asking for a prescription. How do you manage him?",
+      "framework": "Assess pain and substance use separately, diagnose OUD, safety, treatment plan with psychiatry, legal and documentation points.",
+      "answer": [
+        "I take a non-judgemental history of both the pain and the drug use: dose, route including any injecting, duration, loss of control, craving, withdrawal, other substances, mood and suicidality, and social and legal problems.",
+        "I examine for withdrawal using COWS, injection marks and red flags for the back pain, and check renal and liver function, HIV and hepatitis serology if he has injected.",
+        "Taking over a gram a day, escalating and obtained without prescription, he very likely meets DSM-5 criteria for opioid use disorder; tapentadol at this dose also risks seizures and serotonin toxicity.",
+        "I would not simply write a tapentadol prescription, nor refuse and discharge him. I explain the diagnosis and refer jointly to psychiatry or the addiction treatment facility for buprenorphine-based treatment, with induction once he is in early withdrawal.",
+        "Buprenorphine also provides analgesia; I treat the back pain with non-opioid measures: physiotherapy, education, NSAID if safe, duloxetine, and address sleep.",
+        "I arrange follow-up, involve family with consent, and give harm-reduction advice.",
+        "I document carefully; tapentadol's legal status has been changing, with NDPS scheduling proposed in 2026, so I would also counsel him about the legal risk of unprescribed possession."
+      ],
+      "pitfalls": ["Prescribing a tapering supply without addiction input", "Dismissing him as a 'drug seeker'", "Abrupt cessation without withdrawal management"],
+      "followups": ["How does buprenorphine induction work?", "What are the DSM-5 criteria?", "He needs an appendicectomy while on buprenorphine; what is your analgesic plan?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you assess the risk of opioid misuse before prescribing, and how good are the tools?",
+      "framework": "Clinical risk factors, named tools with cut-offs, monitoring tools, limitations.",
+      "answer": [
+        "Risk factors are personal or family history of substance use including alcohol and tobacco, younger age, psychiatric illness, history of abuse, and social instability.",
+        "The Opioid Risk Tool scores five such items: 0-3 is low risk, 4-7 moderate and 8 or more high.",
+        "SOAPP-R is a 24-item patient questionnaire with a cut-off of 18; DIRE is a clinician-rated suitability score.",
+        "During treatment I use the Current Opioid Misuse Measure and review the 4 As at each visit, with urine drug testing where available.",
+        "I also screen for alcohol with AUDIT or CAGE and for depression.",
+        "The evidence is that these tools predict misuse poorly and inconsistently; they can be falsified and have not been validated in Indian populations.",
+        "So I use them to structure the conversation, document risk, and decide how closely to monitor, alongside universal precautions for every patient."
+      ],
+      "pitfalls": ["Presenting ORT as a validated gatekeeper", "Not knowing any cut-off"],
+      "followups": ["What are universal precautions in pain medicine?", "What are aberrant drug-related behaviours?", "How would you interpret a negative urine test in a patient prescribed morphine?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old woman has taken tramadol 400 mg/day for knee osteoarthritis for four years. Pain is 7/10, she is constipated and low in mood, and takes sertraline. Her daughter wants her 'off these tablets'. What do you do?",
+      "framework": "Assess benefit versus harm, identify risks, shared decision to taper, taper plan, replace with effective treatment, follow-up.",
+      "answer": [
+        "After four years her pain is still 7/10 with side effects, so the opioid is not achieving its goals; in addition tramadol with sertraline carries serotonin syndrome and seizure risk.",
+        "I explain this to her, not just to the daughter, and agree a taper as a shared decision; I check she does not have opioid use disorder.",
+        "I do not stop abruptly. As she is a long-term user I reduce by about 10% of the dose every 2-4 weeks, for example 50 mg steps, pausing if she has withdrawal or distress.",
+        "Supportive measures: explain withdrawal symptoms, laxatives, sleep advice, more frequent review.",
+        "Meanwhile I treat the knee properly: weight and exercise programme, topical NSAID, intra-articular injection for flares, and genicular nerve block and radiofrequency ablation if she is not a surgical candidate; refer to orthopaedics for arthroplasty assessment.",
+        "Treat mood with her physician; duloxetine could replace sertraline and help pain.",
+        "Follow up monthly until off, and record pain and function scores."
+      ],
+      "pitfalls": ["Stopping tramadol abruptly", "Missing the sertraline interaction", "Tapering without offering alternative analgesia"],
+      "followups": ["What are the features of serotonin syndrome?", "What if her pain worsens during the taper?", "Why is tramadol response variable between patients?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "The north-east has a high prevalence of opioid misuse, yet our cancer patients cannot get morphine. As faculty, how would you ensure opioid availability without contributing to diversion?",
+      "framework": "State the principle of balance, then access measures, safeguards, education, linkage with addiction services, audit.",
+      "answer": [
+        "The guiding principle is balance: adequate availability for medical need with controls against diversion; the two are compatible.",
+        "Access: ensure the institute holds and maintains Recognised Medical Institution status under the 2014 NDPS amendment, keeps an uninterrupted stock of oral morphine, and has a simple prescribing pathway from oncology, palliative and pain clinics.",
+        "Safeguards: designated trained prescribers, double-lock storage, stock and dispensing registers, limited quantities per visit with patient identity recorded, return of unused drug after death, periodic internal audit.",
+        "A prescribing policy that separates cancer and acute pain, where opioids are indicated, from chronic non-cancer pain, where tramadol and tapentadol should not be continued long-term.",
+        "Education for residents, nurses and pharmacists on both morphine titration and recognition of opioid use disorder.",
+        "A referral link with psychiatry and the local opioid substitution therapy centre, and a perioperative protocol for patients on buprenorphine.",
+        "Annual reporting of morphine consumption, pain scores and any discrepancy, shared with the State Drug Controller; this record is also a research resource."
+      ],
+      "pitfalls": ["Solving diversion by restricting access for cancer patients", "No concrete storage and audit measures"],
+      "followups": ["What is an RMI and who grants it?", "Which drugs are 'essential narcotic drugs'?", "How would you manage a patient on opioid substitution therapy who develops cancer pain?"]
+    }
+  ]
+}

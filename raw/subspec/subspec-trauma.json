@@ -1,0 +1,271 @@
+{
+  "id": "subspec-trauma",
+  "domain": "subspec",
+  "order": 20,
+  "title": "Trauma anaesthesia and damage control resuscitation",
+  "priority": "must",
+  "summary": "Run a bleeding trauma patient from the door to the operating table: primary survey, damage control resuscitation with its evidence, trauma-induced coagulopathy, tranexamic acid trials, massive transfusion, chest and pelvic injury, and a safe induction in shock.",
+  "highYield": [
+    "ATLS 11th edition (2025) changed the primary survey from ABCDE to **xABCDE**: control of exsanguinating external haemorrhage comes first.",
+    "Damage control resuscitation = permissive hypotension + restricted crystalloid + early balanced blood products + early haemorrhage control + prevention of hypothermia, acidosis and hypocalcaemia.",
+    "European trauma bleeding guideline (6th edition, 2023): target systolic 80-90 mmHg (MAP 50-60) until bleeding is controlled if there is no brain injury; in severe traumatic brain injury keep MAP at or above 80 mmHg.",
+    "**CRASH-2** (2010, n=20,211): tranexamic acid reduced all-cause mortality (14.5% vs 16.0%). Benefit only if started within 3 hours; later administration increased death from bleeding. Dose 1 g over 10 minutes then 1 g over 8 hours.",
+    "**CRASH-3** (2019, n=12,737): in isolated head injury treated within 3 hours, head-injury death was 18.5% vs 19.8% (not significant overall); benefit seen in mild-to-moderate injury (GCS 9-15).",
+    "PROPPR (2015): 1:1:1 versus 1:1:2 plasma:platelets:red cells gave no difference in 24-hour or 30-day mortality, but fewer deaths from exsanguination and better haemostasis with 1:1:1.",
+    "Trauma-induced coagulopathy is present on arrival in about a quarter of severely injured patients, driven by tissue injury plus shock (endotheliopathy, protein C activation, hyperfibrinolysis, fibrinogen loss), then worsened by dilution, hypothermia, acidosis and hypocalcaemia.",
+    "Targets during massive transfusion: fibrinogen above 1.5 g/L, platelets above 50 (above 100 with brain injury or ongoing bleeding), ionised calcium in the normal range, temperature above 36 C, haemoglobin 70-90 g/L.",
+    "Massive haemothorax: more than 1500 mL at drain insertion or more than 200 mL/h for 2-4 hours is the classical indication for thoracotomy.",
+    "Induction in shock: reduce every dose. Ketamine 0.5-1 mg/kg or etomidate 0.1-0.2 mg/kg, with rocuronium 1.2 mg/kg; propofol at usual doses can cause arrest."
+  ],
+  "deep": [
+    {
+      "h": "Primary survey and the anaesthesiologist's role",
+      "list": [
+        "x: exsanguinating external haemorrhage controlled by direct pressure, tourniquet, haemostatic dressing.",
+        "A: airway with cervical spine restriction. Indications for intubation: obstruction, GCS 8 or less, severe shock, hypoxaemia, combative patient needing imaging, anticipated course.",
+        "B: identify and treat life-threatening chest injuries (below).",
+        "C: two large-bore cannulae or intraosseous access, blood for group and crossmatch, gas with lactate and base deficit, focused sonography (eFAST), pelvic binder, activation of the massive haemorrhage protocol.",
+        "D: GCS, pupils, lateralising signs, glucose. E: expose and prevent hypothermia.",
+        "ATLS haemorrhage classes: I under 15% blood volume, II 15-30%, III 30-40%, IV over 40%. Blood pressure falls only in class III; tachycardia may be absent in the elderly, the beta-blocked and in some penetrating injuries. Base deficit and lactate are better guides than vital signs.",
+        "Trauma team roles: the anaesthesiologist usually manages airway and often leads resuscitation; closed-loop communication and a pre-arrival brief are examinable non-technical skills.",
+        "Indian context: road traffic injury dominates; pre-hospital care and transfer times are variable, so patients arrive late, cold and under-resuscitated. Component availability varies and many centres still depend on whole blood, which is a reasonable product for haemorrhage."
+      ]
+    },
+    {
+      "h": "Damage control resuscitation and surgery",
+      "p": [
+        "The aim is to keep the patient alive with the least physiological cost until bleeding is stopped. Large-volume crystalloid resuscitation to a normal pressure dilutes clotting factors, cools the patient, disrupts clot and causes oedema and abdominal compartment syndrome. Permissive hypotension is a bridge of short duration, not a target for hours, and is contraindicated in traumatic brain and spinal cord injury; use it cautiously in the elderly and in chronic hypertension."
+      ],
+      "table": {
+        "head": ["Element", "Practice", "Evidence or source"],
+        "rows": [
+          ["Pressure target", "Systolic 80-90 mmHg until control; MAP 80 or more with severe brain injury", "European guideline 2023"],
+          ["Fluids", "Restricted; balanced crystalloid in small boluses only until blood arrives; avoid starch", "European guideline 2023"],
+          ["Blood products", "Early red cells, plasma and platelets in a ratio approaching 1:1:1, or whole blood", "PROPPR 2015"],
+          ["Tranexamic acid", "1 g bolus within 3 hours then 1 g over 8 hours", "CRASH-2; PATCH-Trauma (2023) found pre-hospital TXA did not improve 6-month functional outcome although early deaths were fewer"],
+          ["Fibrinogen", "Replace with cryoprecipitate or concentrate when 1.5 g/L or less or on viscoelastic evidence", "CRYOSTAT-2 (2023): early empirical high-dose cryoprecipitate for everyone did not improve 28-day mortality"],
+          ["Calcium", "Monitor ionised calcium and treat; citrate load is large", "European guideline 2023"],
+          ["Prothrombin complex", "Not routine", "PROCOAG (2023): no reduction in blood use, more thromboembolism"],
+          ["Monitoring", "Viscoelastic or conventional tests, repeated", "ITACTIC (2021): no outcome difference between viscoelastic-guided and conventional-test-guided protocols"],
+          ["Vasopressors", "Noradrenaline as a temporary adjunct for life-threatening hypotension", "European guideline 2023"]
+        ]
+      },
+      "list": [
+        "Damage control surgery: abbreviated operation to stop bleeding and contamination (packing, shunts, stapling, temporary closure), then ICU for rewarming and correction, then definitive surgery at 24-48 hours.",
+        "Triggers: pH below 7.2, temperature below 35 C, coagulopathy, large transfusion requirement, complex injury pattern.",
+        "REBOA: the UK-REBOA trial (2023) found that adding resuscitative balloon occlusion of the aorta to standard care in the emergency department did not reduce, and probably increased, mortality.",
+        "End-points after control: restore normal pressure, clear lactate and base deficit, urine output, warm the patient, and move from ratio-based to goal-directed transfusion."
+      ]
+    },
+    {
+      "h": "Trauma-induced coagulopathy and massive transfusion",
+      "list": [
+        "Early (endogenous) phase: tissue injury and hypoperfusion cause endothelial activation and glycocalyx shedding, activation of protein C with inactivation of factors Va and VIIIa, release of tissue plasminogen activator with hyperfibrinolysis, early fall in fibrinogen and platelet dysfunction.",
+        "Later (resuscitation-associated) phase: dilution, hypothermia, acidosis and hypocalcaemia: the 'lethal triad' has become a diamond.",
+        "Fibrinolysis phenotypes on viscoelastic testing: hyperfibrinolysis, physiological, and shutdown; this is one explanation for harm from late tranexamic acid.",
+        "Definitions of massive transfusion: 10 or more units of red cells in 24 hours, replacement of half the blood volume in 3 hours, or 4 or more units in 1 hour with ongoing need.",
+        "Prediction: Assessment of Blood Consumption score (penetrating mechanism, systolic 90 mmHg or less, heart rate 120 or more, positive FAST; 2 or more predicts need), shock index above about 0.9-1.0, base deficit worse than -6.",
+        "A massive haemorrhage protocol needs a single activation call, pre-defined packs, a runner, a blood bank liaison, a rapid infuser and warmer, cell salvage where appropriate, a scribe, and a stand-down call.",
+        "Complications of massive transfusion: hypothermia, hypocalcaemia and citrate toxicity, hyperkalaemia, acidosis, dilutional coagulopathy, transfusion-associated circulatory overload and lung injury, and late immunomodulation and infection."
+      ]
+    },
+    {
+      "h": "Induction and maintenance in the shocked patient",
+      "p": [
+        "In shock, cardiac output is redistributed to brain and heart, the central volume of distribution is small and sympathetic drive is maximal. Any induction agent in a normal dose reaches the brain and myocardium in high concentration and removes the drive that is keeping the patient alive. Onset of muscle relaxation is slowed by low output."
+      ],
+      "list": [
+        "Resuscitate before induction where time allows; in the exsanguinating patient induce in theatre with the surgeon scrubbed and the patient prepared and draped.",
+        "Pre-oxygenate, manual in-line stabilisation with the front of the collar removed, videolaryngoscope and bougie, suction, a failed airway plan including front-of-neck access.",
+        "Ketamine 0.5-1 mg/kg IV preserves pressure through sympathetic stimulation but is a direct myocardial depressant in the catecholamine-depleted patient. Etomidate 0.1-0.2 mg/kg IV is haemodynamically stable; a single dose suppresses adrenal steroid synthesis for hours, and the clinical importance remains debated. Recent randomised comparisons of ketamine and etomidate for emergency intubation of critically ill adults have not shown a clear mortality difference; check the latest trial reports before quoting figures.",
+        "Propofol, if it is the only agent, should be cut to about a tenth to a fifth of the normal dose. Thiopentone has the same problem.",
+        "Rocuronium 1.2 mg/kg or suxamethonium 1.5 mg/kg; fentanyl in small increments.",
+        "Expect further hypotension when positive-pressure ventilation starts: small tidal volumes, low PEEP initially, and exclude tension pneumothorax.",
+        "Maintenance: low-dose volatile or ketamine and opioid titrated to pressure; awareness is a real risk, so use benzodiazepine or depth monitoring when pressure is too low for anaesthetic. Avoid nitrous oxide.",
+        "Traumatic brain injury with haemorrhage: the brain takes priority once bleeding control is under way; avoid systolic pressure below about 100-110 mmHg, hypoxia, hypocapnia and hyperglycaemia."
+      ]
+    },
+    {
+      "h": "Chest trauma",
+      "table": {
+        "head": ["Injury", "Recognition", "Immediate treatment"],
+        "rows": [
+          ["Airway obstruction or tracheobronchial injury", "Stridor, surgical emphysema, haemoptysis, persistent large air leak", "Secure airway (fibreoptic guidance past the injury if possible), avoid high pressures, surgical repair"],
+          ["Tension pneumothorax", "Clinical diagnosis: distress, absent breath sounds, hypotension, high airway pressure after intubation", "Decompression (finger thoracostomy, or needle at the 4th-5th intercostal space anterior to the mid-axillary line in adults per ATLS 10 onward), then drain"],
+          ["Open pneumothorax", "Sucking chest wound", "Three-sided dressing, chest drain at a separate site"],
+          ["Massive haemothorax", "Shock, dull percussion, more than 1500 mL at insertion", "Large drain, transfusion, thoracotomy"],
+          ["Cardiac tamponade", "Hypotension, distended neck veins (may be absent in hypovolaemia), eFAST", "Surgical drainage; avoid positive pressure and vasodilating induction until the surgeon is ready"],
+          ["Flail chest and pulmonary contusion", "Paradoxical movement, hypoxaemia worsening over 24-48 hours", "Oxygen, regional analgesia, non-invasive or invasive ventilation, judicious fluids, surgical rib fixation in selected patients"]
+        ]
+      },
+      "list": [
+        "Rib fracture analgesia determines outcome in the elderly: thoracic epidural or paravertebral catheter have the strongest evidence; serratus anterior and erector spinae plane catheters are practical alternatives, especially with anticoagulants or spinal injury.",
+        "Risk scores based on age, number of fractures, chronic lung disease, anticoagulant use and saturation identify those needing early regional analgesia and high-dependency care.",
+        "Blunt aortic injury: control heart rate and pressure, endovascular repair. Blunt cardiac injury: ECG and troponin, monitor for arrhythmia.",
+        "Emergency thoracotomy is for penetrating chest trauma with recent loss of vital signs; the anaesthesiologist intubates, ventilates gently and gives blood."
+      ]
+    },
+    {
+      "h": "Pelvic and long-bone injury",
+      "list": [
+        "Mechanically unstable pelvic fractures bleed mainly from the presacral venous plexus and cancellous bone; arterial bleeding accounts for a minority.",
+        "Apply a binder at the level of the greater trochanters early, avoid repeated log-rolling and pelvic 'springing', and look for urethral, bladder and rectal injury.",
+        "Haemorrhage control options, chosen by local resource and response to resuscitation: external fixation, pre-peritoneal pelvic packing, angiographic embolisation. A patient who is not responding goes to theatre, not to the CT scanner.",
+        "Associated injuries are the rule: abdominal, thoracic and head.",
+        "Definitive pelvic and acetabular fixation is prolonged, bloody surgery with a high risk of venous thromboembolism.",
+        "Long-bone fractures: early fixation reduces fat embolism and pulmonary complications in the stable patient; in the unstable patient, temporary external fixation (damage control orthopaedics).",
+        "Crush injury and compartment syndrome: watch potassium and creatine kinase, maintain urine output; regional anaesthesia is not contraindicated but needs a surveillance plan."
+      ]
+    }
+  ],
+  "pearls": [
+    "The commonest avoidable error is normal-dose induction in an under-resuscitated patient.",
+    "Tranexamic acid after 3 hours is harmful in bleeding trauma: document the time of injury.",
+    "A 'normal' haemoglobin on arrival means nothing in acute haemorrhage.",
+    "Hypotension immediately after intubation in chest trauma is tension pneumothorax until excluded.",
+    "Permissive hypotension does not apply to head injury: one episode of systolic pressure below 90 mmHg roughly doubles mortality in severe brain injury.",
+    "Calcium is the forgotten clotting factor: check ionised calcium with every gas during massive transfusion."
+  ],
+  "guidelines": [
+    { "name": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition", "year": "2023", "url": "https://link.springer.com/article/10.1186/s13054-023-04327-7" },
+    { "name": "American College of Surgeons: launch of ATLS 11th edition (xABCDE)", "year": "2025", "url": "https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/" }
+  ],
+  "videos": [
+    { "title": "Damage control resuscitation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=damage+control+resuscitation+trauma+lecture", "kind": "search" },
+    { "title": "Trauma-induced coagulopathy and massive transfusion", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=trauma+induced+coagulopathy+massive+transfusion+protocol", "kind": "search" },
+    { "title": "Serratus anterior plane block for rib fractures", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=serratus+anterior+plane+block+rib+fractures+ultrasound", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on anesthesia for trauma",
+    "Barash Clinical Anesthesia: chapter on trauma and burns",
+    "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition (open access, Critical Care 2023)",
+    "CRASH-2 (Lancet 2010) and CRASH-3 (Lancet 2019) trial reports",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on trauma-induced coagulopathy, chest trauma and anaesthesia for the bleeding trauma patient",
+    "ATLS Student Course Manual, current edition"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the consultant on call. A 30-year-old motorcyclist arrives with a heart rate of 135, blood pressure 76/40, GCS 13, a tender distended abdomen and an unstable pelvis. Take me through the first 20 minutes.",
+      "framework": "xABCDE with simultaneous team actions, declare damage control resuscitation and its targets, then the decision about where the patient goes.",
+      "answer": [
+        "I take a brief handover, allocate roles and activate the massive haemorrhage protocol on the history alone.",
+        "I control any external bleeding, give high-flow oxygen with cervical spine restriction, and assess breathing for tension pneumothorax or haemothorax.",
+        "Circulation: pelvic binder at the trochanters, two large-bore lines or intraosseous access, bloods including gas, lactate, crossmatch and coagulation, and eFAST.",
+        "I give tranexamic acid 1 g over 10 minutes, noting the time of injury, and start warmed blood products in a balanced ratio rather than crystalloid.",
+        "With a GCS of 13 and no clear brain injury I accept a systolic pressure of 80-90 mmHg until bleeding is controlled, and I give calcium with the transfusion.",
+        "I keep him warm and delay intubation unless the airway or oxygenation demands it, because induction may precipitate arrest.",
+        "If he does not respond to initial blood he goes directly to theatre for laparotomy and pelvic packing or external fixation, with intubation on the table; if he stabilises, CT first and then angiography or surgery.",
+        "I make sure the family is informed and that documentation and blood bank communication are assigned to a named person."
+      ],
+      "pitfalls": [
+        "Two litres of saline while waiting for blood.",
+        "Intubating in the emergency department with a full dose of propofol.",
+        "Sending an unstable patient to CT."
+      ],
+      "followups": [
+        "How would your pressure target change if his GCS were 6 with a blown pupil?",
+        "What is your induction technique in theatre?",
+        "How do you decide between pelvic packing and angioembolisation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is trauma-induced coagulopathy, and how does it shape the way you transfuse?",
+      "framework": "Define, mechanisms in two phases, how it is detected, and the consequent transfusion strategy with trial evidence.",
+      "answer": [
+        "It is an impairment of haemostasis that begins within minutes of severe injury, before any fluid is given, and is present in about a quarter of major trauma patients, in whom it multiplies mortality.",
+        "The early component needs both tissue injury and shock: endothelial injury with glycocalyx shedding, activation of protein C, hyperfibrinolysis, early fibrinogen depletion and platelet dysfunction.",
+        "It is then aggravated by dilution, hypothermia, acidosis and hypocalcaemia.",
+        "I detect it with early coagulation tests, fibrinogen, platelet count and, where available, viscoelastic testing.",
+        "It is the reason for haemostatic resuscitation: tranexamic acid within three hours on the basis of CRASH-2, and early plasma and platelets with red cells, supported by PROPPR.",
+        "I replace fibrinogen when it is 1.5 g/L or less, keep ionised calcium normal, and keep the patient warm.",
+        "Once bleeding is controlled I switch from fixed ratios to goal-directed therapy, since ITACTIC showed no superiority of one monitoring approach and CRYOSTAT-2 and PROCOAG showed that empirical extra factor replacement for all does not help."
+      ],
+      "pitfalls": [
+        "Describing only the lethal triad and dilution.",
+        "Not knowing the time window for tranexamic acid."
+      ],
+      "followups": [
+        "What exactly did CRASH-2 and CRASH-3 show?",
+        "What is fibrinolysis shutdown?",
+        "How would you set up a massive transfusion protocol here?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Which induction agent do you use for rapid sequence induction in a shocked trauma patient, and why?",
+      "framework": "Physiology first, then compare agents honestly, then state your own practice and dose.",
+      "answer": [
+        "The dose and the degree of resuscitation matter more than the drug: in shock a smaller dose reaches a smaller central compartment and acts on a circulation that depends on sympathetic tone.",
+        "Ketamine at 0.5-1 mg/kg is my usual choice: it maintains sympathetic drive, is analgesic and is familiar and available in every Indian hospital.",
+        "I recognise that in a catecholamine-depleted patient its direct myocardial depression can be unmasked, so I still reduce the dose.",
+        "Etomidate at 0.1-0.2 mg/kg is haemodynamically stable; it causes transient adrenal suppression, whose clinical significance after a single dose remains unproven, and availability is patchy.",
+        "Trials comparing the two in critically ill adults have not shown a consistent difference in mortality, so either is defensible.",
+        "I avoid propofol and thiopentone, or cut them to a small fraction of the usual dose.",
+        "I pair the hypnotic with rocuronium 1.2 mg/kg, have vasopressor and blood running, and induce in theatre with the surgeon ready if the patient is exsanguinating."
+      ],
+      "pitfalls": [
+        "Claiming ketamine never causes hypotension.",
+        "Not mentioning dose reduction.",
+        "Ignoring that ketamine is no longer considered contraindicated in head injury when ventilation is controlled."
+      ],
+      "followups": [
+        "Is ketamine safe in traumatic brain injury?",
+        "Would you use suxamethonium or rocuronium, and why?",
+        "How do you prevent awareness in the hypotensive patient?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 70-year-old man with six left-sided rib fractures and a small haemothorax is in pain, taking shallow breaths, with a saturation of 91% on oxygen. The surgeons ask for your help. What do you offer?",
+      "framework": "Risk assessment, analgesic ladder with regional technique chosen for this patient, supportive care and escalation.",
+      "answer": [
+        "He is at high risk of pneumonia and respiratory failure because of his age and number of fractures, so he needs high-dependency care and effective analgesia now.",
+        "I check for anticoagulants, other injuries including spine and head, and review the chest imaging and drain.",
+        "I start regular paracetamol, a short course of an NSAID if renal function and bleeding risk allow, and titrated opioid, but I do not rely on opioids.",
+        "My regional options are a thoracic epidural or paravertebral catheter, which have the best evidence, or a serratus anterior or erector spinae plane catheter, which are simpler and safer if he is anticoagulated or cannot be positioned.",
+        "For six lateral fractures I would place an ultrasound-guided erector spinae or serratus catheter with an infusion, or a paravertebral catheter if I want denser block.",
+        "Alongside this: humidified oxygen or high-flow nasal oxygen, incentive spirometry, physiotherapy, early mobilisation and thromboprophylaxis.",
+        "I set clear escalation triggers, and I raise surgical rib fixation with the team if he has a flail segment or fails to improve."
+      ],
+      "pitfalls": [
+        "Leaving him on a ward with intermittent opioids.",
+        "Offering an epidural without asking about anticoagulants or spinal injury."
+      ],
+      "followups": [
+        "What scores predict deterioration after rib fractures?",
+        "What are the indications for surgical rib fixation?",
+        "How would you set up a rib fracture pathway in this hospital?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in trauma resuscitation in the last few years?",
+      "framework": "Group by guideline changes, then trials that changed or failed to change practice, then your interpretation.",
+      "answer": [
+        "ATLS released its 11th edition in 2025 with the primary survey reordered to xABCDE, putting control of exsanguinating haemorrhage first.",
+        "The European bleeding guideline reached its sixth edition in 2023, reinforcing restricted volume, early tranexamic acid, fibrinogen replacement at 1.5 g/L or less and monitoring of ionised calcium.",
+        "PATCH-Trauma showed that pre-hospital tranexamic acid reduced early deaths but did not improve functional outcome at six months.",
+        "CRYOSTAT-2 showed no survival benefit from early empirical cryoprecipitate, and PROCOAG showed no benefit and more thrombosis with empirical prothrombin complex concentrate.",
+        "UK-REBOA found that emergency department aortic balloon occlusion probably increased mortality.",
+        "Whole blood has returned to civilian practice, which is of interest in India where whole blood is still widely stocked.",
+        "My reading is that the core bundle is established and that adding more empirical products does not help; the gains now are in speed of haemorrhage control and system organisation."
+      ],
+      "pitfalls": [
+        "Listing trials without results.",
+        "Quoting an outdated ATLS edition."
+      ],
+      "followups": [
+        "How would these change your department's protocol?",
+        "What is the evidence for whole blood?",
+        "What is the role of viscoelastic testing?"
+      ]
+    }
+  ]
+}

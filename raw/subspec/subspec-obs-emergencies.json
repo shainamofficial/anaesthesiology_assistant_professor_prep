@@ -1,0 +1,249 @@
+{
+  "id": "subspec-obs-emergencies",
+  "domain": "subspec",
+  "order": 5,
+  "title": "Obstetric emergencies and special situations",
+  "priority": "must",
+  "summary": "Lead a maternal collapse to perimortem caesarean within 5 minutes, recognise amniotic fluid embolism and high spinal, and apply clear principles to non-obstetric and fetal surgery and to respiratory failure in pregnancy.",
+  "highYield": [
+    "Maternal cardiac arrest: standard ALS drugs, doses and defibrillation energies, plus manual left uterine displacement from 20 weeks (uterus at or above the umbilicus), IV access above the diaphragm and early intubation by the most experienced person.",
+    "Perimortem caesarean (resuscitative hysterotomy): start by 4 minutes if no return of circulation and deliver by 5 minutes, at the site of arrest, without moving to theatre (AHA 2015 statement; RCOG GTG 56). It is done to resuscitate the mother.",
+    "Reversible causes: 4 Hs and 4 Ts plus eclampsia, intracranial haemorrhage, amniotic fluid embolism, magnesium or local anaesthetic toxicity and high spinal (AHA mnemonic BEAU-CHOPS).",
+    "Amniotic fluid embolism: sudden hypoxia, hypotension or arrest, and coagulopathy during labour or within 30 minutes of placental delivery, with no fever; incidence roughly 2-6 per 100,000 births. Treatment is supportive (SMFM 2016).",
+    "AFE haemodynamics: acute pulmonary hypertension and RV failure first, then LV failure and non-cardiogenic pulmonary oedema, then DIC: avoid fluid overload, use noradrenaline, inotrope and pulmonary vasodilators.",
+    "High or total spinal: classically after a spinal following a partially working epidural, or unrecognised intrathecal catheter; hypotension, bradycardia, weak arms, difficulty speaking then apnoea. Treat with oxygen, ventilation or intubation with a small dose of hypnotic, vasopressors, atropine and uterine displacement.",
+    "Local anaesthetic toxicity: 20% lipid emulsion 1.5 mL/kg bolus then 15 mL/kg/h (AAGBI); pregnancy lowers the threshold.",
+    "Non-obstetric surgery: never deny indicated surgery in any trimester; no anaesthetic drug in clinical use is a proven human teratogen; second trimester is preferred for surgery that can wait; maintain oxygenation, normal pregnancy PaCO2 and uteroplacental perfusion (ACOG Committee Opinion 775 with ASA).",
+    "Respiratory failure in pregnancy: target SpO2 of 94-95% or more and PaCO2 near the pregnant normal of 30-32 mmHg; prone positioning and ECMO are feasible; delivery is not a routine treatment for maternal hypoxaemia."
+  ],
+  "deep": [
+    {
+      "h": "Maternal collapse and cardiac arrest",
+      "p": [
+        "Arrest in pregnancy is rare (about 1 in 12,000 to 1 in 36,000 maternities in published series) and survival is better than in other adult arrests when the cause is reversible and the response is drilled. The pregnant modifications address aortocaval compression, rapid desaturation, aspiration risk and a difficult airway. Tilting the whole patient degrades compressions, so keep her supine on a firm surface and displace the uterus manually to the left. Hand position for compressions is the standard mid-sternal position.",
+        "Emptying the uterus relieves caval compression, improves venous return and chest compliance, and reduces oxygen demand. Fetal survival is best when delivery occurs within 5 minutes of arrest, but intact survival is reported much later, so late is better than never. No consent, anaesthesia or sterile preparation is needed: a scalpel is the only essential instrument. Remove fetal monitors; do not assess the fetus."
+      ],
+      "list": [
+        "Call the maternal arrest team: obstetrician, anaesthetist, neonatal team, with the perimortem caesarean pack.",
+        "Stop magnesium and give calcium if it was running; think local anaesthetic toxicity if an epidural is in use.",
+        "Haemorrhage is the commonest reversible cause in many series: activate the major haemorrhage protocol early.",
+        "Consider thrombolysis for massive pulmonary embolism even peripartum if arrest is refractory, and ECMO where available.",
+        "After return of circulation: left lateral tilt if undelivered, targeted temperature management is not contraindicated, haemostasis after hysterotomy, ICU."
+      ]
+    },
+    {
+      "h": "Amniotic fluid embolism",
+      "p": [
+        "AFE behaves as an anaphylactoid, complement-mediated reaction to fetal material rather than a mechanical embolus; fetal squames in the maternal pulmonary circulation are neither sensitive nor specific. Risk associations include induction of labour, operative delivery, placenta praevia, abruption and older maternal age, but it is unpredictable. Reported mortality has fallen from historical figures above 60% to roughly 20% or lower in recent registries, with neurological morbidity in survivors.",
+        "The uniform research criteria (Clark 2016, SMFM and AFE Foundation) require: sudden cardiorespiratory arrest or both hypotension and respiratory compromise; overt DIC by a modified ISTH score; onset during labour or within 30 minutes of delivery of the placenta; and no fever of 38 degrees C or more. Clinically it is a diagnosis of exclusion against haemorrhage, pulmonary embolism, anaphylaxis, sepsis, high spinal, local anaesthetic toxicity, myocardial infarction and eclampsia."
+      ],
+      "list": [
+        "Immediate: high-quality CPR if arrested, intubate, 100% oxygen, perimortem caesarean if undelivered and no response.",
+        "Circulation: noradrenaline for hypotension; dobutamine or milrinone for RV failure; avoid large fluid volumes that distend the failing RV; bedside echocardiography guides therapy.",
+        "Pulmonary vasodilators where available: inhaled nitric oxide, inhaled or IV prostacyclin, sildenafil.",
+        "Coagulopathy and atony follow in most survivors: massive transfusion with early fibrinogen replacement, tranexamic acid, uterotonics, viscoelastic testing.",
+        "VA-ECMO for refractory cardiopulmonary failure in centres that offer it.",
+        "The atropine, ondansetron, ketorolac (A-OK) regimen and C1 esterase inhibitor rest on case reports only and should not delay supportive care."
+      ]
+    },
+    {
+      "h": "High spinal and other anaesthetic emergencies",
+      "list": [
+        "Risk factors for high block: spinal after epidural top-ups (compressed dural sac), large or rapid epidural bolus through a subdural or intrathecal catheter, short stature, repeated spinal after a partial block.",
+        "Subdural block: slow onset over 15-30 minutes, patchy but extensive sensory block with relative motor and sympathetic sparing, sometimes Horner syndrome.",
+        "Management of high block: reassure and call for help, 100% oxygen, support or control ventilation (induction agent in reduced dose to avoid awareness, suxamethonium or rocuronium, cricoid if used locally), vasopressors (phenylephrine, ephedrine, adrenaline if severe), atropine for bradycardia, left uterine displacement, fluids; deliver the baby if fetal compromise persists; ventilate until the block recedes, usually 1-2 hours.",
+        "Prevention: aspirate and fractionate epidural doses, treat every dose as a test dose, reduce the spinal dose by about 20% after a recent epidural top-up or use a CSE.",
+        "Failed intubation: OAA/DAS 2015 algorithms; oxygenation takes priority and the decision to wake or proceed should have been made before induction.",
+        "Anaphylaxis in pregnancy: adrenaline in standard doses, uterine displacement, early delivery if refractory; common triggers are antibiotics, suxamethonium, latex and chlorhexidine."
+      ]
+    },
+    {
+      "h": "Non-obstetric surgery during pregnancy",
+      "p": [
+        "About 1-2% of pregnant women need surgery, most often appendicectomy, cholecystectomy, trauma and adnexal surgery. The risks are those of the underlying disease, preterm labour and miscarriage rather than of anaesthetic drugs. The joint ACOG and ASA position is that a pregnant woman should never be denied indicated surgery or have it delayed regardless of trimester, that elective surgery should wait until after delivery, and that non-urgent surgery is best done in the second trimester. The US FDA 2016 warning on anaesthetic neurotoxicity (third trimester, exposure over 3 hours or repeated) should be mentioned in counselling but should not delay necessary surgery."
+      ],
+      "list": [
+        "Pre-operative: obstetric consultation; aspiration prophylaxis from about 18-20 weeks; thromboprophylaxis; discuss corticosteroids if 24-34 weeks and at risk of delivery.",
+        "Fetal monitoring: document fetal heart rate before and after surgery at any gestation; continuous intra-operative monitoring only if the fetus is viable, monitoring is physically possible, an obstetrician is available and intervention (caesarean) is feasible and consented.",
+        "Positioning: left uterine displacement after 20 weeks.",
+        "Technique: regional where practical (less drug exposure, good analgesia); GA with RSI from mid-pregnancy; reduced MAC.",
+        "Maintain maternal oxygenation, normocapnia for pregnancy, normotension (phenylephrine or ephedrine), normothermia and normoglycaemia: fetal wellbeing depends on uteroplacental flow, which is not autoregulated.",
+        "Laparoscopy is acceptable in any trimester (SAGES): open entry, insufflation pressure 10-15 mmHg, capnography, limit Trendelenburg extremes.",
+        "Drugs: avoid NSAIDs after about 28-30 weeks (ductal constriction, oligohydramnios); nitrous oxide is not a proven human teratogen but is easily avoided; neostigmine with glycopyrrolate can cause fetal bradycardia (atropine crosses the placenta better); data on sugammadex in pregnancy are limited and it binds progestogens in vitro, so use it when there is a clear indication.",
+        "No evidence supports prophylactic tocolysis; treat contractions if they occur. Volatile agents relax the uterus, which is an advantage intra-operatively."
+      ]
+    },
+    {
+      "h": "Fetal surgery basics",
+      "table": {
+        "head": ["Procedure type", "Examples", "Anaesthetic essentials"],
+        "rows": [
+          ["Minimally invasive (fetoscopic or needle)", "Laser ablation for twin-twin transfusion, intrauterine transfusion, shunts, fetoscopic tracheal occlusion for diaphragmatic hernia", "Local infiltration or neuraxial with light maternal sedation (remifentanil also immobilises the fetus); minimal uterine relaxation needed; fetal analgesia and paralysis given directly when the fetus is instrumented"],
+          ["Open mid-gestation", "Myelomeningocele repair (MOMS trial, NEJM 2011: less shunting and better motor outcome, more prematurity and uterine dehiscence)", "GA with epidural; profound uterine relaxation (volatile around 2 MAC, or lower-dose volatile with IV supplementation, plus nitroglycerin); arterial line; vasopressor to keep uteroplacental perfusion; restricted fluids because tocolytics (magnesium) predispose to pulmonary oedema; fetal IM fentanyl, atropine and relaxant; aggressive postoperative tocolysis and epidural analgesia"],
+          ["EXIT (ex utero intrapartum treatment)", "Fetal airway obstruction from neck masses, CHAOS, transition to ECMO", "Planned caesarean with deep volatile anaesthesia to keep the uterus relaxed and placenta perfusing while the fetal airway is secured on placental support; then reduce volatile sharply and give uterotonics to prevent atony and haemorrhage"]
+        ]
+      },
+      "p": [
+        "There are two patients, and the mother takes risk without direct benefit: maternal safety is the first principle. Fetal monitoring uses echocardiography and umbilical flow; fetal bradycardia is treated by improving maternal haemodynamics, relieving cord compression, and direct fetal resuscitation drugs prepared in weight-based unit doses."
+      ]
+    },
+    {
+      "h": "Respiratory failure and COVID-19 in pregnancy",
+      "list": [
+        "Pregnancy reduces respiratory reserve (lower FRC, higher oxygen consumption) and the fetus needs maternal PaO2 above about 70 mmHg: aim for SpO2 of 94-95% or higher.",
+        "A PaCO2 of 40 mmHg already represents ventilatory failure; allow only mild permissive hypercapnia (roughly up to 45-50 mmHg has been tolerated) because maternal acidosis impairs fetal carbon dioxide elimination.",
+        "Escalation as in other adults: high-flow nasal oxygen, NIV with aspiration awareness, early intubation by an expert, lung-protective ventilation at 6 mL/kg predicted body weight; plateau pressure limits may be slightly relaxed late in pregnancy because chest wall compliance is reduced.",
+        "Prone positioning is feasible in all trimesters with padding to offload the abdomen; left lateral or supported supine otherwise.",
+        "Pregnant women were at higher risk of severe COVID-19, ICU admission and preterm birth, especially in the third trimester and with the Delta variant.",
+        "Corticosteroids for oxygen-requiring COVID-19: RCOG advised prednisolone or hydrocortisone (little fetal transfer) unless dexamethasone or betamethasone was indicated for fetal lung maturity. Tocilizumab and thromboprophylaxis were used as in non-pregnant adults.",
+        "Delivery is decided on obstetric grounds or when it would clearly help maternal resuscitation; it does not reliably improve oxygenation.",
+        "ECMO outcomes in pregnant and postpartum women are comparable to or better than other adult ARDS cohorts.",
+        "For caesarean section in a woman with respiratory infection, neuraxial anaesthesia is preferred if oxygenation and coagulation allow; GA with full airborne precautions otherwise."
+      ]
+    }
+  ],
+  "pearls": [
+    "Perimortem caesarean is for the mother: say this first.",
+    "Do not move an arrested pregnant woman to theatre.",
+    "AFE is a clinical triad with a time window: hypoxia, hypotension, coagulopathy around delivery. If only one is present, look for another diagnosis.",
+    "After any failed or patchy epidural, the next spinal dose is the dangerous one.",
+    "In non-obstetric surgery the best thing you can do for the fetus is to look after the mother's oxygenation and blood pressure."
+  ],
+  "guidelines": [
+    { "name": "RCOG Green-top Guideline 56: Maternal Collapse in Pregnancy and the Puerperium", "year": "2019", "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/maternal-collapse-in-pregnancy-and-the-puerperium-green-top-guideline-no-56/" },
+    { "name": "AHA Scientific Statement: Cardiac Arrest in Pregnancy", "year": "2015", "url": "https://www.ahajournals.org/doi/10.1161/cir.0000000000000300" },
+    { "name": "SMFM Clinical Guidelines No. 9: Amniotic fluid embolism: diagnosis and management", "year": "2016", "url": "https://pubmed.ncbi.nlm.nih.gov/26987420/" },
+    { "name": "OAA/DAS guidelines for difficult and failed tracheal intubation in obstetrics", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" }
+  ],
+  "videos": [
+    { "title": "Maternal cardiac arrest and perimortem caesarean section", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=maternal+cardiac+arrest+perimortem+caesarean+resuscitative+hysterotomy", "kind": "search" },
+    { "title": "Amniotic fluid embolism for anaesthetists", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=amniotic+fluid+embolism+anesthesia+lecture", "kind": "search" },
+    { "title": "Anaesthesia for non-obstetric surgery in pregnancy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+non-obstetric+surgery+pregnancy", "kind": "search" }
+  ],
+  "reading": [
+    "Chestnut's Obstetric Anesthesia: chapters on embolic disorders, nonobstetric surgery during pregnancy, and fetal surgery",
+    "ACOG Committee Opinion 775: Nonobstetric Surgery During Pregnancy (2019, with ASA)",
+    "Clark SL et al. Proposed diagnostic criteria for the case definition of amniotic fluid embolism in research studies. AJOG 2016",
+    "MBRRACE-UK Saving Lives, Improving Mothers' Care reports (anaesthesia chapters)",
+    "BJA Education: articles on maternal collapse, amniotic fluid embolism and anaesthesia for fetal surgery"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call. A 32-week pregnant woman collapses in the antenatal ward and has no pulse. Describe exactly what you do.",
+      "framework": "ALS with pregnancy modifications, the 4-5 minute hysterotomy rule, causes, post-resuscitation.",
+      "answer": [
+        "Confirm arrest, call the maternal cardiac arrest team and the neonatal team, note the time aloud, and start compressions on a firm surface with the patient supine.",
+        "An assistant performs manual left uterine displacement; no tilt.",
+        "Bag-mask ventilation with 100% oxygen, then early intubation by me with a 6.0-6.5 tube; defibrillate at standard energies if shockable; adrenaline 1 mg every 3-5 minutes; IV or intraosseous access above the diaphragm.",
+        "I ask the obstetrician to prepare for resuscitative hysterotomy immediately: incision at 4 minutes without return of circulation, baby out by 5, on the ward bed.",
+        "In parallel I look for the cause: haemorrhage, embolism (thrombotic or amniotic), cardiac disease, eclampsia or intracranial event, sepsis, drugs including magnesium and local anaesthetic, high spinal; give calcium if on magnesium, lipid if local anaesthetic is possible, blood if bleeding.",
+        "After return of circulation expect uterine bleeding: move to theatre for closure, uterotonics, antibiotics, transfusion.",
+        "Post-arrest care in ICU with echocardiography and CT as indicated; debrief staff and family and report to the maternal death or near-miss review."
+      ],
+      "pitfalls": [
+        "Transferring to theatre for the caesarean.",
+        "Reducing drug doses or shock energy because she is pregnant."
+      ],
+      "followups": [
+        "Would you still do a hysterotomy at 18 weeks?",
+        "How would you train the ward staff for this?",
+        "What is in your perimortem caesarean pack?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During a caesarean section under spinal, just after delivery of the placenta, the patient becomes agitated, desaturates to 82%, BP falls to 60 systolic and the surgeon reports that blood is not clotting. What is your diagnosis and management?",
+      "framework": "Name the likely diagnosis and differentials, then airway, circulation, coagulation, escalation.",
+      "answer": [
+        "The combination of sudden hypoxia, cardiovascular collapse and coagulopathy at delivery is amniotic fluid embolism until proven otherwise; I also consider haemorrhage, anaphylaxis, pulmonary thromboembolism, high block and air embolism.",
+        "Call for senior help and declare an emergency; 100% oxygen and intubate early with a haemodynamically stable induction.",
+        "Start CPR if output is lost; noradrenaline or adrenaline boluses and infusion; arterial and central access.",
+        "Expect RV failure: restrict fluid, add dobutamine or milrinone, get a bedside echo, and ask for inhaled nitric oxide or prostacyclin if available.",
+        "Activate the massive transfusion protocol: red cells, early cryoprecipitate or fibrinogen concentrate, plasma, platelets, tranexamic acid, calcium; send coagulation and fibrinogen and use TEG or ROTEM.",
+        "Treat atony aggressively with oxytocin infusion and other uterotonics chosen for the haemodynamics, with balloon or surgical measures and early hysterectomy if needed.",
+        "Call ICU and consider ECMO referral for refractory failure. Take blood for tryptase to help exclude anaphylaxis.",
+        "Afterwards: detailed documentation, debrief, and honest discussion with the family."
+      ],
+      "pitfalls": [
+        "Treating as simple spinal hypotension with fluid boluses.",
+        "Waiting for laboratory confirmation of DIC before giving products."
+      ],
+      "followups": [
+        "What are the diagnostic criteria for AFE?",
+        "What is the pathophysiology?",
+        "Is there a role for the A-OK regimen?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 26-week pregnant woman needs a laparoscopic appendicectomy. How do you conduct the anaesthetic, and what do you tell her about risk to the baby?",
+      "framework": "Counselling, pre-operative preparation, intra-operative goals, fetal monitoring, postoperative.",
+      "answer": [
+        "I tell her that untreated appendicitis is far more dangerous to her and the baby than the anaesthetic, that no anaesthetic drug is proven to cause birth defects, and that the main risk is preterm labour from the disease and surgery.",
+        "Obstetric review, fetal heart rate documented, steroids discussed with the obstetrician, antacid prophylaxis and thromboprophylaxis.",
+        "GA with RSI and a cuffed tube, left lateral tilt, standard monitoring and capnography.",
+        "Maintain SpO2, MAP within 20% of baseline with phenylephrine, end-tidal CO2 about 30-34 mmHg, normothermia.",
+        "Ask the surgeon for open entry, pressure 10-12 mmHg, minimal Trendelenburg.",
+        "At 26 weeks the fetus is viable: I would do pre- and post-operative fetal heart rate and uterine activity monitoring; continuous intra-operative monitoring is rarely practical in abdominal laparoscopy.",
+        "Analgesia with paracetamol, port-site local anaesthetic and short-course opioid; avoid NSAIDs at this gestation or limit to under 48 hours after discussion.",
+        "Postoperatively monitor for contractions and treat if they occur; no prophylactic tocolysis."
+      ],
+      "pitfalls": [
+        "Suggesting the operation should be delayed to a 'safer' time.",
+        "Hyperventilating or allowing hypotension."
+      ],
+      "followups": [
+        "Would you use sugammadex?",
+        "How would this differ at 10 weeks?",
+        "What if the fetal heart rate drops intra-operatively?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Twenty minutes after a spinal for caesarean section in a woman whose labour epidural had been topped up unsuccessfully, she complains she cannot breathe and her hands are weak. What is happening and what do you do?",
+      "framework": "Diagnosis and mechanism, immediate management, prevention.",
+      "answer": [
+        "This is a high spinal: the epidural volume has compressed the dural sac and enhanced cephalad spread of the intrathecal dose.",
+        "I reassure her, call for help, give 100% oxygen and assess grip, voice, respiratory effort and consciousness.",
+        "Support the circulation: phenylephrine and ephedrine boluses, atropine for bradycardia, adrenaline if unresponsive, left displacement, fluid.",
+        "If she cannot speak, is desaturating or losing consciousness, I intubate with a small dose of induction agent and a relaxant, and ventilate until the block regresses; I ensure amnesia with volatile once stable.",
+        "Deliver the baby as planned: maternal resuscitation is fetal resuscitation.",
+        "Explain events to her afterwards and document; follow up for awareness or psychological sequelae.",
+        "Prevention: after a failed top-up, reduce the spinal dose by around 20-30%, or use CSE with a small dose, or re-site the epidural if time allows."
+      ],
+      "pitfalls": [
+        "Intubating without any hypnotic in a conscious paralysed patient.",
+        "Head-down positioning to improve blood pressure."
+      ],
+      "followups": [
+        "How does a subdural block present?",
+        "How do you distinguish this from local anaesthetic toxicity?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you run a multidisciplinary drill on maternal collapse for this hospital?",
+      "framework": "Objectives, scenario design, participants, debrief, system fixes.",
+      "answer": [
+        "Objectives: recognise arrest, call the correct team, uterine displacement, early airway, hysterotomy by 5 minutes, haemorrhage control.",
+        "In-situ, unannounced simulation in the labour room and antenatal ward with a low-cost manikin and a real team: obstetric and anaesthesia residents, nurses, neonatal staff, blood bank on the phone.",
+        "Use a timekeeper and checklist: time to compressions, displacement, first shock or adrenaline, incision.",
+        "Structured debrief focusing on teamwork and latent system errors such as missing scalpel, wrong phone number, no firm board.",
+        "Fix what is found: perimortem caesarean pack on every arrest trolley, a single emergency number, laminated cognitive aid.",
+        "Repeat quarterly, rotate scenarios (AFE, eclampsia, local anaesthetic toxicity, haemorrhage), and record improvement in times as a departmental quality project."
+      ],
+      "pitfalls": [
+        "A lecture-only plan with no in-situ testing of the system."
+      ],
+      "followups": [
+        "How do you assess the effectiveness of simulation training?"
+      ]
+    }
+  ]
+}

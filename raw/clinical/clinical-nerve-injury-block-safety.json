@@ -1,0 +1,220 @@
+{
+  "id": "clinical-nerve-injury-block-safety",
+  "domain": "clinical",
+  "order": 17,
+  "title": "Safety in regional anaesthesia: nerve injury, wrong-side block, asepsis and NRFit",
+  "priority": "should",
+  "summary": "Explain how nerves are injured and how you reduce the risk, investigate a postoperative deficit systematically, and describe system defences such as Prep Stop Block and NRFit connectors.",
+  "highYield": [
+    "Transient postoperative neurological symptoms after peripheral nerve block are common (several percent in the first days) but long-term injury is rare, in the order of **2-4 per 10,000 blocks**; most perioperative nerve injuries are surgical, positional or tourniquet-related rather than block-related.",
+    "Mechanisms: **mechanical** (needle trauma, intrafascicular injection), **pressure** (high-pressure injection, haematoma), **chemical** (local anaesthetic neurotoxicity is concentration- and time-dependent), **ischaemic** (vasoconstrictors, tourniquet, hypotension) and **inflammatory**.",
+    "Pre-existing neuropathy (diabetes, chemotherapy, spinal stenosis, multiple sclerosis) makes nerves more vulnerable: the 'double crush' concept.",
+    "No monitor is reliable alone. Ultrasound shows the needle and spread; a motor response at **0.2 mA or less** is specific but insensitive for intraneural placement; **opening injection pressure above 15 psi** is associated with needle-nerve contact, and low pressure has a high negative predictive value.",
+    "Pain or paraesthesia on injection is a warning but is absent in many injuries, so sedation should be light enough for meaningful contact.",
+    "ASRA 2015 practice advisory: do not routinely perform blocks in anaesthetised or deeply sedated **adults**; in **children** the benefit of immobility outweighs the risk and large registries (PRAN) support asleep blocks. Interscalene block under general anaesthesia in adults is specifically discouraged.",
+    "Wrong-side block is a preventable serious incident. **Stop Before You Block** (2011) was refreshed in 2021 as **Prep Stop Block**: the STOP moment occurs immediately before needle insertion, with anaesthetist and assistant together checking the surgical site mark and consent form.",
+    "Neuraxial asepsis: hand wash, cap, mask, sterile gown and gloves, large drape, **0.5% chlorhexidine in alcohol** allowed to dry and kept away from equipment (Association of Anaesthetists 2014).",
+    "**NRFit (ISO 80369-6)** connectors for neuraxial and regional devices are about 20% smaller than Luer and colour-coded yellow, physically preventing wrong-route connection with intravenous equipment.",
+    "A new deficit after a block: examine and document, exclude a compressive or evolving cause urgently (haematoma, abscess, compartment syndrome, tight cast), then early neurology referral with nerve conduction studies and EMG; changes take about 2-3 weeks to appear, so an early study mainly establishes the baseline."
+  ],
+  "deep": [
+    {
+      "h": "How nerves are injured",
+      "p": [
+        "A peripheral nerve consists of axons in endoneurium, grouped into fascicles bounded by perineurium (the blood-nerve barrier, mechanically tough), within loose epineurium containing fat and vessels. Proximal nerves (roots, trunks) have few large fascicles and little connective tissue; distal nerves have many small fascicles in abundant stroma, which may explain why intraneural injection distally is often harmless whereas proximal intraneural injection is not. Injection inside a fascicle generates high pressure, disrupts the perineurium and exposes axons to concentrated local anaesthetic."
+      ],
+      "table": {
+        "head": ["Seddon grade", "Pathology", "Recovery"],
+        "rows": [
+          ["Neurapraxia", "Focal demyelination, axon intact", "Weeks to 3 months, complete"],
+          ["Axonotmesis", "Axon disrupted, connective tissue sheath intact, Wallerian degeneration", "Regrowth about 1 mm per day; variable"],
+          ["Neurotmesis", "Complete transection", "None without surgery"]
+        ]
+      },
+      "list": [
+        "Patient risk factors: pre-existing neuropathy, diabetes, extremes of body habitus, male sex and elderly (ulnar), peripheral vascular disease, smoking.",
+        "Surgical factors: traction and retractors, tourniquet pressure and duration, positioning, casts, haematoma, compartment syndrome.",
+        "Anaesthetic factors: needle type (short-bevel needles enter fascicles less easily but cause more damage if they do), intraneural injection, high concentration and prolonged exposure, adrenaline in nerves with compromised blood supply."
+      ]
+    },
+    {
+      "h": "Prevention: the layered approach",
+      "list": [
+        "**Patient selection and consent**: document pre-existing deficits; discuss the risk of temporary and permanent nerve damage in understandable numbers.",
+        "**Ultrasound**: keep the needle tip in view, inject around rather than into the nerve, stop if the nerve swells. Operators miss the tip in a proportion of injections, so ultrasound alone has not reduced injury rates in registry data.",
+        "**Nerve stimulation**: absence of a response does not exclude intraneural placement; a twitch at 0.2 mA or below means withdraw.",
+        "**Injection pressure**: in-line pressure manometers or the 'half-the-air' compressed air technique limit pressure below about 15 psi; subjective syringe feel is unreliable.",
+        "**Patient feedback**: avoid deep sedation in adults; stop for severe pain or paraesthesia on injection.",
+        "**Dose**: lowest effective concentration and volume; be cautious with additives.",
+        "**After the block**: protect the insensate limb, avoid tight casts, written advice, and a route for the patient to report persistent numbness.",
+        "ASRA's advisory states that no monitor has been shown to prevent injury, which is why combining them ('triple monitoring') is a matter of logic rather than proof."
+      ]
+    },
+    {
+      "h": "Awake or asleep?",
+      "list": [
+        "**Adults, peripheral blocks**: perform awake or lightly sedated wherever possible. Anaesthetised patients cannot report pain on injection or early LAST symptoms. Exceptions are justified when the patient cannot cooperate (severe dementia, intellectual disability, uncontrollable movement) and the benefit is clear; document the reasoning.",
+        "**Adults, neuraxial blocks**: lumbar neuraxial blocks under general anaesthesia are discouraged; thoracic epidurals and interscalene blocks in particular should not be placed asleep because of direct cord injury.",
+        "**Children**: asleep blocks are standard. The Pediatric Regional Anesthesia Network data on more than 100,000 blocks show no permanent deficits attributable to performing blocks under general anaesthesia and a low complication rate.",
+        "**Fascial plane blocks** (TAP, erector spinae, rectus sheath) are distant from named nerves and are routinely performed after induction; the main risk is LAST and visceral or vascular puncture."
+      ]
+    },
+    {
+      "h": "Approach to a postoperative neurological deficit",
+      "list": [
+        "**See the patient early** and take the complaint seriously: history of onset, pain on injection, distribution, progression.",
+        "**Examine and document**: sensory map, motor grading, reflexes; decide whether the pattern fits the block, a single nerve, a root or a central lesion.",
+        "**Exclude the emergencies first**: neuraxial haematoma or abscess (urgent MRI), compartment syndrome, expanding haematoma, tight dressing or cast, vascular injury.",
+        "**Is the block simply prolonged?** Check drug, dose, additives and catheter; a single-shot block persisting beyond about 24-48 hours needs investigation.",
+        "**Mild or resolving sensory symptoms**: reassure, review in 1-2 weeks.",
+        "**Motor deficit, severe pain, or no improvement**: early neurology referral. Nerve conduction studies and EMG early (to identify pre-existing disease and establish a baseline) and repeated at about 3 weeks when denervation changes are established; MRI or ultrasound of the nerve when a structural lesion is possible.",
+        "**Communication and governance**: open disclosure, involve the surgeon, incident report, follow up until resolution, neuropathic pain management and physiotherapy; refer for peripheral nerve surgical opinion if there is no recovery by 3-6 months."
+      ]
+    },
+    {
+      "h": "Wrong-side block: Stop Before You Block and Prep Stop Block",
+      "p": [
+        "Wrong-side block is classified as a Never Event in the UK National Health Service. Contributory factors identified in case reviews and by the Healthcare Safety Investigation Branch in 2018 were: delay or distraction between the WHO sign-in and the block, patient turned prone or lateral, block performed away from theatre, time pressure, a second block or change of operator, covered site marks, and blocks performed after induction."
+      ],
+      "list": [
+        "**Stop Before You Block (2011)**: a pause immediately before needle insertion to confirm the side, separate from the WHO checklist.",
+        "**Prep Stop Block (2021, RA-UK and Safe Anaesthesia Liaison Group)**: a standardised three-step procedure. PREP: prepare the patient, ultrasound, drugs and skin. STOP: the anaesthetist and assistant both stop; together they view the surgical site mark and check the consent form to confirm the side; the assistant holds the block needle until this is done. BLOCK: proceed immediately; repeat the process for every separate block, change of position or delay.",
+        "A 2022 addition covers blocks close to the midline (for example erector spinae, paravertebral), where side confusion arises when the patient is turned.",
+        "Local reinforcement: block-side marking by the anaesthetist, the block needle kept with the assistant, and audit of compliance by observation rather than paperwork."
+      ]
+    },
+    {
+      "h": "Asepsis, wrong-route errors and NRFit",
+      "list": [
+        "**Infection risk** rises with catheters, duration beyond 3-4 days, immunocompromise, diabetes and poor technique. Single-shot peripheral blocks: skin disinfection, sterile gloves, sterile probe cover and sterile gel. Catheters and all neuraxial procedures: full aseptic precautions.",
+        "**Chlorhexidine** is superior to povidone iodine for skin antisepsis but neurotoxic. The Association of Anaesthetists (2014) recommends 0.5% in alcohol for neuraxial block, applied before opening or while covering the equipment, allowed to dry, with a change of gloves if contaminated. Tinted solutions and single-use applicators reduce the risk of confusion with injectate.",
+        "**Wrong-route errors**: intrathecal vincristine, epidural infusions connected to intravenous lines, and intravenous bupivacaine have caused deaths. Human factors solutions: separate storage, distinct labelling, yellow epidural lines and pumps, and no injection ports on epidural lines.",
+        "**NRFit** is the ISO 80369-6 design for neuraxial and regional applications: spinal and epidural needles, catheters, filters, syringes, block needles and infusion sets with a dedicated small-bore connector that will not mate with Luer. The whole chain must be converted together, including drawing-up needles and syringes; adapters defeat the purpose.",
+        "**Indian context**: NRFit devices are marketed but adoption is patchy and cost-sensitive; until conversion, rely on strict labelling, dedicated trolleys and double checks.",
+        "**Drug errors within regional anaesthesia**: look-alike ampoules (tranexamic acid mistaken for bupivacaine in spinal trays has caused fatal intrathecal injection, with repeated safety alerts); store tranexamic acid away from spinal drugs and read every ampoule aloud."
+      ]
+    }
+  ],
+  "pearls": [
+    "State the denominator: most nerve injuries after surgery under regional anaesthesia are not caused by the block; nevertheless the anaesthetist should lead the early assessment.",
+    "Nerve conduction studies at day 1-3 are not useless: they identify pre-existing neuropathy, which has medico-legal and prognostic value.",
+    "The STOP moment is immediately before the needle, not at sign-in. A check performed five minutes earlier and followed by repositioning does not count.",
+    "Intrathecal tranexamic acid error is a current patient-safety theme: know how you would prevent it in your theatre.",
+    "Low injection pressure does not guarantee safety, and high pressure can also mean a needle against fascia or a blocked needle; reposition regardless."
+  ],
+  "guidelines": [
+    { "name": "Second ASRA practice advisory on neurologic complications associated with regional anesthesia and pain medicine: executive summary (Neal et al.)", "year": "2015", "url": "https://rapm.bmj.com/content/40/5/401" },
+    { "name": "RA-UK and Safe Anaesthesia Liaison Group: Prep Stop Block national standard operating procedure", "year": "2021", "url": "https://ra-uk.org/resources/prep-stop-block" },
+    { "name": "Haslam et al., 'Prep, stop, block': refreshing 'stop before you block' with new national guidance (Anaesthesia)", "year": "2022", "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.15647" },
+    { "name": "New Prep, Stop, Block guidance for blocks close to the midline (open access)", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9581588/" }
+  ],
+  "videos": [
+    { "title": "Prep Stop Block: preventing wrong-side nerve block", "source": "YouTube search (RA-UK, RCoA)", "url": "https://www.youtube.com/results?search_query=Prep+Stop+Block+RA-UK+wrong+side+block", "kind": "search" },
+    { "title": "Nerve injury after peripheral nerve block: mechanisms and monitoring", "source": "YouTube search (NYSORA, ASRA)", "url": "https://www.youtube.com/results?search_query=nerve+injury+peripheral+nerve+block+injection+pressure+monitoring+NYSORA", "kind": "search" }
+  ],
+  "reading": [
+    "ASRA practice advisory on neurologic complications (2015), full supplement in Regional Anesthesia and Pain Medicine",
+    "NYSORA open-access chapters on neurologic complications of peripheral nerve blocks and on monitoring during nerve blocks",
+    "Association of Anaesthetists: Safety guideline, skin antisepsis for central neuraxial blockade (2014)",
+    "BJA Education articles on peripheral nerve injury associated with regional anaesthesia and on NRFit neuraxial connectors",
+    "Miller's Anesthesia, chapter on Peripheral Nerve Blocks; Hadzic's Textbook of Regional Anesthesia, chapters on complications"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A resident calls you on the first postoperative morning: a patient who had a supraclavicular block for forearm plating yesterday afternoon has a wrist drop and numbness over the dorsum of the hand. How do you proceed?",
+      "framework": "See, examine, exclude urgent causes, localise, investigate on a timeline, communicate.",
+      "answer": [
+        "I see the patient myself the same morning. I ask about pain or paraesthesia during the block, when the rest of the block wore off, and whether the deficit is static or changing.",
+        "I examine and document carefully: is it isolated radial nerve dysfunction (wrist and finger extension, first web space sensation) or part of a wider plexus pattern? Triceps involvement localises proximal to the spiral groove.",
+        "First I exclude urgent, correctable causes: tight plaster or dressing, forearm compartment syndrome, haematoma; and I check block details (drug, dose, additives such as dexamethasone that prolong block to 24 hours or more).",
+        "I speak to the surgeon: radial nerve or posterior interosseous nerve injury from retraction, plates or the fracture itself, and tourniquet neurapraxia, are more likely than block injury for an isolated radial palsy after forearm or humeral surgery.",
+        "If the deficit persists once the block should have resolved, I refer to neurology early. Nerve conduction studies and EMG now provide a baseline and reveal pre-existing neuropathy; they are repeated at about three weeks to localise and grade the lesion. Ultrasound or MRI of the nerve is added if a structural cause is suspected.",
+        "Meanwhile: wrist splint, physiotherapy, neuropathic analgesia if needed.",
+        "I explain honestly to the patient what we know, record everything, complete an incident report and arrange follow-up in clinic until recovery; most neurapraxias recover within weeks to three months."
+      ],
+      "pitfalls": [
+        "Assuming the block is to blame, or assuming it is not",
+        "Missing compartment syndrome or a tight cast",
+        "Ordering EMG at day 1 and declaring it 'normal, so no injury'"
+      ],
+      "followups": [
+        "Why does EMG take three weeks to become abnormal?",
+        "What would make you request urgent imaging?",
+        "What do you tell the patient about prognosis?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What measures do you take to minimise the risk of nerve injury when performing a peripheral nerve block?",
+      "framework": "Before, during and after the block; acknowledge the limits of each monitor.",
+      "answer": [
+        "Before: assess for pre-existing neuropathy and document it, weigh the indication, obtain informed consent including nerve injury, and plan the lowest effective dose.",
+        "Setting: monitoring, IV access, trained assistant, Prep Stop Block, aseptic technique.",
+        "The patient is awake or lightly sedated so that pain or paraesthesia can be reported.",
+        "Ultrasound guidance with an in-plane approach keeping the tip in view, aiming for perineural rather than intraneural spread, and stopping if the nerve expands.",
+        "A nerve stimulator as a second monitor: a motor response at 0.2 mA or less means the tip is likely intraneural and I withdraw.",
+        "Injection pressure: I never inject against resistance, and prefer an in-line pressure limiter keeping opening pressure below 15 psi.",
+        "Afterwards: limb protection, written instructions, and a clear follow-up path. I would add that none of these has been proven individually to prevent injury; they are complementary."
+      ],
+      "pitfalls": [
+        "Claiming ultrasound prevents nerve injury",
+        "Forgetting consent and documentation of pre-existing deficits"
+      ],
+      "followups": [
+        "What is the evidence for injection pressure monitoring?",
+        "Would you block a patient with diabetic neuropathy?",
+        "Would you do the block after induction if the patient requests it?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "A wrong-side femoral nerve block has occurred in your department. As the faculty member asked to respond, what would you do?",
+      "framework": "Immediate patient care and disclosure, then a just-culture systems review, then sustainable changes and audit.",
+      "answer": [
+        "Patient first: ensure safety (fall risk with bilateral weakness if the correct side is then blocked, total local anaesthetic dose), disclose the error openly to the patient and family with an apology, and document.",
+        "Support the staff involved; wrong-side block is a system failure in which the individuals are 'second victims'.",
+        "Report through the institute's incident system and conduct a structured root cause analysis: where and when the block was done, whether the site mark was visible, distractions, time pressure, changes of position or personnel.",
+        "Introduce Prep Stop Block as the departmental standard: assistant holds the needle until both have confirmed the side against the surgical mark and consent, immediately before insertion, repeated for every block.",
+        "Environmental and process fixes: block performed after the surgical site is marked, visible prompts on ultrasound machines and block trolleys, inclusion in resident induction and simulation.",
+        "Audit by direct observation at intervals and feed results back in departmental meetings; share the learning with surgical and nursing teams and the hospital quality cell.",
+        "Present anonymised learning at morbidity meetings so that the culture encourages reporting."
+      ],
+      "pitfalls": [
+        "Focusing on blaming or retraining one resident",
+        "Relying on the WHO sign-in as sufficient"
+      ],
+      "followups": [
+        "Why does the WHO checklist not prevent wrong-side blocks?",
+        "How do you measure compliance with a behavioural intervention?",
+        "What is a just culture?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is NRFit and why was it introduced?",
+      "framework": "Problem, solution (ISO standard), features, implementation issues.",
+      "answer": [
+        "The universal Luer connector allows any syringe or line to connect to any device, which has permitted fatal wrong-route errors such as intrathecal vincristine and intravenous or epidural infusion mix-ups.",
+        "ISO 80369 is a series of standards giving each clinical application its own incompatible small-bore connector; part 6 covers neuraxial and regional anaesthesia and is marketed as NRFit.",
+        "NRFit connectors are about 20% smaller in diameter than Luer, with a different taper and thread, and devices are colour-coded yellow.",
+        "It applies to the complete system: spinal and epidural needles, catheters and filters, loss-of-resistance syringes, block needles, infusion lines, and the syringes and drawing-up devices that fill them.",
+        "Implementation has to be all-at-once for a clinical area, with staff training and removal of Luer equivalents; adapters reintroduce the risk.",
+        "Limitations: it does not stop the wrong drug being drawn into an NRFit syringe, so labelling and checking remain essential; cost and supply chains are barriers in India."
+      ],
+      "pitfalls": [
+        "Describing it as merely a colour code",
+        "Saying it prevents all drug errors"
+      ],
+      "followups": [
+        "How would you manage the transition in your theatre complex?",
+        "What other ISO 80369 connectors do you know (for example enteral)?",
+        "How would you prevent tranexamic acid being given intrathecally?"
+      ]
+    }
+  ]
+}

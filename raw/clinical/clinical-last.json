@@ -1,0 +1,220 @@
+{
+  "id": "clinical-last",
+  "domain": "clinical",
+  "order": 18,
+  "title": "Local anaesthetic systemic toxicity (LAST)",
+  "priority": "must",
+  "summary": "Recognise typical and atypical LAST, recite the lipid emulsion regimen and the modifications to advanced life support, and describe prevention and departmental preparedness.",
+  "highYield": [
+    "Classical progression: CNS excitation (perioral numbness, metallic taste, tinnitus, agitation), seizures, CNS depression, then cardiovascular toxicity. A large proportion of cases are **atypical**: delayed onset, or cardiovascular collapse without CNS prodrome.",
+    "Bupivacaine is the most cardiotoxic: it dissociates slowly from cardiac sodium channels ('fast in, slow out') and impairs mitochondrial fatty acid transport.",
+    "Commonly quoted maximum doses: lidocaine 3 mg/kg plain and 7 mg/kg with adrenaline; bupivacaine and levobupivacaine 2 mg/kg; ropivacaine 3 mg/kg. These are guides: site, vascularity and patient factors matter as much.",
+    "Systemic absorption by site, highest to lowest: **intercostal, caudal, epidural, brachial plexus, femoral and sciatic, subcutaneous**. High-volume fascial plane blocks behave like the high-absorption sites.",
+    "ASRA 2020 checklist, **lipid emulsion 20%**: over 70 kg give a 100 mL bolus over 2-3 minutes then 200-250 mL over 15-20 minutes; under 70 kg give 1.5 mL/kg over 2-3 minutes then 0.25 mL/kg/min. If unstable, repeat the bolus once or twice and double the infusion. Maximum about **12 mL/kg**.",
+    "Association of Anaesthetists (2010 guideline, retained in the Quick Reference Handbook): 1.5 mL/kg bolus over 1 minute and 15 mL/kg/h infusion; after 5 minutes if still unstable, up to two further boluses and double the infusion to 30 mL/kg/h; maximum cumulative dose 12 mL/kg.",
+    "Modified ACLS: adrenaline in **small doses (1 microgram/kg or less)**; avoid vasopressin, calcium channel blockers, beta-blockers and lidocaine; amiodarone for ventricular arrhythmias; prolonged resuscitation; early call for extracorporeal support.",
+    "Seizures: benzodiazepines first. Propofol only in small doses if nothing else is available, and never as a substitute for lipid emulsion.",
+    "Give lipid **at the first sign of serious LAST**, not as a last resort. Continue the infusion for at least 15 minutes after haemodynamic stability.",
+    "Observe for at least 2 hours after an isolated seizure and 4-6 hours after cardiovascular instability; recurrence occurs as lipid is redistributed."
+  ],
+  "deep": [
+    {
+      "h": "Pharmacology and mechanism",
+      "list": [
+        "Local anaesthetics block voltage-gated sodium channels from the intracellular side; at toxic concentrations they also block potassium and calcium channels and inhibit oxidative phosphorylation.",
+        "**CNS**: inhibitory pathways are blocked first, producing excitation and seizures, followed by global depression. Acidosis and hypercapnia lower the seizure threshold and increase the free fraction.",
+        "**Heart**: slowed conduction (wide QRS, prolonged PR), re-entrant arrhythmias, negative inotropy, vasodilatation. The ratio of the dose causing cardiovascular collapse to that causing seizures (CC:CNS) is about 7 for lidocaine and about 3 for bupivacaine, so bupivacaine gives less warning.",
+        "Levobupivacaine and ropivacaine (pure S-enantiomers) are less cardiotoxic than racemic bupivacaine at equal doses but not safe in overdose.",
+        "Free drug matters: amide local anaesthetics bind alpha-1 acid glycoprotein, which is low in neonates and pregnancy and raised after surgery and trauma (protective during prolonged infusions).",
+        "**How lipid emulsion works**: a dynamic 'lipid shuttle' that scavenges drug from heart and brain and redistributes it to liver and muscle, plus direct cardiotonic and vasoconstrictive effects and possible cardioprotective signalling. It is not a static 'sink' alone."
+      ]
+    },
+    {
+      "h": "Risk factors",
+      "table": {
+        "head": ["Category", "Factors"],
+        "rows": [
+          ["Patient", "Extremes of age, low muscle mass and frailty, pregnancy, cardiac disease (ischaemia, low ejection fraction, conduction disease), hepatic dysfunction, renal failure with acidosis, carnitine deficiency and mitochondrial disease, low plasma protein"],
+          ["Drug", "Bupivacaine more than ropivacaine or levobupivacaine more than lidocaine; total dose; absence of adrenaline"],
+          ["Block", "Highly vascular sites, paravertebral and intercostal blocks, large-volume fascial plane blocks (TAP, erector spinae, quadratus lumborum), bilateral blocks, continuous infusions over days, tumescent anaesthesia, topical airway lidocaine"],
+          ["Practice", "No ultrasound, no incremental injection, blocks performed by non-anaesthetists without monitoring, dosing errors in children, intravenous administration of an epidural infusion"]
+        ]
+      },
+      "p": [
+        "Reported incidence of LAST with peripheral nerve blocks in contemporary registries is in the order of 0.3 per 1,000 or less, and has fallen with ultrasound; registry analysis by Barrington and Kluger found ultrasound guidance reduced the risk by about two-thirds."
+      ]
+    },
+    {
+      "h": "Presentation and differential diagnosis",
+      "list": [
+        "**Timing**: intravascular injection produces symptoms within seconds to a minute; absorption from tissue peaks at 20-40 minutes or later; infusions may cause toxicity after days. Any neurological or cardiovascular change after local anaesthetic is LAST until proved otherwise.",
+        "**CNS**: circumoral tingling, tinnitus, metallic taste, light-headedness, slurred speech, agitation or sudden drowsiness, muscle twitching, generalised tonic-clonic seizures, coma, apnoea.",
+        "**CVS**: initial hypertension and tachycardia, then hypotension, bradycardia, conduction block, widened QRS, ventricular tachycardia or fibrillation, asystole.",
+        "Under general anaesthesia or heavy sedation the CNS phase is hidden: unexplained arrhythmia or hypotension after a block or infiltration is the presentation.",
+        "**Differential**: anaphylaxis, vasovagal episode, high spinal, adrenaline effect, sedation overdose, hypoglycaemia, eclampsia, pulmonary or amniotic fluid embolism, myocardial ischaemia."
+      ]
+    },
+    {
+      "h": "Management",
+      "list": [
+        "**Stop** injecting; call for help; ask for the LAST rescue kit and checklist; alert the nearest facility with cardiopulmonary bypass or ECMO capability.",
+        "**Airway and breathing**: 100% oxygen, ventilate to avoid hypoxia, hypercapnia and acidosis (which worsen toxicity); secure the airway if needed.",
+        "**Seizures**: benzodiazepine (for example midazolam 1-2 mg increments or lorazepam). Avoid large doses of propofol in haemodynamic instability.",
+        "**Lipid emulsion 20%** as in the ASRA 2020 checklist (see high-yield). The checklist notes that precise volume and rate are not critical, so a fixed-volume approach for adults over 70 kg was adopted to reduce delay and calculation error. Use ideal or lean body weight under 70 kg.",
+        "**Circulatory arrest**: start CPR; adrenaline boluses of 1 microgram/kg or less (animal data show high-dose adrenaline impairs lipid resuscitation and worsens arrhythmia); defibrillate shockable rhythms; amiodarone if needed. Do not give vasopressin, calcium channel blockers, beta-blockers or lidocaine.",
+        "Continue resuscitation far longer than usual: good neurological recovery has followed more than an hour of CPR. Consider cardiopulmonary bypass or veno-arterial ECMO when lipid fails.",
+        "**After recovery**: monitored bed, repeat lipid if instability recurs, check for pancreatitis if large volumes were given, note that lipaemia interferes with laboratory assays, document, inform the patient, and report (institutional incident system; international registries such as lipidrescue.org)."
+      ],
+      "table": {
+        "head": ["Step", "ASRA 2020 checklist", "Association of Anaesthetists (2010, QRH)"],
+        "rows": [
+          ["Bolus", "100 mL over 2-3 min if over 70 kg; 1.5 mL/kg over 2-3 min if under 70 kg", "1.5 mL/kg over 1 min"],
+          ["Infusion", "200-250 mL over 15-20 min if over 70 kg; 0.25 mL/kg/min if under 70 kg", "15 mL/kg/h"],
+          ["If not stable", "Re-bolus once or twice at the same dose and double the infusion rate", "At 5 min: repeat bolus (maximum three in total, 5 min apart) and increase infusion to 30 mL/kg/h"],
+          ["Duration and limit", "Continue at least 15 min after stability; maximum about 12 mL/kg", "Continue until stable or maximum 12 mL/kg"]
+        ]
+      }
+    },
+    {
+      "h": "Prevention",
+      "list": [
+        "Use the lowest effective dose; calculate it in mg and mL for every patient and for the combined dose of surgeon infiltration plus blocks. Reduce doses in the elderly, small children, pregnancy, and cardiac, hepatic or renal disease.",
+        "Ultrasound guidance with visualised spread.",
+        "Aspirate before and during injection, and inject in 3-5 mL increments with a pause; a negative aspiration does not exclude intravascular placement.",
+        "An intravascular marker for high-volume injections: adrenaline 10-15 micrograms in adults (heart rate rise of 10/min or more, or systolic rise of 15 mmHg or more).",
+        "Standard monitoring and IV access for every block, continued for at least 30 minutes afterwards; maintain verbal contact.",
+        "Label and segregate local anaesthetic infusions; dedicated pumps and lines.",
+        "Communicate with surgeons about infiltration doses, especially in children and for tumescent techniques."
+      ]
+    },
+    {
+      "h": "Departmental preparedness and the Indian context",
+      "list": [
+        "A **LAST kit** wherever local anaesthetics are used in potentially toxic doses (theatres, block room, labour ward, emergency department, pain clinic, plastic surgery and dental suites): 20% lipid emulsion (at least 500 mL, ideally 1 L), large syringes, giving set, the laminated checklist and a dosing chart by weight.",
+        "20% intravenous lipid emulsion is the same product used for parenteral nutrition and is readily available in India; the failure is usually one of location and awareness, not supply. Check expiry dates as part of the daily theatre check.",
+        "Propofol contains 10% lipid and is a cardiac depressant: it cannot deliver an adequate lipid dose.",
+        "Train with simulation drills, including the modified ACLS rules, with nurses and surgical colleagues who use local anaesthetics independently.",
+        "Audit: availability of the kit, documentation of dose in mg/kg, and incident reports."
+      ]
+    }
+  ],
+  "pearls": [
+    "The two things examiners want to hear about cardiac arrest in LAST: small-dose adrenaline and no vasopressin; and do not stop early.",
+    "Lidocaine is a local anaesthetic: never use it to treat arrhythmias in LAST.",
+    "Hyperventilation is not the goal; normal ventilation with correction of acidosis is. The ASRA checklist asks you to avoid hypoxia and acidosis.",
+    "Maximum doses are a poor guide in isolation: 2 mg/kg of bupivacaine as an intercostal block and as a subcutaneous infiltration produce very different plasma levels.",
+    "Recurrence after initial recovery is recognised: that is why monitoring is prolonged and the infusion is continued."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Checklist for treatment of local anesthetic systemic toxicity (2020 version)", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity" },
+    { "name": "ASRA LAST checklist PDF", "year": "2020", "url": "https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf?sfvrsn=33b348e_2" },
+    { "name": "Association of Anaesthetists Quick Reference Handbook (includes local anaesthetic toxicity)", "year": "2023", "url": "https://anaesthetists.org/Home/Resources-publications/Safety-alerts/Anaesthesia-emergencies/Quick-Reference-Handbook" }
+  ],
+  "videos": [
+    { "title": "Local anaesthetic systemic toxicity: recognition and lipid rescue", "source": "YouTube search (ASRA, NYSORA, ABCs of Anaesthesia)", "url": "https://www.youtube.com/results?search_query=local+anesthetic+systemic+toxicity+ASRA+checklist+lipid+emulsion", "kind": "search" },
+    { "title": "LAST simulation scenario", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=local+anaesthetic+toxicity+simulation+scenario+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Neal JM, Neal EJ, Weinberg GL. ASRA Local Anesthetic Systemic Toxicity checklist: 2020 version. Reg Anesth Pain Med 2021",
+    "Third ASRA practice advisory on local anesthetic systemic toxicity (Reg Anesth Pain Med 2018)",
+    "Miller's Anesthesia, chapter on Local Anesthetics; Stoelting's Pharmacology and Physiology, chapter on Local Anesthetics",
+    "NYSORA open-access chapter on local anesthetic systemic toxicity",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on local anaesthetic toxicity"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are supervising a resident performing bilateral TAP blocks with 0.25% bupivacaine on a 50 kg woman under general anaesthesia after an abdominal hysterectomy. A minute after the second injection she develops broad-complex tachycardia and the blood pressure is unrecordable. What do you do?",
+      "framework": "Declare LAST, run the checklist aloud: stop, help, oxygenation, lipid, modified ACLS, escalation, aftercare.",
+      "answer": [
+        "I declare a probable local anaesthetic toxicity cardiac arrest, stop any injection, call for help and for the LAST kit, and ask someone to read the checklist.",
+        "Confirm the airway and ventilate with 100% oxygen, turning off the volatile; check the pulse and start chest compressions.",
+        "Give 20% lipid emulsion immediately: for 50 kg, a bolus of 1.5 mL/kg, that is 75 mL over 2-3 minutes, followed by an infusion of 0.25 mL/kg/min, about 12.5 mL/min.",
+        "Run advanced life support with modifications: defibrillate if VF or pulseless VT, adrenaline in small boluses of 1 microgram/kg or less, amiodarone for refractory ventricular arrhythmia; no lidocaine, vasopressin, beta-blockers or calcium channel blockers.",
+        "If she remains unstable after about 5 minutes, repeat the bolus up to twice and double the infusion, to a maximum of about 12 mL/kg, that is 600 mL.",
+        "Correct acidosis with ventilation, continue CPR for a prolonged period, and alert the cardiac team for ECMO or bypass if available.",
+        "Once stable: continue lipid for at least 15 minutes, transfer to ICU for 4-6 hours or more of monitoring, 12-lead ECG, blood gases, document doses, inform the family, report the incident and debrief. I would also review the dose: 40 mL of 0.25% is 100 mg, which is 2 mg/kg and at the limit for this patient at a high-absorption site."
+      ],
+      "pitfalls": [
+        "Giving 1 mg adrenaline boluses and vasopressin as in standard ACLS",
+        "Waiting for 'failure of standard resuscitation' before giving lipid",
+        "Not being able to calculate the lipid dose"
+      ],
+      "followups": [
+        "How does lipid emulsion work?",
+        "What are the adverse effects of lipid emulsion?",
+        "How could this event have been prevented?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What factors determine the plasma concentration of local anaesthetic after a block, and how do you use this to prevent toxicity?",
+      "framework": "Dose, site, drug, additives, patient; then translate each into a preventive action.",
+      "answer": [
+        "Total dose in milligrams is the main determinant; concentration and volume matter mainly through the dose.",
+        "Site of injection: absorption is fastest from intercostal and paravertebral spaces, then caudal and epidural, brachial plexus, lower-limb nerves and subcutaneous tissue; large fascial plane blocks produce high and sometimes delayed peaks.",
+        "Drug properties: lipid solubility and protein binding, intrinsic vasoactivity; bupivacaine has the narrowest margin between CNS and cardiac toxicity.",
+        "Adrenaline reduces peak levels by about a third for many sites and acts as an intravascular marker.",
+        "Patient factors: age, cardiac output, hepatic and renal function, pregnancy, low alpha-1 acid glycoprotein, acidosis.",
+        "Prevention follows: weight-based dose calculation including surgical infiltration, lower doses at high-absorption sites and in vulnerable patients, ultrasound, incremental injection with aspiration, monitoring for 30 minutes, and lipid emulsion available on site."
+      ],
+      "pitfalls": [
+        "Quoting maximum doses as if they were independent of site",
+        "Forgetting the surgeon's infiltration"
+      ],
+      "followups": [
+        "What are the maximum doses you use for lidocaine, bupivacaine and ropivacaine?",
+        "Why are neonates at particular risk?",
+        "How long after a TAP block does the plasma level peak?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "How does the current ASRA lipid regimen differ from the older Association of Anaesthetists regimen, and why was it changed?",
+      "framework": "State both regimens, then the rationale for simplification.",
+      "answer": [
+        "The Association of Anaesthetists 2010 guideline uses weight-based dosing for everyone: a 1.5 mL/kg bolus over 1 minute and an infusion of 15 mL/kg/h, with up to two repeat boluses at 5-minute intervals and doubling of the infusion to 30 mL/kg/h, to a maximum of 12 mL/kg.",
+        "The ASRA checklist was revised in 2017 and again in 2020. For patients over 70 kg it uses fixed volumes: 100 mL over 2-3 minutes, then 200-250 mL over 15-20 minutes. Under 70 kg it remains 1.5 mL/kg then 0.25 mL/kg/min.",
+        "The reasons were human factors: simulation studies showed delays and calculation errors, and the exact rate is not critical, so the checklist explicitly says the order and method of infusion do not matter.",
+        "The 2020 version also restructured the layout, emphasised giving lipid at the first sign of a serious event, and kept the modified resuscitation advice: adrenaline 1 microgram/kg or less, avoid vasopressin, calcium channel blockers, beta-blockers and other local anaesthetics.",
+        "Both agree on the ceiling of about 12 mL/kg, on prolonged monitoring and on the availability of lipid wherever blocks are done.",
+        "In my department I would display one regimen only, to avoid confusion, with a pre-calculated weight chart."
+      ],
+      "pitfalls": [
+        "Mixing the two regimens",
+        "Not knowing the maximum dose"
+      ],
+      "followups": [
+        "Is 0.25 mL/kg/min the same as 15 mL/kg/h?",
+        "Which regimen would you put on your theatre wall and why?",
+        "Is there any role for lipid emulsion in other drug overdoses?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you ensure that this institute is prepared to manage LAST in every location where local anaesthetics are used?",
+      "framework": "Map locations, equip, train, govern, audit.",
+      "answer": [
+        "Map the risk: theatres, block room, labour suite, emergency department, plastic surgery and dermatology procedure rooms, dental and ENT clinics, pain clinic, wards running epidural or nerve catheter infusions.",
+        "Place a standard LAST kit in each: 20% lipid emulsion 500 mL to 1 L, 50 mL syringes, giving set, laminated ASRA checklist and weight-based dose card; add to daily or weekly equipment checks with expiry tracking through pharmacy.",
+        "A hospital policy on maximum doses, mandatory monitoring and IV access for blocks, and recording of dose in mg/kg.",
+        "Education: sessions for residents, nurses and non-anaesthetist proceduralists; annual simulation drills; inclusion in resident induction.",
+        "Clear escalation: code call, ICU bed, and cardiothoracic or ECMO contact where available.",
+        "Audit kit availability and knowledge every 6 months and review any incident at the departmental morbidity meeting."
+      ],
+      "pitfalls": [
+        "Limiting the answer to the operating theatre",
+        "No mention of non-anaesthetist users"
+      ],
+      "followups": [
+        "How much lipid should a kit hold?",
+        "How would you fund and sustain this?",
+        "How would you teach the modified ACLS algorithm?"
+      ]
+    }
+  ]
+}

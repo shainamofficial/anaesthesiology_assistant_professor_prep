@@ -19,22 +19,17 @@
   ],
   "deep": [
     {
-      "h": "Assessment before prescribing",
+      "h": "Assessment and framework: the WHO ladder and current guidelines",
       "p": [
         "Cancer pain is usually several pains. For each one record site, radiation, character, intensity, time course, exacerbating and relieving factors, effect on sleep and function, and previous analgesics with doses and response. Classify by mechanism: nociceptive somatic (bone, soft tissue), nociceptive visceral (capsular stretch, obstruction), neuropathic (plexus or cord involvement, chemotherapy neuropathy) and mixed. Identify incident pain (on movement), end-of-dose failure and spontaneous breakthrough pain separately, because the remedies differ.",
-        "Examine, including neurology. New severe back pain in a patient with cancer is spinal cord compression until excluded. Assess mood, meaning and family concerns: the total pain framework applies. The Edmonton Classification System for Cancer Pain identifies features that predict difficult pain: neuropathic mechanism, incident pain, psychological distress, addictive behaviour and impaired cognition."
+        "Examine, including neurology. New severe back pain in a patient with cancer is spinal cord compression until excluded. Assess mood, meaning and family concerns: the total pain framework applies. The Edmonton Classification System for Cancer Pain identifies features that predict difficult pain: neuropathic mechanism, incident pain, psychological distress, addictive behaviour and impaired cognition.",
+        "The WHO analgesic ladder (1986) and its principles (by the mouth, by the clock, by the ladder, for the individual, with attention to detail) remain the teaching framework. The **WHO 2018** guidelines for cancer pain in adults and adolescents treat the ladder as a general guide rather than a strict protocol: analgesia should be started with paracetamol, an NSAID or an opioid, alone or in combination, according to clinical assessment and pain severity, and any opioid may be used for maintenance.",
+        "**ESMO 2018** accepts low-dose strong opioid as an alternative to weak opioids for moderate pain. The supporting trial is Bandieri et al. (J Clin Oncol 2016): low-dose oral morphine (up to 30 mg/day) gave better and faster pain relief than weak opioids in opioid-naive patients with moderate cancer pain, with similar tolerability. In India this is practical too, because tramadol has a ceiling, variable CYP2D6 activation, serotonergic interactions and seizure risk, and codeine is a prodrug. **EAPC 2012** (Caraceni et al., Lancet Oncology) recommends oral morphine, oxycodone or hydromorphone as equivalent first-choice step 3 opioids."
       ],
       "list": [
         "Intensity tools: numerical rating scale 0-10, verbal descriptor scale, faces scale; in cognitive impairment use an observational scale such as PAINAD.",
         "Neuropathic screening: DN4 or LANSS.",
         "Set a realistic goal with the patient: sleep without pain first, then comfort at rest, then comfort on movement."
-      ]
-    },
-    {
-      "h": "Framework: WHO ladder and what current guidelines say",
-      "p": [
-        "The WHO analgesic ladder (1986) and its principles (by the mouth, by the clock, by the ladder, for the individual, with attention to detail) remain the teaching framework. The **WHO 2018** guidelines for cancer pain in adults and adolescents treat the ladder as a general guide rather than a strict protocol: analgesia should be started with paracetamol, an NSAID or an opioid, alone or in combination, according to clinical assessment and pain severity, and any opioid may be used for maintenance.",
-        "**ESMO 2018** accepts low-dose strong opioid as an alternative to weak opioids for moderate pain. The supporting trial is Bandieri et al. (J Clin Oncol 2016): low-dose oral morphine (up to 30 mg/day) gave better and faster pain relief than weak opioids in opioid-naive patients with moderate cancer pain, with similar tolerability. In India this is practical too, because tramadol has a ceiling, variable CYP2D6 activation, serotonergic interactions and seizure risk, and codeine is a prodrug. **EAPC 2012** (Caraceni et al., Lancet Oncology) recommends oral morphine, oxycodone or hydromorphone as equivalent first-choice step 3 opioids."
       ]
     },
     {
@@ -57,16 +52,52 @@
         "Conversion ratios are approximations with wide individual variability. They are a starting point, not a prescription; review within 24 hours."
       ],
       "table": {
-        "head": ["From oral morphine to", "Approximate ratio (oral morphine : target)", "Example for 60 mg oral morphine/day"],
+        "head": [
+          "From oral morphine to",
+          "Approximate ratio (oral morphine : target)",
+          "Example for 60 mg oral morphine/day"
+        ],
         "rows": [
-          ["Morphine SC or IV", "2:1 (3:1 is used for IV in some guidance)", "30 mg SC over 24 h; rescue 5 mg SC"],
-          ["Oral oxycodone", "1.5:1", "40 mg/day"],
-          ["Oral hydromorphone", "5:1 (EAPC)", "12 mg/day"],
-          ["Transdermal fentanyl", "100:1 (EAPC)", "25 micrograms/hour patch"],
-          ["Transdermal buprenorphine", "About 75:1 (EAPC)", "35 micrograms/hour patch"],
-          ["Oral tramadol", "1:10 (tramadol is one-tenth as potent)", "Not a sensible step down; shown for conversion upwards: tramadol 400 mg ~ morphine 40 mg"],
-          ["Oral tapentadol", "About 1:2.5 to 1:3", "150-200 mg/day"],
-          ["Oral methadone", "Dose-dependent, see below", "Specialist calculation"]
+          [
+            "Morphine SC or IV",
+            "2:1 (3:1 is used for IV in some guidance)",
+            "30 mg SC over 24 h; rescue 5 mg SC"
+          ],
+          [
+            "Oral oxycodone",
+            "1.5:1",
+            "40 mg/day"
+          ],
+          [
+            "Oral hydromorphone",
+            "5:1 (EAPC)",
+            "12 mg/day"
+          ],
+          [
+            "Transdermal fentanyl",
+            "100:1 (EAPC)",
+            "25 micrograms/hour patch"
+          ],
+          [
+            "Transdermal buprenorphine",
+            "About 75:1 (EAPC)",
+            "35 micrograms/hour patch"
+          ],
+          [
+            "Oral tramadol",
+            "1:10 (tramadol is one-tenth as potent)",
+            "Not a sensible step down; shown for conversion upwards: tramadol 400 mg ~ morphine 40 mg"
+          ],
+          [
+            "Oral tapentadol",
+            "About 1:2.5 to 1:3",
+            "150-200 mg/day"
+          ],
+          [
+            "Oral methadone",
+            "Dose-dependent, see below",
+            "Specialist calculation"
+          ]
         ]
       },
       "list": [
@@ -89,15 +120,47 @@
     {
       "h": "Adverse effects, toxicity and rotation",
       "table": {
-        "head": ["Problem", "Features", "Management"],
+        "head": [
+          "Problem",
+          "Features",
+          "Management"
+        ],
         "rows": [
-          ["Constipation", "Universal, no tolerance", "Senna or bisacodyl with or without lactulose or macrogol from the start; titrate laxative with opioid"],
-          ["Nausea", "About a third, usually first week", "Haloperidol 0.5-1.5 mg at night or metoclopramide 10 mg three times daily; stop after a week if settled"],
-          ["Sedation", "First days or after dose rise", "Usually resolves; exclude other causes; reduce dose if persistent"],
-          ["Neurotoxicity", "Myoclonus, vivid dreams, hallucinations, delirium, hyperalgesia and allodynia", "Check renal function and calcium, hydrate, reduce dose by a third or rotate; low-dose haloperidol for hallucinations; a benzodiazepine for myoclonus if needed"],
-          ["Respiratory depression", "Rate below 8/min with reduced consciousness and pin-point pupils", "Stop opioid; titrated low-dose naloxone only if life-threatening (see emergencies topic)"],
-          ["Pruritus, urinary retention, sweating, dry mouth", "Less common orally than neuraxially", "Symptomatic treatment; consider switch"],
-          ["Endocrine and immune effects", "Hypogonadism with long-term use", "Relevant to survivors and chronic non-cancer pain"]
+          [
+            "Constipation",
+            "Universal, no tolerance",
+            "Senna or bisacodyl with or without lactulose or macrogol from the start; titrate laxative with opioid"
+          ],
+          [
+            "Nausea",
+            "About a third, usually first week",
+            "Haloperidol 0.5-1.5 mg at night or metoclopramide 10 mg three times daily; stop after a week if settled"
+          ],
+          [
+            "Sedation",
+            "First days or after dose rise",
+            "Usually resolves; exclude other causes; reduce dose if persistent"
+          ],
+          [
+            "Neurotoxicity",
+            "Myoclonus, vivid dreams, hallucinations, delirium, hyperalgesia and allodynia",
+            "Check renal function and calcium, hydrate, reduce dose by a third or rotate; low-dose haloperidol for hallucinations; a benzodiazepine for myoclonus if needed"
+          ],
+          [
+            "Respiratory depression",
+            "Rate below 8/min with reduced consciousness and pin-point pupils",
+            "Stop opioid; titrated low-dose naloxone only if life-threatening (see emergencies topic)"
+          ],
+          [
+            "Pruritus, urinary retention, sweating, dry mouth",
+            "Less common orally than neuraxially",
+            "Symptomatic treatment; consider switch"
+          ],
+          [
+            "Endocrine and immune effects",
+            "Hypogonadism with long-term use",
+            "Relevant to survivors and chronic non-cancer pain"
+          ]
         ]
       },
       "p": [
@@ -108,17 +171,57 @@
     {
       "h": "Renal and hepatic impairment",
       "table": {
-        "head": ["Opioid", "Issue in renal failure", "Recommendation"],
+        "head": [
+          "Opioid",
+          "Issue in renal failure",
+          "Recommendation"
+        ],
         "rows": [
-          ["Morphine", "Morphine-6-glucuronide (active) and morphine-3-glucuronide (neuroexcitatory) accumulate", "Avoid if eGFR below 30; if no alternative, small doses at long intervals"],
-          ["Codeine, dihydrocodeine", "Active metabolites accumulate", "Avoid"],
-          ["Tramadol", "Parent and active metabolite accumulate; seizure risk", "Reduce dose and extend interval; avoid in severe impairment where possible"],
-          ["Oxycodone", "Parent and metabolites partly renally cleared", "Use with caution, reduced dose"],
-          ["Hydromorphone", "Hydromorphone-3-glucuronide accumulates but dialysable", "Caution, reduced dose"],
-          ["Fentanyl, alfentanil", "Inactive metabolites; not dialysed significantly", "Preferred, by patch or infusion"],
-          ["Buprenorphine", "Mainly biliary excretion", "Preferred; transdermal"],
-          ["Methadone", "Faecal excretion; not dialysed", "Suitable in experienced hands"],
-          ["Pethidine", "Norpethidine causes seizures", "Never"]
+          [
+            "Morphine",
+            "Morphine-6-glucuronide (active) and morphine-3-glucuronide (neuroexcitatory) accumulate",
+            "Avoid if eGFR below 30; if no alternative, small doses at long intervals"
+          ],
+          [
+            "Codeine, dihydrocodeine",
+            "Active metabolites accumulate",
+            "Avoid"
+          ],
+          [
+            "Tramadol",
+            "Parent and active metabolite accumulate; seizure risk",
+            "Reduce dose and extend interval; avoid in severe impairment where possible"
+          ],
+          [
+            "Oxycodone",
+            "Parent and metabolites partly renally cleared",
+            "Use with caution, reduced dose"
+          ],
+          [
+            "Hydromorphone",
+            "Hydromorphone-3-glucuronide accumulates but dialysable",
+            "Caution, reduced dose"
+          ],
+          [
+            "Fentanyl, alfentanil",
+            "Inactive metabolites; not dialysed significantly",
+            "Preferred, by patch or infusion"
+          ],
+          [
+            "Buprenorphine",
+            "Mainly biliary excretion",
+            "Preferred; transdermal"
+          ],
+          [
+            "Methadone",
+            "Faecal excretion; not dialysed",
+            "Suitable in experienced hands"
+          ],
+          [
+            "Pethidine",
+            "Norpethidine causes seizures",
+            "Never"
+          ]
         ]
       },
       "list": [
@@ -141,18 +244,62 @@
     {
       "h": "Adjuvants for neuropathic and bone pain",
       "table": {
-        "head": ["Drug or measure", "Dose and use", "Notes"],
+        "head": [
+          "Drug or measure",
+          "Dose and use",
+          "Notes"
+        ],
         "rows": [
-          ["Amitriptyline", "10-25 mg at night, increase gradually to 50-75 mg", "Anticholinergic effects, arrhythmia risk; avoid in the frail elderly"],
-          ["Gabapentin", "100-300 mg at night, titrate to 900-3,600 mg/day in three doses", "Sedation, dizziness; reduce in renal failure"],
-          ["Pregabalin", "25-75 mg twice daily, up to 300 mg twice daily", "As above; oedema"],
-          ["Duloxetine", "30 mg daily, increase to 60 mg", "Best evidence in chemotherapy-induced neuropathy; nausea"],
-          ["Dexamethasone", "4-8 mg daily for nerve compression, liver capsule pain, bone pain flare; 16 mg for cord compression", "Short courses; review at one week"],
-          ["NSAID", "For example ibuprofen 400 mg three times daily or naproxen 250-500 mg twice daily with gastroprotection", "Renal, gastric and cardiovascular risk"],
-          ["Palliative radiotherapy", "Single 8 Gy fraction for uncomplicated bone metastasis", "Equivalent pain response to multi-fraction regimens with more re-treatment; pain flare can be covered with dexamethasone"],
-          ["Bone-modifying agents", "Zoledronic acid 4 mg IV every 3-4 or 12 weeks; denosumab 120 mg SC every 4 weeks", "Reduce skeletal events; modest analgesic effect; dental check for osteonecrosis; renal dose adjustment for zoledronate; calcium and vitamin D"],
-          ["Ketamine", "Low-dose oral or subcutaneous as a specialist third-line agent", "A large placebo-controlled trial (Hardy et al., J Clin Oncol 2012) found no net benefit as an adjuvant to opioids and more adverse effects; reserve for selected refractory cases"],
-          ["Lidocaine infusion, topical lidocaine", "Selected refractory neuropathic pain", "Limited evidence; monitoring needed for infusion"]
+          [
+            "Amitriptyline",
+            "10-25 mg at night, increase gradually to 50-75 mg",
+            "Anticholinergic effects, arrhythmia risk; avoid in the frail elderly"
+          ],
+          [
+            "Gabapentin",
+            "100-300 mg at night, titrate to 900-3,600 mg/day in three doses",
+            "Sedation, dizziness; reduce in renal failure"
+          ],
+          [
+            "Pregabalin",
+            "25-75 mg twice daily, up to 300 mg twice daily",
+            "As above; oedema"
+          ],
+          [
+            "Duloxetine",
+            "30 mg daily, increase to 60 mg",
+            "Best evidence in chemotherapy-induced neuropathy; nausea"
+          ],
+          [
+            "Dexamethasone",
+            "4-8 mg daily for nerve compression, liver capsule pain, bone pain flare; 16 mg for cord compression",
+            "Short courses; review at one week"
+          ],
+          [
+            "NSAID",
+            "For example ibuprofen 400 mg three times daily or naproxen 250-500 mg twice daily with gastroprotection",
+            "Renal, gastric and cardiovascular risk"
+          ],
+          [
+            "Palliative radiotherapy",
+            "Single 8 Gy fraction for uncomplicated bone metastasis",
+            "Equivalent pain response to multi-fraction regimens with more re-treatment; pain flare can be covered with dexamethasone"
+          ],
+          [
+            "Bone-modifying agents",
+            "Zoledronic acid 4 mg IV every 3-4 or 12 weeks; denosumab 120 mg SC every 4 weeks",
+            "Reduce skeletal events; modest analgesic effect; dental check for osteonecrosis; renal dose adjustment for zoledronate; calcium and vitamin D"
+          ],
+          [
+            "Ketamine",
+            "Low-dose oral or subcutaneous as a specialist third-line agent",
+            "A large placebo-controlled trial (Hardy et al., J Clin Oncol 2012) found no net benefit as an adjuvant to opioids and more adverse effects; reserve for selected refractory cases"
+          ],
+          [
+            "Lidocaine infusion, topical lidocaine",
+            "Selected refractory neuropathic pain",
+            "Limited evidence; monitoring needed for infusion"
+          ]
         ]
       },
       "p": [
@@ -181,15 +328,46 @@
     "Naloxone is for life-threatening respiratory depression, in small titrated doses; full reversal precipitates agonising pain and withdrawal."
   ],
   "guidelines": [
-    { "name": "WHO Guidelines for the pharmacological and radiotherapeutic management of cancer pain in adults and adolescents", "year": "2018", "url": "https://www.who.int/publications/i/item/9789241550390" },
-    { "name": "Fallon M et al. Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines (Ann Oncol)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30052758/" },
-    { "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index, includes cancer pain and bone health)", "year": "current", "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care" },
-    { "name": "National Cancer Grid: Guidelines for stocking and dispensing Essential Narcotic Drugs in medical institutions", "year": "2017", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Guidelines-for-stocking-and-Dispensing-ENDs-in-Medical-Institutions.pdf" }
+    {
+      "name": "WHO Guidelines for the pharmacological and radiotherapeutic management of cancer pain in adults and adolescents",
+      "year": "2018",
+      "url": "https://www.who.int/publications/i/item/9789241550390"
+    },
+    {
+      "name": "Fallon M et al. Management of cancer pain in adult patients: ESMO Clinical Practice Guidelines (Ann Oncol)",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30052758/"
+    },
+    {
+      "name": "ESMO Clinical Practice Guidelines: Supportive and Palliative Care (index, includes cancer pain and bone health)",
+      "year": "current",
+      "url": "https://www.esmo.org/guidelines/esmo-clinical-practice-guidelines-supportive-and-palliative-care"
+    },
+    {
+      "name": "National Cancer Grid: Guidelines for stocking and dispensing Essential Narcotic Drugs in medical institutions",
+      "year": "2017",
+      "url": "https://palliumindia.org/wp-content/uploads/2020/05/Guidelines-for-stocking-and-Dispensing-ENDs-in-Medical-Institutions.pdf"
+    }
   ],
   "videos": [
-    { "title": "Starting and titrating oral morphine for cancer pain", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=starting+titrating+oral+morphine+cancer+pain+palliative+care", "kind": "search" },
-    { "title": "Opioid conversion and rotation in palliative care", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=opioid+conversion+rotation+palliative+care+equianalgesic", "kind": "search" },
-    { "title": "Syringe driver set-up for continuous subcutaneous infusion", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=syringe+driver+continuous+subcutaneous+infusion+palliative+care+set+up", "kind": "search" }
+    {
+      "title": "Starting and titrating oral morphine for cancer pain",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=starting+titrating+oral+morphine+cancer+pain+palliative+care",
+      "kind": "search"
+    },
+    {
+      "title": "Opioid conversion and rotation in palliative care",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=opioid+conversion+rotation+palliative+care+equianalgesic",
+      "kind": "search"
+    },
+    {
+      "title": "Syringe driver set-up for continuous subcutaneous infusion",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=syringe+driver+continuous+subcutaneous+infusion+palliative+care+set+up",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Caraceni A et al. Use of opioid analgesics in the treatment of cancer pain: evidence-based recommendations from the EAPC. Lancet Oncol 2012",
@@ -213,8 +391,16 @@
         "Once stable I convert to modified-release morphine twelve-hourly with immediate-release for breakthrough.",
         "In parallel I refer for palliative radiotherapy to painful bone metastases and consider a block if chest wall pain is focal."
       ],
-      "pitfalls": ["Starting a fentanyl patch for uncontrolled pain", "No laxative or rescue", "Missing cord compression"],
-      "followups": ["What if he vomits every dose?", "How would you convert to a syringe driver?", "He becomes drowsy and twitchy on day five. What now?"]
+      "pitfalls": [
+        "Starting a fentanyl patch for uncontrolled pain",
+        "No laxative or rescue",
+        "Missing cord compression"
+      ],
+      "followups": [
+        "What if he vomits every dose?",
+        "How would you convert to a syringe driver?",
+        "He becomes drowsy and twitchy on day five. What now?"
+      ]
     },
     {
       "type": "case",
@@ -230,8 +416,16 @@
         "180 mg oral morphine is about 75 micrograms/hour of fentanyl; I would start at about 50 micrograms/hour and titrate.",
         "Haloperidol in low dose helps hallucinations and a small dose of benzodiazepine helps troublesome myoclonus while metabolites clear; I review at 24 hours and explain to the family that this is drug accumulation, not the final decline."
       ],
-      "pitfalls": ["Increasing morphine for the worse pain", "Giving a full-dose naloxone bolus", "Not checking renal function"],
-      "followups": ["Which opioids are safe in renal failure?", "What is opioid-induced hyperalgesia?", "How does methadone help in this situation?"]
+      "pitfalls": [
+        "Increasing morphine for the worse pain",
+        "Giving a full-dose naloxone bolus",
+        "Not checking renal function"
+      ],
+      "followups": [
+        "Which opioids are safe in renal failure?",
+        "What is opioid-induced hyperalgesia?",
+        "How does methadone help in this situation?"
+      ]
     },
     {
       "type": "viva",
@@ -247,8 +441,16 @@
         "Other drugs can be combined if compatible, usually diluted in water for injection; I check a compatibility reference before mixing.",
         "If no driver is available, four-hourly subcutaneous boluses through an indwelling line achieve the same result and can be taught to family carers."
       ],
-      "pitfalls": ["Using a 1:1 conversion", "Forgetting the rescue dose", "Mixing incompatible drugs"],
-      "followups": ["What would you do with an existing fentanyl patch when starting a driver?", "Which drugs are commonly combined with morphine?", "What causes site reactions?"]
+      "pitfalls": [
+        "Using a 1:1 conversion",
+        "Forgetting the rescue dose",
+        "Mixing incompatible drugs"
+      ],
+      "followups": [
+        "What would you do with an existing fentanyl patch when starting a driver?",
+        "Which drugs are commonly combined with morphine?",
+        "What causes site reactions?"
+      ]
     },
     {
       "type": "viva",
@@ -264,8 +466,15 @@
         "I would use it only with training: baseline ECG, start low, limit the initial dose, titrate no more often than every 5-7 days, and warn the family about late drowsiness.",
         "It is an Essential Narcotic Drug in India, so an RMI can stock it."
       ],
-      "pitfalls": ["Quoting a single conversion ratio", "Forgetting QT and interactions"],
-      "followups": ["Which commonly used drugs interact with methadone?", "How does its role in opioid substitution differ?", "What ECG threshold would worry you?"]
+      "pitfalls": [
+        "Quoting a single conversion ratio",
+        "Forgetting QT and interactions"
+      ],
+      "followups": [
+        "Which commonly used drugs interact with methadone?",
+        "How does its role in opioid substitution differ?",
+        "What ECG threshold would worry you?"
+      ]
     },
     {
       "type": "viva",
@@ -281,8 +490,15 @@
         "More than three or four rescues a day prompts review of the background dose and of the cause.",
         "Incident bone pain needs disease-directed measures: radiotherapy, fixation, vertebral augmentation, or a block."
       ],
-      "pitfalls": ["Treating end-of-dose failure with more rescue doses", "Ignoring non-drug measures"],
-      "followups": ["What is the evidence for the one-sixth rule?", "How do transmucosal fentanyl products differ?", "How would you manage pain during wound dressing?"]
+      "pitfalls": [
+        "Treating end-of-dose failure with more rescue doses",
+        "Ignoring non-drug measures"
+      ],
+      "followups": [
+        "What is the evidence for the one-sixth rule?",
+        "How do transmucosal fentanyl products differ?",
+        "How would you manage pain during wound dressing?"
+      ]
     },
     {
       "type": "teaching",
@@ -298,8 +514,14 @@
         "On stopping, the depot persists for about a day.",
         "I finish with errors I have seen: patch started in a pain crisis, two long-acting opioids running together by oversight, and no rescue prescribed; then I watch the resident write one."
       ],
-      "pitfalls": ["Teaching dose tables without kinetics"],
-      "followups": ["How does a buprenorphine patch differ?", "What would you do with the patch in a dying patient?", "Can patches be cut?"]
+      "pitfalls": [
+        "Teaching dose tables without kinetics"
+      ],
+      "followups": [
+        "How does a buprenorphine patch differ?",
+        "What would you do with the patch in a dying patient?",
+        "Can patches be cut?"
+      ]
     },
     {
       "type": "case",
@@ -315,8 +537,15 @@
         "I explain expected benefits and risks: transient hypotension and diarrhoea are common, serious neurological complications are rare.",
         "If pain remains refractory, intrathecal drug delivery is the next option, and throughout I address fear, mood and the family's understanding of prognosis."
       ],
-      "pitfalls": ["Leaving neurolysis as a last resort when the patient is too ill", "Ignoring opioid adverse effects"],
-      "followups": ["What agent and volume are used for coeliac neurolysis?", "What is the evidence that the block affects survival?", "How would you manage diarrhoea after the block?"]
+      "pitfalls": [
+        "Leaving neurolysis as a last resort when the patient is too ill",
+        "Ignoring opioid adverse effects"
+      ],
+      "followups": [
+        "What agent and volume are used for coeliac neurolysis?",
+        "What is the evidence that the block affects survival?",
+        "How would you manage diarrhoea after the block?"
+      ]
     }
   ]
 }

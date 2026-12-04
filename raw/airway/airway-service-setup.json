@@ -1,0 +1,303 @@
+{
+  "id": "airway-service-setup",
+  "domain": "airway",
+  "order": 26,
+  "title": "Setting up an airway service: trolley, procurement, alert system, training and audit",
+  "priority": "must",
+  "summary": "Be able to describe, as a prospective faculty member, how you would organise difficult airway equipment, procurement on a government budget, an airway alert and registry system, resident training and audit, and the role of a departmental airway lead.",
+  "highYield": [
+    "**The trolley mirrors the algorithm**: drawers are arranged and labelled by plan (Plan A intubation, Plan B SGA, Plan C facemask/oxygenation, Plan D eFONA) so that opening the next drawer is the cognitive prompt to move on. It is identical in every location, sealed, checked daily and after every use, with the algorithm on top.",
+    "**DAS 2025**: 'Equipment for delivering Plans A to D must be immediately available in all areas where airway management is performed'; institutions should provide access to and encourage regular use of this equipment, and support multidisciplinary training.",
+    "**AIDAA 2025** (Garg et al, Indian J Anaesth) proposes a standardised **Difficult Airway Cart (DAC)**, a minimal essential **'carry kit'** for airway management outside theatres, the hospital emergency call **'Code D'** to summon trained help for a difficult airway, and a **Difficult Airway Alert document/card** after the event.",
+    "**Airway lead**: NAP4 (2011) recommended every hospital have one. The RCoA-DAS job description (version 3, 2024) lists: overseeing airway training (unpredicted difficulty, eFONA, prevention of unrecognised oesophageal intubation), consistent assessment and planning, local policies for predictable emergencies, standardised equipment and active role in procurement, liaison with ICU and emergency department, audit, investigating adverse outcomes and supporting staff, and engaging with national databases; a minimum of 0.25 SPA is suggested.",
+    "**Standardise and limit choice**: one videolaryngoscope family (with Macintosh-type and hyperangulated blades), one or two second-generation SGAs, one eFONA technique (scalpel-bougie-tube). Fewer devices, known by everyone, beat a museum of gadgets.",
+    "**Procurement in a government institute**: needs-based indent with specifications, purchase through GeM or tender under the General Financial Rules 2017, technical evaluation by users, life-cycle costing (consumables, blades, AMC/CMC, training), condemnation and replacement plan.",
+    "**Airway alert**: verbal explanation plus written letter and wallet card to the patient, copy in notes and to the referring doctor, flag in the hospital information system, and entry in a departmental or national registry; content: what was found, what worked, what failed, recommendation for next time.",
+    "**Training**: annual hands-on eFONA for every anaesthetist; simulation with human factors; 'tea trolley' in-situ training (short one-to-one teaching in the workplace, cited by DAS 2025); structured resident curriculum with logbook, DOPS and competency milestones under the NMC competency-based postgraduate curriculum.",
+    "**Audit standards to quote**: waveform capnography for 100% of intubations in all locations; documented airway assessment and plan for 100% of anaesthetics; daily trolley check compliance; videolaryngoscope immediately available in all theatres/ICU/ED; first-pass success and desaturation rates; 100% of difficult airways issued an alert.",
+    "**Extend beyond theatre**: NAP4 showed the worst outcomes in ICU and emergency departments; the service must cover ICU, casualty, radiology, wards and transport with the same equipment, checklists and capnography."
+  ],
+  "deep": [
+    {
+      "h": "Framing the answer: components of an airway service",
+      "p": [
+        "A selection committee wants a structured, realistic plan from someone who will take ownership. A useful frame is six heads: people (airway lead and team), equipment (trolley and procurement), processes (assessment, checklists, emergency call, guidelines), information (alert card and registry), education (residents, faculty, nurses, technicians, other departments) and governance (audit, incident review, budget). Start with a baseline survey of what exists, fix the low-cost high-impact gaps first (capnography everywhere, a standard trolley, eFONA kits, checklists), and then build training and audit."
+      ],
+      "list": [
+        "**Month 0 to 1**: gap analysis: equipment inventory in each location, capnography availability, how help is called, review of past incidents, survey of residents' confidence.",
+        "**Month 1 to 3**: constitute an airway group (anaesthesia, ICU, emergency medicine, ENT, nursing, technicians); adopt one algorithm (AIDAA 2025 and/or DAS 2025) and display it; assemble standard trolleys from existing stock; start daily checks; launch the alert card.",
+        "**Month 3 to 12**: procurement proposals for the gaps; monthly skill stations and quarterly simulation; emergency call system; first audit cycle.",
+        "**Year 2 onwards**: registry, regional workshops, research output, expansion to peripheral areas and outreach to district hospitals."
+      ]
+    },
+    {
+      "h": "The difficult airway trolley: layout by plan",
+      "table": {
+        "head": ["Location on trolley", "Contents", "Notes"],
+        "rows": [
+          ["Top surface", "Laminated algorithm (AIDAA/DAS), checklist and sealed check log, videolaryngoscope screen/handle if not theatre-based, flexible scope (single-use) and monitor", "Nothing else stored on top; clock/timer useful"],
+          ["Side", "Bougies (adult and paediatric), stylets, airway exchange catheters, Aintree catheter, oxygen tubing, nasal cannulae", "Long items in a side tube or bin"],
+          ["Drawer 1: Plan A intubation", "Videolaryngoscope blades (Macintosh-type sizes 3 and 4, hyperangulated with matching stylet), alternative direct blades (McCoy, straight, short handle), tracheal tubes in small sizes (5.0 to 7.0 mm, microlaryngeal, reinforced), Magill forceps, syringes, lubricant, tube ties", "Routine sizes remain on each anaesthesia machine"],
+          ["Drawer 2: Plan B SGA", "Second-generation SGAs in sizes 3, 4, 5 (and paediatric sizes where children are treated), one intubation-capable SGA, gastric tubes, cuff manometer, swivel bronchoscopy connector", "Same brand as used daily"],
+          ["Drawer 3: Plan C facemask and oxygenation", "Facemasks in all sizes, oropharyngeal and nasopharyngeal airways, self-inflating bag with PEEP valve, CPAP/Mapleson circuit, HFNO interface if available, topical anaesthesia items (atomiser, lidocaine) for awake techniques", "Two-person technique card"],
+          ["Drawer 4: Plan D eFONA", "Sealed kit: size 10 scalpel, bougie, 6.0 mm cuffed tube, 10 mL syringe, tie; second kit as spare; tracheal dilator or hook optional", "Labelled 'open when Plan B fails' in keeping with priming"],
+          ["Bottom", "Paediatric set (or separate paediatric trolley), retrograde kit, lightwand or optical stylet if department uses them, spare batteries, capnography adaptor", "Do not let it become a store"]
+        ]
+      },
+      "list": [
+        "**Principles**: mobile, robust, clearly labelled, identical layout across theatres, ICU, emergency and obstetric units; only equipment that staff are trained to use; photograph of each drawer's layout fixed inside for restocking.",
+        "**Checks**: daily documented check by a named technician/nurse with seal number; full check after each use and weekly; expiry dates tracked; anaesthetist countersigns weekly.",
+        "**Carry kit** for remote areas (AIDAA concept): a grab bag with a minimum set: videolaryngoscope or laryngoscope with blades, bougie, tubes, second-generation SGAs, facemask and airways, self-inflating bag, eFONA kit, portable capnography.",
+        "**Separate specialised sets**: awake intubation tray, tracheostomy emergency box at the bedside of every tracheostomy patient (NTSP style), obstetric and paediatric trolleys, MRI-safe arrangements.",
+        "**Naming and philosophy**: because videolaryngoscopes and second-generation SGAs are now first-line and on every machine, some authors call it an 'advanced airway' trolley and a 2026 BJA correspondence has even discussed decommissioning the traditional trolley; my view is that a standard, plan-ordered rescue set immediately available at every site remains necessary, whatever it is called."
+      ]
+    },
+    {
+      "h": "Procurement on a budget",
+      "list": [
+        "**Prioritise by impact per rupee**: (1) waveform capnography wherever intubation occurs; (2) eFONA kits (scalpel, bougie, tube cost very little); (3) bougies and stylets; (4) second-generation SGAs; (5) at least one videolaryngoscope per theatre complex, ICU and emergency, moving towards one per theatre; (6) flexible scope access; (7) HFNO; (8) simulation manikins.",
+        "**Justify with data**: case volumes, incident reports, NAP4/NAP7 and guideline requirements (DAS 2025: videolaryngoscope should be used whenever possible; equipment for Plans A to D immediately available), and the cost of one hypoxic brain injury in human, legal and financial terms.",
+        "**Specifications**: written by users around function, not brand: blade types, reusable versus disposable blades, screen size, battery life, reprocessing compatibility, paediatric range, warranty, training and service support in the region; insist on demonstration and a trial period.",
+        "**Rules**: purchases follow the General Financial Rules 2017 through the Government e-Marketplace (GeM) where items are listed, or open/limited tender with a technical evaluation committee; proprietary items need a justified certificate; maintain stock registers and asset tagging.",
+        "**Life-cycle cost**: include consumables (blades, single-use scopes), comprehensive maintenance contract, spare batteries, breakage. A cheaper device with expensive disposable blades can cost more over five years; conversely reusable blades need reliable sterilisation.",
+        "**Standardise**: one videolaryngoscope system across the institute simplifies training, spares and stock.",
+        "**Stretching the budget**: phased purchase over financial years; use of hospital revenue/patient welfare funds, research and project grants, CSR donations with institute approval; low-cost Indian-manufactured videolaryngoscopes after proper evaluation; sharing scopes with pulmonology and ENT under an agreed protocol; conference workshop equipment support for training manikins.",
+        "**Reusable versus single-use**: balance infection control, CSSD capability, cost and environmental impact; reuse of items labelled single-use is not defensible policy even where it is common practice.",
+        "**Sustainability**: nominate a technician responsible for inventory, track usage and breakage, and budget annual recurring costs so that equipment does not fail for want of a battery or blade."
+      ]
+    },
+    {
+      "h": "Airway alert card, documentation and registry",
+      "list": [
+        "**At the time**: complete record in the anaesthetic chart: assessment findings, mask ventilation grade, laryngoscopy view with device (for videolaryngoscopy note blade type and ease of tube passage), number of attempts, adjuncts, what succeeded, complications. DAS 2025 has a documentation section and AIDAA 2025 a structured alert document.",
+        "**Tell the patient** (and relatives) when awake, and again before discharge, in their language.",
+        "**Give in writing**: a letter and a wallet-sized **airway alert card** stating date and hospital, nature of difficulty (mask ventilation, SGA, laryngoscopy, intubation, FONA), cause if known, what worked, recommendations for future anaesthesia (for example awake tracheal intubation), and a contact number. Consider a medical alert bracelet for severe cases.",
+        "**Flag**: sticker on the case file cover and alert in the electronic record/hospital information system linked to the UHID so that it appears at every future admission; copy to the surgeon and the family doctor.",
+        "**Departmental difficult airway register**: a simple database (date, patient identifiers, predictors, events, outcome, alert issued) maintained by the airway lead; reviewed at the monthly meeting.",
+        "**National registry**: AIDAA has called for an Indian airway registry (editorial with the 2025 guidelines) to generate local data; the UK has the DAS difficult airway database and an eFONA registry. Participation needs ethics approval, consent or waiver as applicable, and data protection compliance under the Digital Personal Data Protection Act 2023.",
+        "**Linkage with ABHA** (Ayushman Bharat Health Account) records is a logical future step for portability of alerts across hospitals.",
+        "**Audit** that every recorded difficult airway had a card issued."
+      ]
+    },
+    {
+      "h": "Calling for help and emergency systems",
+      "list": [
+        "**'Code D'** (AIDAA 2025): a hospital-wide code declared at the first sign of airway difficulty to bring trained help and the cart. Implementation needs a defined trigger, a single number or overhead/phone group, a rota of responders (senior anaesthetist, second anaesthetist or ICU registrar, ENT surgeon on call, technician bringing the cart/carry kit), and response-time targets.",
+        "**Roles** on arrival: team leader, airway operator, assistant, drugs/monitor, scribe with timer, runner; a cognitive aid on the trolley (Vortex or the algorithm) to keep the team synchronised.",
+        "**Checklists**: pre-induction airway plan in the WHO sign-in ('Does the patient have a difficult airway or aspiration risk?'), an intubation checklist for ICU and emergency (DAS ICU 2018 style): patient, equipment, team, plan for failure.",
+        "**Standard operating procedures** for predictable emergencies: bleeding tonsil, neck haematoma after thyroid surgery (SCOOP), tracheostomy emergencies with bedhead signs, obstetric failed intubation, paediatric foreign body.",
+        "**Out-of-theatre intubation policy**: who intubates, minimum monitoring including capnography, and when anaesthesia is called.",
+        "**Debrief** after each event: hot debrief immediately, structured review later."
+      ]
+    },
+    {
+      "h": "Training curriculum for residents and the wider team",
+      "table": {
+        "head": ["Stage", "Content", "Method and assessment"],
+        "rows": [
+          ["Induction month (first-year)", "Airway anatomy and assessment, mask ventilation, basic adjuncts, SGA insertion, direct and video laryngoscopy, capnography interpretation, algorithm overview", "Skill lab on manikins before patients, supervised cases, checklist-based DOPS"],
+          ["Year 1", "RSI, bougie and stylet use, extubation planning, paediatric basics, recognising and calling for help, eFONA on manikin", "Logbook targets, monthly skill station, mini-CEX"],
+          ["Year 2", "Awake tracheal intubation, flexible scope skills, lung isolation, difficult airway in obstetrics, ENT, trauma; ultrasound of the airway", "Scope dexterity trainer, supervised awake cases, simulation of failed intubation"],
+          ["Year 3", "Leading airway crises, physiologically difficult airway, ICU and remote-site intubation, teaching juniors, audit project", "High-fidelity simulation with human factors debrief, OSCE and viva, entrustment decisions"],
+          ["Faculty and senior residents", "Annual eFONA refresher, new equipment familiarisation, guideline updates", "Short mandatory session with sign-off"],
+          ["Nurses, technicians, ICU/ED/medicine residents", "Capnography, assisting intubation, trolley familiarity, tracheostomy emergencies, Code D", "Multidisciplinary in-situ drills"]
+        ]
+      },
+      "list": [
+        "**Principles**: competency-based (NMC postgraduate curriculum requires skill-lab training before patient contact), spaced repetition, deliberate practice with feedback, progression from part-task trainer to simulation to supervised clinical practice.",
+        "**eFONA**: taught as one technique (scalpel-bougie-tube per DAS), practised on manikins, sheep or goat tracheas or 3D-printed models at least annually; include the decision to perform it, not just the cut.",
+        "**Tea trolley training**: a trainer takes a trolley with a manikin and equipment (and refreshments) to theatres and gives 5 to 10 minute one-to-one sessions between cases; proven to reach staff who cannot leave clinical work and referenced in DAS 2025.",
+        "**Simulation**: scenarios for CICO, obstetric failed intubation, paediatric laryngospasm, tracheostomy displacement; debrief on non-technical skills (leadership, communication, situation awareness, graded assertiveness).",
+        "**Workshops**: an annual institute airway workshop with stations (videolaryngoscopy, SGA and intubation through SGA, flexible scope, eFONA, ultrasound, paediatric airway, lung isolation), linked with AIDAA or the state ISA branch; trains residents and peripheral hospital doctors and raises the department's profile.",
+        "**Ethics of learning on patients**: DAS 2025 notes individuals must use clinical training opportunities in an ethically appropriate way: consent, supervision and no added risk.",
+        "**Evaluation of the programme**: Kirkpatrick levels: satisfaction, skill tests, behaviour in theatre (videolaryngoscope use, checklist compliance) and patient outcomes."
+      ]
+    },
+    {
+      "h": "Audit standards and quality indicators",
+      "table": {
+        "head": ["Indicator", "Standard", "Source/rationale"],
+        "rows": [
+          ["Waveform capnography used for intubation in theatre, ICU, ED and wards", "100%", "NAP4, PUMA 2022, DAS 2025"],
+          ["Airway assessment and airway plan documented pre-operatively", "100%", "DAS 2025, AIDAA 2025, RCoA quality improvement compendium"],
+          ["Difficult airway trolley/cart checked and sealed daily in each location", "100%", "Local policy; AIDAA DAC"],
+          ["Videolaryngoscope immediately available in every area where intubation occurs", "100%", "DAS 2025"],
+          ["eFONA kit immediately available in every such area", "100%", "DAS 2025"],
+          ["Anaesthetists with hands-on eFONA training in the last 12 months", "100% (aim)", "RCoA-DAS airway lead guidance"],
+          ["Difficult airway events with alert card issued and record flagged", "100%", "AIDAA 2025"],
+          ["Intubation checklist used for ICU/ED intubations", "Above 90%", "DAS ICU 2018"],
+          ["Quantitative neuromuscular monitoring before extubation when blockers used", "100% (aim)", "Association of Anaesthetists monitoring standards"],
+          ["Outcome measures: first-pass success, SpO2 below 90% during intubation, more than 3 attempts, unplanned FONA, reintubation, aspiration, dental injury", "Tracked and benchmarked", "Departmental registry"]
+        ]
+      },
+      "list": [
+        "**Method**: choose 2 to 3 indicators per cycle, collect prospectively with a simple form or app, present, implement a change, re-audit to close the loop.",
+        "**Incident reporting**: non-punitive, with near-misses included; discussed at morbidity and mortality meetings moderated by the airway lead (DAS 2025).",
+        "**Accreditation**: NABH standards require equipment checks, emergency codes, credentialing and incident analysis: align the airway service with them."
+      ]
+    },
+    {
+      "h": "The airway lead and governance",
+      "list": [
+        "**Who**: a permanent faculty member with interest and credibility; supported by a deputy and a small multidisciplinary airway committee.",
+        "**Responsibilities** (adapted from the RCoA-DAS job description): oversee airway training for anaesthetists and assist training more widely; ensure consistent airway assessment and planning; ensure local policies for predictable emergencies; ensure routine and emergency equipment is appropriate, standardised and used; engage in procurement; liaise with ICU and emergency department; oversee audit; investigate adverse outcomes and support those involved; engage with national databases and surveys.",
+        "**Needs**: protected time (the RCoA suggests at least 0.25 SPA), administrative support, a budget line and authority from the head of department.",
+        "**Reporting**: annual report to the department and hospital quality committee with indicators, incidents, training delivered and equipment needs.",
+        "**Academic dividend**: registry data, quality-improvement projects and theses for residents, multicentre collaboration with AIDAA, and regional training status.",
+        "**Common pitfalls**: device proliferation, trolleys that drift from standard, training that reaches only anaesthesia residents, audits never re-audited, and dependence on one enthusiastic person without succession planning."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say 'standardise, simplify, train, audit': committees like a plan that does not depend on buying everything at once.",
+    "Capnography everywhere and a scalpel-bougie-tube kit on every trolley are the cheapest life-saving purchases.",
+    "The trolley should be organised by plan so that the equipment prompts the transition.",
+    "An alert card that never reaches the hospital record is half a system: flag the UHID.",
+    "Quote NAP4 for why ICU and emergency areas must be included in any airway service."
+  ],
+  "guidelines": [
+    { "name": "AIDAA: Assembling a Difficult Airway Cart/Kit, declaring 'Code D', and issuing an Airway Alert Card (Garg et al, Indian J Anaesth)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293141/" },
+    { "name": "Difficult Airway Society 2025 guidelines (equipment, education, training and institutional responsibility)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "RCoA-DAS Airway Lead: job description (version 3)", "year": "2024", "url": "https://rcoa.ac.uk/media/50756" },
+    { "name": "AIDAA 2025 guidelines: editorial on the need for an airway registry (Indian J Anaesth)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293138/" },
+    { "name": "PUMA consensus: preventing unrecognised oesophageal intubation (capnography standard)", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35977431/" }
+  ],
+  "videos": [
+    { "title": "Difficult airway trolley set-up and organisation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=difficult+airway+trolley+setup+DAS+drawers+plan+A+B+C+D", "kind": "search" },
+    { "title": "Tea trolley airway training", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=tea+trolley+training+anaesthesia+airway", "kind": "search" },
+    { "title": "AIDAA 2025 guidelines: difficult airway cart, Code D and airway alert card", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=AIDAA+2025+guidelines+difficult+airway+cart+Code+D+alert+card", "kind": "search" }
+  ],
+  "reading": [
+    "Garg R et al. Assembling a Difficult Airway Cart/Kit, declaring Code D, and issuing an Airway Alert Card proposed by AIDAA. Indian J Anaesth 2025;69(11) (open access)",
+    "NAP4 report (RCoA/DAS 2011): recommendations on airway leads, equipment and training",
+    "Ahmad I et al. Difficult Airway Society 2025 guidelines. Br J Anaesth 2026;136:283-307: sections on education, training and institutional responsibility, and documentation",
+    "RCoA Guidelines for the Provision of Anaesthetic Services and the RCoA quality improvement compendium: airway sections",
+    "Hagberg and Benumof's Airway Management: chapters on dissemination of critical airway information and on airway education"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "If we asked you to set up a difficult airway trolley for our operating theatre complex, how would you do it?",
+      "framework": "Purpose, principles, layout by plan, checks, locations, training, review.",
+      "answer": [
+        "The aim is that everything needed to carry out the airway algorithm is immediately available, identical and familiar in every location: DAS 2025 says equipment for Plans A to D must be immediately available wherever airways are managed, and AIDAA 2025 proposes a standardised cart and a carry kit.",
+        "First I would survey current equipment and agree with colleagues one algorithm and a limited, standardised device list.",
+        "Layout follows the plan: algorithm and check log on top with the videolaryngoscope and flexible scope; drawer 1 intubation aids such as blades, small and special tubes, bougies and stylets; drawer 2 second-generation SGAs with an intubation-capable device; drawer 3 facemask and oxygenation equipment; drawer 4 a sealed scalpel-bougie-tube eFONA kit; paediatric equipment separate.",
+        "Labelled drawers with photographs of contents so restocking is exact; only equipment people are trained to use.",
+        "A named technician checks and seals it daily and after each use, with a weekly countersign; expiry tracking.",
+        "One trolley per theatre cluster within a defined retrieval time, and identical trolleys or carry kits in ICU, emergency, labour theatre and radiology.",
+        "Launch with hands-on orientation for all anaesthetists, residents, nurses and technicians, and repeat in tea-trolley style sessions.",
+        "Audit check compliance and review contents yearly with incident data."
+      ],
+      "pitfalls": ["Listing devices without organisation or checks", "Filling it with unfamiliar gadgets"],
+      "followups": ["What exactly is in your eFONA kit?", "Who is responsible when an item is missing at night?", "Do we still need a trolley if every theatre has a videolaryngoscope?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Our budget this year allows only limited airway equipment. How would you prioritise purchases for the institute?",
+      "framework": "Needs assessment, prioritise by risk reduction per rupee, procurement route, life-cycle cost, phasing, alternatives.",
+      "answer": [
+        "I would start from a gap analysis by location and from our incident data, then rank by safety impact per rupee.",
+        "First, waveform capnography wherever intubation takes place, because unrecognised oesophageal intubation is fatal and preventable.",
+        "Second, the cheap essentials for every site: bougies, stylets, second-generation SGAs in all sizes, and scalpel-bougie-tube kits.",
+        "Third, videolaryngoscopes: at least one per theatre complex, ICU and emergency this year, with a phased plan towards one per theatre as DAS 2025 recommends their use whenever possible; a single system across the institute.",
+        "Fourth, flexible scope availability: a small stock of single-use scopes on the trolley if reusable scopes or reprocessing are unreliable.",
+        "Then HFNO and simulation manikins.",
+        "I would write functional specifications with users, procure through GeM or tender under the General Financial Rules, insist on demonstration, warranty and a maintenance contract, and compare five-year cost including blades and consumables.",
+        "For the shortfall I would phase over financial years and explore institute-approved alternative funding, and evaluate good-quality lower-cost Indian devices.",
+        "I would present the proposal with data on case load and risk so the administration sees it as patient safety investment."
+      ],
+      "pitfalls": ["Asking for the most expensive device first", "Ignoring recurring costs and maintenance"],
+      "followups": ["Reusable or disposable videolaryngoscope blades?", "How will you prevent equipment lying unused?", "What is a comprehensive maintenance contract?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you establish an airway alert card and difficult airway registry at our institute?",
+      "framework": "Definition and triggers, documentation, patient communication, record flag, registry design, governance, audit.",
+      "answer": [
+        "Define triggers: difficult mask ventilation, failed or difficult SGA, difficult laryngoscopy or intubation (for example more than two attempts or need for an alternative technique), awake intubation, front-of-neck access, or known pathology.",
+        "The anaesthetist completes a standard form at the time: predictors, what happened, what worked, recommendation.",
+        "The patient is told in person and given a letter and wallet card in English and the local language with a department contact; AIDAA 2025 provides a model alert document.",
+        "A sticker on the file and an alert in the hospital information system against the UHID, so it appears at future admissions; copy to the surgical team.",
+        "The form feeds a departmental register kept by the airway lead on a secure database with limited access.",
+        "With ethics committee approval and data protection safeguards, we contribute to a national registry as AIDAA has proposed, giving Indian data.",
+        "Monthly review of entries for learning; audit that every difficult airway had a card issued and flagged.",
+        "Start simply with paper and a spreadsheet; build an electronic form later."
+      ],
+      "pitfalls": ["Only writing in the anaesthesia chart", "Ignoring consent and data protection"],
+      "followups": ["What goes on the card?", "What if the patient loses the card?", "How would you use registry data for research?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Design an airway training programme for our MD residents over three years.",
+      "framework": "Outcomes by year, methods, assessment, faculty and resources, evaluation.",
+      "answer": [
+        "I would make it competency-based and staged, in line with the NMC curriculum: skill lab first, then supervised practice, then independent practice with entrustment.",
+        "Induction month: assessment, mask ventilation, SGA, direct and video laryngoscopy, capnography and the algorithm on manikins before touching patients.",
+        "Year 1: RSI, bougie use, extubation, calling for help, manikin eFONA; logbook targets and DOPS.",
+        "Year 2: awake tracheal intubation, flexible scope dexterity then supervised cases, lung isolation, obstetric, ENT and trauma airways, airway ultrasound.",
+        "Year 3: leading simulated crises with human factors debriefing, physiologically difficult airway in ICU and emergency, teaching juniors and completing an airway audit.",
+        "Fixed elements each year: monthly skill station, quarterly simulation, annual eFONA sign-off, tea-trolley sessions in theatre, and an annual department workshop.",
+        "Assessment by DOPS, mini-CEX, OSCE stations and logbook review; feedback every six months.",
+        "Resources: manikins, a scope trainer, animal or 3D-printed tracheas, faculty time rostered; evaluation by skill retention, behaviour and outcome indicators."
+      ],
+      "pitfalls": ["Only lectures", "No assessment or annual eFONA"],
+      "followups": ["How many awake intubations should a resident do?", "How do you teach direct laryngoscopy in the videolaryngoscope era?", "How would you include nurses and technicians?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "What is an airway lead? If appointed as ours, what would your first-year priorities be?",
+      "framework": "Origin and role, listed responsibilities, first-year plan with measurable targets, support needed.",
+      "answer": [
+        "The airway lead is a named anaesthetist promoting safe airway management across the hospital, recommended by NAP4 in 2011 and by the RCoA and DAS, who publish a job description.",
+        "Responsibilities: overseeing training including eFONA and prevention of unrecognised oesophageal intubation, consistent assessment and planning, local policies for predictable emergencies, standardised equipment and procurement, liaison with ICU and emergency, audit, investigating adverse events and supporting staff, and contributing to national databases.",
+        "First three months: gap analysis, form a multidisciplinary airway group, adopt and display the algorithm, standardise trolleys from existing stock, start daily checks and the alert card.",
+        "By six months: capnography for all intubations in all areas, eFONA kits everywhere, monthly skill stations and a Code D type call system.",
+        "By twelve months: every anaesthetist with hands-on eFONA training, first audit cycle closed on capnography and documentation, a procurement plan submitted, and an institute workshop held.",
+        "I would report indicators to the head of department and quality committee.",
+        "I would need protected time, a technician, and a small recurring budget; and I would develop a deputy for continuity."
+      ],
+      "pitfalls": ["Describing only theatre anaesthesia", "No measurable targets"],
+      "followups": ["How would you handle a senior colleague who ignores the checklist?", "How do you extend this to casualty?", "What would be in your annual report?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Which airway audits would you run in the department, and against what standards?",
+      "framework": "Structure, process and outcome indicators; standards and sources; audit cycle.",
+      "answer": [
+        "I would choose a few indicators across structure, process and outcome and complete the cycle on each.",
+        "Structure: videolaryngoscope, eFONA kit and capnography immediately available in every area where intubation occurs: standard 100%; daily trolley check compliance 100%.",
+        "Process: documented airway assessment and plan for every anaesthetic; waveform capnography for every intubation including ICU, emergency and cardiac arrest; intubation checklist use outside theatre; alert card issued for every difficult airway.",
+        "Training: proportion of anaesthetists with eFONA practice in the last year, aiming for all.",
+        "Outcome: first-pass success, desaturation below 90%, more than three attempts, unplanned front-of-neck access, reintubation in recovery, aspiration, dental injury.",
+        "Standards come from NAP4, PUMA 2022, DAS 2025, AIDAA 2025 and RCoA quality-improvement guidance.",
+        "Residents collect data as projects; results go to the monthly meeting; we agree one change, implement, and re-audit in three to six months.",
+        "Incidents and near misses are reviewed alongside in a non-punitive way."
+      ],
+      "pitfalls": ["Audit without re-audit", "Only outcome measures with tiny numbers"],
+      "followups": ["How would you collect ICU intubation data?", "What is the difference between audit and research?", "Which single audit would you start with?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Every theatre now has a videolaryngoscope. Is the difficult airway trolley obsolete?",
+      "framework": "Position, argument for change, argument for retention, what the modern trolley should be.",
+      "answer": [
+        "My position: the traditional trolley as a store of rarely used gadgets is obsolete, but a standard rescue set immediately available at every site is not.",
+        "It is true that first-line difficult airway tools, videolaryngoscopes and second-generation SGAs, are now routine and should be on every machine; this has prompted recent correspondence questioning the trolley's role.",
+        "But Plan D equipment, alternative blades, small tubes, exchange and Aintree catheters and a flexible scope are still needed rarely and urgently, and must be findable in seconds by people under stress.",
+        "A plan-ordered trolley is also a cognitive aid: moving to the next drawer prompts the transition, and it brings the algorithm to the bedside.",
+        "Outside theatres, in ICU, emergency and wards, where NAP4 showed the worst outcomes, routine equipment is often not present, so a cart or carry kit as AIDAA 2025 proposes is essential.",
+        "So I would slim it, standardise it, rename it if needed as an advanced or rescue airway trolley, and audit its checks."
+      ],
+      "pitfalls": ["Sitting on the fence", "Ignoring non-theatre locations"],
+      "followups": ["What would you remove from our present trolley?", "Where should the flexible scope be kept?", "How quickly should the trolley reach any theatre?"]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "subspec-paeds-principles",
+  "domain": "subspec",
+  "order": 6,
+  "title": "Paediatric anaesthesia principles",
+  "priority": "must",
+  "summary": "Explain how infants differ anatomically, physiologically and pharmacologically, then apply current consensus on fasting, fluids, the child with a cold, laryngospasm, emergence delirium and the neurotoxicity debate.",
+  "highYield": [
+    "Infants have oxygen consumption of 6-8 mL/kg/min (twice the adult), a high alveolar ventilation to FRC ratio and closing capacity that encroaches on FRC: they desaturate within seconds of apnoea and take up volatile agents quickly.",
+    "Airway: large occiput and tongue, high larynx (C3-4), long floppy epiglottis, short trachea (about 4-5 cm in the neonate). The cricoid is the only complete cartilaginous ring and is the functionally narrowest point, although imaging shows the glottis is narrower in paralysed children.",
+    "Cuffed tubes are now standard beyond the neonatal period: size (mm internal diameter) = age/4 + 3.5 for a microcuff-type tube, age/4 + 4 uncuffed; keep cuff pressure at or below 20 cmH2O.",
+    "Fasting (ESAIC 2022): clear fluids until 1 h, breast milk 3 h, formula or non-human milk 4 h, solids 6 h. APAGBI and other societies endorsed the 1-hour clear fluid rule in 2018; ASA 2023 retained 2 h.",
+    "Intra-operative fluid: isotonic balanced salt solution; add 1-2.5% glucose for neonates and those at risk of hypoglycaemia. Hypotonic maintenance fluids cause hospital-acquired hyponatraemia. Maintenance by Holliday-Segar 4-2-1.",
+    "APRICOT (Lancet Respiratory Medicine 2017, 261 European centres): severe critical events in 5.2% of paediatric anaesthetics, mostly respiratory (laryngospasm and bronchospasm); risk falls with operator experience and rises with younger age.",
+    "URTI: active or recent (within 2 weeks) infection increases respiratory adverse events 2-3 fold; postpone for about 2-4 weeks if febrile, systemically unwell, lower respiratory signs or purulent secretions, or under 1 year for major surgery; otherwise proceed with risk-reducing technique.",
+    "Laryngospasm: 100% oxygen with CPAP and jaw thrust, deepen with propofol 0.5-1 mg/kg, then suxamethonium 0.5-2 mg/kg IV (4 mg/kg IM) with atropine 20 micrograms/kg.",
+    "Emergence delirium: preschool age, sevoflurane or desflurane, ENT and eye surgery; measured with the PAED scale; reduced by propofol at the end or TIVA, dexmedetomidine, clonidine, fentanyl and good analgesia.",
+    "Neurotoxicity: GAS, PANDA and MASK found no deficit in general intelligence after a single brief anaesthetic in infancy; the FDA warning (2016) concerns exposure over 3 hours or repeated under 3 years. Do not delay necessary surgery."
+  ],
+  "deep": [
+    {
+      "h": "Anatomy and physiology that matter",
+      "table": {
+        "head": ["System", "Difference", "Consequence"],
+        "rows": [
+          ["Airway", "Large head and tongue, obligate-preferential nasal breathing in neonates, high anterior larynx, omega epiglottis, compliant trachea", "Neutral head position with a shoulder roll in neonates; straight blade option; small oedema causes large resistance change (fourth power of radius); endobronchial intubation and accidental extubation are easy"],
+          ["Respiratory", "Compliant chest wall, horizontal ribs, fatigue-prone diaphragm with fewer type I fibres; FRC about 30 mL/kg maintained by laryngeal braking; tidal volume 6-8 mL/kg; rate 30-50 in neonates", "Rapid desaturation; airway closure and atelectasis under anaesthesia: use PEEP and recruitment; tolerate apnoea poorly"],
+          ["Cardiovascular", "Stiff ventricles with limited stroke volume reserve; cardiac output is heart-rate dependent; parasympathetic dominance", "Bradycardia means low output and is usually hypoxic: treat with oxygen first; hypotension is a late sign of hypovolaemia"],
+          ["Blood", "Blood volume about 90-100 mL/kg preterm, 85-90 term neonate, 80 infant, 70-75 child; fetal haemoglobin with left-shifted curve; nadir of haemoglobin at 2-3 months", "Calculate allowable blood loss in every case; small volumes matter"],
+          ["Renal and fluids", "Low GFR for the first months, limited concentrating and sodium-conserving ability, high total body water", "Intolerant of both dehydration and overload; prolonged action of renally cleared drugs"],
+          ["Temperature and metabolism", "High surface area to mass, thin skin, non-shivering thermogenesis in brown fat; small glycogen stores", "Warm theatre, forced-air warming, warmed fluids; monitor glucose in neonates, preterm, small-for-dates, those on parenteral nutrition or beta-blockers"]
+        ]
+      }
+    },
+    {
+      "h": "Pharmacology",
+      "list": [
+        "MAC is age dependent: for sevoflurane about 3.3% in term neonates, 3.2% at 1-6 months and 2.5% from 6 months to 12 years; for isoflurane and desflurane MAC peaks in infancy. Preterm neonates need less.",
+        "Faster inhalational induction: high alveolar ventilation relative to FRC, a larger fraction of cardiac output to vessel-rich tissue and lower blood-gas solubility; overdose with myocardial depression is correspondingly quick.",
+        "Larger volume of distribution for water-soluble drugs: suxamethonium 2 mg/kg in infants (1-1.5 mg/kg in older children). Sensitivity to non-depolarising relaxants is increased in neonates, so the mg/kg dose is similar but duration is longer.",
+        "Suxamethonium is reserved for emergency airway indications in children because of hyperkalaemic arrest in undiagnosed myopathies.",
+        "Immature hepatic conjugation and renal clearance in the first weeks to months: morphine clearance is reduced and half-life prolonged in neonates; use reduced doses with monitoring. Paracetamol IV 15 mg/kg in children, reduced (for example 7.5-10 mg/kg) in neonates.",
+        "Propofol induction doses are higher per kg in young children (often 3-5 mg/kg unpremedicated) and context-sensitive half-time is longer; prolonged high-dose infusion in ICU carries the risk of propofol infusion syndrome.",
+        "Low alpha-1 acid glycoprotein in neonates raises the free fraction of amide local anaesthetics: reduce maximum doses and infusion rates under 6 months.",
+        "Premedication: oral midazolam 0.5 mg/kg (maximum about 15-20 mg) 20-30 minutes before; intranasal dexmedetomidine 1-2 micrograms/kg 30-45 minutes before; oral ketamine as an alternative."
+      ]
+    },
+    {
+      "h": "Fasting, fluids and glucose",
+      "p": [
+        "Audits showed that a 2-hour clear fluid rule produces actual fasts of 6-12 hours, with thirst, irritability, ketosis and hypotension at induction, while large cohorts with liberal regimens showed no increase in aspiration (incidence of the order of 1-3 per 10,000, rarely serious). ESAIC 2022 therefore encourages clear fluids (water, pulp-free juice, sweetened clear drinks; often limited to about 3 mL/kg) until 1 hour before, breast milk until 3 hours, formula until 4 hours and a light breakfast in some settings until 4 hours, solids 6 hours. Postoperative fluids should be allowed early.",
+        "Intra-operative fluids: replace deficit and ongoing losses with isotonic balanced crystalloid in 10-20 mL/kg boluses; maintenance by 4-2-1 (4 mL/kg/h for the first 10 kg, 2 for the next 10, 1 thereafter), noting that postoperative ADH secretion argues for restricting maintenance to about two-thirds with isotonic fluid. Most healthy children over a month old maintain glucose without dextrose; a 1-2.5% glucose-containing isotonic solution prevents both hypoglycaemia and lipolysis in neonates and at-risk groups without hyperglycaemia. Never use 0.18% or 0.45% saline with dextrose as a resuscitation or routine maintenance fluid.",
+        "Transfusion: threshold of about 7 g/dL in stable children; packed cells 4-5 mL/kg raise haemoglobin by roughly 1 g/dL (a 10 mL/kg dose by about 2 g/dL)."
+      ]
+    },
+    {
+      "h": "The child with an upper respiratory tract infection",
+      "p": [
+        "Children have 6-8 colds a year and airway hyper-reactivity lasts up to 6 weeks, so waiting for a symptom-free window is often impossible. The COLDS score (Current symptoms, Onset, Lung disease, airway Device, Surgery) structures the risk conversation. Independent risk factors from large cohorts (von Ungern-Sternberg, Lancet 2010; APRICOT): current or recent infection, wheeze or asthma, eczema or atopy, passive smoking, prematurity, age under 1-2 years, airway surgery, tracheal intubation, inhalational induction with desflurane exposure, and an inexperienced anaesthetist."
+      ],
+      "list": [
+        "Postpone 2-4 weeks: fever above 38 degrees C, malaise, productive cough or purulent nasal discharge, wheeze or crackles, hypoxia, infant for major or airway surgery; 4-6 weeks after lower respiratory infection.",
+        "Proceed when symptoms are mild and clear, the child is otherwise well and surgery is short or time-sensitive, with informed parental consent.",
+        "Risk reduction: experienced paediatric anaesthetist, pre-operative salbutamol (reduced perioperative respiratory events in a randomised trial in tonsillectomy, JAMA Pediatrics 2019), IV propofol induction and maintenance where practical, face mask or supraglottic airway instead of tracheal tube when appropriate, avoid desflurane, adequate depth before airway instrumentation, lignocaine IV or topical, removal of the airway either deep or fully awake but not in between.",
+        "Post-COVID: defer elective surgery in symptomatic children; asymptomatic or mild infection needs a shorter delay than in adults (commonly about 2 weeks) according to society statements."
+      ]
+    },
+    {
+      "h": "Laryngospasm and emergence delirium",
+      "p": [
+        "Laryngospasm is reflex glottic closure mediated by the superior laryngeal nerve, most often at light planes during induction or emergence. Incidence is about 1-2% overall and several-fold higher in infants, with URTI and in airway surgery. Complete spasm gives silent chest movement with no bag movement and a flat capnograph; consequences are hypoxia, bradycardia, negative-pressure pulmonary oedema and aspiration."
+      ],
+      "list": [
+        "Remove the stimulus and clear secretions; 100% oxygen with a tight mask, CPAP and firm jaw thrust; pressure in the laryngospasm notch (Larson manoeuvre) is harmless and often helps.",
+        "Deepen: propofol 0.5-1 mg/kg IV if access exists and saturation allows.",
+        "If hypoxia progresses: suxamethonium 0.5-2 mg/kg IV with atropine 20 micrograms/kg; without IV access suxamethonium 4 mg/kg IM (or intralingual), or intraosseous access.",
+        "Then ventilate, decide on intubation, empty the stomach and watch for pulmonary oedema.",
+        "Emergence delirium: dissociated, inconsolable, non-purposeful behaviour in the first 30 minutes, self-limiting; PAED score of 10 or more (12 or more is more specific). Exclude pain, hypoxia, hypoglycaemia, full bladder.",
+        "Prevention: propofol 1 mg/kg at the end of sevoflurane or TIVA; dexmedetomidine 0.3-0.5 micrograms/kg; clonidine; fentanyl 1 microgram/kg; effective regional analgesia; calm recovery with a parent. Midazolam premedication does not reliably prevent it.",
+        "Treatment: protect from injury, reunite with the parent, small dose of propofol, fentanyl or dexmedetomidine if severe."
+      ]
+    },
+    {
+      "h": "Anaesthetic neurotoxicity and parental presence",
+      "table": {
+        "head": ["Study", "Design", "Finding"],
+        "rows": [
+          ["GAS (Lancet 2016 and 2019)", "RCT: awake regional versus sevoflurane GA for infant hernia repair, median exposure just under 1 hour", "No difference in neurodevelopment at 2 years or full-scale IQ at 5 years"],
+          ["PANDA (JAMA 2016)", "Sibling-matched cohort: single exposure before 36 months for hernia repair", "No difference in IQ at 8-15 years"],
+          ["MASK (Anesthesiology 2018)", "Mayo population cohort: unexposed, single and multiple exposures before 3 years", "No difference in general intelligence; multiply exposed children had modest deficits in processing speed and fine motor skills and more parent-reported behavioural problems"]
+        ]
+      },
+      "p": [
+        "Animal data consistently show apoptosis and later cognitive deficits after prolonged NMDA-antagonist or GABA-agonist exposure during synaptogenesis. Human data are reassuring for a single short exposure; uncertainty remains for prolonged or repeated exposure, where confounding by indication is hard to remove. Practical position (SmartTots, APAGBI, FDA): do not postpone necessary surgery; question purely elective procedures under 3 years; keep exposure short; use regional and opioid-sparing adjuncts; counsel parents honestly. Hypotension, hypocapnia, hypoglycaemia and hypoxia are proven neurotoxins and deserve more attention than drug choice.",
+        "Parental presence at induction: Cochrane review (Manyande 2015) found it does not reduce child anxiety or improve cooperation compared with no intervention, and is less effective than midazolam; video distraction, tablets, clowns and good preparation are at least as effective. It is still reasonable for selected calm parents and children over about 1 year, with a staff member assigned to the parent and a clear rule that they leave when asked."
+      ]
+    },
+    {
+      "h": "Safe systems for paediatric anaesthesia",
+      "list": [
+        "Experience matters more than technique: APRICOT and NECTARINE (BJA 2021, neonates and young infants: critical events needing intervention in about one-third of anaesthetics) support dedicated paediatric lists and minimum caseloads.",
+        "Weight-based drug calculation sheet and pre-drawn emergency drugs (atropine 20 micrograms/kg, suxamethonium, adrenaline 10 micrograms/kg) for every case.",
+        "Equipment by size: masks, airways, laryngoscope blades, tubes half a size up and down, supraglottic airways, appropriate breathing system and ventilator capable of small tidal volumes.",
+        "Monitoring to adult standards with correct cuff sizes, temperature and, in neonates, pre- and post-ductal saturation and glucose.",
+        "Recovery staffed by nurses trained in paediatric airway management; pain assessed with FLACC or faces scales.",
+        "Referral criteria: neonates, ex-premature infants under 60 weeks post-conceptional age, complex comorbidity and major surgery should go to centres with paediatric intensive care."
+      ]
+    }
+  ],
+  "pearls": [
+    "Bradycardia in a child is hypoxia until proven otherwise: give oxygen before atropine.",
+    "Uncuffed tube leak test at 20-25 cmH2O; with cuffed tubes measure the cuff pressure.",
+    "Be ready to defend the 1-hour clear fluid rule with the gap between prescribed and actual fasting times.",
+    "On neurotoxicity, name the three studies, give the direction of each result, and finish with what you tell parents.",
+    "Tube depth at the lips in cm is about age/2 + 12 orally, or three times the internal diameter."
+  ],
+  "guidelines": [
+    { "name": "ESAIC guideline: Pre-operative fasting in children", "year": "2022", "url": "https://esaic.org/guideline/pre-operative-fasting-in-children/" },
+    { "name": "ESAIC guideline: Pre-operative fasting in children (full text PDF)", "year": "2022", "url": "https://esaic.org/wp-content/uploads/2023/12/pre_operative_fasting_in_children__a_guidelin.pdf" }
+  ],
+  "videos": [
+    { "title": "Paediatric anaesthesia basics: anatomy, physiology and pharmacology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=paediatric+anaesthesia+principles+anatomy+physiology+lecture", "kind": "search" },
+    { "title": "Laryngospasm in children: recognition and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=laryngospasm+children+management+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Smith's Anesthesia for Infants and Children: chapters on respiratory physiology, pharmacology and fluid management",
+    "A Practice of Anesthesia for Infants and Children (Cote, Lerman, Anderson): chapters on the paediatric airway and on pharmacokinetics",
+    "Habre W et al. APRICOT study. Lancet Respiratory Medicine 2017",
+    "McCann ME et al. GAS trial 5-year outcome, Lancet 2019; Sun LS et al. PANDA, JAMA 2016; Warner DO et al. MASK, Anesthesiology 2018",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on the child with a cold, paediatric fluid therapy and laryngospasm",
+    "BJA Education: articles on emergence delirium and on anaesthetic neurotoxicity in children"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 3-year-old listed for adenotonsillectomy arrives with a runny nose and cough for three days. The parents have travelled 200 km. Do you proceed?",
+      "framework": "History and examination to stratify, decision rule, risk-reduction if proceeding, communication.",
+      "answer": [
+        "I take a focused history: fever, change in activity or feeding, colour of nasal discharge, wet cough or wheeze, asthma, atopy, passive smoke, prematurity, sleep apnoea severity.",
+        "I examine for temperature, respiratory rate, work of breathing, chest signs and saturation in air.",
+        "This child is high risk on several counts: age under 5, airway surgery, active infection and a tracheal tube likely.",
+        "If there is fever, purulent discharge, wet cough, chest signs or the child is unwell, I postpone for 2-4 weeks and explain why; distance travelled is a reason to arrange a firm new date, not to accept avoidable risk.",
+        "If the child is well with clear discharge and a clear chest, and particularly if recurrent infections make a clean window unlikely, I proceed with informed parental consent and a consultant-delivered anaesthetic.",
+        "Technique: salbutamol pre-operatively, IV induction with propofol, adequate depth and lignocaine before instrumentation, no desflurane, careful suction, extubation awake in the lateral position, and extended recovery monitoring.",
+        "I document the discussion, including the 2-3 fold increase in laryngospasm, bronchospasm and desaturation."
+      ],
+      "pitfalls": [
+        "A blanket rule of cancelling every child with a cold, or never cancelling.",
+        "Ignoring that tonsillectomy itself is an airway risk factor."
+      ],
+      "followups": [
+        "What is the COLDS score?",
+        "The child develops laryngospasm at extubation: talk me through it.",
+        "Would a laryngeal mask be acceptable for tonsillectomy?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Do you allow children to drink until one hour before anaesthesia? Justify your answer.",
+      "framework": "What the guidance says, the evidence, the residual controversy, how you implement it.",
+      "answer": [
+        "Yes. ESAIC 2022 recommends clear fluids until 1 hour, breast milk 3 hours, formula 4 hours and solids 6 hours; a 2018 joint statement from APAGBI and European and French societies said the same for clear fluids.",
+        "Gastric emptying of clear fluid in children is rapid, with residual volume back to baseline within an hour in MRI and ultrasound studies.",
+        "Large cohorts using 1-hour or more liberal regimens show no increase in pulmonary aspiration, which is rare and usually benign in children.",
+        "The 2-hour rule in practice produced median fasts of many hours, causing thirst, distress, hypoglycaemia risk in infants and hypotension at induction.",
+        "ASA 2023 kept 2 hours citing insufficient evidence, so this remains a point of difference between societies.",
+        "Implementation: a written protocol, a drink offered on arrival, list order known to wards, and audit of actual fasting times; exclusions include bowel obstruction, significant reflux disease, gastroparesis and emergency surgery."
+      ],
+      "pitfalls": [
+        "Not knowing the milk intervals.",
+        "Claiming there is universal agreement."
+      ],
+      "followups": [
+        "What counts as a clear fluid?",
+        "How would you use gastric ultrasound in a child?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A mother asks you whether anaesthesia will damage her 10-month-old's brain. He needs hypospadias repair. What do you say, and what is your view of the evidence?",
+      "framework": "Plain-language answer first, then the evidence, then how you minimise exposure.",
+      "answer": [
+        "I tell her that the best human studies show no harm to intelligence or development from a single anaesthetic of about an hour in infancy.",
+        "The concern arose from animal studies in which long exposures killed developing neurons and impaired later learning.",
+        "GAS, a randomised trial of spinal versus general anaesthesia in infants, found identical IQ at 5 years; PANDA found no difference between exposed children and their siblings; MASK found no IQ difference, with small differences in some secondary measures after multiple exposures.",
+        "The FDA advises caution with exposures longer than 3 hours or repeated before age 3; hypospadias repair is usually shorter and is timed at 6-18 months for good surgical and psychological reasons.",
+        "I will keep the anaesthetic as short and light as is safe by adding a caudal block and paracetamol, and I will guard his oxygen level, blood pressure, carbon dioxide and glucose, which we know matter.",
+        "My own view is that the residual risk for a single anaesthetic is very small and outweighed by delaying needed surgery, and that we should avoid stacking multiple elective procedures."
+      ],
+      "pitfalls": [
+        "Dismissing the concern, or frightening the parent with animal data.",
+        "Misquoting GAS as a neurotoxicity-proving trial."
+      ],
+      "followups": [
+        "What are the limitations of GAS?",
+        "Would dexmedetomidine-based anaesthesia solve the problem?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What fluid would you give a 6-month-old during a laparotomy, and why?",
+      "framework": "Type, glucose, rate, monitoring.",
+      "answer": [
+        "An isotonic balanced crystalloid such as Ringer's lactate or a balanced acetate solution, because hypotonic fluids with surgical ADH release cause hyponatraemia and cerebral oedema.",
+        "With 1-2.5% glucose added, or a separate glucose-containing maintenance line, in a young infant, the fasted, or those on parenteral nutrition, checking blood glucose hourly.",
+        "Maintenance at 4 mL/kg/h plus replacement of deficit; third-space and evaporative losses in open laparotomy replaced in 10 mL/kg boluses titrated to heart rate, capillary refill, blood pressure, urine output and lactate.",
+        "Blood loss replaced with crystalloid initially, then red cells once allowable blood loss is exceeded; estimated blood volume 80 mL/kg.",
+        "All fluids warmed and delivered through a burette or syringe pump with air-free lines.",
+        "Postoperatively isotonic fluid at restricted maintenance with daily electrolytes."
+      ],
+      "pitfalls": [
+        "Choosing 0.18% saline with 5% dextrose.",
+        "Omitting glucose monitoring."
+      ],
+      "followups": [
+        "How do you calculate allowable blood loss?",
+        "What are the signs of hyponatraemic encephalopathy?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "This institute wants to start a dedicated paediatric surgical list. What would you put in place from the anaesthesia side?",
+      "framework": "People, place, equipment, protocols, training and audit.",
+      "answer": [
+        "Named consultants with regular paediatric sessions so that caseload is concentrated, supported by APRICOT data linking experience to fewer critical events.",
+        "A child-friendly pre-operative area, a warm theatre, and a recovery bay with nurses trained in paediatric airway care.",
+        "Size-specific equipment trolleys and a paediatric difficult airway trolley; ventilators and monitors validated for small children; infusion pumps.",
+        "Protocols: 6-4-3-1 fasting with a drink on arrival, weight-based drug charts, premedication, pain and PONV pathways, criteria for which neonates and ex-premature infants need NICU or PICU back-up.",
+        "Pre-anaesthetic clinic with parental information in local languages and consent that covers regional blocks.",
+        "Resident teaching through supervised lists, simulation of laryngospasm and paediatric arrest, and logbook targets.",
+        "Audit of cancellations, fasting times, respiratory events, unplanned admission and pain scores."
+      ],
+      "pitfalls": [
+        "Listing equipment only, with no staffing or governance plan."
+      ],
+      "followups": [
+        "Which cases would you not accept without a PICU?",
+        "How would you handle parental presence at induction?"
+      ]
+    }
+  ]
+}

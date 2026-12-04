@@ -1,0 +1,289 @@
+{
+  "id": "pain-clinic-setup",
+  "domain": "pain",
+  "order": 31,
+  "title": "Setting up a pain and palliative care unit in a teaching institute in India",
+  "priority": "must",
+  "summary": "A practical plan for developing a pain and palliative care service in an Indian teaching institute: space, equipment, staffing, licences including Recognised Medical Institution status for morphine, training pathways, research and registry, and outreach to a hilly, rural catchment. This is the likely 'vision' question for a candidate with a pain interest.",
+  "highYield": [
+    "Build in **phases**: (1) outpatient clinic, acute pain service and inpatient consults with ultrasound and existing theatre C-arm time; (2) dedicated procedure room with C-arm and RF generator, palliative beds, opioid availability, fellowship; (3) advanced interventions (neuromodulation, intrathecal pumps), home care and outreach network, DM or equivalent programme.",
+    "Model: **multidisciplinary (biopsychosocial)** clinic following IASP recommendations: pain physician, nurse, physiotherapist, psychologist, social worker, with links to neurology, orthopaedics, oncology, psychiatry, PMR and radiology.",
+    "**Morphine access**: the **NDPS (Amendment) Act 2014** created **essential narcotic drugs (END)**: morphine, fentanyl, methadone, oxycodone, codeine and hydrocodone, under uniform central rules. An institution applies to the **State Drugs Controller** for recognition as a **Recognised Medical Institution (RMI)**, which replaces the old multiple state licences; it needs a designated trained doctor in charge, secure storage, registers and annual returns.",
+    "**Licences and registrations**: AERB licence for the C-arm through eLORA with a radiological safety officer; **PCPNDT registration** for the ultrasound machine; biomedical waste authorisation; RMI status; institute ethics committee approval for registry and research.",
+    "**Core equipment**: C-arm with radiolucent table, ultrasound with linear and curvilinear probes, RF generator with probes and grounding pads, multiparameter monitor, resuscitation trolley and defibrillator, lipid emulsion, lead aprons and thyroid shields, PCA and syringe pumps, TENS; later, cryoablation and neuromodulation programmers.",
+    "**Training pathways in India**: MD Anaesthesiology with pain exposure; **DM Pain Medicine** (for example AIIMS Rishikesh); **MD Palliative Medicine**; **DM Onco-anaesthesia and Palliative Medicine** (AIIMS New Delhi); post-doctoral certificate courses and fellowships in pain (several institutes of national importance and state universities); NBEMS fellowship; society fellowships (ISSP, IAPC); international certification: **FIPP** and **CIPS** (World Institute of Pain), EDPM (ESRA).",
+    "**National programme**: the **National Programme for Palliative Care (NPPC, 2012)**, now within the NCD flexible pool of the National Health Mission, supports state palliative care cells and district units; India's National Health Policy 2017 names palliative care as part of comprehensive primary care.",
+    "**Outreach for a hilly rural catchment**: hub-and-spoke with district hospitals, tele-consultation under the Telemedicine Practice Guidelines 2020, **Project ECHO**-style tele-mentoring, nurse-led home care with trained community volunteers (the Kerala neighbourhood network model), and ensuring oral morphine at spoke sites.",
+    "Measure: waiting time, pain and function outcomes (BPI, PROMIS or similar), morphine consumption, complications register, patient-reported experience, trainee logbooks, publications."
+  ],
+  "deep": [
+    {
+      "h": "Needs assessment and the case to the administration",
+      "list": [
+        "**Burden**: chronic pain affects roughly one in five adults in Indian community surveys; cancer incidence in the north-eastern states is among the highest in the country in the National Cancer Registry Programme reports, with late presentation common, so the need for cancer pain and palliative care is large.",
+        "**Gap**: the Lancet Commission on Palliative Care and Pain Relief (2018) documented that most people in low and middle-income countries with serious health-related suffering lack access to opioids; India's medical morphine consumption per capita remains very low. Patients from hill districts travel long distances for analgesic prescriptions.",
+        "**Why anaesthesiology should lead**: procedural skill, opioid pharmacology, an existing acute pain service, and resuscitation competence; but the service must be multidisciplinary.",
+        "**Institutional benefits**: accreditation requirements (NABH standards include pain assessment and management), training mandate (NMC competency-based curriculum includes pain and palliative care; the MD Anaesthesiology curriculum requires a pain clinic posting), research output, reduced length of stay and readmissions, and patient satisfaction.",
+        "**Start with data**: a one-month audit of pain scores on wards, referrals from oncology, and morphine availability; use it in the proposal.",
+        "**Proposal format**: aim, phased plan, space, equipment with estimated cost and procurement route (GeM or institute tender), human resources, licences, timeline, outcomes, and funding sources (institute budget, NPPC and National Health Mission through the state, research grants, CSR and NGOs)."
+      ]
+    },
+    {
+      "h": "Space and layout",
+      "list": [
+        "**Outpatient area**: two or three consultation rooms with privacy for examination, a counselling room for psychology and family meetings, a physiotherapy and rehabilitation area (TENS, exercise, desensitisation), nursing station and triage, waiting area accessible to wheelchairs and stretchers.",
+        "**Procedure room**: operating-room standard, about the size of a minor theatre, with **lead-lined walls and doors as per AERB-approved layout**, radiation warning signage and light, radiolucent carbon-fibre table, piped oxygen and suction, scavenging not required, space for C-arm, RF generator, ultrasound and resuscitation trolley, scrub area, sterile store.",
+        "**Recovery or day-care bay**: three to four monitored trolleys with oxygen and suction for post-procedure observation and for infusions (lidocaine, ketamine, bisphosphonate), with discharge criteria.",
+        "**Inpatient palliative beds**: begin with four to six designated beds (or a consult-liaison model using parent ward beds), a family room, and facilities for a relative to stay; later a hospice-type ward.",
+        "**Pharmacy and store**: **double-locked steel cabinet** fixed to the wall for essential narcotic drugs, with access limited to the designated persons; drug and consumable store.",
+        "**Office and teaching**: seminar space, records room or electronic records, telemedicine terminal.",
+        "Location near oncology, radiology and physiotherapy helps; ground-floor access for bed-bound patients."
+      ]
+    },
+    {
+      "h": "Equipment",
+      "table": {
+        "head": ["Item", "Purpose", "Notes"],
+        "rows": [
+          ["C-arm image intensifier or flat-panel with last-image hold, pulsed mode, ideally digital subtraction", "Spinal, sympathetic and neurolytic procedures", "AERB type approval and licence; share theatre C-arm in phase 1"],
+          ["Radiolucent procedure table", "Unobstructed imaging", "Carbon-fibre top; adjustable height and tilt"],
+          ["Ultrasound machine with linear and curvilinear probes", "Nerve, musculoskeletal and plane blocks; bedside palliative procedures", "PCPNDT registration; portable unit for wards and home care"],
+          ["Radiofrequency generator with conventional and pulsed modes, cannulae, probes, grounding pads", "Facet, sacroiliac, genicular, trigeminal, splanchnic, DRG procedures", "Cooled RF is an optional add-on; budget for recurring cost of cannulae"],
+          ["Monitors, oxygen, suction, airway trolley, defibrillator, emergency drugs, 20% lipid emulsion", "Safety", "Mandatory before the first procedure"],
+          ["Lead aprons, thyroid shields, lead glasses, TLD badges", "Radiation protection", "Annual integrity check of aprons"],
+          ["PCA pumps, syringe drivers, elastomeric pumps", "Acute pain service, palliative subcutaneous infusions", "Standardised protocols and prescription charts"],
+          ["TENS units, peripheral nerve stimulator, thermometer for skin temperature, quantitative sensory tools (monofilaments, tuning fork)", "Assessment and non-invasive therapy", "Low cost"],
+          ["Needles and consumables: epidural, spinal, blunt-tip and curved-tip block needles, contrast, neurolytics (alcohol, phenol)", "Procedures", "Phenol and absolute alcohol need a reliable pharmacy source"],
+          ["Phase 3: cryoablation unit, neuromodulation trial systems, intrathecal pump refill and programmer, epiduroscope", "Advanced interventions", "Only when volume, funding and follow-up capacity justify"]
+        ]
+      }
+    },
+    {
+      "h": "Staffing and the multidisciplinary team",
+      "list": [
+        "**Medical**: at least two faculty with pain training so the service does not depend on one person; senior residents or fellows; rotating anaesthesia postgraduates; a palliative medicine physician where available.",
+        "**Nursing**: dedicated pain and palliative nurses trained in assessment, PCA and epidural care, wound and stoma care, lymphoedema care, subcutaneous infusions and communication; a nurse coordinator for the acute pain service and for home care.",
+        "**Allied**: physiotherapist, clinical psychologist (CBT, acceptance and commitment therapy, relaxation), medical social worker (financial schemes, travel support, bereavement), pharmacist (narcotic stock), radiographer for the C-arm, occupational therapist and dietitian by sharing.",
+        "**Linked specialties**: joint clinics or agreed referral pathways with oncology and radiotherapy (bone metastasis radiotherapy), neurology (headache, neuropathy), orthopaedics and neurosurgery (spine), psychiatry and de-addiction, PMR, rheumatology, gynaecology and urology (pelvic pain).",
+        "**Volunteers and NGOs**: trained community volunteers and faith-based and women's groups are strong in the north-east and can support home care.",
+        "**Service lines**: chronic pain OPD, procedure list, acute pain service rounds, inpatient palliative consults, weekly multidisciplinary team meeting, telephone helpline.",
+        "**Governance**: written protocols (opioid prescribing, antithrombotics, consent, sedation), incident reporting, monthly audit and mortality and morbidity review."
+      ]
+    },
+    {
+      "h": "Opioid availability: NDPS Act, essential narcotic drugs and RMI status",
+      "list": [
+        "**Background**: under the NDPS Act 1985, each state had its own rules and a hospital needed several licences (possession, import, export, transport) from different departments, each with different validity; morphine consumption fell sharply after 1985.",
+        "**NDPS (Amendment) Act 2014**: introduced the category of **essential narcotic drugs** with power to make rules resting with the central government, giving uniform rules across states. Notified ENDs: **morphine, fentanyl, methadone, oxycodone, codeine and hydrocodone**. The NDPS (Third Amendment) Rules 2015 set the procedure.",
+        "**Recognised Medical Institution**: a hospital applies in the prescribed form to the **State Drugs Controller** (or the designated authority); recognition is a single approval allowing possession, dispensing and purchase of ENDs. Requirements: one or more **designated medical practitioners** who have training in pain relief and palliative care or opioid substitution, responsible for estimates, stock and records; secure storage; prescribed registers (stock, daily dispensing, patient-wise); **annual estimates and returns** to the Drugs Controller. Guidance documents and forms are published by Pallium India and the National Cancer Grid.",
+        "**In practice**: nominate the designated practitioner, complete a recognised short course (for example IAPC or Pallium India courses), write a standard operating procedure for prescribing and dispensing, set up the double-lock cabinet and registers, estimate annual morphine requirement from expected patient numbers, identify a licensed manufacturer or supplier, and train pharmacists and nurses.",
+        "**Prescribing safeguards**: oral morphine as first choice for moderate to severe cancer pain, written instructions, laxatives, a named carer, return of unused stock, and documentation of quantity; diversion from palliative programmes in India has been reported to be negligible.",
+        "**Other controlled analgesics**: tramadol is a psychotropic substance under the NDPS Act since 2018; buprenorphine, ketamine and benzodiazepines have their own scheduling; tapentadol and pregabalin have come under tighter control recently, and the current schedule status should be checked with the pharmacy before the interview.",
+        "State-level implementation of the 2014 amendment has been uneven, so the first step is to ask the State Drugs Controller's office for the current procedure in Meghalaya."
+      ]
+    },
+    {
+      "h": "Training pathways and academic programme",
+      "list": [
+        "**Undergraduate**: the NMC competency-based curriculum includes pain and palliative care competencies in anaesthesiology, pharmacology and medicine; offer an elective and integrated teaching.",
+        "**Postgraduate**: a structured 1-2 month pain and palliative posting for MD Anaesthesiology residents with a logbook, case presentations, journal club and at least one audit or thesis topic each year.",
+        "**Post-MD options in India**: **DM Pain Medicine** (3 years; available at a small number of institutes such as AIIMS Rishikesh), **DM Onco-anaesthesia and Palliative Medicine** (AIIMS New Delhi), **MD Palliative Medicine** (NMC-recognised broad specialty at several centres), **post-doctoral certificate courses (PDCC) and one-year fellowships** in pain medicine at institutes of national importance and state universities, **NBEMS fellowship (FNB) in pain medicine**, and fellowships accredited by the Indian Society for Study of Pain and the Indian Association of Palliative Care.",
+        "**Short courses**: IAPC Certificate Course in Essentials of Palliative Care, National Fellowship in Palliative Medicine (Institute of Palliative Medicine, Calicut), Pallium India foundation courses, ISSP and Indian Academy of Pain Medicine contact programmes, cadaver workshops.",
+        "**International certification**: **FIPP** (Fellow of Interventional Pain Practice) and **CIPS** (Certified Interventional Pain Sonologist) from the World Institute of Pain; European Diploma in Pain Medicine (ESRA); FFPMRCA and FFPMANZCA are faculty fellowships tied to UK and Australasian training.",
+        "**Local plan**: start a one-year institute fellowship or PDCC once the service has adequate volume and two trained faculty, then apply for a DM or FNB seat; run an annual CME and workshop for north-eastern states; train nurses with a certificate course.",
+        "**Faculty development**: observerships at established centres (for example AIIMS New Delhi, Tata Memorial, regional cancer centres, Kerala palliative centres), and society membership (ISSP, IAPC, IASP)."
+      ]
+    },
+    {
+      "h": "Research, registry and quality",
+      "list": [
+        "**Registry**: a prospective electronic database from day one: demographics, diagnosis by ICD-11 chronic pain category, baseline pain intensity and interference (Brief Pain Inventory), neuropathic screening (DN4), psychological screening (PHQ-9, GAD-7 or HADS), function, treatments, procedures, complications, and follow-up at fixed intervals, with ethics approval and consent. Free tools such as REDCap can be used.",
+        "**Quality indicators**: time from referral to first visit, proportion with documented pain assessment, proportion achieving 30% and 50% pain reduction or functional goals, opioid consumption in morphine equivalents, procedure complication rate, unplanned admissions, place of death and family satisfaction for palliative patients.",
+        "**Research themes suited to the region**: epidemiology of chronic pain in tribal and hill populations, cancer pain in head and neck, oesophageal, stomach and nasopharyngeal cancers common in the north-east, barriers to opioid access, tele-palliative care models, validation of pain questionnaires in Khasi, Garo and other local languages, low-cost interventions.",
+        "**Funding**: ICMR extramural and north-east focused schemes, DBT and DST north-east programmes, institute intramural grants, National Cancer Grid collaborative studies.",
+        "**Audit cycle**: acute pain service audit against a standard (for example proportion with pain score above 4 at 24 hours), opioid register audit, radiation dose audit.",
+        "**Dissemination**: thesis topics, CTRI registration for trials, publication, presentations at ISSPCON and IAPCON."
+      ]
+    },
+    {
+      "h": "Outreach in a hilly, rural catchment",
+      "list": [
+        "**Constraints**: long travel times, landslides and monsoon closures, dispersed villages, few specialists, multiple languages, out-of-pocket travel costs, and patchy internet.",
+        "**Hub and spoke**: the institute as hub; district and civil hospitals and community health centres as spokes with a trained medical officer and nurse, a basic analgesic and palliative formulary including oral morphine (each spoke needs RMI status), and a referral protocol.",
+        "**Tele-medicine**: follow-up consultations by video or telephone under the **Telemedicine Practice Guidelines 2020** (which restrict tele-prescribing of NDPS-listed drugs, so morphine requires in-person assessment and local dispensing), use of **eSanjeevani** for doctor-to-doctor consults, and a nurse-run helpline.",
+        "**Tele-mentoring**: Project ECHO-style case-based sessions for district doctors and nurses, already used in India for palliative care training.",
+        "**Home care**: nurse-led teams with a vehicle for the nearby catchment, home care kits (dressings, syringe driver, medicines), and trained community volunteers and ASHA workers to identify and support patients, following the Kerala community model adapted to local church and community structures.",
+        "**Periodic outreach camps and district clinics** combined with oncology follow-up to reduce travel; patient accommodation (dharamshala) near the hospital for procedure days.",
+        "**Linkages**: state palliative care cell under NPPC and National Health Mission for funds and drugs; Ayushman Bharat PM-JAY and state schemes for packages; Health and Wellness Centres (Ayushman Arogya Mandir), whose service package includes palliative care; NGOs.",
+        "**Education and culture**: patient information in local languages, addressing fear of morphine among professionals and families, and respect for local beliefs around death and dying."
+      ]
+    },
+    {
+      "h": "Phased plan and timeline you can quote",
+      "table": {
+        "head": ["Phase", "Period", "Deliverables"],
+        "rows": [
+          ["1: Foundation", "0-6 months", "Needs audit; twice-weekly pain and palliative OPD; acute pain service with protocols; inpatient consult service; ultrasound-guided procedures; weekly theatre C-arm slot; apply for RMI status and start oral morphine; registry started; residents' rotation"],
+          ["2: Consolidation", "6-24 months", "Dedicated procedure room with C-arm and RF generator; day-care bay; 4-6 palliative beds; nurse and psychologist posts; multidisciplinary meeting; first CME and workshop; fellowship or PDCC proposal; tele-follow-up and two spoke sites"],
+          ["3: Expansion", "2-5 years", "Home care team; ECHO network across districts; advanced interventions (neuromodulation, intrathecal therapy) with defined selection; DM or FNB programme; multicentre research; regional training centre for the north-east"]
+        ]
+      },
+      "p": [
+        "Risks to name and mitigate: dependence on a single faculty member, recurrent consumable costs, interrupted morphine supply, loss of trained nurses to rotation, and offering high-cost interventions before basic services are reliable."
+      ]
+    }
+  ],
+  "pearls": [
+    "Start with what needs no capital: a clinic, protocols, an acute pain round, oral morphine and a registry.",
+    "RMI recognition from the State Drugs Controller is the single approval that replaces the old multiple morphine licences.",
+    "The six essential narcotic drugs: morphine, fentanyl, methadone, oxycodone, codeine, hydrocodone.",
+    "Two regulators for two machines: AERB for the C-arm, PCPNDT authority for the ultrasound.",
+    "A pain service without a psychologist and physiotherapist is a block clinic, not a pain clinic.",
+    "Committees like numbers: quote a timeline, a first-year target and three outcome measures.",
+    "Tele-prescription of morphine is not permitted under the Telemedicine Practice Guidelines; plan local dispensing at spoke sites."
+  ],
+  "guidelines": [
+    { "name": "Recognised Medical Institution (RMI) guidelines for essential narcotic drugs (National Cancer Grid, hosted by Pallium India)", "year": "2023", "url": "https://palliumindia.org/wp-content/uploads/2023/09/RMI-Guidelines-by-NCG-1.pdf" },
+    { "name": "Forms and official documents relevant to essential narcotic drugs under the NDPS Rules (Pallium India compilation)", "year": "2020", "url": "https://palliumindia.org/wp-content/uploads/2020/05/Forms-and-Official-Documents-Relevant-to-ENDs.pdf" },
+    { "name": "Atomic Energy Regulatory Board (India): Radiation protection principle (licensing and dose limits for X-ray installations)", "year": "current", "url": "https://www.aerb.gov.in/english/radiation-protection-principle" },
+    { "name": "Indian Society for Study of Pain: Cancer pain management guidelines (special interest group)", "year": "2020", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7444568/" },
+    { "name": "WHO guidelines for the pharmacological and radiotherapeutic management of cancer pain in adults and adolescents", "year": "2018", "url": "https://www.who.int/publications/i/item/9789241550390" },
+    { "name": "ASRA Pain Medicine: Point-of-care ultrasound education and training for regional anesthesiologists and pain physicians", "year": "2021", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2021/03/01/point-of-care-ultrasound-education-and-training-for-regional-anesthesiologists-and-pain-physicians" }
+  ],
+  "videos": [
+    { "title": "Setting up a pain clinic in India (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=setting+up+a+pain+clinic+India+ISSP+lecture", "kind": "search" },
+    { "title": "NDPS Amendment 2014, essential narcotic drugs and Recognised Medical Institution explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=NDPS+amendment+2014+essential+narcotic+drugs+recognised+medical+institution+palliative+care", "kind": "search" },
+    { "title": "Community palliative care Kerala model and home care (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Kerala+model+community+palliative+care+home+care+neighbourhood+network", "kind": "search" },
+    { "title": "Project ECHO palliative care India tele-mentoring (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Project+ECHO+palliative+care+India", "kind": "search" }
+  ],
+  "reading": [
+    "IASP: Pain Treatment Services recommendations (definitions of multidisciplinary pain centre, pain clinic and modality-oriented clinic)",
+    "Faculty of Pain Medicine (Royal College of Anaesthetists): Core Standards for Pain Management Services in the UK, as a template for standards and staffing",
+    "National Programme for Palliative Care (Ministry of Health and Family Welfare) operational guidelines; National Health Policy 2017",
+    "Knaul FM et al. Alleviating the access abyss in palliative care and pain relief: the Lancet Commission report. Lancet 2018",
+    "Rajagopal MR, Joranson DE. India: opioid availability, an update. J Pain Symptom Manage 2007; and Pallium India resources on the NDPS Amendment 2014",
+    "Telemedicine Practice Guidelines (Board of Governors in supersession of the Medical Council of India, 2020)",
+    "Indian Journal of Pain and Indian Journal of Palliative Care: articles on establishing pain and palliative services in teaching hospitals"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "If selected, how would you develop the pain and palliative care service at our institute?",
+      "framework": "Vision in one line, needs assessment, three phases with timeline, people, licences, teaching and research, outreach, measures. Keep it realistic and collaborative.",
+      "answer": [
+        "My aim would be a multidisciplinary pain and palliative care unit that serves the institute's patients, trains our postgraduates and supports the districts, built in phases on what already exists here.",
+        "First I would spend a few weeks understanding current services, meeting the head of department, oncology, orthopaedics, neurology and nursing, and auditing ward pain scores, referrals and morphine availability.",
+        "Phase one, in the first six months and needing little capital: a regular pain and palliative OPD, a protocol-based acute pain service, inpatient consults, ultrasound-guided procedures and a weekly C-arm slot in theatre, a patient registry, and an application for Recognised Medical Institution status so oral morphine is reliably available.",
+        "Phase two, over one to two years: a dedicated lead-lined procedure room with C-arm and radiofrequency generator, a day-care bay, a few palliative beds, dedicated nurses, a psychologist and physiotherapist, a weekly multidisciplinary meeting and a structured residents' posting.",
+        "Phase three: a fellowship and later a DM or FNB programme, home care, tele-follow-up and a hub-and-spoke network with district hospitals, and selected advanced interventions.",
+        "Throughout, I would ensure compliance: AERB licence, PCPNDT registration, narcotic registers, consent and safety protocols.",
+        "I would measure waiting times, pain and function outcomes, morphine consumption, complications and training output, and report them yearly to the department."
+      ],
+      "pitfalls": ["A shopping list of expensive equipment with no phasing", "Ignoring existing faculty and services, or sounding as if nothing exists", "Forgetting palliative care and opioid access"],
+      "followups": ["What would you do in your first month?", "What if no funds are sanctioned for a C-arm for two years?", "How will you get other departments to refer?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "What equipment and space would you ask for to start an interventional pain facility, and how would you justify the cost?",
+      "framework": "Essentials versus desirable, space specification, regulatory needs, recurring costs, justification with workload and shared use.",
+      "answer": [
+        "Essentials: a C-arm with pulsed mode and last-image hold, a radiolucent table, an ultrasound machine with linear and curvilinear probes, a radiofrequency generator with conventional and pulsed modes, monitoring, a resuscitation trolley with defibrillator and lipid emulsion, and radiation protection for all staff.",
+        "Space: a procedure room to minor-theatre standard with AERB-approved lead shielding, a monitored recovery bay with three or four trolleys, consultation and counselling rooms, and a secure narcotic store.",
+        "Desirable later: cooled RF, cryoablation, neuromodulation and intrathecal pump capability, once volumes and follow-up systems justify them.",
+        "I would budget recurring costs: RF cannulae and grounding pads, contrast, needles, TLD service, maintenance contracts.",
+        "Regulatory needs are part of the request: AERB licensing and a radiological safety officer, PCPNDT registration, biomedical waste.",
+        "Justification: audit data on current referrals and patients sent outside the state, the training requirement for our postgraduates, shared use of the C-arm and ultrasound with other lists, day-care procedures replacing admissions, and coverage under PM-JAY packages.",
+        "Until sanctioned, I would begin with ultrasound and shared theatre time so the proposal is backed by real workload."
+      ],
+      "pitfalls": ["No mention of radiation licensing or shielding", "Forgetting consumables and maintenance", "Asking for spinal cord stimulators before a recovery bay"],
+      "followups": ["What are the AERB requirements for installing a C-arm?", "Conventional or cooled RF: which would you buy first?", "How would you procure through GeM?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Oral morphine is not regularly available in our hospital pharmacy. What is the legal framework and how would you fix this?",
+      "framework": "NDPS history, 2014 amendment and END list, RMI process and obligations, practical steps, safeguards, likely obstacles.",
+      "answer": [
+        "Opioids are regulated by the NDPS Act 1985; earlier each state required multiple licences, which made morphine procurement very difficult.",
+        "The NDPS Amendment Act of 2014 created a category of essential narcotic drugs: morphine, fentanyl, methadone, oxycodone, codeine and hydrocodone, with uniform central rules.",
+        "Under these rules a hospital applies to the State Drugs Controller to be a Recognised Medical Institution. This single recognition permits purchase, stocking and dispensing.",
+        "The institution names a designated medical practitioner trained in pain and palliative care who is responsible for estimates, storage, registers and annual returns.",
+        "My steps: meet the medical superintendent and chief pharmacist, check whether the institute already holds recognition or older licences, contact the Drugs Controller's office for the current state procedure, file the application with the annual estimate, set up double-locked storage and the prescribed registers, and identify a supplier.",
+        "In parallel I would write a prescribing and dispensing protocol, train doctors, nurses and pharmacists, and prepare patient information to address fear of morphine.",
+        "I would audit stock and prescriptions quarterly. Obstacles are usually unfamiliarity and supply interruptions, so I would keep a buffer stock and a named contact at the supplier."
+      ],
+      "pitfalls": ["Not knowing the 2014 amendment or RMI", "Suggesting injectable morphine or tramadol as a substitute strategy", "Blaming the pharmacy without offering a process"],
+      "followups": ["Which drugs are essential narcotic drugs?", "What registers must be maintained?", "Can you prescribe morphine by teleconsultation?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Our patients come from remote hill districts and many cannot return for follow-up. How would you design outreach for pain and palliative care?",
+      "framework": "Name constraints, hub-and-spoke, telemedicine with legal limits, home care and volunteers, programme linkages, measurement.",
+      "answer": [
+        "The constraints are distance, terrain, cost of travel, language and few trained staff, so care has to move closer to the patient.",
+        "I would use a hub-and-spoke model: the institute as hub, district hospitals as spokes with a trained medical officer and nurse, an agreed formulary and referral protocol.",
+        "Each spoke needs oral morphine, which means helping them obtain Recognised Medical Institution status through the state.",
+        "Follow-up by video or telephone under the Telemedicine Practice Guidelines 2020 and eSanjeevani, remembering that narcotic drugs cannot be prescribed by teleconsultation, so dispensing is local after in-person assessment.",
+        "Tele-mentoring using the ECHO model: a fortnightly case-based session for district teams.",
+        "For the nearby catchment, a nurse-led home care team with trained community volunteers and ASHA workers, adapting the Kerala model to local community and church networks.",
+        "I would link with the state palliative care cell under NPPC and the National Health Mission for funding and drugs, and measure coverage, unplanned travel and admissions, and morphine supply at spokes."
+      ],
+      "pitfalls": ["Proposing only camps", "Ignoring the telemedicine restriction on NDPS drugs", "Not involving the state health system"],
+      "followups": ["What is the Kerala model?", "What is Project ECHO?", "How would you fund a home care vehicle?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "What training pathways exist in India for a doctor who wants to specialise in pain medicine, and what programme would you start here?",
+      "framework": "List degree, fellowship and certificate routes; international certifications; then a staged local plan with prerequisites.",
+      "answer": [
+        "The base is MD or DNB Anaesthesiology, which includes a pain clinic posting.",
+        "Super-specialty options are DM Pain Medicine, offered at a few institutes such as AIIMS Rishikesh, and DM Onco-anaesthesia and Palliative Medicine at AIIMS New Delhi; MD Palliative Medicine is a separate broad-specialty degree.",
+        "There are one-year post-doctoral certificate courses and fellowships in pain medicine at several institutes and universities, the NBEMS fellowship, and fellowships run by the Indian Society for Study of Pain and the Indian Association of Palliative Care.",
+        "International certifications include FIPP and CIPS from the World Institute of Pain and the European Diploma in Pain Medicine.",
+        "Here I would begin with a structured one to two month residents' rotation with logbook and assessment, plus a nurses' certificate course.",
+        "Once we have two trained faculty, adequate case volume, a procedure room and a registry, I would propose a one-year institute fellowship or PDCC through the academic committee.",
+        "After a few years of output I would apply for a DM or FNB programme, and run an annual regional workshop to build capacity in the north-east."
+      ],
+      "pitfalls": ["Confusing society fellowships with university degrees", "Proposing a DM in the first year without faculty or caseload"],
+      "followups": ["What is FIPP and how is it examined?", "What minimum caseload would you want before starting a fellowship?", "How would you assess a fellow?"]
+    },
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "You say you are interested in pain medicine. What is your own training in it, and what would be your priorities here in the first year?",
+      "framework": "Honest inventory of training and procedures, what you still need, three concrete first-year priorities, how you will keep general anaesthesia duties.",
+      "answer": [
+        "State your actual training plainly: where you worked in a pain clinic, for how long, courses and workshops attended, and the procedures you can do independently versus with supervision.",
+        "Mention related academic work: thesis, audits, publications or presentations in pain or palliative care.",
+        "Acknowledge gaps and how you will close them, for example a short observership for RF or neurolytic procedures, or a palliative care certificate course.",
+        "First priority: reliable basics: regular clinic, acute pain service protocols and pain as a recorded vital sign on wards.",
+        "Second: opioid availability and a safe procedure pathway with ultrasound and shared fluoroscopy.",
+        "Third: teaching and data: residents' rotation, a registry and one audit completed within the year.",
+        "Add that you will carry a full share of theatre, ICU and teaching duties, and that the pain service will be developed with the department's guidance."
+      ],
+      "pitfalls": ["Overstating procedural experience; the panel may include a pain physician", "Sounding as if you will abandon theatre work", "Vague enthusiasm with no first-year deliverables"],
+      "followups": ["How many RF procedures have you done independently?", "Which complication have you managed yourself?", "Would you be willing to go for a fellowship after joining?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Should pain and palliative care be one unit or two separate services? And should it sit under anaesthesiology?",
+      "framework": "Give a view, arguments for integration and for separation, what is practical for a new unit, governance.",
+      "answer": [
+        "For a developing service in an institute like this, I favour one integrated unit initially, with distinct clinics and a plan to differentiate as it grows.",
+        "Arguments for integration: shared skills in opioid pharmacology and interventions, shared staff and space, continuity for cancer patients from disease-directed pain control to end-of-life care, and efficiency when faculty numbers are small.",
+        "Arguments for separation: chronic non-cancer pain needs a rehabilitation and self-management approach with cautious opioid use, whereas palliative care covers far more than pain: other symptoms, communication, psychosocial and spiritual care, and bereavement. Mixing them risks neglecting one.",
+        "So within one unit I would keep separate chronic pain and palliative clinics, separate opioid policies, and separate outcome measures.",
+        "Anaesthesiology is a reasonable home because of procedural skills, acute pain services and existing training, and this is the pattern at several Indian institutes; but governance should be multidisciplinary with oncology, medicine, psychiatry and nursing on the steering group.",
+        "As MD Palliative Medicine and DM Pain Medicine graduates become available, the two can become sister divisions or departments.",
+        "What matters most is that the patient has one door to knock on."
+      ],
+      "pitfalls": ["Treating palliative care as only morphine and nerve blocks", "A territorial answer"],
+      "followups": ["How do opioid policies differ between the two clinics?", "Who should lead the multidisciplinary meeting?", "How is this organised at AIIMS New Delhi or Tata Memorial?"]
+    }
+  ]
+}

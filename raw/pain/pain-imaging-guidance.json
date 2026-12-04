@@ -1,0 +1,271 @@
+{
+  "id": "pain-imaging-guidance",
+  "domain": "pain",
+  "order": 30,
+  "title": "Image guidance in pain medicine: ultrasound versus fluoroscopy versus CT, and essential sonoanatomy",
+  "priority": "must",
+  "summary": "Choose the imaging modality by the target: ultrasound for soft tissue, nerves and vessels; fluoroscopy for bony spinal targets and contrast spread; CT for deep or distorted anatomy. Know the sonoanatomy of the stellate ganglion, genicular nerves, suprascapular nerve, ilioinguinal and iliohypogastric nerves and the caudal canal well enough to draw it.",
+  "highYield": [
+    "**Ultrasound** shows soft tissue, nerves, vessels, pleura and needle in real time with no radiation, is portable and cheap, but cannot see through bone, loses resolution with depth and obesity, and **cannot reliably detect intravascular or intrathecal injection** within the spinal canal.",
+    "**Fluoroscopy** shows bone landmarks and, with contrast, the spread and vascular uptake of injectate; it is the reference standard for epidural, transforaminal, facet, sacroiliac, sympathetic chain, vertebral and intradiscal procedures. It does not show soft tissue, vessels or viscera, and carries a radiation burden.",
+    "**CT** gives cross-sectional detail of deep targets (coeliac plexus with distorted anatomy, some sympathetic and visceral blocks, sacroiliac joint in difficult cases, trigeminal RF in some centres) at the cost of higher radiation, cost, access and usually non-real-time needle advancement.",
+    "**Stellate ganglion**: block at **C6** (Chassaignac's tubercle: prominent anterior tubercle), not at C7 (no anterior tubercle, vertebral artery exposed, pleura close). Needle lateral to medial, in plane, to place **about 5 mL** on the surface of **longus colli deep to the prevertebral fascia**, avoiding the carotid, inferior thyroid artery, vertebral artery, oesophagus and nerve roots.",
+    "**Genicular nerves**: three classic targets: **superomedial, superolateral and inferomedial**, at the junction of the shaft and epicondyle (or tibial condyle), next to the **genicular artery** on colour Doppler, on the periosteum. The inferolateral is avoided because of the common peroneal nerve.",
+    "**Suprascapular nerve**: posterior approach in the **supraspinous fossa** between the suprascapular notch and spinoglenoid notch, deep to trapezius and supraspinatus, on the floor of the fossa beside the suprascapular artery; inject deep to the supraspinatus fascia. An anterior approach under the omohyoid in the supraclavicular fossa exists.",
+    "**Ilioinguinal and iliohypogastric nerves**: probe on the line from ASIS to umbilicus, just above and medial to the **ASIS**; the nerves lie in the plane **between internal oblique and transversus abdominis**, often alongside the ascending branch of the deep circumflex iliac artery. Peritoneum and bowel lie immediately deep.",
+    "**Caudal**: transverse view shows the two **sacral cornua** as hyperechoic humps with the **sacrococcygeal ligament** between them above the sacral bone (the 'frog's eye' or 'frog's face' sign); turn longitudinal and insert the needle in plane through the ligament. Ultrasound cannot exclude intravascular or intrathecal placement; colour Doppler flow or fluoroscopy with contrast is added where it matters.",
+    "Evidence: ultrasound guidance gives accuracy and outcomes comparable to fluoroscopy or CT for many peripheral and some spinal targets (cervical medial branches, caudal, sacroiliac, stellate), with less radiation and often less time; for lumbar transforaminal and cervical epidural work fluoroscopy with contrast remains standard."
+  ],
+  "deep": [
+    {
+      "h": "Comparison of modalities",
+      "table": {
+        "head": ["Feature", "Ultrasound", "Fluoroscopy (C-arm)", "CT"],
+        "rows": [
+          ["What it shows best", "Nerves, muscles, tendons, vessels, pleura, peritoneum, fluid", "Bone landmarks; contrast spread and vascular uptake", "Cross-sectional bone and soft tissue, deep retroperitoneal structures"],
+          ["Real-time needle", "Yes", "Intermittent or live screening", "Usually step-wise; CT fluoroscopy where available"],
+          ["Radiation", "None", "Low to moderate, to patient and staff", "Highest"],
+          ["Detects intravascular injection", "Only if the vessel is seen (Doppler); not within bone or canal", "Yes, with live contrast and digital subtraction", "Yes with contrast, but not real time"],
+          ["Limitations", "Bone shadow, depth, obesity, air; operator dependent; narrow field", "No soft tissue or vessels; needs lead, licensing, radiolucent table", "Cost, access, radiation, time; radiology suite scheduling"],
+          ["Cost and portability", "Low; bedside, ward, palliative home care", "Moderate; fixed procedure room", "High; fixed"],
+          ["Typical targets", "Peripheral nerves, stellate, joints and bursae, trigger points, fascial planes, caudal, cervical medial branches, occipital nerves", "Epidural (all routes), facets and medial branch RF, sacroiliac, lumbar sympathetic, hypogastric, ganglion impar, trigeminal ganglion, vertebral augmentation, SCS leads", "Coeliac and splanchnic with distorted anatomy, deep pelvic targets, difficult sacroiliac joints, some cervical procedures"],
+          ["Indian regulatory requirement", "PCPNDT registration", "AERB licence (eLORA), safety officer, TLD badges", "AERB licence; radiology department"]
+        ]
+      },
+      "p": [
+        "The modalities are complementary. Combined use is common: ultrasound to enter safely past vessels or viscera, then fluoroscopy to confirm contrast spread (for example caudal, sacroiliac, coeliac plexus by the anterior approach, lumbar plexus)."
+      ]
+    },
+    {
+      "h": "Ultrasound physics and technique that examiners ask",
+      "list": [
+        "**Probe choice**: high-frequency linear (6-15 MHz) for superficial targets (stellate, suprascapular, ilioinguinal, genicular); low-frequency curvilinear (2-5 MHz) for deep targets (lumbar spine, sacroiliac, piriformis, hip, coeliac). Higher frequency gives better axial resolution but less penetration.",
+        "**Image optimisation**: depth so the target is in the middle to lower third, focus at the target, gain and time-gain compensation; always use colour or power Doppler along the planned needle path.",
+        "**Artefacts**: acoustic shadow behind bone, posterior enhancement behind fluid, reverberation from the needle, **anisotropy** of nerves and tendons (echogenicity changes with the angle of insonation; tilt the probe).",
+        "**Needle visualisation**: in-plane approach shows the whole shaft and is preferred near critical structures; out-of-plane shows only a dot and needs tip-tracking by walking the probe; shallow angles, echogenic needles, hydrodissection and tissue movement improve tip identification. Never advance a needle you cannot see.",
+        "**Ergonomics**: operator, needle, target and screen in one line; probe hand stabilised on the patient.",
+        "**Asepsis**: sterile sheath and sterile single-use gel; probe disinfection between patients."
+      ]
+    },
+    {
+      "h": "Stellate ganglion: sonoanatomy and technique",
+      "list": [
+        "**Anatomy**: the stellate (cervicothoracic) ganglion is the fusion of the inferior cervical and first thoracic ganglia, lying anterior to the neck of the first rib and the C7 transverse process, behind the vertebral artery. The block is done at C6, where local anaesthetic placed around the cervical sympathetic chain on longus colli spreads caudally to the ganglion.",
+        "**Level identification**: C6 has a prominent **anterior tubercle** (Chassaignac's) and a posterior tubercle with the C6 root between ('two-humped camel'); C7 has **only a posterior tubercle**, and the vertebral artery lies anterior to its transverse process before entering the foramen at C6 in about 90% of people.",
+        "**Transverse view at C6** (linear probe at the level of the cricoid): from superficial to deep: sternocleidomastoid, carotid artery and internal jugular vein (laterally), thyroid and trachea (medially), oesophagus (usually on the left, behind the trachea), **longus colli** on the anterior surface of the transverse process and vertebral body, and **prevertebral fascia** over it. The inferior thyroid artery may cross the path.",
+        "**Technique**: in-plane lateral to medial approach, passing behind or between the carotid and jugular (some use the anterior paratracheal route with pressure displacing the carotid laterally); tip **deep to the prevertebral fascia on longus colli**; after negative aspiration inject 0.5-1 mL test then about 5 mL of local anaesthetic in increments, watching spread along the muscle surface.",
+        "**Why ultrasound helps**: the landmark technique relies on bone contact with Chassaignac's tubercle and 10-20 mL; ultrasound shows the vessels, oesophagus, thyroid and root, allows a smaller volume and reduces hoarseness and haematoma. Fluoroscopy shows bone but none of the soft tissue at risk.",
+        "**Success**: Horner syndrome (ptosis, miosis, anhidrosis) indicates cephalic sympathetic block only; for the upper limb look for a rise in hand temperature of 1-3 degrees Celsius or more, venous engorgement and dry skin. Fibres from T2-T3 that bypass the ganglion (nerve of Kuntz) explain failure.",
+        "**Complications**: recurrent laryngeal block (hoarseness; never do bilateral blocks at one sitting), phrenic block, brachial plexus spread, intravascular injection with immediate seizure (vertebral or carotid), epidural or intrathecal spread, haematoma including retropharyngeal haematoma with delayed airway compromise, oesophageal puncture, pneumothorax (lower approaches)."
+      ]
+    },
+    {
+      "h": "Genicular nerves",
+      "list": [
+        "**Anatomy**: the knee capsule is supplied by articular branches of the femoral (via nerves to the vasti and saphenous), obturator, tibial and common peroneal nerves. The classic targets (Choi 2011) are the **superomedial** and **superolateral** genicular nerves at the junction of the femoral shaft with the medial and lateral epicondyles, and the **inferomedial** at the junction of the tibial shaft and medial condyle, deep to the medial collateral ligament. Anatomical studies have since described additional and variable branches, and revised targets have been proposed.",
+        "**Sonoanatomy**: linear probe in the long axis (coronal plane) of the femur or tibia: identify the bright cortical line where the shaft flares into the epicondyle or condyle; the nerve itself is seldom seen, but it accompanies the **genicular artery**, seen as a small pulsatile dot on colour Doppler lying on the periosteum.",
+        "**Technique**: needle in plane or out of plane to contact bone beside the artery; diagnostic (prognostic) block with 1-2 mL of local anaesthetic per site; if pain falls by at least 50%, proceed to conventional, cooled or pulsed RF, or chemical neurolysis in selected palliative cases. Fluoroscopic technique uses the same bony landmarks in AP and lateral views (needle at mid-depth of the femur on the lateral view).",
+        "**Avoid**: the inferolateral genicular nerve near the fibular neck (common peroneal nerve; foot drop), and thermal injury to skin in thin patients or to the pes anserinus tendons.",
+        "**Indications**: chronic knee osteoarthritis pain not responding to conservative care or in patients unfit for or unwilling to have arthroplasty, and persistent pain after total knee replacement.",
+        "**Evidence**: randomised trials (Choi 2011; Davis 2018 cooled RF versus steroid injection) show clinically important pain reduction for 6-12 months; trial quality and blinding are variable. Complications are uncommon: haemarthrosis from genicular artery injury, skin burn, and theoretical concern about Charcot-type joint damage, which has not been demonstrated."
+      ]
+    },
+    {
+      "h": "Suprascapular nerve",
+      "list": [
+        "**Anatomy**: from the upper trunk (C5, C6), the nerve runs under the omohyoid, through the **suprascapular notch beneath the superior transverse scapular ligament** (the artery passes above the ligament: 'army over the bridge, navy under'), across the floor of the supraspinous fossa and around the spinoglenoid notch. It supplies supraspinatus and infraspinatus and about **70% of the sensory supply of the shoulder joint**, including the posterior and superior capsule and acromioclavicular joint; it has no cutaneous territory in most people.",
+        "**Posterior approach sonoanatomy**: patient sitting, hand on the opposite shoulder; linear probe in the coronal oblique plane parallel to the scapular spine, then moved cephalad and tilted anteriorly into the supraspinous fossa. Layers: skin, **trapezius, supraspinatus**, and the concave bony floor of the fossa; the nerve and artery lie on the floor under the supraspinatus fascia, seen as a small hyperechoic structure beside the pulsating artery. Most operators image the fossa floor between the two notches, where the target is more consistent than the notch itself.",
+        "**Technique**: in-plane medial to lateral (or posterior to anterior); 5-10 mL of local anaesthetic, with or without steroid, deep to the fascia; watch the muscle lift. Aiming at the floor of the fossa, not into the notch, lowers the risk of pneumothorax.",
+        "**Anterior approach**: in the supraclavicular fossa the nerve is seen leaving the upper trunk and running under the inferior belly of omohyoid; small volumes are used to limit phrenic and upper trunk spread. Useful for perioperative analgesia combined with an axillary nerve block as a phrenic-sparing alternative to interscalene block.",
+        "**Indications in the pain clinic**: adhesive capsulitis (to enable physiotherapy), rotator cuff arthropathy, glenohumeral arthritis, hemiplegic shoulder pain after stroke, cancer-related shoulder pain; pulsed RF for longer benefit.",
+        "**Complications**: pneumothorax (rare with ultrasound), intravascular injection, nerve injury, transient weakness of abduction and external rotation."
+      ]
+    },
+    {
+      "h": "Ilioinguinal and iliohypogastric nerves",
+      "list": [
+        "**Anatomy**: both arise from **L1** (with T12), emerge at the lateral border of psoas, cross quadratus lumborum, pierce transversus abdominis above the iliac crest and run between **transversus abdominis and internal oblique**; near the ASIS they pierce the internal oblique to lie under the external oblique aponeurosis. The ilioinguinal nerve travels through the inguinal canal to supply the root of the penis or mons, upper scrotum or labium and upper medial thigh; the iliohypogastric supplies the suprapubic skin.",
+        "**Sonoanatomy**: linear probe with its lateral end on the **ASIS**, oriented along the line to the umbilicus, or slightly cephalad and posterior to the ASIS where the three muscle layers are well formed. Identify external oblique, internal oblique and transversus abdominis, with the peritoneum and peristalsing bowel beneath. The nerves appear as two small oval hypoechoic structures with a hyperechoic rim in a split of the fascia between internal oblique and transversus, usually within 1-3 cm of the ASIS; the **ascending branch of the deep circumflex iliac artery** lies in the same plane and is a useful Doppler marker.",
+        "**Technique**: in-plane medial to lateral (toward the bone), 5-10 mL in adults in the correct plane (0.1-0.2 mL/kg in children); watch the fascial layers separate. For chronic pain, diagnostic blocks use small volumes (1-2 mL per nerve) to preserve specificity.",
+        "**Indications**: analgesia for inguinal hernia repair, orchidopexy and lower abdominal incisions; diagnosis and treatment of **chronic post-herniorrhaphy inguinal pain** and nerve entrapment after Pfannenstiel incision; pulsed RF, cryoablation or neurectomy are options after positive blocks. The genitofemoral nerve may need a separate block.",
+        "**Complications**: bowel puncture and pelvic haematoma (described with landmark technique), **femoral nerve block** with quadriceps weakness from spread under the fascia iliaca (warn day-care patients), intravascular injection, and local anaesthetic toxicity in small children.",
+        "Ultrasound studies in children showed the landmark 'fascial click' technique places drug in the correct plane in a minority of cases; ultrasound allows lower volumes with higher success."
+      ]
+    },
+    {
+      "h": "Caudal epidural",
+      "list": [
+        "**Anatomy**: the sacral hiatus results from failed fusion of the S5 (and often S4) laminae; it is bounded laterally by the **sacral cornua** and covered by the **sacrococcygeal ligament**. The dural sac ends at about **S2** in adults (lower in infants: S3-S4), level with the posterior superior iliac spines; the distance from the hiatus apex to the dural sac is variable and may be short. Anatomical variation, including a closed or very shallow hiatus, explains the landmark failure rate of about 25% in adults.",
+        "**Transverse view**: linear probe (curvilinear in the obese) across the sacral cornua: two hyperechoic inverted-U cornua, a superficial hyperechoic band between them (sacrococcygeal ligament), a deeper hyperechoic line (dorsal surface of the sacral bone), and the hypoechoic **sacral hiatus** between the two bands: the **'frog's eye' sign**.",
+        "**Longitudinal view**: rotate 90 degrees in the midline: the ligament is seen as a thick band sloping from the sacrum to the coccyx; the needle is advanced **in plane** through the ligament into the canal. Beyond the ligament the needle disappears under the bony dorsal sacral wall, so do not advance more than a few millimetres (stay below S3 to avoid dural puncture).",
+        "**Confirmation**: turbulence or unidirectional flow on colour Doppler during injection, and cephalad spread seen with the probe moved up; in children, anterior displacement of the dura on injection can be seen. Ultrasound **cannot exclude intravascular or intrathecal injection** (venous uptake in adult caudals is reported in roughly 5-10% and aspiration is insensitive), so in chronic pain practice fluoroscopy with contrast is used to confirm spread and exclude vascular uptake, particularly when particulate steroid is given.",
+        "**Uses**: lumbosacral radicular pain, post-laminectomy syndrome (where the interlaminar route is scarred), spinal stenosis, coccydynia and perineal pain; route for epidural adhesiolysis and epiduroscopy. Volumes of 10-20 mL are typical in adults to reach lumbar levels.",
+        "**Complications**: intravascular or intraosseous injection (especially in the elderly and in children), dural puncture, rectal puncture, infection (proximity to the anus: careful skin preparation), subperiosteal injection with pain."
+      ]
+    },
+    {
+      "h": "Evidence, training and competence",
+      "list": [
+        "**Evidence summary**: for stellate ganglion block, ultrasound reduces volume and complications compared with landmark technique; for cervical medial branch blocks and third occipital nerve it is accurate with shorter procedure time than fluoroscopy; for caudal and sacroiliac injections accuracy is high, though intra-articular sacroiliac placement is more reliable with fluoroscopy or CT; for lumbar facet and medial branch procedures ultrasound is feasible in slim patients but fluoroscopy is the standard, and for RF lesioning electrode alignment parallel to the nerve is judged on fluoroscopy. For transforaminal epidurals, cervical epidurals and anything in the canal, contrast fluoroscopy is required to detect vascular uptake.",
+        "**Clinical outcomes** (pain relief and function) are generally similar between modalities when the target is reached; the advantages of ultrasound are radiation avoidance, soft-tissue safety, portability and cost.",
+        "**Training**: structured curricula combine knowledge (physics, sonoanatomy), image acquisition on volunteers, needling on phantoms or cadavers, then supervised clinical practice with logbook and assessment. ASRA and ESRA issued joint recommendations for education and training in ultrasound for interventional pain procedures (Narouze et al., 2012), and ASRA published point-of-care ultrasound education recommendations for regional anaesthesiologists and pain physicians in 2021. Certification examples: World Institute of Pain's FIPP (fluoroscopy) and CIPS (ultrasound), ESRA's EDPM.",
+        "**In a teaching department**: weekly scanning sessions on volunteers, a phantom and simulator station, a cadaver workshop yearly, defined entrustable procedures by year of training, saved images for audit, and a radiation safety module before C-arm use.",
+        "**Future directions**: fusion imaging, needle-tracking and navigation systems, and machine-learning anatomy highlighting are entering practice; their effect on patient outcomes is not established."
+      ]
+    }
+  ],
+  "pearls": [
+    "C6 has an anterior tubercle; C7 does not, and the vertebral artery is unprotected there. Confirm the level before every stellate block.",
+    "For genicular nerves you target the artery on the bone, not a visible nerve.",
+    "The suprascapular nerve supplies most of the shoulder joint but almost no skin: test success by pain on movement, not by sensory testing.",
+    "After an ilioinguinal block, warn about leg weakness from femoral spread before discharge.",
+    "Ultrasound places the needle in the caudal canal; it does not tell you the injection is not intravascular.",
+    "Colour Doppler along the needle path is part of the pre-scan, every time.",
+    "Bone hides the canal from ultrasound, soft tissue is invisible to fluoroscopy: pick the modality that shows the structure you are most afraid of hitting."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Point-of-care ultrasound education and training for regional anesthesiologists and pain physicians", "year": "2021", "url": "https://asra.com/guidelines-articles/guidelines/guideline-item/guidelines/2021/03/01/point-of-care-ultrasound-education-and-training-for-regional-anesthesiologists-and-pain-physicians" },
+    { "name": "Consensus practice guidelines on interventions for lumbar facet joint pain from a multispecialty international working group (imaging recommendations)", "year": "2020", "url": "https://asra.com/news-publications/asra-updates/blog-landing/guidelines/2020/04/01/consensus-practice-guidelines-on-interventions-for-lumbar-facet-joint-pain-from-a-multispecialty-international-working-group" },
+    { "name": "StatPearls: Stellate ganglion blocks", "year": "current", "url": "https://www.ncbi.nlm.nih.gov/books/NBK507798/" },
+    { "name": "Rathmell JP et al. Safeguards to prevent neurologic complications after epidural steroid injections (image guidance and contrast recommendations)", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/25668411/" },
+    { "name": "Atomic Energy Regulatory Board (India): Radiation protection principle", "year": "current", "url": "https://www.aerb.gov.in/english/radiation-protection-principle" }
+  ],
+  "videos": [
+    { "title": "Ultrasound-guided stellate ganglion block", "source": "YouTube", "url": "https://www.youtube.com/watch?v=B6ROeVFUJSY", "kind": "video" },
+    { "title": "Ultrasound-guided stellate ganglion block (second demonstration)", "source": "YouTube", "url": "https://www.youtube.com/watch?v=nFUxOULEY4g", "kind": "video" },
+    { "title": "Ultrasound-guided genicular nerve block", "source": "YouTube", "url": "https://www.youtube.com/watch?v=DGv0I9ZPpOE", "kind": "video" },
+    { "title": "Ultrasound-guided suprascapular nerve block sonoanatomy (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+suprascapular+nerve+block+sonoanatomy", "kind": "search" },
+    { "title": "Ultrasound-guided ilioinguinal iliohypogastric nerve block (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+ilioinguinal+iliohypogastric+nerve+block", "kind": "search" },
+    { "title": "Ultrasound-guided caudal epidural injection frog eye sign (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+caudal+epidural+injection+sacral+hiatus", "kind": "search" }
+  ],
+  "reading": [
+    "Narouze SN (ed). Atlas of Ultrasound-Guided Procedures in Interventional Pain Management: chapters on stellate ganglion, peripheral nerves of the trunk, caudal and sacroiliac injections",
+    "Waldman SD. Atlas of Interventional Pain Management: stellate ganglion, suprascapular, ilioinguinal and caudal blocks",
+    "Raj's Practical Management of Pain / Benzon's Essentials of Pain Medicine: chapters on fluoroscopy and radiation safety, and on ultrasound-guided pain procedures",
+    "Narouze SN et al. ASRA, ESRA and Asian Australasian Federation of Pain Societies joint committee recommendations for education and training in ultrasound-guided interventional pain procedures. Reg Anesth Pain Med 2012",
+    "Choi WJ et al. Radiofrequency treatment relieves chronic knee osteoarthritis pain: a double-blind randomised controlled trial. Pain 2011",
+    "BJA Education: articles on ultrasound in chronic pain practice"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Compare ultrasound, fluoroscopy and CT for guiding pain procedures. How do you decide which to use?",
+      "framework": "What each shows and misses, radiation and logistics, examples of best-fit targets, then a decision principle and the Indian regulatory point.",
+      "answer": [
+        "Ultrasound shows nerves, muscles, vessels, pleura and the needle in real time without radiation, and is portable and inexpensive. It cannot see through bone, degrades with depth and obesity, and cannot detect intravascular or intrathecal injection inside the spinal canal.",
+        "Fluoroscopy shows bony landmarks and, with contrast, the pattern of spread and vascular uptake. It is the standard for epidural, transforaminal, facet, sacroiliac and sympathetic chain procedures and for RF electrode alignment. It does not show vessels or viscera and exposes patient and staff to radiation.",
+        "CT gives cross-sectional detail for deep or distorted anatomy such as coeliac plexus neurolysis with bulky tumour, with higher radiation and cost and less real-time control.",
+        "My rule is to choose the modality that best shows the target and the structure most at risk: soft-tissue targets with adjacent vessels, such as stellate ganglion and peripheral nerves, go to ultrasound; anything where vascular uptake or canal spread matters goes to fluoroscopy with contrast.",
+        "They are complementary and I often combine them, for example ultrasound to enter the caudal canal and fluoroscopy to confirm spread.",
+        "Practical factors also count: availability, patient habitus, pregnancy, and operator competence.",
+        "In India the ultrasound machine must be registered under the PCPNDT Act and the C-arm licensed by AERB."
+      ],
+      "pitfalls": ["Claiming one modality is superior for everything", "Forgetting that ultrasound cannot exclude intravascular injection in the canal"],
+      "followups": ["Would you do a lumbar transforaminal injection under ultrasound alone?", "What is digital subtraction angiography and why is it used?", "How would you guide a coeliac plexus block in a patient with a large pancreatic mass?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the sonoanatomy and technique of ultrasound-guided stellate ganglion block. Why C6 and not C7?",
+      "framework": "Anatomy of the ganglion, level identification, structures in the transverse view, needle path and endpoint, volume, signs of success, complications.",
+      "answer": [
+        "The stellate ganglion lies in front of the neck of the first rib and the C7 transverse process; we block the cervical sympathetic chain at C6 and rely on caudal spread.",
+        "With a linear probe at cricoid level I identify C6 by its prominent anterior tubercle; C7 has only a posterior tubercle and the vertebral artery lies exposed in front of it, with the pleura close, which is why C6 is safer.",
+        "In the transverse view I identify the carotid artery and internal jugular vein, the thyroid, trachea and oesophagus, the C6 root between the tubercles, and longus colli on the transverse process covered by prevertebral fascia.",
+        "I scan with colour Doppler for the inferior thyroid and vertebral arteries in the needle path.",
+        "The needle is advanced in plane from lateral to medial to lie deep to the prevertebral fascia on the surface of longus colli.",
+        "After negative aspiration and a small test dose, I inject about 5 mL of local anaesthetic incrementally, watching it spread over the muscle, with monitoring and IV access.",
+        "Horner syndrome shows cephalic sympathetic block; a rise in hand temperature confirms upper limb sympathectomy.",
+        "Complications include hoarseness, phrenic block, intra-arterial injection with seizure, haematoma, oesophageal puncture and neuraxial spread; I never block both sides at one sitting."
+      ],
+      "pitfalls": ["Injecting superficial to the prevertebral fascia or into longus colli", "Equating Horner syndrome with a successful limb block", "Not scanning for the vertebral artery"],
+      "followups": ["What are the indications for stellate ganglion block?", "Why may the block fail despite Horner syndrome?", "What is the evidence for stellate block in PTSD or electrical storm?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old woman with severe knee osteoarthritis, heart failure and diabetes is unfit for knee replacement. How would you perform genicular nerve blocks and what would you tell her about radiofrequency ablation?",
+      "framework": "Confirm indication, anatomy and targets, ultrasound technique, prognostic block criteria, RF options, expected benefit and risks.",
+      "answer": [
+        "I confirm that pain is from the knee, review imaging, and ensure conservative measures have been tried: education, weight and exercise, topical NSAIDs, paracetamol, and intra-articular injection where appropriate.",
+        "The targets are the superomedial, superolateral and inferomedial genicular nerves, where the femoral shaft meets each epicondyle and the tibial shaft meets the medial condyle.",
+        "With a linear probe in the long axis of the bone I identify the cortical flare and the genicular artery on Doppler, and place the needle on the periosteum beside the artery.",
+        "I inject 1-2 mL of local anaesthetic at each site as a prognostic block; I count it positive if pain on walking falls by at least half for the duration of the anaesthetic.",
+        "If positive, I offer radiofrequency ablation at the same sites under ultrasound or fluoroscopy; trials show pain reduction of about half in a majority of patients lasting 6 to 12 months, and it can be repeated.",
+        "I avoid the inferolateral nerve because of the common peroneal nerve. Risks are bruising, haemarthrosis, skin burn and numbness; her antithrombotics can generally be continued as this is a low bleeding-risk procedure, and I check her cardiac device status before RF.",
+        "It does not alter the arthritis, so rehabilitation continues."
+      ],
+      "pitfalls": ["Promising a cure", "Targeting the inferolateral nerve", "Using large volumes for the prognostic block, which reduces specificity"],
+      "followups": ["What is the difference between conventional, cooled and pulsed RF?", "Does a prognostic block actually predict RF outcome?", "What precautions are needed with a pacemaker?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the ultrasound appearance of the sacral hiatus and how you would perform an ultrasound-guided caudal epidural. What are its limitations?",
+      "framework": "Anatomy, transverse view, longitudinal view and needle path, confirmation, limitations and when to add fluoroscopy.",
+      "answer": [
+        "The sacral hiatus is the defect at S5 bounded by the two sacral cornua and roofed by the sacrococcygeal ligament; the dural sac ends at about S2 in adults.",
+        "With the patient prone and a linear probe placed transversely, I see the two cornua as hyperechoic humps, the sacrococcygeal ligament as a bright band between them, and the dorsal surface of the sacrum as a deeper bright line: the frog's eye sign. The hypoechoic space between the two lines is the hiatus.",
+        "I rotate the probe to the longitudinal midline view and advance the needle in plane through the ligament into the canal, advancing only a few millimetres beyond because the needle then disappears under the sacral bone.",
+        "I aspirate, then inject while looking for turbulence on colour Doppler and cephalad spread.",
+        "The limitations are that I cannot see the needle tip within the canal, cannot see the dural sac in adults, and cannot exclude intravascular or intrathecal injection.",
+        "For chronic pain injections, particularly with particulate steroid, I therefore confirm with fluoroscopy and contrast where available; in children for perioperative analgesia, ultrasound confirmation of dural displacement is usually sufficient.",
+        "Compared with the landmark technique, ultrasound improves first-pass success, especially in obese adults and those with difficult anatomy."
+      ],
+      "pitfalls": ["Saying ultrasound confirms epidural spread as reliably as contrast", "Advancing the needle far into the canal"],
+      "followups": ["Where does the dural sac end in an infant?", "What volume would you inject to reach L4-L5?", "What are the anatomical variations of the sacral hiatus?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old man has burning groin pain 8 months after open inguinal hernia repair. How would you use ultrasound in his assessment and treatment?",
+      "framework": "Differential, nerves involved, sonoanatomy near the ASIS, diagnostic block technique, interpretation, further options.",
+      "answer": [
+        "I first exclude recurrence, mesh infection and other causes by examination and, if needed, surgical review; ultrasound of the groin can show recurrence, meshoma or a neuroma.",
+        "Chronic post-herniorrhaphy pain with neuropathic features usually involves the ilioinguinal, iliohypogastric or genitofemoral nerves; I map the sensory change and look for a Tinel sign.",
+        "For diagnostic block I place a linear probe just medial and cephalad to the ASIS, along the line to the umbilicus, and identify external oblique, internal oblique, transversus abdominis and the peritoneum.",
+        "The nerves lie between internal oblique and transversus abdominis, near the ascending branch of the deep circumflex iliac artery on Doppler.",
+        "I inject a small volume, 1-2 mL per nerve, in plane, proximal to the surgical field, to keep the block specific, and record pain scores before and after.",
+        "If relief is good but brief, options are repeat block with steroid, pulsed radiofrequency, cryoneurolysis, or referral for triple neurectomy, together with neuropathic medication and desensitisation.",
+        "I warn him about transient thigh weakness from femoral spread. If the block does not help, I assess the genitofemoral nerve and consider non-neuropathic causes."
+      ],
+      "pitfalls": ["Blocking distal to the injury within scar", "Large volumes that spread to several nerves and the femoral nerve", "Ignoring recurrence"],
+      "followups": ["What is the incidence of chronic pain after hernia repair?", "How would you block the genitofemoral nerve?", "What is the evidence for pulsed RF here?"]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you train postgraduates and fellows in ultrasound-guided pain procedures in this department?",
+      "framework": "Curriculum stages, resources, assessment, safety, and how you would fit it into the existing programme.",
+      "answer": [
+        "I would use a staged curriculum: knowledge first (physics, knobology, artefacts, sonoanatomy), then scanning skills on volunteers, then needling on phantoms, then supervised clinical procedures.",
+        "A weekly one-hour scanning session on volunteers covering one region at a time, with a checklist of structures to demonstrate.",
+        "Low-cost phantoms (gelatine or meat models) for in-plane and out-of-plane needle tracking, and a cadaver workshop yearly in collaboration with anatomy.",
+        "Graded entrustment: residents begin with superficial targets such as suprascapular, ilioinguinal and trigger points; fellows progress to stellate, cervical medial branch and combined ultrasound and fluoroscopy procedures.",
+        "A logbook with saved images, direct observation assessments and a minimum number of supervised procedures before independent practice.",
+        "Safety built in: asepsis, Doppler pre-scan, dose limits, time-out, and a radiation module before any C-arm work.",
+        "I would align the content with published recommendations from ASRA and ESRA and encourage external certification, and use the saved-image bank for audit and research."
+      ],
+      "pitfalls": ["Teaching only by 'see one, do one'", "No assessment or logbook"],
+      "followups": ["How would you run this with only one ultrasound machine shared with theatre?", "How do you assess competence objectively?", "What phantom would you build locally?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Can ultrasound replace fluoroscopy in a pain clinic that cannot afford a C-arm?",
+      "framework": "Take a position, list what ultrasound can do well, what it cannot, the risk argument, and a pragmatic service plan.",
+      "answer": [
+        "Not entirely. Ultrasound can support a large share of a pain service, but some procedures are unsafe or unvalidated without fluoroscopy.",
+        "Ultrasound alone is adequate for peripheral nerve blocks, stellate ganglion, joint and soft-tissue injections, trigger points, fascial plane blocks, occipital nerves, caudal injections with non-particulate drugs, and in experienced hands cervical medial branch blocks and sacroiliac injections.",
+        "It is not adequate for transforaminal and cervical epidurals, lumbar sympathetic, hypogastric and most coeliac neurolysis, radiofrequency of spinal targets, vertebral augmentation or neuromodulation, where contrast spread, vascular uptake and bony alignment must be seen.",
+        "The argument is about the worst complication: intravascular particulate steroid or neurolytic in the wrong place is catastrophic and is not detectable by ultrasound.",
+        "So I would start the service with ultrasound, because it is cheap, portable and useful in palliative and ward settings, and define a clear list of procedures that we do not do until a C-arm is available.",
+        "Meanwhile I would share the orthopaedic theatre C-arm on a fixed weekly list, or refer to radiology for CT-guided neurolysis.",
+        "And I would make the C-arm the first capital request, supported by workload data."
+      ],
+      "pitfalls": ["An absolute yes or no", "Suggesting blind transforaminal injections"],
+      "followups": ["Which single procedure would you most miss without fluoroscopy?", "How would you justify a C-arm to the purchase committee?", "Is ultrasound-guided lumbar medial branch block acceptable?"]
+    }
+  ]
+}

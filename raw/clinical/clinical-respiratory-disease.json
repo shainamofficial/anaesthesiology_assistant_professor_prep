@@ -1,0 +1,270 @@
+{
+  "id": "clinical-respiratory-disease",
+  "domain": "clinical",
+  "order": 6,
+  "title": "Respiratory disease, postoperative pulmonary complications and lung-protective ventilation",
+  "priority": "must",
+  "summary": "Predict postoperative pulmonary complications with ARISCAT, optimise asthma, COPD and infection before surgery, know when to postpone after URTI, tuberculosis or COVID-19, and be able to quote the intraoperative ventilation trials accurately.",
+  "highYield": [
+    "**Postoperative pulmonary complications (PPCs)** are as common as cardiac complications and at least as lethal: atelectasis, pneumonia, respiratory failure, bronchospasm, pleural effusion, pneumothorax, aspiration pneumonitis.",
+    "**ARISCAT (Canet, Anesthesiology 2010)**: seven predictors: age, low preoperative SpO2, respiratory infection in the last month, preoperative anaemia (Hb 10 g/dL or less), upper abdominal or intrathoracic incision, duration over 2 hours, emergency surgery. Score under 26 low (about 1.6%), 26 to 44 intermediate (about 13%), 45 or more high (about 42%).",
+    "**Lung-protective ventilation in theatre**: tidal volume 6 to 8 mL/kg predicted body weight with PEEP. **IMPROVE (NEJM 2013)** showed benefit of a low-tidal-volume, PEEP and recruitment bundle over 10 to 12 mL/kg with zero PEEP.",
+    "**High PEEP with recruitment is not better than low PEEP**: **PROVHILO (Lancet 2014)**, open abdominal surgery, PEEP 12 versus 2 cmH2O or less: no difference in PPCs, more hypotension. **PROBESE (JAMA 2019)**, obese patients, PEEP 12 with recruitment versus 4: no difference.",
+    "**iPROVE (Lancet Respir Med 2018)**: an individualised perioperative open-lung approach did not reduce complications in abdominal surgery. Individualised PEEP during one-lung ventilation (iPROVE-OLV, 2024) reported fewer PPCs in thoracic surgery.",
+    "**Smoking**: carboxyhaemoglobin falls within 12 to 24 hours; airway reactivity and secretions improve over weeks; cessation for 4 weeks or more reduces respiratory and wound complications. There is no good evidence that stopping shortly before surgery increases risk.",
+    "**Asthma**: controlled asthma carries low risk. Poorly controlled asthma should be treated first (step up inhaled therapy, short oral steroid course). Avoid airway instrumentation where possible; deep anaesthesia before manipulation.",
+    "**URTI in children**: risk of laryngospasm, bronchospasm and desaturation is raised for 2 weeks or more; postpone elective surgery if febrile, with purulent secretions or lower respiratory signs (APRICOT, COLDS score).",
+    "**Pulmonary tuberculosis**: postpone elective surgery until non-infectious, generally after at least 2 weeks of effective therapy with clinical response; for urgent surgery use airborne precautions, N95 respirators and a filter at the Y-piece, and list the case last.",
+    "**After COVID-19**: ASA/APSF 2023: no elective surgery within 2 weeks; between 2 and 7 weeks individual risk assessment; after 7 weeks proceed if recovered, with assessment of persisting symptoms."
+  ],
+  "deep": [
+    {
+      "h": "Why lungs fail after surgery and how to predict it",
+      "p": [
+        "General anaesthesia reduces functional residual capacity by about 15 to 20% within minutes; with supine position and high inspired oxygen, dependent airways close and absorption atelectasis develops in most patients. After upper abdominal and thoracic surgery, diaphragmatic dysfunction, pain, residual neuromuscular block, opioids and immobility cause a restrictive pattern with FRC lowest on the first two postoperative days. Cough is impaired and secretions are retained."
+      ],
+      "list": [
+        "**Patient factors**: age, ASA class 3 or more, COPD, smoking, heart failure, functional dependence, obstructive sleep apnoea, pulmonary hypertension, low albumin, low SpO2, recent respiratory infection, anaemia. Well-controlled asthma and obesity alone are weaker predictors than commonly assumed.",
+        "**Procedure factors**: site (thoracic, upper abdominal, aortic, head and neck, neurosurgery), duration over 2 to 3 hours, emergency, general anaesthesia, long-acting neuromuscular blockers and residual block, nasogastric tube, transfusion.",
+        "**Scores**: ARISCAT (simple, externally validated in PERISCOPE), Arozullah respiratory failure index, Gupta calculators for respiratory failure and pneumonia, LAS VEGAS score.",
+        "**Investigations**: SpO2 on air is part of ARISCAT. Spirometry and blood gases do not improve prediction for non-thoracic surgery and should be used to diagnose and to assess optimisation. A raised bicarbonate or PaCO2 identifies chronic hypoventilation.",
+        "**Lung resection** is the exception: predicted postoperative FEV1 and DLCO, and exercise testing, determine operability (see thoracic topic)."
+      ]
+    },
+    {
+      "h": "Risk reduction bundle",
+      "list": [
+        "**Before**: stop smoking, treat infection, optimise bronchodilators and steroids, inspiratory muscle training and chest physiotherapy education (preoperative physiotherapy education reduced PPCs in the LIPPSMAck-POP trial), treat anaemia, weight and exercise prehabilitation, plan regional techniques.",
+        "**During**: prefer regional or neuraxial where feasible; lung-protective ventilation; inspired oxygen titrated to SpO2 rather than routinely high; avoid fluid overload; laparoscopic approach; short-acting agents; quantitative neuromuscular monitoring with reversal to a train-of-four ratio of 0.9 or more; extubate with head up and with PEEP rather than on 100% oxygen with suction.",
+        "**After**: effective analgesia with opioid sparing (epidural or regional catheters for thoracic and upper abdominal incisions), early mobilisation, incentive spirometry and deep breathing exercises, head-up positioning, oral hygiene, selective rather than routine nasogastric drainage.",
+        "**Postoperative CPAP or high-flow oxygen**: useful to treat hypoxaemia after abdominal surgery; routine prophylactic CPAP after major abdominal surgery did not reduce pneumonia, reintubation or death in the PRISM trial (Lancet Respir Med 2021).",
+        "**Reversal**: sugammadex is associated with fewer PPCs than neostigmine in observational data (STRONGER); randomised confirmation is limited. The key intervention is quantitative monitoring, whichever drug is used."
+      ]
+    },
+    {
+      "h": "Intraoperative lung-protective ventilation: the trials",
+      "table": {
+        "head": ["Trial", "Population", "Comparison", "Result"],
+        "rows": [
+          ["IMPROVE, NEJM 2013", "400 intermediate to high-risk patients, major abdominal surgery", "VT 6 to 8 mL/kg PBW, PEEP 6 to 8, recruitment manoeuvres versus VT 10 to 12 mL/kg, no PEEP", "Fewer major pulmonary and extrapulmonary complications with protective strategy (about 10% versus 27%)"],
+          ["PROVHILO, Lancet 2014", "900 patients, open abdominal surgery, VT 8 mL/kg in both arms", "PEEP 12 cmH2O with recruitment versus PEEP 2 or less", "No difference in PPCs; more hypotension and vasopressor use with high PEEP"],
+          ["iPROVE, Lancet Respir Med 2018", "About 1000 patients, abdominal surgery", "Individualised open-lung approach (recruitment, titrated PEEP, with or without postoperative CPAP) versus standard protective ventilation", "No reduction in the composite of complications"],
+          ["PROBESE, JAMA 2019", "About 2000 obese patients (BMI 35 or more)", "PEEP 12 cmH2O with recruitment versus PEEP 4", "No difference in PPCs; less hypoxaemia but more hypotension with high PEEP"],
+          ["Karalapillai et al., JAMA 2020", "About 1200 adults, major surgery, PEEP 5 in both arms", "VT 6 versus 10 mL/kg PBW", "No difference in PPCs"],
+          ["iPROVE-OLV, Lancet Respir Med 2024", "Thoracic surgery with one-lung ventilation", "Individualised PEEP after recruitment versus fixed low PEEP", "Fewer severe PPCs with individualised strategy"]
+        ]
+      },
+      "p": [
+        "How to synthesise this: the benefit in IMPROVE came from abandoning large tidal volumes without PEEP, not from high PEEP. Once tidal volume is moderate and some PEEP is used, a fixed high PEEP with routine recruitment adds haemodynamic cost without pulmonary benefit. The international expert consensus (Young et al., BJA 2019) recommends tidal volume of 6 to 8 mL/kg predicted body weight, an initial PEEP of about 5 cmH2O then individualised, recruitment manoeuvres when indicated rather than routinely, and attention to driving pressure (plateau minus PEEP). A meta-analysis of individual patient data (Neto et al., 2016) associated higher driving pressure with more PPCs, but trials of driving-pressure-guided ventilation have not yet settled whether targeting it improves outcome.",
+        "Inspired oxygen: avoid unnecessary hyperoxia; an FiO2 of 0.8 to prevent surgical site infection (WHO 2016 recommendation) remains controversial and is not supported by more recent trials."
+      ]
+    },
+    {
+      "h": "Asthma and intraoperative bronchospasm",
+      "list": [
+        "**Assess control**: frequency of symptoms and reliever use, night waking, exacerbations and oral steroid courses in the last year, previous ICU admission or ventilation, peak flow against personal best, triggers including NSAIDs (aspirin-exacerbated respiratory disease with nasal polyps).",
+        "**Current treatment framework (GINA)**: inhaled corticosteroid-containing therapy for all, with ICS-formoterol as the preferred reliever; short-acting beta-agonist-only treatment is no longer recommended.",
+        "**Optimise**: continue inhalers including on the morning of surgery; pre-induction salbutamol; for poorly controlled asthma postpone elective surgery and give a short course of oral prednisolone (for example 40 mg daily for 5 days); steroid cover if on long-term oral steroids.",
+        "**Technique**: regional where feasible; supraglottic airway in preference to tracheal tube when appropriate; propofol or ketamine for induction; sevoflurane is the least irritant volatile, avoid desflurane; avoid histamine releasers (morphine, atracurium, thiopental less favoured); lidocaine 1 to 1.5 mg/kg IV before intubation; deep extubation or smooth awake extubation.",
+        "**Neostigmine** can increase secretions and airway tone, though given with glycopyrrolate this is rarely a problem; sugammadex avoids it.",
+        "**Ventilation in obstruction**: low rate, prolonged expiratory time (I:E 1:3 to 1:4), accept permissive hypercapnia, watch for auto-PEEP and disconnect to let the chest deflate if hypotension develops."
+      ],
+      "p": [
+        "Intraoperative bronchospasm, in order: 100% oxygen and hand ventilate; exclude mimics (kinked or blocked tube, endobronchial intubation, secretions, pneumothorax, pulmonary oedema, aspiration, anaphylaxis); deepen anaesthesia with volatile or propofol; salbutamol 8 to 10 puffs via the circuit or nebulised 5 mg, repeated; ipratropium 0.5 mg nebulised; hydrocortisone 100 to 200 mg IV; magnesium sulphate 2 g IV over 20 minutes; ketamine; for life-threatening spasm adrenaline 10 to 50 microgram IV boluses or an infusion. Always consider anaphylaxis if bronchospasm is accompanied by hypotension or rash."
+      ]
+    },
+    {
+      "h": "COPD and restrictive lung disease",
+      "list": [
+        "**COPD assessment**: exercise tolerance, exacerbation frequency, sputum, home oxygen, cor pulmonale; spirometry for severity (GOLD grades 1 to 4 by FEV1 of 80, 50 and 30% predicted); blood gas if SpO2 is below about 92% or FEV1 is severe, looking for chronic hypercapnia; ECG and echo for right heart strain.",
+        "**GOLD classification** now uses groups A, B and E (exacerbations) for treatment selection; long-acting bronchodilators are the mainstay.",
+        "**Optimise**: treat exacerbations fully before elective surgery (antibiotics, steroids), continue long-acting bronchodilators, physiotherapy and pulmonary rehabilitation, smoking cessation, nutrition.",
+        "**Technique**: neuraxial and peripheral regional techniques reduce PPCs in severe COPD when feasible; avoid high blocks that weaken expiratory muscles; avoid interscalene block (phrenic palsy) in severe disease. With general anaesthesia, use short-acting drugs, lung-protective ventilation with long expiratory time, and avoid nitrous oxide with bullae.",
+        "**Dynamic hyperinflation**: incomplete expiration leads to auto-PEEP, reduced venous return and hypotension, and barotrauma. Detect from an expiratory flow curve that does not return to zero; treat by lowering rate and tidal volume, prolonging expiration, bronchodilators, and brief disconnection in an emergency.",
+        "**Oxygen**: titrate to 88 to 92% in chronic hypercapnic patients; hypercapnia with oxygen arises mainly from V/Q mismatch and the Haldane effect, not only loss of hypoxic drive.",
+        "**Postoperative**: early extubation to non-invasive ventilation in severe disease, epidural or regional analgesia, HDU care.",
+        "**Restrictive disease** (interstitial lung disease, kyphoscoliosis, neuromuscular weakness, old tuberculosis with fibrothorax, common in India): low compliance and volumes, rapid desaturation, pulmonary hypertension. A vital capacity below about 15 mL/kg or FVC below 50% predicted suggests high risk of postoperative ventilatory failure. Use small tidal volumes with higher rates, limit pressures, avoid high FiO2 where bleomycin has been used, and note that surgery and ventilation can trigger acute exacerbation of idiopathic pulmonary fibrosis."
+      ]
+    },
+    {
+      "h": "Infection and timing: URTI, tuberculosis and COVID-19",
+      "list": [
+        "**Adult URTI**: mild uncomplicated coryza in a healthy adult for minor surgery can proceed; postpone for fever, purulent sputum, wheeze or lower respiratory signs, and for major or airway surgery. Recent respiratory infection scores heavily in ARISCAT.",
+        "**Child with URTI**: airway hyper-reactivity persists for 2 to 6 weeks. Risk factors for perioperative respiratory adverse events: current or recent symptoms (within 2 weeks), wheeze, passive smoking, atopy, age under 1 to 2 years, prematurity, airway surgery, tracheal tube rather than face mask or supraglottic airway, and less experienced anaesthetist (APRICOT study; COLDS score). Postpone 2 to 4 weeks if moderately or severely symptomatic; if proceeding, use an experienced anaesthetist, intravenous propofol induction, avoid the tracheal tube where possible, and give preoperative salbutamol.",
+        "**Pulmonary tuberculosis**: elective surgery waits until the patient is non-infectious (at least 2 weeks of effective treatment, clinical improvement, ideally sputum conversion) and preferably until treatment is established. For necessary surgery: airborne precautions, N95 or equivalent respirator for staff, HEPA or high-efficiency filter between the airway and circuit and on the expiratory limb, single-use circuit, last on the list, negative-pressure or well-ventilated theatre with air changes before the next case, recovery in isolation.",
+        "**Antitubercular drugs**: rifampicin is a strong enzyme inducer (shortens the action of many opioids, benzodiazepines, rocuronium and vecuronium, oral anticoagulants, steroids); isoniazid, rifampicin and pyrazinamide are hepatotoxic (check liver function); isoniazid causes peripheral neuropathy; aminoglycosides potentiate neuromuscular block and are nephro- and ototoxic. Drug-resistant disease (bedaquiline, fluoroquinolones) adds QT prolongation.",
+        "**Sequelae of tuberculosis**: destroyed lung, bronchiectasis, cavities with aspergilloma and haemoptysis, restrictive defects, adrenal insufficiency, and airway distortion; lung isolation is often needed for lung surgery.",
+        "**After COVID-19**: early pandemic data (COVIDSurg) showed increased mortality and pulmonary complications for surgery within 7 weeks of infection. ASA and APSF updated their joint statement in 2023: elective surgery should not occur within 2 weeks; from 2 to 7 weeks the decision is individual, weighing severity of infection, vaccination, comorbidity and surgical urgency; beyond 7 weeks surgery can generally proceed, with further assessment if symptoms persist. Assess for persistent dyspnoea, thromboembolic disease, myocarditis, and post-intubation airway stenosis in those who were ventilated."
+      ]
+    },
+    {
+      "h": "Smoking and other tobacco use",
+      "list": [
+        "Carbon monoxide: carboxyhaemoglobin up to 5 to 15% in heavy smokers, left-shifts the oxyhaemoglobin curve and makes pulse oximetry over-read; half-life about 4 to 6 hours breathing air.",
+        "Nicotine: sympathetic stimulation, raised heart rate, pressure and myocardial oxygen demand; effects subside within hours.",
+        "Airways: mucus hypersecretion, impaired ciliary function, small-airway narrowing and hyper-reactivity; improvement begins over 1 to 2 weeks and continues for months.",
+        "Outcomes: smokers have more pulmonary, wound, infective and cardiovascular complications. Benefit of cessation increases with duration; 4 weeks or more is a reasonable target but any period helps and surgery is a strong teachable moment.",
+        "Offer behavioural support and nicotine replacement; refer to cessation services. In India ask about bidis, hookah and smokeless tobacco (gutka, khaini, and in the Northeast betel quid and tuibur), which cause oral submucous fibrosis and limited mouth opening, a difficult airway problem.",
+        "Drug handling: enzyme induction increases requirements for some neuromuscular blockers and opioids; smokers have less PONV."
+      ]
+    }
+  ],
+  "pearls": [
+    "Quote ARISCAT's seven variables and three bands; it is the score examiners expect.",
+    "State clearly that PROVHILO and PROBESE were negative for high PEEP; many candidates wrongly say 'high PEEP is protective'.",
+    "IMPROVE compared a bundle with a harmful control (large volumes, no PEEP); do not over-interpret it as proof for recruitment manoeuvres.",
+    "Spirometry does not decide fitness for non-thoracic surgery; there is no FEV1 below which abdominal surgery is forbidden.",
+    "Wheeze after intubation: exclude tube problems and anaphylaxis before diagnosing asthma.",
+    "For tuberculosis, mention staff protection and theatre scheduling as well as drug interactions; in India this is a daily issue."
+  ],
+  "guidelines": [
+    { "name": "Lung-protective ventilation for the surgical patient: international expert panel-based consensus recommendations (Young et al., BJA)", "year": "2019", "url": "https://www.bjanaesthesia.org/article/S0007-0912(19)30647-6/fulltext" },
+    { "name": "Canet et al.: Prediction of postoperative pulmonary complications in a population-based surgical cohort (ARISCAT)", "year": "2010", "url": "https://pubmed.ncbi.nlm.nih.gov/21045639/" },
+    { "name": "ASA and APSF Joint Statement on Elective Surgery, Procedures and Anesthesia for Patients after COVID-19 Infection", "year": "2023", "url": "https://www.asahq.org/about-asa/newsroom/news-releases/2023/06/asa-and-apsf-joint-statement-on-elective-surgery-procedures-and-anesthesia-for-patients-after-covid-19-infection" },
+    { "name": "Global Initiative for Asthma: Global Strategy for Asthma Management and Prevention", "year": "2026", "url": "https://ginasthma.org/2026-gina-strategy-report/" },
+    { "name": "ESAIC: Preoperative assessment of adults undergoing elective noncardiac surgery, updated guidelines", "year": "2024", "url": "https://esaic.org/guideline/pre-operative-evaluation-of-adults-undergoing-elective-noncardiac-surgery-1st-update/" }
+  ],
+  "videos": [
+    { "title": "Intraoperative lung-protective ventilation: PROVHILO, PROBESE and iPROVE", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intraoperative+lung+protective+ventilation+PROVHILO+PROBESE+iPROVE", "kind": "search" },
+    { "title": "Postoperative pulmonary complications and ARISCAT score", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=postoperative+pulmonary+complications+ARISCAT+anaesthesia", "kind": "search" },
+    { "title": "Intraoperative bronchospasm management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intraoperative+bronchospasm+management+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on respiratory physiology and pathophysiology, and on preoperative evaluation (pulmonary section)",
+    "Stoelting's Anesthesia and Co-Existing Disease: obstructive and restrictive respiratory diseases",
+    "Nunn and Lumb's Applied Respiratory Physiology: chapters on anaesthesia and on smoking",
+    "Miskovic and Lumb, Postoperative pulmonary complications, British Journal of Anaesthesia 2017 (review)",
+    "BJA Education articles on asthma and anaesthesia, COPD and anaesthesia, and the child with a cold",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on anaesthesia for patients with asthma, COPD and tuberculosis"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is lung-protective ventilation in the operating theatre, and what is the evidence for it?",
+      "framework": "Define components, then the trials in chronological order with what each compared, then a synthesis and your settings.",
+      "answer": [
+        "It is a strategy to limit ventilator-induced lung injury and atelectasis in patients with healthy lungs: low tidal volume by predicted body weight, PEEP, recruitment when needed, and limiting driving pressure and unnecessary oxygen.",
+        "IMPROVE in 2013 randomised 400 higher-risk patients having major abdominal surgery to 6 to 8 mL/kg with PEEP and recruitment or to 10 to 12 mL/kg without PEEP, and found far fewer major complications with the protective bundle.",
+        "PROVHILO in 2014 then asked whether PEEP level matters when tidal volume is the same: PEEP 12 with recruitment versus 2 or less in 900 open abdominal cases. Pulmonary complications were the same, with more hypotension in the high PEEP group.",
+        "iPROVE in 2018 tested an individualised open-lung approach in abdominal surgery and did not reduce complications.",
+        "PROBESE in 2019 repeated the PEEP question in about 2000 obese patients, PEEP 12 with recruitment versus 4, and was also neutral.",
+        "A 2020 JAMA trial by Karalapillai compared 6 with 10 mL/kg at the same PEEP of 5 and found no difference, suggesting that moderate volumes with PEEP are acceptable.",
+        "Driving pressure is associated with complications in pooled analyses, and individualised PEEP during one-lung ventilation reduced complications in iPROVE-OLV, so individualisation may matter most where lungs are at greatest risk.",
+        "My settings: 6 to 8 mL/kg predicted body weight, PEEP 5 initially and adjusted to the patient and the surgery, recruitment after induction, disconnection or desaturation if haemodynamics allow, FiO2 titrated to saturation, and I watch driving pressure and the expiratory flow curve."
+      ],
+      "pitfalls": [
+        "Saying high PEEP reduces complications.",
+        "Calculating tidal volume on actual body weight.",
+        "Applying ARDS evidence directly to healthy lungs."
+      ],
+      "followups": [
+        "How do you perform a recruitment manoeuvre and what are the risks?",
+        "What is driving pressure and why might it matter?",
+        "What FiO2 do you use and why?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60-year-old man with COPD, FEV1 45% predicted, a smoker of 30 pack-years with a productive cough, is scheduled for open right hemicolectomy for cancer in 10 days. How will you assess and prepare him, and what is your perioperative plan?",
+      "framework": "Risk prediction, optimisation in the time available, anaesthetic technique, postoperative plan.",
+      "answer": [
+        "He is at high risk of pulmonary complications: I calculate ARISCAT, which will be elevated by the upper abdominal incision, duration and probably low saturation.",
+        "Assessment: exercise tolerance, exacerbations, current sputum colour, SpO2 on air, blood gas for carbon dioxide retention, chest X-ray, ECG and echo if right heart signs.",
+        "The surgery is time-sensitive, so I use the 10 days: stop smoking now with nicotine replacement, treat any infective exacerbation with antibiotics and a short steroid course, optimise long-acting bronchodilators, physiotherapy with inspiratory muscle training and teaching of breathing exercises, nutrition and walking.",
+        "I ask the surgeon whether a laparoscopic approach is feasible, as it reduces pulmonary complications.",
+        "Anaesthesia: general anaesthesia with a thoracic epidural, or bilateral rectus sheath or transversus abdominis plane catheters if the epidural is contraindicated, for opioid-sparing analgesia.",
+        "Ventilation: 6 to 8 mL/kg predicted body weight, moderate PEEP, long expiratory time, monitoring for auto-PEEP; avoid fluid excess; maintain normothermia.",
+        "Short-acting agents, quantitative neuromuscular monitoring and full reversal before extubation in a head-up position; bronchodilator before emergence.",
+        "Postoperative: HDU, oxygen titrated to 88 to 92% if he retains carbon dioxide, early mobilisation and physiotherapy, low threshold for non-invasive ventilation, continued nebulisers and thromboprophylaxis."
+      ],
+      "pitfalls": [
+        "Declaring him unfit on FEV1 alone.",
+        "Ignoring the limited window for cancer surgery.",
+        "No plan for postoperative analgesia and physiotherapy."
+      ],
+      "followups": [
+        "How would you recognise and treat dynamic hyperinflation intraoperatively?",
+        "Is there any harm in stopping smoking only a week before surgery?",
+        "What are the contraindications to non-invasive ventilation after abdominal surgery?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 4-year-old booked for adenotonsillectomy has had a runny nose and cough for three days. The parents have travelled 200 km. Will you proceed?",
+      "framework": "Assess severity and risk factors, weigh risk against the cost of cancelling, decide, and describe risk-reducing technique if proceeding.",
+      "answer": [
+        "A child with a current upper respiratory infection has a several-fold higher risk of laryngospasm, bronchospasm, breath-holding and desaturation, and airway surgery adds to that.",
+        "I take a focused history and examine: fever, purulent or green nasal discharge, wet cough, wheeze or crepitations, lethargy, and background risk factors such as asthma or atopy, passive smoking, prematurity and obstructive sleep apnoea.",
+        "If there is fever above 38 degrees, purulent secretions, lower respiratory signs or the child looks unwell, I postpone for at least two to four weeks.",
+        "If it is a mild clear runny nose in an otherwise well, playful, afebrile child, proceeding is reasonable after an honest discussion of the increased risk with the parents.",
+        "In this case the surgery itself is on the airway and requires a tracheal tube, both of which raise risk, so my threshold to postpone is lower; but repeated infections are often the indication for the surgery and a symptom-free window may never come.",
+        "If we proceed: a consultant-led case, preoperative salbutamol, intravenous induction with propofol, adequate depth before airway manipulation, a cuffed tube of appropriate size or a flexible laryngeal mask if the surgeon is comfortable, lidocaine, suction under deep anaesthesia, and extubation either deep or fully awake in the lateral position.",
+        "Recovery staff are warned, and I observe for longer than usual. I acknowledge the family's travel, but I do not let it override safety."
+      ],
+      "pitfalls": [
+        "A blanket rule either way.",
+        "Letting the trainee anaesthetise a high-risk child alone.",
+        "Not involving the parents in the decision."
+      ],
+      "followups": [
+        "What did the APRICOT study show?",
+        "How do you manage laryngospasm?",
+        "What is the COLDS score?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 35-year-old man, sputum positive for pulmonary tuberculosis and on treatment for five days, has a perforated duodenal ulcer and needs emergency laparotomy. What are your concerns and how will you manage the case?",
+      "framework": "Three strands: the patient, the staff and other patients, and drug issues.",
+      "answer": [
+        "The surgery is life-saving and proceeds; he is still infectious, so the questions are how to anaesthetise a septic patient with diseased lungs and how to prevent transmission.",
+        "Patient: assess extent of lung disease, oxygenation, nutrition, anaemia, liver function on antitubercular drugs, and sepsis and volume status; chest X-ray for cavities or effusion.",
+        "Infection control: inform theatre, schedule so that the theatre can be left empty with adequate air changes afterwards, minimum staff, N95 respirators for all, the patient wears a surgical mask during transfer.",
+        "Circuit: a high-efficiency filter at the patient end and one on the expiratory limb, closed suction, single-use circuit, and disposal or sterilisation of airway equipment according to policy.",
+        "Anaesthesia: rapid sequence induction after resuscitation, lung-protective ventilation with care in cavitary disease because of pneumothorax risk, avoid high pressures, invasive monitoring as sepsis dictates.",
+        "Drugs: rifampicin induces metabolism of many anaesthetic and analgesic drugs so I titrate to effect and monitor neuromuscular block; avoid additional hepatotoxins; if he receives an aminoglycoside expect potentiated block; check that antitubercular drugs are continued, using the nasogastric route or intravenous alternatives while he is nil by mouth.",
+        "Postoperative: recover in theatre or an isolation area, not the open recovery bay; if ventilated, an ICU isolation room with filters on the ventilator; chest physiotherapy with precautions.",
+        "Staff who were exposed without protection are reported to the infection control team, and the case is notified under the national programme if not already."
+      ],
+      "pitfalls": [
+        "Delaying life-saving surgery for sputum conversion.",
+        "Discussing only drug interactions and forgetting airborne precautions.",
+        "Recovering the patient in the common recovery room."
+      ],
+      "followups": [
+        "How long after starting treatment is a patient considered non-infectious?",
+        "What are the anaesthetic implications of rifampicin and isoniazid?",
+        "How does drug-resistant tuberculosis change your precautions?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Postoperative chest complications after laparotomy are high in our unit. How would you go about reducing them?",
+      "framework": "Measure, identify drivers, implement a bundle, re-measure. Treat it as a quality-improvement project.",
+      "answer": [
+        "I would start by defining PPCs with a standard definition and collecting baseline data for three months: incidence, ARISCAT distribution, and current practice in ventilation, reversal, analgesia and mobilisation.",
+        "With surgeons, physiotherapists and nurses I would map the pathway and identify gaps; typical ones are no risk scoring, large tidal volumes, no neuromuscular monitoring, opioid-heavy analgesia and late mobilisation.",
+        "I would introduce a bundle. Before surgery: ARISCAT at the clinic, smoking cessation, breathing exercise teaching.",
+        "In theatre: a ventilation default of 6 to 8 mL/kg predicted body weight with PEEP set on the machines, quantitative train-of-four monitoring, regional analgesia for all laparotomies, head-up extubation.",
+        "After surgery: a simple ward bundle such as incentive spirometry, coughing and deep breathing, oral care, head of bed elevation and getting out of bed on day one, with a nursing checklist.",
+        "High-risk patients go to HDU with early non-invasive support for hypoxaemia.",
+        "I would re-audit using run charts, feed back monthly, and publish the result; it is an ideal postgraduate dissertation.",
+        "Costs are small: a nerve stimulator with accelerometry and incentive spirometers; I would make that case to the administration with length-of-stay data."
+      ],
+      "pitfalls": [
+        "Listing clinical measures without measurement or multidisciplinary involvement.",
+        "Blaming surgical technique."
+      ],
+      "followups": [
+        "Which definition of PPC would you use?",
+        "How would you ensure compliance in theatre?",
+        "What would you do if the incidence did not fall?"
+      ]
+    }
+  ]
+}

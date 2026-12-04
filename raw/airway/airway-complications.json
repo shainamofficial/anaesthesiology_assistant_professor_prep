@@ -1,0 +1,316 @@
+{
+  "id": "airway-complications",
+  "domain": "airway",
+  "order": 25,
+  "title": "Complications of airway management",
+  "priority": "must",
+  "summary": "Recognise and manage the acute and late complications of airway management: laryngospasm, bronchospasm, dental and airway trauma, unrecognised oesophageal intubation (PUMA 2022), negative-pressure pulmonary oedema, post-intubation stenosis and accidental extubation in the prone position.",
+  "highYield": [
+    "**NAP4 (RCoA/DAS 2011)**: about 1 major airway complication per 22,000 general anaesthetics; **aspiration was the commonest cause of airway-related death** in anaesthesia; around a third of events occurred at emergence or in recovery; poor judgement and failure to plan for failure were recurrent themes; ICU and emergency department events had worse outcomes, often with absent capnography.",
+    "**'No trace = wrong place'**: a flat capnograph after intubation means oesophageal intubation until proven otherwise, **including during cardiac arrest** (effective CPR produces an attenuated but visible trace).",
+    "**PUMA 2022** (Project for Universal Management of Airways consensus, Chrimes et al, Anaesthesia): exhaled CO2 monitoring and pulse oximetry for every intubation; **'sustained exhaled carbon dioxide'** requires all four: amplitude rises on exhalation and falls on inspiration; consistent or increasing amplitude over **at least seven breaths**; peak amplitude **more than 1 kPa (7.5 mmHg) above baseline**; and a clinically appropriate reading. If criteria are not met the default is to **remove the tube**; clinical examination must not be used to exclude oesophageal intubation.",
+    "**Laryngospasm**: reflex glottic closure (superior laryngeal nerve afferent, recurrent laryngeal efferent). Treat with 100% oxygen and CPAP with jaw thrust, Larson's manoeuvre, deepen with propofol (about 0.25 to 0.8 mg/kg IV), then suxamethonium **0.1 to 0.5 mg/kg IV for breaking spasm (1 to 1.5 mg/kg if intubating)**; with no IV access in a child **4 mg/kg IM** (with atropine 20 micrograms/kg if bradycardic).",
+    "**Bronchospasm**: exclude tube/circuit obstruction, endobronchial intubation, anaphylaxis, aspiration and pneumothorax first; 100% oxygen, deepen with volatile, salbutamol by MDI through the circuit (8 to 10 puffs) or nebuliser, IV salbutamol, magnesium 2 g (paediatric 40 to 50 mg/kg), hydrocortisone, ketamine, adrenaline; long expiratory time.",
+    "**Negative-pressure pulmonary oedema**: forceful inspiration against a closed glottis (Müller manoeuvre) generates very negative intrathoracic pressure; young fit patients after laryngospasm or tube biting; pink frothy sputum, hypoxia, bilateral infiltrates; treat with oxygen, CPAP/NIV or PEEP; usually resolves within 24 to 48 hours; diuretics are of unproven benefit.",
+    "**Dental damage** is the commonest cause of claims against anaesthetists: incidence around 1 in 4,500 anaesthetics needing treatment (Warner, Anesthesiology 1999); upper incisors most often; risk factors are poor dentition and difficult intubation. An avulsed tooth must be found (chest radiograph if missing) and, if intact, stored in saline or milk for reimplantation.",
+    "**Cuff pressure 20 to 30 cmH2O** measured with a manometer: tracheal mucosal capillary perfusion pressure is about 25 to 30 mmHg; over-inflation causes ischaemia, ulceration and stenosis; under-inflation risks microaspiration. SGA cuffs: not above 60 cmH2O.",
+    "**Post-intubation tracheal stenosis** presents weeks to months after extubation with exertional dyspnoea and stridor (when the lumen is under about 5 mm), often mislabelled asthma; sites are the cuff level, tube tip and tracheostomy stoma; **Cotton-Myer grades**: I up to 50%, II 51 to 70%, III 71 to 99%, IV no detectable lumen.",
+    "**Accidental extubation in the prone position**: call for help and the trolley for turning supine, 100% oxygen, **insert an SGA in the prone or lateral position** as first-line rescue, then decide between continuing with the SGA, scope-guided re-intubation through it, or turning supine. Prevention: secure fixation, bite block, check tube after every position change, plan in the briefing."
+  ],
+  "deep": [
+    {
+      "h": "Classification and incidence",
+      "table": {
+        "head": ["Timing", "Complications"],
+        "rows": [
+          ["During laryngoscopy and intubation", "Hypoxaemia, failed intubation, oesophageal or endobronchial intubation, aspiration, laryngospasm, bronchospasm, dental and soft-tissue trauma, pharyngeal/oesophageal/tracheal perforation, arytenoid dislocation, epistaxis (nasal route), cervical cord injury, haemodynamic responses (hypertension, tachycardia, arrhythmia, raised ICP and IOP), bradycardia and cardiac arrest"],
+          ["While the tube or SGA is in place", "Obstruction (kinking, biting, secretions, cuff herniation), displacement and accidental extubation, cuff leak, circuit disconnection, airway fire, nerve injury from SGA cuff pressure (lingual, hypoglossal, recurrent laryngeal), ventilator-associated pneumonia, sinusitis (nasal tubes)"],
+          ["At extubation and in recovery", "Laryngospasm, obstruction, negative-pressure pulmonary oedema, aspiration, residual blockade, airway oedema and post-extubation stridor, bleeding (tonsil, thyroid haematoma)"],
+          ["Late", "Sore throat, hoarseness, vocal cord palsy, granuloma, laryngeal web and synechiae, subglottic and tracheal stenosis, tracheomalacia, tracheo-oesophageal and tracheo-innominate fistula (tracheostomy)"]
+        ]
+      },
+      "list": [
+        "**NAP4**: 184 major events (death, brain damage, emergency surgical airway, unanticipated ICU admission) over one year in the UK; 133 during anaesthesia, 36 in ICU, 15 in the emergency department. Deaths: 16 anaesthesia cases. Over half of ICU events ended in death or brain damage versus about 14% in anaesthesia.",
+        "**NAP7 (2023)**: airway and respiratory problems remained a leading cause of perioperative cardiac arrest, with unrecognised oesophageal intubation still occurring.",
+        "**ASA Closed Claims**: death and brain damage from difficult intubation claims fell at induction after the 1993 guidelines but not at maintenance, emergence and recovery; perforations of pharynx and oesophagus are frequently associated with difficult intubation and may present late with mediastinitis.",
+        "**Minor morbidity is common**: sore throat in up to about 40% after tracheal intubation and somewhat fewer after SGAs; reduced by smaller tubes, cuff pressure control, lubricants and gentle technique."
+      ]
+    },
+    {
+      "h": "Laryngospasm",
+      "p": [
+        "Laryngospasm is sustained reflex closure of the glottis by the intrinsic laryngeal adductors (lateral cricoarytenoid, thyroarytenoid, cricothyroid) outlasting the stimulus. Afferents travel in the internal branch of the superior laryngeal nerve; efferents in the recurrent and external laryngeal nerves. Incidence is under 1% in adults and higher in children (about 1.7% overall, greater in infants); APRICOT (Lancet Respir Med 2017) recorded severe perioperative respiratory critical events in about 3.1% of paediatric anaesthetics, laryngospasm 1.2%."
+      ],
+      "list": [
+        "**Risk factors**: young age, recent upper respiratory infection (within 2 weeks), passive smoke exposure, asthma, airway surgery (tonsillectomy, adenoidectomy), light anaesthesia, blood or secretions on the cords, inexperienced anaesthetist, desflurane, airway manipulation at an intermediate depth.",
+        "**Recognition**: partial: inspiratory stridor, tracheal tug, paradoxical 'see-saw' breathing; complete: silent chest movement without air entry, flat capnograph, no bag movement, then desaturation and bradycardia.",
+        "**Step 1**: stop the stimulus, call for help, 100% oxygen, tight mask with CPAP and firm jaw thrust; gentle suction of the pharynx if soiled. Avoid vigorous positive pressure that inflates the stomach.",
+        "**Step 2**: **Larson's manoeuvre**: firm bilateral pressure in the 'laryngospasm notch' behind the lobule of the ear, between mastoid, mandibular ramus and skull base, combined with jaw thrust.",
+        "**Step 3**: deepen: propofol about 0.25 to 0.8 mg/kg IV (sub-hypnotic doses are effective in most children, about 77% in the classic series by Afshan).",
+        "**Step 4**: if persisting or SpO2 falling: suxamethonium 0.1 to 0.5 mg/kg IV relaxes the cords; 1 to 1.5 mg/kg (2 mg/kg in infants) if intubation is intended; without IV access 4 mg/kg IM (maximum about 200 mg), or intralingual/submental as described; give atropine 20 micrograms/kg IV/IM for bradycardia, which is hypoxic and signals urgency. Rocuronium 0.9 to 1.2 mg/kg IV is the alternative if suxamethonium is contraindicated.",
+        "**Afterwards**: decompress the stomach, watch for negative-pressure pulmonary oedema and aspiration, observe in recovery.",
+        "**Prevention**: adequate depth before stimulation, experienced supervision for children with respiratory infections, IV induction rather than inhalational where appropriate, clear the airway under vision, extubate either fully awake or deep (not in between), 'no touch' technique, IV lidocaine 1 to 1.5 mg/kg before extubation and magnesium have supporting meta-analyses in children, topical lidocaine on the cords."
+      ]
+    },
+    {
+      "h": "Bronchospasm under anaesthesia",
+      "list": [
+        "**Presentation**: expiratory wheeze (silent chest if severe), prolonged expiration, rising airway pressure, falling tidal volume, upsloping 'shark-fin' capnograph, desaturation, hypotension from dynamic hyperinflation.",
+        "**Differential before treatment**: kinked or blocked tube, tube biting, endobronchial or carinal irritation, circuit or filter obstruction, **anaphylaxis** (look for hypotension, rash), aspiration, pneumothorax, pulmonary oedema, light anaesthesia.",
+        "**Immediate**: 100% oxygen, hand ventilate to assess compliance, deepen anaesthesia with sevoflurane or propofol, stop surgical stimulus, check tube position and pass a suction catheter.",
+        "**Bronchodilators**: salbutamol 8 to 10 puffs by MDI with an in-line adaptor (or into a 50 mL syringe barrel connected to the tube) or 2.5 to 5 mg nebulised, repeated; ipratropium 0.5 mg nebulised.",
+        "**Second line**: magnesium sulphate 2 g IV over 20 minutes (children 40 to 50 mg/kg); hydrocortisone 100 to 200 mg IV (onset hours); salbutamol 250 micrograms IV slowly then infusion; ketamine 0.5 to 1 mg/kg; adrenaline 10 to 50 microgram IV boluses titrated (or 0.5 mg IM if anaphylaxis); aminophylline 5 mg/kg slow IV if not on theophylline.",
+        "**Ventilation**: low rate, long expiratory time (I:E 1:3 to 1:4), accept hypercapnia, limit plateau pressure; disconnect briefly if breath stacking causes hypotension.",
+        "**Prevention**: optimise asthma and COPD (defer elective surgery within 2 to 6 weeks of an exacerbation or respiratory infection in reactive patients), pre-induction salbutamol, avoid histamine-releasing drugs and desflurane, use an SGA or regional technique where suitable, IV lidocaine and adequate depth before airway instrumentation, deep extubation if appropriate.",
+        "Send mast cell tryptase samples if anaphylaxis is possible and refer for allergy testing."
+      ]
+    },
+    {
+      "h": "Oesophageal intubation and the PUMA 2022 consensus",
+      "p": [
+        "Unrecognised oesophageal intubation is an avoidable cause of death that continues to occur; the 2021 UK coroner's report into the death of Glenda Logsdail and subsequent RCoA/DAS 'no trace = wrong place' campaign made this explicit, and the international PUMA guideline 'Preventing unrecognised oesophageal intubation' (Chrimes et al, Anaesthesia 2022), endorsed by many airway societies, sets the standard."
+      ],
+      "list": [
+        "**Prevention of oesophageal placement**: routine use of a videolaryngoscope whenever feasible, with the screen visible to the assistant; the operator verbalises the view and a **two-person check** of tube passage is encouraged.",
+        "**Monitoring**: waveform capnography and pulse oximetry in every location where intubation is performed (theatre, ICU, emergency department, wards, pre-hospital).",
+        "**Sustained exhaled CO2** criteria (all must be met): rising on exhalation and falling on inspiration; consistent or increasing amplitude over at least 7 breaths; peak more than 1 kPa (7.5 mmHg) above baseline; clinically appropriate reading.",
+        "**If criteria are not met**: oesophageal intubation is the default assumption; the default response is to **remove the tube and re-oxygenate by facemask or SGA**. Leaving the tube in while investigating is only appropriate if removal is itself especially dangerous (for example a very difficult airway), in which case exclude oesophageal placement urgently with **repeat laryngoscopy, flexible bronchoscopy, ultrasound or an oesophageal detector device**.",
+        "**Clinical signs are unreliable** and must not be used to exclude oesophageal intubation: chest rise, auscultation, tube misting, 'feel' of the bag, and initial maintenance of SpO2 after good pre-oxygenation all mislead.",
+        "**Causes of a flat or inadequate trace with a tracheal tube**: complete bronchospasm, blocked tube or filter, disconnected or failed capnograph, cardiac arrest without CPR. These are far less common than oesophageal intubation and are diagnoses of exclusion after the tube has been removed or its position proven.",
+        "**Cardiac arrest**: CPR generates a low-amplitude waveform; a flat trace during CPR means wrong place.",
+        "**Human factors**: fixation and reluctance to remove a tube that 'was seen to go through the cords'; teams should use standardised call-and-response ('sustained exhaled carbon dioxide?' 'yes/no'), and any member is empowered to challenge. DAS 2025 trains assistants to confirm sustained exhaled carbon dioxide.",
+        "**DAS 2025 nuance**: sustained exhaled CO2 excludes oesophageal intubation but does not confirm tracheal position on its own (the tube may be endobronchial or supraglottic), hence the **two-point check**: tube seen passing through the cords plus sustained exhaled CO2.",
+        "**False positives**: carbonated drinks or exhaled gas in the stomach after mask ventilation can give a few diminishing waveforms: the reason for the seven-breath rule."
+      ]
+    },
+    {
+      "h": "Dental, soft-tissue and laryngotracheal trauma",
+      "list": [
+        "**Dental injury**: about 1 in 4,500 requiring intervention (Warner 1999); half occur at laryngoscopy, the rest at emergence (biting on tubes and oral airways) and in recovery. Risk factors: pre-existing poor dentition, periodontal disease, crowns and veneers, protruding upper incisors, difficult laryngoscopy.",
+        "**Prevention**: pre-operative dental examination and **documented warning**; dental referral for very loose teeth (or stabilising suture/removal with consent); mouth guards (may reduce space); videolaryngoscopy or a scope technique; avoid levering; soft bite block between molars rather than a Guedel between incisors at emergence.",
+        "**Management of an avulsed or broken tooth**: retrieve all fragments (laryngoscopy, chest and neck radiographs if not found; bronchoscopy if aspirated); handle by the crown; store an intact permanent tooth in saline or milk and seek dental reimplantation ideally within the hour; do not reimplant deciduous teeth; document, inform the patient and consultant, complete an incident form.",
+        "**Soft tissue**: lip and tongue lacerations, uvular necrosis from suction or tube pressure, tongue swelling (macroglossia after prolonged prone or sitting surgery), temporomandibular joint dislocation.",
+        "**Nerve injuries**: lingual, hypoglossal and recurrent laryngeal neurapraxia from SGA cuffs or tube cuffs (anterior branch of the recurrent laryngeal nerve compressed between cuff and thyroid lamina when the cuff sits just below the cords); usually recover over weeks.",
+        "**Arytenoid dislocation/subluxation**: rare; persistent hoarseness, breathy voice and painful swallowing; diagnosed by laryngoscopy and CT; early closed reduction gives the best result.",
+        "**Pharyngeal and oesophageal perforation**: from stylets, bougies, repeated blind attempts and nasogastric tubes; neck pain, dysphagia, fever, surgical emphysema; high mortality if mediastinitis develops: early antibiotics, nil by mouth, surgical opinion, contrast imaging.",
+        "**Tracheobronchial rupture**: posterior membranous wall tears from over-inflated cuffs, stylets protruding beyond the tube, double-lumen tubes, repositioning with the cuff inflated; risk factors are short stature, female sex, age and steroids; presents with surgical emphysema, pneumomediastinum, pneumothorax, air leak; bronchoscopy confirms; small tears are managed conservatively with the cuff distal to the tear, larger ones surgically.",
+        "**Epistaxis and turbinate avulsion** with nasal tubes: vasoconstrictor, lubrication, warm softened small tube, thermosoftening, guidance over a suction catheter or scope.",
+        "**Videolaryngoscope-specific**: palatal and tonsillar pillar perforation by the styletted tube when the operator watches the screen during blind insertion: look in the mouth until the tube tip is on screen."
+      ]
+    },
+    {
+      "h": "Negative-pressure pulmonary oedema",
+      "list": [
+        "**Type 1** follows acute obstruction (laryngospasm in about half of cases, tube or SGA biting, foreign body, strangulation, epiglottitis); **type 2** follows relief of chronic obstruction (adenotonsillectomy, tumour removal).",
+        "**Incidence**: about 0.05 to 0.1% of general anaesthetics in older series; more in young muscular men, airway surgery and those with OSA.",
+        "**Mechanism**: inspiration against a closed glottis generates pleural pressures of minus 50 to minus 100 cmH2O; increased venous return and pulmonary blood volume, raised LV afterload and transmural capillary pressure push fluid into the interstitium (hydrostatic oedema); hypoxia and catecholamine surge add pulmonary vasoconstriction and capillary stress failure.",
+        "**Presentation**: within minutes (occasionally delayed a few hours) of relief of obstruction: dyspnoea, tachypnoea, hypoxaemia, crackles, pink frothy sputum; bilateral perihilar infiltrates on radiograph; B-lines on lung ultrasound.",
+        "**Differential**: aspiration, cardiogenic oedema, fluid overload, anaphylaxis, neurogenic oedema, pulmonary embolism.",
+        "**Treatment**: relieve the obstruction; oxygen; CPAP or NIV 5 to 10 cmH2O; if severe, intubation with lung-protective ventilation and PEEP; furosemide is commonly given but evidence is weak and patients may be hypovolaemic; rarely ECMO.",
+        "**Course**: resolves in 24 to 48 hours with full recovery in most; observe in HDU.",
+        "**Prevention**: bite block (soft, between molars) whenever a tube or SGA is in place at emergence; prevent and promptly treat laryngospasm."
+      ]
+    },
+    {
+      "h": "Late laryngotracheal sequelae",
+      "table": {
+        "head": ["Lesion", "Site and cause", "Presentation and management"],
+        "rows": [
+          ["Laryngeal granuloma / ulcer", "Vocal processes of arytenoids (posterior glottis) from tube pressure and movement", "Hoarseness, globus; voice rest, reflux treatment, excision if persistent"],
+          ["Vocal cord paralysis", "Recurrent laryngeal neurapraxia from cuff in subglottis; surgical causes commoner", "Hoarseness, aspiration; most recover in weeks to months"],
+          ["Posterior glottic stenosis / interarytenoid scar", "Prolonged intubation, large tube, infection, reflux", "Stridor, failed decannulation; endoscopic division, laser, grafts"],
+          ["Subglottic stenosis", "Cricoid is the only complete ring: mucosal ischaemia from oversized tube, especially children", "Stridor, recurrent 'croup'; Cotton-Myer grading; balloon dilatation, laryngotracheal reconstruction, cricotracheal resection"],
+          ["Tracheal stenosis", "Cuff site (circumferential ischaemia), stoma site (anterior granulation and cartilage loss), tube tip", "Exertional dyspnoea when lumen below about 50%, stridor at rest below about 5 mm; flattened flow-volume loop; CT and bronchoscopy; dilatation, laser, stent, resection and anastomosis"],
+          ["Tracheomalacia", "Cartilage destruction from pressure and infection", "Expiratory collapse, failure to wean; stenting, tracheoplasty"],
+          ["Tracheo-oesophageal fistula", "Posterior wall erosion between cuff and nasogastric tube", "Aspiration of feeds, gastric distension on ventilation; surgical repair"]
+        ]
+      },
+      "list": [
+        "**Risk factors for stenosis**: duration of intubation (risk rises after about 7 to 10 days), high cuff pressure, oversized tube, traumatic or repeated intubation, tube movement in an agitated patient, hypotension and sepsis (low mucosal perfusion), reflux, diabetes, steroids, high tracheostomy or stoma infection.",
+        "**Prevention**: high-volume low-pressure cuffs kept at 20 to 30 cmH2O and checked each shift; appropriate tube size (adults typically 7.0 to 7.5 mm for women, 7.5 to 8.0 mm for men, smaller for short cases); secure fixation; sedation protocols avoiding agitation; timely tracheostomy; nitrous oxide diffuses into air-filled cuffs so monitor pressure intraoperatively.",
+        "**Anaesthesia for tracheal stenosis** is covered under the obstructed airway topic: maintain spontaneous ventilation where indicated, small tubes, rigid bronchoscopy and jet ventilation, cross-table ventilation for resection.",
+        "After COVID-19, series from many countries including India reported a rise in post-intubation and post-tracheostomy stenosis after prolonged ventilation and prone positioning."
+      ]
+    },
+    {
+      "h": "Accidental extubation in the prone position and other intraoperative airway emergencies",
+      "list": [
+        "**Recognition**: loss of capnograph trace, bellows collapse or leak, low-pressure alarm, audible leak, visible tube migration, desaturation.",
+        "**Immediate**: declare the emergency, call for help and the supine trolley/bed (which should be immediately outside or inside theatre for every prone case), 100% oxygen, ask the surgeon to stop, cover the wound and remove retractors.",
+        "**If the tube is only partially out** (cuff at the cords): deflate cuff and attempt to advance over a bougie or under scope vision; do not blindly push.",
+        "**Rescue airway**: insert a **second-generation SGA with the patient prone or semi-lateral** (the head turned or lifted by an assistant): published series of elective prone SGA insertion and case reports of rescue show this is feasible and fast, and gravity moves the tongue forward. Ventilate and confirm capnography.",
+        "**Then**: if oxygenation is restored, options are to complete a short remaining procedure on the SGA, intubate through the SGA with a flexible scope (Aintree technique), or turn supine for controlled re-intubation. If the SGA fails or the airway was known to be difficult, turn supine immediately: this needs at least 4 to 5 people and protection of an unstable spine and open wound.",
+        "**Prone videolaryngoscopy or scope intubation** have been reported in the lateral or prone position by experienced operators but are not first choice.",
+        "**Prevention**: reinforced tube where appropriate, secure tie plus tape resistant to saliva and skin-prep solutions, bite block, tube depth noted and rechecked after turning, circuit supported without traction, face visible or mirror, avoid excessive neck flexion (tube migrates in) or extension (tube migrates out), adequate neuromuscular block or depth so the patient does not cough, discuss the plan and location of the trolley at the WHO briefing.",
+        "**Other intraoperative crises**: tube obstruction from kinking, secretions or cuff herniation (pass a suction catheter, deflate cuff, replace tube); endobronchial migration with pneumoperitoneum or Trendelenburg (withdraw under auscultation or scope); cuff rupture (throat pack, increase flows, exchange over a catheter with a videolaryngoscope); airway fire (stop ventilation and oxygen, remove tube, flood with saline, mask ventilate, re-intubate, bronchoscopy)."
+      ]
+    },
+    {
+      "h": "After a complication: duty of candour, documentation and learning",
+      "list": [
+        "Treat, stabilise and hand over; inform the consultant in charge and the surgeon.",
+        "**Disclose** honestly to the patient and family what happened, what it means and what will be done; apologise; record the conversation.",
+        "**Document** contemporaneously: airway assessment, devices and attempts, times, saturations, drugs, people present.",
+        "**Follow up**: review at 24 hours for sore throat, hoarseness, dysphagia, neck or chest pain, surgical emphysema, fever (perforation presents late).",
+        "**Airway alert**: difficult airway letter and card to the patient, entry in the hospital record and, per AIDAA 2025, the airway registry.",
+        "**Report and learn**: incident report, departmental morbidity meeting moderated by the airway lead (DAS 2025), root-cause analysis focused on systems, simulation of the event for the team; support for the staff involved ('second victim').",
+        "**Medicolegal**: pre-operative documentation of dental condition and consent for airway risks is the best defence; equipment involved should be retained."
+      ]
+    }
+  ],
+  "pearls": [
+    "Seven breaths, more than 1 kPa above baseline, rising and falling, clinically appropriate: if not, take the tube out.",
+    "A flat trace in cardiac arrest is an oesophageal tube, not 'no output'.",
+    "Laryngospasm sequence: CPAP and jaw thrust, Larson's point, propofol, suxamethonium; do not wait for severe bradycardia.",
+    "Pink froth in a fit young adult after extubation is negative-pressure oedema until proven otherwise; CPAP fixes most.",
+    "For every prone case ask at the briefing: where is the trolley and which SGA is ready?"
+  ],
+  "guidelines": [
+    { "name": "Preventing unrecognised oesophageal intubation: a consensus guideline from the Project for Universal Management of Airways and international airway societies (Chrimes et al, Anaesthesia)", "year": "2022", "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.15817" },
+    { "name": "PUMA oesophageal intubation consensus: PubMed record", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35977431/" },
+    { "name": "Difficult Airway Society 2025 guidelines (confirmation of tracheal intubation, two-point check)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "Difficult Airway Society extubation guidelines", "year": "2012", "url": "https://das.uk.com/guidelines/das-extubation-guidelines1/" },
+    { "name": "All India Difficult Airway Association 2025 guidelines: adult unanticipated difficult intubation", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41293142/" }
+  ],
+  "videos": [
+    { "title": "No trace = wrong place: capnography and unrecognised oesophageal intubation (RCoA/DAS campaign)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=no+trace+wrong+place+capnography+RCoA+oesophageal+intubation", "kind": "search" },
+    { "title": "Laryngospasm management and Larson's manoeuvre", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=laryngospasm+management+anaesthesia+Larson+manoeuvre", "kind": "search" },
+    { "title": "Supraglottic airway rescue in the prone position", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=accidental+extubation+prone+position+supraglottic+airway+rescue", "kind": "search" }
+  ],
+  "reading": [
+    "Chrimes N et al. Preventing unrecognised oesophageal intubation: a consensus guideline. Anaesthesia 2022;77:1395-1415 (open access)",
+    "NAP4: 4th National Audit Project of the RCoA and DAS, Major complications of airway management in the UK (2011), executive summary and chapters on aspiration and extubation",
+    "Hagberg and Benumof's Airway Management: chapter on complications of managing the airway",
+    "Gavel G, Walker RWM. Laryngospasm in anaesthesia. BJA Education (CEACCP) 2014; and Bhattacharya M et al. Negative-pressure pulmonary edema. Chest 2016",
+    "Miller's Anesthesia: chapter on airway management in the adult (complications section)"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is the PUMA consensus on unrecognised oesophageal intubation? What does 'sustained exhaled carbon dioxide' mean?",
+      "framework": "Why it was written, prevention, monitoring, definition, action when criteria not met, what not to rely on, human factors.",
+      "answer": [
+        "It is a 2022 international consensus guideline from the Project for Universal Management of Airways, published in Anaesthesia and endorsed by multiple airway societies, prompted by continuing deaths from unrecognised oesophageal intubation.",
+        "Prevention: use a videolaryngoscope routinely whenever feasible, and have the operator and assistant both confirm the tube passing through the cords.",
+        "Monitoring: exhaled carbon dioxide monitoring with waveform capnography and pulse oximetry for every intubation in every location.",
+        "Sustained exhaled carbon dioxide has four criteria: the waveform rises during exhalation and falls during inspiration; amplitude is consistent or increasing over at least seven breaths; the peak is more than 1 kPa, that is 7.5 mmHg, above baseline; and the value is clinically appropriate.",
+        "If these are not met, oesophageal intubation must be actively excluded and the default action is to remove the tube and oxygenate by mask or SGA.",
+        "Only where removing the tube is judged especially dangerous should it stay while placement is urgently checked by repeat videolaryngoscopy, flexible bronchoscopy, ultrasound or an oesophageal detector device.",
+        "Clinical examination, such as chest movement, auscultation and misting, and a maintained saturation must not be used to exclude oesophageal placement.",
+        "It emphasises human factors: standardised verbalisation, a two-person check and empowering any team member to call 'no trace, wrong place', including in cardiac arrest.",
+        "DAS 2025 adds that sustained CO2 excludes the oesophagus but does not prove tracheal position, hence its two-point check."
+      ],
+      "pitfalls": ["Quoting 'six breaths' from older teaching", "Attributing a flat trace to bronchospasm or cardiac arrest"],
+      "followups": ["What does the trace look like during CPR?", "What causes false-positive CO2 from the stomach?", "How would you implement this in our ICU and casualty where capnography is not universal?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 4-year-old develops stridor and then silent chest movement with SpO2 falling to 80% immediately after extubation following tonsillectomy. Manage.",
+      "framework": "Diagnose, stepwise treatment with doses, IV versus no IV, aftercare, prevention.",
+      "answer": [
+        "This is laryngospasm progressing from partial to complete. I call for help and ask for suxamethonium and atropine to be drawn up while I act.",
+        "100% oxygen with a tight-fitting mask, CPAP with a closed APL valve, and firm jaw thrust; gently suction blood from the pharynx under vision.",
+        "Apply pressure at the laryngospasm notch behind the ear lobes bilaterally.",
+        "If the IV cannula is in place and spasm persists, propofol about 0.5 mg/kg IV, repeated once.",
+        "If still not breaking or saturation continues to fall, suxamethonium 0.5 mg/kg IV to release the cords, or 1 to 2 mg/kg if I intend to re-intubate, with atropine 20 micrograms/kg for bradycardia.",
+        "If the cannula has been lost, suxamethonium 4 mg/kg IM into deltoid or quadriceps without delay.",
+        "Ventilate with oxygen, re-intubate only if needed (for example continuing bleeding), decompress the stomach.",
+        "Afterwards look for negative-pressure pulmonary oedema and aspiration, observe longer in recovery, and inform the parents.",
+        "Prevention next time: suction under vision, extubate fully awake in the lateral 'tonsil' position or truly deep, not at an intermediate plane."
+      ],
+      "pitfalls": ["Waiting for bradycardia before giving suxamethonium", "Forceful bag ventilation inflating the stomach", "Forgetting the IM route"],
+      "followups": ["What is the nerve supply of the reflex?", "What if suxamethonium is contraindicated?", "What are the risk factors in children?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is negative-pressure pulmonary oedema? How do you recognise and treat it?",
+      "framework": "Definition, types, mechanism, clinical picture, differential, management, prevention.",
+      "answer": [
+        "It is non-cardiogenic pulmonary oedema caused by forceful inspiratory effort against an obstructed upper airway.",
+        "Type 1 follows acute obstruction, most often post-extubation laryngospasm or biting on the tube; type 2 follows relief of chronic obstruction.",
+        "Pleural pressure may fall to minus 50 to minus 100 cmH2O, increasing venous return and pulmonary capillary transmural pressure and LV afterload, so fluid moves into the interstitium and alveoli; hypoxia and catecholamines add to it.",
+        "It typically affects young, fit, muscular patients and appears within minutes of relief of obstruction with dyspnoea, hypoxaemia, crackles and pink frothy sputum, with bilateral infiltrates on imaging.",
+        "I exclude aspiration, cardiac failure, fluid overload and anaphylaxis.",
+        "Treatment is supportive: clear airway, oxygen, sitting up, CPAP or NIV; intubation and PEEP with lung-protective ventilation if severe. Diuretics are often given but lack evidence.",
+        "It usually resolves in 24 to 48 hours; I admit to a monitored bed and explain to the patient.",
+        "Prevention is a bite block and avoidance or rapid treatment of laryngospasm."
+      ],
+      "pitfalls": ["Calling it aspiration and giving antibiotics only", "Aggressive diuresis in a hypovolaemic patient"],
+      "followups": ["What is the Müller manoeuvre?", "How does lung ultrasound help?", "How long would you observe?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During a lumbar spine fixation in the prone position, the capnograph trace suddenly disappears and the bellows empty. The tube appears to have come out. What will you do?",
+      "framework": "Declare, oxygenate, rescue in situ, decide on turning, definitive airway, prevention.",
+      "answer": [
+        "I declare an airway emergency, call for senior help and for the patient trolley to be brought alongside, switch to 100% oxygen and manual ventilation, and ask the surgeon to stop, pack and cover the wound.",
+        "Quick check: is the tube out or just disconnected or kinked? If the cuff is at the cords, I do not push blindly.",
+        "My first rescue is a second-generation SGA inserted with the patient still prone, an assistant supporting the head turned to the side; I confirm ventilation with capnography.",
+        "If mask or SGA ventilation works and the patient is stable, I decide with the surgeon: complete a brief remaining part with the SGA, intubate through it with a flexible scope and Aintree catheter, or turn supine in a controlled way for re-intubation.",
+        "If the SGA fails or saturation continues to fall, we turn supine immediately onto the trolley with a log-roll team, and I follow the standard difficult airway algorithm with a videolaryngoscope.",
+        "Give a neuromuscular blocker and deepen anaesthesia to optimise conditions and prevent coughing with an open wound.",
+        "After securing the tube: confirm position, check ventilation and haemodynamics, recheck the surgical field and neurology issues with the surgeon, then re-prone with meticulous fixation.",
+        "Document, disclose and present at the morbidity meeting; review fixation practice, bite block use and trolley availability for prone cases."
+      ],
+      "pitfalls": ["Immediately flipping without attempting oxygenation", "No trolley available", "Blindly re-advancing the tube"],
+      "followups": ["How do you secure a tube for prone surgery?", "Is elective SGA use in the prone position acceptable?", "What if the spine is unstable?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "You dislodge an upper incisor during a difficult laryngoscopy. How do you manage it, and how could it have been prevented?",
+      "framework": "Secure airway first, find the tooth, tooth care, referral, disclosure and documentation, prevention.",
+      "answer": [
+        "Complete securing the airway safely; then account for the tooth and every fragment.",
+        "Look in the mouth and pharynx with the laryngoscope and Magill forceps; if it is not found, get chest and neck radiographs, and arrange bronchoscopy or endoscopy if it is in the airway or oesophagus.",
+        "If an intact permanent tooth is avulsed, handle it by the crown, do not scrub the root, and keep it in saline or milk; request an urgent dental or maxillofacial opinion for reimplantation and splinting, ideally within an hour. Primary teeth are not reimplanted.",
+        "Fractured or subluxed teeth: note and refer.",
+        "Tell the surgeon and my consultant, document findings, and explain honestly to the patient afterwards with an apology and dental follow-up arranged; complete an incident report.",
+        "Prevention: examine and document dentition pre-operatively, warn the patient and record it in the consent, consider dental treatment of very loose teeth beforehand.",
+        "Technique: choose videolaryngoscopy or a flexible scope when the airway is predicted difficult, avoid using the teeth as a fulcrum, and use a soft bite block between the molars at emergence."
+      ],
+      "pitfalls": ["Not looking for the missing tooth", "Failing to disclose or document"],
+      "followups": ["What is the incidence of dental damage?", "Which teeth are most at risk?", "Is a mouth guard useful?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient ventilated for three weeks for organophosphate poisoning presents two months later with breathlessness and noisy breathing. What do you suspect and how does it arise?",
+      "framework": "Diagnosis, pathogenesis, sites, grading, evaluation, prevention, brief anaesthetic implications.",
+      "answer": [
+        "Post-intubation or post-tracheostomy laryngotracheal stenosis until proven otherwise; it is commonly misdiagnosed as asthma.",
+        "Pathogenesis: cuff or tube pressure exceeding mucosal capillary perfusion pressure of about 25 to 30 mmHg causes ischaemia, ulceration, chondritis and then circumferential fibrous scarring over weeks.",
+        "Sites: subglottis at the cricoid, the cuff site in the trachea, the tube tip, and the tracheostomy stoma.",
+        "Risk factors: prolonged intubation, high cuff pressure, large tube, movement, hypotension, infection, reflux.",
+        "Symptoms appear on exertion when the lumen is about half, and stridor at rest when it is around 5 mm.",
+        "Evaluation: flow-volume loop showing fixed obstruction, CT neck and chest with reconstruction, and flexible or rigid endoscopy; graded by Cotton-Myer: grade I up to 50% obstruction, II 51 to 70%, III 71 to 99%, IV no lumen.",
+        "Treatment ranges from endoscopic dilatation and laser to resection and anastomosis.",
+        "Prevention: cuff manometry at 20 to 30 cmH2O each shift, appropriate tube size, fixation, timely tracheostomy.",
+        "Anaesthetic implications: a potentially obstructed airway needing a shared plan with the surgeon: small tubes, rigid bronchoscopy, jet ventilation and avoidance of losing the airway."
+      ],
+      "pitfalls": ["Treating as asthma", "Not knowing the cuff pressure target"],
+      "followups": ["How does nitrous oxide affect cuff pressure?", "How would you anaesthetise for dilatation?", "When would you do a tracheostomy in ICU?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "An unrecognised oesophageal intubation occurred in our emergency ward last month. As faculty, what would you do to prevent a recurrence?",
+      "framework": "Immediate review, system causes, equipment, protocol, training, audit, culture.",
+      "answer": [
+        "Support the family and staff, ensure honest disclosure, and conduct a structured systems review rather than blaming the individual.",
+        "Likely system gaps: no waveform capnography outside theatres, clinical signs relied upon, no checklist, junior operator alone.",
+        "Equipment: make waveform capnography available wherever intubation happens, including casualty, wards and transport; this is the standard in PUMA 2022 and in Indian monitoring recommendations. Portable capnographs or monitor modules are a modest cost against one death.",
+        "Protocol: an intubation checklist for non-theatre areas ending in the call-and-response 'sustained exhaled carbon dioxide?'; rule that a flat trace means remove the tube; videolaryngoscope on the emergency airway trolley.",
+        "Training: short simulation sessions for emergency, ICU and medicine residents and nurses on capnography interpretation, including during CPR; posters of 'no trace = wrong place'.",
+        "Governance: anaesthesia or ICU senior to be called for anticipated difficult intubations; an airway lead to oversee equipment and training.",
+        "Audit capnography use for all out-of-theatre intubations quarterly and report to the hospital quality committee."
+      ],
+      "pitfalls": ["Blaming the resident", "Recommending training without providing capnography"],
+      "followups": ["How will you fund capnography for all areas?", "What would your checklist contain?", "How do you measure success?"]
+    }
+  ]
+}

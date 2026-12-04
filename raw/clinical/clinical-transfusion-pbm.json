@@ -1,0 +1,282 @@
+{
+  "id": "clinical-transfusion-pbm",
+  "domain": "clinical",
+  "order": 20,
+  "title": "Transfusion, patient blood management and massive haemorrhage",
+  "priority": "must",
+  "summary": "Run a major haemorrhage as team leader, justify thresholds and ratios with trial evidence, interpret a TEG or ROTEM trace, and manage transfusion reactions and patients who refuse blood.",
+  "highYield": [
+    "Patient blood management has three pillars: **optimise red cell mass** (treat anaemia and iron deficiency before surgery), **minimise blood loss** (surgical technique, tranexamic acid, cell salvage, normothermia), and **optimise tolerance of anaemia** (restrictive thresholds, cardiac output and oxygenation).",
+    "Restrictive red cell threshold: **Hb 7 g/dL** for most stable adults (TRICC, TRISS); 7.5 g/dL in cardiac surgery (TRICS-III); 8 g/dL in orthopaedic surgery or pre-existing cardiovascular disease (FOCUS). In acute myocardial infarction the MINT trial (2023) did not show a significant difference but could not exclude benefit from a liberal strategy.",
+    "Platelets: prophylactic threshold 10 x 10^9/L; 50 for most surgery and invasive procedures; 100 for neurosurgery and posterior eye surgery. Fibrinogen: replace when below **1.5 g/L** in bleeding (below 2 g/L in obstetric haemorrhage).",
+    "Tranexamic acid: **CRASH-2** (trauma; 1 g over 10 minutes then 1 g over 8 hours, within 3 hours) reduced mortality; **WOMAN** reduced death from bleeding in postpartum haemorrhage when given within 3 hours; **POISE-3** reduced major bleeding in non-cardiac surgery; **HALT-IT** showed no benefit and more venous thrombosis in gastrointestinal bleeding.",
+    "Massive haemorrhage: activate the protocol early, permissive hypotension until surgical control (not in brain injury), early balanced component therapy with plasma to red cells of **at least 1:2**, tranexamic acid, calcium, warming, and switch to laboratory or viscoelastic-guided therapy as soon as results are available.",
+    "**PROPPR** (2015): 1:1:1 versus 1:1:2 plasma:platelets:red cells gave no difference in 24-hour or 30-day mortality, but fewer deaths from exsanguination at 24 hours and more patients achieving haemostasis.",
+    "The lethal triad (hypothermia, acidosis, coagulopathy) is now a 'diamond' with **hypocalcaemia**: citrate chelates calcium; monitor ionised calcium and replace with 10 mL of 10% calcium chloride.",
+    "TEG/ROTEM: prolonged R or CT means factor deficiency or heparin (plasma, PCC, protamine); low alpha angle, low FIBTEM amplitude means fibrinogen (cryoprecipitate or concentrate); low MA or EXTEM amplitude with normal FIBTEM means platelets; raised LY30 or maximum lysis means hyperfibrinolysis (tranexamic acid).",
+    "Commonest causes of transfusion-related death in haemovigilance reports are **TACO** (circulatory overload) and delays in transfusion; TRALI has fallen with male-donor plasma. ABO incompatibility is almost always an identification error at the bedside or sampling.",
+    "A competent adult may refuse blood even if death results. Establish individually which products and techniques a Jehovah's Witness accepts; most refuse red cells, white cells, platelets and plasma, and predeposited autologous blood, while fractions, cell salvage and bypass in continuity are personal decisions."
+  ],
+  "deep": [
+    {
+      "h": "Blood components",
+      "table": {
+        "head": ["Component", "Contents and storage", "Dose and expected effect", "Notes"],
+        "rows": [
+          ["Packed red cells", "Stored at 2-6 degrees C; shelf life 35 days in CPDA-1, 42 days with additive solution", "One unit raises Hb by about 1 g/dL in a 70 kg adult; children 10-15 mL/kg", "Storage lesion: low 2,3-DPG, raised potassium, haemolysis. Transfuse within 4 hours of leaving controlled storage"],
+          ["Platelets", "20-24 degrees C with agitation, shelf life 5 days", "One apheresis unit (or pool of 4-6 random donor units) raises count by about 30-50 x 10^9/L", "Highest risk of bacterial contamination; ABO-compatible preferred; RhD-negative for women of childbearing potential"],
+          ["Fresh frozen plasma", "Frozen at -18 degrees C or below (many services -25 to -30); all coagulation factors; thawed plasma usable for 24 hours at 4 degrees C (longer in some services)", "12-15 mL/kg (about 4 units) raises factor levels by roughly 20-30%", "Must be ABO compatible; not for volume expansion or reversal of warfarin when PCC is available"],
+          ["Cryoprecipitate", "Fibrinogen, factor VIII, von Willebrand factor, factor XIII, fibronectin", "Two pooled packs (10 single units) raise fibrinogen by about 1 g/L in an adult", "Fibrinogen concentrate 3-4 g is the pathogen-reduced alternative"],
+          ["Prothrombin complex concentrate", "Factors II, VII, IX, X (four-factor)", "25-50 IU/kg for urgent warfarin reversal with vitamin K", "Thrombotic risk; off-label for DOAC-associated bleeding"],
+          ["Whole blood", "Still widely issued in India; low-titre group O whole blood is being re-examined for trauma", "One unit about 450 mL", "Platelet function declines with cold storage beyond the first days"]
+        ]
+      },
+      "list": [
+        "Special requirements: **irradiated** components to prevent transfusion-associated graft-versus-host disease (Hodgkin lymphoma, purine analogue therapy, intrauterine and neonatal exchange transfusion, HLA-matched or relative donations); **leucodepleted** components reduce febrile reactions, CMV transmission and HLA alloimmunisation; universal leucodepletion is not yet standard across India.",
+        "Indian testing is mandatory for HIV, hepatitis B, hepatitis C, syphilis and malaria under the Drugs and Cosmetics Act; nucleic acid testing is not universal, so the residual infectious risk is higher than in countries with universal NAT and voluntary donation. This strengthens the case for patient blood management."
+      ]
+    },
+    {
+      "h": "Patient blood management and thresholds",
+      "list": [
+        "**Pre-operative anaemia**: WHO defines anaemia as Hb below 13 g/dL in men and 12 g/dL in non-pregnant women; an international consensus (Munoz 2017) suggests a target of 13 g/dL for both sexes before major surgery because women have a smaller blood volume. Anaemia is very common in Indian surgical patients and independently predicts morbidity.",
+        "Investigate and treat: ferritin below 30 micrograms/L indicates absolute iron deficiency (below 100 with inflammation or transferrin saturation below 20% indicates functional deficiency). Oral iron if 6-8 weeks are available; intravenous iron (ferric carboxymaltose, iron isomaltoside) when time is short or oral iron fails. PREVENTT (Lancet 2020) showed that intravenous iron before major abdominal surgery did not reduce transfusion or death, though readmissions were fewer: treat iron deficiency, do not expect it to replace other measures.",
+        "**Intraoperative**: meticulous haemostasis, positioning to avoid venous congestion, normothermia, tranexamic acid, cell salvage, controlled hypotension in selected cases, point-of-care testing, small-volume sampling.",
+        "**Restrictive thresholds** (AABB 2023 and Association of Anaesthetists 2025): Hb 7 g/dL in haemodynamically stable adults; consider 7.5 g/dL in cardiac surgery and 8 g/dL in orthopaedic surgery or cardiovascular disease; single-unit transfusion with reassessment in non-bleeding patients. Thresholds do not apply during active major bleeding.",
+        "The Association of Anaesthetists 2025 update of its blood components guideline (Shah and colleagues) adds sections on pre-hospital transfusion and acute gastrointestinal bleeding and reflects recent large trials."
+      ]
+    },
+    {
+      "h": "Tranexamic acid: the evidence in one table",
+      "table": {
+        "head": ["Trial", "Population", "Result"],
+        "rows": [
+          ["CRASH-2 (2010)", "About 20,000 bleeding trauma patients", "All-cause mortality 14.5% versus 16.0%; benefit only if given within 3 hours, greatest within 1 hour; harm suggested after 3 hours"],
+          ["WOMAN (2017)", "About 20,000 women with postpartum haemorrhage", "Death due to bleeding 1.5% versus 1.9%; benefit when given within 3 hours; no increase in thrombosis"],
+          ["CRASH-3 (2019)", "Traumatic brain injury", "No overall reduction in head injury death; benefit suggested in mild to moderate injury treated early"],
+          ["HALT-IT (2020)", "Acute gastrointestinal bleeding, high-dose 24-hour regimen", "No reduction in death from bleeding; more venous thromboembolism and seizures"],
+          ["ATACAS (2017)", "Coronary artery surgery", "Less bleeding and reoperation; seizures more frequent at high doses"],
+          ["POISE-3 (2022)", "About 9,500 non-cardiac surgery patients, 1 g at start and end", "Major bleeding composite 9.1% versus 11.7%; non-inferiority for cardiovascular safety not formally established though absolute difference was small"],
+          ["PATCH-Trauma (2023)", "Pre-hospital tranexamic acid in advanced trauma systems", "No improvement in favourable functional outcome at 6 months; lower early mortality"]
+        ]
+      },
+      "p": [
+        "Standard adult dose: 1 g intravenously over 10 minutes, repeated or followed by 1 g over 8 hours when bleeding continues. Reduce the dose in renal impairment. Beware look-alike ampoules: inadvertent intrathecal tranexamic acid is frequently fatal."
+      ]
+    },
+    {
+      "h": "Massive haemorrhage",
+      "p": [
+        "Definitions: loss of one blood volume in 24 hours, 50% of blood volume in 3 hours, bleeding at 150 mL/min, or pragmatically four or more red cell units in an hour with ongoing need. Trauma-induced coagulopathy is an early endogenous process (endothelial injury, protein C activation, hyperfibrinolysis, fibrinogen depletion) worsened by dilution, hypothermia and acidosis."
+      ],
+      "list": [
+        "**Recognise and declare**: one phone call activates the laboratory, blood bank, porter and senior help. Predictive tools such as the ABC score (penetrating mechanism, systolic BP 90 mmHg or less, heart rate 120/min or more, positive FAST; two or more predicts massive transfusion) and a shock index above 1 support early activation.",
+        "**Control bleeding**: direct pressure, tourniquet, pelvic binder, damage-control surgery or interventional radiology. Anaesthesia must not delay haemorrhage control.",
+        "**Access and delivery**: two large-bore cannulae or a rapid infusion catheter, rapid infuser with warming, arterial line when feasible.",
+        "**Permissive hypotension** until control: systolic 80-90 mmHg (mean 50-60) in patients without brain injury; mean arterial pressure of 80 mmHg or more with severe traumatic brain injury (European trauma guideline, sixth edition 2023).",
+        "**Products**: start with red cells and plasma together; plasma to red cells at least 1:2, with platelets to keep above 50 x 10^9/L (above 100 with brain injury or ongoing bleeding), and fibrinogen replacement when below 1.5 g/L. A fibrinogen concentrate-first strategy guided by viscoelastic testing is an accepted alternative in the European guideline.",
+        "**Adjuncts**: tranexamic acid within 3 hours; ionised calcium monitored and kept in the normal range; active warming; correct acidosis by restoring perfusion.",
+        "**Group**: O-negative for females of childbearing potential and O-positive for males acceptable in an emergency until group-specific blood is available (usually 15-20 minutes).",
+        "**Monitor** every 30-60 minutes: blood gas with lactate, calcium and potassium, full blood count, PT, aPTT, Clauss fibrinogen or TEG/ROTEM. Stand down the protocol formally and return unused products.",
+        "**Complications of massive transfusion**: hypothermia, hypocalcaemia, hyperkalaemia (particularly with older or irradiated blood and in children), metabolic alkalosis later from citrate metabolism, dilutional coagulopathy, TACO, TRALI."
+      ]
+    },
+    {
+      "h": "Viscoelastic tests",
+      "table": {
+        "head": ["Phase", "TEG parameter", "ROTEM parameter", "If abnormal, think", "Treatment"],
+        "rows": [
+          ["Clot initiation", "R time (prolonged)", "CT in EXTEM / INTEM (prolonged)", "Factor deficiency, anticoagulants; heparin if corrected in heparinase or HEPTEM channel", "Plasma or PCC; protamine for heparin"],
+          ["Clot kinetics", "K time (long), alpha angle (low)", "CFT (long), alpha angle (low)", "Low fibrinogen, sometimes platelets", "Cryoprecipitate or fibrinogen concentrate"],
+          ["Clot strength", "MA (low)", "A5, A10, MCF in EXTEM (low)", "Platelets and/or fibrinogen", "Check functional fibrinogen or FIBTEM: if FIBTEM low give fibrinogen; if FIBTEM normal give platelets"],
+          ["Fibrinolysis", "LY30 (raised)", "Maximum lysis (raised); corrected in APTEM", "Hyperfibrinolysis", "Tranexamic acid"]
+        ]
+      },
+      "list": [
+        "Advantages: whole-blood test at the patient's temperature, results within 5-10 minutes (A5), identifies hyperfibrinolysis and fibrinogen deficit, and distinguishes surgical from coagulopathic bleeding (a normal trace in a bleeding patient points to a surgical cause).",
+        "Blind spots: platelet inhibition by aspirin and P2Y12 inhibitors (needs platelet mapping or aggregometry), von Willebrand disease, effects of hypothermia if run at 37 degrees C, and low sensitivity to DOACs and LMWH.",
+        "Evidence: reduces transfusion of blood products in cardiac surgery and liver transplantation in randomised trials and meta-analyses; in trauma the iTACTIC trial (2021) found no difference in outcome between viscoelastic-guided and conventional test-guided protocols.",
+        "Typical FIBTEM A5 trigger for fibrinogen replacement is below about 8-10 mm (higher, about 12 mm, in obstetric haemorrhage); follow the validated local algorithm."
+      ]
+    },
+    {
+      "h": "Transfusion reactions",
+      "table": {
+        "head": ["Reaction", "Features", "Immediate management"],
+        "rows": [
+          ["Acute haemolytic (ABO)", "Fever, loin or infusion-site pain, hypotension, haemoglobinuria, DIC; under anaesthesia: unexplained hypotension, oozing, dark urine", "Stop transfusion, keep line open with saline, check identity and unit, support circulation and urine output, send unit and samples (direct antiglobulin test, repeat group and crossmatch, haemolysis screen, coagulation)"],
+          ["Febrile non-haemolytic", "Temperature rise of 1 degree C or more, rigors, otherwise well", "Stop, exclude haemolysis and sepsis, paracetamol, restart slowly if mild"],
+          ["Allergic and anaphylactic", "Urticaria to bronchospasm and shock; consider IgA deficiency", "Antihistamine for mild; adrenaline for anaphylaxis; washed components in future"],
+          ["TACO", "Dyspnoea, hypertension, raised JVP, pulmonary oedema within 6-12 hours; elderly, small, renal or cardiac failure, positive fluid balance", "Stop or slow, sit up, oxygen, diuretic; prevention: single units, slow rate, weight-based dosing"],
+          ["TRALI", "Hypoxaemia and bilateral infiltrates within 6 hours, hypotension, no circulatory overload; donor anti-HLA or anti-neutrophil antibodies", "Supportive, lung-protective ventilation; diuretics do not help; report so the donor can be deferred"],
+          ["Bacterial contamination", "Rigors, high fever, shock soon after starting, especially platelets", "Stop, cultures of patient and unit, broad-spectrum antibiotics"],
+          ["Delayed", "Delayed haemolytic reaction (days 5-10), post-transfusion purpura, graft-versus-host disease, iron overload, alloimmunisation, infection", "Haematology-led"]
+        ]
+      },
+      "p": [
+        "All reactions should be reported: in India through the Haemovigilance Programme of India coordinated by the National Institute of Biologicals, and to the hospital transfusion committee."
+      ]
+    },
+    {
+      "h": "Cell salvage and patients who refuse blood",
+      "list": [
+        "**Cell salvage**: blood is aspirated with anticoagulant, filtered, centrifuged, washed and returned as red cells suspended in saline with a haematocrit of about 50-60%; it contains no clotting factors or platelets. The Association of Anaesthetists (2018) recommends availability for operations with expected loss above 500 mL or more than 10% of blood volume.",
+        "**Obstetrics**: used with a leucocyte depletion filter and separate suction after delivery where possible; the SALVO trial (2017) found that routine use at caesarean section did not significantly reduce donor transfusion, so it is reserved for anticipated haemorrhage; remember anti-D.",
+        "**Malignancy and infection**: no longer absolute contraindications; a leucodepletion filter is used in cancer surgery; avoid aspirating frank pus, bowel contents, topical haemostatic agents, antiseptics and cement.",
+        "**Refusal of blood**: see the patient early and alone; establish capacity and voluntariness; go through a checklist of each component, fraction and procedure and record what is acceptable; confirm the advance directive; involve a senior surgeon and anaesthetist willing to respect the decision.",
+        "**Optimisation**: iron, erythropoiesis-stimulating agents, stop antithrombotics, stage surgery, tranexamic acid, cell salvage in continuity, acute normovolaemic haemodilution in a closed circuit, meticulous haemostasis, restricted phlebotomy with paediatric tubes, and postoperative tolerance of severe anaemia with oxygen and haematinics.",
+        "**Law and ethics**: an adult with capacity may refuse any treatment; in India the right to refuse treatment and the validity of advance directives were recognised by the Supreme Court in Common Cause versus Union of India (2018, procedure simplified in 2023). For children, act in the child's best interests: in an emergency give life-saving blood; in elective situations seek institutional and legal advice if parents refuse. An anaesthetist may decline an elective case on grounds of conscience but must refer to a colleague."
+      ]
+    }
+  ],
+  "pearls": [
+    "Do not quote a haemoglobin threshold for an actively bleeding patient: treat the bleeding rate and physiology.",
+    "Cell-salvaged blood and stored red cells both lack clotting factors: massive reinfusion still needs plasma, fibrinogen and platelets.",
+    "A normal TEG or ROTEM in a bleeding patient is useful information: call the surgeon back.",
+    "TACO versus TRALI: TACO has hypertension, raised filling pressures, response to diuretics and raised BNP; TRALI has hypotension and no response to diuretics.",
+    "Calcium chloride 10% contains three times more elemental calcium per mL than calcium gluconate 10%."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists guidelines: the use of blood components and their alternatives (Shah et al., Anaesthesia)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39781579/" },
+    { "name": "Association of Anaesthetists guideline page: Blood components and their alternatives", "year": "2025", "url": "https://anaesthetists.org/Home/Resources-publications/Guidelines/Blood-components-and-their-alternatives" },
+    { "name": "ESAIC guidelines: Management of severe peri-operative bleeding, second update 2022 (Kietaibl et al., Eur J Anaesthesiol 2023)", "year": "2023", "url": "https://esaic.org/guideline/severe-perioperative-bleeding-management-guideline-2nd-update/" }
+  ],
+  "videos": [
+    { "title": "Interpreting TEG and ROTEM", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=TEG+ROTEM+interpretation+anaesthesia+lecture", "kind": "search" },
+    { "title": "Massive transfusion protocol and damage control resuscitation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=massive+transfusion+protocol+damage+control+resuscitation+anaesthesia", "kind": "search" },
+    { "title": "Patient blood management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=patient+blood+management+perioperative+anaemia+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapters on Patient Blood Management: Transfusion Therapy, and on Coagulation",
+    "The European guideline on management of major bleeding and coagulopathy following trauma, sixth edition (Rossaint et al., Critical Care 2023), open access",
+    "Holcomb JB et al. (PROPPR), JAMA 2015; CRASH-2 collaborators, Lancet 2010; WOMAN trial collaborators, Lancet 2017; Devereaux PJ et al. (POISE-3), N Engl J Med 2022",
+    "Association of Anaesthetists: Cell salvage for peri-operative blood conservation (2018) and Anaesthesia and peri-operative care for Jehovah's Witnesses and patients who refuse blood (2018)",
+    "Serious Hazards of Transfusion (SHOT) annual reports; Haemovigilance Programme of India reports",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on viscoelastic testing and on massive transfusion"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are the on-call consultant. A 28-year-old motorcyclist arrives in theatre for laparotomy with a blood pressure of 70/40 mmHg, heart rate 140/min and a positive FAST. How will you manage resuscitation and transfusion?",
+      "framework": "Damage control resuscitation: declare, organise the team, haemorrhage control, haemostatic resuscitation with ratios, adjuncts, monitoring and end points.",
+      "answer": [
+        "I activate the massive haemorrhage protocol with one call, allocate roles (airway, lines and rapid infuser, runner, scribe) and tell the blood bank I need the first pack of red cells and plasma immediately, group O until group-specific is ready.",
+        "Surgery is the resuscitation: I do not delay incision for lines. Rapid sequence induction with a reduced dose of ketamine and a relaxant, with the surgeon scrubbed and ready, because induction may precipitate arrest.",
+        "Two large-bore lines or a rapid infusion catheter, warmed fluids through a rapid infuser, arterial line when possible; minimal crystalloid.",
+        "Permissive hypotension with a systolic of 80-90 mmHg until the surgeon has control, provided there is no severe head injury.",
+        "Transfuse red cells and plasma from the outset at a ratio of at least 1 plasma to 2 red cells, moving towards 1:1, with platelets in each pack; give cryoprecipitate or fibrinogen concentrate early if fibrinogen is below 1.5 g/L or the FIBTEM is low.",
+        "Tranexamic acid 1 g over 10 minutes then 1 g over 8 hours if within 3 hours of injury; calcium chloride 10 mL of 10% guided by ionised calcium; forced-air warming and warm theatre.",
+        "Send baseline gas, counts, coagulation and TEG/ROTEM and repeat every 30 minutes; change from ratio-based to goal-directed therapy as results arrive.",
+        "Agree damage-control surgery with the surgeon if he remains acidotic, cold and coagulopathic; transfer to ICU ventilated; stand down the protocol and debrief."
+      ],
+      "pitfalls": [
+        "Litres of crystalloid before blood",
+        "Waiting for laboratory results before giving plasma",
+        "Forgetting calcium and temperature"
+      ],
+      "followups": [
+        "What did PROPPR show?",
+        "What would change if he also had a severe head injury?",
+        "What if the blood bank has only whole blood?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Here is a ROTEM from a bleeding patient during liver resection: EXTEM CT is normal, EXTEM A5 is low, FIBTEM A5 is 4 mm, maximum lysis is normal. How do you interpret and treat it?",
+      "framework": "Read the trace in order: initiation, strength, fibrinogen contribution, lysis; then give the targeted product.",
+      "answer": [
+        "A normal EXTEM clotting time tells me that thrombin generation through the extrinsic pathway is adequate, so plasma or PCC is not the priority.",
+        "A low EXTEM A5 indicates reduced clot firmness, which can be due to fibrinogen, platelets or both.",
+        "The FIBTEM channel inhibits platelets with cytochalasin D, so it isolates the fibrin contribution; an A5 of 4 mm is clearly low, so fibrinogen deficiency is the dominant problem.",
+        "Normal maximum lysis excludes significant hyperfibrinolysis, though I would still give tranexamic acid in ongoing major bleeding if not already given.",
+        "Treatment: fibrinogen concentrate 3-4 g or two pools (10 units) of cryoprecipitate, then repeat the test in 10-15 minutes.",
+        "If EXTEM amplitude remains low once FIBTEM has normalised, I give platelets.",
+        "Alongside this I correct temperature, calcium and pH, and ask whether the bleeding is surgical."
+      ],
+      "pitfalls": [
+        "Giving platelets and FFP reflexly for 'low clot strength'",
+        "Not knowing what FIBTEM measures"
+      ],
+      "followups": [
+        "What are the TEG equivalents of these parameters?",
+        "What can viscoelastic tests not detect?",
+        "What is the evidence that viscoelastic-guided therapy improves outcomes?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 45-year-old Jehovah's Witness with a haemoglobin of 9.5 g/dL is scheduled for abdominal myomectomy for large fibroids. How will you approach her care?",
+      "framework": "Consent and documentation, pre-operative optimisation, intraoperative conservation, postoperative care, the limit of what you will do.",
+      "answer": [
+        "I see her early in the pre-anaesthetic clinic, on her own for part of the consultation, to confirm that the refusal is her informed and voluntary decision, and I explain plainly the risk of death from haemorrhage.",
+        "I go through a specific checklist and document which items she accepts: red cells, plasma, platelets (usually refused); albumin, clotting factor concentrates, fibrinogen, cell salvage in continuity, haemodilution, erythropoietin (individual choice). I file her advance directive and make sure the whole team knows.",
+        "This is elective surgery, so I postpone until she is optimised: investigate the anaemia, give intravenous iron with or without erythropoietin, treat menorrhagia with tranexamic acid or GnRH analogue with the gynaecologist, aiming for a haemoglobin above 13 g/dL.",
+        "Plan surgery with the most experienced surgeon, consider pre-operative uterine artery embolisation, tourniquet or vasopressin infiltration to the myometrium, and agree in advance the threshold for hysterectomy.",
+        "Intraoperatively: tranexamic acid, cell salvage set up as a closed continuous circuit if she accepts, normothermia, controlled blood pressure, careful positioning, minimal blood sampling, viscoelastic testing.",
+        "Postoperatively: high-dependency monitoring, early return to theatre for bleeding, oxygen, iron and erythropoietin, tolerance of low haemoglobin, thromboprophylaxis balanced against bleeding.",
+        "I will not transfuse against her wishes even in extremis; if a colleague cannot accept that, the case is reassigned before, not during, the emergency."
+      ],
+      "pitfalls": [
+        "Assuming all Witnesses refuse the same things",
+        "Planning to transfuse 'if it becomes life-threatening'",
+        "Proceeding without optimising anaemia in an elective case"
+      ],
+      "followups": [
+        "What is the legal position in India on refusal of treatment and advance directives?",
+        "What would you do for the 10-year-old child of Witness parents with a ruptured spleen?",
+        "How does acute normovolaemic haemodilution work?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Forty minutes into the second unit of red cells during a hip replacement under general anaesthesia, the patient becomes hypotensive, the airway pressure rises and you notice oozing from the wound and dark urine in the catheter bag. What is your diagnosis and management?",
+      "framework": "Name the most dangerous diagnosis, stop the transfusion, resuscitate, investigate, report.",
+      "answer": [
+        "Hypotension, bleeding and haemoglobinuria during transfusion under anaesthesia is an acute haemolytic transfusion reaction from ABO incompatibility until proved otherwise; anaphylaxis and bacterial contamination are the differentials.",
+        "Stop the transfusion immediately, disconnect the giving set and keep the cannula open with saline through a new set.",
+        "Check the patient identity band against the unit and compatibility label; if there has been a mix-up, another patient may be at risk, so alert the blood bank at once.",
+        "Support: 100% oxygen, fluids and vasopressors, adrenaline if anaphylaxis is likely; maintain urine output above 1 mL/kg/h with fluids and consider diuretic; treat hyperkalaemia.",
+        "Send the unit and giving set back with fresh patient samples: repeat group and crossmatch, direct antiglobulin test, full blood count, coagulation and fibrinogen, haemolysis markers, renal function, blood cultures; urine for haemoglobin.",
+        "Manage DIC with components guided by tests; inform the surgeon and expedite the end of surgery; arrange ICU care.",
+        "Document, disclose to the patient and family, and report to the hospital transfusion committee and the Haemovigilance Programme of India; participate in the root cause analysis."
+      ],
+      "pitfalls": [
+        "Slowing rather than stopping the transfusion",
+        "Not checking whether another patient received the wrong unit",
+        "Discarding the bag"
+      ],
+      "followups": [
+        "How would TRALI have presented?",
+        "What bedside checks prevent this?",
+        "Why is ABO incompatibility so dangerous compared with Rh?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you establish a patient blood management programme in this institute?",
+      "framework": "Leadership and committee, the three pillars translated into services, data and audit.",
+      "answer": [
+        "Constitute or strengthen the hospital transfusion committee with anaesthesia, surgery, haematology, transfusion medicine, obstetrics, nursing and administration, and obtain the director's mandate.",
+        "Pillar one: an anaemia pathway in the pre-anaesthetic clinic, with haemoglobin and ferritin at listing for major surgery, an intravenous iron day-care service and criteria for deferring elective surgery.",
+        "Pillar two: tranexamic acid protocols for arthroplasty, spine, cardiac, trauma and obstetric haemorrhage; cell salvage for selected lists; point-of-care haemoglobin and viscoelastic testing; a written massive haemorrhage protocol with drills.",
+        "Pillar three: restrictive thresholds embedded in the request form, a single-unit policy, and education of residents and surgeons.",
+        "Blood ordering: a maximum surgical blood ordering schedule based on local usage, and group-and-save instead of crossmatch where the transfusion probability is low.",
+        "Audit and feedback: crossmatch-to-transfusion ratio, units per procedure, pre-transfusion haemoglobin, wastage and reaction reports to the Haemovigilance Programme; present the data every six months."
+      ],
+      "pitfalls": [
+        "Describing only intraoperative techniques",
+        "No measurable indicators"
+      ],
+      "followups": [
+        "What is an acceptable crossmatch-to-transfusion ratio?",
+        "How would you justify the cost of intravenous iron and cell salvage?",
+        "What resistance do you expect and how would you handle it?"
+      ]
+    }
+  ]
+}
