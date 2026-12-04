@@ -1,0 +1,264 @@
+{
+  "id": "clinical-ponv-temperature",
+  "domain": "clinical",
+  "order": 24,
+  "title": "PONV and perioperative temperature management",
+  "priority": "must",
+  "summary": "Risk-stratify and prescribe multimodal PONV prophylaxis according to the current (fifth, 2025) consensus guidelines, and explain the mechanisms, consequences and prevention of inadvertent perioperative hypothermia with the evidence including PROTECT.",
+  "highYield": [
+    "Apfel simplified score (adults): **female sex, non-smoker, history of PONV or motion sickness, postoperative opioids**. With 0, 1, 2, 3 and 4 factors the risk is about 10%, 20%, 40%, 60% and 80%.",
+    "Other adult risk factors: younger age (under 50), volatile anaesthetics and nitrous oxide, longer anaesthesia, and certain surgery (cholecystectomy, laparoscopic, gynaecological, bariatric).",
+    "Children (Eberhart POVOC score): surgery 30 minutes or longer, age 3 years or older, strabismus surgery, history of POV in the child or PONV in a first-degree relative.",
+    "Fourth Consensus Guidelines (Gan 2020): adults with 1-2 risk factors receive two agents; more than 2 risk factors receive three to four. The **Fifth Consensus Guidelines (Gan and colleagues, Anesthesia and Analgesia, published online November 2025)** go further: **two prophylactic interventions for adults at any level of risk**, three to four for three or more risk factors, together with baseline risk reduction.",
+    "Each antiemetic intervention reduces relative risk by about a quarter and effects are additive (IMPACT trial, Apfel 2004); TIVA with propofol has a similar effect to one antiemetic.",
+    "Standard adult doses: ondansetron 4 mg IV at end of surgery; dexamethasone 4-8 mg IV at induction; droperidol 0.625-1.25 mg IV; aprepitant 40 mg orally before induction; palonosetron 0.075 mg IV; scopolamine patch the evening before or 2 hours before surgery.",
+    "Rescue: use a drug of a **different class** from the prophylaxis; repeating a 5-HT3 antagonist within 6 hours gives no extra benefit.",
+    "Inadvertent perioperative hypothermia = core temperature **below 36 degrees C**. Three phases under general anaesthesia: rapid **redistribution** in the first hour (1-1.5 degrees C), slower linear fall, then plateau.",
+    "Consequences classically attributed to mild hypothermia: wound infection, coagulopathy and blood loss, cardiac events, prolonged drug action, shivering and delayed recovery. The **PROTECT trial (Lancet 2022)** found no difference in cardiac events, infection or transfusion between targets of 37 degrees C and 35.5 degrees C.",
+    "NICE CG65: measure temperature before induction and every 30 minutes; do not induce if below 36 degrees C unless urgent; warm fluids above 500 mL and all blood; forced-air warming from induction for cases over 30 minutes or higher-risk patients."
+  ],
+  "deep": [
+    {
+      "h": "Physiology of nausea and vomiting",
+      "list": [
+        "The vomiting centre (nucleus tractus solitarius and adjacent medullary nuclei) receives input from the **chemoreceptor trigger zone** in the area postrema (outside the blood-brain barrier; D2, 5-HT3, NK1, opioid receptors), the **vagus** from gut enterochromaffin cells (5-HT3), the **vestibular system** (H1, muscarinic M1), and the **cortex**.",
+        "This receptor map explains drug classes: 5-HT3 antagonists, D2 antagonists (droperidol, haloperidol, metoclopramide, amisulpride), NK1 antagonists (aprepitant, fosaprepitant), antihistamines (dimenhydrinate, cyclizine, promethazine), anticholinergics (scopolamine), and corticosteroids (mechanism uncertain).",
+        "Why it matters: PONV is among the outcomes patients most want to avoid; it causes unplanned admission after day surgery, wound dehiscence, aspiration, raised intraocular and intracranial pressure, and delays feeding and discharge. Untreated incidence is about 30% overall and up to 80% in high-risk patients.",
+        "Post-discharge nausea and vomiting affects a third or more of day-surgery patients; long-acting agents (dexamethasone, palonosetron, aprepitant, scopolamine patch) and take-home antiemetics address it."
+      ]
+    },
+    {
+      "h": "Risk assessment and what the consensus guidelines say",
+      "table": {
+        "head": ["Step", "Fourth consensus (2020)", "Fifth consensus (2025)"],
+        "rows": [
+          ["Identify risk", "Apfel or Koivuranta score in adults; POVOC in children", "Retained, with updated risk factor evidence"],
+          ["Reduce baseline risk", "Regional rather than general anaesthesia, propofol TIVA, avoid nitrous oxide (especially beyond an hour) and volatiles, minimise opioids with multimodal analgesia, adequate hydration, sugammadex rather than neostigmine", "Retained and emphasised as part of every pathway"],
+          ["Adults: prophylaxis", "1-2 risk factors: two agents. More than 2: three to four agents", "Two interventions for adults at any risk; three or more risk factors: three to four agents plus maximal baseline risk reduction"],
+          ["Children: prophylaxis", "Low risk: none or one agent; medium: two agents (5-HT3 antagonist plus dexamethasone); high: two agents plus TIVA", "No risk factors: one agent; one or two risk factors: two agents; three or more: two agents with maximal baseline risk reduction (evidence does not clearly support adding a third drug)"],
+          ["Rescue", "Different class from prophylaxis", "Unchanged principle"],
+          ["System", "Embed multimodal prophylaxis in enhanced recovery pathways and audit compliance", "Retained; additional sections on pharmacoeconomics and a research agenda that includes GLP-1 receptor agonists"]
+        ]
+      },
+      "p": [
+        "The drift over successive editions has been away from a purely risk-score-driven approach towards liberal multimodal prophylaxis, because the drugs are cheap, safe and generic, risk scores discriminate only moderately, and under-treatment is far more common than harm from over-treatment."
+      ]
+    },
+    {
+      "h": "Antiemetic drugs",
+      "table": {
+        "head": ["Drug", "Adult prophylactic dose and timing", "Notes"],
+        "rows": [
+          ["Ondansetron", "4 mg IV at end of surgery (children 0.05-0.1 mg/kg, maximum 4 mg)", "Headache, constipation, QT prolongation; more anti-vomiting than anti-nausea"],
+          ["Granisetron / Palonosetron", "Granisetron 0.35-3 mg IV at end; palonosetron 0.075 mg IV at induction", "Palonosetron has a half-life of about 40 hours and little QT effect: useful for post-discharge nausea"],
+          ["Dexamethasone", "4-8 mg IV at induction (children 0.15 mg/kg, maximum 5 mg)", "Slow onset; also improves analgesia and recovery quality. Transient rise in glucose. PADDI (2021): 8 mg did not increase surgical site infection, including in diabetics. Perineal burning if injected awake"],
+          ["Droperidol / Haloperidol", "Droperidol 0.625-1.25 mg IV at end; haloperidol 0.5-2 mg IV or IM", "Sedation, extrapyramidal effects, QT prolongation (no more than ondansetron at these doses); avoid in Parkinson's disease"],
+          ["Amisulpride", "5 mg IV prophylaxis; 10 mg rescue", "Dopamine antagonist with minimal QT effect; limited availability"],
+          ["Aprepitant / Fosaprepitant", "Aprepitant 40 mg orally 1-3 hours before induction; fosaprepitant 150 mg IV", "Most effective single class for vomiting; long acting; reduces efficacy of hormonal contraception for a month"],
+          ["Metoclopramide", "10 mg IV has weak efficacy; 25-50 mg is effective with more dyskinesia", "Prokinetic; avoid in bowel obstruction and Parkinson's disease"],
+          ["Scopolamine patch", "Applied evening before or 2 hours before surgery", "Dry mouth, visual disturbance, confusion in the elderly; not marketed widely in India"],
+          ["Antihistamines", "Dimenhydrinate 1 mg/kg IV; promethazine 6.25-12.5 mg IV", "Sedation; promethazine causes tissue injury on extravasation"],
+          ["Others", "Propofol 20 mg rescue in recovery (brief), midazolam at end of surgery, P6 acupoint stimulation, isopropyl alcohol inhalation for rescue", "Adjuncts with modest evidence"]
+        ]
+      },
+      "list": [
+        "A widely used Indian generic triple regimen for a high-risk adult: dexamethasone at induction, ondansetron at the end, plus propofol TIVA or a dopamine antagonist; add aprepitant for very high risk or where vomiting is dangerous (intracranial, upper gastrointestinal, jaw wiring).",
+        "QT: the combination of ondansetron and droperidol does not prolong QT more than either alone at antiemetic doses, but avoid stacking QT-prolonging drugs in patients with long QT syndrome."
+      ]
+    },
+    {
+      "h": "Thermoregulation under anaesthesia",
+      "p": [
+        "Core temperature is normally regulated within an interthreshold range of only about 0.2-0.4 degrees C between sweating and vasoconstriction. General anaesthesia widens this range roughly tenfold, to about 4 degrees C, by lowering the vasoconstriction and shivering thresholds and slightly raising the sweating threshold; the patient becomes poikilothermic within that range."
+      ],
+      "list": [
+        "**Phase 1, redistribution** (first hour): anaesthetic-induced vasodilatation lets heat flow from core to cooler periphery; core falls 1-1.5 degrees C with little net loss of body heat. Only pre-warming prevents it.",
+        "**Phase 2, linear** (next 2-3 hours): heat loss exceeds metabolic production. Routes: radiation (about 60%), convection (about 25%), evaporation (skin preparation, open cavities, airway) and conduction.",
+        "**Phase 3, plateau**: at about 34-35 degrees C vasoconstriction is re-triggered and core temperature stabilises.",
+        "**Neuraxial anaesthesia**: redistribution to the blocked limbs, loss of vasoconstriction and shivering below the block, and altered central perception so that the patient feels warm while cooling; temperature is often not monitored, so hypothermia is frequently missed.",
+        "High-risk groups: neonates and infants (large surface area, thin skin; non-shivering thermogenesis from brown fat is inhibited by anaesthesia), the elderly, low body weight, long open cavity surgery, burns, trauma, combined general and neuraxial anaesthesia, cold theatre."
+      ]
+    },
+    {
+      "h": "Consequences and the evidence, including PROTECT",
+      "list": [
+        "**Wound infection**: Kurz and Sessler (NEJM 1996) found a threefold increase in infection and longer stay after colorectal surgery with about 2 degrees C of hypothermia.",
+        "**Bleeding**: impaired platelet function and clotting enzyme activity; a meta-analysis (Rajagopalan 2008) estimated about 16% more blood loss and about 22% higher transfusion risk with even 1 degree C of hypothermia.",
+        "**Cardiac**: Frank and colleagues (JAMA 1997) showed more morbid cardiac events in high-risk patients allowed to become hypothermic.",
+        "**Pharmacology**: prolonged action of neuromuscular blockers (vecuronium duration roughly doubles with a 2 degree C fall), reduced MAC, slower drug metabolism, delayed emergence and longer recovery stay.",
+        "**Patient experience**: thermal discomfort and shivering, which can raise oxygen consumption substantially.",
+        "**PROTECT (Sessler and colleagues, Lancet 2022)**: about 5,000 patients having major non-cardiac surgery randomised to aggressive warming (target 37 degrees C) or routine care (target 35.5 degrees C). No difference in the composite of myocardial injury, arrest and death, nor in infection or transfusion. Interpretation: keeping patients at 35.5 degrees C or above appears sufficient; the older trials involved deeper hypothermia (about 34.5 degrees C). It does not justify abandoning warming.",
+        "**Therapeutic hypothermia** is distinct: deliberate cooling in cardiac and aortic surgery; in out-of-hospital arrest, TTM2 showed no benefit of 33 degrees C over normothermia with fever prevention."
+      ]
+    },
+    {
+      "h": "Monitoring and warming in practice",
+      "list": [
+        "**When to monitor**: all general anaesthetics over 30 minutes and neuraxial cases where temperature change is expected; mandatory capability under ISA and Association of Anaesthetists monitoring standards.",
+        "**Where**: true core sites are pulmonary artery, distal oesophagus, nasopharynx and tympanic membrane (contact thermistor); bladder and rectum lag during rapid change; zero-heat-flux forehead sensors are accurate and non-invasive; infrared tympanic and skin strips are unreliable.",
+        "**Pre-warming**: 10-30 minutes of forced air before induction reduces redistribution hypothermia.",
+        "**Intraoperative**: forced-air warming is the most effective widely available method; resistive heating mattresses and blankets, circulating water garments; warmed intravenous fluids (each litre of crystalloid at room temperature lowers adult core temperature by about 0.25 degrees C) and blood; warmed irrigation fluids at 38-40 degrees C; heat and moisture exchangers and low fresh gas flows; ambient theatre temperature at least 21 degrees C (higher for neonates and burns); cover exposed areas.",
+        "**Recovery**: measure on arrival and every 15 minutes; active warming until 36 degrees C before discharge to the ward.",
+        "**Shivering**: warm the patient; pethidine 25 mg IV is the most effective drug; alternatives are tramadol, clonidine, dexmedetomidine, ketamine, and ondansetron; magnesium has modest effect.",
+        "**Hazards of warming**: burns from hoses used without blankets ('hosing') or from warmed fluid bags against skin, over-warming in infants, and contamination concerns with heater-cooler units in cardiac surgery."
+      ]
+    },
+    {
+      "h": "Perioperative hyperthermia",
+      "list": [
+        "Definition: core temperature above 38 degrees C. Hyperthermia is a rise in temperature without change in set point (excess production or impaired loss); fever is a raised hypothalamic set point mediated by pyrogens.",
+        "Causes: excessive warming or drapes (especially children and in hot climates without air-conditioning), sepsis and bacteraemia from manipulation of infected tissue, transfusion reaction, drug reactions, malignant hyperthermia, thyroid storm, phaeochromocytoma, neuroleptic malignant syndrome, serotonin syndrome, anticholinergic toxicity (atropine in children), hypothalamic injury, hyperthermic intraperitoneal chemotherapy, and atropine-induced anhidrosis.",
+        "Approach: confirm with a core measurement, check end-tidal CO2 and heart rate trend for hypermetabolism, stop active warming and uncover, review drugs and blood products, send blood gas and potassium, and treat the cause; cool actively above about 39 degrees C.",
+        "In India, summer theatre temperatures and power failures make iatrogenic hyperthermia in small children a practical risk; it is the commonest explanation but must be a diagnosis after MH and sepsis have been considered."
+      ]
+    }
+  ],
+  "pearls": [
+    "State that the fifth consensus guidelines exist (2025) and that the key change is two-agent prophylaxis for all adults; many candidates will still quote 2020.",
+    "Ondansetron is given at the end of surgery and dexamethasone at induction: timing questions are common.",
+    "If ondansetron prophylaxis fails, do not repeat it within 6 hours; give a dopamine antagonist or another class.",
+    "Redistribution hypothermia is internal heat transfer, not heat loss: only pre-warming or vasoconstriction prevents it.",
+    "Quote PROTECT accurately: 35.5 versus 37 degrees C showed no difference; it did not test 34 degrees C."
+  ],
+  "guidelines": [
+    { "name": "Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary (Gan et al., Anesthesia and Analgesia)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41237407/" },
+    { "name": "Fifth Consensus Guidelines for the Management of PONV: full report (supplementary PDF)", "year": "2025", "url": "https://cdn-links.lww.com/permalink/aa/f/aa_1_1_2025_11_24_cd_1_sdc1.pdf" },
+    { "name": "Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting (Gan et al.)", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32467512/" },
+    { "name": "NICE CG65: Hypothermia: prevention and management in adults having surgery", "year": "2008, updated 2016", "url": "https://www.nice.org.uk/guidance/cg65" }
+  ],
+  "videos": [
+    { "title": "PONV consensus guidelines and multimodal prophylaxis", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PONV+consensus+guidelines+multimodal+prophylaxis+Apfel+score+lecture", "kind": "search" },
+    { "title": "Perioperative thermoregulation and hypothermia (Sessler)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+thermoregulation+hypothermia+Sessler+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "NYSORA education news summary: Fifth consensus guidelines reshape prevention and treatment of postoperative nausea and vomiting (open access)",
+    "Apfel CC et al. A factorial trial of six interventions for the prevention of postoperative nausea and vomiting (IMPACT). N Engl J Med 2004",
+    "Sessler DI. Perioperative thermoregulation and heat balance. Lancet 2016; and Sessler DI et al. (PROTECT), Lancet 2022",
+    "Miller's Anesthesia, chapters on Postoperative Nausea and Vomiting and on Temperature Regulation and Monitoring",
+    "NICE CG65 full guideline on NCBI Bookshelf",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on PONV and on perioperative hypothermia"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 32-year-old non-smoking woman with a history of severe vomiting after a previous anaesthetic is listed for day-care laparoscopic cholecystectomy. What is your antiemetic strategy?",
+      "framework": "Score the risk, reduce baseline risk, multimodal prophylaxis by class with doses and timing, rescue and discharge plan.",
+      "answer": [
+        "Her Apfel score is at least 3, and 4 if she receives postoperative opioids, giving a risk of 60-80%; the surgery itself adds risk. She needs maximal baseline risk reduction and three or four prophylactic interventions.",
+        "Baseline: propofol TIVA with air-oxygen, no nitrous oxide; opioid-sparing analgesia with paracetamol, NSAID, port-site infiltration and low-pressure pneumoperitoneum; good hydration with 10-20 mL/kg crystalloid; sugammadex rather than neostigmine if available.",
+        "Pharmacological prophylaxis from different classes: dexamethasone 8 mg after induction, ondansetron 4 mg (or palonosetron 0.075 mg for longer cover) at the end, and oral aprepitant 40 mg before surgery or low-dose droperidol or haloperidol.",
+        "Rescue in recovery with a class not yet used, for example a dopamine antagonist or an antihistamine, and check for hypotension, pain and opioid excess as causes.",
+        "For discharge: because post-discharge nausea is likely, the long-acting agents are deliberate; give take-home ondansetron and written advice, and a telephone follow-up.",
+        "I document the regimen and its effect so that future anaesthetists can reuse or modify it.",
+        "This matches both the fourth and the 2025 fifth consensus recommendations for three or more risk factors."
+      ],
+      "pitfalls": [
+        "Single-agent ondansetron for a high-risk patient",
+        "Repeating ondansetron as rescue",
+        "Forgetting non-drug measures and post-discharge nausea"
+      ],
+      "followups": [
+        "What did the IMPACT trial show?",
+        "Any concerns about dexamethasone in a diabetic patient?",
+        "Which antiemetics prolong the QT interval?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is new in the management of PONV?",
+      "framework": "Latest guideline, how it differs from 2020, newer drugs and unresolved issues.",
+      "answer": [
+        "The Fifth Consensus Guidelines, led by Gan, were published online in Anesthesia and Analgesia in November 2025, updating the fourth edition of 2020.",
+        "The main change is a more liberal default: two prophylactic interventions for adults at any risk, and three to four agents with maximal baseline risk reduction for those with three or more risk factors.",
+        "For children: one agent even without risk factors, two agents for one or two risk factors, and for three or more, two agents plus maximal risk reduction, because evidence for a third drug is weak.",
+        "The guidelines update the evidence on combinations, including NK1 antagonists with 5-HT3 antagonists or dexamethasone, on post-discharge nausea, on pharmacoeconomics, and they place multimodal prophylaxis within enhanced recovery pathways.",
+        "Newer or re-emphasised agents: palonosetron, aprepitant and fosaprepitant, and amisulpride for prophylaxis and rescue; evidence from PADDI supports the safety of dexamethasone with respect to infection.",
+        "Open questions flagged for research include the effect of GLP-1 receptor agonists on PONV and aspiration risk, and equity of access to prophylaxis.",
+        "For our department the practical step is a default two-drug protocol built into the anaesthetic record, with escalation by risk score."
+      ],
+      "pitfalls": [
+        "Not knowing a fifth edition exists",
+        "Inventing details beyond what the guideline says"
+      ],
+      "followups": [
+        "Is risk scoring now redundant?",
+        "Why give prophylaxis to a low-risk patient?",
+        "How would you audit PONV in day surgery?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe how core temperature changes during general anaesthesia and why.",
+      "framework": "Normal control, effect of anaesthesia on thresholds, the three phases with mechanisms, and how each is prevented.",
+      "answer": [
+        "Normally the hypothalamus keeps core temperature within an interthreshold range of a few tenths of a degree, using behaviour, vasoconstriction, shivering, non-shivering thermogenesis and sweating.",
+        "General anaesthetics lower the thresholds for vasoconstriction and shivering by 2-3 degrees and raise the sweating threshold slightly, widening the interthreshold range to about 4 degrees C; behavioural responses are abolished.",
+        "Phase one, in the first hour: vasodilatation redistributes heat from the core to the cooler periphery and core temperature falls by 1 to 1.5 degrees C, with almost no change in total body heat.",
+        "Phase two, over the next two to three hours: a slower linear fall because heat loss by radiation, convection, evaporation and conduction exceeds the reduced metabolic heat production.",
+        "Phase three: a plateau once core temperature reaches the new vasoconstriction threshold, around 34-35 degrees C, when peripheral constriction retains metabolic heat in the core.",
+        "Prevention is phase-specific: pre-warming for redistribution; forced-air warming, warmed fluids and reducing exposure for the linear phase.",
+        "With neuraxial anaesthesia the plateau may not occur because vasoconstriction is blocked in the lower body, so major cases under combined anaesthesia are at highest risk."
+      ],
+      "pitfalls": [
+        "Describing redistribution as heat loss to the environment",
+        "Not mentioning the interthreshold range"
+      ],
+      "followups": [
+        "Which is the largest route of heat loss in theatre?",
+        "How do neonates differ?",
+        "Where would you measure temperature and why?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "After the PROTECT trial, do we still need to warm patients actively?",
+      "framework": "Summarise the trial precisely, interpret what it does and does not show, give your practice.",
+      "answer": [
+        "PROTECT randomised about 5,000 adults having major non-cardiac surgery to aggressive warming to 37 degrees C, including pre-warming, or routine thermal management to 35.5 degrees C.",
+        "There was no difference in the primary composite of myocardial injury, non-fatal cardiac arrest and mortality, and none in surgical site infection, transfusion or length of stay.",
+        "So the trial shows that 35.5 degrees C is as safe as 37 degrees C for those outcomes; it does not show that hypothermia is harmless, because the comparator group was still warmed and was not allowed to fall to 34-34.5 degrees C as in the trials of the 1990s.",
+        "Outcomes it did not address remain relevant: thermal comfort and shivering, drug metabolism and emergence, and coagulation in bleeding patients.",
+        "My practice is therefore unchanged in principle: monitor temperature, warm actively for operations over 30 minutes and for vulnerable patients, and aim for at least 35.5-36 degrees C; I would not delay or extend anaesthesia or use extra devices to chase 37 degrees C.",
+        "It also reassures us when resources are limited: a single forced-air device and warmed fluids used consistently are sufficient.",
+        "Guidelines such as NICE CG65 still set a 36 degrees C threshold and I would follow institutional policy while being aware of the newer evidence."
+      ],
+      "pitfalls": [
+        "Saying PROTECT proves warming is unnecessary",
+        "Not knowing the two temperature targets"
+      ],
+      "followups": [
+        "What did the Kurz study show and how do you reconcile it?",
+        "Which patients would you pre-warm?",
+        "What are the hazards of forced-air warming?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 2-year-old is having a three-hour hypospadias repair under general anaesthesia with a caudal block. Ninety minutes in, the nasopharyngeal temperature is 38.6 degrees C and the heart rate is 160/min. How do you proceed?",
+      "framework": "Differentiate benign over-warming from hypermetabolic emergencies using CO2 and the clinical picture, then act.",
+      "answer": [
+        "I confirm the reading and probe position, then look at the trends: end-tidal CO2 and minute ventilation, heart rate, blood pressure and muscle tone.",
+        "The commonest cause in a draped toddler with a forced-air warmer and warm theatre is iatrogenic over-warming; atropine premedication reduces sweating and contributes.",
+        "The dangerous causes I must exclude are malignant hyperthermia, suggested by a rising end-tidal CO2 despite constant ventilation, rigidity and acidosis; and sepsis or a transfusion or drug reaction.",
+        "Immediate actions: turn off the warmer and remove covers, lower the ambient temperature, check that fluids are not being heated, ensure adequate depth and analgesia, and give maintenance fluid.",
+        "If end-tidal CO2 is stable and temperature starts to fall within minutes, I continue with close monitoring.",
+        "If CO2 is climbing or there is rigidity or arrhythmia, I treat as MH: stop sevoflurane, hyperventilate with 100% oxygen, call for help and dantrolene, take a blood gas, potassium and CK, and cool actively.",
+        "I record the event and explain it to the parents."
+      ],
+      "pitfalls": [
+        "Assuming over-warming without checking CO2 trend",
+        "Declaring MH on temperature alone and abandoning a stable case"
+      ],
+      "followups": [
+        "Why are infants prone to both hypothermia and hyperthermia?",
+        "What temperature monitoring site do you prefer in children?",
+        "How does a caudal affect thermoregulation?"
+      ]
+    }
+  ]
+}

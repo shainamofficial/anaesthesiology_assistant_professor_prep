@@ -1,0 +1,290 @@
+{
+  "id": "subspec-hepatobiliary-urology",
+  "domain": "subspec",
+  "order": 25,
+  "title": "Hepatobiliary, upper GI and urological surgery",
+  "priority": "must",
+  "summary": "Explain low central venous pressure anaesthesia for liver resection, the perioperative issues of Whipple's and oesophagectomy, TURP syndrome in full, the hazards of PCNL and laser surgery, and the physiology of cystectomy and HIPEC.",
+  "highYield": [
+    "Liver resection: keeping central venous pressure below about 5 mmHg during parenchymal transection reduces blood loss; restore volume once the specimen is out.",
+    "Pringle manoeuvre = hepatic inflow occlusion at the porta; usually intermittent (about 15 minutes on, 5 off). It reduces venous return modestly and raises afterload.",
+    "Post-hepatectomy coagulopathy peaks around days 2-3, which complicates epidural catheter removal; post-hepatectomy liver failure is flagged by the '50-50' criteria on day 5 (prothrombin index below 50%, bilirubin above 50 micromol/L).",
+    "**HeLiX** (JAMA 2024): tranexamic acid did not reduce transfusion in liver resection and increased complications.",
+    "Obstructive jaundice: vitamin K-responsive coagulopathy, renal vulnerability, sepsis risk, bradycardia and altered drug handling. Pre-operative biliary drainage before Whipple's is not routine (ERAS 2019).",
+    "**RELIEF** (NEJM 2018): restrictive ('zero-balance') fluid gave the same disability-free survival as liberal fluid but more acute kidney injury (8.6% vs 5.0%) after major abdominal surgery.",
+    "**TURP syndrome**: absorption of hypotonic, electrolyte-free irrigant (1.5% glycine) causing circulatory overload, dilutional hyponatraemia and glycine toxicity. Risk rises with resection over 60 minutes, bag height over 60 cm, large glands and open venous sinuses.",
+    "Severe symptomatic hyponatraemia: 3% saline 150 mL IV over 20 minutes, repeated to raise sodium by about 5 mmol/L and stop symptoms; then limit the rise to about 10 mmol/L in the first 24 hours.",
+    "PCNL: prone position, pleural injury with supracostal puncture, bleeding, sepsis, irrigant absorption and hypothermia. Laser lithotripsy: eye protection and an immobile patient.",
+    "HIPEC phase: core temperature rises, heart rate and cardiac output rise, SVR falls, with acidosis and electrolyte shifts; cisplatin needs a maintained urine output."
+  ],
+  "deep": [
+    {
+      "h": "Liver resection",
+      "p": [
+        "Blood loss and transfusion are the main determinants of morbidity. Most bleeding during transection comes from hepatic veins, whose pressure reflects central venous pressure, hence the low-CVP technique recommended by the ERAS Society guidelines for liver surgery (2022). The remnant must be adequate: roughly 20-25% of a normal liver, more after chemotherapy or with steatosis, and about 40% in cirrhosis."
+      ],
+      "list": [
+        "Assessment: Child-Pugh and MELD in chronic liver disease, portal hypertension (varices, platelet count), volume and quality of the future remnant, chemotherapy effects, cardiopulmonary reserve.",
+        "Achieving a low CVP: restrict maintenance fluid until transection is finished, slight head-up or reverse Trendelenburg tilt, low tidal volume with minimal PEEP, vasodilating anaesthetic, and if needed small doses of nitroglycerin or furosemide. Thoracic epidural or intrathecal morphine contribute through venodilatation.",
+        "Accept and treat the consequences: hypotension with vasopressor rather than fluid; vigilance for venous air embolism from open hepatic veins; oliguria is expected and renal injury has not been shown to increase when volume is restored promptly afterwards.",
+        "After the specimen is out, replace volume to euvolaemia using balanced crystalloid, albumin or blood as indicated.",
+        "Vascular control: Pringle manoeuvre; total vascular exclusion (inflow plus supra- and infrahepatic cava) for tumours involving the cava reduces venous return by half or more and needs volume loading and vasopressors.",
+        "Prepare for major haemorrhage: large-bore access, arterial line, rapid infuser, cell salvage (used with judgement in malignancy), warming and viscoelastic testing.",
+        "Drugs: avoid nothing absolutely, but expect prolonged action of drugs with hepatic clearance after major resection; paracetamol in reduced dose is acceptable; avoid NSAIDs when renal function or bleeding are concerns.",
+        "Analgesia: thoracic epidural gives excellent analgesia, but the post-operative rise in INR and fall in platelets can delay catheter removal. ERAS 2022 accepts epidural for open surgery and also supports intrathecal opioid, wound infusion catheters and fascial plane blocks as alternatives; laparoscopic resection needs multimodal analgesia only.",
+        "Post-operative: glucose (hypoglycaemia with a small remnant), phosphate (falls as the liver regenerates), lactate, coagulation, encephalopathy; thromboprophylaxis is still needed because the raised INR does not protect against thrombosis.",
+        "Hydatid cyst surgery, common in India, adds the risk of anaphylaxis on spillage."
+      ]
+    },
+    {
+      "h": "Pancreatic and biliary surgery, obstructive jaundice",
+      "list": [
+        "Pancreaticoduodenectomy is long, with three anastomoses and a morbidity of 30-50%: pancreatic fistula, delayed gastric emptying and post-pancreatectomy haemorrhage.",
+        "Patients are often jaundiced, malnourished, diabetic and have lost weight; some have had neoadjuvant chemotherapy.",
+        "Obstructive jaundice: malabsorption of vitamin K (give parenteral vitamin K and recheck INR), endotoxaemia with a vulnerable kidney (keep well hydrated, maintain perfusion pressure, avoid nephrotoxins), cholangitis and sepsis, bradycardia and blunted vasopressor response, pruritus, and reduced biliary excretion of drugs such as vecuronium and rocuronium.",
+        "ERAS Society pancreatoduodenectomy guideline (2019): pre-operative biliary drainage only for cholangitis, very high bilirubin (above 250 micromol/L) or neoadjuvant therapy; nutritional support for significant weight loss; avoid fluid overload; no routine nasogastric tube; early oral intake; glycaemic control; somatostatin analogues not routine.",
+        "Analgesia: thoracic epidural, or wound catheters and fascial plane blocks with intravenous patient-controlled opioid; epidural-related hypotension must be treated with vasopressor rather than large fluid volumes, which worsen anastomotic oedema.",
+        "Fluids: aim for near-zero balance with a modest positive margin, guided by stroke volume monitoring where available. RELIEF warns against being too restrictive; OPTIMISE II did not show fewer infections with cardiac-output-guided therapy.",
+        "Carcinoid and neuroendocrine tumours: octreotide cover; insulinoma: frequent glucose checks.",
+        "Laparoscopic cholecystectomy in cirrhosis: correct coagulopathy only for clinical bleeding, avoid hypotension, anticipate ascites and encephalopathy.",
+        "Oesophagectomy fluid strategy follows the same principle: enough to perfuse the conduit, never so much as to flood the lungs; vasopressors at euvolaemia are acceptable. Details are in the special thoracic topic."
+      ]
+    },
+    {
+      "h": "TURP and TURP syndrome",
+      "p": [
+        "Monopolar resection needs a non-conducting irrigant. Glycine 1.5% is transparent and non-haemolytic but hypo-osmolar (about 200-230 mOsm/L); sterile water gives the best view but causes haemolysis. Fluid is absorbed through opened prostatic venous sinuses and by extravasation through capsular perforations, at an average of 10-30 mL per minute of resection, and occasionally several litres."
+      ],
+      "table": {
+        "head": ["Component", "Mechanism", "Features"],
+        "rows": [
+          ["Circulatory overload", "Rapid intravascular volume expansion", "Hypertension and reflex bradycardia, pulmonary oedema, then hypotension as fluid shifts and the heart fails"],
+          ["Hyponatraemia and hypo-osmolality", "Dilution; cerebral oedema is driven by the fall in osmolality", "Restlessness, headache, nausea, confusion, seizures, coma. ECG: wide QRS, ST elevation, ventricular arrhythmia at very low sodium"],
+          ["Glycine and ammonia toxicity", "Glycine is an inhibitory neurotransmitter in retina and cord; it is metabolised to ammonia", "Transient blindness with preserved or sluggish pupillary reflexes, nausea, delayed awakening, encephalopathy"],
+          ["Haemolysis (water irrigant)", "Hypotonic lysis", "Haemoglobinuria, hyperkalaemia, renal injury"]
+        ]
+      },
+      "list": [
+        "Risk factors: resection time over 60 minutes, irrigation bag more than 60 cm above the patient, high intravesical pressure, large gland, inexperienced surgeon, capsular perforation, hypotension (low venous pressure favours absorption).",
+        "Spinal anaesthesia to about T10 allows early detection through mental state and lets the patient report perforation pain; it has not been shown to reduce mortality compared with general anaesthesia.",
+        "Suspected syndrome: tell the surgeon to coagulate bleeding points and stop; give oxygen and support airway and circulation; send sodium, osmolality, haemoglobin and gas; ECG.",
+        "Mild (sodium above about 120 mmol/L, minimal symptoms): fluid restriction, furosemide if overloaded, observe.",
+        "Severe symptoms (seizure, coma, cardiovascular compromise): hypertonic saline. The European hyponatraemia guideline (2014) advises 150 mL of 3% saline over 20 minutes, repeated until sodium has risen by about 5 mmol/L or symptoms resolve; thereafter limit the rise to about 10 mmol/L in the first 24 hours and 8 mmol/L per day afterwards. Acute hyponatraemia of a few hours carries a lower risk of osmotic demyelination than chronic hyponatraemia, but over-correction is still avoided.",
+        "Treat seizures with a benzodiazepine; intubate for coma or pulmonary oedema; manage in intensive care.",
+        "Prevention: limit resection time, keep the bag at 60 cm, low-pressure continuous-flow resectoscope, bipolar resection in saline, laser enucleation or vaporisation for large glands.",
+        "Bipolar TURP in saline removes the risk of hyponatraemia, not of fluid overload or hyperchloraemic acidosis."
+      ]
+    },
+    {
+      "h": "Other complications of endoscopic urology",
+      "list": [
+        "Bleeding: hard to measure in irrigant; prostatic urokinase promotes fibrinolysis; clot retention post-operatively.",
+        "Bladder perforation: extraperitoneal (commonest) gives periumbilical, inguinal or suprapubic pain and poor return of irrigant; intraperitoneal gives generalised abdominal pain, shoulder-tip pain, distension, pallor, sweating and hypotension. Under general anaesthesia it shows as unexplained hypotension or bradycardia and a tense abdomen.",
+        "Obturator reflex during resection of lateral bladder wall tumours causes violent thigh adduction and perforation: prevent with an obturator nerve block under spinal, or with full neuromuscular blockade under general anaesthesia.",
+        "Hypothermia from room-temperature irrigant; bacteraemia and sepsis (antibiotic prophylaxis; treat infected urine first); lithotomy position effects (reduced FRC, autotransfusion then hypotension on lowering the legs, common peroneal and other nerve injuries, compartment syndrome in long cases).",
+        "The elderly population brings ischaemic heart disease, anticoagulants, pacemakers and cognitive impairment: use bipolar diathermy or programme the device appropriately, and plan anticoagulant interruption with the surgeon.",
+        "Autonomic dysreflexia in patients with spinal cord injury above T6 during bladder distension: prevent with spinal or deep general anaesthesia."
+      ]
+    },
+    {
+      "h": "PCNL, lasers and stone surgery",
+      "list": [
+        "Percutaneous nephrolithotomy starts in lithotomy for ureteric catheterisation and then turns prone (or stays supine in modified positions). Stone disease is very common in India, so this is everyday work.",
+        "Prone position issues: tube security, eyes and face, brachial plexus, abdominal freedom for ventilation and venous return.",
+        "Anaesthetic choice: general anaesthesia with a tube is conventional; spinal or combined spinal-epidural is a recognised alternative for shorter cases, with studies reporting less pain and shorter stay; the level must reach about T6-T8.",
+        "Complications: bleeding needing transfusion or embolisation; pleural injury (pneumothorax, hydrothorax, particularly with punctures above the 12th rib), so watch airway pressure and saturation and get a chest film if in doubt; injury to colon, liver or spleen; sepsis from infected stones, which may present as post-operative shock and needs pre-operative urine culture and antibiotics; irrigant absorption or extravasation with abdominal distension; hypothermia; air embolism (rare).",
+        "Irrigant is normal saline, so absorption causes overload rather than hyponatraemia.",
+        "Analgesia: tract infiltration, intercostal, paravertebral or erector spinae plane block, with paracetamol; tubeless techniques hurt less.",
+        "Holmium:YAG laser lithotripsy (2100 nm, absorbed by water, shallow penetration): wavelength-specific eye protection for staff and patient, warning signs, and no sudden movement, because coughing or bucking with a ureteroscope or laser fibre in the ureter causes perforation. Use adequate depth with a supraglottic airway or tube, or spinal anaesthesia; brief apnoea or low tidal volumes may be requested during retrograde intrarenal surgery.",
+        "High intrarenal pressure during flexible ureteroscopy drives bacteria into the circulation: post-operative sepsis is the main serious complication.",
+        "Extracorporeal shock wave lithotripsy: sedation and analgesia usually suffice; shocks are timed to the R wave; contraindicated in pregnancy and uncorrected coagulopathy; pacemakers and defibrillators need checking."
+      ]
+    },
+    {
+      "h": "Radical cystectomy, renal surgery and robotic urology",
+      "list": [
+        "Radical cystectomy with urinary diversion is long, with blood loss and the highest complication rate in urology; ileus is the usual reason for delayed discharge.",
+        "ERAS Society cystectomy recommendations (2013): no mechanical bowel preparation, carbohydrate loading, thromboprophylaxis, epidural for open surgery, minimally invasive approach where possible, avoidance of fluid overload, no routine nasogastric tube, early feeding and mobilisation.",
+        "Fluid: urine output cannot be measured once the ureters are divided. A randomised trial (Wuethrich, Anesthesiology 2014) found fewer complications with restrictive crystalloid combined with a low-dose noradrenaline infusion.",
+        "Late metabolic effect of an ileal or colonic conduit: hyperchloraemic metabolic acidosis with hypokalaemia.",
+        "Robotic pelvic surgery (prostatectomy, cystectomy): steep Trendelenburg with pneumoperitoneum for hours raises intracranial and intraocular pressure, reduces FRC and compliance, causes facial and airway oedema, and risks brachial plexus injury, lower limb compartment syndrome and corneal abrasion. Secure everything, limit fluids until the anastomosis is done, check a cuff leak before extubation, and remember that the patient cannot be reached quickly once the robot is docked.",
+        "Nephrectomy: lateral 'kidney' position with the table broken reduces venous return; pneumothorax is possible; bleeding from renal vein or cava.",
+        "Renal cell carcinoma with caval thrombus: level determines strategy; extension above the diaphragm or into the right atrium may need bypass with or without circulatory arrest, with transoesophageal echocardiography to define the thrombus and detect embolisation. Avoid femoral and right internal jugular wires passing through thrombus.",
+        "Partial nephrectomy: warm ischaemia during hilar clamping is kept as short as possible; mannitol is traditional but unproven.",
+        "Paraneoplastic features of renal carcinoma: hypercalcaemia, polycythaemia or anaemia, hypertension, hepatic dysfunction."
+      ]
+    },
+    {
+      "h": "Cytoreductive surgery with HIPEC",
+      "p": [
+        "Cytoreduction for peritoneal surface malignancy (pseudomyxoma, colorectal, ovarian, gastric, mesothelioma) removes all visible disease, followed by perfusion of the abdomen with heated chemotherapy at about 41-43 C for 30-90 minutes by an open ('coliseum') or closed technique. Operations last many hours with large evaporative, ascitic and blood losses."
+      ],
+      "list": [
+        "Cytoreductive phase: major fluid and protein loss, bleeding and coagulopathy, hypothermia. Use arterial and central lines, cardiac output monitoring, warming, viscoelastic testing and albumin or blood products as needed.",
+        "Before HIPEC: stop active warming and allow the temperature to drift down a little.",
+        "During HIPEC: core temperature climbs (can exceed 39 C), with a hyperdynamic circulation (tachycardia, raised cardiac output, low systemic resistance), increased oxygen consumption and end-tidal CO2, raised intra-abdominal pressure in the closed technique (higher airway pressure, lower FRC, raised CVP), metabolic acidosis with rising lactate, and shifts in glucose and electrolytes.",
+        "Cool with cold intravenous fluids, cooling blankets and ice packs to neck and axillae; keep core temperature below about 39 C.",
+        "Drug-specific problems: cisplatin nephrotoxicity (maintain a generous urine output during and after perfusion, avoid nephrotoxins; magnesium wasting); oxaliplatin delivered in 5% dextrose (hyperglycaemia, hyponatraemia and lactic acidosis); mitomycin C (neutropenia later).",
+        "Coagulopathy and thrombocytopenia peak in the first days: check before removing an epidural catheter.",
+        "Analgesia: thoracic epidural is standard in many centres; alternatives are fascial plane catheters with patient-controlled opioid.",
+        "Staff safety: closed systems where possible, protective equipment, smoke evacuation, spill protocols.",
+        "ERAS Society guidelines for cytoreductive surgery with or without HIPEC (2020) cover prehabilitation, goal-directed fluid therapy, normothermia outside the perfusion phase and early feeding. Post-operative care is in intensive or high-dependency care, with attention to renal function, electrolytes and ongoing third-space losses."
+      ]
+    }
+  ],
+  "pearls": [
+    "During liver transection a sudden fall in end-tidal CO2 is air embolism: flood the field, level the table, 100% oxygen.",
+    "Under spinal for TURP, a patient who becomes restless or complains of visual disturbance has TURP syndrome until the sodium says otherwise; do not sedate them.",
+    "Shoulder-tip pain during TURP under spinal means intraperitoneal perforation.",
+    "It is the fall in osmolality, not the sodium figure alone, that produces cerebral oedema; glycine keeps osmolality partly up at first, so symptoms can worsen later as it is metabolised.",
+    "A rising airway pressure in a prone PCNL is hydrothorax or pneumothorax until excluded.",
+    "In HIPEC with cisplatin, the anaesthetist's job during perfusion is temperature, urine output and electrolytes."
+  ],
+  "guidelines": [
+    { "name": "ERAS Society guidelines library (liver surgery 2022; radical cystectomy 2013; oesophagectomy 2019)", "year": "2022", "url": "https://erassociety.org/guidelines/" },
+    { "name": "ERAS Society: Guidelines for Perioperative Care for Pancreatoduodenectomy, Recommendations 2019", "year": "2019", "url": "https://cris.maastrichtuniversity.nl/en/publications/guidelines-for-perioperative-care-for-pancreatoduodenectomy-enhan/" },
+    { "name": "ERAS Society: Guidelines for Perioperative Care in Cytoreductive Surgery with or without HIPEC", "year": "2020", "url": "https://repositoriosaludmadrid.es/bitstreams/ecfa6a9d-ea21-4f66-9a8e-68667b53711d/download" }
+  ],
+  "videos": [
+    { "title": "TURP syndrome: pathophysiology and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=TURP+syndrome+anaesthesia+pathophysiology+management", "kind": "search" },
+    { "title": "Low CVP anaesthesia for liver resection", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=low+CVP+anaesthesia+liver+resection", "kind": "search" },
+    { "title": "Anaesthesia for cytoreductive surgery and HIPEC", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+cytoreductive+surgery+HIPEC", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia and the hepatobiliary system and on anesthesia and the renal and genitourinary systems",
+    "Morgan & Mikhail's Clinical Anesthesiology: chapter on anesthesia for genitourinary surgery",
+    "Yao & Artusio's Anesthesiology: chapter on transurethral resection of the prostate",
+    "Hahn RG. Fluid absorption in endoscopic surgery. British Journal of Anaesthesia 2006",
+    "ERAS Society guidelines for liver surgery (2022), pancreatoduodenectomy (2019), cystectomy (2013) and CRS/HIPEC (2020)",
+    "RELIEF trial: Myles PS et al. NEJM 2018",
+    "BJA Education articles on anaesthesia for hepatic resection, for TURP and for HIPEC"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 72-year-old man is 50 minutes into a TURP under spinal anaesthesia when he becomes restless, says he cannot see properly and his heart rate falls to 45 with a pressure of 180/100. What is the diagnosis and what will you do?",
+      "framework": "Name the syndrome and its three mechanisms, immediate actions, investigations, graded treatment with numbers, prevention.",
+      "answer": [
+        "This is TURP syndrome: absorption of glycine irrigant causing volume overload, dilutional hyponatraemia and glycine toxicity, which explains the visual disturbance.",
+        "I tell the surgeon to stop resection, coagulate bleeding points and end the procedure, and I lower the irrigation bag.",
+        "I give oxygen, sit him slightly head-up if pressure allows, and avoid sedation because his mental state is my monitor.",
+        "I send urgent sodium, osmolality, haemoglobin and a blood gas, and record an ECG.",
+        "If he is overloaded with a sodium above about 120 mmol/L and mild symptoms, I restrict fluid and give furosemide.",
+        "If he has seizures, a falling conscious level or cardiovascular instability, I give 3% saline 150 mL over 20 minutes and repeat until symptoms improve or sodium has risen about 5 mmol/L, then slow down so the total rise is no more than about 10 mmol/L in 24 hours.",
+        "I treat seizures with a benzodiazepine, intubate if needed, and transfer him to intensive care with repeated sodium measurements.",
+        "For the future I would discuss bipolar resection in saline or laser enucleation for large glands and a time limit on monopolar resection."
+      ],
+      "pitfalls": [
+        "Sedating the restless patient.",
+        "Giving hypertonic saline for a number without symptoms, or correcting too fast.",
+        "Giving normal saline boluses to an overloaded patient."
+      ],
+      "followups": [
+        "Why does glycine cause visual disturbance?",
+        "What factors determine the volume of irrigant absorbed?",
+        "Does bipolar TURP eliminate TURP syndrome?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is low CVP anaesthesia for liver resection? How do you achieve it and what are the risks?",
+      "framework": "Rationale, methods, risks and how you mitigate them, what happens after transection, evidence.",
+      "answer": [
+        "Bleeding during parenchymal transection comes mainly from hepatic veins, whose pressure follows central venous pressure; keeping it below about 5 mmHg reduces blood loss and transfusion, and ERAS 2022 recommends it.",
+        "I achieve it mainly by fluid restriction until the specimen is out, with a slight head-up tilt, low tidal volumes and minimal PEEP.",
+        "Vasodilatation from the anaesthetic and from an epidural or intrathecal opioid helps; if the pressure is still high I use small doses of nitroglycerin or furosemide.",
+        "I maintain arterial pressure with a vasopressor rather than fluid.",
+        "The risks are hypotension and organ hypoperfusion, particularly renal, and venous air embolism through open hepatic veins; I watch end-tidal CO2 closely and keep the surgeon informed.",
+        "I must be able to reverse it immediately if there is haemorrhage, so large-bore access, a rapid infuser and blood are ready.",
+        "After transection I restore euvolaemia with balanced crystalloid, albumin or blood.",
+        "Many units now use stroke volume variation or the surgeon's view of the cava rather than a central line to judge the same end-point."
+      ],
+      "pitfalls": [
+        "Describing low CVP without acknowledging air embolism.",
+        "Continuing fluid restriction after the resection is finished."
+      ],
+      "followups": [
+        "What is the Pringle manoeuvre and what are its haemodynamic effects?",
+        "Would you place an epidural for a right hepatectomy?",
+        "How do you recognise post-hepatectomy liver failure?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a prone PCNL under general anaesthesia with an upper pole supracostal puncture, the peak airway pressure rises from 20 to 34 cmH2O and saturation falls to 91%. How do you proceed?",
+      "framework": "Structured differential for the prone patient, immediate checks, the procedure-specific causes, and definitive management.",
+      "answer": [
+        "I increase the oxygen to 100%, inform the surgeon and ventilate by hand to feel compliance.",
+        "I check the tube first: depth at the lips, kinking, secretions, endobronchial migration, which is common after turning prone.",
+        "I listen to both sides of the chest and look at the capnograph for bronchospasm.",
+        "The procedure-specific cause with a supracostal puncture is pleural injury: pneumothorax or hydrothorax from irrigant tracking into the chest.",
+        "I use lung ultrasound if available, or ask for fluoroscopy of the chest, which is already in the room.",
+        "If pleural fluid or air is confirmed, or the patient is deteriorating, I ask the surgeon to stop irrigation and an intercostal drain is inserted.",
+        "I also consider abdominal distension from extravasated irrigant, and fluid overload.",
+        "Once stable we decide whether to continue; post-operatively he needs a chest radiograph and monitoring for sepsis and bleeding."
+      ],
+      "pitfalls": [
+        "Assuming bronchospasm and giving salbutamol without checking the tube and the pleura.",
+        "Not using the imaging already in theatre."
+      ],
+      "followups": [
+        "What are the other major complications of PCNL?",
+        "Would you do PCNL under spinal anaesthesia?",
+        "How would you manage cardiac arrest in the prone position?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are anaesthetising a 55-year-old woman for cytoreductive surgery with cisplatin HIPEC for ovarian cancer. What happens physiologically during the HIPEC phase and how do you manage it?",
+      "framework": "Before, during and after perfusion; temperature, circulation, metabolic, renal and drug-specific issues.",
+      "answer": [
+        "By the time perfusion starts she has had hours of surgery with large fluid and protein losses, so I first make sure she is euvolaemic with acceptable haemoglobin, coagulation and electrolytes.",
+        "Before perfusion I stop warming and let her temperature fall slightly.",
+        "During perfusion at 41-43 C her core temperature rises, heart rate and cardiac output increase, and systemic resistance falls; oxygen consumption and CO2 production rise.",
+        "I increase ventilation, give fluid and vasopressor guided by cardiac output monitoring, and cool her with cold fluids and surface cooling to keep core temperature below about 39 C.",
+        "With a closed abdomen the raised intra-abdominal pressure increases airway pressure and CVP, so I adjust ventilation.",
+        "Cisplatin is nephrotoxic: I maintain a brisk urine output through the perfusion and for hours afterwards, avoid nephrotoxic drugs, and replace magnesium and potassium.",
+        "I check gases, lactate, glucose and electrolytes every 15-30 minutes.",
+        "Afterwards she goes to intensive care; I check platelets and coagulation before any epidural catheter manipulation and watch renal function closely."
+      ],
+      "pitfalls": [
+        "Continuing forced-air warming into the perfusion phase.",
+        "Ignoring urine output with cisplatin.",
+        "Not mentioning staff safety with cytotoxic agents."
+      ],
+      "followups": [
+        "How does oxaliplatin HIPEC differ metabolically?",
+        "What is your fluid strategy during the cytoreductive phase?",
+        "What are the occupational hazards and precautions?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What is your perioperative fluid strategy for major abdominal surgery such as a Whipple's procedure?",
+      "framework": "History of the debate, key trials, your practical regimen, and monitoring.",
+      "answer": [
+        "Practice swung from liberal regimens, which caused oedema, ileus and anastomotic problems, to restrictive regimens under enhanced recovery.",
+        "RELIEF then showed that a restrictive, zero-balance regimen gave no better disability-free survival than a liberal one and caused more acute kidney injury.",
+        "So I aim for a moderately liberal approach: a balanced crystalloid at a few mL/kg/h, replacing losses, ending the day one to two litres positive.",
+        "I treat anaesthesia- or epidural-related vasodilatation with a vasopressor, not with fluid.",
+        "I use stroke volume or pulse pressure variation to decide whether a bolus is likely to help, while recognising that OPTIMISE II did not show an outcome benefit from protocolised cardiac output-guided therapy.",
+        "I prefer balanced solutions to saline, reserve albumin and blood for defined indications, and avoid starch.",
+        "Post-operatively I stop intravenous fluid as soon as the patient drinks, and I watch urine output, creatinine and weight."
+      ],
+      "pitfalls": [
+        "Quoting 'restrictive is best' without RELIEF.",
+        "Chasing urine output with fluid boluses intraoperatively."
+      ],
+      "followups": [
+        "What are the limitations of pulse pressure variation?",
+        "Why avoid normal saline in large volumes?",
+        "How does your strategy change for oesophagectomy?"
+      ]
+    }
+  ]
+}

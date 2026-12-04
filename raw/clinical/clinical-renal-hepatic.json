@@ -1,0 +1,281 @@
+{
+  "id": "clinical-renal-hepatic",
+  "domain": "clinical",
+  "order": 8,
+  "title": "Renal and hepatic disease: CKD, dialysis, AKI prevention, cirrhosis and obstructive jaundice",
+  "priority": "must",
+  "summary": "Stage the organ failure, know which drugs and fluids are safe, time dialysis correctly, prevent perioperative AKI with measures that actually work, risk-stratify cirrhosis with Child-Pugh and MELD, and understand why the INR does not predict bleeding in liver disease.",
+  "highYield": [
+    "**AKI (KDIGO)**: rise in creatinine of 0.3 mg/dL or more within 48 hours, or to 1.5 times baseline within 7 days, or urine output below 0.5 mL/kg/h for 6 hours. Stages 1 to 3. KDIGO 2012 is the reference; a KDIGO AKI and AKD update went to public review in 2026, so check whether the final version has been published.",
+    "**CKD** is staged by eGFR (G1 to G5; G3a 45 to 59, G3b 30 to 44, G4 15 to 29, G5 under 15 mL/min/1.73 m2) and albuminuria (A1 to A3). CKD is an independent predictor of cardiac events and of postoperative AKI.",
+    "**Dialysis patients**: dialyse within about 24 hours before elective surgery; know the dry weight and post-dialysis potassium; protect the fistula arm (no cuff, cannula or arterial line).",
+    "**Suxamethonium** raises potassium by about 0.5 mmol/L in renal failure as in normal patients; it is acceptable if potassium is below 5.5 mmol/L and there is no neuropathy.",
+    "**Drugs in renal failure**: prefer atracurium or cisatracurium, fentanyl, remifentanil, sevoflurane, desflurane, propofol. Avoid or reduce morphine (morphine-6-glucuronide), pethidine (norpethidine), NSAIDs, and gabapentinoid doses.",
+    "**AKI prevention**: maintain perfusion pressure and volume, avoid nephrotoxins, avoid hyperglycaemia. No drug prevents AKI (not dopamine, furosemide, mannitol or N-acetylcysteine). In **RELIEF (NEJM 2018)** a restrictive fluid regimen in major abdominal surgery caused more AKI than a liberal one.",
+    "**Child-Pugh** uses bilirubin, albumin, INR, ascites and encephalopathy: A 5 to 6, B 7 to 9, C 10 to 15. **MELD** uses bilirubin, INR and creatinine (MELD-Na adds sodium; MELD 3.0 adds sex and albumin). Elective surgery is generally acceptable in Child A, selective in B, avoided in C or MELD above about 15 to 20.",
+    "**Coagulopathy of cirrhosis is a rebalanced haemostasis**: pro- and anticoagulant factors both fall. INR does not predict procedural bleeding; do not give FFP to correct a number. Use fibrinogen, platelet count and viscoelastic testing if bleeding.",
+    "**Contraindications to elective surgery**: acute viral or alcoholic hepatitis, acute liver failure, and decompensated (Child C) cirrhosis.",
+    "**Obstructive jaundice**: risks are AKI, sepsis (cholangitis), vitamin K-dependent coagulopathy, haemodynamic instability and impaired wound healing. Give vitamin K, hydrate, cover with antibiotics; routine preoperative biliary drainage is not beneficial."
+  ],
+  "deep": [
+    {
+      "h": "Chronic kidney disease: what matters to the anaesthetist",
+      "list": [
+        "**Cause and comorbidity**: diabetes and hypertension dominate; accelerated coronary and vascular disease, left ventricular hypertrophy and heart failure, pericardial effusion in uraemia.",
+        "**Fluid and electrolytes**: fixed, narrow tolerance to both fluid load and deficit; hyperkalaemia, metabolic acidosis, hyponatraemia, hypocalcaemia, hyperphosphataemia and hypermagnesaemia.",
+        "**Haematology**: normochromic anaemia (erythropoietin deficiency; well compensated, transfuse only for clear indications, especially in transplant candidates because of sensitisation); uraemic platelet dysfunction with a normal platelet count and normal PT and aPTT (improved by dialysis, desmopressin 0.3 micrograms/kg IV, cryoprecipitate, and correction of anaemia).",
+        "**Gastrointestinal**: delayed gastric emptying, nausea; consider aspiration prophylaxis.",
+        "**Other**: autonomic and peripheral neuropathy, immunosuppression, difficult venous access, renal osteodystrophy with fragile bones.",
+        "**Preserve veins**: avoid cannulating the forearm and cubital veins of the non-dominant arm in patients who may need a fistula; use the dorsum of the hand.",
+        "**Residual renal function** in non-dialysed CKD is the thing to protect: every perioperative insult accelerates progression to dialysis."
+      ]
+    },
+    {
+      "h": "The dialysis patient",
+      "list": [
+        "**Timing**: haemodialysis the day before (ideally 12 to 24 hours before) elective surgery, allowing fluid and electrolyte equilibration and heparin clearance. Dialysis immediately before surgery leaves the patient hypovolaemic and hypokalaemic with residual anticoagulation.",
+        "**Check after dialysis**: weight against dry weight, potassium, bicarbonate, haemoglobin, and coagulation if heparin was used. Accept potassium up to about 5.5 mmol/L for elective surgery in a chronically hyperkalaemic patient with a normal ECG.",
+        "**Peritoneal dialysis**: drain the abdomen before surgery; continue the usual schedule up to surgery; convert to haemodialysis temporarily after abdominal surgery.",
+        "**Access**: document a thrill in the fistula before and after; wrap and pad the limb; no pressure cuff, cannula or arterial puncture on that side; avoid hypotension, which thromboses fistulas. Dialysis catheters are not for routine use; if used in an emergency, aspirate the heparin lock first with strict asepsis.",
+        "**Fluids**: replace losses, avoid large volumes; evidence in kidney transplantation (BEST-Fluids, Lancet 2023) favours balanced crystalloid over 0.9% saline, with less delayed graft function and no excess hyperkalaemia. The old teaching to avoid potassium-containing fluids is not supported: saline-induced hyperchloraemic acidosis raises potassium more.",
+        "**Monitoring**: arterial line in the non-fistula arm if needed; avoid subclavian lines (stenosis threatens future access).",
+        "**Emergency hyperkalaemia**: calcium gluconate 10% 10 to 30 mL IV (or calcium chloride 10% 10 mL) for ECG changes, insulin 10 units with 25 g of glucose, salbutamol nebulised 10 to 20 mg, sodium bicarbonate if acidotic, and dialysis as the definitive measure.",
+        "**Postoperative**: next dialysis usually on the first postoperative day, with minimal or regional heparin after major surgery; analgesia with paracetamol, fentanyl or carefully titrated oxycodone or hydromorphone, and regional techniques."
+      ]
+    },
+    {
+      "h": "Pharmacology in renal failure",
+      "table": {
+        "head": ["Drug group", "Preferred or safe", "Avoid or adjust", "Reason"],
+        "rows": [
+          ["Induction agents", "Propofol, etomidate, ketamine; thiopental in reduced dose", "None absolutely", "Reduced protein binding and acidosis increase free fraction; hypovolaemia after dialysis exaggerates hypotension"],
+          ["Volatile agents", "Isoflurane, desflurane, sevoflurane", "Enflurane and methoxyflurane (historical)", "Fluoride nephrotoxicity is not clinically significant with sevoflurane; compound A has not caused renal injury in humans"],
+          ["Neuromuscular blockers", "Atracurium, cisatracurium (Hofmann and ester hydrolysis); suxamethonium if potassium normal", "Pancuronium; vecuronium and rocuronium have prolonged duration with repeated doses", "Renal excretion of parent drug or active metabolites; monitor block"],
+          ["Reversal", "Neostigmine (prolonged half-life matches blockers)", "Sugammadex is not recommended by the product label when creatinine clearance is below 30 mL/min", "The sugammadex-rocuronium complex is renally excreted; studies show effective reversal and the complex is removed by high-flux dialysis, and many centres use it with monitoring"],
+          ["Opioids", "Fentanyl, alfentanil, remifentanil; buprenorphine", "Morphine, codeine, pethidine, tramadol in high dose", "Active metabolites accumulate: morphine-6-glucuronide (sedation, respiratory depression), norpethidine (seizures)"],
+          ["Non-opioid analgesics", "Paracetamol", "NSAIDs and COX-2 inhibitors; reduce gabapentin and pregabalin", "Afferent arteriolar constriction; accumulation"],
+          ["Antibiotics and others", "Dose-adjust by eGFR", "Aminoglycosides, repeated contrast, low molecular weight heparin at treatment doses", "Nephrotoxicity or accumulation"]
+        ]
+      }
+    },
+    {
+      "h": "Perioperative acute kidney injury",
+      "p": [
+        "Postoperative AKI is common after major surgery and is associated with mortality, longer stay and later CKD even when creatinine recovers. Most is multifactorial: reduced renal perfusion (hypovolaemia, hypotension, low cardiac output, raised intra-abdominal pressure, venous congestion), inflammation and sepsis, and nephrotoxins. Creatinine rises late and urine output is non-specific under anaesthesia, where antidiuretic hormone release and pneumoperitoneum cause oliguria without injury."
+      ],
+      "list": [
+        "**Risk factors**: pre-existing CKD (the strongest), age, diabetes, heart failure, liver disease, emergency and major surgery (cardiac, aortic, transplant), sepsis, intraperitoneal surgery, RAAS inhibitors, diuretics, NSAIDs, contrast.",
+        "**KDIGO care bundle for high-risk patients**: stop nephrotoxins where possible, ensure volume status and perfusion pressure, consider functional haemodynamic monitoring, monitor creatinine and urine output, avoid hyperglycaemia, consider alternatives to radiocontrast. In PrevAKI (cardiac surgery, biomarker-positive patients) applying the bundle reduced AKI.",
+        "**Blood pressure**: avoid MAP below 65 mmHg; individualise upward in chronic hypertension.",
+        "**Fluids**: neither too little nor too much. RELIEF showed more AKI with a restrictive regimen (about 8.6% versus 5%); positive balance and venous congestion are also harmful. Prefer balanced crystalloids; avoid hydroxyethyl starch.",
+        "**Drugs that do not work**: low-dose dopamine, furosemide (except to manage overload), mannitol, fenoldopam, N-acetylcysteine and sodium bicarbonate for contrast (PRESERVE trial was negative for both).",
+        "**Contrast**: the risk from modern intravenous contrast is lower than once believed; ensure euvolaemia, use the minimum dose, and do not withhold a necessary scan.",
+        "**Rhabdomyolysis, abdominal compartment syndrome and urinary obstruction** are surgical causes to look for actively.",
+        "**Management of established AKI**: correct volume and pressure, exclude obstruction, adjust drug doses, treat hyperkalaemia and acidosis, and start renal replacement therapy for refractory hyperkalaemia, acidosis, fluid overload or uraemic complications; trials (AKIKI, IDEAL-ICU, STARRT-AKI) do not support early pre-emptive initiation."
+      ]
+    },
+    {
+      "h": "Liver disease: risk stratification",
+      "table": {
+        "head": ["Child-Pugh variable", "1 point", "2 points", "3 points"],
+        "rows": [
+          ["Bilirubin (mg/dL)", "Under 2", "2 to 3", "Over 3"],
+          ["Albumin (g/dL)", "Over 3.5", "2.8 to 3.5", "Under 2.8"],
+          ["INR", "Under 1.7", "1.7 to 2.3", "Over 2.3"],
+          ["Ascites", "None", "Mild or controlled", "Moderate to severe or refractory"],
+          ["Encephalopathy", "None", "Grade 1 to 2", "Grade 3 to 4"]
+        ]
+      },
+      "p": [
+        "Classic series of abdominal surgery reported mortality of roughly 10%, 30% and 80% for Child A, B and C; contemporary figures are lower but the gradient holds. MELD predicts surgical mortality continuously: as a working rule, below 10 is low risk, 10 to 15 intermediate, and above 15 to 20 elective surgery should be avoided or the patient considered for transplant assessment first. The Mayo postoperative mortality risk score (age, ASA class, MELD) and the newer VOCAL-Penn score, which includes the type of surgery, give individual estimates. Portal hypertension, shown by varices, splenomegaly, a low platelet count or a hepatic venous pressure gradient of 10 mmHg or more, independently increases risk, especially for abdominal surgery.",
+        "Operation type matters: cardiac, hepatic resection, open abdominal and emergency surgery carry the highest risk; ascites makes abdominal wall surgery prone to leak and dehiscence. Optimise before elective surgery: abstinence from alcohol, nutrition, control of ascites with diuretics or paracentesis with albumin, treatment of encephalopathy, variceal surveillance, and correction of sodium and renal function. TIPS before surgery is considered case by case."
+      ]
+    },
+    {
+      "h": "Liver disease: haemostasis, drugs and anaesthetic conduct",
+      "list": [
+        "**Rebalanced haemostasis**: reduced procoagulant factors and platelets are offset by reduced protein C, protein S and antithrombin, raised factor VIII and von Willebrand factor, and low ADAMTS13. The balance is fragile and tips to bleeding or thrombosis with infection, renal failure or volume overload. Cirrhotic patients are not 'auto-anticoagulated' and need thromboprophylaxis.",
+        "**Tests**: PT and INR measure only procoagulant factors and do not predict bleeding. Viscoelastic tests (TEG, ROTEM) reduce blood product use. Prophylactic FFP is discouraged by hepatology societies: it does not reliably correct INR and raises portal pressure. Reasonable targets when actively bleeding or before high-risk procedures: fibrinogen above about 1.2 g/L and platelets above 50 x 10^9/L.",
+        "**Vitamin K** corrects INR only when deficiency (cholestasis, malnutrition, antibiotics) contributes.",
+        "**Circulation**: hyperdynamic, vasodilated, with low SVR, relative hypovolaemia and blunted response to vasopressors; cirrhotic cardiomyopathy unmasked by stress; portopulmonary hypertension and hepatopulmonary syndrome (hypoxaemia, worse upright).",
+        "**Renal**: hepatorenal syndrome; avoid NSAIDs, aminoglycosides and large-volume paracentesis without albumin (give about 8 g per litre removed above 5 litres).",
+        "**Drugs**: reduced clearance and increased sensitivity to sedatives and opioids (encephalopathy); propofol is well tolerated; avoid or minimise benzodiazepines; fentanyl and remifentanil preferred, morphine prolonged; atracurium or cisatracurium preferred, rocuronium and vecuronium prolonged, onset slower from increased volume of distribution; plasma cholinesterase reduced, though clinically prolonged suxamethonium block is uncommon; paracetamol is safe in reduced dose (2 to 3 g per day); amide local anaesthetics have reduced clearance, so reduce repeat and infusion doses.",
+        "**Volatile agents**: sevoflurane, desflurane and isoflurane preserve hepatic blood flow better than halothane; halothane hepatitis is the reason halothane should be avoided.",
+        "**Regional anaesthesia**: governed by platelet count and coagulation; neuraxial techniques are often contraindicated in decompensated disease.",
+        "**Intraoperative**: maintain hepatic perfusion (avoid hypotension, hypocarbia and high airway pressures), glucose monitoring, lactate-free or balanced fluid choice is not critical but avoid sodium overload with ascites, cautious low central venous pressure for liver resection, antibiotics, and avoid oesophageal instrumentation in recent variceal bleeding.",
+        "**Postoperative decompensation**: jaundice, ascites, encephalopathy, infection, renal failure and bleeding; monitor in HDU."
+      ]
+    },
+    {
+      "h": "Obstructive jaundice",
+      "list": [
+        "**Renal dysfunction**: the best-known complication. Mechanisms include hypovolaemia, impaired cardiac function, endotoxaemia from loss of bile salts in the gut, and direct tubular effects of bile. Prevention is adequate hydration and maintenance of perfusion; there is no good evidence for mannitol or routine preoperative bile salts.",
+        "**Coagulopathy**: malabsorption of fat-soluble vitamin K gives a prolonged PT that corrects with parenteral vitamin K 10 mg slowly IV daily for up to three days. Failure to correct implies hepatocellular dysfunction.",
+        "**Sepsis**: cholangitis (Charcot's triad; Reynolds' pentad adds shock and confusion) needs antibiotics and urgent drainage.",
+        "**Cardiovascular**: bradycardia, vasodilatation, blunted response to vasopressors and to haemorrhage.",
+        "**Other**: impaired wound healing, malnutrition, pruritus, stress ulceration, and altered drug excretion (drugs with biliary excretion such as vecuronium and rocuronium are prolonged).",
+        "**Preoperative biliary drainage**: a randomised trial in pancreatic head cancer (van der Gaag, NEJM 2010) found more overall complications with routine preoperative drainage than with early surgery. Drainage is reserved for cholangitis, severe symptomatic jaundice, or planned neoadjuvant therapy or delay.",
+        "**Opioids and the sphincter of Oddi**: all opioids can raise biliary pressure; the effect is rarely clinically important and is reversed by naloxone or glucagon; this should not lead to under-treatment of pain.",
+        "**Anaesthetic plan**: invasive monitoring for major resections, urine output monitoring, epidural only if coagulation has corrected, antibiotic prophylaxis, glucose monitoring, and HDU care."
+      ]
+    }
+  ],
+  "pearls": [
+    "For any renal viva, say 'potassium, volume status, time of last dialysis, fistula arm' in the first sentence.",
+    "The traditional ban on Ringer's lactate in renal failure is wrong: its 4 mmol/L of potassium is trivial compared with the acidosis-driven shift caused by large volumes of saline.",
+    "Oliguria under anaesthesia is not AKI and is not an indication for furosemide.",
+    "Child-Pugh was devised for portocaval shunt surgery and has two subjective variables; MELD is objective but ignores ascites and encephalopathy. Quote both.",
+    "A cirrhotic patient with an INR of 2 can still develop a pulmonary embolus; do not withhold thromboprophylaxis on the INR.",
+    "In obstructive jaundice the PT should correct with vitamin K; if it does not, the liver itself is failing."
+  ],
+  "guidelines": [
+    { "name": "KDIGO Clinical Practice Guideline for Acute Kidney Injury", "year": "2012", "url": "https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-AKI-Guideline-English.pdf" },
+    { "name": "KDIGO Acute Kidney Injury and Acute Kidney Disease guideline update (landing page; public review draft released March 2026)", "year": "2026", "url": "https://kdigo.org/guidelines/acute-kidney-injury/" },
+    { "name": "ESAIC: Preoperative assessment of adults undergoing elective noncardiac surgery, updated guidelines (renal and hepatic sections)", "year": "2024", "url": "https://esaic.org/guideline/pre-operative-evaluation-of-adults-undergoing-elective-noncardiac-surgery-1st-update/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for the patient with chronic kidney disease and on dialysis", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+chronic+kidney+disease+dialysis+patient+lecture", "kind": "search" },
+    { "title": "Anaesthesia for the patient with liver disease: Child-Pugh, MELD and coagulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+liver+disease+cirrhosis+Child-Pugh+MELD+non+hepatic+surgery", "kind": "search" },
+    { "title": "Perioperative acute kidney injury: prevention and KDIGO bundle", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+acute+kidney+injury+prevention+KDIGO+bundle", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anaesthesia and the renal and genitourinary systems, and on anaesthesia and the hepatobiliary system",
+    "Stoelting's Anesthesia and Co-Existing Disease: renal disease; diseases of the liver and biliary tract",
+    "Yao & Artusio's Anesthesiology: cases on kidney transplantation and liver disease",
+    "Newman et al., Perioperative evaluation and management of patients with cirrhosis: risk assessment, surgical outcomes, and future directions (review)",
+    "AGA Clinical Practice Update on surgical risk assessment and perioperative management in cirrhosis: expert review (Clinical Gastroenterology and Hepatology 2019)",
+    "BJA Education articles on chronic kidney disease, perioperative AKI, anaesthesia for patients with liver disease, and obstructive jaundice"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 52-year-old man on thrice-weekly haemodialysis through a left brachiocephalic fistula needs an open reduction of a forearm fracture on the right side. He was last dialysed two days ago and his potassium is 6.1 mmol/L. How will you proceed?",
+      "framework": "Urgency versus optimisation, dialysis timing, then anaesthetic choice and drug selection, then postoperative plan.",
+      "answer": [
+        "This is urgent but not an emergency, so I have time to optimise: a potassium of 6.1 mmol/L two days after dialysis means he needs dialysis before surgery.",
+        "I check the ECG now; if there are hyperkalaemic changes I treat medically with calcium, insulin and glucose and salbutamol while arranging dialysis.",
+        "I arrange haemodialysis today with minimal heparin, and surgery after equilibration, ideally the next morning, with post-dialysis weight, potassium, haemoglobin and coagulation.",
+        "Assessment: cardiac status and ECG, volume status against dry weight, blood pressure control, diabetes, and medications.",
+        "Technique: a right-sided ultrasound-guided brachial plexus block, axillary or infraclavicular, is ideal: it avoids airway instrumentation, hyperkalaemia concerns with suxamethonium and opioid accumulation. I check coagulation and time it away from dialysis heparin, and I use a reduced local anaesthetic dose with ultrasound, as acidosis and low protein binding lower the threshold for toxicity.",
+        "The fistula arm is protected: wrapped, labelled, no cuff or cannula; blood pressure on a leg or the operative arm before the block as practical, and I avoid hypotension.",
+        "If general anaesthesia is needed: propofol, fentanyl, atracurium or cisatracurium with neuromuscular monitoring, sevoflurane, and a balanced crystalloid in small volumes.",
+        "Analgesia: block, paracetamol, small doses of fentanyl; no NSAIDs, no morphine or pethidine.",
+        "Postoperatively I check the fistula thrill and potassium, and inform the nephrologist for the next dialysis session."
+      ],
+      "pitfalls": [
+        "Proceeding at a potassium of 6.1 because 'he is used to it'.",
+        "Dialysis immediately before theatre without rechecking volume and coagulation.",
+        "Cannulating or cuffing the fistula arm."
+      ],
+      "followups": [
+        "Would you use suxamethonium for a rapid sequence induction if the potassium were 5.2?",
+        "Can you use sugammadex in this patient?",
+        "How does uraemia affect bleeding and how would you treat it?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you prevent acute kidney injury in a high-risk patient undergoing major abdominal surgery?",
+      "framework": "Define and identify risk, then what works, what does not, and how you monitor.",
+      "answer": [
+        "I define AKI by KDIGO creatinine and urine output criteria and identify risk preoperatively: CKD, diabetes, heart failure, age, sepsis, emergency surgery and nephrotoxic drugs.",
+        "Before surgery: avoid dehydration from prolonged fasting and bowel preparation, withhold NSAIDs, review RAAS inhibitors and diuretics on the day, avoid unnecessary contrast, and treat sepsis.",
+        "During surgery the two levers are perfusion pressure and volume. I keep MAP at or above 65 mmHg and closer to baseline in chronic hypertensives, using an arterial line and vasopressor early.",
+        "Fluid: balanced crystalloid, guided by losses and, in major cases, a dynamic or cardiac output monitor. The RELIEF trial showed that an overly restrictive regimen increased AKI, so I aim for a modestly positive balance, not zero and not excess.",
+        "I avoid nephrotoxins: aminoglycosides where an alternative exists, starches, and NSAIDs; I control glucose and avoid prolonged raised intra-abdominal pressure.",
+        "I do not use dopamine, furosemide or mannitol for renal protection; none prevents AKI, and diuretics only treat overload.",
+        "Intraoperative oliguria alone is a poor marker, so I do not chase it with fluid boluses in a well-perfused patient.",
+        "After surgery: daily creatinine and fluid balance for 72 hours, dose adjustment of drugs, continued avoidance of NSAIDs, and early nephrology input if stage 2 or more develops."
+      ],
+      "pitfalls": [
+        "Recommending low-dose dopamine or routine furosemide.",
+        "Equating low urine output under anaesthesia with AKI.",
+        "Advocating fluid restriction without mentioning RELIEF."
+      ],
+      "followups": [
+        "What are the KDIGO stages?",
+        "What did the PrevAKI trial show?",
+        "When would you start renal replacement therapy?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 48-year-old man with alcohol-related cirrhosis, moderate ascites, bilirubin 2.8 mg/dL, albumin 2.9 g/dL, INR 1.8 and platelets 68,000 has a symptomatic umbilical hernia. The surgeon wants to repair it electively next week. What is your advice?",
+      "framework": "Score the risk, state whether and when to operate, list optimisation, then outline anaesthesia and the approach to coagulation.",
+      "answer": [
+        "I calculate his scores: bilirubin 2 points, albumin 2, INR 2, moderate ascites 3, no encephalopathy 1, so Child-Pugh 10, class C; I would also calculate MELD-Na and a VOCAL-Penn estimate.",
+        "Elective surgery in Child C carries very high mortality and risk of decompensation, and hernia repair with uncontrolled ascites has a high rate of wound leak, infection and recurrence. My advice is not to operate next week.",
+        "The plan is to optimise with the hepatologist: abstinence, nutrition, salt restriction and diuretics, paracentesis with albumin, endoscopy for varices, and assessment for TIPS or transplant candidacy. If he improves to Child B with controlled ascites, repair becomes reasonable.",
+        "The exception is an emergency: incarceration, strangulation or skin ulceration with impending rupture, where surgery proceeds with these risks explained.",
+        "On coagulation: an INR of 1.8 reflects synthetic function, not bleeding tendency. I would not give FFP to correct it. I would check fibrinogen and, if available, a viscoelastic test, and I would not routinely transfuse platelets at 68,000 for a hernia repair.",
+        "Anaesthesia when the time comes: I would avoid neuraxial block with this coagulation profile; general anaesthesia with propofol, fentanyl or remifentanil, cisatracurium and sevoflurane, or local infiltration and abdominal wall block with light sedation for a small defect.",
+        "Maintain hepatic and renal perfusion, avoid sedatives that precipitate encephalopathy, no NSAIDs, reduced-dose paracetamol, antibiotic prophylaxis, and control of ascites after surgery to protect the repair.",
+        "Postoperatively he needs HDU observation for encephalopathy, renal function, infection and ascitic leak, and pharmacological thromboprophylaxis unless actively bleeding."
+      ],
+      "pitfalls": [
+        "Agreeing to elective surgery in Child C.",
+        "Ordering FFP to normalise the INR.",
+        "Spinal anaesthesia without considering platelets and INR."
+      ],
+      "followups": [
+        "What are the components of MELD and how is it used?",
+        "Explain rebalanced haemostasis.",
+        "How do you manage hepatic encephalopathy after surgery?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the anaesthetic concerns in a patient with obstructive jaundice for a Whipple's procedure?",
+      "framework": "System-by-system risks of jaundice, preoperative preparation, intraoperative priorities for a long major operation, postoperative care.",
+      "answer": [
+        "Jaundice brings specific risks: renal dysfunction, coagulopathy from vitamin K malabsorption, sepsis from cholangitis, cardiovascular depression with bradycardia and vasodilatation, malnutrition and poor wound healing.",
+        "Preoperative: assess nutrition, glucose control since pancreatic disease causes diabetes, renal function, coagulation and cardiorespiratory reserve; this is high-risk surgery so I use formal risk scoring and prehabilitation in the time available.",
+        "Vitamin K 10 mg intravenously daily until the PT corrects; if it does not, I look for hepatocellular dysfunction.",
+        "Avoid dehydration: intravenous fluids during fasting. I do not rely on mannitol or bile salts.",
+        "Routine preoperative biliary stenting is not beneficial and increases complications in the randomised trial; it is indicated for cholangitis or if surgery is delayed.",
+        "Intraoperative: arterial and central lines, urinary catheter, temperature management, balanced crystalloid guided by haemodynamic monitoring, glucose monitoring, antibiotic prophylaxis repeated for a long operation, and blood available.",
+        "Analgesia: thoracic epidural if coagulation is normal, otherwise wound or fascial plane catheters with multimodal analgesia.",
+        "Drugs: atracurium or cisatracurium, and attention to drugs dependent on biliary excretion.",
+        "Postoperative: HDU, strict fluid balance and creatinine, glucose control, thromboprophylaxis, early nutrition, and vigilance for pancreatic fistula, bleeding and sepsis."
+      ],
+      "pitfalls": [
+        "Listing mannitol as proven renal protection.",
+        "Placing an epidural with an uncorrected PT.",
+        "Forgetting glucose management."
+      ],
+      "followups": [
+        "Why are jaundiced patients prone to renal failure?",
+        "Do opioids cause clinically important sphincter of Oddi spasm?",
+        "How would cholangitis change your plan?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Would you give sugammadex to a patient with end-stage renal disease? The label says not to.",
+      "framework": "State the label, the pharmacology, the evidence, the alternative, and your position with safeguards.",
+      "answer": [
+        "The product information does not recommend sugammadex when creatinine clearance is below 30 mL/min, because the drug and its complex with rocuronium are excreted unchanged by the kidney and persist for days.",
+        "The theoretical concern is dissociation of the complex and recurrence of block, and uncertain long-term effects of retained drug.",
+        "The available studies and case series in severe renal impairment and in transplant recipients show that reversal is effective, somewhat slower, without recurarisation, and that the complex is removed by high-flux haemodialysis.",
+        "The alternative is to avoid the question: cisatracurium or atracurium with neostigmine and quantitative monitoring works well in renal failure.",
+        "My position: for routine cases I choose a benzylisoquinolinium and neostigmine. Where rocuronium has been used, for example after a rapid sequence induction, or in a cannot-intubate situation, I would give sugammadex, because the risk of residual block is real and immediate and the theoretical risk has not materialised in studies.",
+        "Safeguards: quantitative train-of-four monitoring to 0.9 or more, extended observation in recovery, documentation of off-label use with reasons, and informing the nephrology team.",
+        "It is a good example of how a faculty member should handle the gap between a label and the evidence: explicit reasoning and documentation."
+      ],
+      "pitfalls": [
+        "A flat 'contraindicated' without discussion.",
+        "Using it without neuromuscular monitoring."
+      ],
+      "followups": [
+        "How is sugammadex cleared and how does dialysis affect it?",
+        "How do you re-establish block after sugammadex if the patient needs to return to theatre?",
+        "Which other drugs do you routinely use off-label?"
+      ]
+    }
+  ]
+}

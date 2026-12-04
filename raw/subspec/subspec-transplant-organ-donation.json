@@ -1,0 +1,279 @@
+{
+  "id": "subspec-transplant-organ-donation",
+  "domain": "subspec",
+  "order": 23,
+  "title": "Transplant anaesthesia and organ donation in India",
+  "priority": "must",
+  "summary": "Conduct a renal transplant anaesthetic in detail, describe the phases of liver transplantation and reperfusion syndrome, and certify brain-stem death and manage a donor exactly as Indian law and the NOTTO national guidelines require.",
+  "highYield": [
+    "Renal transplant: dialyse within about 24 hours, potassium below 5.5 mmol/L, protect the fistula arm, use drugs independent of renal elimination (atracurium or cisatracurium, fentanyl, remifentanil), avoid NSAIDs.",
+    "At graft reperfusion aim for a well-filled patient with a systolic pressure above about 130 mmHg (MAP above 80-90). **BEST-Fluids** (Lancet 2023): balanced crystalloid reduced delayed graft function compared with saline in deceased-donor transplants.",
+    "Liver transplant phases: pre-anhepatic (dissection), anhepatic (hepatic inflow occluded to portal reperfusion), neohepatic (reperfusion onward).",
+    "**Post-reperfusion syndrome**: fall in mean arterial pressure of more than 30% from baseline lasting at least 1 minute within the first 5 minutes of reperfusion.",
+    "India recognises brain-stem death only under the **Transplantation of Human Organs and Tissues Act 1994** (amended 2011; Rules 2014). Certification is on **Form 10** by a board of four doctors after two sets of tests at least 6 hours apart in adults.",
+    "The board: the doctor in charge of the hospital, an independent specialist nominated from a panel approved by the Appropriate Authority, a neurologist or neurosurgeon (or, where unavailable, a physician, surgeon, anaesthetist or intensivist per the 2011 amendment), and the treating doctor. None may belong to the transplant team.",
+    "NOTTO National Guidelines on Brain Stem Death Certification (first edition, 2026) prerequisites: core temperature 36 C or above, systolic 100 mmHg or MAP 60 mmHg or above, SpO2 94% or above, pH 7.20-7.50, sodium 125-159 mmol/L, no sedatives (five half-lives) or relaxants.",
+    "Apnoea test (NOTTO 2026): pre-oxygenate for 10 minutes, disconnect with oxygen 4-6 L/min by catheter at the carina, observe 8-10 minutes; positive if no breathing and PaCO2 is 60 mmHg or more **and** 20 mmHg above baseline. Abort if systolic falls below 90 mmHg or SpO2 below 85% for more than 30 seconds.",
+    "Donor care targets: MAP 65 mmHg or above with vasopressin as an early agent, urine output 0.5-3 mL/kg/h, sodium below 155 mmol/L, normothermia, glucose controlled, lung-protective ventilation.",
+    "India's deceased donation rate is under 1 per million population; most transplants are from living donors. Donation after circulatory death is not prohibited but has no national protocol and remains anecdotal."
+  ],
+  "deep": [
+    {
+      "h": "Renal transplantation: recipient",
+      "p": [
+        "The recipient has end-stage renal disease with its consequences: accelerated coronary and vascular disease, hypertension, left ventricular hypertrophy and diastolic dysfunction, diabetes with autonomic neuropathy and gastroparesis, chronic anaemia, uraemic platelet dysfunction, hyperkalaemia, acidosis and variable volume status depending on the timing of dialysis."
+      ],
+      "list": [
+        "Pre-operative: time and adequacy of last dialysis, dry weight versus current weight, post-dialysis potassium and haemoglobin, residual urine output, cardiac evaluation, crossmatch and immunosuppression plan. Deceased-donor transplants are urgent; living-donor transplants (the majority in India) are elective and can be optimised.",
+        "Protect the fistula: no cannula, cuff or arterial line on that arm; pad it and check the thrill.",
+        "Induction: propofol titrated, fentanyl; rapid sequence if gastroparesis. Suxamethonium raises potassium by about 0.5 mmol/L as in normal patients, so it is acceptable only with a normal potassium. Atracurium or cisatracurium are the standard relaxants; rocuronium with sugammadex is increasingly used though the complex is renally cleared and data in severe renal failure are limited.",
+        "Maintenance: sevoflurane, desflurane or isoflurane are all acceptable. Avoid morphine and pethidine (active renally excreted metabolites) in favour of fentanyl, and avoid NSAIDs.",
+        "Monitoring: standard plus central venous access in most units for drugs, immunosuppressants and filling pressure; arterial line for significant cardiac disease.",
+        "Fluids and perfusion: the denervated graft has no autoregulation in the early period, so flow follows pressure. Give balanced crystalloid to achieve good filling before the clamps come off, keep systolic pressure above about 130 mmHg, and use a vasopressor if fluid alone is insufficient. Fixed central venous pressure targets of 10-15 mmHg are traditional but poorly evidenced; avoid fluid overload in patients with poor ventricles.",
+        "Saline causes hyperchloraemic acidosis and hyperkalaemia; BEST-Fluids supports balanced solutions. Avoid starches.",
+        "Around reperfusion: mannitol (commonly 0.25-0.5 g/kg) before clamp release and furosemide are widely given; methylprednisolone and induction immunosuppression (basiliximab or antithymocyte globulin, which can cause a cytokine release reaction) as per protocol.",
+        "Analgesia: paracetamol, fentanyl patient-controlled analgesia, and a transversus abdominis plane, quadratus lumborum or erector spinae block. Epidurals are uncommon because of platelet dysfunction, heparin and the need to avoid hypotension.",
+        "Post-operative: hourly urine output with fluid replacement, potassium and acid-base monitoring; sudden anuria suggests a blocked catheter, hypovolaemia, vascular thrombosis or urinary leak."
+      ]
+    },
+    {
+      "h": "Living kidney donor and special situations",
+      "list": [
+        "The donor is a healthy person having an operation with no personal benefit: safety, comfort and rapid recovery are the priorities.",
+        "Laparoscopic nephrectomy: lateral position, pneumoperitoneum reducing renal blood flow, so generous hydration and good urine output before clamping, with mannitol in many protocols; heparin before vessel division in some units.",
+        "Analgesia with regional blocks and non-nephrotoxic drugs; avoid NSAIDs in a patient about to have one kidney.",
+        "ABO-incompatible and highly sensitised recipients arrive after plasma exchange and rituximab: check coagulation and fibrinogen.",
+        "Paediatric recipients of adult kidneys need a high cardiac output and substantial volume to perfuse a large graft: expect hypotension and a fall in haemoglobin at reperfusion.",
+        "Pancreas-kidney transplantation adds frequent glucose monitoring, since graft function causes a rapid fall in blood glucose.",
+        "Ischaemia times: warm ischaemia in minutes; cold ischaemia for kidneys is ideally well under 24 hours, and longer times increase delayed graft function."
+      ]
+    },
+    {
+      "h": "Liver transplantation",
+      "table": {
+        "head": ["Phase", "Events", "Anaesthetic problems and responses"],
+        "rows": [
+          ["Pre-anhepatic (dissection)", "Laparotomy, drainage of ascites, mobilisation of the liver", "Bleeding from collaterals and coagulopathy; hypovolaemia after ascites drainage; hypothermia. Volume with blood products guided by viscoelastic tests; maintain ionised calcium; warm actively"],
+          ["Anhepatic", "Portal vein and hepatic artery occluded; cava cross-clamped fully, or partially with the piggyback technique; venovenous bypass in some centres", "Venous return falls by up to half with a full caval clamp: low cardiac output, tachycardia. No citrate, lactate or glucose metabolism: hypocalcaemia, acidosis, hypoglycaemia. Fibrinolysis begins. Use vasopressor and judicious volume, avoiding overload that will congest the new graft"],
+          ["Neohepatic (reperfusion)", "Portal then arterial flow restored; biliary anastomosis", "Cold, acidotic, hyperkalaemic preservation fluid and vasoactive mediators reach the heart: post-reperfusion syndrome, arrhythmia, pulmonary hypertension, hyperfibrinolysis. Later, signs of graft function"]
+        ]
+      },
+      "list": [
+        "Post-reperfusion syndrome (Aggarwal): the mean arterial pressure fall defined above; severe forms include bradyarrhythmia, asystole, prolonged vasoplegia and marked fibrinolysis. It occurs in roughly a tenth to a third of cases and is associated with worse graft and patient outcomes.",
+        "Prevention: before reperfusion correct potassium (aim low-normal), ionised calcium, pH and temperature, ensure adequate filling, ask the surgeon to flush the graft, and have calcium chloride, bicarbonate, adrenaline in dilute boluses and a vasopressor infusion ready.",
+        "Coagulation in cirrhosis is 'rebalanced': both pro- and anticoagulant factors are low. Conventional tests overstate bleeding risk, so transfuse to viscoelastic targets and clinical bleeding, not to numbers. Tranexamic acid is used for demonstrated fibrinolysis.",
+        "Monitoring: arterial line, large-bore central access and a rapid infusion system; pulmonary artery catheter or transoesophageal echocardiography according to cardiac status and portopulmonary hypertension.",
+        "Recipient assessment: MELD score for severity; hepatopulmonary syndrome (hypoxaemia from intrapulmonary shunting, improves after transplant) versus portopulmonary hypertension (mean pulmonary artery pressure above about 45-50 mmHg is generally a contraindication); cirrhotic cardiomyopathy; hepatorenal syndrome; encephalopathy and raised intracranial pressure in acute liver failure.",
+        "Signs of early graft function: falling lactate, rising temperature and CO2 production, improving coagulation, bile production, stable glucose and reduced calcium requirement.",
+        "India performs mostly living-donor liver transplantation. For the donor hepatectomy: low central venous pressure during transection, meticulous donor safety, and thoughtful analgesia since coagulation worsens for several days after a major hepatectomy. For the recipient of a partial graft: small-for-size syndrome and portal hyperperfusion."
+      ]
+    },
+    {
+      "h": "Brain-stem death certification in India",
+      "p": [
+        "India follows the United Kingdom concept of brain-stem death. It was legalised by the Transplantation of Human Organs Act 1994; the 2011 amendment renamed it the Transplantation of Human Organs and Tissues Act, added tissues, widened the definition of near relatives, permitted swap donation, mandated 'required request' of families in intensive care and the role of the transplant coordinator, created retrieval centres and the national registry and network, and allowed an anaesthetist, intensivist, physician or surgeon to sit on the board where a neurologist or neurosurgeon is not available. The 2014 Rules prescribe the procedure and forms. Health is a state subject, so the Act applies in states that have adopted it.",
+        "In 2026 NOTTO published the first National Guidelines on Brain Stem Death Certification, which standardise prerequisites, examination, apnoea testing, ancillary tests, paediatric considerations and documentation. Read the summary before the interview: it is a very likely 'what is new' question."
+      ],
+      "list": [
+        "Preconditions: an established irreversible cause of coma compatible with brain-stem death; deep coma on a ventilator; exclusion of confounders (hypothermia, shock, sedative and relaxant drugs, severe metabolic and endocrine disturbance, intoxication).",
+        "NOTTO prerequisites: core temperature at least 36 C; systolic at least 100 mmHg or MAP at least 60 mmHg with or without vasoactive drugs; SpO2 at least 94%; pH 7.20-7.50; sodium 125-159 mmol/L; potassium at least 3.0 mmol/L; no hypoglycaemia; five half-lives elapsed after sedatives; train-of-four present if residual paralysis is in doubt.",
+        "Brain-stem reflexes, all absent: pupillary light reflex, corneal reflex, oculocephalic reflex, oculovestibular reflex (ice-cold water into each ear with the head up 30 degrees), no motor response in the cranial nerve distribution to pain, gag and cough reflexes. Spinal reflexes may persist and do not exclude the diagnosis.",
+        "Apnoea test last, as described above: baseline gas, 10 minutes of 100% oxygen, disconnection with tracheal oxygen insufflation at 4-6 L/min through a catheter whose outer diameter is under 70% of the tube lumen, 8-10 minutes of observation for chest or abdominal movement, repeat gas at about 8 minutes. Contraindicated or deferred if systolic is below 90 mmHg, PaO2 below 90 mmHg or pH below 7.20 until corrected.",
+        "The whole examination is repeated after at least 6 hours in adults; longer intervals apply to children, and the guideline does not apply the criteria to preterm neonates. After targeted temperature management a wait of at least 24 hours after rewarming is recommended.",
+        "Ancillary tests (EEG, cerebral angiography, radionuclide scan, transcranial Doppler) are not mandatory under Indian law; they are used when part of the examination or the apnoea test cannot be completed, or the board is in doubt.",
+        "Documentation: Form 10 signed by all four board members with both sets of timings, apnoea test record and any ancillary reports. Consent for donation is a separate step taken by the coordinator from the person lawfully in possession of the body (Form 8), or follows the donor's own pledge (Form 7). Medico-legal cases need police and forensic clearance.",
+        "The persistent problem: brain-stem death is defined only in the transplant Act and not in the Registration of Births and Deaths Act, leaving uncertainty about withdrawing ventilation when the family declines donation. National bodies have recommended de-linking certification from donation and adopting a uniform definition of death."
+      ]
+    },
+    {
+      "h": "Care of the potential donor",
+      "p": [
+        "Brain-stem death produces a predictable sequence: a hypertensive autonomic storm with myocardial injury and neurogenic pulmonary oedema, followed by loss of sympathetic tone with vasodilatation, relative hypovolaemia, diabetes insipidus in the majority, hypothermia, hormonal changes, hyperglycaemia and coagulopathy. Good donor care is good intensive care with the aim changed from saving the brain to preserving the organs; the ISCCM position statement (updated 2024) sets out the Indian recommendations."
+      ],
+      "table": {
+        "head": ["System", "Target", "Method"],
+        "rows": [
+          ["Circulation", "MAP at least 65 mmHg, adequate perfusion, euvolaemia", "Balanced crystalloid to euvolaemia; vasopressin (about 0.5-2.4 units/h) early, noradrenaline as needed; echo before accepting or rejecting a heart"],
+          ["Diabetes insipidus", "Urine output 0.5-3 mL/kg/h; sodium below 155 mmol/L", "Desmopressin 1-4 micrograms IV or vasopressin infusion; replace free water"],
+          ["Lungs", "Protective ventilation", "Tidal volume 6-8 mL/kg predicted weight, PEEP 8-10 cmH2O, recruitment after apnoea testing and suction, head-up, avoid fluid overload (strategy supported by Mascia, JAMA 2010)"],
+          ["Temperature", "Normothermia", "Active warming; mild hypothermia has been reported to reduce delayed graft function in kidney recipients (Niemann, NEJM 2015) but is not universal practice"],
+          ["Endocrine", "Glucose about 140-180 mg/dL", "Insulin infusion; methylprednisolone 15 mg/kg after blood for tissue typing; thyroid hormone only in unstable donors, as a large trial of routine levothyroxine did not increase hearts transplanted"],
+          ["Blood", "Haemoglobin above 7 g/dL; correct coagulopathy if bleeding", "Transfuse as needed"]
+        ]
+      },
+      "list": [
+        "In theatre for retrieval: continue intensive care; give a muscle relaxant to abolish spinal reflex movements and a volatile agent or opioid to blunt haemodynamic responses to incision; heparin (about 300 units/kg) before cross-clamp; record the cross-clamp time; ventilation stops after cardiectomy or cross-clamp unless lungs are being retrieved.",
+        "Support the family and the staff; a donor case is emotionally demanding for theatre teams unfamiliar with it."
+      ]
+    },
+    {
+      "h": "Donation after circulatory death and the Indian system",
+      "list": [
+        "Maastricht categories: I dead on arrival; II unsuccessful resuscitation; III awaiting circulatory arrest after planned withdrawal of life-sustaining treatment (controlled); IV circulatory arrest in a brain-stem-dead donor; V unexpected arrest in an intensive care patient.",
+        "Controlled donation needs a lawful, separate decision to withdraw treatment, a stand-off period of about 5 minutes after loss of circulation before death is declared, and strict separation of the treating and transplant teams. Warm ischaemia limits which organs can be used.",
+        "India: the Act's definition of a deceased person covers death in the cardiopulmonary sense, so circulatory-death donation is not illegal, but there is no national protocol; reports are confined to a few centres. A joint position paper published in the Indian Journal of Critical Care Medicine proposes a framework, and NOTTO's 2024 consultation called for national guidelines.",
+        "The Supreme Court's Common Cause judgment (2018, procedure simplified in 2023) recognises advance directives and withdrawal of life-sustaining treatment, which is the legal foundation controlled donation would need.",
+        "Organisation: NOTTO (New Delhi) is the apex body under the Directorate General of Health Services; five regional organisations (ROTTOs) and state organisations (SOTTOs) run registries and allocation. The ROTTO for the North-East is at Gauhati Medical College, Guwahati.",
+        "Allocation is state first, then region, then national; green corridors are used for organ transport.",
+        "Numbers: about 1,100 deceased donors in 2023 and a little over 1,200 in 2025, heavily concentrated in a handful of southern and western states.",
+        "Recent policy changes ('one nation, one policy'): removal of the state domicile requirement and the upper age limit for registering to receive a deceased-donor organ, and no registration fee."
+      ]
+    }
+  ],
+  "pearls": [
+    "The anaesthetist is commonly a signatory on the brain-stem death board in Indian hospitals without a neurologist: know Form 10, the four members and the 6-hour interval.",
+    "The time of death is the time the second set of tests is completed, not when the ventilator is disconnected.",
+    "The apnoea test criterion is both an absolute PaCO2 of 60 mmHg and a rise of 20 mmHg in the NOTTO 2026 procedure.",
+    "In renal transplant, a hypotensive patient at clamp release is the commonest avoidable cause of delayed graft function on the anaesthetic side.",
+    "In liver transplant, check potassium a few minutes before reperfusion: that is the number that kills.",
+    "Do not correct a cirrhotic INR with plasma before a liver transplant: it adds volume and portal pressure without improving haemostasis."
+  ],
+  "guidelines": [
+    { "name": "NOTTO: National Guidelines on Brain Stem Death Certification, Edition I", "year": "2026", "url": "https://neurosocietyindia.com/wp-content/uploads/2026/08/BSD-National-Guidelines.pdf" },
+    { "name": "ISCCM Position Statement: Management of Potential Organ Donor", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39234232/" },
+    { "name": "Organ Donation after Circulatory Determination of Death in India: A Joint Position Paper (Indian Journal of Critical Care Medicine)", "year": "2022", "url": "https://ijccm.org/abstractArticleContentBrowse/IJCCM/27971/JPJ/fullText" },
+    { "name": "Brain stem death certification protocol (review of THOTA procedure and Form 10)", "year": "2017", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081203/" }
+  ],
+  "videos": [
+    { "title": "TTS-ISCCM webinar: Management of the Brain-Dead Donor", "source": "The Transplantation Society / ISCCM", "url": "https://tts.org/116-tts/education/tts-webinars/1094-tts-india-webinar-series-dec-1", "kind": "video" },
+    { "title": "Brain stem death testing and apnoea test demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=brain+stem+death+testing+apnoea+test+demonstration+India", "kind": "search" },
+    { "title": "Anaesthesia for liver transplantation: phases and reperfusion syndrome", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+liver+transplantation+phases+reperfusion+syndrome", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for abdominal organ transplantation and on organ procurement",
+    "Yao & Artusio's Anesthesiology: chapter on kidney transplant",
+    "NOTTO National Guidelines on Brain Stem Death Certification (2026) and the NOTTO website for the Act, Rules and forms",
+    "ISCCM position statement on management of the potential organ donor (Indian Journal of Critical Care Medicine 2024)",
+    "Current State of Live and Deceased Donor Kidney Transplantation in India (open access review on PMC)",
+    "BJA Education articles on anaesthesia for renal transplantation and for liver transplantation"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You are asked to be part of the board certifying brain-stem death in a 35-year-old with a severe head injury. What does Indian law require, and how will you perform the tests?",
+      "framework": "Legal framework and board, preconditions, clinical tests, apnoea test with numbers, repetition, documentation and what happens next.",
+      "answer": [
+        "Brain-stem death is recognised under the Transplantation of Human Organs and Tissues Act 1994, as amended in 2011, with procedure in the 2014 Rules and, since 2026, standardised by NOTTO national guidelines.",
+        "The board has four doctors: the doctor in charge of the hospital, an independent specialist from the approved panel, a neurologist or neurosurgeon or a permitted substitute such as an anaesthetist or intensivist, and the treating doctor. None may be on the transplant team.",
+        "I confirm an irreversible structural cause, and the prerequisites: temperature at least 36 C, systolic at least 100 mmHg, adequate oxygenation, no gross metabolic derangement, and no residual sedative or relaxant effect.",
+        "I examine for absent pupillary, corneal, oculocephalic and oculovestibular reflexes, absent motor response in cranial nerve territory, and absent gag and cough.",
+        "The apnoea test comes last: baseline gas, ten minutes of 100% oxygen, disconnection with oxygen at 4-6 L/min by tracheal catheter, observation for 8-10 minutes, and a repeat gas showing a PaCO2 of at least 60 mmHg and at least 20 mmHg above baseline with no respiratory effort. I abort if systolic falls below 90 mmHg or saturation below 85%.",
+        "The entire examination is repeated after at least six hours, and death is certified on Form 10 with the time of the second test.",
+        "Ancillary tests are needed only if the clinical tests cannot be completed.",
+        "The family is then approached for donation by the coordinator; in a medico-legal case the police are informed."
+      ],
+      "pitfalls": [
+        "Citing UK or US criteria and intervals instead of the Indian ones.",
+        "Including a transplant team member on the board.",
+        "Performing the apnoea test in a hypotensive or hypothermic patient."
+      ],
+      "followups": [
+        "What would you do if the apnoea test has to be aborted?",
+        "If the family refuses donation, can you disconnect the ventilator?",
+        "What did the 2011 amendment change?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old man on haemodialysis through a left arm fistula is posted for living-donor renal transplant. Describe your anaesthetic, with emphasis on what you do around reperfusion.",
+      "framework": "Assessment, conduct with drug choices and reasons, perfusion strategy, analgesia, post-operative concerns.",
+      "answer": [
+        "I confirm dialysis in the last 24 hours, post-dialysis potassium and weight, haemoglobin, cardiac status and the immunosuppression plan.",
+        "I protect the left arm completely and place lines on the right.",
+        "I induce with titrated propofol and fentanyl and use atracurium or cisatracurium; I avoid suxamethonium unless potassium is normal and rapid sequence is essential.",
+        "Maintenance is with a volatile agent in oxygen and air, fentanyl for analgesia, and no NSAIDs.",
+        "From the start of the vascular anastomosis I load with balanced crystalloid, following BEST-Fluids, so that he is well filled when the clamps are released.",
+        "I target a systolic pressure above about 130 mmHg at reperfusion, adding a vasopressor rather than more fluid if his heart is poor, and give mannitol, furosemide and methylprednisolone according to the unit protocol.",
+        "I watch for hyperkalaemia and acidosis, keep him warm and replace urine output afterwards.",
+        "Analgesia is a transversus abdominis plane or quadratus lumborum block with paracetamol and fentanyl patient-controlled analgesia; I extubate and send him to the transplant unit with hourly urine output monitoring."
+      ],
+      "pitfalls": [
+        "Cannulating the fistula arm.",
+        "Large volumes of normal saline.",
+        "Allowing hypotension at clamp release or using morphine infusions and NSAIDs."
+      ],
+      "followups": [
+        "What would you do if urine output stops in recovery?",
+        "Would you use sugammadex in this patient?",
+        "What are the concerns for the donor?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is post-reperfusion syndrome in liver transplantation, and how do you prevent and treat it?",
+      "framework": "Definition, mechanism, risk factors, preparation checklist before reperfusion, treatment.",
+      "answer": [
+        "It is a fall in mean arterial pressure of more than 30% from the anhepatic value, lasting at least one minute, within five minutes of reperfusing the graft.",
+        "The graft releases cold, acidic, potassium-rich preservation solution, vasoactive and inflammatory mediators and sometimes air or microthrombi into the right heart.",
+        "The result is bradycardia, reduced contractility, systemic vasodilatation and a rise in pulmonary vascular resistance; severe cases have asystole or prolonged vasoplegia and hyperfibrinolysis.",
+        "Risk factors include a marginal or steatotic graft, long cold ischaemia, older donor, and the absence of graft flushing.",
+        "Before reperfusion I correct potassium to low-normal, ionised calcium, acidosis and temperature, make sure filling is adequate without overload, and ask the surgeon to flush the graft and warn me.",
+        "I have calcium chloride, bicarbonate, dilute adrenaline and a vasopressor infusion in hand and give them early.",
+        "If it occurs I treat with adrenaline boluses, calcium, vasopressor infusion and, for pulmonary hypertension with right ventricular failure, inodilator and reduced filling; I treat fibrinolysis with tranexamic acid guided by viscoelastic testing."
+      ],
+      "pitfalls": [
+        "Vague definition without numbers.",
+        "No pre-emptive correction of potassium."
+      ],
+      "followups": [
+        "What happens physiologically during the anhepatic phase?",
+        "How do you manage coagulation during liver transplant?",
+        "How do you recognise that the new liver is working?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A certified brain-stem-dead donor in your ICU has a blood pressure of 70/40, urine output of 600 mL/h and a sodium of 162 mmol/L. Retrieval is planned in eight hours. How will you manage the donor?",
+      "framework": "Identify the syndrome, treat by system with targets, then describe theatre conduct.",
+      "answer": [
+        "This is vasodilatory shock with diabetes insipidus following loss of brain-stem and pituitary function.",
+        "I restore intravascular volume with balanced crystalloid, guided by echo and dynamic indices, and avoid overload to protect the lungs.",
+        "I start vasopressin, which treats both the vasodilatation and the polyuria, and add noradrenaline if needed to keep the MAP at 65 mmHg or above.",
+        "I give desmopressin if polyuria persists and replace free water with hypotonic fluid or enteral water, bringing sodium down below 155 mmol/L.",
+        "I ventilate protectively with PEEP and recruitment, keep him warm, control glucose with insulin and give methylprednisolone after tissue-typing samples.",
+        "I correct electrolytes, especially potassium, magnesium and phosphate, and repeat organ function tests for the retrieval teams.",
+        "In theatre I continue the same care, give a relaxant for spinal reflexes and a volatile agent for haemodynamic responses, give heparin before cross-clamp and note the cross-clamp time.",
+        "I make sure the family has been supported and that the paperwork, including Form 10 and consent, accompanies the patient."
+      ],
+      "pitfalls": [
+        "Treating hypotension with fluid alone and flooding the lungs.",
+        "Forgetting that hypernatraemia harms the liver graft.",
+        "Saying no anaesthetic drugs are needed in theatre."
+      ],
+      "followups": [
+        "Why do donors move during retrieval and does that mean they are alive?",
+        "What is the evidence for hormone replacement in donors?",
+        "Which donor parameters would make you question suitability of the heart?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Deceased organ donation is very low in the North-East. As a faculty member, how would you help establish a brain-stem death certification and donation programme in this institute?",
+      "framework": "Legal registration, people, protocol, training, family communication, links with ROTTO and audit.",
+      "answer": [
+        "I would begin with the legal prerequisites: registration of the hospital as a retrieval or transplant centre with the Appropriate Authority, and an approved panel of doctors for the certification board.",
+        "I would help appoint and train transplant coordinators, since the Act requires them and they make the difference in family conversations.",
+        "I would write an ICU protocol based on the NOTTO 2026 guidelines: identification of potential cases, mandatory notification, a checklist for prerequisites, the apnoea test procedure, Form 10, and donor management based on the ISCCM statement.",
+        "I would run workshops and simulation for intensivists, anaesthetists, neurosurgeons and nurses, including the apnoea test and breaking bad news.",
+        "I would link with ROTTO at Guwahati and the state organisation for allocation, registry entry and transport, including green corridors.",
+        "I would be sensitive to local cultural and religious beliefs about death and the body, working with community and faith leaders on awareness.",
+        "I would audit every brain-stem death: identified, certified, approached, consented, organs retrieved, and feed this back to the institute and NOTTO.",
+        "I would advocate certification as a diagnosis in its own right, independent of whether donation follows."
+      ],
+      "pitfalls": [
+        "Describing only the clinical tests and ignoring registration, coordinators and families.",
+        "Ignoring local cultural context."
+      ],
+      "followups": [
+        "What is 'required request'?",
+        "What is the status of donation after circulatory death in India?",
+        "How is NOTTO organised?"
+      ]
+    }
+  ]
+}

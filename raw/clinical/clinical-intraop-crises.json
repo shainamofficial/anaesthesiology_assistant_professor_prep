@@ -1,0 +1,255 @@
+{
+  "id": "clinical-intraop-crises",
+  "domain": "clinical",
+  "order": 23,
+  "title": "Intraoperative crises and perioperative cardiac arrest",
+  "priority": "must",
+  "summary": "Show a calm, structured, reproducible approach to any intraoperative derangement, know the special causes and conduct of perioperative cardiac arrest (NAP7), manage embolic emergencies, and argue for crisis checklists.",
+  "highYield": [
+    "Generic approach to any crisis: **call for help early, 100% oxygen, hand-ventilate, check the patient then the machine, think aloud, use a cognitive aid**, and treat while diagnosing.",
+    "Hypoxia, work from the patient outwards or the wall inwards but be systematic: oxygen supply and FiO2, machine and circuit, tube (position, patency, cuff), lungs (bronchospasm, collapse, pneumothorax, oedema, aspiration), circulation (low cardiac output, embolism, shunt).",
+    "If in doubt about the machine or circuit, **disconnect and ventilate with a self-inflating bag** from a separate oxygen source.",
+    "High airway pressure: circuit and valves, tube (kink, secretions, endobronchial, cuff herniation, biting), then patient (bronchospasm, light anaesthesia or inadequate relaxation, pneumothorax, pneumoperitoneum and position, anaphylaxis, pulmonary oedema).",
+    "Sudden fall in end-tidal CO2 with hypotension means low cardiac output: think embolism (air, thrombus, fat, cement, amniotic fluid), massive bleeding, anaphylaxis, tension pneumothorax or cardiac arrest.",
+    "**NAP7** (RCoA 2023): perioperative cardiac arrest occurs in about **3 per 10,000 anaesthetics**; leading causes were **major haemorrhage (about 17%), bradyarrhythmia (about 9%) and cardiac ischaemia (about 7%)**; initial resuscitation succeeded in about three-quarters, a much better outcome than for in-hospital arrest generally.",
+    "Perioperative arrest differs from ward arrest: it is witnessed and monitored, the cause is usually known and reversible, and treatment should be cause-specific: titrated adrenaline (50-100 micrograms increments) for profound hypotension in a monitored patient before full arrest; start compressions when systolic pressure is below 50 mmHg despite treatment.",
+    "Venous air embolism: flood the field, stop nitrous oxide, 100% oxygen, lower the surgical site below the heart, aspirate via a right atrial catheter if present, support the circulation; precordial Doppler and transoesophageal echocardiography are the most sensitive monitors.",
+    "Bone cement implantation syndrome: hypoxia, hypotension or loss of consciousness around cementation; grade 1 to 3 (Donaldson); treat as acute right heart failure with oxygen, fluids and alpha-agonists or adrenaline.",
+    "Crisis checklists improve adherence to critical steps in simulation (Arriaga, NEJM 2013: missed steps fell from 23% to 6%); they need a designated reader and prior familiarisation."
+  ],
+  "deep": [
+    {
+      "h": "A structured approach and non-technical skills",
+      "list": [
+        "**Recognise and declare**: say 'I have a problem' aloud; this recruits the team and breaks fixation.",
+        "**Immediate safe actions**: 100% oxygen at high flow, hand-ventilate to feel compliance, confirm capnography trace, check pulse and blood pressure, ask the surgeon what they are doing and to stop if appropriate, check the surgical field for bleeding and the colour of blood.",
+        "**Systematic scan**: one widely taught mnemonic from the Australian incident monitoring study is 'COVER ABCD - A SWIFT CHECK' (Circulation, Colour; Oxygen supply, Oxygen analyser; Ventilation, Vaporiser; Endotracheal tube, Eliminate machine; Review monitors, Review equipment; Airway, Breathing, Circulation, Drugs; then Air embolism, Anaphylaxis, Air in pleura, Awareness; Surgeon, Sepsis; Wound, Water intoxication; Infarct, Insufflation; Fat syndrome, Full bladder; Trauma, Tourniquet; Catheter, Cement; Hyper/hypothermia, Hypoglycaemia; Embolus, Endocrine; Check; K potassium, Keep the patient asleep).",
+        "**Crisis resource management**: leadership and role allocation, closed-loop communication, anticipate and plan, use all available resources, re-evaluate repeatedly, avoid fixation errors ('this and only this', 'everything but this', 'everything is fine').",
+        "**Cognitive aids**: Association of Anaesthetists Quick Reference Handbook, Stanford Emergency Manual, Ariadne Labs operating room crisis checklists. Keep them physically in each theatre and practise with them.",
+        "**Afterwards**: document contemporaneously, speak to the patient and family, hot debrief, incident report, and support for staff."
+      ]
+    },
+    {
+      "h": "Hypoxia, high airway pressure and hypercarbia",
+      "table": {
+        "head": ["Problem", "Causes to run through", "First actions"],
+        "rows": [
+          ["Falling SpO2", "Low FiO2 or supply failure; disconnection, leak, wrong ventilator settings; oesophageal or endobronchial tube, obstruction; bronchospasm, atelectasis, aspiration, pneumothorax, pulmonary oedema; low cardiac output, embolism; methaemoglobin, dyes; probe artefact", "100% oxygen, hand-ventilate, check capnograph and FiO2, look at and listen to the chest, pass a suction catheter, check tube depth, recruitment manoeuvre and PEEP, treat cause; if unsure exclude the machine with a self-inflating bag"],
+          ["High airway pressure", "Circuit: kinked limb, stuck valve, oxygen flush. Tube: kink, bite, secretions, blood, endobronchial, cuff herniation. Patient: bronchospasm, coughing or light anaesthesia, chest wall rigidity (opioid), pneumothorax, pneumoperitoneum, steep Trendelenburg, obesity, pulmonary oedema, anaphylaxis", "Hand-ventilate; disconnect and ventilate directly to separate circuit from patient; suction catheter down the tube; auscultate; deepen anaesthesia and paralyse; bronchodilators; needle or finger decompression for tension pneumothorax"],
+          ["Bronchospasm", "Airway irritation under light anaesthesia, asthma or COPD, aspiration, anaphylaxis, drugs (beta-blockers, histamine releasers)", "100% oxygen, deepen with sevoflurane or propofol, salbutamol 8-10 puffs via the circuit, then IV salbutamol, magnesium 2 g, ketamine, adrenaline; long expiratory time; exclude anaphylaxis and tube problems"],
+          ["Rising end-tidal CO2", "Hypoventilation; rebreathing (exhausted absorbent, incompetent valve, low flow); increased production (fever, sepsis, MH, thyroid storm, shivering); exogenous (laparoscopy, bicarbonate, tourniquet release)", "Check ventilation and inspired CO2 (baseline not returning to zero means rebreathing); increase minute ventilation; consider MH if progressive with tachycardia"],
+          ["Laryngospasm", "Light plane, secretions or blood, children, airway surgery", "100% oxygen with CPAP, jaw thrust and Larson's point pressure, propofol 0.25-0.5 mg/kg, suxamethonium 0.5-1 mg/kg IV (4 mg/kg IM in a child without access)"]
+        ]
+      }
+    },
+    {
+      "h": "Hypotension, hypertension and arrhythmias",
+      "list": [
+        "**Hypotension** = low preload, low contractility, low afterload, or rate and rhythm. Preload: bleeding, hypovolaemia, caval compression, high intrathoracic pressure, tension pneumothorax, tamponade, embolism. Contractility: ischaemia, anaesthetic overdose, LAST, acidosis. Afterload: anaesthetic agents, neuraxial block, sepsis, anaphylaxis, reperfusion. Check that the reading is real (cuff, transducer height).",
+        "Treatment follows the cause but begins generically: reduce anaesthetic depth if safe, fluids if hypovolaemic, vasopressor (phenylephrine, ephedrine, noradrenaline infusion), then adrenaline. Intraoperative hypotension matters: observational data link a mean arterial pressure below about 60-65 mmHg, in a duration-dependent manner, with myocardial and kidney injury; POISE-3 found that a hypotension-avoidance strategy did not change vascular complications, so individualised sensible targets remain the standard.",
+        "**Hypertension**: light anaesthesia or pain, hypoxia and hypercapnia, drug error (vasopressor, adrenaline in local anaesthetic), full bladder, tourniquet pain, raised intracranial pressure (Cushing response), pre-existing hypertension or withdrawal of medication, phaeochromocytoma, thyroid storm, MH, autonomic dysreflexia, pre-eclampsia. Treat the cause first; then short-acting agents (deepen anaesthesia, opioid, labetalol, esmolol, glyceryl trinitrate).",
+        "**Bradycardia**: vagal reflexes (peritoneal traction, oculocardiac, laryngoscopy, pneumoperitoneum), drugs (opioids, suxamethonium, neostigmine, dexmedetomidine, beta-blockers), hypoxia (pre-terminal, especially in children), high neuraxial block, ischaemia. Ask the surgeon to stop, treat hypoxia, atropine or glycopyrrolate, adrenaline if severe, pacing if refractory. NAP7 identified bradycardia progressing to arrest, often during laparoscopy or after spinal anaesthesia, as a leading and potentially preventable cause.",
+        "**Tachyarrhythmias**: treat triggers (pain, light anaesthesia, hypovolaemia, hypoxia, electrolytes especially potassium and magnesium, central line tip, ischaemia). Unstable: synchronised cardioversion. Stable narrow complex: vagal manoeuvres, adenosine, beta-blocker. Atrial fibrillation: rate control with beta-blocker or amiodarone. Broad complex: amiodarone; magnesium for torsades."
+      ]
+    },
+    {
+      "h": "Perioperative cardiac arrest",
+      "p": [
+        "NAP7 collected 881 perioperative cardiac arrests over one year in UK hospitals. Arrest was more likely in patients who were older, frailer, ASA 3 or above, and having emergency, major or out-of-hours surgery. Anaesthesia was judged a key cause in a minority; drug choice and dosing at induction in sick patients, failure to respond to deterioration, and inadequate monitoring during transfer were recurring themes. The quality of care during and after arrest was rated good in most cases."
+      ],
+      "list": [
+        "**Recognition**: in a monitored patient cardiac arrest is a continuum; do not wait for pulselessness. Sudden loss of the capnography trace or arterial waveform is arrest until proved otherwise.",
+        "**Compressions**: start if systolic pressure is below 50 mmHg and not responding. Aim for diastolic pressure above 25 mmHg on the arterial line and end-tidal CO2 above 2.7 kPa (20 mmHg) as markers of effective CPR.",
+        "**Adrenaline**: when arrest is impending or just established in a patient with invasive monitoring, give incremental boluses of 50-100 micrograms rather than an immediate 1 mg; revert to 1 mg every 3-5 minutes if return of circulation is not rapid (European Resuscitation Council special circumstances guidance).",
+        "**Position**: CPR can be started prone (hands over the scapulae or lower thoracic spine with sternal counter-pressure) if turning would cause delay; lateral and sitting patients are turned or laid flat rapidly.",
+        "**Cause-specific treatment** using 4 Hs and 4 Ts plus perioperative causes: haemorrhage (blood, surgical control), hypoxia or airway loss, anaphylaxis, LAST (lipid), high spinal, vagal bradycardia (stop stimulus, atropine), embolism (air, gas, cement, thrombus, amniotic fluid), tension pneumothorax, tamponade (resternotomy within 5 minutes after cardiac surgery), hyperkalaemia (suxamethonium in burns, denervation; transfusion; reperfusion), MH, pacemaker failure, drug error.",
+        "**Adjuncts**: open cardiac massage when the chest or abdomen is open; resuscitative thoracotomy for penetrating trauma; echocardiography during rhythm checks; extracorporeal CPR where available.",
+        "**After return of circulation**: decide whether to complete, abbreviate or abandon surgery; ICU; targeted temperature control (avoid fever); coronary angiography if a cardiac cause is suspected; communication with the family; staff debrief and support, which NAP7 found was often lacking."
+      ]
+    },
+    {
+      "h": "Embolic emergencies",
+      "table": {
+        "head": ["Type", "Setting and features", "Management"],
+        "rows": [
+          ["Venous air embolism", "Operative site above the heart with open non-collapsible veins: sitting craniotomy, posterior fossa and craniosynostosis surgery, spine, caesarean section, central line insertion or removal, hysteroscopy. Signs in order of sensitivity: TOE, precordial Doppler, fall in end-tidal CO2 and rise in end-tidal nitrogen, rise in pulmonary artery pressure, then hypotension, arrhythmia, 'mill-wheel' murmur, desaturation, arrest. Paradoxical embolism via a patent foramen ovale", "Tell the surgeon: flood the field with saline, wax bone edges; stop nitrous oxide, 100% oxygen; lower the head or site; jugular venous compression in neurosurgery; aspirate from a multi-orifice right atrial catheter; fluids and vasopressors or inotropes; left lateral head-down (Durant) position if feasible; CPR, which also disperses the air lock; hyperbaric oxygen for cerebral arterial gas embolism"],
+          ["Carbon dioxide embolism", "Laparoscopy at insufflation (Veress needle in a vessel) or during liver resection", "Stop insufflation and release the pneumoperitoneum, 100% oxygen, hyperventilate, head-down left lateral, support circulation. CO2 is soluble, so recovery is usually rapid"],
+          ["Fat embolism syndrome", "Long bone and pelvic fractures, intramedullary nailing; 24-72 hours after injury: hypoxaemia, confusion, petechiae (Gurd's major criteria); intraoperative form with reaming", "Supportive: oxygen, lung-protective ventilation, haemodynamic support; early fracture fixation prevents it; steroids are not established treatment"],
+          ["Bone cement implantation syndrome", "Cemented hemiarthroplasty in frail patients, at cement insertion, prosthesis insertion or joint reduction. Grade 1: SpO2 below 94% or systolic fall over 20%. Grade 2: SpO2 below 88% or systolic fall over 40% or unexpected loss of consciousness. Grade 3: cardiovascular collapse requiring CPR", "Prevention (Association of Anaesthetists 2015 safety guideline): identify high-risk patients, three-way communication before cementing, good hydration, medullary lavage and venting, avoid excessive pressurisation, be ready with vasopressors. Treatment: 100% oxygen, fluids, alpha-agonist or adrenaline, manage as right ventricular failure"],
+          ["Amniotic fluid embolism", "Labour, caesarean section or within 30 minutes of delivery: sudden hypoxia, hypotension or arrest, seizures or altered consciousness, followed by coagulopathy and haemorrhage. Diagnosis is clinical, by exclusion", "Resuscitate, left uterine displacement, perimortem caesarean delivery within about 5 minutes of arrest, early massive haemorrhage protocol with fibrinogen, uterotonics, vasopressors and inotropes for right then left ventricular failure, ECMO in refractory cases. Proposed drug regimens such as atropine, ondansetron and ketorolac rest on case reports only"],
+          ["Pulmonary thromboembolism", "Immobility, malignancy, lower-limb and pelvic surgery, tourniquet release", "Supportive; anticoagulation when surgically acceptable; thrombolysis, catheter or surgical embolectomy for massive embolism; echocardiography shows right ventricular strain"]
+        ]
+      }
+    },
+    {
+      "h": "Delayed emergence",
+      "list": [
+        "Definition: failure to regain consciousness within 30-60 minutes of the end of anaesthesia.",
+        "First: airway, breathing, circulation, oxygenation and end-tidal CO2; then a structured search.",
+        "**Drugs**: residual volatile or propofol, opioids (pinpoint pupils, slow respiration: naloxone 40-100 microgram increments), benzodiazepines (flumazenil), residual neuromuscular block (always check with a nerve stimulator: an awake paralysed patient looks unconscious), suxamethonium apnoea, drug error, central anticholinergic syndrome, dexmedetomidine or premedication carry-over.",
+        "**Metabolic**: hypoglycaemia (check glucose immediately), hyponatraemia (TURP, hysteroscopy), hypercapnia, hypoxia, severe hypothermia, uraemia, hepatic encephalopathy, hypothyroidism.",
+        "**Neurological**: stroke, haemorrhage, raised intracranial pressure, seizures and post-ictal state, cerebral hypoperfusion (beach chair, carotid surgery), air or fat embolism, local anaesthetic toxicity.",
+        "Investigations in order: nerve stimulator, glucose, blood gas and electrolytes, temperature, then urgent CT brain if no explanation or there are focal signs. Keep the patient ventilated and safe while investigating."
+      ]
+    },
+    {
+      "h": "Crisis checklists and emergency manuals",
+      "list": [
+        "Rationale: under stress, working memory narrows and experienced clinicians omit key steps; emergencies such as MH or LAST are too rare for reliable recall.",
+        "Evidence: in a high-fidelity simulation trial with 17 operating room teams (Arriaga and colleagues, NEJM 2013), failure to adhere to critical steps fell from 23% to 6% when crisis checklists were available, and 97% of participants said they would want the checklist used if they were the patient. Outcome data from real events are limited to implementation studies.",
+        "Design principles: one condition per page, immediate actions first, doses included, tested in simulation; available at the point of care in print (electronic copies as back-up).",
+        "Implementation: local adaptation of drug names and phone numbers, a culture where asking for the manual is normal, a designated 'reader' role, and regular drills. The Association of Anaesthetists QRH is free to download and can be adapted for Indian drug availability.",
+        "They complement, not replace, training in crisis resource management and regular multidisciplinary simulation."
+      ]
+    }
+  ],
+  "pearls": [
+    "In any viva on a crisis, your first sentence should include calling for help, 100% oxygen and hand ventilation; your second should be a system, not a guess.",
+    "A flat capnograph trace is cardiac arrest, oesophageal intubation, total obstruction or disconnection: all need action within seconds.",
+    "Under anaesthesia, bradycardia with hypoxia is hypoxia until the oxygenation is fixed: atropine is not the treatment.",
+    "Check the nerve stimulator before the CT scan in a patient who fails to wake.",
+    "NAP7's headline cause of perioperative arrest is haemorrhage, not an anaesthetic misadventure; the candidate who knows this sounds current."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists Quick Reference Handbook: guidelines for crises in anaesthesia", "year": "current edition", "url": "https://anaesthetists.org/Home/Resources-publications/Safety-alerts/Anaesthesia-emergencies/Quick-Reference-Handbook" },
+    { "name": "RCoA NAP7: Perioperative Cardiac Arrest (report and resources)", "year": "2023", "url": "https://rcoa.ac.uk/nap7-perioperative-cardiac-arrest" },
+    { "name": "Methods of the 7th National Audit Project (NAP7): peri-operative cardiac arrest (open access)", "year": "2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9826156/" }
+  ],
+  "videos": [
+    { "title": "NAP7 perioperative cardiac arrest: key findings", "source": "YouTube search (RCoA)", "url": "https://www.youtube.com/results?search_query=NAP7+perioperative+cardiac+arrest+RCoA+key+findings", "kind": "search" },
+    { "title": "Intraoperative hypoxia and high airway pressure: structured approach", "source": "YouTube search (ABCs of Anaesthesia and others)", "url": "https://www.youtube.com/results?search_query=intraoperative+hypoxia+high+airway+pressure+structured+approach+anaesthesia", "kind": "search" },
+    { "title": "Operating room crisis checklists and emergency manuals", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=operating+room+crisis+checklists+emergency+manual+anesthesia+simulation", "kind": "search" }
+  ],
+  "reading": [
+    "RCoA NAP7 report: At the Heart of the Matter (2023), executive summary and chapters on causes and on anaesthetic practice",
+    "Arriaga AF et al. Simulation-based trial of surgical-crisis checklists. N Engl J Med 2013",
+    "Gaba, Fish, Howard and Burden: Crisis Management in Anesthesiology",
+    "European Resuscitation Council Guidelines: cardiac arrest in special circumstances (section on the operating room)",
+    "Miller's Anesthesia, chapters on patient safety and crisis management and on cardiopulmonary resuscitation",
+    "Association of Anaesthetists safety guideline: reducing the risk from cemented hemiarthroplasty for hip fracture (2015); BJA Education articles on venous air embolism, bone cement implantation syndrome and delayed emergence"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a laparoscopic hysterectomy in steep head-down position, the saturation falls from 99% to 88% over two minutes. Talk me through what you do.",
+      "framework": "Immediate actions, then a systematic search from supply to patient, with the laparoscopy-specific causes.",
+      "answer": [
+        "I increase to 100% oxygen, tell the surgeon, and switch to hand ventilation to feel compliance while I look at the capnograph, airway pressure and blood pressure.",
+        "I confirm the reading: waveform quality, probe position, and whether the patient looks cyanosed.",
+        "Oxygen supply and machine: FiO2 on the analyser, pipeline pressure, circuit connections; if in doubt I change to a self-inflating bag.",
+        "Tube: with pneumoperitoneum and Trendelenburg the carina moves cephalad, so endobronchial migration is the commonest cause; I check depth, auscultate both sides and withdraw if needed; pass a suction catheter to exclude obstruction.",
+        "Lungs: atelectasis from the position and pneumoperitoneum (recruitment manoeuvre and PEEP), bronchospasm, aspiration, pneumothorax or capnothorax (unilateral reduced air entry, rising pressures, subcutaneous emphysema).",
+        "Circulation: gas embolism if end-tidal CO2 and blood pressure fall suddenly; low cardiac output from bleeding or caval compression.",
+        "If not rapidly corrected I ask the surgeon to release the pneumoperitoneum and level the table, which treats most of these causes at once, and then reassess."
+      ],
+      "pitfalls": [
+        "Jumping to a single diagnosis without immediate safe actions",
+        "Not involving the surgeon or not asking to deflate the abdomen"
+      ],
+      "followups": [
+        "How do you distinguish capnothorax from endobronchial intubation?",
+        "How would CO2 embolism present?",
+        "What ventilation strategy do you use for robotic pelvic surgery?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are anaesthetising a patient in the sitting position for a posterior fossa tumour. The end-tidal CO2 suddenly falls from 34 to 18 mmHg and the blood pressure drops to 70 systolic. What is happening and what do you do?",
+      "framework": "Diagnosis, simultaneous actions by surgeon and anaesthetist, escalation, prevention.",
+      "answer": [
+        "Venous air embolism is the diagnosis until proved otherwise; the precordial Doppler, if in place, will have changed its sound and end-tidal nitrogen will rise.",
+        "I tell the surgeon immediately: flood the field with saline, apply wet packs and bone wax, and identify the open vein or sinus.",
+        "100% oxygen; stop nitrous oxide if in use, since it expands the bubbles.",
+        "Stop further entrainment: apply bilateral jugular compression briefly and lower the head by tilting the table so that the operative site is at or below heart level.",
+        "Aspirate from the multi-orifice central venous catheter positioned at the junction of the superior vena cava and right atrium.",
+        "Support the circulation: fluid bolus, vasopressor or adrenaline to maintain right ventricular perfusion; treat arrhythmias; if arrest occurs, start CPR after laying the patient flat, with the left lateral head-down position if practicable.",
+        "After stabilisation: decide with the surgeon whether to continue, usually in a different position; consider postoperative ventilation; look for paradoxical embolism (delayed waking, focal deficit, ECG changes) and consider hyperbaric oxygen.",
+        "Prevention for next time: pre-operative bubble study for patent foramen ovale, adequate hydration, precordial Doppler or TOE, right atrial catheter, avoidance of nitrous oxide, and consideration of the park-bench or prone position instead."
+      ],
+      "pitfalls": [
+        "Not communicating with the surgeon first",
+        "Continuing nitrous oxide",
+        "Forgetting paradoxical embolism"
+      ],
+      "followups": [
+        "Rank the monitors for air embolism by sensitivity.",
+        "How do you position the tip of the central line?",
+        "Is a patent foramen ovale an absolute contraindication to the sitting position?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What did NAP7 tell us about perioperative cardiac arrest, and what should change in practice?",
+      "framework": "Scope, incidence, who and why, outcomes, recommendations relevant to a teaching department.",
+      "answer": [
+        "NAP7 was the Royal College of Anaesthetists' seventh national audit, studying perioperative cardiac arrest across UK hospitals over one year from 2021, reported in 2023, with 881 cases reviewed.",
+        "The incidence was about 3 per 10,000 anaesthetics. Patients were more often elderly, frail, ASA 3-5 and having emergency, major or out-of-hours surgery; children's arrests clustered in neonates and those with congenital heart disease.",
+        "The commonest causes were major haemorrhage at about 17%, bradyarrhythmia about 9% and cardiac ischaemia about 7%; anaphylaxis, sepsis, hypoxaemia and drug-related causes followed.",
+        "Outcomes were better than for other in-hospital arrests: about three-quarters survived the initial event, reflecting witnessed, monitored arrests with reversible causes.",
+        "Themes for improvement: risk assessment and choice and dose of induction drugs in high-risk patients, earlier recognition and treatment of bradycardia and hypotension, vigilance and monitoring during transfer and in recovery, and management of haemorrhage.",
+        "Organisational recommendations: an emergency call system and defibrillator in every anaesthetic location including remote sites, regular team training in perioperative arrest, clear do-not-resuscitate discussions before surgery in the frail, and structured debriefing and psychological support for staff after an arrest.",
+        "For our department I would translate that into a perioperative arrest drill programme, cognitive aids in each theatre, and an audit of pre-operative risk scoring and consultant involvement in high-risk emergencies."
+      ],
+      "pitfalls": [
+        "Describing NAP7 as an airway or anaphylaxis audit",
+        "No practical implications"
+      ],
+      "followups": [
+        "How does resuscitation in theatre differ from standard ACLS?",
+        "When do you start chest compressions in a patient with an arterial line?",
+        "How do you look after the team after a death on the table?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An hour after an uneventful three-hour laparotomy, the recovery nurse calls you because the patient has not woken up. How do you assess this?",
+      "framework": "ABC first, then drugs, metabolic, neurological, with simple bedside tests before imaging.",
+      "answer": [
+        "I check airway, breathing, saturation, end-tidal or blood gas CO2, pulse and blood pressure, and support ventilation if needed.",
+        "I review the anaesthetic chart: agents and doses, timing of the last opioid and relaxant, reversal given, patient factors such as age, renal or hepatic impairment, and intraoperative events such as hypotension or hypoxia.",
+        "Residual neuromuscular block is checked objectively with a train-of-four; if the ratio is below 0.9 I reverse with sugammadex or neostigmine as appropriate and keep the patient anaesthetised or reassured meanwhile.",
+        "Opioid or benzodiazepine excess: pupils and respiratory rate; titrate naloxone in 40 microgram increments or flumazenil if indicated.",
+        "Bedside tests: glucose, temperature, arterial blood gas with sodium and lactate.",
+        "If these are normal, I examine neurologically for focal signs, pupils and seizures, and arrange an urgent CT of the brain, with a neurology opinion.",
+        "Throughout, I keep the patient monitored in recovery, inform the surgeon and family, and document."
+      ],
+      "pitfalls": [
+        "Sending the patient to CT before checking glucose and neuromuscular function",
+        "Giving large bolus naloxone and precipitating pain and hypertension"
+      ],
+      "followups": [
+        "What is central anticholinergic syndrome?",
+        "How does hypothermia delay emergence?",
+        "What if the train-of-four shows no twitches two hours after a single dose of suxamethonium?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Should crisis checklists be mandatory in our operating theatres? Experienced anaesthetists often say they do not need them.",
+      "framework": "Position, evidence, objections and how you would overcome them, implementation.",
+      "answer": [
+        "Yes: I would make them available in every anaesthetising location and expect them to be used for rare, time-critical emergencies.",
+        "The evidence is from simulation, but it is strong: in the Arriaga trial missed critical steps fell from 23% to 6% with checklists, and benefit was seen irrespective of seniority.",
+        "Experience does not protect against omission under stress, and events like LAST or MH are met perhaps once in a career.",
+        "Checklists also flatten hierarchy: a nurse or junior reading the aid can prompt the consultant without confrontation.",
+        "Objections: they slow you down, or imply incompetence. In practice a designated reader works in parallel with the team leader, and aviation and surgery have normalised the same tool.",
+        "Implementation: adopt the Association of Anaesthetists QRH, localise drugs and phone numbers, place a printed copy on each anaesthesia machine, introduce it in simulation sessions, and audit use after real events during debriefs.",
+        "I would not make them a substitute for immediate remembered actions such as oxygen and calling for help."
+      ],
+      "pitfalls": [
+        "Claiming proven mortality benefit in real patients",
+        "Dismissing senior colleagues' concerns without a strategy"
+      ],
+      "followups": [
+        "What makes a good cognitive aid?",
+        "How does this differ from the WHO Surgical Safety Checklist?",
+        "How would you run an in-situ simulation programme here?"
+      ]
+    }
+  ]
+}

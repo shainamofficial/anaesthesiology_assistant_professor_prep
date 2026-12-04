@@ -1,0 +1,260 @@
+{
+  "id": "subspec-neuro-vascular-tbi",
+  "domain": "subspec",
+  "order": 10,
+  "title": "Subarachnoid haemorrhage, AVM, traumatic brain injury and stroke thrombectomy",
+  "priority": "must",
+  "summary": "Grade the patient, state the physiological targets from the current guideline (AHA/ASA 2023 for subarachnoid haemorrhage, Brain Trauma Foundation for head injury, AHA/ASA 2026 for stroke), and adapt the anaesthetic to clipping, coiling, AVM resection, decompression or thrombectomy.",
+  "highYield": [
+    "Subarachnoid haemorrhage grading: Hunt and Hess and WFNS (GCS plus motor deficit) grade clinical severity; the modified Fisher scale grades blood load and predicts vasospasm.",
+    "Rebleeding is the early killer (highest in the first 24 hours): secure the aneurysm as early as feasible, ideally within 24 hours (AHA/ASA 2023), and avoid both hypertension and hypotension before it is secured.",
+    "Aneurysm transmural pressure is MAP minus ICP: a surge in blood pressure at laryngoscopy or pinning, or a sudden fall in ICP, can rupture it.",
+    "Delayed cerebral ischaemia peaks at days 4-14: oral nimodipine 60 mg every 4 hours for 21 days, euvolaemia (not prophylactic hypervolaemia), and induced hypertension once ischaemia develops; triple-H therapy is obsolete.",
+    "ISAT (2002): for aneurysms suitable for either treatment, coiling gave lower death or dependency at 1 year than clipping (23.7% vs 30.6%).",
+    "Spetzler-Martin grade for AVM: size (under 3 cm 1, 3-6 cm 2, over 6 cm 3), eloquent location (0 or 1), deep venous drainage (0 or 1): total I to V. ARUBA (2014): for unruptured AVMs, medical management was superior to intervention at about 33 months.",
+    "Normal perfusion pressure breakthrough: hyperaemia, oedema or haemorrhage in chronically hypoperfused brain around a resected AVM; prevent with staged embolisation and strict postoperative blood pressure control.",
+    "Brain Trauma Foundation (4th edition 2016): systolic BP at least 100 mmHg (age 50-69) or 110 mmHg (15-49 and over 70); treat ICP above 22 mmHg; CPP 60-70 mmHg; no prophylactic hyperventilation, steroids or prophylactic hypothermia.",
+    "Decompressive craniectomy: DECRA (early bifrontal for diffuse injury) worsened functional outcome; RESCUEicp (last-tier for refractory ICP) cut mortality from about 49% to 27% but increased survival with severe disability.",
+    "Thrombectomy: AHA/ASA 2026 recommends either general anaesthesia or procedural sedation without preference; what matters is no delay and no hypotension (keep systolic pressure at or above 140 mmHg before reperfusion)."
+  ],
+  "deep": [
+    {
+      "h": "Aneurysmal subarachnoid haemorrhage: grading and systemic effects",
+      "table": {
+        "head": ["Scale", "Grades"],
+        "rows": [
+          ["Hunt and Hess", "1 asymptomatic or mild headache; 2 moderate to severe headache, neck stiffness, cranial nerve palsy only; 3 drowsy, confused or mild focal deficit; 4 stupor, hemiparesis; 5 deep coma, decerebrate"],
+          ["WFNS", "I GCS 15 no motor deficit; II GCS 13-14 no deficit; III GCS 13-14 with deficit; IV GCS 7-12; V GCS 3-6"],
+          ["Modified Fisher", "0 no blood; 1 thin SAH no intraventricular blood; 2 thin with intraventricular blood; 3 thick SAH no intraventricular blood; 4 thick with intraventricular blood (highest vasospasm risk)"]
+        ]
+      },
+      "list": [
+        "Neurological: rebleeding, acute hydrocephalus (external ventricular drain), seizures, raised ICP, delayed cerebral ischaemia.",
+        "Cardiac: catecholamine surge causes ECG changes (T inversion, QT prolongation, ST shifts), troponin rise, arrhythmias and neurogenic stunned myocardium (takotsubo pattern); these correlate with severity of haemorrhage and usually should not delay aneurysm treatment.",
+        "Pulmonary: neurogenic pulmonary oedema, aspiration.",
+        "Metabolic: hyponatraemia from cerebral salt wasting or SIADH (do not fluid-restrict: use isotonic or hypertonic saline, with fludrocortisone as an option), hyperglycaemia, fever.",
+        "AHA/ASA 2023 points examiners ask: treat at a high-volume centre; early aneurysm repair; before securing, treat severe hypertension gradually and avoid hypotension, with no single proven target; nimodipine for all; maintain euvolaemia; no prophylactic haemodynamic augmentation; routine antifibrinolytics do not improve outcome (ULTRA 2021); phenytoin prophylaxis is associated with worse outcome, so anticonvulsants are for selected high-risk patients and for short duration; magnesium and statins are not recommended for preventing delayed ischaemia."
+      ]
+    },
+    {
+      "h": "Anaesthesia for clipping and coiling",
+      "list": [
+        "Pre-operative: grade, CT for blood, hydrocephalus and mass effect, ECG, echo if troponin or ECG changes are marked, electrolytes, volume status, timing of nimodipine (continue).",
+        "Monitoring: arterial line before induction, large-bore access, central line for poor-grade or vasoactive drugs, urinary catheter, temperature, neuromuscular and processed EEG monitoring; evoked potentials or EEG in some centres.",
+        "Induction: keep transmural pressure stable: adequate depth with propofol, opioid (fentanyl 3-5 micrograms/kg or remifentanil), full relaxation before laryngoscopy, and esmolol or a propofol bolus before pin insertion with scalp infiltration. Avoid marked hyperventilation and rapid CSF drainage before the dura is open.",
+        "Maintenance: TIVA or volatile at or below 1 MAC; brain relaxation with mannitol and mild hypocapnia after the dura is open; normothermia; normoglycaemia.",
+        "Temporary clipping: raise MAP by about 10-20% above baseline to recruit collaterals, limit occlusion time, optional burst suppression with propofol or thiopentone; induced hypotension is no longer used.",
+        "Intra-operative rupture: call for help, blood and rapid infuser; brief reduction of MAP or adenosine 0.3-0.4 mg/kg for transient flow arrest to let the surgeon gain control; then restore pressure and volume.",
+        "Coiling in the angiography suite: remote site with limited access, radiation, long lines and a dark room; GA with tracheal tube and complete immobility; heparin to an ACT of about 2-3 times baseline; rapid wake-up for neurological assessment.",
+        "Coiling complications: aneurysm perforation (sudden hypertension and bradycardia or contrast extravasation: reverse heparin with protamine, lower blood pressure, coil rapidly, emergency ventricular drain or craniotomy) and thromboembolism (raise blood pressure, intra-arterial glycoprotein IIb/IIIa inhibitor), vasospasm, contrast reactions, groin haematoma.",
+        "Emergence: smooth, with systolic pressure usually kept below about 160 mmHg after clipping; good-grade patients are extubated; poor-grade patients go ventilated to ICU."
+      ]
+    },
+    {
+      "h": "Vasospasm and delayed cerebral ischaemia",
+      "p": [
+        "Angiographic vasospasm occurs in up to 70% of patients and symptomatic delayed cerebral ischaemia in about 30%, typically between days 4 and 14; delayed ischaemia also involves microthrombosis, cortical spreading depolarisation and loss of autoregulation, which is why vasodilators alone have failed (clazosentan reduced angiographic spasm without improving outcome in CONSCIOUS-2). Diagnosis is a new focal deficit or fall in GCS of 2 or more points not explained by hydrocephalus, rebleeding, seizure, sepsis or sodium disturbance, supported by transcranial Doppler (mean middle cerebral artery velocity above 120 cm/s, severe above 200 cm/s, Lindegaard ratio above 3 and above 6), CT angiography or perfusion, and catheter angiography.",
+        "Treatment: maintain euvolaemia, induce hypertension with noradrenaline or phenylephrine in steps to clinical response (aneurysm must be secured or the unsecured risk accepted), and endovascular rescue with intra-arterial vasodilators (nimodipine, verapamil, nicardipine, milrinone) or balloon angioplasty for proximal vessels. Hypervolaemia and haemodilution add pulmonary oedema and cardiac complications without benefit. EARLYDRAIN (JAMA Neurology 2023) reported better 6-month outcome with early prophylactic lumbar CSF drainage. Anaesthesia for angioplasty: these patients are sick, vasopressor-dependent and may have pulmonary oedema; keep the induced hypertension going through induction and transfer."
+      ]
+    },
+    {
+      "h": "Arteriovenous malformations",
+      "list": [
+        "A nidus of abnormal vessels shunting arterial blood directly to veins without capillaries; presents with haemorrhage (annual risk about 2-4%), seizures, headache or steal-related deficit; 7-10% have associated flow aneurysms.",
+        "Spetzler-Martin grades I-II are usually resected, III individualised and IV-V often managed conservatively or with multimodal staged treatment; the Lawton-Young supplement adds age, bleeding presentation and nidus compactness.",
+        "Treatment options are microsurgery, embolisation (ethylene vinyl alcohol copolymer in DMSO, or cyanoacrylate glue), stereotactic radiosurgery with obliteration over 2-3 years, or combinations.",
+        "Unlike aneurysms, AVM vessels are low-pressure and rupture is less tied to acute hypertension at induction; the anaesthetic risks are massive, rapid blood loss and postoperative hyperaemic complications.",
+        "Conduct: arterial line, two large cannulae and often central access, crossmatched blood, cell salvage, TIVA or low-dose volatile, brain relaxation, normotension during resection, readiness for rapid transfusion; some surgeons request modest hypotension during deep dissection.",
+        "Normal perfusion pressure breakthrough (Spetzler 1978) proposes that chronically dilated, non-autoregulating vessels around the nidus cannot constrict when normal pressure is restored; the alternative occlusive hyperaemia theory (Al-Rodhan 1993) blames venous outflow obstruction and arterial stagnation. Both lead to swelling and haemorrhage after resection of large high-flow lesions.",
+        "Prevention and treatment: staged embolisation or resection, strict blood pressure control for 24-72 hours (commonly systolic below 120-130 mmHg or MAP 60-70 mmHg with labetalol, esmolol or nicardipine), smooth emergence or delayed extubation with sedation, head elevation, osmotherapy, and barbiturate coma or re-exploration for refractory swelling.",
+        "Embolisation in the angiography suite: GA with immobility; DMSO causes bradycardia or hypertension on injection and a garlic-like odour on the breath; complications are haemorrhage, glue embolisation to lung or normal brain, and catheter retention."
+      ]
+    },
+    {
+      "h": "Traumatic brain injury",
+      "p": [
+        "Severity is graded by post-resuscitation GCS: mild 13-15, moderate 9-12, severe 3-8. Primary injury is done; anaesthetic care prevents secondary injury, and a single episode of hypotension (systolic below 90 mmHg) or hypoxia (PaO2 below 60 mmHg) is associated with roughly doubled mortality in Traumatic Coma Data Bank data. Road traffic injuries dominate in India, and delays in pre-hospital care and transfer make early airway, oxygenation and pressure control the highest-yield interventions."
+      ],
+      "table": {
+        "head": ["Parameter", "Brain Trauma Foundation 4th edition (2016) and common practice"],
+        "rows": [
+          ["Systolic BP", "At least 100 mmHg for age 50-69; at least 110 mmHg for 15-49 or over 70"],
+          ["ICP", "Treat above 22 mmHg; monitor in salvageable severe injury with abnormal CT"],
+          ["CPP", "60-70 mmHg; avoid driving above 70 with fluids and pressors (ARDS risk)"],
+          ["Ventilation", "PaO2 above 60 mmHg and SpO2 above 90% at minimum; PaCO2 35-40 mmHg; prolonged prophylactic hyperventilation to 25 mmHg or less not recommended; hyperventilation only as a temporising measure, avoided in the first 24 hours"],
+          ["Osmotherapy", "Mannitol 0.25-1 g/kg or hypertonic saline for raised ICP or herniation; the 4th edition found insufficient evidence to prefer one agent"],
+          ["Steroids", "Not recommended; high-dose methylprednisolone increased mortality (CRASH 2004)"],
+          ["Hypothermia", "Prophylactic hypothermia not recommended (Eurotherm3235, POLAR negative)"],
+          ["Seizure prophylaxis", "Phenytoin (or levetiracetam in practice) for 7 days to reduce early seizures; does not prevent late epilepsy"],
+          ["Other", "Early enteral nutrition, thromboprophylaxis when bleeding is stable, glucose 140-180 mg/dL, normothermia, haemoglobin above 7 g/dL, sedation with propofol or midazolam and opioid"]
+        ]
+      },
+      "list": [
+        "Airway: intubate for GCS 8 or less, loss of protective reflexes, hypoxia or hypercapnia, or for transfer; rapid sequence with manual in-line stabilisation; ketamine or etomidate in the hypotensive patient, propofol in reduced dose otherwise; rocuronium or suxamethonium; avoid hypotension at any cost.",
+        "Emergency craniotomy: do not delay for lines; arterial line as soon as possible; expect hypotension when the dura is opened and tamponade and the Cushing drive are lost; treat coagulopathy (platelets, fibrinogen, reversal of anticoagulants); tranexamic acid within 3 hours reduced head-injury death in mild to moderate injury in CRASH-3 (2019), with no overall significant effect.",
+        "Fluids: isotonic saline; no albumin (SAFE-TBI); blood for haemorrhage.",
+        "Tiered ICP management (SIBICC 2019 consensus algorithm) from sedation, head elevation and osmotherapy to neuromuscular blockade, mild hypocapnia, then barbiturate coma, decompressive craniectomy or mild hypothermia as last-tier options.",
+        "Decompressive craniectomy: DECRA (NEJM 2011) and RESCUEicp (NEJM 2016) as above; the Brain Trauma Foundation 2020 update recommends secondary craniectomy for late refractory ICP elevation to improve mortality and favourable outcome, and not for early refractory elevation. RESCUE-ASDH (NEJM 2023) found similar outcomes with craniotomy or craniectomy for acute subdural haematoma.",
+        "ICP monitoring itself has not been shown to improve outcome over imaging and clinical examination-guided care (BEST-TRIP 2012), though it remains standard where available."
+      ]
+    },
+    {
+      "h": "Anaesthesia for stroke thrombectomy",
+      "p": [
+        "Endovascular thrombectomy for large-vessel occlusion is time-critical: every delay costs neurons. Early single-centre randomised trials (SIESTA, AnStroke, GOLIATH) and later multicentre trials (GASS, CANVAS, AMETIS) found no worse, and in some analyses better, functional outcome and recanalisation with protocolised general anaesthesia than with sedation, overturning observational data that favoured sedation. The AHA/ASA 2026 guideline for early management of acute ischaemic stroke accordingly recommends that either general anaesthesia or procedural sedation be used to facilitate thrombectomy, without preference; posterior circulation strokes, agitation, vomiting, low GCS and airway compromise favour general anaesthesia."
+      ],
+      "list": [
+        "Do not delay groin puncture: brief assessment (time of onset, NIHSS, thrombolysis given, anticoagulants, fasting unknown, airway, glucose), a pre-agreed protocol and pre-drawn drugs.",
+        "Blood pressure: before reperfusion maintain systolic pressure at about 140-180 mmHg (diastolic under 105) and avoid falls of more than about 20% from baseline, particularly at induction: start vasopressor infusion with induction. After successful reperfusion keep at or below 180/105 mmHg; intensive lowering to below 120-140 mmHg worsened outcomes in ENCHANTED2/MT (2022) and OPTIMAL-BP (2023).",
+        "Ventilation to normocapnia and normoxia; avoid hyperoxia and hypocapnia; glucose 140-180 mg/dL; normothermia.",
+        "GA: rapid sequence with propofol or etomidate and rocuronium, short-acting maintenance, extubate early for neurological assessment when appropriate.",
+        "Sedation: dexmedetomidine or low-dose propofol or remifentanil with capnography; be ready to convert (conversion rates around 10% in trials).",
+        "Complications: vessel perforation, reperfusion haemorrhage, distal embolisation, groin bleeding after thrombolysis; post-procedure care on a stroke unit or neuro ICU."
+      ]
+    }
+  ],
+  "pearls": [
+    "For aneurysm induction say 'transmural pressure' and then describe how you protect both sides of the equation.",
+    "Hyponatraemia after subarachnoid haemorrhage is never treated with fluid restriction.",
+    "Aneurysm: fear hypertension. AVM: fear blood loss and postoperative hyperaemia.",
+    "In head injury, the dura opening is when the blood pressure falls: have the vasopressor running.",
+    "DECRA and RESCUEicp asked different questions: early versus last-tier decompression."
+  ],
+  "guidelines": [
+    { "name": "AHA/ASA Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage", "year": "2023", "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436" },
+    { "name": "Brain Trauma Foundation: Guidelines for the Management of Severe TBI, 4th Edition (with 2020 decompressive craniectomy update)", "year": "2016", "url": "https://braintrauma.org/coma/guidelines/severe-tbi" },
+    { "name": "AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke", "year": "2026", "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513" },
+    { "name": "SNACC expert consensus statement: anesthetic management of endovascular treatment for acute ischemic stroke", "year": "2014", "url": "https://www.ahajournals.org/doi/10.1161/strokeaha.113.003412" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for aneurysmal subarachnoid haemorrhage: clipping and coiling", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+subarachnoid+haemorrhage+aneurysm+clipping+coiling+lecture", "kind": "search" },
+    { "title": "Traumatic brain injury anaesthetic management and Brain Trauma Foundation guidelines", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=traumatic+brain+injury+anesthesia+brain+trauma+foundation+guidelines", "kind": "search" },
+    { "title": "Anaesthesia for mechanical thrombectomy in acute stroke", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anesthesia+mechanical+thrombectomy+stroke+general+anesthesia+sedation", "kind": "search" }
+  ],
+  "reading": [
+    "Cottrell and Patel's Neuroanesthesia: chapters on intracranial aneurysms, arteriovenous malformations and head injury",
+    "Molyneux A et al. International Subarachnoid Aneurysm Trial (ISAT). Lancet 2002",
+    "Cooper DJ et al. DECRA, NEJM 2011; Hutchinson PJ et al. RESCUEicp, NEJM 2016",
+    "Mohr JP et al. ARUBA trial. Lancet 2014",
+    "Hawryluk GWJ et al. Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC) algorithm. Intensive Care Medicine 2019",
+    "BJA Education: articles on subarachnoid haemorrhage, traumatic brain injury and anaesthesia for endovascular thrombectomy"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 48-year-old woman, WFNS grade II, Fisher 3 subarachnoid haemorrhage from an anterior communicating artery aneurysm, is listed for clipping on day 2. ECG shows deep T-wave inversion. How will you anaesthetise her?",
+      "framework": "Assess severity and systemic effects, goals, induction to protect transmural pressure, intra-operative events, emergence and postoperative risks.",
+      "answer": [
+        "She is a good-grade patient with a high blood load, so a high vasospasm risk; early securing of the aneurysm is the priority.",
+        "The ECG change is very likely neurogenic: I check troponin and a bedside echo for wall-motion abnormality, but I do not postpone surgery unless she is in cardiogenic shock.",
+        "I review sodium, volume status, hydrocephalus on CT, continue nimodipine and ensure blood is available.",
+        "Arterial line awake, then induction with propofol, fentanyl or remifentanil and rocuronium, deep before laryngoscopy, with esmolol or a propofol bolus and scalp infiltration before pins: no surges and no hypotension.",
+        "Maintenance with propofol-remifentanil or sevoflurane under 1 MAC, normocapnia until the dura is open, then mannitol 0.5 g/kg and mild hypocapnia for exposure; normothermia and normoglycaemia.",
+        "During temporary clipping I raise MAP 10-20% and note the time; for rupture I have blood, suction and adenosine ready and communicate with the surgeon.",
+        "Smooth, prompt emergence with labetalol for hypertension so she can be examined; extubate if awake and obeying.",
+        "Neuro ICU: nimodipine for 21 days, euvolaemia, sodium monitoring, daily transcranial Doppler, and induced hypertension if delayed ischaemia develops."
+      ],
+      "pitfalls": [
+        "Cancelling for the ECG.",
+        "Planning induced hypotension or triple-H therapy."
+      ],
+      "followups": [
+        "The aneurysm ruptures during dissection: what exactly do you do?",
+        "How would your anaesthetic differ for coiling?",
+        "How do you diagnose and treat delayed cerebral ischaemia?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call. A 30-year-old motorcyclist with GCS 6, a dilated left pupil and an acute subdural haematoma is coming straight to theatre. BP 90/50, SpO2 91%. What are your priorities?",
+      "framework": "Secondary injury prevention: airway with spine control, oxygenation, pressure, herniation treatment, coagulation, speed.",
+      "answer": [
+        "Surgery is the treatment and must not be delayed; my job is to prevent secondary injury on the way.",
+        "Hypotension at 90/50 in an isolated head injury is unusual: I look for extracranial bleeding (chest, abdomen, pelvis, long bones) with a rapid survey and eFAST while resuscitating.",
+        "Rapid sequence induction with in-line stabilisation: ketamine or etomidate, rocuronium, 100% oxygen; fluid and noradrenaline or phenylephrine to reach systolic pressure of at least 110 mmHg.",
+        "For the dilated pupil: mannitol 0.5-1 g/kg or hypertonic saline (preferred given hypotension), head up if the spine and pressure allow, and brief hyperventilation to PaCO2 about 30 mmHg until the clot is out.",
+        "Large-bore access, arterial line when it does not delay incision, blood crossmatched, tranexamic acid if within 3 hours, coagulation tests and reversal of any anticoagulant.",
+        "Maintenance with low-dose volatile or propofol, no nitrous oxide; anticipate a fall in blood pressure at dural opening with vasopressor running and volume loaded.",
+        "Normothermia, glucose control, levetiracetam or phenytoin loading.",
+        "Postoperatively ventilated to neuro ICU with ICP monitoring and targets of ICP below 22 and CPP 60-70 mmHg."
+      ],
+      "pitfalls": [
+        "Tolerating a systolic pressure of 90.",
+        "Giving large-dose mannitol to a hypovolaemic patient without volume and pressor support."
+      ],
+      "followups": [
+        "What are the Brain Trauma Foundation blood pressure targets?",
+        "What did CRASH-3 show?",
+        "The brain swells massively after evacuation: what are the options?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "General anaesthesia or sedation for stroke thrombectomy: what does current evidence say and what do you do?",
+      "framework": "History of the question, randomised evidence, guideline position, practical protocol.",
+      "answer": [
+        "Early registry data suggested worse outcomes with general anaesthesia, but those patients were sicker and had more hypotension and delay.",
+        "Randomised trials, first single-centre (SIESTA, AnStroke, GOLIATH) and then multicentre (GASS, CANVAS, AMETIS), showed that protocolised general anaesthesia is at least equivalent, with pooled analyses favouring it for recanalisation and functional outcome.",
+        "The 2026 AHA/ASA acute ischaemic stroke guideline gives a class 1 recommendation that either technique may be used, with no preference.",
+        "So the technique matters less than process: no delay to puncture, systolic pressure kept at or above 140 mmHg with a vasopressor from induction, normocapnia, and immobility for the interventionist.",
+        "I choose general anaesthesia for posterior circulation stroke, reduced consciousness, agitation, vomiting or a threatened airway, and sedation with dexmedetomidine or low-dose propofol for cooperative patients, with a plan for rapid conversion.",
+        "After reperfusion I keep pressure at or below 180/105 mmHg and do not chase low targets, because ENCHANTED2/MT and OPTIMAL-BP showed harm from intensive lowering."
+      ],
+      "pitfalls": [
+        "Stating that sedation is proven superior.",
+        "Ignoring blood pressure management."
+      ],
+      "followups": [
+        "How would you set up a 24-hour thrombectomy anaesthesia service?",
+        "What do you do if the patient received thrombolysis and needs a central line?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What is normal perfusion pressure breakthrough, and how do you prevent it after AVM resection?",
+      "framework": "Define, competing theory, who is at risk, prevention, treatment.",
+      "answer": [
+        "It is postoperative hyperaemia, oedema or haemorrhage in brain surrounding a resected arteriovenous malformation.",
+        "Spetzler's explanation is that the low-resistance shunt chronically steals flow, so neighbouring arterioles are maximally dilated and lose autoregulation; when the shunt is removed, normal arterial pressure is transmitted to vessels that cannot constrict.",
+        "The alternative, occlusive hyperaemia, attributes swelling to venous outflow obstruction and stagnation in former feeding arteries; both probably contribute.",
+        "Risk is highest with large, high-flow lesions with long feeders, steal symptoms and deep drainage.",
+        "Prevention: staged pre-operative embolisation to reduce flow gradually, careful intra-operative haemostasis, and strict blood pressure control for the first 24-72 hours with an arterial line and titratable agents such as labetalol or nicardipine.",
+        "Emergence must be smooth without coughing or hypertension; for large lesions I keep the patient sedated and ventilated initially.",
+        "If swelling occurs: head-up, osmotherapy, tighter pressure control, barbiturate, urgent CT and re-exploration for haematoma."
+      ],
+      "pitfalls": [
+        "Confusing it with vasospasm.",
+        "Proposing induced hypertension after AVM surgery."
+      ],
+      "followups": [
+        "What is the Spetzler-Martin grading?",
+        "What did the ARUBA trial show and what are its criticisms?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A family asks whether a decompressive craniectomy should be done for their son with refractory intracranial hypertension after head injury. How do the trials inform your advice?",
+      "framework": "The two trials and what they tested, guideline position, how to frame the choice for the family.",
+      "answer": [
+        "DECRA tested early bifrontal decompression after only brief, modest ICP elevation in diffuse injury: ICP and ICU stay fell, but functional outcome at 6 months was worse.",
+        "RESCUEicp tested decompression as a last-tier therapy for sustained ICP above 25 mmHg despite medical treatment: mortality fell from about 49% to 27%, but more survivors were in a vegetative state or severely disabled; favourable outcome was somewhat more frequent at 12 months.",
+        "The Brain Trauma Foundation 2020 update therefore supports craniectomy for late refractory ICP elevation and advises against it for early elevation.",
+        "My advice to the family, given with the neurosurgeon, is honest: the operation is likely to save his life, but it cannot repair the injury, and there is a real chance of survival with dependence.",
+        "I would explore what the patient would have considered an acceptable outcome, and support whichever decision follows.",
+        "If we proceed, the anaesthetic is that of a sick head-injured patient with attention to bleeding, coagulopathy and blood pressure at decompression."
+      ],
+      "pitfalls": [
+        "Saying craniectomy 'improves outcome' without separating mortality from disability."
+      ],
+      "followups": [
+        "What are the complications of craniectomy and later cranioplasty?",
+        "What is the role of ICP monitoring in resource-limited settings?"
+      ]
+    }
+  ]
+}

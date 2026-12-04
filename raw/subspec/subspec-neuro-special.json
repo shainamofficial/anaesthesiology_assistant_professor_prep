@@ -1,0 +1,233 @@
+{
+  "id": "subspec-neuro-special",
+  "domain": "subspec",
+  "order": 11,
+  "title": "Awake craniotomy, posterior fossa, pituitary, epilepsy, DBS and neuroradiology",
+  "priority": "should",
+  "summary": "For each special neurosurgical procedure, know the one thing surgery needs from you (a cooperative patient, intact cranial nerve monitoring, recordable neurones, an immobile patient in a remote suite) and the complication you must be ready to treat.",
+  "highYield": [
+    "Awake craniotomy: indications are lesions in or near eloquent cortex (speech, motor), epilepsy surgery and functional surgery. Techniques are asleep-awake-asleep, monitored anaesthesia care (conscious sedation) and awake-throughout; all depend on a good scalp block and patient selection.",
+    "Scalp block covers six nerves on each side: supraorbital, supratrochlear, zygomaticotemporal, auriculotemporal, lesser occipital and greater occipital; calculate the total local anaesthetic dose including pin sites and incision.",
+    "Intra-operative seizure during mapping: ask the surgeon to irrigate the cortex with ice-cold saline, then propofol 10-30 mg or midazolam 1-2 mg; protect the airway.",
+    "Posterior fossa surgery: brainstem and cranial nerve handling causes sudden bradycardia, hypertension or arrhythmia: tell the surgeon rather than treating blindly. Lower cranial nerve dysfunction decides extubation.",
+    "Pituitary: acromegaly (difficult airway, sleep apnoea, hypertension, cardiomyopathy, diabetes) and Cushing's disease (hypertension, diabetes, obesity, fragile skin, hypokalaemia) are the anaesthetic problems; all patients need assessment of the hypothalamic-pituitary-adrenal axis and perioperative steroid plan.",
+    "Diabetes insipidus after pituitary surgery: polyuria above about 3 mL/kg/h with dilute urine (osmolality below 300 mOsm/kg, specific gravity below 1.005) and rising serum sodium; treat with desmopressin 0.5-1 microgram IV or SC and free water.",
+    "Epilepsy surgery: enzyme-inducing anticonvulsants increase relaxant and opioid requirements; for electrocorticography keep volatile low and avoid benzodiazepines; alfentanil, remifentanil bolus, methohexital or etomidate can activate spikes.",
+    "Deep brain stimulation: microelectrode recording and clinical testing are suppressed by GABAergic sedatives; low-dose dexmedetomidine is the usual sedative; control systolic pressure (below about 140 mmHg) to reduce haemorrhage along the track.",
+    "Neuroradiology: remote site, radiation, contrast, anticoagulation and the need for absolute immobility; in MRI respect the 5-gauss line and use only MR-conditional equipment."
+  ],
+  "deep": [
+    {
+      "h": "Awake craniotomy",
+      "p": [
+        "The aim is maximal resection with preserved function by direct cortical and subcortical stimulation mapping while the patient speaks, counts or moves. Success is decided at the pre-operative visit: the anaesthetist explains each stage, the noise, the fixed head and the tasks, and builds rapport. Relative contraindications are an uncooperative or confused patient, severe anxiety or claustrophobia, language barrier without an interpreter, significant dysphasia already, obstructive sleep apnoea or a difficult airway, chronic cough, morbid obesity, inability to lie still, and very vascular or large tumours with raised ICP. Continue anticonvulsants and steroids; avoid long-acting sedative premedication."
+      ],
+      "table": {
+        "head": ["Technique", "How", "For and against"],
+        "rows": [
+          ["Asleep-awake-asleep", "GA (propofol-remifentanil TIVA) with a supraglottic airway for pinning and craniotomy, wake and remove the airway for mapping, then GA again or sedation for closure", "Comfort and controlled ventilation during the stimulating phases; airway manipulation with the head fixed, emergence coughing and delayed wake-up are the risks"],
+          ["Monitored anaesthesia care", "Titrated propofol and remifentanil, or dexmedetomidine 0.2-0.7 micrograms/kg/h after an optional loading dose, with spontaneous breathing and capnography; sedation stopped 10-15 minutes before mapping", "No airway device; risk of hypoventilation, hypercapnia and a tight brain, or disinhibition"],
+          ["Awake-awake-awake", "Scalp block with minimal or no sedation", "Best for testing, avoids airway problems; needs a motivated patient and excellent blocks"]
+        ]
+      },
+      "list": [
+        "Set-up: patient positioned by themselves for comfort, usually semi-lateral facing the anaesthetist and speech therapist, clear drapes, standard monitoring plus arterial line as indicated, urinary catheter only if long, warmed room, antiemetics (ondansetron, dexamethasone).",
+        "Scalp block with ropivacaine 0.375-0.5% or levobupivacaine with adrenaline, 2-3 mL per nerve, keeping within maximum dose (ropivacaine about 3 mg/kg); dural infiltration by the surgeon near the middle meningeal vessels helps.",
+        "Complications and responses: seizures (cold saline, small propofol dose; convert to GA if generalised and persistent), airway obstruction or hypoventilation (reduce sedation, jaw support, nasal airway, supraglottic airway inserted with the head fixed; videolaryngoscope or fibreoptic scope available), pain, nausea, agitation or loss of cooperation, brain bulge from hypercapnia, air embolism, new deficits.",
+        "Conversion to GA is needed in a small minority (around 2% in pooled series); have the plan rehearsed, including how to access the airway under drapes and in pins.",
+        "Reviews (for example Stevanovic 2016) show similar failure and complication rates between the main techniques: local expertise decides."
+      ]
+    },
+    {
+      "h": "Posterior fossa surgery",
+      "list": [
+        "Pathology: cerebellar tumours and haemorrhage, vestibular schwannoma, microvascular decompression, Chiari malformation; in children medulloblastoma, ependymoma and astrocytoma. Obstructive hydrocephalus is common: assess consciousness, vomiting-related dehydration and bulbar function, and whether a ventricular drain or shunt is needed first.",
+        "Position: prone, lateral, park-bench or sitting, each with its own risks; neck flexion can kink the tube or advance it endobronchially and obstruct venous drainage; use a reinforced tube and re-check after positioning.",
+        "Brainstem and cranial nerve signs: stimulation of the trigeminal nerve or brainstem causes bradycardia or asystole and hypertension (trigeminocardiac reflex); vagal stimulation causes bradycardia and hypotension; injury to the respiratory centres is masked by controlled ventilation. Inform the surgeon and let the stimulus stop; treat with anticholinergics only if persistent, because the signs are the monitor.",
+        "Neuromonitoring: facial nerve EMG for vestibular schwannoma (no relaxant after intubation or keep partial block), brainstem auditory evoked potentials (robust to anaesthetics), somatosensory and motor evoked potentials for brainstem lesions (TIVA).",
+        "Venous air embolism precautions in any head-up position.",
+        "Extubation: decide by pre-operative bulbar function, extent of brainstem and lower cranial nerve (IX, X, XII) handling, duration, facial and tongue swelling and conscious level; if in doubt, keep intubated, check for a cuff leak and assess gag and cough later.",
+        "Postoperative problems: posterior fossa haematoma or oedema with rapid deterioration, hydrocephalus, pneumocephalus, aspiration from bulbar palsy, PONV (high risk: multimodal prophylaxis), cerebellar mutism in children."
+      ]
+    },
+    {
+      "h": "Pituitary surgery",
+      "p": [
+        "Adenomas are functioning (prolactin, growth hormone, ACTH, rarely TSH) or non-functioning, the latter presenting with mass effect: bitemporal hemianopia, headache and hypopituitarism. Most are removed by the endoscopic transsphenoidal route; large suprasellar tumours may need craniotomy. Pre-operative assessment covers visual fields, hormone profile with replacement of cortisol and thyroxine, sodium, and imaging for cavernous sinus and carotid involvement."
+      ],
+      "table": {
+        "head": ["Condition", "Anaesthetic implications"],
+        "rows": [
+          ["Acromegaly", "Macroglossia, prognathism, thickened pharyngeal and laryngeal soft tissue, vocal cord and subglottic narrowing: difficult mask ventilation and laryngoscopy in a significant minority, not reliably predicted by Mallampati; obstructive sleep apnoea in most; hypertension, LV hypertrophy and cardiomyopathy, arrhythmia; glucose intolerance; ulnar artery flow may be compromised (take care with radial cannulation). Videolaryngoscope first, smaller tube, awake fibreoptic for the worst cases"],
+          ["Cushing's disease", "Hypertension, diabetes, central obesity and sleep apnoea, hypokalaemic alkalosis, osteoporosis and fragile skin and veins, proximal myopathy, immunosuppression, thromboembolic risk"],
+          ["Hypopituitarism", "Hydrocortisone cover (for example 100 mg at induction then tapered according to local protocol and postoperative morning cortisol), thyroxine replaced before elective surgery"],
+          ["Prolactinoma", "Usually treated medically with dopamine agonists; few specific issues"]
+        ]
+      },
+      "list": [
+        "Conduct: reinforced or south-facing oral tube secured to the left, throat pack by agreement with documented removal, head up, eyes protected, arterial line when comorbidity warrants.",
+        "Nasal preparation with topical vasoconstrictor and adrenaline infiltration can cause severe hypertension and arrhythmia: use dilute solutions, and treat with deepening anaesthesia or short-acting agents rather than beta-blocker alone if phenylephrine was used.",
+        "Remifentanil-based anaesthesia gives stable conditions and rapid emergence. To deliver a suprasellar tumour into the field the surgeon may ask for controlled hypercapnia, a Valsalva manoeuvre or saline injected into a lumbar drain.",
+        "Complications: carotid artery injury (pack, resuscitate, transfer for angiography), CSF leak (lumbar drain, avoid coughing), venous air embolism if head-up, visual deterioration, meningitis.",
+        "Emergence: suction under vision, remove pack, smooth awake extubation; nasal packs mean obligate mouth breathing; avoid positive-pressure mask ventilation and CPAP afterwards because of pneumocephalus risk, which complicates management of sleep apnoea.",
+        "Postoperative: diabetes insipidus (usually day 1-2, often transient; a triphasic pattern of DI, then SIADH around day 5-8, then permanent DI can occur), delayed hyponatraemia about a week after surgery, hypocortisolism: monitor fluid balance, sodium and morning cortisol."
+      ]
+    },
+    {
+      "h": "Epilepsy surgery",
+      "list": [
+        "Procedures: invasive monitoring (subdural grids, stereo-EEG depth electrodes), temporal lobectomy and lesionectomy, corpus callosotomy, hemispherectomy (major blood loss in children), vagal nerve stimulator insertion (bradycardia on test stimulation, hoarseness, worsened sleep apnoea).",
+        "Pre-operative: continue anticonvulsants unless the team wants them reduced for recording; check levels, sodium (carbamazepine, oxcarbazepine), platelets and coagulation (valproate), and ketogenic diet status (avoid dextrose-containing fluids, monitor glucose and acid-base).",
+        "Drug interactions: phenytoin, carbamazepine and phenobarbitone induce metabolism, shortening the action of aminosteroid relaxants and increasing opioid needs; acute administration can do the opposite.",
+        "Electrocorticography: maintain with low-dose volatile (under 0.5 MAC) with or without nitrous oxide, or low-dose propofol stopped 15-20 minutes before recording, plus remifentanil; avoid benzodiazepines; warn about and guard against awareness. If spikes are absent, activation can be attempted with alfentanil 20-50 micrograms/kg, remifentanil bolus, methohexital or etomidate.",
+        "Cortical stimulation for motor mapping needs no or partial neuromuscular block.",
+        "Pro-convulsant and anticonvulsant properties: sevoflurane at high concentration with hyperventilation, enflurane, methohexital, etomidate and pethidine (norpethidine) can provoke seizures; propofol can cause excitatory movements but is anticonvulsant.",
+        "Postoperative: reload or continue anticonvulsants, watch for seizures and for psychiatric and memory effects after temporal resection."
+      ]
+    },
+    {
+      "h": "Deep brain stimulation",
+      "p": [
+        "Electrodes are placed stereotactically in the subthalamic nucleus or globus pallidus interna for Parkinson's disease, the ventral intermediate thalamic nucleus for tremor and the pallidum for dystonia, followed by tunnelling and implantation of the pulse generator under GA, the same day or later. Traditionally stage one is done awake after withholding antiparkinsonian drugs overnight (the 'off' state) so that microelectrode recording and stimulation testing can refine the target; image-guided 'asleep' implantation under GA is increasingly used with comparable motor outcomes in published series."
+      ],
+      "list": [
+        "The stereotactic frame restricts airway access: assess the airway before it is applied, keep the frame key at hand and have a supraglottic airway and videolaryngoscope ready.",
+        "Sedation: propofol and benzodiazepines suppress microelectrode recordings and tremor; opioids can cause rigidity; dexmedetomidine at low dose (about 0.2-0.5 micrograms/kg/h) has the least effect and is stopped or reduced for recording.",
+        "Blood pressure control to systolic below about 140 mmHg (or within 20% of baseline) before electrode passes; intracranial haemorrhage occurs in a few percent.",
+        "Other complications: seizures, venous air embolism in the semi-sitting position (cough is the first sign in an awake patient), airway obstruction, agitation and confusion, 'off' state problems (rigidity, dysphagia, respiratory restriction, pain).",
+        "Parkinson's disease issues: autonomic dysfunction with orthostatic hypotension, aspiration risk, avoid dopamine antagonists (metoclopramide, droperidol, haloperidol, prochlorperazine); domperidone and ondansetron are acceptable; restart levodopa promptly.",
+        "Patients with an implanted system: turn the device off for surgery if possible, use bipolar diathermy, MRI only under device-specific conditions, and beware interference with ECG; diathermy (therapeutic) is contraindicated."
+      ]
+    },
+    {
+      "h": "Neuroradiology and MRI",
+      "list": [
+        "Interventional procedures: coiling, flow diversion and stenting (dual antiplatelets), AVM and tumour embolisation, thrombectomy, vasospasm treatment, carotid stenting (bradycardia and hypotension at balloon inflation), vertebroplasty.",
+        "Environment: distance from help, unfamiliar and crowded room, dim light, moving C-arm and table, long circuits and lines, radiation (lead apron, thyroid shield, distance, dosimeter).",
+        "Requirements: immobility (GA with relaxant or reliable sedation), controlled CO2 and blood pressure manipulated on request, rapid wake-up for examination, anticoagulation monitoring with ACT and protamine ready.",
+        "Contrast: allergic-type reactions, and contrast-associated kidney injury (hydrate, minimise volume, identify eGFR below 30); metformin guidance according to renal function.",
+        "Emergencies are haemorrhagic (reverse heparin, lower pressure, treat ICP, ventricular drain) or occlusive (raise pressure, antiplatelet or thrombolytic by the radiologist).",
+        "MRI: static field always on; projectile risk within the 5-gauss line; screening of patients and staff for implants; MR-conditional monitors, pumps and anaesthetic machine or long lines through waveguides; ECG artefact; burns from looped cables; acoustic noise above 85 dB needing ear protection; heating of the patient; restricted access with induction and resuscitation outside the scanner room; quench hazards (helium venting, hypoxia); gadolinium and nephrogenic systemic fibrosis in severe renal impairment."
+      ]
+    }
+  ],
+  "pearls": [
+    "Awake craniotomy succeeds or fails at the pre-operative visit.",
+    "In posterior fossa surgery, bradycardia is information for the surgeon first and a treatment target second.",
+    "In acromegaly a normal Mallampati score does not predict an easy airway.",
+    "After transsphenoidal surgery no CPAP and no vigorous mask ventilation.",
+    "For DBS, ask whether microelectrode recording is planned before choosing a sedative."
+  ],
+  "guidelines": [
+    { "name": "Lobo FA et al. Anaesthesia for awake craniotomy (British Journal of Anaesthesia review)", "year": "2016", "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(17)30238-6/fulltext" },
+    { "name": "Awake craniotomy (Continuing Education in Anaesthesia, Critical Care and Pain, open access)", "year": "2004", "url": "https://www.bjaed.org/article/S1743-1816(17)30585-1/fulltext" }
+  ],
+  "videos": [
+    { "title": "Scalp block technique for craniotomy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=scalp+block+technique+awake+craniotomy", "kind": "search" },
+    { "title": "Anaesthesia for awake craniotomy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+awake+craniotomy+lecture", "kind": "search" },
+    { "title": "Anaesthesia for pituitary surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+pituitary+surgery+transsphenoidal+acromegaly", "kind": "search" }
+  ],
+  "reading": [
+    "Cottrell and Patel's Neuroanesthesia: chapters on awake craniotomy and epilepsy surgery, posterior fossa surgery, pituitary surgery and interventional neuroradiology",
+    "Miller's Anesthesia: chapter on neurosurgical anesthesia",
+    "Stevanovic A et al. Anaesthesia management for awake craniotomy: systematic review and meta-analysis. PLoS One 2016",
+    "BJA Education: articles on anaesthesia for pituitary surgery, deep brain stimulation, posterior fossa surgery and MRI",
+    "Association of Anaesthetists: guidelines for the safe provision of anaesthesia in magnetic resonance units (2019)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 35-year-old teacher with a left frontal low-grade glioma close to Broca's area is scheduled for awake craniotomy. How will you manage him?",
+      "framework": "Selection and preparation, technique choice, blocks and sedation, mapping phase, complications, closure.",
+      "answer": [
+        "I see him well before surgery with the surgeon and neuropsychologist: I confirm he is motivated, can lie still, has no sleep apnoea or difficult airway, and I walk him through the day and rehearse the language tasks.",
+        "Anticonvulsant and dexamethasone continued; no sedative premedication; antiemetic prophylaxis.",
+        "In theatre he positions himself semi-lateral facing me under clear drapes; standard monitoring with capnography via nasal cannula and an arterial line.",
+        "I use monitored anaesthesia care with dexmedetomidine and low-dose remifentanil, and perform bilateral scalp blocks with ropivacaine and adrenaline, with extra infiltration at pin sites and the incision, total dose calculated.",
+        "Sedation is deepened briefly for pinning and bone work, then stopped about 15 minutes before mapping so he is fully cooperative.",
+        "During mapping I watch him and the monitors: for a seizure I ask for iced saline on the cortex and give propofol 20 mg if it persists; for obstruction I lighten sedation and support the airway, with a supraglottic airway and videolaryngoscope ready.",
+        "After resection I resume sedation for closure and continue to assess speech.",
+        "Postoperative care on the neurosurgical high-dependency unit with paracetamol and the residual scalp block for analgesia."
+      ],
+      "pitfalls": [
+        "No rescue airway plan with the head in pins.",
+        "Treating a mapping seizure with large doses of benzodiazepine that end testing."
+      ],
+      "followups": [
+        "Which nerves do you block for a scalp block?",
+        "He becomes agitated and wants to stop midway: what do you do?",
+        "Compare asleep-awake-asleep with conscious sedation."
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old man with acromegaly is listed for endoscopic transsphenoidal pituitary surgery. What are your concerns and how do you conduct the anaesthetic?",
+      "framework": "Systemic effects of growth hormone excess, airway plan, intra-operative needs, emergence, postoperative endocrine issues.",
+      "answer": [
+        "Airway: large tongue and jaw, soft tissue overgrowth of pharynx and larynx, possible glottic narrowing and sleep apnoea; I ask about snoring, voice change and CPAP use and plan for difficulty whatever the bedside tests show.",
+        "Cardiovascular: hypertension, LV hypertrophy, cardiomyopathy and arrhythmia: ECG and echo; metabolic: glucose control. I confirm the hormone profile and steroid plan with endocrinology.",
+        "Induction with good pre-oxygenation, head-up, large face mask and oral airway ready, videolaryngoscope first with a 7.0 tube and smaller sizes available; awake fibreoptic intubation if there is stridor, severe apnoea or previous difficulty.",
+        "Reinforced tube fixed away from the surgeon, throat pack recorded, arterial line if cardiac involvement.",
+        "TIVA with propofol and remifentanil; I anticipate hypertension with nasal adrenaline and treat by deepening; hydrocortisone as per protocol.",
+        "At the end: pack out, suction under vision, extubate awake and sitting up because he will be an obligate mouth breather with sleep apnoea, and CPAP is contraindicated.",
+        "Postoperatively monitored bed, hourly urine output and regular sodium for diabetes insipidus, glucose monitoring and morning cortisol."
+      ],
+      "pitfalls": [
+        "Planning routine postoperative CPAP.",
+        "Forgetting steroid cover and DI monitoring."
+      ],
+      "followups": [
+        "How do you diagnose and treat diabetes insipidus?",
+        "The surgeon reports brisk arterial bleeding: what has happened and what do you do?",
+        "How would Cushing's disease change your plan?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 3,
+      "q": "What are the anaesthetic considerations for deep brain stimulator insertion in Parkinson's disease?",
+      "framework": "Procedure stages, patient factors, awake versus asleep, sedation and recording, complications.",
+      "answer": [
+        "Two stages: frame placement, imaging and electrode insertion through burr holes, then tunnelling and generator implantation under GA.",
+        "Patient factors: often elderly, 'off' medication with rigidity, tremor, dysphagia and restricted breathing, autonomic dysfunction, cognitive or mood changes.",
+        "Awake insertion permits microelectrode recording and stimulation testing for benefit and side-effects; asleep image-guided insertion is an accepted alternative for those who cannot tolerate it.",
+        "If awake: scalp block and frame-site infiltration, comfortable semi-sitting position, minimal sedation with low-dose dexmedetomidine, avoiding propofol and benzodiazepines before recording.",
+        "The frame impedes airway management: I assess the airway beforehand and keep rescue devices and the frame key available.",
+        "I keep systolic pressure below about 140 mmHg with labetalol or similar to reduce track haemorrhage, and watch for seizures, air embolism and neurological change.",
+        "Antiemetics that are not dopamine antagonists; restart antiparkinsonian drugs as soon as testing is complete.",
+        "For later surgery in a patient with a stimulator: bipolar diathermy, device off where possible and MRI only under the manufacturer's conditions."
+      ],
+      "pitfalls": [
+        "Midazolam premedication on the day of microelectrode recording.",
+        "Using metoclopramide."
+      ],
+      "followups": [
+        "Which sedatives interfere with microelectrode recording?",
+        "How does air embolism present in an awake patient?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "The institute is commissioning a new neuro-interventional suite. What do you insist on from the anaesthesia side?",
+      "framework": "Equipment parity with theatre, layout and access, staffing, protocols, radiation safety, recovery.",
+      "answer": [
+        "The same standard as a main theatre: anaesthesia workstation, piped gases and scavenging, suction, full monitoring including invasive pressure, capnography and neuromuscular monitoring, difficult airway trolley, defibrillator, infusion pumps and a point-of-care ACT machine.",
+        "Layout that lets me reach the airway with the C-arm in place, slave monitors visible from behind the lead screen, long circuits and extension lines, adequate lighting, warming devices.",
+        "A trained anaesthesia assistant for every case and a clear route to summon help; drills for aneurysm rupture, contrast anaphylaxis and transfer to CT or theatre.",
+        "Written protocols: thrombectomy pathway with no-delay targets and blood pressure goals, heparin and protamine, contrast and renal protection, antiplatelet loading.",
+        "Radiation protection: lead aprons and thyroid shields that fit, dosimeters, pregnancy policy.",
+        "A staffed recovery area or direct ICU transfer protocol with monitoring during transport.",
+        "Audit of door-to-puncture times, conversions and complications."
+      ],
+      "pitfalls": [
+        "Accepting 'remote site' standards lower than theatre."
+      ],
+      "followups": [
+        "What additional considerations apply to an MRI suite?"
+      ]
+    }
+  ]
+}

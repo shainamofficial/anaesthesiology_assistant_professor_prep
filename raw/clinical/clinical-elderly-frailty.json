@@ -1,0 +1,277 @@
+{
+  "id": "clinical-elderly-frailty",
+  "domain": "clinical",
+  "order": 10,
+  "title": "The elderly patient: frailty, delirium and neurocognitive disorders, hip fracture, polypharmacy",
+  "priority": "must",
+  "summary": "Assess frailty rather than age, use the 2018 nomenclature for perioperative neurocognitive disorders, know what prevents delirium and what the big trials of anaesthetic depth and technique showed, and be able to run a hip fracture pathway.",
+  "highYield": [
+    "**Frailty** is a state of reduced physiological reserve and vulnerability to stressors, distinct from age, comorbidity and disability. It independently predicts mortality, complications, delirium, longer stay and discharge to care.",
+    "Tools: **Clinical Frailty Scale** (Rockwood, 1 to 9; 5 or more is frail), **Fried phenotype** (3 or more of weight loss, exhaustion, weakness, slow gait, low activity), **Frailty Index** (deficit accumulation), Edmonton Frail Scale, FRAIL questionnaire.",
+    "**2018 nomenclature (Evered et al.)**: 'perioperative neurocognitive disorders' (PND) is the umbrella term: pre-existing neurocognitive disorder; **postoperative delirium** (up to 7 days or discharge); **delayed neurocognitive recovery** (up to 30 days); **postoperative neurocognitive disorder, mild or major** (30 days to 12 months). 'POCD' is retained only as a research term.",
+    "**Delirium**: acute, fluctuating disturbance of attention and awareness; hypoactive form is commonest and most often missed. Screen with 4AT or CAM (CAM-ICU in ventilated patients).",
+    "Prevention is mainly **non-pharmacological and multicomponent** (orientation, glasses and hearing aids, sleep, mobilisation, hydration, pain control, avoiding catheters and deliriogenic drugs); about a third of cases are preventable.",
+    "**ESAIC 2023 delirium guideline update**: screen for risk factors, use multicomponent interventions, avoid benzodiazepine premedication, consider dexmedetomidine, and use EEG-based depth monitoring to avoid burst suppression.",
+    "Trials: **ENGAGES (JAMA 2019)** EEG-guided anaesthesia did not reduce delirium. **REGAIN (NEJM 2021)** and **RAGA (JAMA 2022)**: spinal versus general anaesthesia for hip fracture gave no difference in delirium, survival or ambulation.",
+    "**Hip fracture**: surgery within 36 hours (within 48 hours at most), orthogeriatric co-management, nerve block on admission, neither spinal nor general proven superior; anticipate **bone cement implantation syndrome**.",
+    "**MAC falls about 6% per decade after age 40**; reduce doses of induction agents, opioids and benzodiazepines, and expect slower onset and longer duration.",
+    "**AGS Beers Criteria 2023** and STOPP/START identify potentially inappropriate drugs: avoid benzodiazepines, anticholinergics, first-generation antihistamines and pethidine in older adults."
+  ],
+  "deep": [
+    {
+      "h": "Physiology of ageing that changes anaesthesia",
+      "table": {
+        "head": ["System", "Change", "Consequence"],
+        "rows": [
+          ["Cardiovascular", "Stiff arteries and ventricle, diastolic dysfunction, reduced beta-receptor responsiveness, conduction tissue fibrosis, dependence on atrial contraction and preload", "Labile pressure, hypotension at induction and with neuraxial block, poor tolerance of AF and of fluid shifts, limited heart rate response"],
+          ["Respiratory", "Reduced elastic recoil and chest wall compliance, closing capacity exceeds FRC, reduced response to hypoxia and hypercarbia, weak cough and airway reflexes", "Lower baseline PaO2, atelectasis, aspiration, sensitivity to opioids and residual block"],
+          ["Nervous system", "Neuronal loss, reduced neurotransmitters, reduced cerebral reserve", "Lower MAC and hypnotic requirements, delirium, autonomic dysfunction"],
+          ["Renal", "GFR falls about 1 mL/min per year after 40; creatinine may stay normal because muscle mass falls", "Drug accumulation, impaired sodium and water handling, AKI"],
+          ["Hepatic", "Reduced liver mass and blood flow", "Reduced clearance of high-extraction drugs"],
+          ["Body composition", "Less muscle and water, more fat, lower albumin", "Higher peak concentrations of water-soluble drugs, prolonged effect of lipid-soluble drugs, more free drug"],
+          ["Thermoregulation and skin", "Impaired vasoconstriction and shivering, thin skin", "Hypothermia, pressure injury, nerve injury"]
+        ]
+      },
+      "list": [
+        "Induction: propofol requirement falls by about a third to a half; give slowly, because arm-brain circulation time is prolonged.",
+        "Neuraxial: higher spread of spinal and epidural local anaesthetic; reduce dose.",
+        "Neuromuscular blockers: onset slower; duration of aminosteroids prolonged; atracurium and cisatracurium unaffected. Residual block is more common and more harmful; monitor quantitatively.",
+        "Edentulous patients may be difficult to mask ventilate but easier to intubate; cervical spondylosis limits extension."
+      ]
+    },
+    {
+      "h": "Frailty and comprehensive assessment",
+      "p": [
+        "Two conceptual models exist. The phenotype model (Fried) treats frailty as a syndrome with five physical features. The deficit accumulation model (Rockwood) counts deficits across domains to give an index between 0 and 1. For the pre-anaesthetic clinic the Clinical Frailty Scale is the quickest: it is a judgement-based pictorial scale from 1 (very fit) to 9 (terminally ill) based on function over the preceding two weeks, and it has been validated against surgical outcomes. The CPOC and British Geriatrics Society 2021 guideline recommends that all patients over 65 (and younger at-risk patients) are screened with the CFS, and that those scoring 5 or more have comprehensive geriatric assessment and optimisation."
+      ],
+      "list": [
+        "**Comprehensive geriatric assessment** covers medical comorbidity, medications, cognition (Mini-Cog, MoCA), mood, function (activities of daily living), mobility and falls, nutrition, continence, sensory impairment, social support and the patient's goals.",
+        "**Why it matters**: frailty roughly doubles to triples mortality and major complication risk in cohort studies, independent of age and ASA class.",
+        "**What can be modified**: nutrition and protein intake, exercise prehabilitation, anaemia, deprescribing, sensory aids, treatment of depression, planning of discharge and social support.",
+        "**Shared decision-making**: discuss what matters to the patient (independence, cognition, time at home), realistic outcomes including loss of independence, non-operative alternatives, and ceilings of care. Document advance care plans.",
+        "**Sarcopenia** (low muscle mass and strength; grip strength, gait speed, CT psoas area) overlaps with frailty and predicts outcome.",
+        "**Emergency laparotomy**: frailty predicts mortality at every age; NELA data support geriatrician input for patients aged 65 and over who are frail and all those aged 80 and over.",
+        "Indian context: joint families may give strong social support, but there are few geriatricians; the anaesthetist often has to lead frailty screening and family discussion, and decisions are commonly made by relatives, so the patient's own wishes must be sought actively."
+      ]
+    },
+    {
+      "h": "Perioperative neurocognitive disorders: nomenclature and delirium",
+      "p": [
+        "The 2018 international nomenclature aligned perioperative cognitive change with DSM-5. Diagnosis of a neurocognitive disorder requires a subjective cognitive concern, objective decline on testing (1 to 2 standard deviations for mild, more than 2 for major) and, for major, impairment in instrumental activities of daily living. The term 'postoperative' is applied as a specifier up to 12 months; after that, the diagnosis is simply mild or major neurocognitive disorder.",
+        "Postoperative delirium is defined by DSM-5 criteria: an acute disturbance in attention and awareness that fluctuates, with an additional cognitive disturbance, not explained by a pre-existing disorder. It typically appears on postoperative days 1 to 3. Emergence delirium in the recovery room is considered separately. Incidence ranges from under 10% after minor elective surgery to 30 to 50% after hip fracture and cardiac surgery. It is associated with mortality, longer stay, institutionalisation and later cognitive decline, although causality is debated."
+      ],
+      "list": [
+        "**Predisposing factors**: age, pre-existing cognitive impairment or dementia (the strongest), frailty, sensory impairment, depression, alcohol use, polypharmacy, malnutrition, comorbidity, previous delirium.",
+        "**Precipitating factors**: major, emergency or prolonged surgery; pain; infection; hypoxia; hypotension; electrolyte and glucose disturbance; anaemia and transfusion; urinary retention and catheters; constipation; sleep deprivation; ICU admission; drugs (benzodiazepines, anticholinergics, pethidine, antihistamines, high-dose opioids or under-treated pain).",
+        "**Subtypes**: hyperactive, hypoactive (commonest, worst prognosis, missed), mixed.",
+        "**Screening**: 4AT (alertness, AMT4, attention, acute change; score of 4 or more suggests delirium), CAM and 3D-CAM, CAM-ICU, Nu-DESC in recovery. Screen at least daily for the first days in at-risk patients.",
+        "**Prevention**: multicomponent non-pharmacological bundles such as the Hospital Elder Life Program; orthogeriatric co-management; avoid benzodiazepines and anticholinergics; multimodal analgesia with regional techniques; avoid prolonged fasting and dehydration; day-night routine; family presence.",
+        "**Pharmacological prevention**: dexmedetomidine reduces delirium in several trials, mainly in ICU and cardiac surgery populations, at the cost of bradycardia and hypotension; ESAIC 2023 suggests considering it. Prophylactic antipsychotics are not recommended. Melatonin evidence is inconsistent. A single subanaesthetic dose of ketamine did not prevent delirium and increased hallucinations (PODCAST, Lancet 2017).",
+        "**Treatment**: find and treat the cause (pain, infection, retention, hypoxia, drugs, withdrawal), continue non-drug measures, and reserve low-dose haloperidol (0.25 to 0.5 mg) or an atypical antipsychotic for distressing symptoms or danger to self or others, for the shortest time; avoid haloperidol in Parkinson's disease and Lewy body dementia and check the QT interval. Benzodiazepines only for alcohol or benzodiazepine withdrawal."
+      ]
+    },
+    {
+      "h": "Does anaesthetic technique or depth matter? The trials",
+      "table": {
+        "head": ["Trial", "Question", "Result"],
+        "rows": [
+          ["CODA (BJA 2013)", "BIS-guided versus routine care in elderly patients, major non-cardiac surgery", "Less delirium and less cognitive decline at 3 months with BIS guidance"],
+          ["ENGAGES (JAMA 2019)", "EEG-guided anaesthesia to minimise burst suppression versus usual care, age 60 or more, major surgery (about 1200 patients)", "No reduction in delirium (26% versus 23%); less volatile agent used; more hypotension in control group"],
+          ["Balanced delirium substudy (BJA 2021)", "BIS 50 versus BIS 35 in patients aged 60 or more", "Less delirium with lighter anaesthesia (19% versus 28%)"],
+          ["ENGAGES-Canada (JAMA 2024)", "EEG-guided anaesthesia in cardiac surgery", "No reduction in delirium"],
+          ["REGAIN (NEJM 2021)", "Spinal versus general anaesthesia for hip fracture, 1600 patients", "No difference in death or inability to walk at 60 days; delirium similar (about 20% in each group)"],
+          ["RAGA (JAMA 2022)", "Regional (without sedation) versus general anaesthesia for hip fracture, about 950 patients in China", "No difference in delirium within 7 days"]
+        ]
+      },
+      "p": [
+        "A balanced reading: the evidence is mixed on depth. Avoiding unnecessarily deep anaesthesia and burst suppression is low-cost and reasonable, and ESAIC 2023 supports index-guided titration, but ENGAGES shows that EEG guidance alone is not a reliable preventive. Burst suppression may be a marker of a vulnerable brain as much as a cause of injury. Regional anaesthesia has not been shown to reduce delirium or long-term cognitive decline compared with general anaesthesia; heavy sedation during spinal anaesthesia may negate any advantage. There is no convincing evidence that volatile and intravenous maintenance differ in delirium outcomes.",
+        "For counselling: most cognitive change after surgery recovers within weeks to months. Whether anaesthesia and surgery accelerate long-term dementia in humans is not established; large cohort and twin studies have not shown an independent effect of anaesthetic exposure."
+      ]
+    },
+    {
+      "h": "Hip fracture pathway",
+      "list": [
+        "**Epidemiology and urgency**: frail patients with a 30-day mortality of roughly 5 to 10% and one-year mortality up to a third. Delay to surgery increases mortality, pressure sores, pneumonia and thromboembolism. Standards (NICE CG124, Association of Anaesthetists 2020): surgery on the day of, or the day after, admission, within 36 hours, on a planned trauma list with senior staff.",
+        "**Acceptable reasons to delay** (older AAGBI list): haemoglobin below 8 g/dL, sodium below 120 or above 150 mmol/L, potassium below 2.8 or above 6.0 mmol/L, uncontrolled diabetes, uncontrolled or acute left ventricular failure, correctable arrhythmia with ventricular rate above 120, chest infection with sepsis, reversible coagulopathy. Awaiting echocardiography for a murmur is not acceptable unless it can be done without delay; anaesthetise as for aortic stenosis.",
+        "**Analgesia**: regular paracetamol, fascia iliaca or femoral nerve block in the emergency department repeated or continued as needed, cautious opioids, avoid NSAIDs.",
+        "**Anticoagulants and antiplatelets**: do not delay for aspirin or clopidogrel (use general anaesthesia if neuraxial block is contraindicated); reverse warfarin with vitamin K and, if needed, prothrombin complex concentrate; for direct oral anticoagulants operate once the drug effect has worn off by time and renal function, without waiting longer than necessary.",
+        "**Technique**: spinal or general, by patient factors and anticoagulation. Association of Anaesthetists 2020 suggests low-dose intrathecal bupivacaine (under 10 mg of 0.5% hyperbaric) to limit hypotension, minimal or no sedation, and nerve block with either technique. Avoid intrathecal opioid with long-acting respiratory effects in the very frail. With general anaesthesia use reduced doses and depth monitoring.",
+        "**Blood pressure**: hypotension is common and associated with mortality (ASAP-2 analyses); invasive monitoring in the high-risk, vasopressor early.",
+        "**Bone cement implantation syndrome**: hypoxia, hypotension, arrhythmia, raised pulmonary vascular resistance and cardiac arrest around cementing, prosthesis insertion or joint reduction, from embolisation of marrow contents and mediator release. Risk factors: age, poor cardiopulmonary reserve, pulmonary hypertension, pathological fracture, long-stem prosthesis, male sex, diuretics. Prevention (AAGBI, BOA and BGS 2015 safety guideline): identify risk, communicate at cementing, surgeon washes and dries the canal, uses a suction catheter and vent, cement gun retrograde filling and avoids excessive pressurisation; anaesthetist ensures euvolaemia, raised inspired oxygen, vasopressor ready and vigilance.",
+        "**Risk scoring**: Nottingham Hip Fracture Score (age, sex, haemoglobin, cognition, residence, comorbidities, malignancy).",
+        "**After surgery**: orthogeriatric review, delirium screening, early mobilisation on day 1, nutrition, thromboprophylaxis, bone protection and falls assessment, transfusion threshold around 8 g/dL or symptoms (FOCUS trial).",
+        "**India**: delays are often due to late presentation, financial constraints and waiting for 'fitness'; a faculty member can change this with a protocolised fast-track pathway."
+      ]
+    },
+    {
+      "h": "Polypharmacy and prescribing",
+      "list": [
+        "Polypharmacy (five or more drugs) is the rule; adverse drug reactions and interactions rise steeply with number. Perform medicines reconciliation, including over-the-counter and traditional preparations.",
+        "**AGS Beers Criteria (2023 update)**: lists of drugs to avoid in adults 65 and over, to avoid in certain conditions, to use with caution, interactions, and renal dose adjustments.",
+        "**STOPP/START** (version 3, 2023): explicit criteria for potentially inappropriate prescriptions and potential omissions; more widely used in Europe.",
+        "Perioperative drugs to avoid or minimise in older adults: benzodiazepines (delirium, falls), pethidine (norpethidine, anticholinergic effect), first-generation antihistamines such as promethazine and diphenhydramine, scopolamine and other strong anticholinergics (atropine crosses the blood-brain barrier; glycopyrrolate does not), metoclopramide (extrapyramidal effects), tramadol (seizures, serotonin syndrome, hyponatraemia), NSAIDs (renal, gastrointestinal, cardiac), long-acting sulfonylureas, and gabapentinoids in combination with opioids (sedation, respiratory depression).",
+        "**Anticholinergic burden**: cumulative; scales exist; associated with delirium and cognitive decline.",
+        "Continue: anti-Parkinson drugs, antiepileptics, cardiac drugs as appropriate, cholinesterase inhibitors for dementia (they may prolong suxamethonium and antagonise non-depolarising block slightly; clinical significance is small).",
+        "Analgesia: regular paracetamol, regional techniques, lowest effective opioid dose with laxatives; start low, go slow, but treat pain, since under-treated pain also causes delirium.",
+        "Use the admission to deprescribe with the physician and communicate changes to the family and primary doctor."
+      ]
+    }
+  ],
+  "pearls": [
+    "Age is not a diagnosis: say 'I would assess frailty with the Clinical Frailty Scale' early in any elderly case.",
+    "Use the 2018 terms. Saying 'POCD' for everything dates you; explain delayed neurocognitive recovery and postoperative NCD.",
+    "The single most effective anti-delirium intervention is a multicomponent non-drug bundle, not a drug or a monitor.",
+    "Quote REGAIN and RAGA when asked whether spinal is better than general for hip fracture: no difference in delirium or mortality.",
+    "Hypoactive delirium is the quiet patient who is 'no trouble'; screen actively.",
+    "Do not delay hip fracture surgery for an echocardiogram; manage as presumed aortic stenosis."
+  ],
+  "guidelines": [
+    { "name": "ESAIC evidence-based and consensus-based guideline on postoperative delirium in adult patients (update)", "year": "2023", "url": "https://esaic.org/guideline/postoperative-delirium/" },
+    { "name": "Recommendations for the nomenclature of cognitive change associated with anaesthesia and surgery (Evered et al.)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30325806/" },
+    { "name": "Centre for Perioperative Care and British Geriatrics Society: Guideline for Perioperative Care for People Living with Frailty Undergoing Elective and Emergency Surgery", "year": "2021", "url": "https://www.cpoc.org.uk/sites/cpoc/files/documents/2021-09/CPOC-BGS-Frailty-Guideline-2021.pdf" },
+    { "name": "American Geriatrics Society updated AGS Beers Criteria for potentially inappropriate medication use in older adults", "year": "2023", "url": "https://agsjournals.onlinelibrary.wiley.com/doi/10.1111/jgs.18372" }
+  ],
+  "videos": [
+    { "title": "Postoperative delirium and perioperative neurocognitive disorders", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=postoperative+delirium+perioperative+neurocognitive+disorders+anaesthesia+lecture", "kind": "search" },
+    { "title": "Anaesthesia for hip fracture surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+hip+fracture+surgery+guideline+REGAIN", "kind": "search" },
+    { "title": "Frailty assessment before surgery: Clinical Frailty Scale", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=frailty+assessment+before+surgery+clinical+frailty+scale+perioperative", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on geriatric anaesthesia",
+    "Barash Clinical Anesthesia: anaesthesia for the older patient",
+    "Stoelting's Anesthesia and Co-Existing Disease: diseases of ageing",
+    "Association of Anaesthetists: Guideline for the management of hip fractures 2020 (open access, Anaesthesia 2021)",
+    "AAGBI, British Orthopaedic Association and British Geriatrics Society: Safety guideline on reducing the risk from cemented hemiarthroplasty for hip fracture 2015",
+    "BJA Education articles on frailty, postoperative delirium, and perioperative neurocognitive disorders; REGAIN (NEJM 2021), RAGA (JAMA 2022), ENGAGES (JAMA 2019)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An 84-year-old woman with mild dementia, living with her son's family, is admitted at night with an intertrochanteric fracture. She takes aspirin, amlodipine and donepezil. You are the consultant responsible for the trauma list tomorrow. How will you manage her?",
+      "framework": "Pathway thinking: immediate analgesia and assessment, timing, technique, intraoperative priorities, delirium prevention and aftercare.",
+      "answer": [
+        "My aim is surgery tomorrow, within 36 hours of admission, with her optimised but not delayed for tests that will not change management.",
+        "Tonight: a fascia iliaca block by the on-call resident, regular paracetamol, intravenous fluids, pressure-area care, and bloods: haemoglobin, electrolytes, renal function, group and screen, ECG. No routine echo unless she has signs of failure or a murmur with symptoms, and even then it must not delay surgery.",
+        "I assess frailty with the Clinical Frailty Scale, baseline cognition with a 4AT, nutrition and usual mobility, and I speak to her and the family about goals, risks including delirium, and resuscitation preferences.",
+        "Aspirin is not a reason to delay or to avoid spinal anaesthesia. Donepezil is continued. Amlodipine is given unless she is hypotensive.",
+        "Technique: either is acceptable on REGAIN and RAGA. I would choose a low-dose spinal, under 10 mg of hyperbaric bupivacaine without long-acting intrathecal opioid, with the block already in place for positioning and minimal or no sedation. If she cannot cooperate, a light general anaesthetic with depth monitoring and the nerve block.",
+        "Intraoperative: avoid hypotension with early vasopressor, keep her warm, modest fluids, tranexamic acid if no contraindication, and antibiotic prophylaxis. For an intertrochanteric fracture fixation is usually with a nail or sliding screw, so cement is not used; if a cemented prosthesis were planned I would follow the cement safety checklist.",
+        "Delirium prevention: glasses and hearing aid on, family present, avoid benzodiazepines and anticholinergics, treat pain, early eating and drinking, catheter out early, sleep hygiene.",
+        "Postoperative: orthogeriatric or physician review, daily 4AT, mobilisation on day 1, thromboprophylaxis, haemoglobin check with transfusion below about 8 g/dL or symptoms, bone health and falls assessment before discharge."
+      ],
+      "pitfalls": [
+        "Postponing for cardiology review or echo.",
+        "Heavy sedation with midazolam during the spinal.",
+        "No mention of delirium prevention or orthogeriatric care."
+      ],
+      "followups": [
+        "What did the REGAIN trial show?",
+        "What would you do if she were on apixaban?",
+        "Describe bone cement implantation syndrome and its prevention."
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the current nomenclature for cognitive change after anaesthesia and surgery? Is 'POCD' still a valid term?",
+      "framework": "Why it changed, the umbrella term, each category with its time window, diagnostic criteria, and what you tell patients.",
+      "answer": [
+        "In 2018 an international multidisciplinary group published recommendations, simultaneously in several journals, to align perioperative cognitive terminology with DSM-5 and with clinical neurology.",
+        "The umbrella term is perioperative neurocognitive disorders.",
+        "It includes cognitive impairment present before surgery, termed neurocognitive disorder, mild or major.",
+        "Postoperative delirium is an acute event occurring in hospital up to one week after surgery or until discharge, meeting DSM-5 criteria.",
+        "Cognitive decline diagnosed up to 30 days is called delayed neurocognitive recovery.",
+        "Decline diagnosed from 30 days to 12 months is postoperative neurocognitive disorder, mild or major. Beyond 12 months the 'postoperative' specifier is dropped.",
+        "Diagnosis requires a cognitive concern from the patient, an informant or the clinician, objective impairment on testing, and assessment of activities of daily living, which distinguishes mild from major.",
+        "POCD was a research construct defined only by test scores with no agreed criteria and no requirement for symptoms; it is no longer recommended for clinical use.",
+        "For patients I explain that confusion in the first days is common in older people and usually resolves, that subtle changes can last weeks to months, and that long-term dementia caused by anaesthesia is not established."
+      ],
+      "pitfalls": [
+        "Mixing up the time windows.",
+        "Calling delirium and POCD the same thing."
+      ],
+      "followups": [
+        "How do you diagnose delirium at the bedside?",
+        "What are the proposed mechanisms of perioperative neurocognitive disorders?",
+        "Would you tell a 70-year-old that general anaesthesia causes dementia?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Does monitoring depth of anaesthesia prevent postoperative delirium? What is the evidence?",
+      "framework": "Rationale, positive trials, negative trials, reconcile, guideline position, your practice.",
+      "answer": [
+        "The rationale is that older brains need less anaesthetic, that excessive depth produces EEG burst suppression, and that burst suppression is associated with delirium in observational studies.",
+        "Early trials such as CODA in 2013 found less delirium with BIS-guided anaesthesia.",
+        "ENGAGES in 2019 randomised over 1200 patients aged 60 or more having major surgery to EEG-guided anaesthesia aimed at minimising suppression or to usual care. Volatile dose and suppression time were reduced, but delirium was not: about 26% versus 23%.",
+        "The delirium substudy of the Balanced trial in 2021 compared BIS targets of 50 and 35 and found less delirium with the lighter target, 19% versus 28%.",
+        "ENGAGES-Canada in 2024 in cardiac surgery was again negative.",
+        "Reconciling these: comparing light with deliberately deep anaesthesia shows harm from depth, but adding a monitor to reasonable usual care adds little; and suppression at low anaesthetic doses may mark a vulnerable brain.",
+        "The ESAIC 2023 update still recommends index-based monitoring to avoid excessively deep anaesthesia, as a low-risk measure within a bundle.",
+        "My practice: I use processed EEG in older patients to avoid overdose and suppression and to reduce hypotension, but I tell residents that the interventions with the strongest evidence are multicomponent non-pharmacological care and avoidance of deliriogenic drugs."
+      ],
+      "pitfalls": [
+        "Claiming BIS prevents delirium as established fact.",
+        "Dismissing depth monitoring entirely on ENGAGES."
+      ],
+      "followups": [
+        "What are the limitations of BIS in the elderly?",
+        "What is the evidence for dexmedetomidine?",
+        "Does regional anaesthesia reduce delirium?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "On the second night after a colectomy, a 78-year-old man pulls out his nasogastric tube and tries to climb out of bed. The ward nurse asks you to prescribe something to sedate him. What do you do?",
+      "framework": "Assess before prescribing: confirm delirium, search for causes in a systematic order, non-drug measures, then cautious drug use, and follow-up.",
+      "answer": [
+        "I go and see him; agitation at night after major surgery is hyperactive delirium until proven otherwise, and delirium is a symptom of something.",
+        "I confirm with a quick 4AT or CAM: acute onset, fluctuating course, inattention, disorganised thinking or altered alertness.",
+        "I look for precipitants systematically: observations and saturation for hypoxia and sepsis; pain score; abdomen for an anastomotic leak or ileus; bladder for retention; glucose, sodium and other electrolytes, haemoglobin; chest for pneumonia.",
+        "I review the drug chart for benzodiazepines, antihistamines, anticholinergics, tramadol, high-dose opioids, and I ask about alcohol and regular sedatives that may have been stopped, because withdrawal changes the treatment.",
+        "Non-drug measures first: a calm, lit environment, reorientation, his glasses and hearing aids, a family member at the bedside, remove unnecessary lines and catheters, treat pain properly with paracetamol and regional or small opioid doses.",
+        "If he remains a danger to himself or others, I give a small dose of haloperidol, 0.25 to 0.5 mg, repeated cautiously, having checked for Parkinson's disease and a prolonged QT; I avoid benzodiazepines unless this is alcohol or benzodiazepine withdrawal. Physical restraint is a last resort.",
+        "I inform the surgical team, since new delirium on day two may be the first sign of a leak or sepsis, and arrange investigations accordingly.",
+        "He is reviewed daily with delirium screening, and I explain to the family what delirium is and that it usually resolves."
+      ],
+      "pitfalls": [
+        "Prescribing midazolam or lorazepam over the telephone.",
+        "Not looking for a surgical complication, retention or withdrawal.",
+        "Ignoring pain."
+      ],
+      "followups": [
+        "How would you recognise and treat alcohol withdrawal here?",
+        "Which drugs would you avoid in a patient with Parkinson's disease who becomes delirious?",
+        "What long-term consequences of delirium would you explain to the family?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Hip fracture patients in this hospital wait four to five days for surgery. As faculty, how would you bring that down?",
+      "framework": "Diagnose the delay with data, redesign the pathway with stakeholders, standardise decisions, measure.",
+      "answer": [
+        "First I would measure: time from admission to surgery for the last 50 patients and the documented reason for each delay.",
+        "In my experience the causes are waiting for medical or cardiology 'fitness', echocardiography, anticoagulant washout, lack of a dedicated list, implant availability and cost, and blood.",
+        "I would convene orthopaedics, anaesthesia, medicine, cardiology, nursing and administration and agree a fast-track pathway with a target of surgery within 36 to 48 hours.",
+        "Components: an admission order set with fascia iliaca block, fluids, bloods and ECG; an agreed short list of acceptable reasons to delay; no routine echocardiography or cardiology referral; an anticoagulant protocol.",
+        "A protected daytime trauma slot each day with a senior anaesthetist and surgeon, and hip fractures prioritised on it.",
+        "A daily joint round by anaesthesia and medicine acting as orthogeriatric review, with a delirium prevention and early mobilisation bundle.",
+        "Address implants and finance with the administration, including use of government insurance schemes, so that payment does not delay surgery.",
+        "Audit monthly: time to surgery, 30-day mortality, length of stay, delirium and pressure sores, displayed on a run chart; present at the mortality and morbidity meeting. This becomes a registry and a research resource for the department."
+      ],
+      "pitfalls": [
+        "Blaming other departments.",
+        "Proposing changes without baseline data or a target."
+      ],
+      "followups": [
+        "What are acceptable reasons to delay hip fracture surgery?",
+        "How would you train residents to do fascia iliaca blocks safely in the emergency department?",
+        "Which outcome would you report to the director?"
+      ]
+    }
+  ]
+}

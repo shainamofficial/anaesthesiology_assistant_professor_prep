@@ -1,0 +1,276 @@
+{
+  "id": "subspec-burns",
+  "domain": "subspec",
+  "order": 21,
+  "title": "Burns: resuscitation, inhalation injury, pharmacology and repeated anaesthesia",
+  "priority": "must",
+  "summary": "Estimate the burn, resuscitate by formula but titrate to response, recognise and manage inhalation injury, know why suxamethonium is dangerous and non-depolarising relaxants fail, and provide safe repeated anaesthesia and analgesia.",
+  "highYield": [
+    "Estimate area with the rule of nines (adults) or the Lund and Browder chart (children); the patient's palm with fingers is about 1%. Erythema alone is not counted.",
+    "**Parkland**: 4 mL/kg per % TBSA of Ringer's lactate in 24 hours, half in the first 8 hours **from the time of the burn**. Modified Brooke: 2 mL/kg per %. ATLS (10th edition onward) starts adults at 2 mL/kg per % and titrates.",
+    "Formulae are starting points. Titrate to urine output: 0.5 mL/kg/h in adults, 1 mL/kg/h in children under 30 kg, and higher (about 1-1.5 mL/kg/h) with pigmenturia after electrical injury.",
+    "Over-resuscitation ('fluid creep') causes compartment syndromes and airway and lung oedema; it is as harmful as under-resuscitation.",
+    "Inhalation injury has three parts: thermal injury above the cords, chemical injury below them, and systemic poisoning by carbon monoxide and cyanide. It adds substantially to mortality (revised Baux score adds 17).",
+    "Carboxyhaemoglobin half-life: about 4-5 hours in air, about 60-90 minutes on 100% oxygen. Standard pulse oximeters read it as oxyhaemoglobin.",
+    "**Suxamethonium is contraindicated from about 24-48 hours after a major burn** until the wounds have healed, because up-regulated extrajunctional receptors cause lethal hyperkalaemia.",
+    "Resistance to non-depolarising relaxants develops after about a week with burns above 20-30% TBSA; rocuronium 1.2-1.5 mg/kg is needed for rapid intubation and onset is still slowed.",
+    "After the first 48 hours the patient is hypermetabolic and hyperdynamic for months: raised cardiac output, raised temperature set-point (about 38-38.5 C), catabolism, increased drug clearance and opioid tolerance.",
+    "Theatre for burn excision: room at 28-32 C, large-bore access, blood available, tranexamic acid and tumescent adrenaline or tourniquets to limit loss."
+  ],
+  "deep": [
+    {
+      "h": "Assessment and fluid resuscitation",
+      "p": [
+        "A major burn causes a systemic capillary leak that peaks in the first 8-12 hours and lasts 24-48 hours, giving hypovolaemic and distributive 'burn shock' with haemoconcentration and a low cardiac output. Formal resuscitation is needed above about 15-20% TBSA in adults and 10% in children. Depth is classified as superficial (epidermal), superficial partial, deep partial and full thickness; only partial and full thickness burns count towards TBSA."
+      ],
+      "table": {
+        "head": ["Formula", "First 24 hours", "Notes"],
+        "rows": [
+          ["Parkland (Baxter)", "Ringer's lactate 4 mL/kg per % TBSA; half in 8 h, half in next 16 h", "Most widely taught; tends to over-resuscitate if followed blindly"],
+          ["Modified Brooke", "Ringer's lactate 2 mL/kg per % TBSA; same timing", "Lower starting volume"],
+          ["ATLS 10th edition onward", "Adults 2 mL/kg per %; children under 14 years or under 40 kg 3 mL/kg per %; electrical injury 4 mL/kg per %", "Explicitly a starting rate to be titrated hourly"],
+          ["Children", "As above plus maintenance fluid containing glucose", "Small glycogen stores: check glucose"]
+        ]
+      },
+      "list": [
+        "Time zero is the time of injury, not of arrival: a patient arriving 4 hours late needs the first half over the remaining 4 hours.",
+        "Monitor hourly urine output, lactate, base deficit, haematocrit and clinical perfusion. Reduce the rate if urine output is above target as readily as you increase it when below.",
+        "Predictors of exceeding the formula: inhalation injury, delayed resuscitation, electrical injury, associated trauma, alcohol, very deep burns.",
+        "Projected requirement above about 250 mL/kg in 24 hours warns of abdominal compartment syndrome: measure bladder pressure.",
+        "Colloid: albumin after the first 8-12 hours is used as a rescue to reduce total volume; starches are avoided.",
+        "Escharotomy for circumferential full-thickness burns of the chest or limbs; it is bloody and painful at its margins.",
+        "Prognosis: Baux score (age plus %TBSA) and revised Baux (add 17 for inhalation injury)."
+      ]
+    },
+    {
+      "h": "Inhalation injury and the airway",
+      "list": [
+        "Suspect with burns in an enclosed space, facial burns, singed nasal hair, carbonaceous sputum, hoarseness, stridor or altered consciousness.",
+        "Upper airway oedema progresses over 12-36 hours, driven by both the injury and the resuscitation fluid. A normal airway on arrival can become impossible later.",
+        "Indications for early intubation: stridor, hoarseness or voice change, respiratory distress, deep burns of the face or inside the mouth, oedema seen on nasendoscopy, reduced consciousness, hypoxaemia or hypercapnia, extensive burns (roughly above 40-50%), and transfer over a long distance.",
+        "Use an uncut tube of adequate size (for later bronchoscopy), secured with ties that can be loosened as the face swells; nurse head-up.",
+        "Lower airway: chemical tracheobronchitis with cast formation, bronchospasm and ARDS. Diagnose and grade by bronchoscopy; treat with lung-protective ventilation, humidification, bronchodilators, physiotherapy and bronchoscopic toilet. Nebulised heparin with N-acetylcysteine is used in many units on modest evidence. Prophylactic antibiotics and steroids are not indicated.",
+        "Carbon monoxide: affinity for haemoglobin over 200 times that of oxygen, shifts the dissociation curve left and binds cytochromes. Measure with a co-oximeter. Treat with 100% oxygen until carboxyhaemoglobin is below about 5%; hyperbaric oxygen shortens the half-life further but its outcome benefit is debated and transfer of an unstable burn patient is rarely justified.",
+        "Cyanide (from burning plastics and synthetics): suspect with coma, cardiovascular collapse and a severe lactic acidosis (lactate above about 8-10 mmol/L) not explained otherwise. Hydroxocobalamin 5 g IV in adults (70 mg/kg in children) is the preferred antidote; it interferes with co-oximetry and colours the urine red."
+      ]
+    },
+    {
+      "h": "Pathophysiology in two phases",
+      "table": {
+        "head": ["System", "Early (first 24-48 h)", "Late (hypermetabolic phase)"],
+        "rows": [
+          ["Cardiovascular", "Low cardiac output, high SVR, hypovolaemia, myocardial depression", "High cardiac output, low SVR, tachycardia, hypertension in some"],
+          ["Respiratory", "Airway oedema, CO and cyanide, chest wall restriction", "Pneumonia, ARDS, raised minute ventilation and CO2 production"],
+          ["Metabolic", "Reduced metabolic rate", "Metabolic rate up to twice normal, catabolism, insulin resistance, raised core temperature"],
+          ["Renal", "Reduced GFR, myoglobinuria", "Raised GFR and drug clearance"],
+          ["Hepatic and proteins", "Reduced hepatic blood flow", "Low albumin, raised alpha-1 acid glycoprotein"],
+          ["Haematological", "Haemoconcentration", "Anaemia, thrombocytosis, hypercoagulability"]
+        ]
+      },
+      "p": [
+        "Modifiers of the hypermetabolic response include early excision and grafting, a warm environment, early enteral feeding with adequate protein, propranolol, oxandrolone and glycaemic control."
+      ]
+    },
+    {
+      "h": "Altered pharmacology",
+      "list": [
+        "Suxamethonium: denervation-like proliferation of immature and alpha-7 acetylcholine receptors across the whole muscle membrane begins within a couple of days. Depolarisation then releases potassium from a far greater surface. Conventional teaching is that it is safe in the first 24 hours and should then be avoided until the burn has healed and the patient is mobile, often quoted as one to two years.",
+        "The same receptor change causes resistance to non-depolarising relaxants: larger doses, slower onset, shorter duration. It is clinically evident with burns above about 20-30% TBSA from the end of the first week, peaks at 5-6 weeks and resolves slowly. Increased binding to alpha-1 acid glycoprotein contributes. Mivacurium is the exception, because plasma cholinesterase activity is reduced.",
+        "For rapid sequence induction after the first day use rocuronium 1.2-1.5 mg/kg, with sugammadex available, and monitor block quantitatively.",
+        "Protein binding: low albumin increases the free fraction of acidic and neutral drugs (benzodiazepines, phenytoin); high alpha-1 acid glycoprotein reduces the free fraction of basic drugs (lidocaine, relaxants, some opioids).",
+        "Volume of distribution is increased; clearance is reduced early and increased later, so antibiotics and analgesics need higher or more frequent dosing in the hypermetabolic phase, guided by effect or levels.",
+        "Opioid tolerance and opioid-induced hyperalgesia develop quickly; requirements can be several times normal.",
+        "Induction agents: in the resuscitation phase treat as hypovolaemic shock and reduce doses; ketamine is useful throughout. Etomidate is generally avoided for repeated use because of adrenal suppression.",
+        "Topical and systemic absorption matters: silver sulfadiazine (leucopenia), mafenide (metabolic acidosis), and lidocaine from large areas."
+      ]
+    },
+    {
+      "h": "Anaesthesia for excision and grafting",
+      "list": [
+        "Early tangential excision and grafting within the first days reduces infection, hypermetabolism and stay, so anaesthetists meet these patients during or just after resuscitation.",
+        "Pre-operative: airway (facial oedema early; later microstomia and neck contracture), extent and sites to be excised and harvested, vascular access options, ventilation and inotrope requirement, electrolytes, haemoglobin and blood availability, feeding status.",
+        "Fasting: patients with a protected airway on post-pyloric feeds can usually continue feeding; unnecessary fasting worsens the catabolic deficit.",
+        "Monitoring is improvised: ECG with needle or stapled electrodes, saturation probes on ears, nose or tongue, invasive arterial pressure when cuff sites are burnt, temperature always.",
+        "Access may need to go through burnt skin; ultrasound-guided central access is often required and lines are sutured.",
+        "Blood loss is rapid and hard to measure, and can amount to a substantial fraction of blood volume when large areas are excised. Limit it with staged surgery, tumescent adrenaline infiltration, topical adrenaline or thrombin, limb tourniquets and tranexamic acid.",
+        "Temperature: warm the theatre to 28-32 C, warm all fluids, use forced air and limit exposed area. Hypothermia increases bleeding and oxygen consumption on rewarming.",
+        "Late reconstructive surgery: neck contractures can make laryngoscopy impossible. Options are awake fibreoptic or videolaryngoscopic intubation, a supraglottic airway, or release of the contracture under ketamine and tumescent local anaesthesia before intubation.",
+        "Positioning and long duration: pad carefully, as healed burn skin is fragile."
+      ]
+    },
+    {
+      "h": "Analgesia and sedation for repeated procedures",
+      "p": [
+        "Burn pain has three components: background pain, breakthrough pain and procedural pain from dressing changes and physiotherapy, plus itch and later neuropathic pain. Poorly controlled procedural pain predicts post-traumatic stress and chronic pain."
+      ],
+      "list": [
+        "Background: regular paracetamol, opioid by infusion or patient-controlled device then oral long-acting opioid, with gabapentinoids for neuropathic pain and itch. NSAIDs are used with caution because of renal and bleeding risk.",
+        "Procedural: short-acting opioid (fentanyl, remifentanil in monitored settings), ketamine IV 0.5-1 mg/kg or as an infusion, or oral ketamine in children; dexmedetomidine; nitrous oxide-oxygen (Entonox) with attention to repeated exposure and vitamin B12.",
+        "Regional techniques: fascia iliaca or lateral femoral cutaneous nerve block for thigh donor sites, catheters for limb burns, tumescent infiltration; observe maximum local anaesthetic doses.",
+        "Non-drug measures: explanation, distraction and virtual reality, parental presence, a consistent team.",
+        "Deep sedation or general anaesthesia outside theatre must meet the same standards as in theatre: trained anaesthesia provider, monitoring including capnography, oxygen, suction, resuscitation equipment and recovery.",
+        "Tolerance and withdrawal: rotate or combine agents, taper slowly, and consider methadone or clonidine in prolonged cases.",
+        "A written unit protocol with pain scoring before, during and after each dressing is what an examiner means by 'setting up a service'."
+      ]
+    },
+    {
+      "h": "Electrical, chemical and special burns; Indian context",
+      "list": [
+        "Electrical: low voltage (under 1000 V) causes local burns and arrhythmia; high voltage causes deep muscle necrosis far greater than the skin wounds suggest. TBSA underestimates fluid need.",
+        "Consequences: arrhythmia and myocardial injury (ECG on arrival; continuous monitoring if high voltage, loss of consciousness or abnormal ECG), rhabdomyolysis with myoglobinuric AKI (aim for a higher urine output until the urine clears), compartment syndrome needing fasciotomy, spinal fractures from tetanic contraction, and later cataracts and neurological deficits.",
+        "Suxamethonium risk applies because of muscle damage as well as receptor change.",
+        "Chemical: prolonged irrigation; hydrofluoric acid causes hypocalcaemia and arrhythmia and is treated with calcium gluconate topically and systemically.",
+        "Children: non-accidental injury must be considered; airway is narrower, heat loss greater, and maintenance glucose is needed.",
+        "India: burns are a major public health problem with a large share among young women in domestic settings; national estimates run to several million injuries a year. Flame burns, late presentation, sepsis and limited burn-unit beds are the practical realities, and the National Programme for Prevention and Management of Burn Injuries supports burn units in medical colleges."
+      ]
+    }
+  ],
+  "pearls": [
+    "The clock for the Parkland formula starts at the time of the burn.",
+    "A burnt patient with a clear airway now and a hoarse voice needs a tube before transfer, not after.",
+    "A saturation of 99% on a standard pulse oximeter does not exclude carbon monoxide poisoning.",
+    "Unexplained severe lactic acidosis after a house fire is cyanide until proven otherwise.",
+    "If you must paralyse a burn patient after the first day, think 'rocuronium, bigger dose, longer wait'.",
+    "A burn patient with a core temperature of 38.5 C may be normal; one at 36 C in theatre is hypothermic relative to their set-point."
+  ],
+  "guidelines": [
+    { "name": "International Society for Burn Injuries (ISBI) Practice Guidelines for Burn Care", "year": "2016", "url": "https://worldburn.org/education/isbi_practice_guidelines.aspx" }
+  ],
+  "videos": [
+    { "title": "Burns: fluid resuscitation and anaesthetic management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=burns+fluid+resuscitation+anaesthesia+management+lecture", "kind": "search" },
+    { "title": "Inhalation injury and airway management in burns", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=inhalation+injury+burns+airway+management", "kind": "search" }
+  ],
+  "reading": [
+    "WFSA Anaesthesia Tutorial of the Week 522: Burns: Resuscitation and Anaesthetic Management (open access)",
+    "BJA Education: Major burns part 1 (epidemiology, pathophysiology and initial management) and part 2 (anaesthesia, intensive care and pain management), 2022, open access on PMC",
+    "Miller's Anesthesia: chapter on acute and anesthetic care of the burn-injured patient",
+    "Stoelting's Anesthesia and Co-Existing Disease: section on burns",
+    "Martyn JAJ, Richtsfeld M. Succinylcholine-induced hyperkalemia in acquired pathologic states. Anesthesiology 2006"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 60 kg woman is brought in three hours after a kitchen fire with 40% flame burns involving the face, neck, chest and both arms. Her voice is hoarse. How do you manage her in the first hours?",
+      "framework": "Airway decision first, then breathing and poisoning, then fluid calculation with timing, monitoring and transfer.",
+      "answer": [
+        "I treat this as trauma: primary survey with high-flow oxygen.",
+        "Hoarseness with facial and neck burns means impending airway obstruction; I would intubate early with an uncut tube, before oedema makes it impossible, and suxamethonium is acceptable at three hours.",
+        "I check for circumferential chest burns needing escharotomy, and send a co-oximeter gas for carboxyhaemoglobin and lactate; she stays on 100% oxygen.",
+        "Fluid by Parkland is 4 x 60 x 40 = 9600 mL in 24 hours, half in the first 8 hours from the burn: three hours have gone, so 4800 mL over the next 5 hours, about 960 mL/h of Ringer's lactate. I would say equally that ATLS would start at half this and titrate.",
+        "I titrate hourly to a urine output of about 30 mL/h, with lactate and haematocrit, and I reduce the rate if output is excessive.",
+        "I give titrated IV opioid, cover the burns, keep her warm, give tetanus prophylaxis and insert a nasogastric tube.",
+        "I arrange transfer to a burn unit, intubated, with documentation of time of burn and fluids given."
+      ],
+      "pitfalls": [
+        "Calculating from time of arrival.",
+        "Waiting for stridor before intubating.",
+        "Including erythema in the burn area."
+      ],
+      "followups": [
+        "How would you recognise and treat cyanide poisoning?",
+        "What is fluid creep and how do you avoid it?",
+        "When does suxamethonium become unsafe?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Why do burn patients respond abnormally to muscle relaxants?",
+      "framework": "Receptor biology, then suxamethonium, then non-depolarising drugs, then practical consequences.",
+      "answer": [
+        "After a major burn, as after denervation and prolonged immobility, acetylcholine receptors increase in number and spread beyond the junction over the whole muscle membrane.",
+        "The new receptors are immature (fetal) and alpha-7 types with longer channel opening times.",
+        "Suxamethonium therefore depolarises a much larger membrane area and potassium efflux can raise plasma potassium by several mmol/L, causing arrest.",
+        "This develops within a few days, so suxamethonium is avoided from about 24-48 hours until the wounds have healed and the patient is mobile, commonly taken as one to two years.",
+        "The same change means more receptors must be occupied by a competitive blocker, so there is resistance to non-depolarising relaxants, added to by increased binding to alpha-1 acid glycoprotein.",
+        "Resistance appears after about a week with burns over roughly 20-30%, peaks at five to six weeks and affects muscles distant from the burn.",
+        "Practically I use rocuronium at 1.2-1.5 mg/kg, accept a slower onset, monitor the block and have sugammadex available. Mivacurium is an exception because plasma cholinesterase is low."
+      ],
+      "pitfalls": [
+        "Saying suxamethonium is dangerous immediately after the burn.",
+        "Attributing resistance only to protein binding."
+      ],
+      "followups": [
+        "In which other conditions does suxamethonium cause hyperkalaemia?",
+        "How do other drugs behave differently in burns?",
+        "How would you treat suxamethonium-induced hyperkalaemic arrest?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 25-year-old with 35% burns, day 6, is listed for excision and grafting of both legs and the trunk. What are your concerns and how will you conduct the anaesthetic?",
+      "framework": "Pre-operative issues specific to this phase, then airway and drugs, monitoring and access, blood and temperature strategy, post-operative plan.",
+      "answer": [
+        "He is entering the hypermetabolic phase: hyperdynamic, catabolic, with rising analgesic requirements, and he may be septic.",
+        "I assess the airway for residual oedema, check haemoglobin, electrolytes, coagulation and albumin, confirm blood is available, and minimise fasting.",
+        "I agree with the surgeon the area to be excised in this sitting so that blood loss and duration are limited.",
+        "Induction is with ketamine or reduced-dose propofol; I avoid suxamethonium and use rocuronium at a higher dose with monitoring.",
+        "I secure two large-bore lines or a central line, an arterial line if cuff sites are burnt, and temperature monitoring.",
+        "The theatre is warmed to about 30 C, with warmed fluids and forced-air warming of unexposed areas.",
+        "I ask for tumescent adrenaline infiltration and tourniquets on the limbs, give tranexamic acid, and transfuse early guided by measured haemoglobin and clinical loss.",
+        "Analgesia is multimodal with opioid, ketamine and donor-site blocks; he returns to the burn unit warm, with feeds restarted and a plan for the next dressing."
+      ],
+      "pitfalls": [
+        "Using suxamethonium on day 6.",
+        "Underestimating blood loss and starting with one small cannula.",
+        "Letting the patient cool."
+      ],
+      "followups": [
+        "How do you estimate blood loss during burn excision?",
+        "How would you manage a neck contracture presenting a year later?",
+        "What measures reduce the hypermetabolic response?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "The burn unit wants anaesthesia support for daily dressing changes in the ward. How would you set this up safely?",
+      "framework": "Define the need, tier the service, set standards for place, people, drugs and monitoring, and audit.",
+      "answer": [
+        "I would first quantify the need with the burn team: number of dressings, proportion in children, and current pain scores.",
+        "I would create a tiered protocol: most dressings managed by the burn team with pre-emptive oral analgesia and adjuncts; a second tier with nurse-administered Entonox or oral ketamine under a written protocol; and a third tier of anaesthetist-delivered sedation or anaesthesia.",
+        "For tier three I would insist on a designated procedure room with oxygen, suction, a tipping trolley, monitoring including capnography, emergency drugs and airway equipment, and a recovery area.",
+        "Staffing means a rostered anaesthesiologist and trained assistant on a fixed morning list, so dressings are batched and feeding interruptions are short.",
+        "Drugs would be ketamine or propofol with short-acting opioid, with regional catheters where suitable, and a clear fasting policy.",
+        "I would add training for burn nurses in pain assessment and basic airway management.",
+        "I would audit pain scores, adverse events and fasting times, and review them with the unit every few months."
+      ],
+      "pitfalls": [
+        "Agreeing to give deep sedation at the bedside without monitoring or recovery.",
+        "A plan that depends on one enthusiastic individual."
+      ],
+      "followups": [
+        "What are the minimum monitoring standards for sedation outside theatre?",
+        "What are the hazards of repeated nitrous oxide exposure?",
+        "How do you manage opioid tolerance in a patient needing dressings for weeks?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A lineman is admitted after contact with an 11,000 volt cable, with small entry and exit wounds on a hand and a foot and dark urine. What is different about his management?",
+      "framework": "Explain why the skin lies, then list organ-specific threats and how fluid and anaesthetic plans change.",
+      "answer": [
+        "High-voltage injury causes deep muscle and vessel necrosis along the current path, so the visible burn greatly underestimates the injury and the fluid requirement.",
+        "I treat him as a trauma patient with a possible fall: spine precautions and a secondary survey for fractures.",
+        "He needs a 12-lead ECG and continuous cardiac monitoring for at least 24 hours, with troponin if the ECG is abnormal.",
+        "Dark urine indicates myoglobinuria: I give more fluid than the formula suggests and aim for a urine output of about 1-1.5 mL/kg/h until it clears, watching potassium and creatine kinase.",
+        "I examine the limbs repeatedly for compartment syndrome; early fasciotomy and debridement are likely, and repeated looks are the rule.",
+        "For anaesthesia I avoid suxamethonium because of muscle injury and hyperkalaemia, check potassium immediately before induction, and anticipate renal impairment in my drug choices.",
+        "I warn him and the family about delayed neurological problems and cataracts."
+      ],
+      "pitfalls": [
+        "Calculating fluids from the size of the skin wounds.",
+        "Discharging from monitoring with an abnormal ECG.",
+        "Missing compartment syndrome."
+      ],
+      "followups": [
+        "How do you manage rhabdomyolysis?",
+        "Is regional anaesthesia appropriate in a limb at risk of compartment syndrome?",
+        "How do lightning injuries differ?"
+      ]
+    }
+  ]
+}

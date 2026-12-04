@@ -1,0 +1,241 @@
+{
+  "id": "subspec-neuro-principles",
+  "domain": "subspec",
+  "order": 9,
+  "title": "Neuroanaesthesia principles",
+  "priority": "must",
+  "summary": "Explain cerebral physiology with numbers, show how each anaesthetic drug and manoeuvre changes intracranial volume, deliver a slack brain, manage positioning including the sitting position and venous air embolism, and be honest that pharmacological neuroprotection is unproven.",
+  "highYield": [
+    "Monro-Kellie: the skull holds brain (about 80%), blood (about 10%) and CSF (about 10%); once compensation is exhausted, small volume increments cause large pressure rises. Normal ICP is 5-15 mmHg; CPP = MAP minus ICP (or CVP if higher).",
+    "Global CBF is about 50 mL/100 g/min (15% of cardiac output); CMRO2 about 3-3.5 mL/100 g/min. EEG slows below about 20-25, becomes isoelectric below about 15-20, and membrane failure occurs below about 10 mL/100 g/min.",
+    "CBF changes by about 3-4% (1-2 mL/100 g/min) per mmHg change in PaCO2 between 20 and 80 mmHg; the effect wanes over 6-10 hours as CSF bicarbonate adapts. Hypoxaemia below PaO2 of about 50-60 mmHg raises CBF steeply.",
+    "Autoregulation holds CBF constant over a MAP range traditionally quoted as 50-150 mmHg, but the lower limit is nearer 70 mmHg in many people, shifted right in chronic hypertension and impaired by volatile agents, trauma, tumour and subarachnoid haemorrhage.",
+    "Volatile agents reduce CMRO2 but vasodilate dose-dependently (uncoupling above about 1 MAC); propofol, thiopentone and etomidate reduce CMRO2 and CBF together and preserve autoregulation and CO2 reactivity. Nitrous oxide raises CBF and CMRO2.",
+    "Brain relaxation bundle: head up 15-30 degrees with free venous drainage, low intrathoracic pressure, PaCO2 30-35 mmHg, adequate depth and analgesia, mannitol 0.25-1 g/kg or equi-osmolar hypertonic saline, propofol instead of volatile, CSF drainage, dexamethasone for tumour oedema.",
+    "Fluids: isotonic, glucose-free crystalloid; 0.9% saline is the traditional choice because Ringer's lactate is slightly hypotonic; avoid albumin in traumatic brain injury (SAFE-TBI: higher mortality).",
+    "Venous air embolism: highest risk in the sitting position; detection sensitivity is TOE, then precordial Doppler, then end-tidal nitrogen and pulmonary artery pressure, then end-tidal CO2. Treat by flooding the field, 100% oxygen, aspiration from a right atrial catheter, lowering the head and supporting the circulation.",
+    "No drug has been shown to improve neurological outcome when given for neuroprotection in humans; mild hypothermia during aneurysm clipping did not help (IHAST 2005). Protection means maintaining perfusion, oxygenation, normoglycaemia and normothermia."
+  ],
+  "deep": [
+    {
+      "h": "Physiology in numbers",
+      "list": [
+        "Pressure-volume (elastance) curve: flat while CSF is displaced to the spinal compartment and venous blood is squeezed out, then exponential. Plateau (Lundberg A) waves indicate exhausted compliance.",
+        "Herniation syndromes: subfalcine, uncal (ipsilateral third nerve palsy, contralateral hemiparesis) and tonsillar (Cushing response of hypertension, bradycardia and irregular breathing, then apnoea).",
+        "Flow-metabolism coupling: regional CBF follows regional metabolic rate; grey matter flow is about four times that of white matter.",
+        "Cerebral blood volume is about 4-5 mL/100 g, mostly venous: it is cerebral blood volume, not flow, that determines ICP, which is why venous obstruction (neck rotation, tight tube ties, coughing, high PEEP, head-down position) matters so much.",
+        "Hyperventilation reduces ICP by vasoconstriction but can produce ischaemia in injured brain; below about 25-30 mmHg it is a short-term rescue for herniation only.",
+        "Temperature: CMRO2 falls about 6-7% per degree C; fever worsens every kind of brain injury.",
+        "Glucose: both hypoglycaemia and hyperglycaemia worsen ischaemic injury; a pragmatic range is about 140-180 mg/dL (7.8-10 mmol/L), avoiding tight control (NICE-SUGAR)."
+      ]
+    },
+    {
+      "h": "Anaesthetic drugs and the brain",
+      "table": {
+        "head": ["Agent", "CMRO2", "CBF and ICP", "Notes"],
+        "rows": [
+          ["Propofol", "Decreases", "Decrease; autoregulation and CO2 reactivity preserved", "Lower ICP and better operating conditions than volatile in tumour surgery with raised ICP (Petersen, Anesthesiology 2003); no proven difference in neurological outcome"],
+          ["Thiopentone", "Decreases to isoelectric EEG (about 50-55%)", "Decrease", "Burst suppression for refractory ICP or temporary clipping; hypotension and prolonged recovery"],
+          ["Etomidate", "Decreases", "Decrease", "Haemodynamic stability; adrenal suppression; myoclonus"],
+          ["Ketamine", "Regional increase", "Increases in spontaneously breathing subjects", "In ventilated, sedated brain-injured patients ICP does not rise; useful in hypotensive trauma"],
+          ["Sevoflurane, isoflurane, desflurane", "Decrease", "Dose-dependent vasodilatation; minimal below 1 MAC with normocapnia or mild hypocapnia", "Sevoflurane preserves autoregulation best (to about 1-1.5 MAC); desflurane vasodilates more above 1 MAC"],
+          ["Nitrous oxide", "Increases", "Increases, especially with volatile", "Expands pneumocephalus and air emboli; avoid for redo craniotomy within weeks and in the sitting position"],
+          ["Opioids", "Little change", "Little change if ventilation controlled", "Remifentanil gives haemodynamic control and rapid wake-up; bolus doses can lower MAP and CPP"],
+          ["Dexmedetomidine", "Little change or decrease", "Decreases CBF", "Sedation with preserved breathing for awake craniotomy and functional surgery"],
+          ["Suxamethonium", "No change", "Transient small ICP rise, blunted by deep anaesthesia", "Not a reason to avoid it when rapid airway control is needed"],
+          ["Vasodilators (GTN, nitroprusside, hydralazine)", "No change", "Increase cerebral blood volume and ICP", "Prefer labetalol, esmolol or nicardipine for hypertension"]
+        ]
+      },
+      "p": [
+        "Volatile versus propofol maintenance: with a slack brain and normal ICP either is acceptable, with sevoflurane at or below 1 MAC and mild hypocapnia. With midline shift, a tight brain, or when motor evoked potentials are monitored, propofol-remifentanil TIVA is preferred. Processed EEG helps avoid both awareness with TIVA and unnecessary depth."
+      ]
+    },
+    {
+      "h": "Delivering a relaxed brain",
+      "list": [
+        "Before incision: smooth induction with obtunded response to laryngoscopy and pinning (remifentanil bolus or infusion, propofol bolus, scalp block or pin-site infiltration).",
+        "Position: head up, neck neutral with at least two finger-breadths between chin and sternum, abdomen free, tube taped not tied.",
+        "Ventilation: PaCO2 30-35 mmHg confirmed by arterial gas (the end-tidal gradient varies), low mean airway pressure, PEEP up to about 5-8 cmH2O is acceptable if the head is elevated.",
+        "Mannitol 20% 0.25-1 g/kg over 15-20 minutes: onset within minutes, peak 30-45 minutes, lasts hours; early rheological effect then osmotic. Side-effects: transient volume expansion (caution in heart failure), later diuresis with hypovolaemia and electrolyte loss, renal injury when serum osmolality exceeds about 320 mOsm/kg.",
+        "Hypertonic saline (for example 3% at 3-5 mL/kg, or small volumes of 7.5%) is at least as effective at equi-osmolar doses, with meta-analyses suggesting slightly better brain relaxation; preferable in hypovolaemia; monitor sodium (keep below about 155-160 mmol/L) and avoid rapid shifts in chronic hyponatraemia.",
+        "Furosemide 0.25-0.5 mg/kg augments mannitol at the cost of more volume and potassium loss.",
+        "If the brain is still tight: check for hypoxia, hypercapnia, hypertension, venous obstruction, light anaesthesia or seizure; convert to TIVA and stop nitrous oxide; further osmotherapy; brief hyperventilation; CSF drainage via ventricular or lumbar drain; consider a new haematoma; barbiturate bolus; surgical decompression.",
+        "Dexamethasone reduces vasogenic oedema around tumours over hours to days (watch glucose); steroids are harmful in traumatic brain injury (CRASH 2004)."
+      ]
+    },
+    {
+      "h": "Fluids, blood pressure and emergence",
+      "list": [
+        "The blood-brain barrier is impermeable to sodium, so plasma osmolality, not oncotic pressure, determines brain water: avoid hypotonic solutions (5% dextrose, 0.45% saline) and treat Ringer's lactate (calculated osmolarity about 273 mOsm/L) as mildly hypotonic in large volumes.",
+        "0.9% saline in large volumes causes hyperchloraemic acidosis; balanced isotonic solutions are reasonable for elective craniotomy, but in traumatic brain injury subgroup data from large fluid trials (BaSICS) suggest saline may be safer, so many neuro-units still default to saline.",
+        "Aim for euvolaemia: neither dehydrate the patient 'to keep the brain dry' nor overload.",
+        "Blood pressure: maintain CPP during the case; before the dura is open acute hypertension raises ICP, after opening it increases bleeding and oedema.",
+        "Emergence: plan for a prompt, smooth wake-up to allow neurological examination: normothermia, normocapnia, full reversal, antiemetics, remifentanil or lignocaine or dexmedetomidine to suppress coughing, labetalol or esmolol for hypertension. Systolic pressure above about 160 mmHg in the early postoperative period is associated with intracranial haematoma (Basali, Anesthesiology 2000).",
+        "Delayed awakening: exclude residual drugs, hypothermia, hypoglycaemia, hyponatraemia, hypercapnia, seizure or non-convulsive status, then image for haematoma, oedema, pneumocephalus or infarct.",
+        "Do not extubate if pre-operative consciousness was poor, lower cranial nerves are at risk, the brain was swollen at closure or the operation was long with major blood loss.",
+        "Analgesia: scalp block, paracetamol and titrated opioid; NSAIDs are usually avoided in the first 24 hours for bleeding concerns."
+      ]
+    },
+    {
+      "h": "Positioning, the sitting position and venous air embolism",
+      "p": [
+        "Supine with head rotation, lateral, park-bench, prone and sitting positions each have a price: pressure injuries, nerve palsies (brachial plexus, ulnar, common peroneal), eye injury, venous obstruction, macroglossia and tube migration. The sitting position gives excellent access and drainage for posterior fossa and cervical surgery and a lower airway pressure, but brings hypotension, venous air embolism, paradoxical embolism through a patent foramen ovale (present in about a quarter of adults; many units screen with bubble-contrast echocardiography and regard a shunt as a relative contraindication), tension pneumocephalus, quadriplegia from extreme neck flexion, and peripheral neuropathy.",
+        "Venous air embolism occurs whenever an open vein is above the heart with sub-atmospheric venous pressure; non-collapsible dural sinuses and diploic veins make craniotomy particularly risky. Reported incidence in sitting craniotomy ranges from about 10-40% by Doppler to over 70% by TOE; most episodes are small. Effects depend on volume and rate: right ventricular outflow obstruction, pulmonary hypertension, dead space, bronchoconstriction, hypotension, arrhythmia and arrest; a rapid 3-5 mL/kg is considered lethal in adults."
+      ],
+      "list": [
+        "Detection: TOE (most sensitive, detects paradoxical embolism), precordial Doppler over the right heart (third to sixth right intercostal spaces; mill-wheel change in tone), rise in end-tidal nitrogen and pulmonary artery pressure, fall in end-tidal CO2 (practical and universal), then hypotension, hypoxia and ECG changes.",
+        "Prevention: adequate hydration, avoid nitrous oxide, lowest head elevation that allows surgery, meticulous waxing of bone edges, a multi-orifice right atrial catheter positioned by intravascular ECG or imaging with the tip near the SVC-right atrial junction; PEEP does not reliably prevent embolism and may favour paradoxical embolism.",
+        "Treatment: tell the surgeon, who floods the field with saline and seals entry points; 100% oxygen; aspirate from the central line; bilateral jugular compression briefly; lower the head; vasopressor and inotrope support; left lateral head-down (Durant) position and chest compressions if collapse; hyperbaric oxygen for cerebral arterial gas embolism."
+      ]
+    },
+    {
+      "h": "Neuroprotection: what the evidence supports",
+      "list": [
+        "Barbiturates, propofol, volatile agents, calcium channel blockers, magnesium, steroids, lignocaine and many others protect in animal models; none has improved human neurological outcome in adequately powered trials when given for that purpose.",
+        "IHAST (NEJM 2005): intra-operative cooling to 33 degrees C during aneurysm clipping in good-grade patients did not improve outcome and increased bacteraemia; post-hoc analyses found no benefit from supplemental protective drugs during temporary clipping.",
+        "Therapeutic hypothermia in traumatic brain injury did not improve outcome (Eurotherm3235 2015, POLAR 2018).",
+        "Nimodipine improves outcome after aneurysmal subarachnoid haemorrhage without reliably reversing angiographic vasospasm.",
+        "Burst suppression is still used pragmatically during temporary clipping or bypass, accepting the limited evidence, provided blood pressure is maintained.",
+        "What does matter: CPP and oxygen delivery, avoidance of hyperthermia, hypo- and hyperglycaemia, hypo- and marked hypercapnia, anaemia below about 7-8 g/dL in vulnerable brain, seizure control, and limiting retractor pressure and temporary occlusion time."
+      ]
+    }
+  ],
+  "pearls": [
+    "Say 'cerebral blood volume' when explaining ICP effects of anaesthetics; examiners listen for it.",
+    "A falling end-tidal CO2 with hypotension in a craniotomy is air embolism until proven otherwise.",
+    "Mannitol works; giving it into a hypovolaemic hypotensive trauma patient lowers CPP.",
+    "End-tidal CO2 is not PaCO2: take a gas after positioning.",
+    "Honest answer on neuroprotection: physiology yes, pharmacology no."
+  ],
+  "guidelines": [
+    { "name": "Brain Trauma Foundation: Guidelines for the Management of Severe TBI, 4th Edition (ICP, CPP and hyperosmolar therapy recommendations)", "year": "2016", "url": "https://braintrauma.org/coma/guidelines/severe-tbi" },
+    { "name": "AHA/ASA Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage", "year": "2023", "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436" }
+  ],
+  "videos": [
+    { "title": "Cerebral physiology and anaesthetic effects on CBF and ICP", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=cerebral+blood+flow+intracranial+pressure+anaesthesia+lecture", "kind": "search" },
+    { "title": "Venous air embolism in neurosurgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=venous+air+embolism+sitting+position+neurosurgery+anesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Cottrell and Patel's Neuroanesthesia: chapters on cerebral physiology, effects of anaesthetics on the brain, and fluid management",
+    "Miller's Anesthesia: chapters on cerebral physiology and the effects of anesthetic drugs, and on neurosurgical anesthesia",
+    "Todd MM et al. Mild intraoperative hypothermia during surgery for intracranial aneurysm (IHAST). NEJM 2005",
+    "Petersen KD et al. Intracranial pressure and cerebral hemodynamics in patients with cerebral tumors: propofol-fentanyl, isoflurane-fentanyl or sevoflurane-fentanyl. Anesthesiology 2003",
+    "BJA Education: articles on cerebral physiology, hyperosmolar therapy and venous air embolism",
+    "WFSA Anaesthesia Tutorial of the Week: intracranial pressure and cerebral blood flow"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a craniotomy for a large frontal meningioma the surgeon opens the dura and says the brain is bulging. What do you do?",
+      "framework": "Systematic check of reversible causes, then stepwise escalation, communicating with the surgeon.",
+      "answer": [
+        "I acknowledge the problem and run through causes in order while acting: oxygenation, ventilation, blood pressure, venous drainage, depth.",
+        "Check SpO2, airway pressure and capnography, send an arterial gas, and increase ventilation to a PaCO2 of about 30 mmHg.",
+        "Look at the patient: head position and neck veins, tube ties, table head-up to 30 degrees, abdomen free; exclude coughing or light anaesthesia and give a bolus of propofol and relaxant.",
+        "Treat hypertension that is not a Cushing response; maintain MAP if low.",
+        "Switch from volatile to propofol infusion and turn off nitrous oxide if in use.",
+        "Give mannitol 0.5 g/kg (or 3% saline 3-5 mL/kg) if not already given, or a further dose, with furosemide.",
+        "If still tight: ask the surgeon about CSF drainage, consider seizure and give an anticonvulsant if suspected, brief deeper hyperventilation, thiopentone bolus, and raise the possibility of a contralateral or remote haematoma needing imaging or exploration.",
+        "Plan postoperative ventilation and ICP monitoring if swelling persists at closure."
+      ],
+      "pitfalls": [
+        "Jumping straight to hyperventilation and mannitol without checking the basics.",
+        "Not mentioning venous obstruction."
+      ],
+      "followups": [
+        "Mannitol or hypertonic saline: which and why?",
+        "How does mannitol work and what are its complications?",
+        "How low would you take the PaCO2?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Would you use sevoflurane or propofol for maintenance in a supratentorial craniotomy? Defend your choice.",
+      "framework": "Physiology of each, the clinical evidence, when it matters, your practice.",
+      "answer": [
+        "Both reduce cerebral metabolic rate; propofol reduces blood flow and volume in parallel, whereas volatile agents add direct vasodilatation that increases with dose.",
+        "At or below 1 MAC with mild hypocapnia, sevoflurane has little effect on ICP and preserves autoregulation; above that, or with nitrous oxide, cerebral blood volume rises.",
+        "In patients with tumours and raised ICP, propofol gave lower ICP and less brain swelling than isoflurane or sevoflurane in Petersen's randomised study.",
+        "Recovery times and neurological outcomes are similar in trials of elective craniotomy; propofol gives less PONV.",
+        "My practice: propofol-remifentanil TIVA with processed EEG when there is mass effect, a tight brain, or evoked potential monitoring; sevoflurane up to 1 MAC with remifentanil is acceptable for a small lesion with normal compliance.",
+        "Whichever agent, the surrounding conduct matters more: position, PaCO2, blood pressure and a cough-free emergence."
+      ],
+      "pitfalls": [
+        "Claiming outcome benefit for TIVA that trials have not shown.",
+        "Saying volatile agents are contraindicated in neurosurgery."
+      ],
+      "followups": [
+        "What is flow-metabolism uncoupling?",
+        "Does ketamine raise ICP?",
+        "How do you guard against awareness with TIVA?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A patient is having a posterior fossa tumour removed in the sitting position. End-tidal CO2 suddenly falls from 34 to 18 mmHg and blood pressure drops. Talk me through it.",
+      "framework": "Diagnosis, immediate actions in order, supportive care, differential, aftercare.",
+      "answer": [
+        "This is venous air embolism until proven otherwise; I say so aloud to the surgeon immediately.",
+        "The surgeon floods the field with saline, covers the wound with wet swabs and waxes bone edges while I switch to 100% oxygen and stop any nitrous oxide.",
+        "I aspirate from the right atrial catheter, ask an assistant to apply gentle bilateral jugular compression to raise venous pressure and show the surgeon the bleeding point, and lower the head towards horizontal if the pins and surgery allow.",
+        "Support the circulation with fluid, vasopressor and inotrope; if cardiac arrest occurs, the patient is brought supine, compressions started and the left lateral head-down position considered.",
+        "I confirm with the precordial Doppler or TOE and check for paradoxical embolism: ST changes, arrhythmia.",
+        "Differentials I exclude quickly: disconnection or tube displacement, massive haemorrhage, brainstem manipulation causing cardiovascular instability, anaphylaxis.",
+        "Once stable we decide whether to continue; postoperatively I look for neurological and cardiac sequelae, consider delayed wake-up and ICU observation, and hyperbaric oxygen if arterial embolism is suspected."
+      ],
+      "pitfalls": [
+        "Not telling the surgeon first.",
+        "Applying high PEEP as the main treatment."
+      ],
+      "followups": [
+        "Rank the monitors for air embolism by sensitivity.",
+        "Where should the tip of the central venous catheter lie and how do you confirm it?",
+        "Would you agree to the sitting position in a patient with a patent foramen ovale?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Is there such a thing as anaesthetic neuroprotection?",
+      "framework": "Define, laboratory versus clinical evidence, trials, what you actually do.",
+      "answer": [
+        "If neuroprotection means a drug that improves neurological outcome after an ischaemic insult, there is no convincing human evidence for any anaesthetic agent.",
+        "Laboratory work shows that barbiturates, propofol and volatile agents reduce infarct size in focal ischaemia, mainly delaying rather than preventing neuronal death, and the benefit is not clearly related to EEG suppression.",
+        "Clinical trials have been negative or absent: IHAST showed no benefit of mild hypothermia in aneurysm surgery, and its secondary analyses showed no benefit of supplemental protective drugs during temporary clipping; hypothermia trials in head injury were negative or harmful.",
+        "Steroids are harmful in head injury (CRASH) and magnesium, statins and others have failed in subarachnoid haemorrhage.",
+        "What is supported is physiological protection: maintaining perfusion pressure, oxygenation, haemoglobin, normothermia, glucose control, and avoiding hypocapnia-induced ischaemia.",
+        "So in theatre I raise blood pressure during temporary clipping, may give propofol to burst suppression as a low-cost adjunct while protecting MAP, and concentrate on a fast, clean wake-up so new deficits are detected early."
+      ],
+      "pitfalls": [
+        "Listing drugs as proven protectants.",
+        "Ignoring the harm of drug-induced hypotension."
+      ],
+      "followups": [
+        "What did IHAST show in detail?",
+        "What is the role of temperature management after cardiac arrest today?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 1,
+      "q": "How would you teach a junior resident the determinants of intracranial pressure at the operating table?",
+      "framework": "One model, four compartments, things you can change, bedside demonstration.",
+      "answer": [
+        "I start with the Monro-Kellie box and the pressure-volume curve drawn on paper.",
+        "Then four compartments and what the anaesthetist controls in each: brain tissue water (osmotherapy, steroids for tumour), arterial blood (PaCO2, PaO2, drugs, metabolic rate, blood pressure within and outside autoregulation), venous blood (position, airway pressure, coughing), CSF (drainage).",
+        "I make them check each item on a real patient after positioning: neck, ties, table tilt, airway pressure, arterial gas.",
+        "I use the 'tight brain' scenario as a structured drill and ask them to say actions in order.",
+        "Finally I link each drug they use to its effect on blood volume and metabolism, and set a short reading task with a follow-up quiz."
+      ],
+      "pitfalls": [
+        "A list of facts with no organising model."
+      ],
+      "followups": [
+        "How would you assess that the resident has learned it?"
+      ]
+    }
+  ]
+}

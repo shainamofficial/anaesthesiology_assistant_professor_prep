@@ -1,0 +1,254 @@
+{
+  "id": "clinical-pacu-postop",
+  "domain": "clinical",
+  "order": 26,
+  "title": "Recovery room care and postoperative complications",
+  "priority": "should",
+  "summary": "Organise a safe post-anaesthesia care unit, manage the common early complications (hypoxaemia, residual block, agitation, shivering, retention) systematically, and decide who needs HDU, ICU or enhanced perioperative care.",
+  "highYield": [
+    "The anaesthetist remains responsible until a **structured handover** is complete: patient, procedure, anaesthetic, events, analgesia given, antiemetics, fluids and blood loss, plan and concerns.",
+    "Staffing: **one-to-one** nursing until the patient has airway control, is breathing adequately, is haemodynamically stable and can communicate.",
+    "Phase 1 discharge: **modified Aldrete score of 9 or more out of 10** (activity, respiration, circulation, consciousness, oxygen saturation). Phase 2 (home readiness): **PADSS of 9 or more**. Scores support, not replace, clinical judgement and local criteria for pain, nausea, temperature and bleeding.",
+    "Residual neuromuscular block is defined as a **train-of-four ratio below 0.9** at the adductor pollicis; clinical tests and qualitative monitoring cannot exclude it. Reported incidence on arrival in recovery without quantitative monitoring is commonly 30-60%.",
+    "ASA 2023 neuromuscular guideline: quantitative monitoring at the adductor pollicis, confirm TOF ratio of 0.9 or more before extubation; **sugammadex** for deep, moderate and shallow rocuronium or vecuronium block; neostigmine only for minimal block (TOF ratio 0.4-0.9) with at least 10 minutes allowed.",
+    "Early postoperative hypoxaemia: airway obstruction and hypoventilation first (drugs, residual block), then atelectasis, aspiration, bronchospasm, pulmonary oedema (including negative-pressure oedema), pneumothorax and embolism. Supplemental oxygen can **mask hypoventilation**; capnography or respiratory rate monitoring matters.",
+    "Emergence delirium in children: sevoflurane or desflurane, age 2-5 years, ENT and eye surgery, pain; prevented by dexmedetomidine, a propofol bolus at the end, or TIVA. Assess with the PAED scale.",
+    "Shivering: warm actively; **pethidine 25 mg IV** is the most effective drug; alternatives include tramadol, clonidine and dexmedetomidine.",
+    "Postoperative urinary retention: risk rises with age, male sex, spinal or epidural anaesthesia, anorectal and hernia surgery, opioids and large fluid volumes; bladder ultrasound volume above about 500-600 mL with inability to void indicates catheterisation.",
+    "Enhanced perioperative care (Faculty of Intensive Care Medicine and Centre for Perioperative Care, 2020) describes a level 1-plus area between ward and critical care for patients needing closer monitoring or single-organ support of short duration."
+  ],
+  "deep": [
+    {
+      "h": "Organisation of the PACU",
+      "list": [
+        "**Location and design**: adjacent to theatres, open plan with visibility of all bays, about 1.5-2 bays per operating theatre, an isolation bay, and space for paediatric recovery with parents.",
+        "**Each bay**: oxygen and suction, monitoring (SpO2, non-invasive blood pressure, ECG, temperature; capnography available and used for any patient with an airway device or deep sedation), means of ventilation, tilting trolley. In the unit: defibrillator, difficult airway trolley, emergency drugs, nerve stimulator, warming devices, glucometer, blood gas access, bladder scanner.",
+        "**Staff**: nurses trained in airway management and recovery competencies; no fewer than two staff present when a patient is in the unit; an anaesthetist immediately available.",
+        "**Transfer from theatre**: oxygen and monitoring appropriate to the patient; the anaesthetist accompanies and hands over only when the patient is stable and the nurse is ready to receive.",
+        "**Documentation**: observations every 5 minutes initially then every 15 minutes; pain, sedation and nausea scores; discharge criteria and plan.",
+        "**Standards**: the ISA monitoring standards and the Association of Anaesthetists recommendations for standards of monitoring during anaesthesia and recovery (2021) apply; NABH accreditation in India requires defined recovery criteria and documentation.",
+        "**Overnight ICU-level recovery** ('extended recovery') is an option when ICU beds are unavailable, but must be staffed and governed as critical care."
+      ]
+    },
+    {
+      "h": "Discharge criteria and scoring systems",
+      "table": {
+        "head": ["Tool", "Components", "Use"],
+        "rows": [
+          ["Modified Aldrete (0-2 each, total 10)", "Activity (moves 4, 2 or 0 limbs), respiration (deep breath and cough, dyspnoea, apnoea), circulation (BP within 20%, 20-49%, 50% of baseline), consciousness (fully awake, rousable, unresponsive), SpO2 (over 92% on air, needs oxygen to stay above 90%, below 90% on oxygen)", "9 or more for discharge from phase 1 to the ward or phase 2"],
+          ["Post-Anaesthetic Discharge Scoring System, PADSS (Chung; 0-2 each, total 10)", "Vital signs within 20% of baseline, ambulation, nausea and vomiting, pain, surgical bleeding", "9 or more for discharge home; voiding and oral intake not mandatory in low-risk patients"],
+          ["White and Song fast-track criteria (total 14)", "Aldrete items plus pain and emesis", "12 or more (no item below 1) to bypass phase 1 after day surgery"],
+          ["Bromage scale and dermatomal level", "Regression of motor block; sensory level below T10 and falling", "After neuraxial block before ward transfer; ward instructions for expected time of full regression"]
+        ]
+      },
+      "list": [
+        "Minimum requirements in most policies: patient awake or easily rousable, airway reflexes present, breathing and oxygenation satisfactory, haemodynamics stable without unexplained arrhythmia, pain and nausea controlled with a prescribed plan, temperature at least 36 degrees C, no excessive bleeding, drains and catheters checked, written postoperative orders.",
+        "The ASA practice guidelines for post-anaesthetic care (2013) state that a mandatory minimum stay is not required; discharge should be criteria-based.",
+        "Handover to the ward should again be structured (for example SBAR) with early-warning score thresholds stated."
+      ]
+    },
+    {
+      "h": "Respiratory complications and residual neuromuscular block",
+      "list": [
+        "**Upper airway obstruction**: tongue and pharyngeal collapse from residual anaesthetic, opioid or relaxant; laryngospasm; airway oedema or haematoma (thyroid, carotid, anterior cervical surgery: open the wound at the bedside if the airway is threatened); vocal cord palsy; foreign body or throat pack. Management: jaw thrust, oxygen, airway adjunct, CPAP, treat cause, reintubate early if failing.",
+        "**Hypoventilation**: opioids (slow rate, small pupils), residual volatile, residual block, pain-limited breathing after upper abdominal or thoracic surgery, obesity and sleep apnoea, high neuraxial block.",
+        "**Hypoxaemia with adequate ventilation**: atelectasis (commonest; sit up, deep breathing, CPAP or high-flow nasal oxygen), aspiration, bronchospasm, pulmonary oedema (fluid overload, cardiac failure, negative-pressure oedema after laryngospasm or biting on the tube, TRALI), pneumothorax, pulmonary embolism. Diffusion hypoxia after nitrous oxide lasts only minutes.",
+        "**Residual neuromuscular block**: pharyngeal dysfunction and aspiration risk, impaired hypoxic ventilatory response, airway obstruction, hypoxaemia, unpleasant weakness, and more postoperative pulmonary complications. Head lift for 5 seconds and tidal volume can be present at a TOF ratio of 0.5 or less; tactile fade is undetectable above a ratio of about 0.4.",
+        "**Reversal**: sugammadex 2 mg/kg for a TOF count of 2 or more, 4 mg/kg for a post-tetanic count of 1-2, 16 mg/kg for immediate reversal of rocuronium 1.2 mg/kg. Neostigmine 20-50 micrograms/kg with glycopyrrolate has a ceiling effect, peaks at about 10 minutes and is unreliable at a TOF count below 4. Recurarisation occurs with under-dosed sugammadex.",
+        "**In recovery**: if a patient shows uncoordinated 'floppy' movements, shallow breathing or distress, apply a nerve stimulator, support ventilation, reassure and reverse; do not sedate without diagnosis.",
+        "**Obstructive sleep apnoea**: semi-upright position, continue the patient's CPAP, opioid-sparing analgesia, extended monitoring with continuous oximetry; observe for recurrent desaturation events in recovery before ward discharge."
+      ]
+    },
+    {
+      "h": "Cardiovascular, neurological and other complications",
+      "table": {
+        "head": ["Problem", "Common causes in recovery", "Management points"],
+        "rows": [
+          ["Hypotension", "Hypovolaemia and bleeding, residual neuraxial block or anaesthetic vasodilatation, sepsis, myocardial ischaemia or arrhythmia, anaphylaxis, pneumothorax", "Look at drains and wound, examine, fluids and vasopressor, haemoglobin, ECG; call the surgeon early for bleeding"],
+          ["Hypertension", "Pain, full bladder, hypoxia, hypercapnia, anxiety, hypothermia and shivering, omitted antihypertensives, raised intracranial pressure", "Treat cause; then labetalol, hydralazine or glyceryl trinitrate; critical after carotid, intracranial and vascular surgery"],
+          ["Arrhythmia and myocardial ischaemia", "Electrolytes, hypoxia, pain, hypovolaemia, pre-existing disease", "12-lead ECG, troponin, correct potassium and magnesium, cardiology input; myocardial injury after non-cardiac surgery is mostly silent"],
+          ["Emergence agitation and delirium", "Pain, bladder distension, hypoxia, hypercapnia, hypoglycaemia, residual block, anticholinergics, benzodiazepines, alcohol or drug withdrawal; children after sevoflurane; elderly with cognitive impairment", "Exclude physiological causes first; analgesia, reorientation, parents present; small doses of propofol, fentanyl or dexmedetomidine in children; haloperidol in adults only if a danger to self"],
+          ["Delayed emergence", "Drugs, metabolic, neurological", "See intraoperative crises topic"],
+          ["PONV", "Most frequent complication", "Rescue with a different class"],
+          ["Hypothermia and shivering", "Inadequate warming, neuraxial block", "Forced-air warming, pethidine 25 mg"],
+          ["Pain", "Inadequate intraoperative analgesia, block failure, surgical complication", "Titrated IV opioid protocol, rescue block, multimodal agents; severe unexpected pain should prompt surgical review (compartment syndrome, ischaemia)"],
+          ["Oliguria and urinary retention", "Hypovolaemia, blocked catheter, retention", "Bladder scan; fluid assessment; do not chase urine output alone"]
+        ]
+      },
+      "list": [
+        "**Paediatric emergence delirium**: typically within the first 30 minutes, self-limiting over 5-15 minutes; inconsolable, non-purposeful movement, no eye contact. PAED score of 10 or more is commonly used as the threshold. Prevention: dexmedetomidine 0.3-0.5 micrograms/kg IV or intranasal, propofol 1 mg/kg at the end of surgery, fentanyl 1 microgram/kg, effective regional analgesia, TIVA, calm environment; midazolam premedication is inconsistent.",
+        "**Postoperative delirium in older adults**: screen with 4AT or CAM-ICU; prevention bundle (orientation, glasses and hearing aids, sleep, mobilisation, avoid benzodiazepines and anticholinergics, treat pain); depth-of-anaesthesia guidance to avoid burst suppression is suggested by European guidelines, although ENGAGES and Balanced did not show a reduction in delirium or mortality from lighter anaesthesia."
+      ]
+    },
+    {
+      "h": "Urinary retention, shivering and neuraxial follow-up",
+      "list": [
+        "**Urinary retention**: detrusor inhibition by spinal or epidural local anaesthetic (function returns after sensory regression to S3) and by neuraxial or systemic opioids; anticholinergics, alpha-agonists and pain also contribute. Over-distension beyond about 500-600 mL for more than a few hours risks lasting detrusor damage.",
+        "Pathway: identify high-risk patients pre-operatively; restrict intraoperative fluid in short anorectal and hernia procedures; bladder scan on arrival and before discharge; in-out catheterisation at a volume above about 500-600 mL if unable to void; low-risk day-case patients may go home without voiding with written advice; high-risk patients must void or be scanned.",
+        "For day-case spinals, short-acting agents (chloroprocaine, prilocaine) shorten time to voiding.",
+        "**Shivering**: thermoregulatory (hypothermia) or non-thermoregulatory (pain, volatile emergence with clonic activity). Consequences: increased oxygen consumption and CO2 production, raised intraocular and intracranial pressure, wound pain, monitoring artefact. Treatment: forced-air warming, pethidine 25 mg IV (acts partly through kappa receptors), tramadol 0.5-1 mg/kg, clonidine, dexmedetomidine, ketamine, ondansetron.",
+        "**After neuraxial block**: document the level and motor score at recovery discharge and the expected time of resolution; give the ward written criteria for escalation if motor block is not regressing 4 hours after the last dose; observe respiratory rate and sedation for up to 24 hours after intrathecal morphine."
+      ]
+    },
+    {
+      "h": "Who needs HDU, ICU or enhanced perioperative care",
+      "list": [
+        "**Levels of care** (UK Intensive Care Society classification, used widely): level 0 ward; level 1 ward with critical care outreach support or enhanced monitoring; level 2 high dependency (single organ support, invasive monitoring, step-down); level 3 intensive care (advanced respiratory support or two or more organs).",
+        "**Planned admission**: decide pre-operatively using patient risk (age, frailty, ASA, functional capacity, cardiopulmonary disease, sleep apnoea), surgical risk, and a predicted mortality tool (SORT, P-POSSUM, NSQIP). UK standards recommend critical care for patients with predicted mortality of 5% or more (consider at 1% or more for emergency laparotomy pathways with consultant-delivered care).",
+        "**Unplanned admission**: intraoperative events (major haemorrhage, arrest, anaphylaxis, aspiration, difficult airway with oedema), ongoing vasopressor or ventilatory need, persistent metabolic derangement (lactate, acidosis), hypothermia, or inability to meet recovery discharge criteria.",
+        "**Enhanced perioperative care** (FICM and CPOC 2020): ward-based or stand-alone units for patients whose needs exceed the ward but not level 2: for example arterial line monitoring, low-dose single vasopressor through a peripheral or central line for a limited period, high-flow oxygen or CPAP, epidural or complex analgesia, hourly observations and fluid balance, higher nurse-to-patient ratio (about 1:4) and daily anaesthetic or intensivist input. Aims: protect elective surgery from cancellation due to lack of ICU beds and reduce failure to rescue.",
+        "**Indian context**: ICU bed pressure is acute in government institutes. The Directorate General of Health Services (Ministry of Health and Family Welfare) issued guidelines on ICU admission and discharge criteria at the end of 2023, and the Indian Society of Critical Care Medicine has published admission, discharge and triage guidance; both list postoperative patients needing haemodynamic monitoring or ventilatory support among indications. A surgical step-down or extended recovery area run by anaesthesia is a realistic proposal for a new faculty member.",
+        "**Failure to rescue**: mortality differences between hospitals are driven more by recognition and response to complications than by complication rates; early warning scores, outreach and clear escalation rules matter as much as the bed label."
+      ]
+    }
+  ],
+  "pearls": [
+    "A patient on oxygen with a saturation of 98% may still be hypoventilating badly: count the respiratory rate, look at the pattern and check CO2.",
+    "Agitation in recovery is hypoxia, pain, a full bladder or residual paralysis until proved otherwise; sedation comes last.",
+    "A sustained 5-second head lift does not exclude residual block; only a TOF ratio of 0.9 or more does.",
+    "Neck haematoma with stridor after thyroidectomy: open the wound in recovery before attempting intubation.",
+    "Discharge is by criteria, not by clock."
+  ],
+  "guidelines": [
+    { "name": "ASA 2023 Practice guidelines for monitoring and antagonism of neuromuscular blockade", "year": "2023", "url": "https://www.asahq.org/standards-and-practice-parameters/practice-guideline-monitoring-and-antagonism-of-neuromuscular-blockade" },
+    { "name": "ASA 2023 neuromuscular blockade guidelines (PubMed record, Thilen et al., Anesthesiology)", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/36520073/" },
+    { "name": "APSF summary: New practice guidelines for neuromuscular blockade", "year": "2023", "url": "https://www.apsf.org/article/new-practice-guidelines-for-neuromuscular-blockade/" },
+    { "name": "Indian Society of Anaesthesiologists: Monitoring standards (hosted by ISA West Bengal)", "year": "current", "url": "https://www.isawb.in/monitoring_standards.php" },
+    { "name": "Association of Anaesthetists: Recommendations for standards of monitoring during anaesthesia and recovery 2021", "year": "2021", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021" }
+  ],
+  "videos": [
+    { "title": "Post-anaesthesia care unit: common complications and management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=post+anaesthesia+care+unit+complications+management+lecture", "kind": "search" },
+    { "title": "Quantitative neuromuscular monitoring and residual block", "source": "YouTube search (APSF and others)", "url": "https://www.youtube.com/results?search_query=quantitative+neuromuscular+monitoring+residual+neuromuscular+blockade+APSF", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on The Postanesthesia Care Unit; Barash Clinical Anesthesia, chapter on Postanesthesia Recovery",
+    "ASA Practice guidelines for postanesthetic care (2013), Anesthesiology",
+    "Association of Anaesthetists: Immediate post-anaesthesia recovery (2013) guideline",
+    "Faculty of Intensive Care Medicine and Centre for Perioperative Care: Guidance on establishing and delivering enhanced perioperative care services (2020)",
+    "ESAIC guidelines on peri-operative management of neuromuscular blockade (Eur J Anaesthesiol 2023)",
+    "BJA Education articles on emergence delirium in children, postoperative urinary retention and residual neuromuscular blockade"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Fifteen minutes after arriving in recovery following a laparoscopic appendicectomy, a 110 kg man has a saturation of 86% on 6 litres of oxygen by mask. He is drowsy and making snoring noises. What do you do?",
+      "framework": "Immediate airway rescue, then a structured differential: obstruction, hypoventilation, lung, circulation; treat and decide disposal.",
+      "answer": [
+        "I go to the bedside, call for help, and open the airway with head tilt, chin lift and jaw thrust; give high-flow oxygen through a tight-fitting mask with a reservoir or the anaesthetic circuit with CPAP, and sit him up to 30-45 degrees if tolerated.",
+        "If the obstruction is not relieved I insert a nasopharyngeal airway and assist ventilation; I ask for the difficult airway trolley and prepare to reintubate if he does not improve quickly.",
+        "While doing this I assess: respiratory rate and pattern, pupils, level of consciousness, and neuromuscular function with a nerve stimulator.",
+        "Likely causes in an obese man: upper airway obstruction from residual anaesthetic and opioid with probable undiagnosed sleep apnoea, residual neuromuscular block, and atelectasis. I also consider aspiration, bronchospasm, negative-pressure pulmonary oedema, pneumothorax from the laparoscopy, and low cardiac output.",
+        "Treat what I find: reverse residual block with sugammadex or neostigmine according to the train-of-four; titrate naloxone 40 micrograms at a time if opioid-induced; CPAP or non-invasive ventilation for atelectasis and obstruction; auscultate and get a blood gas and chest radiograph if he does not respond.",
+        "Once stable he needs prolonged monitored recovery in the semi-upright position with continuous oximetry, opioid-sparing analgesia, and a plan for HDU or CPAP overnight if events recur.",
+        "I document the event and suggest a sleep study."
+      ],
+      "pitfalls": [
+        "Turning up the oxygen without opening the airway",
+        "Not checking neuromuscular function",
+        "Sending him to the ward once the number improves"
+      ],
+      "followups": [
+        "How does supplemental oxygen mask hypoventilation?",
+        "What is negative-pressure pulmonary oedema?",
+        "How would you manage his postoperative analgesia?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do the recent guidelines say about neuromuscular monitoring and reversal?",
+      "framework": "Name the guidelines, the monitoring recommendations, the reversal recommendations, and the implication for an Indian department.",
+      "answer": [
+        "Two guidelines appeared in 2023: the American Society of Anesthesiologists practice guidelines and the European Society of Anaesthesiology and Intensive Care guideline on perioperative neuromuscular blockade.",
+        "Both recommend quantitative monitoring rather than clinical assessment or a simple peripheral nerve stimulator, because residual block cannot be excluded without measuring the train-of-four ratio.",
+        "The ASA recommends monitoring at the adductor pollicis, not the eye muscles, and confirming a ratio of 0.9 or more before extubation.",
+        "For rocuronium and vecuronium, sugammadex is recommended over neostigmine at deep, moderate and shallow depths of block.",
+        "Neostigmine is a reasonable alternative only for minimal block, a ratio of 0.4 to below 0.9, and at least 10 minutes should elapse before confirming recovery; for benzylisoquinoliniums it is the only antagonist and should be given at shallower block.",
+        "Spontaneous recovery to 0.9 documented quantitatively needs no reversal.",
+        "For us, the implications are to buy quantitative monitors (acceleromyography or electromyography) for each theatre, teach their use, and to make sugammadex available at least for high-risk patients and emergencies, given its cost; an audit of residual block in recovery would make the case."
+      ],
+      "pitfalls": [
+        "Saying a head lift or 'four equal twitches' confirms recovery",
+        "Recommending neostigmine for deep block"
+      ],
+      "followups": [
+        "What are the adverse effects of sugammadex?",
+        "Why not monitor at the corrugator supercilii?",
+        "How would you audit residual blockade in our recovery room?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 4-year-old is screaming, thrashing and inconsolable in recovery ten minutes after adenotonsillectomy under sevoflurane. The mother is distressed. How do you manage?",
+      "framework": "Exclude dangerous causes, treat pain, then manage emergence delirium; prevention next time.",
+      "answer": [
+        "I first make sure the child is safe and exclude causes that need specific treatment: hypoxia or airway obstruction, bleeding from the tonsil bed, pain, a full bladder, hypoglycaemia and residual weakness.",
+        "I check saturation, airway, the mouth for blood, and whether analgesia has been adequate; after tonsillectomy pain is likely, so I give titrated fentanyl or the planned opioid.",
+        "If the child is not making eye contact, is unaware of surroundings and movements are non-purposeful, this is emergence delirium, typical at this age after sevoflurane and ENT surgery; I can quantify it with the PAED scale.",
+        "It is usually self-limiting within 15 minutes. I protect the child from injury and from dislodging the cannula, reduce stimulation, and bring the mother to hold the child, explaining that this is temporary and the child will not remember.",
+        "If severe or prolonged: propofol 0.5-1 mg/kg, fentanyl 1 microgram/kg or dexmedetomidine 0.3-0.5 micrograms/kg intravenously, with monitoring until awake again.",
+        "For future anaesthetics: prophylactic dexmedetomidine or a propofol bolus at the end of surgery, or TIVA, with good multimodal analgesia.",
+        "I document and reassure the parents before discharge to the ward."
+      ],
+      "pitfalls": [
+        "Sedating before excluding hypoxia, bleeding and pain",
+        "Ignoring the parent"
+      ],
+      "followups": [
+        "What is the PAED scale?",
+        "Does midazolam premedication prevent emergence delirium?",
+        "How do you recognise a post-tonsillectomy bleed in recovery?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Elective major cases in this institute are frequently cancelled for want of an ICU bed. How would you address this as a faculty member?",
+      "framework": "Diagnose with data, stratify need, create an intermediate tier, governance and evaluation.",
+      "answer": [
+        "Start with data: number of cancellations, the indications for which ICU was booked, and what those patients actually needed in the first 24 hours. In most audits a large share need monitoring and analgesia, not organ support.",
+        "Introduce objective pre-operative risk stratification in the pre-anaesthetic clinic (for example SORT or P-POSSUM with frailty assessment) so that ICU booking is criteria-based.",
+        "Propose an enhanced perioperative care area, a level 1-plus unit, either extra beds beside recovery or a designated surgical ward bay: continuous monitoring, arterial lines, epidurals, high-flow oxygen, low-dose single vasopressor for a limited time, nurse ratio of about 1:4, daily anaesthetic rounds and a clear escalation route to ICU.",
+        "Define admission and discharge criteria and what is excluded, in line with the 2020 FICM and CPOC guidance and the DGHS and ISCCM ICU admission criteria, and get these approved by the hospital administration.",
+        "Train the nursing team, rotate anaesthesia residents through it, and link it with an acute pain service and outreach.",
+        "Schedule high-risk cases early in the day and early in the week, and use an overnight extended recovery model as a bridge.",
+        "Evaluate: cancellations, unplanned ICU admissions, complications, length of stay and cost, and present the results to the institute within six months."
+      ],
+      "pitfalls": [
+        "Simply asking for more ICU beds",
+        "No criteria or governance for the new area"
+      ],
+      "followups": [
+        "What nurse-to-patient ratio and equipment would you need?",
+        "Which patients would you not accept in such a unit?",
+        "How would you fund and staff it?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What criteria do you use to discharge a patient from the recovery room to the ward?",
+      "framework": "Principles, a named scoring system, additional criteria, special cases, handover.",
+      "answer": [
+        "Discharge is criteria-based rather than time-based, and it is the anaesthetist's responsibility even when delegated to nursing staff under protocol.",
+        "I use the modified Aldrete score, which gives 0-2 for each of activity, respiration, circulation, consciousness and oxygen saturation; 9 or more is required.",
+        "In addition: pain and nausea controlled with further doses prescribed, temperature 36 degrees C or above, no active bleeding, urine output or bladder status acceptable, and surgical checks such as limb perfusion completed.",
+        "After neuraxial block: a regressing sensory level, stable haemodynamics, and instructions on motor-block monitoring; after intrathecal opioid, respiratory monitoring orders.",
+        "Special groups: sleep apnoea patients observed unstimulated on air for recurrent desaturation; children fully awake with parents present; patients going to remote wards meet stricter criteria.",
+        "A patient who cannot meet criteria is reviewed by the anaesthetist and considered for HDU.",
+        "Finally a structured written and verbal handover to the ward nurse, with the early warning score triggers and whom to call."
+      ],
+      "pitfalls": [
+        "Quoting a fixed time",
+        "Listing the Aldrete components incorrectly or omitting pain and temperature"
+      ],
+      "followups": [
+        "How does PADSS differ from Aldrete?",
+        "Who is legally responsible for the patient in recovery?",
+        "Can a patient bypass phase 1 recovery?"
+      ]
+    }
+  ]
+}

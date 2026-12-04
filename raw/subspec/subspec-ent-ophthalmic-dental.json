@@ -1,0 +1,259 @@
+{
+  "id": "subspec-ent-ophthalmic-dental",
+  "domain": "subspec",
+  "order": 13,
+  "title": "ENT, ophthalmic and maxillofacial anaesthesia",
+  "priority": "should",
+  "summary": "Share the airway safely with the surgeon, provide a bloodless still field for ear and sinus surgery, know eye physiology, blocks and their complications, and plan the airway in facial trauma, including when and how to intubate through the nose and how to avoid a retained throat pack.",
+  "highYield": [
+    "Middle ear surgery needs a still, bloodless field, facial nerve monitoring (no relaxant after intubation), avoidance of nitrous oxide around graft placement, smooth emergence and aggressive PONV prophylaxis.",
+    "Controlled hypotension for ear and sinus surgery: head-up 15-20 degrees, remifentanil-propofol TIVA, slow heart rate, MAP about 60-70 mmHg in fit patients (no more than about 30% below baseline); not for patients with cerebrovascular, coronary or renal disease or uncontrolled hypertension.",
+    "Laser airway surgery fire drill: stop laser and ventilation, disconnect the circuit and remove the tube, flood with saline, mask ventilate, re-intubate and perform bronchoscopy. Prevention: laser-resistant tube, saline-filled cuff, FiO2 at or below 0.3, no nitrous oxide, wet swabs.",
+    "A laryngectomy patient is a neck-only breather: oxygen and ventilation go to the stoma, never the face alone.",
+    "Normal intraocular pressure is 10-21 mmHg. Suxamethonium raises it by about 6-8 mmHg for 5-10 minutes; coughing, straining and laryngoscopy raise it far more.",
+    "Oculocardiac reflex: afferent trigeminal (ophthalmic division via ciliary nerves), efferent vagus. Stop the stimulus first; atropine or glycopyrrolate if it persists.",
+    "Eye blocks: sub-Tenon's with a blunt cannula has the best safety profile; sharp needle blocks risk globe perforation (axial length above 26 mm), retrobulbar haemorrhage, optic nerve injury and brainstem anaesthesia.",
+    "Open globe with a full stomach: protecting the airway comes first. A modified rapid sequence with high-dose rocuronium (1.0-1.2 mg/kg) avoids the suxamethonium debate; if suxamethonium is the safest way to secure the airway, use it.",
+    "Throat packs: the 2018 consensus endorsed by DAS, BAOMS and ENT UK does not recommend routine insertion by anaesthetists; if one is used, there must be a visual cue, documentation and a two-person check at removal.",
+    "Nasal intubation is relatively contraindicated with suspected skull base fracture; submental intubation is the alternative to tracheostomy for panfacial fractures when occlusion must be checked."
+  ],
+  "deep": [
+    {
+      "h": "Ear surgery and controlled hypotension",
+      "list": [
+        "Operations: myringoplasty, tympanoplasty, mastoidectomy, stapedectomy, cochlear implantation. The operating microscope magnifies every drop of blood and every movement.",
+        "Nitrous oxide diffuses into the middle ear faster than nitrogen leaves, raising pressure and lifting tympanic grafts; on stopping it, negative pressure can retract the drum. Avoid it or stop at least 15-20 minutes before graft placement.",
+        "Facial nerve monitoring: single intubating dose of a short-acting relaxant only, or remifentanil-facilitated intubation; maintain immobility with remifentanil infusion and adequate depth.",
+        "Bloodless field: head-up tilt, unobstructed venous drainage, normocapnia, topical or infiltrated adrenaline by the surgeon (watch dose and arrhythmia), heart rate about 50-60, and modest reduction in MAP.",
+        "Agents: remifentanil with propofol gives the most consistent field; dexmedetomidine, beta-blockers (esmolol, labetalol), magnesium and clonidine premedication are adjuncts; vasodilators such as GTN are less used because of reflex tachycardia.",
+        "Risks of induced hypotension are organ hypoperfusion (stroke, myocardial ischaemia, kidney injury, visual loss); always state your lower limit, your monitoring (invasive pressure if a long case or comorbid) and who you would not do it for.",
+        "Emergence without coughing or straining to protect the graft or prosthesis: deep extubation or exchange to a supraglottic airway, or remifentanil-assisted awake extubation.",
+        "PONV and vertigo are frequent after middle and inner ear surgery: TIVA, dexamethasone and a 5-HT3 antagonist, adequate hydration."
+      ]
+    },
+    {
+      "h": "Nose, sinus, tonsil and laryngeal surgery",
+      "list": [
+        "Functional endoscopic sinus surgery: bleeding obscures the endoscope and increases orbital and skull base complications. TIVA improves surgical field scores modestly compared with volatile anaesthesia in meta-analyses; add head-up position, topical vasoconstrictor (Moffett's solution or adrenaline-soaked pledgets), and controlled blood pressure and heart rate.",
+        "Airway for nasal surgery: reinforced supraglottic airway or oral preformed tube; a throat pack only by joint decision; blood in the pharynx at the end: suction under vision, check behind the soft palate for clot (the 'coroner's clot').",
+        "After nasal surgery with packs the patient is a mouth breather: wake fully before extubation; caution in obstructive sleep apnoea.",
+        "Adult tonsillectomy shares the paediatric issues: shared airway, gag-related tube compression, bleeding. Obstructive sleep apnoea surgery (uvulopalatopharyngoplasty) carries a high risk of postoperative obstruction: opioid-sparing analgesia and monitored care.",
+        "Microlaryngoscopy: options are a small microlaryngeal tube (5.0-6.0 mm), jet ventilation (supraglottic via the laryngoscope, subglottic via a catheter, or transtracheal; needs a patent expiratory path, risk of barotrauma), intermittent apnoea, or apnoeic oxygenation with high-flow nasal oxygen for short procedures. TIVA is necessary for tubeless techniques. Short, intensely stimulating surgery: remifentanil, short-acting relaxant, lignocaine to the cords.",
+        "Laser: carbon dioxide laser ignites conventional tubes; use the precautions and drill above, protect the patient's eyes and skin with wet pads and staff eyes with wavelength-specific goggles.",
+        "Stridor and the obstructed airway: plan with the surgeon using nasendoscopy and CT findings; choices are awake tracheal intubation, awake tracheostomy under local anaesthesia, or inhalational or IV induction with a surgeon ready with a rigid bronchoscope; front-of-neck access may be impossible with large tumours, so decide this in advance."
+      ]
+    },
+    {
+      "h": "Laryngectomy and major head and neck surgery",
+      "list": [
+        "Patients are often elderly smokers and drinkers with COPD, ischaemic heart disease, malnutrition and previous radiotherapy (fixed tissues, trismus, difficult mask ventilation and front-of-neck access).",
+        "Airway assessment includes recent nasendoscopy and imaging; NAP4 found head and neck pathology over-represented in major airway complications, with failures of planning and of awake techniques.",
+        "Intra-operative: long surgery, arterial line, warming, fluid balance, tube exchange to the tracheal stoma by the surgeon (reinforced tube, check for endobronchial placement), carotid sinus manipulation causing bradycardia, venous air embolism, and for free flaps maintenance of normothermia, normovolaemia, adequate perfusion pressure and haematocrit around 30%, with vasopressors used judiciously.",
+        "Neck dissection complications: bleeding and haematoma compromising the airway, chyle leak, nerve injury (accessory, phrenic, recurrent laryngeal, hypoglossal), facial and laryngeal oedema after bilateral dissection.",
+        "Laryngectomy stoma versus tracheostomy: after total laryngectomy there is no connection between the upper airway and the lungs. In an emergency apply oxygen to the stoma, suction, remove inner tube or the tube if blocked, and ventilate through the stoma with a paediatric mask or supraglottic device or a small cuffed tube (National Tracheostomy Safety Project algorithms: green for patent upper airway, red for laryngectomy).",
+        "Bedhead signs and staff training are simple system measures that prevent deaths."
+      ]
+    },
+    {
+      "h": "Ophthalmic anaesthesia: physiology and general anaesthesia",
+      "p": [
+        "Intraocular pressure depends on aqueous humour dynamics, choroidal blood volume, vitreous volume and extraocular muscle tone. It rises with coughing, straining, vomiting, hypercapnia, hypoxia, venous congestion (head-down, tight tube ties), laryngoscopy, external pressure from a face mask, suxamethonium and possibly ketamine; it falls with volatile and intravenous anaesthetics (except ketamine), non-depolarising relaxants, hypocapnia, head-up position, acetazolamide and mannitol. A supraglottic airway causes a smaller rise than tracheal intubation.",
+        "Open eye and full stomach: the fear is extrusion of ocular contents if intraocular pressure rises; set against this is aspiration. The rise with suxamethonium is small and brief, no well-documented case of vitreous loss attributable to it exists, and a large series (Libonati 1985) reported none; a patient coughing on the tube does far more harm. Modern practice is a modified rapid sequence with adequate propofol and opioid (remifentanil or alfentanil), lignocaine, and rocuronium 1.0-1.2 mg/kg with sugammadex available, taking care that the face mask does not press on the eye. In children without IV access, inhalational induction is acceptable if crying would be worse."
+      ],
+      "list": [
+        "Oculocardiac reflex: commonest in paediatric squint surgery, also with retinal detachment surgery, enucleation, blocks and pressure on the globe; may cause asystole.",
+        "Intraocular gas for retinal surgery: nitrous oxide expands the bubble and then leaves it under-filled; avoid it from before injection, and in subsequent anaesthetics for as long as gas persists: roughly 5 days for air, 10 days or more for sulphur hexafluoride and up to 2 months for perfluoropropane. Patients should carry a warning wristband.",
+        "Drug interactions: topical timolol (bradycardia, bronchospasm), phenylephrine drops (hypertension, especially 10% in children and the elderly), ecothiopate (prolongs suxamethonium), acetazolamide (hypokalaemia, acidosis).",
+        "Examination under anaesthesia in infants and retinopathy of prematurity screening or laser: ex-premature infants with apnoea risk; ketamine or sevoflurane with a supraglottic airway; measure pressure before intubation effects if possible.",
+        "Emergence: antiemetics, smooth extubation; a cough can undo a corneal graft or open wound."
+      ]
+    },
+    {
+      "h": "Regional anaesthesia for eye surgery",
+      "table": {
+        "head": ["Technique", "How", "Advantages and complications"],
+        "rows": [
+          ["Topical with or without intracameral lignocaine", "Proxymetacaine or tetracaine drops", "Standard for routine phacoemulsification; no akinesia; needs a cooperative patient"],
+          ["Sub-Tenon's (episcleral)", "Blunt cannula through a conjunctival and Tenon's incision in the inferonasal quadrant; 3-5 mL", "Reliable analgesia with fewer serious complications; chemosis and subconjunctival haemorrhage common; acceptable in patients on anticoagulants"],
+          ["Peribulbar (extraconal)", "25 G needle no longer than 25 mm, inferotemporal with or without medial canthal injection; 6-10 mL", "Slower onset, larger volume, raises intraocular pressure transiently; lower but not zero risk of globe and optic nerve injury"],
+          ["Retrobulbar (intraconal)", "Needle into the muscle cone; 3-5 mL", "Fast dense block and akinesia; highest risk of retrobulbar haemorrhage, globe perforation, optic nerve damage, intravascular injection and brainstem anaesthesia; now uncommon"]
+        ]
+      },
+      "list": [
+        "Joint guidelines of the Royal College of Anaesthetists and Royal College of Ophthalmologists (2012): local anaesthesia is preferred for most adult eye surgery; no routine investigations for cataract surgery under local anaesthesia; do not stop anticoagulants or antiplatelets, but check that INR is within the therapeutic range; hypertension should be controlled but surgery is not cancelled for moderate elevation; fasting is not required for local anaesthesia without sedation; monitoring and a trained person other than the surgeon must be present; IV access for sharp needle blocks.",
+        "Risk factors for globe perforation: long axial length (myopia above about 26 mm), posterior staphyloma, previous scleral buckle, enophthalmos, uncooperative patient.",
+        "Brainstem anaesthesia: spread along the optic nerve sheath within minutes, with confusion, contralateral eye signs, apnoea and cardiovascular collapse; supportive treatment gives full recovery.",
+        "Retrobulbar haemorrhage: proptosis and a tense globe; inform the surgeon, measure pressure, lateral canthotomy if vision is threatened.",
+        "Sedation should be minimal: a patient who falls asleep and wakes startled is dangerous. Hyaluronidase improves spread; allergic reactions are rare."
+      ]
+    },
+    {
+      "h": "Maxillofacial trauma, nasal intubation and throat packs",
+      "p": [
+        "Facial fractures are classified by site: mandible, zygomatic complex, orbit, nasoethmoid and the midface Le Fort patterns (I horizontal above the teeth separating the palate; II pyramidal through the nasal bridge and medial orbits; III craniofacial disjunction through the orbits and zygomatic arches, often with skull base injury and CSF leak). Airway threats are bleeding, loose teeth and fragments, oedema, posterior displacement of the maxilla, and loss of tongue support with bilateral anterior mandibular fractures. Associated injuries are head injury, cervical spine injury and ocular injury. Trismus from pain and spasm relaxes with anaesthesia; trismus from mechanical obstruction (a depressed zygomatic arch impinging on the coronoid process, condylar or temporomandibular joint injury) or from infection does not."
+      ],
+      "list": [
+        "Emergency airway: sit up or lateral position if the spine allows, suction, pull a displaced maxilla or the tongue forward, oxygen; choice between awake intubation, rapid sequence with videolaryngoscopy and immediate front-of-neck access back-up, or awake tracheostomy; blind nasal techniques are avoided.",
+        "Elective fixation: the surgeon needs to check dental occlusion, so an oral tube is in the way. Options: nasal intubation, submental intubation (an oral reinforced tube passed through a submental incision; described by Hernandez Altemir in 1986), retromolar placement or tracheostomy for prolonged ventilation.",
+        "Skull base fracture: nasal tubes and nasogastric tubes have entered the cranium in case reports; fibreoptic-guided nasal intubation has been used safely in selected cases, but the default is to avoid the nasal route when cribriform plate disruption is suspected.",
+        "Nasal intubation technique: assess patency and bleeding history, topical vasoconstrictor (xylometazoline or phenylephrine with lignocaine), a softened, lubricated, small (6.0-6.5 mm) preformed nasal tube passed along the floor of the nose beneath the inferior turbinate, with bevel orientation and tip guidance by a suction catheter or bougie to reduce trauma; Magill forceps or videolaryngoscope to guide into the glottis, avoiding the cuff. The right nostril is associated with less epistaxis in comparative studies when both are patent.",
+        "Complications: epistaxis, turbinate avulsion, retropharyngeal dissection, tube obstruction by clot or tissue, alar pressure necrosis, sinusitis with prolonged use, bacteraemia. Contraindications: coagulopathy, skull base fracture, nasal obstruction or recent nasal surgery.",
+        "Throat packs: a systematic review found no evidence that they reduce PONV, aspiration or sore throat, and retained packs cause airway obstruction and death (a 'never event'). The 2018 consensus statement (Athanassoglou and colleagues, Anaesthesia; DAS, BAOMS and ENT UK) therefore does not recommend routine insertion by anaesthetists. If the surgeon judges one necessary: the person inserting it documents it, a visible reminder is used (tail outside the mouth, label on the tube or forehead, entry on the swab count board), and removal is confirmed by two people before extubation and at the sign-out of the WHO checklist.",
+        "After intermaxillary fixation with wires or elastic: extubate fully awake, antiemetics, nasopharyngeal airway, wire cutters at the bedside with staff shown which wires to cut.",
+        "Orthognathic surgery: nasal tube, controlled hypotension and tranexamic acid to limit bleeding, dexamethasone for swelling, careful throat inspection for clot and pack, and monitoring for airway oedema.",
+        "Dental abscess and Ludwig's angina: trismus, floor-of-mouth swelling and airway distortion: awake tracheal intubation is the safest approach, with surgical airway back-up; avoid blind techniques that may rupture the abscess."
+      ]
+    },
+    {
+      "h": "Shared airway safety principles",
+      "list": [
+        "Agree the airway device, tube position, throat pack, use of local vasoconstrictor (state the adrenaline dose) and the extubation plan at the team brief.",
+        "Secure and protect the tube from kinking, gags and drapes; monitor airway pressure and capnography continuously, as disconnections are hidden.",
+        "Eye protection, careful head positioning and pressure care in long cases.",
+        "Extubation is the high-risk moment: blood, oedema, packs, laryngospasm and wired jaws. Use the DAS extubation guidance: stratify risk, optimise, and choose between awake, remifentanil-assisted, exchange to a supraglottic airway, airway exchange catheter or delayed extubation.",
+        "Recovery staff must know what was done to the airway, what packs or wires are in place and what to do if there is bleeding or obstruction."
+      ]
+    }
+  ],
+  "pearls": [
+    "Always state a lower limit and an exclusion list when you offer hypotensive anaesthesia.",
+    "In a laryngectomy patient the face mask is useless.",
+    "The suxamethonium and open globe question is about priorities: airway first, then the eye; modern rocuronium doses make it largely academic.",
+    "Ask the axial length before a needle block.",
+    "A throat pack is a foreign body you chose to leave in the airway: say how you will get it out."
+  ],
+  "guidelines": [
+    { "name": "Athanassoglou V et al. Systematic review of benefits or harms of routine anaesthetist-inserted throat packs in adults: practice recommendations (DAS, BAOMS, ENT UK), Anaesthesia", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29322502/" },
+    { "name": "Local anaesthesia for ophthalmic surgery: joint guidelines from the Royal College of Anaesthetists and the Royal College of Ophthalmologists (summary, Eye)", "year": "2012", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3376304/" },
+    { "name": "RCoA Guidelines for the Provision of Ophthalmic Anaesthesia Services (GPAS chapter 13)", "year": "2025", "url": "https://www.rcoa.ac.uk/gpas/chapter-13" },
+    { "name": "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update)", "year": "2019", "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children-update/" }
+  ],
+  "videos": [
+    { "title": "Sub-Tenon's block technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=sub-Tenon+block+technique+ophthalmic+anaesthesia", "kind": "search" },
+    { "title": "Nasotracheal intubation technique", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=nasotracheal+intubation+technique+anaesthesia", "kind": "search" },
+    { "title": "Anaesthesia for laser airway surgery and airway fire management", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=laser+airway+surgery+anaesthesia+airway+fire+management", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for eye surgery and for ear, nose and throat surgery",
+    "Barash Clinical Anesthesia: chapters on anesthesia for otolaryngologic surgery and for ophthalmologic surgery",
+    "BJA Education: Regional anaesthesia for ophthalmic surgery (2017, open access); articles on anaesthesia for maxillofacial trauma, laryngectomy and middle ear surgery",
+    "NAP4: Fourth National Audit Project of the Royal College of Anaesthetists and the Difficult Airway Society, head and neck chapter",
+    "National Tracheostomy Safety Project: emergency algorithms for tracheostomy and laryngectomy",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on ophthalmic anaesthesia and anaesthesia for ENT surgery"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 28-year-old man who ate a full meal two hours ago has a penetrating injury to the right eye and needs urgent repair. How do you anaesthetise him?",
+      "framework": "State the conflict, how you reconcile it, the induction in detail, maintenance and emergence.",
+      "answer": [
+        "The conflict is between aspiration risk and extrusion of ocular contents from a rise in intraocular pressure; airway protection takes priority, and with good technique both are achievable.",
+        "I check for other injuries, particularly head and facial injury, and discuss timing with the surgeon: a few hours' delay with antiemetic and prokinetic cover is reasonable if the surgeon agrees, but the stomach cannot be assumed empty after trauma.",
+        "Calm patient, no pressure on the eye from the mask, head-up tilt, thorough pre-oxygenation.",
+        "Modified rapid sequence: fentanyl or remifentanil and lignocaine 1.5 mg/kg to blunt the response, propofol 2-3 mg/kg, rocuronium 1.2 mg/kg, intubate only when fully relaxed (60 seconds, confirmed with a nerve stimulator if time allows); sugammadex available.",
+        "If I judged the airway difficult enough that suxamethonium was the safer drug I would use it: its effect on eye pressure is small and transient compared with coughing or a failed airway.",
+        "Maintenance with volatile or TIVA, controlled ventilation to normocapnia, neuromuscular monitoring so he never moves or coughs, two antiemetics.",
+        "Empty the stomach with an orogastric tube, reverse fully and extubate awake but smoothly, using IV lignocaine or a low-dose remifentanil infusion to suppress coughing.",
+        "A regional block is not appropriate for an open globe with a full stomach in most cases."
+      ],
+      "pitfalls": [
+        "Saying suxamethonium is absolutely contraindicated.",
+        "Deep extubation in a full-stomach patient."
+      ],
+      "followups": [
+        "What determines intraocular pressure?",
+        "How does ketamine affect it?",
+        "Would you ever do this under a block?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "The ENT surgeon asks for hypotensive anaesthesia for a tympanomastoidectomy. How do you provide it and what are your limits?",
+      "framework": "Goal is field quality, physical measures first, pharmacology, limits and monitoring, emergence.",
+      "answer": [
+        "The goal is a dry field under the microscope, which depends more on venous pressure and heart rate than on a number for arterial pressure.",
+        "Physical measures first: 15-20 degree head-up tilt, neutral neck, low airway pressures, normocapnia, and letting the surgeon's adrenaline infiltration work.",
+        "Remifentanil-propofol TIVA with a single short-acting relaxant dose so the facial nerve monitor works; this usually gives a heart rate of 50-60 and MAP of 60-70 mmHg.",
+        "If more is needed I add a beta-blocker or dexmedetomidine rather than a pure vasodilator.",
+        "My limits: MAP not below 60 mmHg and not more than 30% below baseline, for the shortest time needed; I avoid deliberate hypotension in the elderly, hypertensives, and those with cerebrovascular, coronary or renal disease, and use an arterial line if I expect a long period.",
+        "No nitrous oxide; antiemetic prophylaxis with dexamethasone and ondansetron.",
+        "Emergence without coughing: remifentanil-assisted extubation or exchange to a laryngeal mask while deep."
+      ],
+      "pitfalls": [
+        "Quoting MAP 50 mmHg for everyone.",
+        "Forgetting the facial nerve monitor."
+      ],
+      "followups": [
+        "What are the complications of induced hypotension?",
+        "Why avoid nitrous oxide in tympanoplasty?",
+        "Is TIVA better than volatile for the surgical field?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 35-year-old man has Le Fort II and bilateral mandibular fractures after a road accident two days ago. He is stable with GCS 15 and is listed for open reduction and fixation. How will you manage his airway?",
+      "framework": "Assessment, surgical requirement, options with pros and cons, your choice, extubation.",
+      "answer": [
+        "I assess mouth opening and whether trismus is from pain or mechanical, nasal patency, loose teeth, swelling and bleeding, and review CT for skull base fracture and cervical spine clearance; I ask about CSF rhinorrhoea.",
+        "The surgeon needs intermaxillary fixation to restore occlusion, so an ordinary oral tube is unsuitable, and Le Fort II raises concern about the nasal route and the skull base.",
+        "Options are fibreoptic-guided nasal intubation if the skull base is intact on CT, submental intubation, or tracheostomy if prolonged ventilation or repeated surgery is expected.",
+        "My plan if the cribriform plate is intact and one nostril is patent: awake or asleep videolaryngoscope-assisted nasal intubation after topical vasoconstriction, with a small preformed nasal tube; with any skull base disruption I would intubate orally with a reinforced tube and convert to submental with the surgeon.",
+        "Induction: because bilateral mandibular fractures can make mask ventilation difficult but laryngoscopy easier, I would use an awake fibreoptic technique if mouth opening is mechanically limited, otherwise careful IV induction with videolaryngoscopy and a second anaesthetist, with front-of-neck access equipment open.",
+        "Any throat pack is placed by the surgeon with a visible tail and recorded on the board.",
+        "At the end: check for clots and pack under vision, steroid for oedema, extubate fully awake and sitting up with wire cutters taped to the bed, and observe in a high-dependency area."
+      ],
+      "pitfalls": [
+        "Proposing blind nasal intubation.",
+        "No plan for extubation with the jaws wired."
+      ],
+      "followups": [
+        "Describe submental intubation.",
+        "Classify Le Fort fractures.",
+        "The patient vomits in recovery with the jaws wired: what do you do?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Do you insert throat packs? What is your view?",
+      "framework": "Evidence, the consensus position, your practice and the safety system if one is used.",
+      "answer": [
+        "The stated reasons are to absorb blood, prevent aspiration and reduce nausea and to stabilise the tube.",
+        "A systematic review found no good evidence for any of these benefits, with more sore throat in some studies, while retained packs continue to cause airway obstruction and deaths and are classified as never events.",
+        "The 2018 consensus endorsed by DAS, BAOMS and ENT UK therefore advises against routine insertion by anaesthetists.",
+        "My practice: I do not place one routinely with a cuffed tube; if the surgeon requests one for a specific reason, the surgeon places it, and it is treated like any other swab.",
+        "Safeguards: said aloud at insertion, written on the count board and anaesthetic chart, tail left outside the mouth or a sticker on the tube connector, and removal confirmed by two people before extubation and at sign-out.",
+        "I inspect the pharynx under direct vision before every extubation in oral and nasal surgery, pack or no pack."
+      ],
+      "pitfalls": [
+        "Relying on memory as the safety system."
+      ],
+      "followups": [
+        "How would you investigate a retained throat pack incident in your department?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents to perform a sub-Tenon's block and to recognise complications of eye blocks?",
+      "framework": "Anatomy, stepwise technique, complications drill, supervised practice and assessment.",
+      "answer": [
+        "Start with orbit anatomy on a model: globe, Tenon's capsule, muscle cone, optic nerve, and why blunt dissection in the inferonasal quadrant avoids the vessels and vortex veins.",
+        "Preparation: consent, monitoring, IV access by local policy, topical anaesthetic and povidone-iodine drops, speculum.",
+        "Technique: patient looks up and out, lift conjunctiva and Tenon's 5-7 mm from the limbus with non-toothed forceps, small snip with blunt Westcott scissors to bare sclera, pass the blunt curved cannula along the globe beyond the equator, inject 3-5 mL slowly; check akinesia after a few minutes.",
+        "Complications to recognise: chemosis and subconjunctival haemorrhage (common, benign), then the serious ones seen mostly with sharp needles: retrobulbar haemorrhage, globe perforation, brainstem anaesthesia and oculocardiac reflex, each with a first-response action.",
+        "Residents practise on simulators or animal eyes, then perform supervised blocks with a logbook and direct observation assessment before independent lists.",
+        "I include the joint College guidance on anticoagulants, fasting and monitoring so they can run a cataract list safely."
+      ],
+      "pitfalls": [
+        "Teaching the needle path without the emergency responses."
+      ],
+      "followups": [
+        "How would you manage brainstem anaesthesia after a peribulbar block?"
+      ]
+    }
+  ]
+}

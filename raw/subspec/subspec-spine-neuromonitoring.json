@@ -1,0 +1,256 @@
+{
+  "id": "subspec-spine-neuromonitoring",
+  "domain": "subspec",
+  "order": 12,
+  "title": "Spine surgery and intraoperative neuromonitoring",
+  "priority": "must",
+  "summary": "Position the prone patient safely, conserve blood, run an anaesthetic that preserves evoked potentials and respond in a structured way when signals are lost, know the risk factors for postoperative visual loss, and understand the irrigation-related hazards of endoscopic spine surgery.",
+  "highYield": [
+    "Prone position: free the abdomen to lower epidural venous pressure and bleeding; chest and pelvic supports; head neutral with eyes and nose free; arms abducted no more than 90 degrees. Complications: pressure injury, nerve palsy, visual loss, airway oedema, tube displacement, cardiovascular compromise.",
+    "SSEPs test the dorsal columns (posterior spinal artery territory); MEPs test the corticospinal tract (anterior spinal artery territory): they are complementary. EMG monitors nerve roots and pedicle screw placement.",
+    "Warning criteria: SSEP amplitude fall of 50% or latency increase of 10%; for MEPs loss of the response or a large amplitude reduction (commonly 50-80%) or a rise in stimulation threshold, by local protocol.",
+    "Anaesthetic effects: volatile agents and nitrous oxide depress evoked potentials in a dose-dependent manner (MEPs far more than SSEPs); propofol less so; opioids little; ketamine and etomidate increase amplitude; neuromuscular blockers abolish MEPs and EMG but not SSEPs.",
+    "Standard recipe for MEP monitoring: propofol-remifentanil TIVA, no relaxant after intubation, bite blocks, steady state anaesthesia, MAP, temperature and haemoglobin maintained.",
+    "Signal loss: stop and tell the team; raise MAP (above 80-90 mmHg), check oxygenation, haemoglobin, temperature and CO2; check anaesthetic changes and technical faults; surgeon reverses the last manoeuvre; consider a wake-up test.",
+    "Stagnara wake-up test checks gross motor function only at one moment; risks are extubation, air embolism, recall and dislodged instrumentation.",
+    "Postoperative visual loss after spine surgery is mostly ischaemic optic neuropathy (painless, bilateral in many, no globe pressure needed). Risk factors (POVL Study Group 2012): male sex, obesity, Wilson frame, long anaesthetic, large blood loss and a lower proportion of colloid in non-blood replacement.",
+    "ASA 2019 advisory: head level with or above the heart and neutral, avoid direct eye pressure, consider staging long procedures, use colloids along with crystalloids in substantial blood loss, monitor haemoglobin, and inform high-risk patients.",
+    "Endoscopic spine surgery (including unilateral biportal endoscopy) uses continuous saline irrigation: raised epidural and intracranial pressure can cause neck pain, headache, hypertension, seizures and delayed emergence, especially with high pump pressure, poor outflow, long surgery or a dural tear."
+  ],
+  "deep": [
+    {
+      "h": "Pre-operative assessment and the prone position",
+      "list": [
+        "Airway and cervical spine: rheumatoid arthritis, ankylosing spondylitis, previous fusion, myelopathy or instability: plan videolaryngoscopy with in-line stabilisation or awake fibreoptic intubation and awake positioning when the cord is at risk; document neurology before induction.",
+        "Scoliosis: Cobb angle, restrictive defect (vital capacity below about 30-40% predicted predicts postoperative ventilation), pulmonary hypertension, and the underlying cause: neuromuscular disease brings cardiomyopathy, bulbar weakness, hyperkalaemia with suxamethonium and anaesthesia-induced rhabdomyolysis in the muscular dystrophies.",
+        "Spinal cord injury: spinal shock initially; autonomic dysreflexia in lesions above T6 after the first weeks; suxamethonium hyperkalaemia from about 48-72 hours to several months; maintain MAP (AO Spine 2024 guidance suggests a lower limit of about 75-80 and an upper limit of about 90-95 mmHg for 3-7 days, replacing the older fixed 85-90 mmHg target).",
+        "Malignancy and trauma cases: anaemia, coagulopathy, other injuries; crossmatch and plan cell salvage (with leucodepletion filter in tumour surgery by local policy).",
+        "Turning prone: enough staff, disconnect and reconnect in a planned order, tube secured and bite block in, eyes taped and checked, lines accessible. Physiology: cardiac index falls (reduced venous return, raised intrathoracic pressure), FRC and oxygenation usually improve.",
+        "Supports: Jackson table or Relton-Hall frame and bolsters leave the abdomen free; the Wilson frame flexes the spine and lowers the head, and is associated with ischaemic optic neuropathy; the knee-chest position risks compartment syndrome and rhabdomyolysis.",
+        "Pressure areas: face, eyes, breasts, genitalia, iliac crests, knees; ulnar nerve and brachial plexus (arms abducted and externally rotated less than 90 degrees), lateral femoral cutaneous nerve. Re-check the face and eyes at intervals and document.",
+        "Emergencies prone: accidental extubation (supraglottic airway as a bridge, trolley outside the door for turning), cardiac arrest (start compressions prone, between the scapulae, if turning is delayed), air embolism, massive bleeding from great vessel injury during discectomy (sudden hypotension with little visible blood)."
+      ]
+    },
+    {
+      "h": "Blood conservation",
+      "list": [
+        "Major deformity and multilevel instrumented fusion can lose more than one blood volume; identify and treat pre-operative anaemia with iron or erythropoietin when time allows.",
+        "Positioning with a free abdomen is the single most effective mechanical measure.",
+        "Tranexamic acid reduces blood loss and transfusion in spine surgery in multiple meta-analyses; dosing regimens vary widely (a common one is a 10-15 mg/kg loading dose followed by 1-2 mg/kg/h, with higher-dose regimens used in deformity surgery) and there is no agreed optimum; avoid very high doses in renal impairment because of seizures.",
+        "Cell salvage for anticipated loss above about 500-1000 mL; acute normovolaemic haemodilution in selected cases.",
+        "Deliberate hypotension is now largely avoided because of cord, optic nerve and organ ischaemia; keep MAP at baseline, and higher during correction and in myelopathy.",
+        "Maintain normothermia, correct coagulopathy with viscoelastic guidance, restrictive transfusion threshold of 7-8 g/dL unless there is ongoing bleeding or cardiac disease.",
+        "Surgical measures: local vasoconstrictor infiltration, topical haemostats, bipolar sealing, staged surgery."
+      ]
+    },
+    {
+      "h": "Neuromonitoring modalities and anaesthetic effects",
+      "table": {
+        "head": ["Modality", "What it tests", "Anaesthetic sensitivity", "Limitations"],
+        "rows": [
+          ["SSEP", "Peripheral nerve (median, posterior tibial) to dorsal column, medial lemniscus, thalamus and sensory cortex", "Cortical responses depressed by volatile agents and nitrous oxide; usually recordable at 0.5 MAC or less; unaffected by relaxants (which reduce noise)", "Averaged, so delayed by minutes; does not monitor motor tracts: isolated motor deficit can occur with normal SSEPs"],
+          ["Transcranial MEP", "Motor cortex to corticospinal tract, anterior horn cell, nerve and muscle (compound muscle action potential)", "Very sensitive to volatile agents and to neuromuscular block; TIVA preferred; ketamine and low-dose dexmedetomidine are compatible", "Intermittent; patient movement; bite injuries; relative contraindications include epilepsy, cochlear implants and intracranial metal by local policy"],
+          ["D-wave", "Direct corticospinal volley recorded epidurally", "Resistant to anaesthetics and relaxants", "Used in intramedullary tumour surgery; needs epidural electrode"],
+          ["Spontaneous and triggered EMG", "Nerve root irritation; pedicle screw proximity to the root (low stimulation threshold suggests breach)", "Abolished by relaxants; needs at least 2 twitches on train-of-four", "Sensitive but not specific"],
+          ["Brainstem auditory evoked potentials", "Cochlear nerve and brainstem", "Resistant to anaesthetics", "Posterior fossa surgery"]
+        ]
+      },
+      "p": [
+        "Non-anaesthetic factors depress signals just as much: hypotension, hypothermia (latency increases as temperature falls), anaemia, hypoxia, marked hypocapnia, limb malposition or ischaemia and tourniquets. The principles are to choose a technique compatible with the modalities requested, obtain baselines after positioning, keep drug delivery constant (avoid boluses and step changes at critical moments), and tell the neurophysiologist about every change. If a relaxant is needed for exposure, use a short-acting dose at induction and confirm recovery, or run a tightly controlled partial block if only SSEPs are monitored."
+      ]
+    },
+    {
+      "h": "Responding to signal change, and the wake-up test",
+      "list": [
+        "A checklist approach (for example the consensus checklist of Vitale and colleagues, 2014) improves the team response: announce the change, stop surgery, call for senior help.",
+        "Anaesthetist: optimise MAP (raise to above 80-90 mmHg, or higher than baseline), oxygenation, haemoglobin (transfuse if low), normocapnia, temperature; review recent drug changes, deepen or lighten appropriately; check relaxant status.",
+        "Neurophysiologist: check electrodes, connections and stimulation parameters; compare limbs to localise (one limb suggests positioning or peripheral cause; all limbs suggests systemic or anaesthetic cause; below the surgical level suggests cord).",
+        "Surgeon: release distraction or correction, remove or reposition the last screw, hook or rod, look for compression or haematoma, irrigate with warm saline; consider intra-operative imaging.",
+        "If signals do not return: wake-up test, removal of instrumentation, and consideration of steroids according to local protocol (evidence weak).",
+        "Wake-up test (Vauzelle and Stagnara 1973): rehearse with the patient pre-operatively; stop anaesthetic agents and ensure reversal; ask the patient to squeeze hands first (to confirm responsiveness), then move feet; re-anaesthetise at once. Remifentanil-propofol or desflurane-based techniques make it quick. It is a single snapshot of gross motor function, with risks of extubation, movement injury, air embolism on deep inspiration, pain and recall.",
+        "The ankle clonus test during emergence is a rarely used alternative."
+      ]
+    },
+    {
+      "h": "Postoperative visual loss",
+      "p": [
+        "Incidence after spine surgery is of the order of 0.03-0.2% in large databases and appears to be falling. In the ASA Postoperative Visual Loss Registry most spine cases were ischaemic optic neuropathy (posterior more than anterior); a minority were central retinal artery occlusion, which is linked to direct globe pressure and is usually unilateral with periorbital signs; cortical blindness from embolism or profound hypotension is rarer. Ischaemic optic neuropathy is thought to result from raised venous pressure and interstitial oedema in the optic nerve during prolonged prone surgery with large fluid shifts; there is no proven treatment.",
+        "The POVL Study Group case-control study (Anesthesiology 2012) identified male sex, obesity, Wilson frame use, longer anaesthetic duration, greater estimated blood loss and lower colloid percentage as independent risk factors; anaemia and hypotension were not independently associated in that analysis. The ASA Practice Advisory (updated 2019, with the North American Neuro-Ophthalmology Society and SNACC) translates this into prevention and into informing patients expected to have prolonged surgery or substantial blood loss that there is a small, unpredictable risk."
+      ],
+      "list": [
+        "Position the head neutral, at or above heart level (slight reverse Trendelenburg), with no pressure on the globe; use a foam headrest with cut-outs or pins and check the eyes regularly.",
+        "Monitor blood pressure continuously in high-risk cases; the advisory finds deliberate hypotension not proven causal but advises case-by-case use; there is no defined transfusion threshold that eliminates risk.",
+        "Use colloid with crystalloid in patients with substantial blood loss and avoid massive crystalloid loads.",
+        "Discuss staging of very long procedures with the surgeon.",
+        "Assess vision as soon as the patient is alert; if there is concern, urgent ophthalmology review, optimise haemoglobin, blood pressure and oxygenation, and image to exclude intracranial causes."
+      ]
+    },
+    {
+      "h": "Minimally invasive and endoscopic spine surgery",
+      "p": [
+        "Tubular, percutaneous and endoscopic techniques (full-endoscopic transforaminal or interlaminar, and unilateral biportal endoscopy, UBE) reduce muscle damage, blood loss and length of stay, and many are done as day cases under general, epidural or local anaesthesia with sedation. UBE uses two portals, one for the endoscope and one for instruments, with continuous saline irrigation by gravity or pump to keep the field clear.",
+        "Irrigation-related problems are documented in case reports, case series, surgeon surveys and measurement studies rather than large trials. Irrigation fluid raises epidural pressure, which is transmitted to the cervical epidural space and intracranial compartment; measurement studies have shown rises in epidural and intracranial pressure during interlaminar endoscopy, greater when there is a dural tear. Reported manifestations include neck pain and headache in awake patients (regarded as a warning sign), blurred vision, intra-operative hypertension and bradycardia, postoperative seizures, delayed emergence or agitation, pneumocephalus and, rarely, intracranial haemorrhage and autonomic disturbance. Risk factors proposed are high pump pressure (reviews advise keeping it at or below about 30 mmHg), obstructed outflow, long operating time and incidental durotomy. Other UBE complications are dural tear, epidural haematoma, incomplete decompression and nerve root injury."
+      ],
+      "list": [
+        "Under GA the early symptoms are hidden: watch for unexplained hypertension, bradycardia or a rising heart rate variability, and ask the surgeon about irrigation pressure, outflow and any dural tear.",
+        "Monitor temperature (large volumes of room-temperature irrigation cause hypothermia) and look for soft tissue fluid extravasation (back, flank, abdominal distension; retroperitoneal collection in transforaminal approaches).",
+        "If raised intracranial pressure is suspected: stop or reduce irrigation, head up, ensure normocapnia, treat seizures, and do not attribute slow wake-up to anaesthetic drugs without considering it.",
+        "Under local anaesthesia with sedation keep the patient able to report neck pain or headache.",
+        "Radiation exposure is higher with percutaneous techniques: protect staff."
+      ]
+    },
+    {
+      "h": "Analgesia and enhanced recovery",
+      "list": [
+        "Multimodal baseline: paracetamol, NSAID or COX-2 inhibitor (short courses do not clearly impair fusion; avoid prolonged high doses), dexamethasone, and surgeon wound infiltration.",
+        "Opioid-sparing infusions for major surgery and opioid-tolerant patients: ketamine (for example 0.5 mg/kg then 0.25 mg/kg/h; compatible with neuromonitoring), lignocaine, dexmedetomidine; single-dose methadone 0.2 mg/kg at induction reduced postoperative opioid use and pain after complex spine surgery (Murphy, Anesthesiology 2017).",
+        "Intrathecal morphine placed by the surgeon or anaesthetist (about 2-5 micrograms/kg) gives good analgesia for 24 hours with monitoring.",
+        "Erector spinae plane block: bilateral ultrasound-guided block at the operative level reduces 24-hour opioid consumption and pain scores after lumbar surgery in meta-analyses of small trials; certainty is low to moderate and benefit over good wound infiltration is uncertain. Thoracolumbar interfascial plane block is an alternative. Perform after baseline neurology is documented, and remember the local anaesthetic dose ceiling.",
+        "Gabapentinoids give modest opioid sparing at the cost of sedation and respiratory depression, particularly in the elderly.",
+        "Epidural catheters placed under direct vision are effective after deformity surgery but can obscure neurological assessment.",
+        "Enhanced recovery (ERAS Society lumbar fusion recommendations, 2021): patient education, anaemia management, carbohydrate loading, antimicrobial and thromboprophylaxis, normothermia, tranexamic acid, multimodal analgesia, early mobilisation and feeding, early catheter removal."
+      ]
+    }
+  ],
+  "pearls": [
+    "SSEP normal does not mean motor tracts are safe: that is why MEPs were added.",
+    "Before blaming the surgeon for signal loss, look at your MAP, your vaporiser and your temperature probe.",
+    "Ischaemic optic neuropathy happens with the eyes perfectly protected; central retinal artery occlusion is the one caused by pressure.",
+    "Sudden hypotension during lumbar discectomy with a dry field is a great vessel injury until proven otherwise.",
+    "In endoscopic spine surgery under GA, unexplained hypertension is the equivalent of the awake patient's neck pain."
+  ],
+  "guidelines": [
+    { "name": "ASA Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery (updated report)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30531555/" },
+    { "name": "Complications and Management of Endoscopic Spinal Surgery (Neurospine review, includes biportal endoscopy and irrigation pressure)", "year": "2023", "url": "https://www.e-neurospine.org/journal/view.php?doi=10.14245/ns.2346226.113" },
+    { "name": "Durotomy- and irrigation-related serious adverse events during spinal endoscopy: case series and international surgeon survey (International Journal of Spine Surgery)", "year": "2023", "url": "https://www.ijssurgery.com/content/17/3/387" }
+  ],
+  "videos": [
+    { "title": "Intraoperative neuromonitoring for anaesthetists: SSEP and MEP", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=intraoperative+neuromonitoring+SSEP+MEP+anesthesia+lecture", "kind": "search" },
+    { "title": "Prone positioning for spine surgery and complications", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=prone+positioning+spine+surgery+anaesthesia+complications", "kind": "search" },
+    { "title": "Erector spinae plane block for lumbar spine surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=erector+spinae+plane+block+lumbar+spine+surgery+ultrasound", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for orthopaedic (spine) surgery and on neurologic monitoring",
+    "Cottrell and Patel's Neuroanesthesia: chapters on spinal cord surgery and evoked potentials",
+    "Postoperative Visual Loss Study Group. Risk factors associated with ischemic optic neuropathy after spinal fusion surgery. Anesthesiology 2012",
+    "Vitale MG et al. Best practices in intraoperative neuromonitoring in spine deformity surgery: development of an intraoperative checklist. Spine Deformity 2014",
+    "BJA Education: articles on anaesthesia for spinal surgery in adults, intraoperative neurophysiological monitoring and the prone position",
+    "Farshad M et al. Intra-, epidural and intracranial pressure changes during interlaminar endoscopy (open access, PMC)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 14-year-old girl with idiopathic scoliosis, Cobb angle 70 degrees, is listed for posterior instrumented fusion with SSEP and MEP monitoring. Describe your anaesthetic plan.",
+      "framework": "Pre-operative assessment, technique compatible with monitoring, positioning, blood conservation, signal-change plan, analgesia.",
+      "answer": [
+        "Pre-operatively I assess exercise tolerance, pulmonary function (restrictive defect), any syndromic or neuromuscular cause, haemoglobin and crossmatch, and I explain the monitoring and the possibility of a wake-up test to her and her parents.",
+        "Induction with propofol, opioid and a single intubating dose of rocuronium, allowed to wear off and confirmed by train-of-four before baselines; reinforced tube, two large cannulae, arterial line, urinary catheter, temperature probe, processed EEG.",
+        "Maintenance with propofol-remifentanil TIVA at a steady rate, plus low-dose ketamine if signals are small; no nitrous oxide; bilateral soft bite blocks for MEPs.",
+        "Prone on a Jackson table with the abdomen free, head neutral in a foam support, eyes checked and documented, arms less than 90 degrees.",
+        "Blood conservation: tranexamic acid load and infusion, cell salvage, normothermia with forced-air warming and warm fluids, MAP kept at baseline and above 70-80 mmHg during correction.",
+        "If signals change I follow the checklist: stop, raise MAP above 85 mmHg, check gas, haemoglobin and temperature, review drugs, ask for technical checks and for the surgeon to release correction; wake-up test if no recovery.",
+        "Analgesia: paracetamol, intrathecal morphine or erector spinae blocks, ketamine continued, then patient-controlled opioid and early NSAID if the surgeon agrees.",
+        "Extubate in theatre if warm, stable and neurologically intact; high-dependency care and early leg movement checks."
+      ],
+      "pitfalls": [
+        "Running sevoflurane at 1 MAC and then being unable to interpret MEP loss.",
+        "No bite block."
+      ],
+      "followups": [
+        "MEPs disappear after rod placement while SSEPs are unchanged: what does that mean and what do you do?",
+        "How do you perform a wake-up test?",
+        "How would your plan differ in Duchenne muscular dystrophy?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient wakes after a seven-hour prone lumbar fusion and says he cannot see. What is the likely cause, and how could it have been prevented?",
+      "framework": "Differential, most likely diagnosis and mechanism, risk factors, prevention, immediate management, disclosure.",
+      "answer": [
+        "The differential is ischaemic optic neuropathy, central retinal artery occlusion, cortical blindness, and less serious causes such as corneal abrasion or residual ointment and drugs.",
+        "After long prone surgery, painless visual loss, often bilateral, with sluggish pupils and an initially normal fundus points to posterior ischaemic optic neuropathy.",
+        "It is attributed to venous congestion and optic nerve oedema in the dependent head position with prolonged surgery and large blood and fluid shifts; it occurs without eye pressure.",
+        "Risk factors from the POVL Study Group are male sex, obesity, Wilson frame, long duration, high blood loss and low colloid use.",
+        "Prevention follows the ASA 2019 advisory: head neutral and at or above the heart, no globe pressure, avoid prolonged hypotension, colloid as part of replacement, haemoglobin monitoring, staging very long operations, and warning high-risk patients beforehand.",
+        "Now I examine him, call ophthalmology urgently, optimise blood pressure, haemoglobin and oxygenation, raise the head, and arrange MRI.",
+        "I explain honestly to him and the family, document thoroughly and report the event; prognosis for recovery is poor."
+      ],
+      "pitfalls": [
+        "Saying it is caused by pressure on the eyes.",
+        "Promising a treatment that works."
+      ],
+      "followups": [
+        "How do you distinguish central retinal artery occlusion clinically?",
+        "Would you mention visual loss during consent for every spine case?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "Our spine surgeons have started unilateral biportal endoscopic surgery. Are there any anaesthetic concerns specific to it?",
+      "framework": "What the technique involves, what is actually reported and at what level of evidence, how you adapt monitoring and conduct.",
+      "answer": [
+        "UBE uses two small portals with continuous saline irrigation, so the specific hazard is the fluid, in addition to the usual prone and spine surgery issues.",
+        "Irrigation raises epidural pressure, which is transmitted cranially; studies with pressure measurement during endoscopic surgery have shown rises in epidural and intracranial pressure, larger when the dura is breached.",
+        "Reported consequences, mainly from case reports, series and surgeon surveys, are neck pain and headache in awake patients, intra-operative hypertension, seizures after surgery, delayed emergence, pneumocephalus and rare intracranial bleeding.",
+        "Risk increases with high pump pressure, blocked outflow, long surgery and durotomy; published advice is to keep pump pressure low, about 30 mmHg or less, and to ensure free outflow.",
+        "Under general anaesthesia I treat unexplained hypertension or bradycardia as a possible pressure effect and ask the surgeon to check irrigation; I monitor temperature because of cold irrigant and inspect for soft-tissue fluid accumulation.",
+        "If emergence is slow or there is a seizure I think of raised intracranial pressure and arrange imaging rather than assuming residual anaesthetic.",
+        "I would agree a local protocol with the surgeons covering irrigation pressure limits, time limits and reporting of dural tears, and audit our early cases, acknowledging that the evidence base is still thin."
+      ],
+      "pitfalls": [
+        "Claiming precise incidence figures that do not exist.",
+        "Treating it as identical to open microdiscectomy."
+      ],
+      "followups": [
+        "Would you prefer regional or general anaesthesia for these cases?",
+        "How would you manage a seizure in recovery after endoscopic spine surgery?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During a routine prone L4-5 microdiscectomy the blood pressure falls abruptly to 60 systolic with a heart rate of 130; the surgeon says the field is dry. What is your diagnosis and action?",
+      "framework": "Recognise the classic emergency, simultaneous resuscitation and communication, turn and laparotomy.",
+      "answer": [
+        "A rongeur passing through the anterior annulus can tear the aorta, iliac vessels or vena cava; bleeding is retroperitoneal, so the field stays dry. I treat this as great vessel injury.",
+        "I tell the surgeon, call for senior anaesthetic help, a vascular surgeon and the major haemorrhage protocol.",
+        "100% oxygen, rapid fluid and vasopressor boluses, second large-bore access, blood from the fridge.",
+        "The surgeon packs and closes skin rapidly; we turn supine onto the waiting trolley for immediate laparotomy without waiting for imaging.",
+        "Arterial line and rapid infuser as soon as supine; permissive hypotension until control, then balanced transfusion with calcium and tranexamic acid.",
+        "I also consider other causes while acting: anaphylaxis, air or pulmonary embolism, tension pneumothorax, myocardial event.",
+        "Postoperatively ICU; full disclosure and incident reporting."
+      ],
+      "pitfalls": [
+        "Being reassured by the dry field.",
+        "Sending the patient for CT while unstable."
+      ],
+      "followups": [
+        "How would you manage cardiac arrest in the prone position?",
+        "What is your major haemorrhage protocol?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Do you use erector spinae plane blocks for spine surgery? What is the evidence?",
+      "framework": "What it is, evidence quality, where it fits, cautions.",
+      "answer": [
+        "It is an ultrasound-guided injection deep to erector spinae at the transverse process, bilateral at the operative level, intended to block dorsal rami.",
+        "Meta-analyses of randomised trials in lumbar surgery show lower pain scores and opioid consumption in the first 24 hours and less nausea, but trials are small, heterogeneous and often compare with no block rather than good wound infiltration.",
+        "So the certainty is low to moderate, and the effect size in an already multimodal regimen is modest.",
+        "I use it for multilevel fusion and in opioid-tolerant patients as one component with paracetamol, NSAID, dexamethasone and ketamine, placed after induction and before positioning or prone before incision.",
+        "Cautions: total local anaesthetic dose with bilateral blocks, sterility near the surgical field, and documenting neurology beforehand; motor block is uncommon but should not be allowed to confuse postoperative assessment.",
+        "It would be a good subject for a departmental randomised comparison with surgeon infiltration."
+      ],
+      "pitfalls": [
+        "Overselling a fascial plane block as equivalent to neuraxial analgesia."
+      ],
+      "followups": [
+        "What other opioid-sparing strategies have evidence in spine surgery?"
+      ]
+    }
+  ]
+}

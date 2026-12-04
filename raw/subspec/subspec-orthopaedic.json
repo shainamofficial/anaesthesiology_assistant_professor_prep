@@ -1,0 +1,287 @@
+{
+  "id": "subspec-orthopaedic",
+  "domain": "subspec",
+  "order": 22,
+  "title": "Orthopaedic anaesthesia",
+  "priority": "must",
+  "summary": "Manage the frail hip fracture patient on current evidence, recognise and treat bone cement implantation syndrome and fat embolism, explain tourniquet physiology, run an enhanced recovery pathway for joint replacement, and time neuraxial blocks safely around anticoagulants.",
+  "highYield": [
+    "Hip fracture: operate on the day of or day after admission (within about 36 hours). Only a short list of correctable problems justifies delay; waiting for an echocardiogram is not one of them.",
+    "**REGAIN** (NEJM 2021, n=1600): spinal versus general anaesthesia gave no difference in death or inability to walk at 60 days (18.5% vs 18.0%) or in delirium. **RAGA** (JAMA 2022, n=950): delirium 6.2% regional vs 5.1% general, no difference.",
+    "Choice of technique therefore matters less than how it is done: nerve block for everyone, low-dose spinal or light GA, avoidance of hypotension, and early mobilisation.",
+    "**Bone cement implantation syndrome**: hypoxia and/or hypotension and/or unexpected loss of consciousness around cementation, prosthesis insertion, joint reduction or tourniquet release. Grade 1 SpO2 below 94% or systolic fall over 20%; grade 2 SpO2 below 88% or systolic fall over 40% or loss of consciousness; grade 3 cardiovascular collapse needing CPR.",
+    "BCIS is acute right ventricular failure from embolic and mediator load: treat with 100% oxygen, vasopressor or adrenaline, and cautious fluid.",
+    "Fat embolism syndrome: 24-72 hours after long-bone or pelvic fracture; triad of respiratory failure, neurological change and petechial rash (Gurd and Wilson criteria). Treatment is supportive; early fracture fixation prevents it.",
+    "Tourniquet: inflate to a margin above limb occlusion pressure (commonly about 250 mmHg arm, 300 mmHg leg), keep under 2 hours. Deflation causes a fall in pressure and temperature and a transient rise in end-tidal CO2, potassium and lactate.",
+    "Enhanced recovery for hip and knee replacement: tranexamic acid, dexamethasone, opioid-sparing multimodal analgesia with motor-sparing blocks or local infiltration, no routine drains or catheters, mobilisation on the day of surgery.",
+    "ASRA 5th edition (2025): prophylactic LMWH 12 hours and therapeutic LMWH 24 hours before neuraxial puncture; for direct oral anticoagulants the interval now depends on dose, with at least 72 hours after high (treatment) doses.",
+    "Scoliosis: a Cobb angle above about 60 degrees starts to restrict lung function, and above 100 degrees risks respiratory failure and pulmonary hypertension."
+  ],
+  "deep": [
+    {
+      "h": "Hip fracture in the elderly",
+      "p": [
+        "This is the commonest serious injury of old age, with 30-day mortality of the order of 5-10% and one-year mortality around a quarter to a third. Care is a pathway: orthogeriatric co-management, early surgery, early mobilisation and secondary prevention. The Association of Anaesthetists guideline (2020) sets out the anaesthetic standards."
+      ],
+      "list": [
+        "Timing: surgery within about 36 hours. HIP ATTACK (Lancet 2020) found that accelerated surgery at a median of 6 hours did not reduce mortality or major complications compared with standard care at a median of 24 hours, but was safe and reduced delirium and time to mobilisation.",
+        "Acceptable reasons to delay (Association of Anaesthetists): haemoglobin below 80 g/L, sodium below 120 or above 150 mmol/L, potassium below 2.8 or above 6.0 mmol/L, uncontrolled diabetes, uncontrolled or acute left ventricular failure, correctable arrhythmia with ventricular rate above 120/min, chest infection with sepsis, reversible coagulopathy.",
+        "A newly heard murmur: proceed as if there is moderate aortic stenosis with invasive monitoring rather than wait days for an echo; get a focused scan if it is available promptly.",
+        "Analgesia: a fascia iliaca or femoral block on admission and again in theatre; the pericapsular nerve group (PENG) block is a motor-sparing alternative. Avoid NSAIDs; use opioids sparingly.",
+        "Spinal: low-dose bupivacaine (about 10 mg or less), fracture side down if hyperbaric; intrathecal fentanyl is preferred to morphine; minimal or no sedation.",
+        "General: light, depth-monitored anaesthesia with reduced doses; supraglottic airway or tube.",
+        "Haemodynamics: intraoperative hypotension is common with both techniques and is associated with mortality; keep systolic pressure within about 20% of baseline with vasopressor.",
+        "Risk scoring with the Nottingham Hip Fracture Score helps honest discussion with families.",
+        "Post-operative: oxygen, haemoglobin check, early feeding and mobilisation, delirium screening, thromboprophylaxis, bone protection.",
+        "Anticoagulants and antiplatelets should not delay surgery beyond what is needed: aspirin does not preclude spinal anaesthesia; for clopidogrel most would choose general anaesthesia; warfarin is reversed with vitamin K or prothrombin complex; for direct oral anticoagulants time surgery by renal function and dose, using general anaesthesia if the neuraxial interval has not elapsed."
+      ]
+    },
+    {
+      "h": "Bone cement implantation syndrome",
+      "p": [
+        "Pressurisation of cement and insertion of the stem raise intramedullary pressure and force fat, marrow, air and cement particles into the venous circulation. Mechanical obstruction is compounded by mediator release (histamine, complement activation, vasoconstrictors), raising pulmonary vascular resistance and causing right ventricular dilatation, septal shift and reduced left-sided output. In a large hip-fracture series (Olsen 2014) some degree of BCIS occurred in over a quarter of cemented hemiarthroplasties, with severe grade 3 reactions in under 2%, and with a clear association with mortality."
+      ],
+      "list": [
+        "Patient risk factors: advanced age, ASA 3-4, significant cardiopulmonary disease, pulmonary hypertension, osteoporosis, pathological or intertrochanteric fracture, male sex, use of diuretics.",
+        "Surgical risk factors: previously uninstrumented canal, long-stem prosthesis, excessive pressurisation.",
+        "Association of Anaesthetists, British Orthopaedic Association and British Geriatrics Society safety guideline (2015): identify high-risk patients; discuss before the list whether cement is needed; team brief with assigned roles.",
+        "Surgeon: thorough lavage and drying of the canal, a distal suction or venting catheter, retrograde cement insertion with a gun, avoid vigorous pressurisation in high-risk patients, and announce cementation.",
+        "Anaesthetist: ensure adequate filling, systolic pressure within 20% of baseline, increase inspired oxygen and vigilance at cementation, vasopressor drawn up; consider an arterial line in high-risk patients.",
+        "Early signs: a fall in end-tidal CO2 under general anaesthesia, or breathlessness and altered sensorium under spinal.",
+        "Treatment: 100% oxygen, airway control, alpha-agonist or adrenaline in increments, inotropic support of the right ventricle, fluid guided by response; CPR for grade 3. Continue monitoring in a high-dependency area."
+      ]
+    },
+    {
+      "h": "Fat embolism syndrome and tourniquets",
+      "table": {
+        "head": ["Topic", "Key facts"],
+        "rows": [
+          ["Fat embolism: definition", "Fat embolisation is almost universal after long-bone fracture and reaming; the clinical syndrome occurs in a small percentage, more with multiple or bilateral femoral fractures"],
+          ["Mechanism", "Mechanical obstruction by marrow fat plus biochemical injury from free fatty acids causing endothelial damage and ARDS; paradoxical embolism through a patent foramen ovale or transpulmonary passage explains cerebral features"],
+          ["Gurd and Wilson criteria", "Major: respiratory insufficiency, cerebral involvement, petechial rash (axillae, conjunctivae, upper chest). Minor: tachycardia, pyrexia, retinal changes, jaundice, renal signs, anaemia, thrombocytopenia, raised ESR, fat macroglobulinaemia. Diagnosis needs at least one major and four minor features"],
+          ["Other scores", "Schonfeld index (weighted points); Lindeque criteria (gas-exchange based)"],
+          ["Investigations", "Hypoxaemia, bilateral infiltrates, anaemia and thrombocytopenia; MRI brain shows a 'starfield' pattern on diffusion-weighted imaging"],
+          ["Management", "Supportive: oxygen, lung-protective ventilation, haemodynamic support. Early fixation (within 24 hours) prevents it. Prophylactic corticosteroids reduce incidence in meta-analyses but are not standard; heparin and alcohol have no role"],
+          ["Under anaesthesia", "Unexplained hypoxaemia, fall in end-tidal CO2, raised pulmonary pressures, failure to wake"]
+        ]
+      },
+      "list": [
+        "Tourniquet pressure: set from limb occlusion pressure plus a safety margin, or empirically about systolic plus 50 mmHg for the arm and plus 100 mmHg for the leg; use the widest cuff that fits. Record pressure and times.",
+        "Duration: aim for under 2 hours; if longer is needed, deflate for 10-15 minutes.",
+        "Inflation: autotransfusion and raised afterload (important with bilateral thigh cuffs and poor ventricles), then after 45-60 minutes 'tourniquet pain' with rising heart rate and blood pressure despite adequate anaesthesia, mediated by unmyelinated C fibres.",
+        "Deflation: fall in blood pressure and core temperature, washout of CO2, lactate and potassium with a transient rise in end-tidal CO2 and minute ventilation demand, a brief rise in intracranial pressure, reactive hyperaemia and increased fibrinolysis.",
+        "Complications: nerve injury (mostly neurapraxia from cuff edge shear), muscle injury, skin burns from pooled antiseptic, post-tourniquet syndrome, embolisation of thrombus on exsanguination or deflation.",
+        "Relative contraindications: severe peripheral vascular disease or vascular grafts, sickle cell disease (use only if essential, with exsanguination, oxygenation, warmth and hydration), crush injury, proven deep vein thrombosis, severe infection, poor cardiac reserve for bilateral cuffs.",
+        "Give antibiotic prophylaxis before inflation."
+      ]
+    },
+    {
+      "h": "Joint replacement: enhanced recovery",
+      "list": [
+        "Pre-operative: education, correction of anaemia, glycaemic control, smoking and alcohol cessation, minimal fasting.",
+        "Anaesthesia: spinal or general are both acceptable under ERAS Society recommendations for hip and knee replacement; short-acting agents and avoidance of long-acting sedatives are the common thread.",
+        "Tranexamic acid, intravenous and or topical, reduces transfusion without a demonstrated increase in thrombosis in arthroplasty populations.",
+        "Dexamethasone 8-10 mg IV reduces pain and nausea.",
+        "Analgesia: paracetamol plus NSAID or COX-2 inhibitor as the base. Knee: local infiltration analgesia by the surgeon and or adductor canal block, with infiltration between the popliteal artery and capsule of the knee (iPACK) as an adjunct; avoid femoral and sciatic blocks that delay walking. Hip: fascia iliaca block or local infiltration; PENG block is increasingly used. These follow the PROSPECT recommendations for knee (2022) and hip (2021) arthroplasty.",
+        "Intrathecal morphine 100 micrograms is permitted by PROSPECT but delays discharge through nausea, pruritus and retention; many fast-track units omit it.",
+        "No routine drains or urinary catheters; normothermia; restrictive fluids; mobilise within hours.",
+        "Bilateral simultaneous knee replacement doubles embolic load, blood loss and cardiac stress: select fit patients.",
+        "Thromboprophylaxis: mechanical plus pharmacological. EPCAT II (NEJM 2018) supported aspirin after a short course of rivaroxaban; CRISTAL (JAMA 2022) found aspirin alone inferior to enoxaparin for symptomatic venous thromboembolism. The choice remains a balance between thrombosis and wound bleeding."
+      ]
+    },
+    {
+      "h": "Neuraxial blocks and anticoagulants",
+      "p": [
+        "Spinal epidural haematoma is rare but catastrophic. The ASRA fifth edition (2025) reorganised its advice around low and high dose categories of each agent rather than indication, and allows drug-specific assays to shorten waits. European practice follows the joint ESAIC/ESRA guideline (2022). The table gives commonly applied intervals; check the current tables and renal function before applying them."
+      ],
+      "table": {
+        "head": ["Drug", "Before neuraxial puncture or catheter removal", "After puncture or removal before next dose"],
+        "rows": [
+          ["Aspirin, NSAIDs", "No restriction alone", "No restriction"],
+          ["Unfractionated heparin SC, low dose", "4-6 hours", "1 hour or immediately per local policy"],
+          ["LMWH prophylactic (low dose)", "12 hours", "At least 4 hours after catheter removal; first post-operative dose about 12 hours after surgery"],
+          ["LMWH therapeutic (high dose)", "24 hours", "Delay; avoid with an indwelling catheter"],
+          ["Warfarin", "Stop about 5 days, INR normalised", "Remove catheter while INR is below 1.5"],
+          ["Clopidogrel", "5-7 days", "Restart after catheter removal"],
+          ["Apixaban, rivaroxaban high dose", "At least 72 hours (longer with renal impairment); shorter intervals for low prophylactic doses", "About 6 hours after removal"],
+          ["Dabigatran", "Interval depends on creatinine clearance, 72 hours or more", "About 6 hours after removal"]
+        ]
+      },
+      "list": [
+        "Deep plexus and paravertebral blocks are treated like neuraxial blocks; superficial compressible blocks are judged individually.",
+        "Risk factors for haematoma: female sex, age, renal impairment, spinal abnormalities, traumatic or multiple attempts, catheter techniques and concurrent antiplatelet drugs.",
+        "New back pain, motor block out of proportion or sphincter disturbance needs immediate MRI and decompression within hours."
+      ]
+    },
+    {
+      "h": "Scoliosis, pelvic and acetabular surgery",
+      "list": [
+        "Scoliosis: idiopathic (most), neuromuscular, congenital. Severity by Cobb angle: above 40-50 degrees surgery is considered; lung function falls measurably above about 60-65 degrees; above 100 degrees expect dyspnoea, hypoxaemia and cor pulmonale. A vital capacity below about 30-35% predicted predicts post-operative ventilation.",
+        "Neuromuscular scoliosis (Duchenne dystrophy, cerebral palsy): cardiomyopathy, poor cough, greater blood loss, and in dystrophinopathy avoidance of suxamethonium and volatile agents because of rhabdomyolysis and hyperkalaemia.",
+        "Intraoperative: prone position (eyes, abdomen free, pressure points), major blood loss (tranexamic acid, cell salvage, warming), and spinal cord monitoring with somatosensory and motor evoked potentials, which calls for total intravenous anaesthesia, no relaxant after intubation and a bite block.",
+        "Loss of signals: stop and reverse the last surgical step, raise mean arterial pressure above 80-90 mmHg, correct anaemia, hypoxia, hypocarbia and temperature, check technical causes, and if unresolved perform a wake-up test. Details are covered in the spine topic.",
+        "Post-operative visual loss after prone spine surgery is mainly ischaemic optic neuropathy; risk factors are long duration, large blood loss, male sex, obesity and Wilson frame use.",
+        "Pelvic and acetabular fixation: long procedures in lateral or prone positions with substantial blood loss; use large-bore access, arterial line, cell salvage and tranexamic acid. Venous thromboembolism risk is very high, and many patients arrive on anticoagulants or with an inferior vena cava filter.",
+        "The sciatic nerve is at risk in posterior approaches; dense motor block can mask injury, so discuss regional plans with the surgeon. Epidural or lumbar plexus and fascial plane catheters are options when anticoagulation timing permits.",
+        "Acute compartment syndrome: regional analgesia is not contraindicated (Association of Anaesthetists 2021), but use dilute solutions, avoid dense motor block, and maintain a formal surveillance protocol; breakthrough pain in a working block is a red flag."
+      ]
+    }
+  ],
+  "pearls": [
+    "For hip fracture the examiner wants to hear that you would not postpone for an echo, and that spinal and general anaesthesia are equivalent in the trials.",
+    "A fall in end-tidal CO2 at cementation is BCIS until proven otherwise; under spinal, the patient who suddenly says they cannot breathe is the same event.",
+    "Petechiae appear late (day 2-3) and in under half of cases; do not wait for them to diagnose fat embolism.",
+    "Hypertension an hour into tourniquet time that does not respond to opioid is tourniquet pain; the cure is deflation.",
+    "Time catheter removal, not just insertion, around the anticoagulant.",
+    "After bilateral knee replacement, confusion and hypoxaemia on day one are fat embolism or pulmonary embolism, not 'just opioids'."
+  ],
+  "guidelines": [
+    { "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, fifth edition", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/39880411/" },
+    { "name": "ESAIC/ESRA: Regional anaesthesia in patients on antithrombotic drugs", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34980845/" },
+    { "name": "BJA editorial (White et al.): no meaningful difference in most outcomes between spinal and general anaesthesia for hip fracture surgery", "year": "2023", "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(23)00020-X/fulltext" },
+    { "name": "REGAIN trial: Spinal Anesthesia or General Anesthesia for Hip Surgery in Older Adults (NEJM)", "year": "2021", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2113514" }
+  ],
+  "videos": [
+    { "title": "Spinal or general for hip fractures? (REGAIN and RAGA summary page)", "source": "NYSORA", "url": "https://nysora.com/education-news/spinal-or-general-for-hip-fractures/", "kind": "video" },
+    { "title": "PENG block and fascia iliaca block for hip fracture", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=PENG+block+fascia+iliaca+block+hip+fracture+ultrasound", "kind": "search" },
+    { "title": "Bone cement implantation syndrome", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=bone+cement+implantation+syndrome+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on anesthesia for orthopedic surgery",
+    "Griffiths R et al. Guideline for the management of hip fractures 2020. Anaesthesia 2021 (Association of Anaesthetists)",
+    "Griffiths R et al. Safety guideline: reducing the risk from cemented hemiarthroplasty for hip fracture 2015. Anaesthesia",
+    "Donaldson AJ et al. Bone cement implantation syndrome. British Journal of Anaesthesia 2009",
+    "RAGA trial: Li T et al. JAMA 2022 (PubMed 34928310)",
+    "PROSPECT recommendations for total hip arthroplasty and total knee arthroplasty (esraeurope.org/prospect)",
+    "BJA Education articles on tourniquets, fat embolism and anaesthesia for scoliosis surgery"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "An 84-year-old woman with dementia, atrial fibrillation on apixaban and an ejection systolic murmur has an intertrochanteric fracture. She was admitted last night. When do you operate and how do you anaesthetise her?",
+      "framework": "Timing and what does and does not justify delay, then analgesia, anticoagulant handling, choice of technique with evidence, intraoperative priorities, post-operative care.",
+      "answer": [
+        "I aim for surgery today or tomorrow, within about 36 hours of admission, because delay increases pneumonia, pressure sores, delirium and mortality.",
+        "I give a fascia iliaca block now for analgesia and to spare opioids.",
+        "I check the last apixaban dose and renal function; if the neuraxial interval has not elapsed I would not postpone surgery for it but would give a general anaesthetic.",
+        "For the murmur I would get a focused echo if it can be done today; otherwise I proceed as though she has moderate aortic stenosis, with an arterial line and vasopressor infusion.",
+        "On technique, REGAIN and RAGA show no difference between spinal and general anaesthesia in mortality, mobility or delirium, so I choose on her individual factors.",
+        "Whichever I use, the priorities are reduced doses, systolic pressure within 20% of baseline, normothermia and no deep sedation.",
+        "I brief the team about bone cement implantation syndrome if a cemented prosthesis is planned.",
+        "Afterwards: orthogeriatric review, delirium prevention, early mobilisation, haemoglobin check and a plan to restart anticoagulation."
+      ],
+      "pitfalls": [
+        "Postponing for cardiology clearance and echo.",
+        "Claiming spinal anaesthesia reduces delirium or mortality.",
+        "Giving a spinal 18 hours after treatment-dose apixaban."
+      ],
+      "followups": [
+        "What are the accepted reasons to delay hip fracture surgery?",
+        "What did HIP ATTACK show?",
+        "How would you counsel the family about risk?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "During a cemented hemiarthroplasty under spinal anaesthesia, two minutes after cement insertion the patient becomes unresponsive with a saturation of 80% and a systolic pressure of 55 mmHg. What do you do?",
+      "framework": "Name it, grade it, treat immediately as right ventricular failure, then discuss prevention.",
+      "answer": [
+        "This is bone cement implantation syndrome, grade 2 heading for grade 3.",
+        "I call for help, tell the surgeon to stop, give 100% oxygen and support the airway, intubating if she does not respond quickly.",
+        "I treat the circulation with adrenaline in small increments or a strong alpha-agonist, repeated and followed by an infusion, because the problem is acute right ventricular failure from raised pulmonary vascular resistance.",
+        "I give fluid cautiously, guided by response, as the right ventricle is already distended.",
+        "If the pulse is lost I start CPR in the lateral or supine position as feasible and follow the advanced life support algorithm.",
+        "I send a blood gas, consider invasive monitoring and arrange high-dependency care.",
+        "For prevention I would have identified her risk factors, briefed the team, asked for canal lavage, venting and gentle retrograde cementing, kept her well filled with a normal pressure and raised the inspired oxygen before cementation.",
+        "I document the event, talk to the family and report it through the incident system."
+      ],
+      "pitfalls": [
+        "Treating as a high spinal with ephedrine and fluids only.",
+        "Not asking the surgeon to stop.",
+        "Not knowing the grading."
+      ],
+      "followups": [
+        "What is the pathophysiology of BCIS?",
+        "Would you recommend uncemented prostheses to avoid it?",
+        "What does the 2015 safety guideline recommend?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the physiological effects of a lower limb tourniquet from inflation to deflation.",
+      "framework": "Chronological: exsanguination and inflation, the ischaemic period, deflation, then complications and limits.",
+      "answer": [
+        "Exsanguination and inflation shift blood centrally and raise systemic vascular resistance, so central venous and arterial pressure rise; this matters with bilateral thigh cuffs or poor ventricular function.",
+        "Distal to the cuff there is progressive ischaemia: tissue oxygen falls, CO2, lactate and potassium accumulate and the limb cools.",
+        "After 45 to 60 minutes tourniquet pain develops, a dull ache carried by C fibres that causes hypertension and tachycardia even under apparently adequate general or regional anaesthesia.",
+        "On deflation the vascular bed is reperfused: systemic resistance and blood pressure fall, core temperature drops, and the washout raises end-tidal CO2, lactate and potassium transiently and lowers pH.",
+        "Cerebral blood flow and intracranial pressure rise with the CO2 load, which is relevant in head injury.",
+        "There is reactive hyperaemia and increased fibrinolysis, so bleeding follows.",
+        "I limit pressure to a margin above limb occlusion pressure, keep time under two hours, and record both.",
+        "Complications are nerve and muscle injury, skin damage and embolic events; I am cautious in peripheral vascular disease and sickle cell disease."
+      ],
+      "pitfalls": [
+        "Omitting tourniquet pain and its mechanism.",
+        "Not mentioning the CO2 rise on deflation."
+      ],
+      "followups": [
+        "How do you set tourniquet pressure?",
+        "Would you use a tourniquet in sickle cell disease?",
+        "How do you manage tourniquet hypertension?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 24-year-old man who had intramedullary nailing of a femoral shaft fracture yesterday is now confused and breathless with a saturation of 86%. What is your differential and how do you manage him?",
+      "framework": "Differential first, then diagnostic criteria for the most likely cause, investigations, supportive management.",
+      "answer": [
+        "The leading diagnosis is fat embolism syndrome; the differential includes pulmonary thromboembolism, aspiration or pneumonia, opioid effect, head injury missed at admission, sepsis and alcohol withdrawal.",
+        "I give oxygen, assess airway and conscious level, and examine for petechiae in the axillae, upper chest and conjunctivae.",
+        "Using Gurd and Wilson, respiratory failure and cerebral change are two major criteria; I look for the minor ones: tachycardia, fever, anaemia, thrombocytopenia.",
+        "Investigations: blood gas, full blood count, chest X-ray, ECG; CT pulmonary angiography if thromboembolism is likely; CT or MRI of the brain, where a starfield pattern on diffusion imaging supports fat embolism.",
+        "Treatment is supportive in intensive care: oxygen, non-invasive or invasive lung-protective ventilation, fluid balance and haemodynamic support.",
+        "There is no specific therapy; steroids are not standard treatment, and heparin is not indicated for fat embolism itself.",
+        "Most patients recover over days; I explain this to the family and make sure any remaining fractures are stabilised."
+      ],
+      "pitfalls": [
+        "Waiting for a rash.",
+        "Anticoagulating empirically for pulmonary embolism without imaging.",
+        "Blaming opioids and giving naloxone only."
+      ],
+      "followups": [
+        "What are the theories of pathogenesis?",
+        "How can fat embolism syndrome be prevented?",
+        "How does it present under general anaesthesia?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up an enhanced recovery pathway for knee and hip replacement in this institute?",
+      "framework": "Stakeholders, a written pathway with pre-, intra- and post-operative elements, block service logistics, measures and audit.",
+      "answer": [
+        "I would form a small group with orthopaedics, nursing, physiotherapy and pharmacy and agree one written pathway, based on ERAS Society and PROSPECT recommendations and adapted to our drugs and staffing.",
+        "Pre-operative: a joint clinic for education, anaemia and diabetes optimisation, and a fasting policy allowing clear fluids up to two hours.",
+        "Intra-operative: spinal or light general anaesthesia, tranexamic acid, dexamethasone, antibiotic timing, normothermia, and a standard analgesic recipe: adductor canal block with surgeon infiltration for knees, fascia iliaca or PENG block for hips.",
+        "Post-operative: regular paracetamol and NSAID where safe, rescue oral opioid, no routine catheter or drain, physiotherapy on the day of surgery, and a thromboprophylaxis protocol agreed with the surgeons.",
+        "Logistics: a block area with ultrasound and a trained assistant so blocks do not delay the list, and standard order sets.",
+        "I would train residents and ward nurses and name a lead for each discipline.",
+        "I would measure compliance, pain scores, time to first walk, length of stay, complications and readmissions, and present the audit every quarter."
+      ],
+      "pitfalls": [
+        "Presenting ERAS as an anaesthetic recipe rather than a multidisciplinary pathway.",
+        "No audit loop.",
+        "Blocks that prevent mobilisation."
+      ],
+      "followups": [
+        "Which blocks would you choose for knee replacement and why?",
+        "What is your view on aspirin for thromboprophylaxis?",
+        "How would you handle resistance from surgeons?"
+      ]
+    }
+  ]
+}

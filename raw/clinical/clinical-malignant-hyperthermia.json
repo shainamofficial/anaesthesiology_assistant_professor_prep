@@ -1,0 +1,228 @@
+{
+  "id": "clinical-malignant-hyperthermia",
+  "domain": "clinical",
+  "order": 22,
+  "title": "Malignant hyperthermia and related disorders",
+  "priority": "must",
+  "summary": "Diagnose MH from an unexplained rising end-tidal CO2, lead the crisis with or without immediate dantrolene, anaesthetise a susceptible patient safely, and discuss the realities of dantrolene availability and testing in India.",
+  "highYield": [
+    "Autosomal dominant pharmacogenetic disorder of skeletal muscle calcium regulation; most families have variants in **RYR1** (chromosome 19q), a few in **CACNA1S**, and rarely **STAC3**.",
+    "Triggers: **all volatile anaesthetics and suxamethonium**. Safe: propofol, barbiturates, ketamine, etomidate, benzodiazepines, opioids, nitrous oxide, xenon, non-depolarising relaxants and reversal agents, local anaesthetics, dexmedetomidine.",
+    "Earliest reliable sign: **unexplained, progressive rise in end-tidal CO2** despite increased minute ventilation, with unexplained tachycardia. Temperature rise may be late. Masseter spasm after suxamethonium and generalised rigidity are specific clues.",
+    "Previous uneventful anaesthesia with triggers does not exclude susceptibility.",
+    "Treatment: stop triggers, call for help, hyperventilate with 100% oxygen at high fresh gas flow, switch to intravenous anaesthesia, **dantrolene 2-2.5 mg/kg IV** repeated until the reaction is controlled (more than 10 mg/kg may be needed), active cooling, and treat hyperkalaemia, acidosis and arrhythmias.",
+    "Conventional dantrolene: 20 mg vials with 3 g mannitol, each reconstituted with **60 mL sterile water**; a 70 kg adult needs about 9 vials for the first dose, so assign people solely to mixing.",
+    "Do not give calcium channel blockers with dantrolene (hyperkalaemia and myocardial depression).",
+    "Activated charcoal filters on both limbs remove volatile agent within about 2 minutes; do not waste time changing the machine during a crisis.",
+    "Susceptible patient: trigger-free anaesthetic, vapour-free machine (flush as per manufacturer or use charcoal filters), core temperature and capnography monitoring; **no dantrolene prophylaxis**; day surgery is acceptable.",
+    "Diagnosis: in vitro contracture test (halothane and caffeine) on fresh muscle biopsy is the gold standard; genetic testing confirms susceptibility if a diagnostic variant is found but a negative result does not exclude it."
+  ],
+  "deep": [
+    {
+      "h": "Genetics and pathophysiology",
+      "p": [
+        "In normal excitation-contraction coupling, depolarisation of the T-tubule activates the dihydropyridine receptor (Cav1.1, encoded by CACNA1S), which mechanically opens the ryanodine receptor RyR1 on the sarcoplasmic reticulum, releasing calcium. In MH-susceptible muscle, triggering agents cause uncontrolled calcium release through an abnormal RyR1. Sustained high myoplasmic calcium produces contracture, accelerated glycolysis and aerobic metabolism, ATP depletion, heat, CO2 and lactate production, and eventually membrane failure with rhabdomyolysis, hyperkalaemia and myoglobinuria."
+      ],
+      "list": [
+        "Incidence of clinical reactions is quoted between about 1 in 10,000 and 1 in 250,000 anaesthetics; the prevalence of potentially pathogenic variants in the population is far higher (of the order of 1 in 2,000-3,000), reflecting incomplete penetrance.",
+        "More reactions are reported in males and in the young.",
+        "Conditions with a true link to MH: central core disease, multi-minicore disease and other RYR1-related congenital myopathies, King-Denborough syndrome, STAC3 (Native American) myopathy; some patients with exertional rhabdomyolysis or exertional heat illness carry RYR1 variants and should be referred.",
+        "**Not MH**: Duchenne and Becker muscular dystrophy. These patients can develop life-threatening hyperkalaemia and rhabdomyolysis with suxamethonium and volatile agents (anaesthesia-induced rhabdomyolysis), so the same drugs are avoided for a different reason, and dantrolene is not the treatment. Neuroleptic malignant syndrome and serotonin syndrome are central disorders unrelated to MH."
+      ]
+    },
+    {
+      "h": "Clinical presentation and differential diagnosis",
+      "table": {
+        "head": ["Early", "Later"],
+        "rows": [
+          ["Rising end-tidal CO2 (or tachypnoea if breathing spontaneously)", "Core temperature rising, sometimes by 1 degree C every few minutes"],
+          ["Unexplained tachycardia, arrhythmias", "Hyperkalaemia, peaked T waves, ventricular arrhythmia"],
+          ["Masseter muscle rigidity after suxamethonium", "Generalised rigidity"],
+          ["Increased oxygen consumption, falling saturation, hot soda lime canister", "Mixed respiratory and metabolic acidosis, raised lactate"],
+          ["Sweating, mottled skin", "Myoglobinuria (cola-coloured urine), very high creatine kinase, acute kidney injury, DIC, compartment syndrome, cardiac arrest"]
+        ]
+      },
+      "list": [
+        "Onset may be within minutes of induction or delayed for hours, including in the recovery room; sevoflurane and desflurane reactions tend to be slower in onset than halothane.",
+        "**Masseter muscle rigidity** ('jaws of steel' lasting more than a couple of minutes): a proportion are MH susceptible. Reasonable actions: stop triggers, switch to a trigger-free technique, monitor CO2, temperature, CK and urine for myoglobin for 12-24 hours; postpone elective surgery; refer for testing.",
+        "The clinical grading scale of Larach assigns points for rigidity, muscle breakdown, respiratory acidosis, temperature, cardiac involvement and family history to estimate likelihood; it is used for research and referral, not for deciding to treat.",
+        "**Differential**: inadequate anaesthesia or analgesia, insufficient ventilation or rebreathing (exhausted absorbent, faulty valve), CO2 absorption during laparoscopy, sepsis, iatrogenic overheating, thyroid storm, phaeochromocytoma, anaphylaxis, transfusion reaction, neuroleptic malignant syndrome, serotonin syndrome, anticholinergic toxicity, stimulant drugs (cocaine, MDMA), tourniquet release (especially in children), contrast or blood in the fourth ventricle."
+      ]
+    },
+    {
+      "h": "Crisis management",
+      "list": [
+        "**Declare and delegate**: call for help and the MH kit; allocate a leader, dantrolene mixers (two or more people), someone for lines and samples, someone for cooling, and a scribe. Use the Association of Anaesthetists (2020) or EMHG/MHAUS cognitive aid.",
+        "**Eliminate the trigger**: turn off and remove vaporisers, fresh gas flow at maximum with 100% oxygen, hyperventilate to two to three times normal minute ventilation, insert charcoal filters if available, and maintain anaesthesia with propofol infusion, opioid and a non-depolarising relaxant. Ask the surgeon to finish or abandon.",
+        "**Dantrolene**: 2-2.5 mg/kg IV as a rapid bolus through a large vein; repeat (the Association of Anaesthetists suggests 1 mg/kg every 5 minutes; EMHG repeats 2-2.5 mg/kg) until end-tidal CO2 is falling, rigidity resolves and heart rate and temperature settle. There is no absolute maximum when the diagnosis is secure, but if 10 mg/kg has had no effect reconsider the diagnosis.",
+        "**Cooling**: 2-3 L of cold (4 degrees C) intravenous crystalloid, ice packs to groin, axillae and neck, surface cooling devices, cold lavage of open cavities; stop active cooling at about 38.5 degrees C to avoid overshoot.",
+        "**Hyperkalaemia**: calcium chloride or gluconate, glucose with insulin, hyperventilation, bicarbonate; dialysis if refractory.",
+        "**Acidosis**: hyperventilate; sodium bicarbonate if pH is below about 7.2.",
+        "**Arrhythmias**: usually respond to treating hyperkalaemia and acidosis; amiodarone or a short-acting beta-blocker; avoid verapamil and diltiazem.",
+        "**Kidneys**: urinary catheter, urine output above 2 mL/kg/h with fluids (dantrolene vials already contain mannitol); consider alkalinisation for myoglobinuria.",
+        "**Monitoring and samples**: core temperature, arterial line, central access as needed; blood gases, potassium, CK, myoglobin, glucose, coagulation, renal function, repeated.",
+        "**Afterwards**: ICU for at least 24 hours because recrudescence occurs in about a fifth to a quarter of cases; continue dantrolene (MHAUS suggests 1 mg/kg every 4-6 hours or an infusion for at least 24 hours when signs persist); watch for compartment syndrome and DIC; counsel the patient and family, give a written warning, and refer to an MH centre."
+      ]
+    },
+    {
+      "h": "Dantrolene: pharmacology, stocking and the Indian problem",
+      "list": [
+        "Mechanism: binds RyR1 and reduces calcium release from the sarcoplasmic reticulum; it does not affect neuromuscular transmission. Elimination half-life is of the order of 10-12 hours.",
+        "Formulations: the conventional lyophilised product (20 mg dantrolene, 3 g mannitol, sodium hydroxide to give a pH of about 9.5) is poorly soluble and must be shaken with 60 mL of sterile water without bacteriostatic agent. A nanocrystalline suspension (250 mg per vial, reconstituted in 5 mL) is available in some countries, not routinely in India.",
+        "Adverse effects: muscle weakness (may prolong ventilation), phlebitis and tissue necrosis on extravasation, nausea; hepatotoxicity is a feature of chronic oral therapy.",
+        "**Recommended stock**: MHAUS and EMHG advise that 36 vials of the 20 mg formulation be available wherever triggering agents are used, sufficient for initial treatment of a large adult.",
+        "**India**: dantrolene is imported, expensive, has a limited shelf life and is stocked by only a minority of hospitals; published Indian case reports and surveys repeatedly document crises managed without it or with delayed supply. Mortality without dantrolene was historically around 70-80% and fell to below 10% where it is available.",
+        "**What a department can do**: a city or state-level pooling arrangement with a known 24-hour contact and transport plan; shared stock between neighbouring institutes; a written MH protocol and box containing everything except the drug (sterile water, large syringes, charcoal filters, cold saline location, cognitive aid, sample tubes, contact numbers); regular drills; and a formal request to the institute to stock at least an initial treatment quantity.",
+        "**If dantrolene is unavailable or delayed**: everything else in the algorithm becomes critical: immediate removal of trigger, aggressive hyperventilation, total intravenous anaesthesia, intensive cooling, treatment of hyperkalaemia and acidosis, early renal replacement therapy, and transfer of the drug to the patient rather than the patient to the drug. Be honest that this is supportive care with a much higher mortality."
+      ]
+    },
+    {
+      "h": "Anaesthesia for the MH-susceptible patient",
+      "list": [
+        "Who is treated as susceptible: positive contracture test or diagnostic variant, a previous suspected reaction not yet investigated, first-degree relatives of a proven case until tested, and patients with the associated myopathies.",
+        "Schedule first on the list where practical, with the team briefed and the MH kit and dantrolene source confirmed.",
+        "**Machine preparation** (EMHG 2021): remove vaporisers; replace the breathing circuit, reservoir bag and CO2 absorbent; flush with high fresh gas flow for the manufacturer-specified time, which is 10-20 minutes for older simple machines but may be over an hour for some modern workstations with internal components that retain vapour; keep flows high (10 L/min or more) during the case; or fit activated charcoal filters to both limbs, which reduce the concentration below 5 ppm within about 2 minutes and last for many hours. A dedicated vapour-free machine or a simple ventilator with a self-inflating bag circuit is an alternative.",
+        "Technique: total intravenous anaesthesia, regional or neuraxial anaesthesia, nitrous oxide if desired; all relaxants except suxamethonium; sugammadex and neostigmine are safe.",
+        "Monitoring: capnography, core temperature for all but the briefest cases, ECG, SpO2, blood pressure.",
+        "Dantrolene prophylaxis is not recommended: it causes weakness and nausea and is unnecessary with a trigger-free technique.",
+        "Postoperative: standard recovery time is sufficient after an uneventful trigger-free anaesthetic (EMHG suggests routine observation of at least an hour in recovery, then normal ward or day-case discharge criteria).",
+        "Obstetrics: neuraxial techniques; if general anaesthesia is needed use rocuronium with sugammadex available; if the father is susceptible, the fetus may be: avoid triggers until delivery."
+      ]
+    },
+    {
+      "h": "Testing and counselling",
+      "list": [
+        "**In vitro contracture test** (European protocol): fresh vastus muscle strips exposed separately to halothane and caffeine; classified as MHS(hc), MHS(h), MHS(c) or MHN. The North American caffeine-halothane contracture test is similar with different thresholds. Sensitivity is very high; specificity somewhat lower. It requires open biopsy at the testing centre and is unsuitable for small children.",
+        "**Genetic testing**: finding one of the EMHG-curated diagnostic RYR1 or CACNA1S variants confirms susceptibility and allows cascade screening of relatives by blood test. Because the known variants do not explain all families, a negative genetic result in an index case or in a relative of a family without a known variant does not exclude susceptibility; contracture testing is then required.",
+        "**India**: there is no widely accessible accredited contracture testing service; genetic sequencing is commercially available but interpretation needs expertise. Patients with a convincing clinical episode should therefore be labelled and managed as susceptible, with first-degree relatives treated the same way.",
+        "Give the patient and family a letter and encourage a medical alert; record it prominently; inform them that most local and regional anaesthetics and dental procedures are safe."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked for the single most important monitor for MH, say capnography; temperature confirms but is often late.",
+    "In the crisis do not change the anaesthetic machine: remove the vaporiser, raise the flows and add charcoal filters if you have them.",
+    "Nine vials for 70 kg: the arithmetic of 2.5 mg/kg with 20 mg vials and 60 mL of water each shows why dedicated mixers are needed.",
+    "Calcium is permitted to treat hyperkalaemia in MH; it is calcium channel blockers that are contraindicated with dantrolene.",
+    "Duchenne dystrophy is not MH: the examiner is testing whether you understand hyperkalaemic rhabdomyolysis."
+  ],
+  "guidelines": [
+    { "name": "European Malignant Hyperthermia Group: Consensus guidelines on perioperative management of malignant hyperthermia suspected or susceptible patients (Ruffert et al., Br J Anaesth 2021)", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/33131754/" },
+    { "name": "EMHG guideline full text (British Journal of Anaesthesia)", "year": "2021", "url": "https://www.bjanaesthesia.org/article/S0007-0912(20)30787-X/fulltext" },
+    { "name": "European Malignant Hyperthermia Group recommendations page (crisis management, dantrolene availability, testing)", "year": "2021", "url": "https://www.emhg.org/recommendations-1" },
+    { "name": "Association of Anaesthetists Quick Reference Handbook (malignant hyperthermia crisis)", "year": "current edition", "url": "https://anaesthetists.org/Home/Resources-publications/Safety-alerts/Anaesthesia-emergencies/Quick-Reference-Handbook" }
+  ],
+  "videos": [
+    { "title": "Malignant hyperthermia crisis management simulation", "source": "YouTube search (MHAUS, university departments)", "url": "https://www.youtube.com/results?search_query=malignant+hyperthermia+crisis+simulation+dantrolene+MHAUS", "kind": "search" },
+    { "title": "Malignant hyperthermia: pathophysiology and management lecture", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=malignant+hyperthermia+anaesthesia+lecture+RYR1", "kind": "search" }
+  ],
+  "reading": [
+    "Hopkins PM et al. Malignant hyperthermia 2020: guideline from the Association of Anaesthetists. Anaesthesia 2021",
+    "Glahn KPE et al. Availability of dantrolene for the management of malignant hyperthermia crises: European Malignant Hyperthermia Group guidelines. Br J Anaesth 2020",
+    "Miller's Anesthesia, chapter on Malignant Hyperthermia and Muscle-Related Disorders",
+    "MHAUS (Malignant Hyperthermia Association of the United States) online recommendations and FAQs",
+    "StatPearls (NCBI Bookshelf): Malignant Hyperthermia",
+    "Indian Journal of Anaesthesia case reports and editorials on malignant hyperthermia and dantrolene availability in India"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "Forty minutes into a sevoflurane anaesthetic for scoliosis correction in a 14-year-old, the end-tidal CO2 has climbed from 38 to 68 mmHg despite your increasing the ventilation, the heart rate is 150/min and the temperature is 38.4 degrees C. Dantrolene is not stocked in your hospital. What do you do?",
+      "framework": "Commit to the diagnosis, run the algorithm, and address the dantrolene gap explicitly and honestly.",
+      "answer": [
+        "This is malignant hyperthermia until proved otherwise. I declare it, call for all available help and the MH box, and ask the surgeons to stop, cover the wound and prepare to turn the patient supine.",
+        "Stop sevoflurane and remove the vaporiser, 100% oxygen at maximum flow, hyperventilate at two to three times the minute volume, fit charcoal filters if we have them, and convert to propofol and opioid infusion with a non-depolarising relaxant.",
+        "Someone is tasked only with obtaining dantrolene: activate the pre-arranged pooling contact, nearest hospitals and distributor, with a vehicle to bring it; I need about 2.5 mg/kg initially and probably much more.",
+        "Meanwhile aggressive supportive treatment: cold intravenous saline 20-30 mL/kg, ice packs to neck, axillae and groins, cold irrigation of the wound, cooling blanket; stop at 38.5 degrees C.",
+        "Arterial and central access; blood gas, potassium, CK, glucose, coagulation. Treat hyperkalaemia with calcium, insulin-glucose and bicarbonate; treat acidosis; amiodarone or esmolol for arrhythmia; no calcium channel blockers.",
+        "Catheterise and maintain a brisk urine output; alkalinise if myoglobinuria; involve nephrology early for renal replacement therapy, which also helps control potassium and temperature.",
+        "When dantrolene arrives: 2.5 mg/kg rapidly, each 20 mg vial in 60 mL sterile water, repeated until CO2, heart rate and rigidity settle.",
+        "ICU for at least 24-48 hours for recrudescence, DIC and compartment syndrome; counsel the family, label the patient and relatives as susceptible, report the case and use it to make the argument for a hospital or regional dantrolene stock."
+      ],
+      "pitfalls": [
+        "Spending time excluding other diagnoses before acting",
+        "No concrete plan for obtaining dantrolene",
+        "Changing the anaesthetic machine mid-crisis"
+      ],
+      "followups": [
+        "What is the differential diagnosis in this scenario?",
+        "How does dantrolene work and what are its side effects?",
+        "How would you persuade the administration to stock dantrolene?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 30-year-old woman whose brother died under anaesthesia 'from a high fever' needs a laparoscopic appendicectomy tonight. How will you anaesthetise her?",
+      "framework": "Treat as MH susceptible: preparation of team and machine, trigger-free technique, monitoring, postoperative plan and referral.",
+      "answer": [
+        "A first-degree relative of a probable MH death is treated as susceptible; urgent surgery should proceed with a trigger-free anaesthetic, not be delayed for testing.",
+        "I brief the theatre team, confirm where dantrolene can be obtained and have the MH protocol and cold fluids available.",
+        "Prepare the machine: remove vaporisers, new circuit, bag and soda lime, flush with high-flow oxygen for the time specified for that workstation, or fit activated charcoal filters on both limbs; keep fresh gas flow high during the case.",
+        "Rapid sequence induction with propofol and rocuronium 1 mg/kg (with sugammadex available) rather than suxamethonium; maintain with propofol and remifentanil or fentanyl infusion, air-oxygen or nitrous oxide; standard antiemetics and analgesics are safe.",
+        "Monitor capnography and core temperature continuously, with ECG, SpO2 and blood pressure; depth of anaesthesia monitoring because this is total intravenous anaesthesia with a relaxant.",
+        "No prophylactic dantrolene.",
+        "Postoperatively: routine recovery with temperature and heart rate observation for at least an hour, then ward care; explain to her, document, and refer her and the family for genetic counselling and testing."
+      ],
+      "pitfalls": [
+        "Using suxamethonium for the rapid sequence",
+        "Giving prophylactic dantrolene",
+        "Not knowing how to prepare the workstation"
+      ],
+      "followups": [
+        "How long do you flush your particular machine?",
+        "Would a spinal with open appendicectomy be acceptable?",
+        "What testing is available to her in India?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "You give suxamethonium to a child for a tonsillectomy and cannot open the mouth. What are your thoughts and actions?",
+      "framework": "Define masseter muscle rigidity, immediate airway management, decision on proceeding, monitoring and follow-up.",
+      "answer": [
+        "Some increase in jaw tone after suxamethonium is normal; severe rigidity that prevents mouth opening for more than about two minutes is masseter muscle rigidity and may herald MH or an underlying myopathy.",
+        "First priority is oxygenation: mask ventilation is usually possible; I continue with oxygen and an intravenous agent and wait for the spasm to relax, with a plan for nasal intubation or front-of-neck access if oxygenation fails.",
+        "I stop all triggering agents and change to a trigger-free technique with high fresh gas flow.",
+        "For elective surgery I would abandon the procedure and wake the child; if it must proceed, continue with total intravenous anaesthesia and intensified monitoring.",
+        "Monitor end-tidal CO2, temperature and ECG closely; send blood gas, potassium and CK now and repeat CK at 6, 12 and 24 hours; check urine for myoglobin; observe in a monitored bed for 12-24 hours.",
+        "If there are signs of hypermetabolism or generalised rigidity, treat as MH with dantrolene.",
+        "Explain to the parents, and refer for neurological assessment and MH investigation; label as susceptible until cleared."
+      ],
+      "pitfalls": [
+        "Giving a second dose of suxamethonium",
+        "Continuing with sevoflurane"
+      ],
+      "followups": [
+        "What proportion of children with masseter rigidity are MH susceptible?",
+        "What would a very high CK suggest?",
+        "Why is suxamethonium now avoided for routine paediatric use?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "Dantrolene is not available in most Indian hospitals. As faculty in a central institute, what would you do about it?",
+      "framework": "Define the problem with numbers, propose institutional and regional solutions, and interim risk reduction.",
+      "answer": [
+        "The problem is cost, import dependence, short shelf life and low perceived incidence, so individual hospitals do not stock a drug they may discard unused; yet mortality without it is several-fold higher.",
+        "Institutional step: a costed proposal to the drug and therapeutics committee for a minimum initial-treatment stock, pointing out that a tertiary teaching institute using volatile agents daily carries a duty of care and reputational and legal risk.",
+        "Regional step: propose that the institute act as a hub for the region, holding a full treatment stock with a 24-hour number and a transfer protocol; share costs through the state health department or professional bodies such as the ISA state chapter, and rotate near-expiry stock.",
+        "Preparedness independent of the drug: MH box in each theatre complex with sterile water, 60 mL syringes, charcoal filters, cognitive aid and contact list; refrigerated saline; simulation drills twice a year.",
+        "Risk reduction: careful family and personal history in the pre-anaesthetic clinic, avoiding suxamethonium where there is no clear indication, routine capnography and temperature monitoring, and readiness to use total intravenous anaesthesia.",
+        "Data and advocacy: a registry of suspected cases, publication of outcomes, and working with national societies to press for inclusion in essential drug lists and for domestic manufacture.",
+        "Longer term: develop genetic testing links for families."
+      ],
+      "pitfalls": [
+        "Saying only 'the hospital should buy it'",
+        "No interim measures"
+      ],
+      "followups": [
+        "How many vials would you ask for and why?",
+        "How would you handle the expiry problem?",
+        "What would you include in an MH drill?"
+      ]
+    }
+  ]
+}

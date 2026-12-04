@@ -1,0 +1,277 @@
+{
+  "id": "subspec-onco-anaesthesia",
+  "domain": "subspec",
+  "order": 26,
+  "title": "Onco-anaesthesia",
+  "priority": "must",
+  "summary": "Know how cancer treatment changes anaesthetic risk, what the randomised evidence says about anaesthetic technique and recurrence, how to run a head and neck free-flap case, and why cancer surgery is a defining workload for a department in North-East India.",
+  "highYield": [
+    "**Bleomycin**: pulmonary toxicity in roughly a tenth of patients; risk rises with cumulative dose above about 400 units, age, renal impairment, chest radiotherapy and smoking. Use the lowest FiO2 that keeps saturation acceptable and avoid fluid overload.",
+    "**Anthracyclines** (doxorubicin): dose-dependent cardiomyopathy, risk rising steeply above a cumulative 400-450 mg/m2 and with mediastinal radiotherapy or trastuzumab; get an echocardiogram.",
+    "**Immune checkpoint inhibitors**: immune-related adverse events in any organ. For anaesthesia the important ones are hypophysitis and adrenal insufficiency, thyroid dysfunction, new diabetes with ketoacidosis, pneumonitis, myocarditis and a myasthenia-like syndrome.",
+    "Other must-knows: cisplatin (renal, magnesium loss, neuropathy), vincristine (peripheral and autonomic neuropathy, SIADH), cyclophosphamide (reduced plasma cholinesterase), methotrexate (interaction with nitrous oxide), 5-fluorouracil (coronary spasm), bevacizumab (bleeding, poor wound healing, hypertension).",
+    "Neck radiotherapy gives a fixed, woody neck with trismus and a difficult front of neck; mediastinal radiotherapy causes coronary, valvular, pericardial and conduction disease years later.",
+    "Anaesthesia and recurrence: the large randomised trials are negative. Sessler (Lancet 2019, n=2108): paravertebral block with propofol versus sevoflurane with opioid for breast cancer, recurrence 10% in both arms.",
+    "**GA-CARES** (Anesthesiology 2026, n=1763, aggressive cancers): propofol maintenance did not improve survival over volatile anaesthesia, with a signal towards worse outcome in the per-protocol analysis.",
+    "Choose the anaesthetic for analgesia, recovery and early return to intended oncological therapy, not for a supposed anti-cancer effect.",
+    "Free flap: flow follows Hagen-Poiseuille. Keep the patient warm, full, pain-free, with a normal blood pressure and a haematocrit around 30-35%. Vasopressors in modest doses are not contraindicated.",
+    "NCRP data: the North-East has India's highest cancer incidence. East Khasi Hills has the country's highest oesophageal cancer rate (age-adjusted about 75 per 100,000 men and 34 per 100,000 women); Aizawl leads for stomach cancer in men."
+  ],
+  "deep": [
+    {
+      "h": "Chemotherapy: what the anaesthesiologist must look for",
+      "table": {
+        "head": ["Drug or class", "Toxicity relevant to anaesthesia", "Perioperative action"],
+        "rows": [
+          ["Bleomycin (germ cell tumours, lymphoma)", "Interstitial pneumonitis progressing to fibrosis; risk persists long after treatment", "Ask about dyspnoea and dry cough; spirometry and DLCO; lowest effective FiO2; restrictive fluids; avoid lung over-distension"],
+          ["Anthracyclines (doxorubicin, daunorubicin, epirubicin)", "Acute arrhythmia and myopericarditis; early and late dilated cardiomyopathy", "Cumulative dose, exercise tolerance, ECG, echocardiogram; treat as heart failure if EF is reduced"],
+          ["Trastuzumab", "Reversible fall in ejection fraction, worse after anthracyclines", "Recent echo"],
+          ["Platinum agents (cisplatin, carboplatin, oxaliplatin)", "Nephrotoxicity, hypomagnesaemia, peripheral neuropathy, ototoxicity; oxaliplatin cold-induced dysaesthesia and laryngospasm sensation", "Renal function, magnesium; document neuropathy before regional anaesthesia; avoid nephrotoxins"],
+          ["Vinca alkaloids (vincristine)", "Peripheral and autonomic neuropathy, SIADH, ileus", "Document deficits; expect haemodynamic lability; sodium"],
+          ["Taxanes", "Peripheral neuropathy, hypersensitivity, bradycardia", "Document neuropathy"],
+          ["Cyclophosphamide, ifosfamide", "Reduced plasma cholinesterase, haemorrhagic cystitis, SIADH, cardiotoxicity at high dose", "Possible prolonged suxamethonium or mivacurium effect"],
+          ["Methotrexate", "Hepatic and renal toxicity, mucositis, pneumonitis", "Avoid nitrous oxide (folate pathway); avoid NSAIDs around high-dose therapy"],
+          ["5-Fluorouracil, capecitabine", "Coronary vasospasm, cardiomyopathy, mucositis", "ECG; history of chest pain on treatment"],
+          ["Bevacizumab and other anti-VEGF agents", "Hypertension, bleeding, thrombosis, impaired wound healing, bowel perforation", "Usually stopped several weeks before elective surgery"],
+          ["Immune checkpoint inhibitors (nivolumab, pembrolizumab, ipilimumab)", "Endocrinopathies, pneumonitis, colitis, hepatitis, myocarditis, neuromuscular syndromes", "Thyroid function, cortisol if symptomatic or on steroids, glucose, electrolytes, ECG and troponin if any cardiac symptoms; steroid cover for those on treatment for adverse events"]
+        ]
+      },
+      "list": [
+        "Common to most regimens: myelosuppression (check counts; neutropenia affects timing and asepsis; thrombocytopenia affects neuraxial blocks), mucositis, nausea, malnutrition, venous thrombosis and difficult venous access with indwelling ports.",
+        "Timing: surgery is usually planned several weeks after the last cycle to allow marrow recovery.",
+        "Steroids within chemotherapy regimens and for brain or spinal metastases: consider supplementation.",
+        "Tumour lysis syndrome (hyperkalaemia, hyperphosphataemia, hypocalcaemia, hyperuricaemia, renal failure) can be triggered by steroids including dexamethasone in high-burden haematological malignancy."
+      ]
+    },
+    {
+      "h": "Bleomycin and oxygen: the controversy",
+      "p": [
+        "The warning comes from a small series in the 1970s (Goldiner) in which bleomycin-treated patients given high inspired oxygen and generous fluids developed fatal respiratory failure. A much larger later series from a cancer centre (Donat and Levy) found no association with FiO2 and identified transfusion, fluid balance and pre-existing lung function as the predictors. Animal data support synergy between bleomycin and hyperoxia."
+      ],
+      "list": [
+        "A sensible position: oxygen is not forbidden, but there is no reason to give more than needed. Titrate FiO2 to a saturation of about 90-94%; many aim to stay at or below 0.3-0.4 when that is achievable.",
+        "Pre-oxygenation before induction and 100% oxygen in an emergency are not withheld: hypoxia is always worse.",
+        "Equal attention to conservative fluids, colloid or blood only as required, lung-protective ventilation with PEEP, and good analgesia to avoid post-operative hypoxaemia.",
+        "Risk is highest with recent treatment, high cumulative dose, renal impairment, existing lung changes and major thoracic or retroperitoneal surgery (for example node dissection for testicular cancer).",
+        "Warn recovery and ward staff; write the oxygen target on the chart."
+      ]
+    },
+    {
+      "h": "Radiotherapy and tumour effects",
+      "list": [
+        "Head and neck radiotherapy: fibrosis with limited mouth opening and neck extension, a non-compliant submandibular space (poor laryngoscopic view even with a videolaryngoscope), friable mucosa, glottic and epiglottic oedema, osteoradionecrosis of the mandible, difficult mask ventilation and a difficult cricothyroid membrane. Late effects are hypothyroidism, carotid stenosis and baroreflex failure.",
+        "Thoracic radiotherapy: pneumonitis at 1-6 months and later fibrosis; accelerated coronary disease, valve fibrosis, constrictive pericarditis, cardiomyopathy and conduction block, often decades later (Hodgkin lymphoma and breast cancer survivors).",
+        "Direct tumour effects: airway obstruction, superior vena cava obstruction, pericardial and pleural effusions, raised intracranial pressure, spinal cord compression, bowel obstruction.",
+        "Paraneoplastic: SIADH and Lambert-Eaton syndrome with small cell lung cancer (sensitivity to both depolarising and non-depolarising relaxants), hypercalcaemia, ectopic ACTH, carcinoid syndrome.",
+        "General: anaemia, hypoalbuminaemia, cachexia and sarcopenia, hypercoagulability, chronic pain with opioid tolerance, anxiety and depression.",
+        "Prehabilitation (exercise, nutrition, anaemia correction, smoking and alcohol cessation, psychological support) in the window between diagnosis and surgery is now part of enhanced recovery pathways."
+      ]
+    },
+    {
+      "h": "Anaesthetic technique and cancer recurrence",
+      "p": [
+        "The hypothesis is that the perioperative period is a window of vulnerability: surgery sheds tumour cells and the stress response, volatile agents, opioids, hypothermia, transfusion and pain suppress cell-mediated immunity (especially natural killer cell function) and promote angiogenesis, whereas propofol, regional anaesthesia, amide local anaesthetics and NSAIDs might be protective. Laboratory work and retrospective studies, notably Wigmore (Anesthesiology 2016), suggested better survival with propofol-based anaesthesia. Randomised trials have not confirmed this."
+      ],
+      "table": {
+        "head": ["Trial", "Comparison", "Result"],
+        "rows": [
+          ["Sessler et al., Lancet 2019 (n=2108, breast cancer)", "Paravertebral block plus propofol vs sevoflurane plus opioid", "Recurrence 10% vs 10%; no difference in persistent pain"],
+          ["Du et al., Anesthesiology 2021 (elderly, major thoracic and abdominal cancer surgery)", "Combined epidural-general vs general anaesthesia", "No difference in long-term overall or cancer-specific survival"],
+          ["Xu et al., Anesthesiology 2021 (lung cancer, thoracoscopic resection)", "Combined epidural-general vs general", "No difference in recurrence-free survival"],
+          ["MASTER trial follow-up (Myles, BMJ 2011)", "Epidural vs systemic opioid after major abdominal cancer surgery", "No difference in cancer-free survival"],
+          ["GA-CARES, Anesthesiology 2026 (n=1763, aggressive cancers: pancreas, oesophagus, lung, stomach, bile duct, liver, bladder, peritoneal)", "Propofol vs volatile maintenance", "No survival benefit from propofol; per-protocol analysis favoured volatile"]
+        ]
+      },
+      "list": [
+        "A 2026 meta-analysis of randomised trials in Anaesthesia addresses propofol versus volatile anaesthesia across cancer types; read its conclusion before the interview.",
+        "Trials of intravenous lidocaine and of other combinations (for example the VAPOR-C programme) were designed to answer remaining questions; check whether results have been reported.",
+        "Opioids: no clinical evidence that opioid-sparing or opioid-free anaesthesia improves oncological outcome.",
+        "What is supported: avoid unnecessary allogeneic transfusion, maintain normothermia, control pain, minimise complications. Complications delay adjuvant therapy, and 'return to intended oncologic therapy' is the outcome anaesthetic care can realistically influence.",
+        "Perioperative dexamethasone has not been shown to worsen cancer outcomes; its interaction with checkpoint inhibitor efficacy is unresolved."
+      ]
+    },
+    {
+      "h": "Head and neck cancer surgery with free-flap reconstruction",
+      "list": [
+        "Patients: tobacco and alcohol users with chronic lung and heart disease, malnutrition, and often previous radiotherapy. In India, oral cavity cancer related to smokeless tobacco and areca nut is the commonest head and neck cancer, frequently with submucous fibrosis and severe trismus.",
+        "Airway: review nasendoscopy and imaging with the surgeon. Options are awake tracheal intubation (fibreoptic or videolaryngoscopic, usually nasal), awake tracheostomy under local anaesthesia for obstructing laryngeal or tongue base tumours, or asleep techniques when assessment is reassuring. Have a front-of-neck plan and remember that the cricothyroid membrane may be involved or irradiated.",
+        "After resection the airway is altered by flap bulk and oedema: elective tracheostomy, or overnight ventilation with delayed extubation over an exchange catheter, is decided jointly.",
+        "Conduct: 8-12 hours of surgery. Arterial line, large-bore access, urinary catheter, core and peripheral temperature, pressure area care, eye protection, thromboprophylaxis and repeated doses of antibiotics.",
+        "Flap physiology: the transferred tissue is denervated and has no lymphatic drainage; flow depends on perfusion pressure, vessel radius (fourth power) and viscosity. Vasospasm of the pedicle or recipient vessels is provoked by cold, pain, hypovolaemia, handling and hypocapnia.",
+        "Targets: normothermia with a small core-peripheral gradient; euvolaemia guided by stroke volume monitoring, avoiding the crystalloid excess that causes flap oedema; systolic pressure above about 100 mmHg or MAP within 20% of baseline; haematocrit around 30-35%; normocapnia; good analgesia.",
+        "Vasopressors: the old prohibition is not supported. Observational studies and small trials have not shown worse flap survival with judicious phenylephrine or noradrenaline used to maintain pressure in a euvolaemic patient; uncorrected hypotension is more harmful than a modest pressor dose.",
+        "Technique: volatile or propofol-remifentanil; avoid nitrous oxide for long cases; smooth emergence without coughing or hypertension (bleeding under the flap); dexmedetomidine is useful.",
+        "Post-operative: flap monitoring hourly (colour, turgor, capillary refill, temperature, Doppler); a pale, cool flap suggests arterial insufficiency and a congested, blue flap venous obstruction, and both need immediate re-exploration. Keep the neck free of tight ties. Anticipate alcohol withdrawal and delirium; start enteral nutrition early.",
+        "The ERAS Society consensus for major head and neck surgery with free-flap reconstruction (2017) covers nutrition, tracheostomy care, goal-directed fluids, multimodal analgesia and early mobilisation."
+      ]
+    },
+    {
+      "h": "Why this matters in North-East India",
+      "p": [
+        "The ICMR National Cancer Registry Programme report on the North-East Region (2021, registry data for 2012-2016) and the accompanying analysis in the Indian Journal of Medical Research show that the region has the highest cancer incidence in the country. Aizawl district recorded the highest age-adjusted incidence among men and Papumpare district among women. The pattern is distinctive: cancers of the oesophagus, stomach, hypopharynx, lung and liver are far commoner than elsewhere in India."
+      ],
+      "list": [
+        "Oesophagus: East Khasi Hills district of Meghalaya has the highest rates in India, with an age-adjusted incidence of 75.4 per 100,000 in men and 33.6 in women; Meghalaya state as a whole ranks second.",
+        "Stomach: Aizawl district leads in men (44.2 per 100,000) and Papumpare in women (27.1).",
+        "Drivers: very high tobacco use (smoked and smokeless), areca nut and betel quid chewing (kwai in Meghalaya), alcohol, smoked and fermented foods, and Helicobacter pylori; tobacco-related sites account for a large share of cancers in men.",
+        "Late presentation and travel outside the region for treatment are documented problems, with low five-year survival for several sites.",
+        "Implications for an anaesthesia department in Shillong: a steady load of oesophagectomy with one-lung ventilation; gastric and head and neck resections with difficult airways and free flaps; malnourished, anaemic patients needing prehabilitation; post-chemoradiation physiology; and a large need for cancer pain and palliative care services, including oral morphine availability.",
+        "Faculty opportunities: enhanced recovery pathways for oesophagectomy, an awake intubation and head and neck airway programme, a pain and palliative care clinic, and registry-linked outcome research on a population that is under-represented in the literature."
+      ]
+    }
+  ],
+  "pearls": [
+    "Ask every cancer patient three questions: which drugs and how much, when was the last cycle, and was the chest or neck irradiated.",
+    "A patient on a checkpoint inhibitor who is hypotensive and hyponatraemic has adrenal insufficiency until proven otherwise.",
+    "Bleomycin: the fluid chart matters as much as the oxygen analyser.",
+    "On recurrence, the confident answer is that no anaesthetic technique has been shown in randomised trials to alter cancer outcome.",
+    "For a free flap, the first-line 'vasodilator' is warmth, volume and analgesia.",
+    "An irradiated neck is a predicted difficult airway even when mouth opening looks adequate."
+  ],
+  "guidelines": [
+    { "name": "ICMR-NCDIR: Profile of Cancer and Related Health Indicators in the North East Region of India", "year": "2021", "url": "https://ncdirindia.org/All_Reports/NorthEast2021/resources/NE_Complete.pdf" },
+    { "name": "Cancer scenario in North-East India and need for an appropriate research agenda (Indian Journal of Medical Research)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8715693/" },
+    { "name": "Sessler et al. Recurrence of breast cancer after regional or general anaesthesia: a randomised controlled trial (Lancet)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/31645288/" },
+    { "name": "GA-CARES randomised trial: Anesthesia Type during Cancer Surgery (Anesthesiology)", "year": "2026", "url": "https://pubmed.ncbi.nlm.nih.gov/41363871/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia and cancer recurrence: what is the evidence", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+cancer+recurrence+evidence+lecture", "kind": "search" },
+    { "title": "Anaesthesia for head and neck free flap surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+head+neck+free+flap+surgery", "kind": "search" },
+    { "title": "Chemotherapy and anaesthesia implications", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=chemotherapy+anaesthetic+implications+bleomycin+anthracycline", "kind": "search" }
+  ],
+  "reading": [
+    "Stoelting's Anesthesia and Co-Existing Disease: chapter on cancer",
+    "Miller's Anesthesia: sections on perioperative care of the cancer patient within preoperative evaluation",
+    "ICMR-NCDIR North East Region cancer profile report 2021 (free PDF)",
+    "Impact of propofol-based vs volatile-based anaesthesia on survival and recurrence after cancer surgery: systematic review and meta-analysis of randomised trials. Anaesthesia 2026",
+    "BJA Education articles on chemotherapy and anaesthesia, immune checkpoint inhibitors, and anaesthesia for free-flap surgery",
+    "Dort JC et al. Optimal perioperative care in major head and neck cancer surgery with free flap reconstruction: ERAS Society consensus. JAMA Otolaryngology 2017"
+  ],
+  "questions": [
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Does the choice of anaesthetic affect cancer recurrence? Should we be using TIVA for all cancer surgery?",
+      "framework": "Hypothesis, the retrospective signal, the randomised trials by name, a committed conclusion and what does matter.",
+      "answer": [
+        "The hypothesis is plausible: surgery and the stress response suppress natural killer cell function, and in the laboratory volatile agents and opioids appear pro-tumour while propofol and local anaesthetics appear protective.",
+        "Retrospective studies, the best known from Wigmore in 2016, reported better survival with propofol-based anaesthesia.",
+        "Randomised trials have not borne this out. Sessler's Lancet trial of over two thousand women with breast cancer found identical recurrence, 10% in each group, with paravertebral-propofol and sevoflurane-opioid anaesthesia.",
+        "Trials of epidural-general versus general anaesthesia in major abdominal, thoracic and lung cancer surgery showed no survival difference.",
+        "GA-CARES, published in 2026 in nearly 1800 patients with aggressive cancers, found no benefit from propofol over volatile maintenance and, if anything, a signal in the other direction.",
+        "So my answer is no: I would not mandate TIVA for cancer surgery on oncological grounds.",
+        "I choose the technique on analgesia, nausea, recovery and the patient's comorbidity, and I concentrate on what is supported: avoiding transfusion and hypothermia, good pain control and few complications, so adjuvant therapy starts on time."
+      ],
+      "pitfalls": [
+        "Quoting only retrospective data.",
+        "Hedging without a conclusion.",
+        "Not knowing a single randomised trial."
+      ],
+      "followups": [
+        "Why might retrospective studies have been misleading?",
+        "What about intravenous lidocaine or opioid-free anaesthesia?",
+        "What is 'return to intended oncologic therapy'?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 26-year-old man who completed bleomycin, etoposide and cisplatin for testicular cancer six weeks ago is listed for retroperitoneal lymph node dissection. What are your concerns and how will you manage oxygen and fluids?",
+      "framework": "Each drug's toxicity, assessment, intraoperative strategy for oxygen and fluid with the evidence, post-operative care.",
+      "answer": [
+        "Bleomycin can cause pneumonitis and fibrosis; cisplatin causes renal impairment, magnesium wasting and neuropathy; all three cause marrow suppression.",
+        "I ask about cough and breathlessness, total bleomycin dose and renal function, examine the chest, and review spirometry, DLCO, blood count, creatinine and magnesium.",
+        "The surgery is long with large fluid shifts, which is exactly the setting where bleomycin lung injury has been reported.",
+        "On oxygen, the original report blamed high FiO2 while a later larger series blamed fluid and transfusion; I take both seriously.",
+        "I pre-oxygenate normally, then titrate FiO2 to a saturation of about 92-94%, which usually means 0.3 or less, and I would give 100% without hesitation if he became hypoxic.",
+        "I ventilate protectively with PEEP, keep fluids conservative using stroke volume guidance and a vasopressor for hypotension, and avoid unnecessary transfusion.",
+        "Analgesia with a thoracic epidural or fascial plane blocks helps him breathe and clear secretions afterwards.",
+        "I write the oxygen target on the post-operative chart and avoid nephrotoxic drugs."
+      ],
+      "pitfalls": [
+        "Refusing pre-oxygenation or tolerating hypoxia.",
+        "Focusing on FiO2 and ignoring fluid balance.",
+        "Forgetting cisplatin."
+      ],
+      "followups": [
+        "What are the risk factors for bleomycin lung toxicity?",
+        "For how long after bleomycin does the risk persist?",
+        "How would you treat post-operative respiratory failure in this patient?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 52-year-old tobacco chewer with carcinoma of the buccal mucosa, mouth opening of one finger, and previous radiotherapy to the neck is posted for composite resection with a free fibula flap. Outline your anaesthetic plan.",
+      "framework": "Airway plan with back-up, conduct for a long case, flap-specific physiology, emergence and post-operative airway and flap care.",
+      "answer": [
+        "The airway is the first problem: trismus from tumour or fibrosis with an irradiated neck predicts difficult laryngoscopy, mask ventilation and front-of-neck access.",
+        "I plan awake nasal fibreoptic intubation with topical anaesthesia and minimal sedation, after reviewing imaging and nasendoscopy; the surgeon is present and ready for tracheostomy under local anaesthesia as the back-up.",
+        "I set up for a long operation: arterial line, two large cannulae away from the fibula donor leg, urinary catheter, temperature monitoring, warming, careful padding and thromboprophylaxis.",
+        "For the flap I aim for normothermia, euvolaemia guided by stroke volume monitoring, a blood pressure close to his baseline, haematocrit around 30%, normocapnia and good analgesia.",
+        "If he is hypotensive despite adequate filling I use a low-dose vasopressor infusion and tell the surgeon, rather than giving litres of crystalloid.",
+        "I plan with the surgeon whether he has an elective tracheostomy, which is usual after this resection.",
+        "Emergence is smooth, avoiding coughing and hypertension; he goes to a monitored bed with hourly flap checks.",
+        "I anticipate alcohol or nicotine withdrawal, start feeding early and use multimodal analgesia including a block for the donor leg."
+      ],
+      "pitfalls": [
+        "Intravenous induction with a relaxant in a patient with one-finger mouth opening.",
+        "Flooding the patient with fluid to avoid vasopressors.",
+        "No plan for the post-operative airway."
+      ],
+      "followups": [
+        "How would you recognise a failing flap?",
+        "What is your evidence on vasopressors in free-flap surgery?",
+        "How do you topicalise the airway for awake intubation?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with metastatic melanoma on pembrolizumab needs a laparotomy for bowel obstruction. What is special about this patient?",
+      "framework": "Mechanism, list of immune-related adverse events by importance to anaesthesia, pre-operative checks, perioperative steroid questions.",
+      "answer": [
+        "Pembrolizumab blocks the PD-1 checkpoint, releasing T cells against the tumour but also against normal tissues, so immune-related adverse events can affect any organ at any time, even months after stopping.",
+        "The endocrine ones matter most to me: hypophysitis with secondary adrenal insufficiency, primary adrenalitis, thyroiditis with hypo- or hyperthyroidism, and new insulin-dependent diabetes presenting as ketoacidosis.",
+        "Pneumonitis reduces respiratory reserve; myocarditis is rare but often fatal and may present as arrhythmia or heart failure; there are myasthenia-like and neuropathic syndromes.",
+        "Colitis itself may be the cause of the abdominal presentation, and hepatitis and nephritis affect drug handling.",
+        "Pre-operatively I check electrolytes, glucose, thyroid function, liver and renal function, an ECG and troponin if there are any cardiac symptoms, and a random cortisol if he is hypotensive, hyponatraemic or fatigued.",
+        "If he is on steroids for an adverse event I continue and supplement them; if adrenal insufficiency is suspected in an emergency I give hydrocortisone without waiting.",
+        "I use neuromuscular monitoring and plan for post-operative high-dependency care; I inform his oncologist."
+      ],
+      "pitfalls": [
+        "Treating a checkpoint inhibitor like conventional chemotherapy and looking only at the blood count.",
+        "Missing adrenal insufficiency."
+      ],
+      "followups": [
+        "Would you avoid dexamethasone for nausea prophylaxis in this patient?",
+        "How does this differ from the toxicity of anthracyclines?",
+        "How is checkpoint inhibitor myocarditis treated?"
+      ]
+    },
+    {
+      "type": "personal",
+      "difficulty": 2,
+      "q": "This institute serves a region with a very high cancer burden. What would you, as an anaesthesiologist, contribute to cancer care here?",
+      "framework": "Show you know the local data, then offer concrete, achievable contributions in clinical service, teaching and research.",
+      "answer": [
+        "The NCRP data show the North-East has the highest cancer incidence in India, and East Khasi Hills has the country's highest oesophageal cancer rate, with stomach, hypopharyngeal and lung cancers also far above the national pattern.",
+        "These are tobacco-, areca nut- and alcohol-related cancers in patients who often present late and malnourished, so the anaesthetic workload is high-risk upper gastrointestinal, thoracic and head and neck surgery.",
+        "Clinically I would work on a pre-anaesthetic and prehabilitation clinic for cancer patients, an enhanced recovery pathway for oesophagectomy and gastrectomy, and a regional analgesia service to support it.",
+        "I would develop the difficult airway service for head and neck cancer, with awake intubation training for residents.",
+        "Because many patients are beyond cure, I would strengthen the pain and palliative care clinic, including access to oral morphine and nerve blocks for upper abdominal cancer pain.",
+        "For teaching I would bring onco-anaesthesia topics into the postgraduate programme and run workshops with surgical oncology.",
+        "For research, I would start with prospective audits of perioperative outcomes in oesophageal cancer surgery here, linked to the registry, which would be publishable and directly useful to the region."
+      ],
+      "pitfalls": [
+        "Generic answer with no local data.",
+        "Promising services that depend on equipment the institute does not have, without a plan."
+      ],
+      "followups": [
+        "What are the main risk factors for oesophageal cancer in Meghalaya?",
+        "How would you set up a palliative care service?",
+        "What research question would you ask first?"
+      ]
+    }
+  ]
+}

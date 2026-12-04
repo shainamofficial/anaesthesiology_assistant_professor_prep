@@ -1,0 +1,272 @@
+{
+  "id": "clinical-neuro-muscular-disease",
+  "domain": "clinical",
+  "order": 11,
+  "title": "Neurological and neuromuscular disease",
+  "priority": "must",
+  "summary": "For each condition know the altered response to neuromuscular blockers, the drugs that must be continued or avoided, the respiratory and autonomic risks, whether regional anaesthesia is acceptable, and how long to wait after a stroke before elective surgery.",
+  "highYield": [
+    "**Myasthenia gravis**: antibodies to the postsynaptic acetylcholine receptor (or MuSK). **Resistant to suxamethonium** (need about 1.5 to 2 mg/kg) and **very sensitive to non-depolarising blockers** (use a tenth to a fifth of the usual dose, or avoid). Rocuronium with sugammadex and quantitative monitoring is now the favoured approach.",
+    "**Lambert-Eaton syndrome**: presynaptic calcium channel antibodies; sensitive to both suxamethonium and non-depolarisers; associated with small cell lung cancer.",
+    "**Duchenne and Becker dystrophy**: suxamethonium is contraindicated (hyperkalaemic arrest, rhabdomyolysis). Volatile agents can cause anaesthesia-induced rhabdomyolysis; this is not true malignant hyperthermia. Use TIVA and a 'clean' machine. Cardiomyopathy and respiratory failure determine risk.",
+    "**Myotonic dystrophy**: suxamethonium and neostigmine can precipitate myotonia; extreme sensitivity to sedatives and opioids; cardiac conduction defects; keep warm.",
+    "**Suxamethonium hyperkalaemia from receptor up-regulation**: denervation (spinal cord injury, stroke, GBS), burns, prolonged immobility and critical illness; risk begins about 48 to 72 hours after the insult.",
+    "**Parkinson's disease**: never miss levodopa doses (give until induction and restart at once, by nasogastric tube if needed). Avoid dopamine antagonists: metoclopramide, prochlorperazine, droperidol, haloperidol. Domperidone and ondansetron are acceptable.",
+    "**Epilepsy**: continue antiepileptics; enzyme inducers (phenytoin, carbamazepine, phenobarbital) cause resistance to aminosteroid relaxants and opioids. Avoid pethidine, tramadol and high-dose or rapid sevoflurane with hyperventilation.",
+    "**Multiple sclerosis**: relapses are linked to stress, infection and fever; avoid hyperthermia. Neuraxial block is not contraindicated; epidural or low-dose spinal after counselling.",
+    "**Autonomic dysreflexia**: lesions at or above T6, after spinal shock has resolved; stimulus below the lesion (bladder, bowel, surgery, labour) causes severe hypertension with reflex bradycardia. Prevent with spinal or deep general anaesthesia.",
+    "**Elective surgery after stroke**: risk of perioperative stroke and cardiovascular events is highest in the first 3 months; AHA/ASA 2021 advised deferring at least 6 months where possible, and ACC/AHA 2024 accepts a minimum of 3 months."
+  ],
+  "deep": [
+    {
+      "h": "Myasthenia gravis and Lambert-Eaton syndrome",
+      "p": [
+        "Myasthenia gravis is an autoimmune disease with fatigable weakness of ocular, bulbar, limb and respiratory muscles. About 85% of generalised cases have acetylcholine receptor antibodies; MuSK-positive disease has prominent bulbar weakness and responds poorly to anticholinesterases. Thymic hyperplasia or thymoma is common. Severity is graded by the MGFA classification (class I ocular only, II mild, III moderate, IV severe generalised, each subdivided a for limb-predominant and b for bulbar-predominant, and V requiring intubation); the older Osserman classification is still quoted in vivas."
+      ],
+      "list": [
+        "**Preoperative**: optimise with the neurologist; surgery in a stable phase (the 2020 international consensus guidance stresses that thymectomy is elective and should be done when the patient is stable). Assess bulbar function (swallowing, voice, secretions) and respiratory reserve (vital capacity, breath count). Plasma exchange or intravenous immunoglobulin before surgery for poorly controlled or bulbar disease. Continue pyridostigmine on the morning of surgery in most patients (some omit it in mild disease to reduce secretions and interactions); continue steroids with supplementation and other immunosuppressants.",
+        "**Predictors of postoperative ventilation (Leventhal criteria, for trans-sternal thymectomy)**: disease duration over 6 years, chronic respiratory disease, pyridostigmine dose above 750 mg per day, and vital capacity under 2.9 L. Validity is limited for modern minimally invasive thymectomy; bulbar symptoms, recent crisis and MGFA class are better guides.",
+        "**Neuromuscular blockers**: fewer functional receptors means non-depolarisers are potentiated; many cases can be done without any relaxant using propofol, remifentanil and volatile. If needed, rocuronium in small titrated doses with quantitative monitoring (baseline train-of-four before the drug; orbicularis oculi may overestimate block) and sugammadex reversal. Neostigmine in a patient already on pyridostigmine gives unpredictable reversal and risks cholinergic crisis. Suxamethonium needs a larger dose, but its action may be prolonged because pyridostigmine inhibits plasma cholinesterase.",
+        "**Drugs that worsen myasthenia**: aminoglycosides, fluoroquinolones, macrolides, magnesium, beta-blockers, calcium-channel blockers, quinine, procainamide, and high doses of local anaesthetics; volatile agents have a relaxant effect that is useful.",
+        "**Regional anaesthesia**: preferred where possible; avoid high blocks that weaken respiratory muscles; amide local anaesthetics preferred as ester metabolism is slowed by anticholinesterases.",
+        "**Postoperative**: extubate when awake with documented strength and train-of-four ratio 0.9 or more; restart pyridostigmine (intravenous neostigmine equivalent is about 1 mg for 30 mg of oral pyridostigmine); good analgesia with opioid sparing; HDU. Distinguish **myasthenic crisis** (too little treatment, infection, surgery; weakness without cholinergic signs) from **cholinergic crisis** (excess anticholinesterase; salivation, lacrimation, miosis, bradycardia, bronchorrhoea, fasciculation). Both are managed first with ventilatory support; the edrophonium test is rarely used now.",
+        "**Pregnancy and the neonate**: transient neonatal myasthenia in 10 to 20% of babies; avoid magnesium for pre-eclampsia.",
+        "**Lambert-Eaton**: proximal weakness that improves briefly with exertion, autonomic dysfunction, reduced reflexes; treated with 3,4-diaminopyridine; sensitive to all relaxants; anticholinesterase reversal is unreliable."
+      ]
+    },
+    {
+      "h": "Muscular dystrophies, myotonias and malignant hyperthermia links",
+      "table": {
+        "head": ["Condition", "Key risks", "Avoid", "Preferred"],
+        "rows": [
+          ["Duchenne / Becker dystrophy (dystrophin, X-linked)", "Dilated cardiomyopathy and arrhythmia, restrictive lung defect, scoliosis, weak cough, delayed gastric emptying, large tongue; steroid therapy", "Suxamethonium (absolute); volatile agents where possible (rhabdomyolysis with hyperkalaemia)", "TIVA, non-depolarisers in reduced dose with monitoring, sugammadex, regional techniques, planned non-invasive ventilation and cough assist after extubation"],
+          ["Myotonic dystrophy type 1 (DMPK, autosomal dominant)", "Conduction block and sudden death, cardiomyopathy, bulbar weakness and aspiration, central sleep apnoea, sensitivity to depressants, uterine atony", "Suxamethonium (generalised myotonia, masseter spasm), neostigmine, hypothermia and shivering, potassium loads", "Short-acting agents in reduced doses, regional anaesthesia, warming, pacing available; note that relaxants and regional block do not abolish a myotonic contraction"],
+          ["Central core disease, King-Denborough, other RYR1 myopathies", "True malignant hyperthermia susceptibility", "Volatile agents and suxamethonium", "Trigger-free anaesthetic, prepared machine, dantrolene available"],
+          ["Mitochondrial myopathies", "Lactic acidosis, cardiomyopathy, sensitivity to depressants", "Prolonged fasting; prolonged high-dose propofol infusion (propofol infusion syndrome risk)", "Glucose-containing fluids, normothermia, short propofol exposure is generally tolerated"],
+          ["Periodic paralyses", "Attacks with potassium shifts", "Hypokalaemic type: glucose loads, hypothermia, beta-agonists. Hyperkalaemic type: potassium, suxamethonium, fasting", "Monitor potassium, keep warm"]
+        ]
+      },
+      "p": [
+        "The distinction to make in a viva: the hyperkalaemic cardiac arrest in a child with undiagnosed Duchenne dystrophy after suxamethonium or a volatile agent is acute rhabdomyolysis of fragile muscle membrane, not malignant hyperthermia. It is treated as hyperkalaemia (calcium, insulin with glucose, bicarbonate, hyperventilation, prolonged resuscitation), not primarily with dantrolene. This is why suxamethonium is avoided for elective use in young boys."
+      ]
+    },
+    {
+      "h": "Guillain-Barre syndrome, motor neurone disease and critical illness weakness",
+      "list": [
+        "**GBS**: acute inflammatory demyelinating polyneuropathy with ascending weakness, areflexia, and autonomic dysfunction (labile pressure, arrhythmias, exaggerated responses to induction agents, vasopressors and suction). Treated with intravenous immunoglobulin or plasma exchange.",
+        "Intubation thresholds: vital capacity below about 15 to 20 mL/kg, falling rapidly, bulbar failure, or maximum inspiratory pressure worse than about minus 30 cmH2O (the 20-30-40 rule).",
+        "Suxamethonium is contraindicated (hyperkalaemia) and this risk may persist after clinical recovery; non-depolarisers have exaggerated effect.",
+        "Regional anaesthesia has been used safely, including in obstetrics, but reports exist of worsening or onset of GBS after neuraxial block; discuss and document. Expect exaggerated hypotension.",
+        "**Motor neurone disease (ALS)**: bulbar weakness and aspiration, respiratory failure, sensitivity to non-depolarisers, suxamethonium contraindicated; common procedure is gastrostomy, best done with minimal sedation and non-invasive ventilation support.",
+        "**Critical illness polyneuropathy and myopathy**: weakness after sepsis and prolonged ventilation; avoid suxamethonium; reduce relaxant doses."
+      ]
+    },
+    {
+      "h": "Parkinson's disease and epilepsy",
+      "list": [
+        "**Parkinson's: the disease**: loss of dopaminergic neurons in the substantia nigra; rigidity, bradykinesia, tremor, postural instability; plus autonomic dysfunction (orthostatic hypotension, gastroparesis), dysphagia and sialorrhoea with aspiration risk, restrictive chest wall and upper airway dysfunction, depression and dementia.",
+        "**Drugs**: levodopa with a decarboxylase inhibitor (half-life 1 to 3 hours), dopamine agonists (ropinirole, pramipexole, rotigotine patch), MAO-B inhibitors (selegiline, rasagiline), COMT inhibitors, amantadine, apomorphine.",
+        "**Missed doses** cause rigidity that can impair ventilation and swallowing, and abrupt withdrawal can cause parkinsonism-hyperpyrexia syndrome, which resembles neuroleptic malignant syndrome. Schedule first on the list, give the usual dose with a sip of water before induction, and continue by nasogastric tube during long surgery or ileus. If the enteral route is unavailable, convert to a rotigotine transdermal patch or subcutaneous apomorphine (with domperidone) using a dose-conversion calculator with the neurologist.",
+        "**Avoid**: dopamine antagonists (metoclopramide, prochlorperazine, droperidol, haloperidol, promethazine). For PONV use ondansetron, dexamethasone, cyclizine or domperidone. For delirium use quetiapine or clozapine in low dose if a drug is required.",
+        "**MAO-B inhibitors** with pethidine can cause serotonin syndrome; avoid pethidine and be careful with tramadol and other serotonergic drugs.",
+        "**Anaesthetic agents**: propofol can cause or abolish dyskinesia; fentanyl and other opioids in high doses may cause rigidity; volatile agents are safe though hypotension is more likely; regional anaesthesia is advantageous (avoid sedation with antidopaminergic drugs), but tremor can interfere with monitoring and surgery.",
+        "**Deep brain stimulator**: identify device and settings; bipolar diathermy preferred, return pad away from the generator; turn the device off if monopolar diathermy near it is unavoidable, accepting return of symptoms; MRI only under conditional protocols; external defibrillation pads away from the generator.",
+        "**Epilepsy: assessment**: seizure type and frequency, last seizure, drugs and adherence, drug levels where relevant, side effects (hyponatraemia with carbamazepine and oxcarbazepine, platelet dysfunction and hepatotoxicity with valproate, gum hypertrophy with phenytoin).",
+        "**Continue antiepileptics** up to and after surgery; use intravenous formulations (levetiracetam, phenytoin, valproate, lacosamide) if nil by mouth for long.",
+        "**Pharmacokinetic interactions**: enzyme inducers shorten the action of rocuronium and vecuronium and increase opioid requirements; atracurium and cisatracurium are less affected. Valproate inhibits enzymes.",
+        "**Proconvulsant or EEG-activating drugs**: pethidine (norpethidine), tramadol, high-dose or rapid induction with sevoflurane especially with hyperventilation, enflurane, etomidate and methohexital (activate foci; myoclonus), alfentanil and remifentanil boluses (used deliberately to activate foci in epilepsy surgery), local anaesthetic toxicity, and laudanosine from atracurium (theoretical). Propofol, thiopental, benzodiazepines, isoflurane and desflurane are anticonvulsant at clinical doses. Avoid hypocapnia, hyponatraemia, hypoglycaemia and sleep deprivation.",
+        "**Seizure under anaesthesia** may show only as unexplained tachycardia, hypertension, rising end-tidal carbon dioxide and pupillary dilation in a paralysed patient. Postoperative seizure: airway and oxygen, lorazepam 0.1 mg/kg (maximum 4 mg) or midazolam, then a second-line agent; check glucose and sodium; consider non-epileptic causes."
+      ]
+    },
+    {
+      "h": "Multiple sclerosis and spinal cord injury",
+      "list": [
+        "**MS**: relapsing or progressive demyelination of the central nervous system. Assess baseline deficits and document them, respiratory and bulbar function, autonomic dysfunction, spasticity and contractures, and drugs (interferon, glatiramer, natalizumab, fingolimod which causes bradycardia, steroids, baclofen which must not be stopped abruptly).",
+        "Relapse triggers: infection, fever, emotional and surgical stress, and the postpartum period. A rise in body temperature of even 0.5 to 1 degree can worsen conduction block temporarily (Uhthoff phenomenon); monitor temperature and avoid overheating.",
+        "General anaesthesia has not been shown to alter the course. Suxamethonium should be avoided in patients with significant paresis or immobility (hyperkalaemia); responses to non-depolarisers are variable; monitor.",
+        "Neuraxial anaesthesia: older reports linked spinal anaesthesia with relapse, attributed to direct exposure of demyelinated cord to local anaesthetic; contemporary obstetric and surgical series do not show an increased relapse rate with epidural or spinal anaesthesia. Use the lowest effective concentration and dose, counsel the patient that relapses are common postpartum and after surgery regardless of technique, and document. Peripheral nerve blocks are acceptable.",
+        "**Acute spinal cord injury**: spinal shock (flaccidity and areflexia below the lesion for days to weeks) and neurogenic shock (hypotension with bradycardia in lesions above T6 from loss of sympathetic outflow); respiratory failure in cervical lesions (C3 to C5 phrenic); manual in-line stabilisation with videolaryngoscopy for intubation; MAP targets of 85 to 90 mmHg for the first days are widely practised on low-quality evidence; suxamethonium is safe only in the first 48 to 72 hours.",
+        "**Chronic spinal cord injury**: autonomic dysreflexia, spasticity, respiratory insufficiency, impaired thermoregulation, pressure sores, osteoporosis and fractures, recurrent urinary infection and renal impairment, deep vein thrombosis, latex allergy, chronic pain, baclofen pump.",
+        "**Autonomic dysreflexia**: mechanism is unopposed sympathetic spinal reflex activity below the lesion in response to a stimulus, causing vasoconstriction and severe hypertension; baroreceptor-mediated vagal bradycardia and vasodilatation above the lesion (flushing, sweating, nasal congestion, headache) cannot compensate. The higher and more complete the lesion, the greater the risk. Complications are intracranial haemorrhage, seizures, myocardial ischaemia and pulmonary oedema.",
+        "**Prevention and treatment**: anaesthesia is needed even though the patient feels nothing. Spinal anaesthesia reliably blocks the reflex and is ideal for urological procedures (a block height is difficult to test); epidural is less reliable for sacral segments; general anaesthesia must be deep. If it occurs: stop the stimulus (empty the bladder, check catheter, stop surgery), sit the patient up, deepen anaesthesia, and give a rapid short-acting vasodilator such as glyceryl trinitrate or nifedipine, or intravenous labetalol or hydralazine; expect hypotension once the stimulus stops.",
+        "**Labour** in women with lesions above T6: early epidural analgesia to prevent dysreflexia; distinguish from pre-eclampsia (dysreflexic hypertension coincides with contractions)."
+      ]
+    },
+    {
+      "h": "Cerebrovascular disease and timing of elective surgery after stroke",
+      "p": [
+        "A history of stroke is a strong predictor of perioperative stroke and of major cardiovascular events. The Danish nationwide cohort (Jørgensen et al., JAMA 2014) showed that the risk of major adverse cardiovascular events and death after non-cardiac surgery was greatly elevated when surgery was performed within 3 months of an ischaemic stroke and levelled off at about 9 months. A later US Medicare analysis found that the excess risk of perioperative stroke levelled off after about 90 days. The AHA/ASA 2021 scientific statement on perioperative neurological evaluation recommended deferring elective non-neurological surgery for at least 6 months after stroke, and possibly up to 9 months. The ACC/AHA 2024 perioperative guideline considers a delay of at least 3 months reasonable. Impaired cerebral autoregulation and vulnerable penumbra early after stroke, together with interruption of antithrombotic drugs, are the proposed mechanisms.",
+        "Urgent and cancer surgery proceed after weighing risks; the principle is individualised timing with meticulous haemodynamic control."
+      ],
+      "list": [
+        "Preoperative: establish the mechanism (large artery, cardioembolic, small vessel), residual deficit (document), swallow and aspiration risk, carotid imaging if indicated on neurological grounds, AF and anticoagulation plan, statin and antiplatelet continuation where bleeding risk allows.",
+        "Symptomatic carotid stenosis should be addressed before elective non-cardiac surgery; prophylactic revascularisation of asymptomatic stenosis before other surgery is not routinely indicated.",
+        "Intraoperative: avoid hypotension (keep MAP close to baseline; the autoregulation curve is right-shifted and may be absent in recently infarcted areas), avoid hypocapnia and hyperglycaemia, avoid severe anaemia, maintain normothermia. In POISE, perioperative metoprolol increased stroke through hypotension.",
+        "Suxamethonium: hyperkalaemia risk in hemiplegic patients from about a few days after the stroke; monitor neuromuscular block on the unaffected limb, as the paretic side is resistant to non-depolarisers and overestimates recovery.",
+        "Perioperative stroke: most are ischaemic and embolic, occur after the first day, and are often missed because of sedation and analgesia. Have a stroke pathway: rapid recognition (FAST-type screening in recovery), immediate CT and CT angiography, and discussion of mechanical thrombectomy, which is feasible after surgery when thrombolysis is contraindicated.",
+        "Covert (silent) perioperative stroke detected on MRI was found in about 7% of older patients in the NeuroVISION study and was associated with cognitive decline at one year."
+      ]
+    }
+  ],
+  "pearls": [
+    "Myasthenia: resistant to suxamethonium, sensitive to non-depolarisers. Lambert-Eaton: sensitive to both. Examiners ask this as a pair.",
+    "Duchenne hyperkalaemic arrest is rhabdomyolysis, not malignant hyperthermia; treat the potassium.",
+    "The most common harmful error in Parkinson's disease is a missed levodopa dose plus metoclopramide for nausea.",
+    "A paraplegic 'does not need anaesthesia' is wrong: without it a cystoscopy can cause a hypertensive stroke from dysreflexia.",
+    "Monitor the train-of-four on the normal arm in hemiplegia.",
+    "For stroke timing, give both figures with sources: 6 to 9 months (AHA/ASA 2021, Danish data) and at least 3 months (ACC/AHA 2024)."
+  ],
+  "guidelines": [
+    { "name": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 update (Neurology)", "year": "2021", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/" },
+    { "name": "AHA/ASA Scientific Statement: Perioperative neurological evaluation and management to lower the risk of acute stroke in patients undergoing noncardiac, nonneurological surgery", "year": "2021", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000968" },
+    { "name": "AHA/ACC multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery (cerebrovascular disease section)", "year": "2024", "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001285" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for myasthenia gravis", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+myasthenia+gravis+thymectomy+sugammadex", "kind": "search" },
+    { "title": "Autonomic dysreflexia and anaesthesia in spinal cord injury", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=autonomic+dysreflexia+anaesthesia+spinal+cord+injury", "kind": "search" },
+    { "title": "Anaesthesia for neuromuscular disorders: muscular dystrophy and myotonia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+neuromuscular+disorders+muscular+dystrophy+myotonic+dystrophy", "kind": "search" }
+  ],
+  "reading": [
+    "Stoelting's Anesthesia and Co-Existing Disease: chapters on diseases affecting the brain, spinal cord disorders, and skeletal and muscle diseases",
+    "Miller's Anesthesia: chapter on neuromuscular disorders including malignant hyperthermia and other genetic disorders",
+    "Cottrell and Patel's Neuroanesthesia: chapters on spinal cord injury and on perioperative stroke",
+    "Yao & Artusio's Anesthesiology: case on myasthenia gravis",
+    "BJA Education articles on myasthenia gravis, muscular dystrophies, Parkinson's disease, epilepsy, multiple sclerosis and chronic spinal cord injury",
+    "Jørgensen et al., Time elapsed after ischemic stroke and risk of adverse cardiovascular events and mortality following elective noncardiac surgery, JAMA 2014"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 32-year-old woman with generalised myasthenia gravis on pyridostigmine 60 mg four times daily and prednisolone 20 mg is scheduled for thoracoscopic thymectomy. How will you anaesthetise her and how will you decide about extubation?",
+      "framework": "Optimisation, drugs on the day, technique with emphasis on neuromuscular block strategy, lung isolation, extubation criteria and postoperative plan.",
+      "answer": [
+        "I confirm with her neurologist that she is in a stable phase; I assess bulbar symptoms, breathlessness, vital capacity and any recent crisis, and classify her by MGFA. If bulbar or respiratory function is poor I ask for intravenous immunoglobulin or plasma exchange first.",
+        "Day of surgery: she takes her pyridostigmine and prednisolone; I give hydrocortisone cover as she is on more than 5 mg; no sedative premedication; first on the list.",
+        "Induction with propofol and remifentanil. For double-lumen tube placement I either intubate without relaxant under deep propofol-remifentanil, or use a small dose of rocuronium, about 0.2 to 0.3 mg/kg, having recorded a baseline train-of-four with a quantitative monitor at the adductor pollicis.",
+        "Maintenance with sevoflurane or propofol and remifentanil; volatile agents give useful relaxation. No further relaxant unless needed, in small increments.",
+        "Analgesia with a paravertebral or erector spinae block and paracetamol to minimise opioid; I avoid aminoglycosides and magnesium.",
+        "Reversal with sugammadex to a train-of-four ratio above 0.9; I avoid neostigmine because she is already on an anticholinesterase.",
+        "Extubation in theatre if she is awake, has a sustained head lift and strong cough, adequate tidal volumes and a normal train-of-four; otherwise ventilation continues in ICU.",
+        "Postoperatively: HDU, pyridostigmine restarted orally or by nasogastric tube at the usual time, steroid continued, vital capacity and bulbar function monitored, and a low threshold for non-invasive ventilation.",
+        "I brief the team on distinguishing myasthenic from cholinergic crisis if she weakens."
+      ],
+      "pitfalls": [
+        "Standard intubating dose of a non-depolariser without monitoring.",
+        "Neostigmine reversal on top of pyridostigmine.",
+        "Omitting steroid cover."
+      ],
+      "followups": [
+        "What are the Leventhal criteria and are they still valid?",
+        "How do you differentiate myasthenic from cholinergic crisis?",
+        "Which antibiotics would you avoid?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 6-year-old boy having an inguinal hernia repair under sevoflurane receives suxamethonium for laryngospasm. Within two minutes he develops broad complex tachycardia and then cardiac arrest. What is the likely diagnosis and what do you do?",
+      "framework": "State the diagnosis, immediate treatment aimed at potassium, differentiate from MH, aftercare and family implications.",
+      "answer": [
+        "In a young boy, sudden arrest with a broad complex rhythm immediately after suxamethonium is hyperkalaemic cardiac arrest from acute rhabdomyolysis in an undiagnosed muscular dystrophy, most likely Duchenne, until proven otherwise.",
+        "I call for help, start high-quality CPR by the paediatric algorithm, stop the volatile agent, ventilate with 100% oxygen and change to intravenous anaesthesia once circulation returns.",
+        "I treat hyperkalaemia immediately and empirically without waiting for the result (paediatric doses): calcium chloride 10% 0.2 mL/kg or calcium gluconate 10% 0.5 mL/kg intravenously, repeated; sodium bicarbonate 1 mmol/kg; insulin 0.1 unit/kg with glucose 0.5 g/kg; hyperventilation; salbutamol.",
+        "Adrenaline per the algorithm; defibrillation if a shockable rhythm appears. Resuscitation must be prolonged, since potassium continues to be released and good outcomes are reported after long efforts; I consider dialysis or extracorporeal support if available.",
+        "I send blood gas, potassium, creatine kinase and urine myoglobin.",
+        "Differentiation from malignant hyperthermia: MH develops over minutes to hours with rising carbon dioxide, rigidity and hyperthermia before arrest; here the onset is abrupt with hyperkalaemia first. If features of MH are present or doubt remains, I give dantrolene as well.",
+        "After return of circulation: ICU, forced alkaline diuresis for myoglobinuria, monitoring for recurrent hyperkalaemia and renal failure.",
+        "Later: disclosure to the parents, neurology referral, creatine kinase and genetic testing, family screening, an alert card, and an incident report.",
+        "The teaching point is the reason suxamethonium is avoided in elective paediatric practice, especially in boys; for laryngospasm, propofol first, and rocuronium with sugammadex is an alternative."
+      ],
+      "pitfalls": [
+        "Treating as MH with dantrolene alone and delaying calcium.",
+        "Stopping resuscitation early.",
+        "Not arranging family follow-up."
+      ],
+      "followups": [
+        "Is Duchenne dystrophy associated with true malignant hyperthermia?",
+        "How would you anaesthetise a known Duchenne patient for scoliosis surgery?",
+        "What preoperative clues might have suggested the diagnosis?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 35-year-old man with complete C6 tetraplegia for three years is scheduled for cystoscopy and lithotripsy of a bladder stone. The urologist says he has no sensation and does not need an anaesthetic. What is your response?",
+      "framework": "Explain the risk, the mechanism in two lines, your preferred technique and why, then crisis management.",
+      "answer": [
+        "He needs anaesthesia, because with a lesion above T6, three years after injury, bladder distension and instrumentation are the classic triggers of autonomic dysreflexia.",
+        "The afferent stimulus below the lesion produces a massive unopposed sympathetic spinal reflex with vasoconstriction and severe hypertension; the baroreflex produces bradycardia and vasodilatation only above the lesion, which is not enough to compensate.",
+        "The consequences include intracranial haemorrhage, seizures, myocardial ischaemia and pulmonary oedema.",
+        "Preoperatively I ask about previous episodes and their triggers, his respiratory function, baseline blood pressure, which is usually low, spasms, pressure sores, latex exposure and baclofen.",
+        "My choice is spinal anaesthesia, which blocks the afferent limb reliably. Positioning and placement may be difficult, block height is hard to test, and hypotension is managed with fluid and vasopressor, but it gives the best protection.",
+        "The alternative is deep general anaesthesia; suxamethonium is avoided and I am careful with temperature and positioning.",
+        "I monitor with an arterial line or frequent cuff measurements, and ask the urologist to limit bladder pressure and irrigation volume.",
+        "If dysreflexia occurs: stop the stimulus and drain the bladder, head-up tilt, deepen anaesthesia, and give glyceryl trinitrate sublingually or by infusion, or nifedipine, with labetalol or hydralazine as second line.",
+        "Monitoring continues in recovery, since episodes can occur postoperatively with a blocked catheter or clot retention."
+      ],
+      "pitfalls": [
+        "Agreeing to proceed with no anaesthetic or light sedation.",
+        "Treating the bradycardia with atropine alone and ignoring the hypertension.",
+        "Using suxamethonium."
+      ],
+      "followups": [
+        "Why does it not occur during spinal shock?",
+        "How would you manage labour in a woman with a T4 lesion?",
+        "Why is his baseline blood pressure low?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "A patient with Parkinson's disease on levodopa-carbidopa five times a day needs a laparotomy for bowel obstruction. What are your specific concerns?",
+      "framework": "Disease effects, drug continuity when the gut is unavailable, drugs to avoid, anaesthetic conduct, postoperative problems.",
+      "answer": [
+        "Disease-related concerns: bulbar dysfunction and sialorrhoea with aspiration risk, compounded here by obstruction; a rigid chest wall and upper airway dysfunction with risk of post-extubation respiratory failure; autonomic dysfunction with labile pressure; and cognitive impairment with a high delirium risk.",
+        "The central issue is dopaminergic continuity. Levodopa has a short half-life and is absorbed only from the small bowel, which is obstructed, so the enteral route is lost before and after surgery.",
+        "Missed doses lead to rigidity, immobility, inability to cough and swallow, and rarely parkinsonism-hyperpyrexia syndrome.",
+        "With the neurologist I convert his daily levodopa dose to a rotigotine transdermal patch using a conversion calculator, applied before surgery; subcutaneous apomorphine is the alternative; levodopa is restarted by nasogastric tube as soon as the gut works.",
+        "Rapid sequence induction for the obstruction; standard agents are acceptable; I avoid drugs that worsen parkinsonism.",
+        "Antiemetics: ondansetron and dexamethasone; no metoclopramide, prochlorperazine, droperidol or haloperidol. If he takes selegiline or rasagiline I avoid pethidine and am cautious with tramadol.",
+        "Analgesia with regional techniques and paracetamol to limit opioids and ileus.",
+        "Extubation fully awake with good cough; postoperative HDU with physiotherapy, swallow assessment, aspiration precautions and thromboprophylaxis.",
+        "If delirium needs drug treatment I use low-dose quetiapine, not haloperidol."
+      ],
+      "pitfalls": [
+        "No plan for dopaminergic therapy when nil by mouth.",
+        "Prescribing metoclopramide.",
+        "Assuming intravenous levodopa exists."
+      ],
+      "followups": [
+        "What is parkinsonism-hyperpyrexia syndrome and how do you treat it?",
+        "How would a deep brain stimulator change your management?",
+        "Which antiemetics are safe and why is domperidone acceptable?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "A 66-year-old man who had an ischaemic stroke seven weeks ago, with good recovery, is listed for elective total knee replacement next month. Should he have it?",
+      "framework": "Give the answer first, then the data and guideline positions, mechanisms, and what you would do meanwhile.",
+      "answer": [
+        "No, I would advise deferring a purely elective operation.",
+        "Observational data are consistent that the risk of perioperative stroke, cardiovascular events and death is highest when surgery follows soon after a stroke. In the Danish national cohort the risk was many times higher in the first three months and did not level off until about nine months.",
+        "The AHA and ASA scientific statement of 2021 recommended waiting at least six months and possibly nine; a later Medicare analysis suggested that risk plateaus after about 90 days, and the ACC/AHA 2024 guideline accepts three months as a reasonable minimum.",
+        "The likely mechanisms are impaired autoregulation, so that ordinary intraoperative hypotension causes ischaemia, and interruption of antithrombotic therapy in a prothrombotic period.",
+        "At seven weeks he is within the highest-risk window on any of these figures. A knee replacement can wait: I would recommend at least three months and preferably six, after discussion with him and the surgeon.",
+        "Meanwhile I would make sure the stroke work-up is complete: mechanism, carotid imaging, rhythm monitoring for AF, statin and antiplatelet or anticoagulant therapy, blood pressure and diabetes control.",
+        "When he does come, I continue aspirin and statin, plan anticoagulant interruption carefully, keep his blood pressure close to baseline, and choose a technique that allows this, with a recovery stroke pathway in place.",
+        "If the surgery were for cancer or a fracture the balance would be different and I would proceed with these precautions."
+      ],
+      "pitfalls": [
+        "Quoting a single absolute rule without acknowledging differing guidance.",
+        "Agreeing because he has 'recovered well'."
+      ],
+      "followups": [
+        "What intraoperative measures reduce perioperative stroke risk?",
+        "How would you manage a suspected stroke in the recovery room?",
+        "Does the same reasoning apply after a TIA?"
+      ]
+    }
+  ]
+}

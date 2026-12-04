@@ -1,0 +1,392 @@
+{
+  "id": "clinical-haematology-misc",
+  "domain": "clinical",
+  "order": 12,
+  "title": "Haematological problems, the anticoagulated patient, blood-borne viruses, pregnancy testing and substance use",
+  "priority": "should",
+  "summary": "Treat preoperative anaemia as a modifiable risk factor, know the perioperative rules for haemoglobinopathies and inherited bleeding disorders, manage anticoagulant interruption by evidence (BRIDGE, PAUSE), apply standard precautions and post-exposure prophylaxis, and recognise alcohol withdrawal and substance use.",
+  "highYield": [
+    "**Anaemia** (WHO: Hb below 13 g/dL in men, 12 g/dL in non-pregnant women) is independently associated with perioperative mortality and morbidity. The 2017 international consensus recommends a preoperative target of **13 g/dL in both sexes** before major surgery.",
+    "**Iron deficiency**: ferritin below 30 micrograms/L; with inflammation, ferritin below 100 micrograms/L or transferrin saturation below 20%. Oral iron if surgery is more than 6 to 8 weeks away and tolerated; intravenous iron if time is short, oral iron fails or there is functional deficiency.",
+    "**PREVENTT (Lancet 2020)**: intravenous iron before major abdominal surgery did not reduce transfusion or death, although haemoglobin rose and readmissions fell. Anaemia management should target those with proven deficiency and enough time.",
+    "**Patient blood management** has three pillars: optimise red cell mass, minimise blood loss, and optimise tolerance of anaemia (restrictive threshold about 7 g/dL, 8 g/dL in cardiovascular disease).",
+    "**Sickle cell disease**: avoid hypoxia, dehydration, hypothermia, acidosis, stasis and pain. **TAPS trial**: preoperative transfusion in HbSS reduced complications, mainly acute chest syndrome. Top-up to Hb about 10 g/dL for low and medium-risk surgery; exchange transfusion (HbS below 30%) for high-risk surgery.",
+    "**Haemophilia**: factor level 80 to 100% before major surgery and maintained postoperatively (WFH 2020). 1 IU/kg of factor VIII raises the level by about 2%; 1 IU/kg of factor IX by about 1%. No intramuscular injections, no NSAIDs; tranexamic acid as adjunct; desmopressin 0.3 micrograms/kg for mild haemophilia A and type 1 von Willebrand disease.",
+    "**Warfarin**: stop 5 days before; **BRIDGE (NEJM 2015)** showed that omitting heparin bridging in AF was non-inferior for thromboembolism with less major bleeding. Bridge only the highest thrombotic-risk patients.",
+    "**DOACs**: **PAUSE (JAMA Intern Med 2019)**: omit 1 day before low-bleeding-risk and 2 days before high-bleeding-risk surgery (longer for dabigatran with creatinine clearance below 50 mL/min), no bridging, no routine testing. Neuraxial techniques need longer, per ASRA 5th edition (2025): see regional anaesthesia topic.",
+    "**Needle-stick transmission risk**: hepatitis B up to 30% if the source is e-antigen positive, hepatitis C about 1.8% in older estimates (lower in recent data), HIV about 0.3%. HIV post-exposure prophylaxis as soon as possible, ideally within 2 hours and not after 72 hours, for 28 days.",
+    "**Alcohol withdrawal**: tremor at 6 to 24 hours, seizures at 12 to 48 hours, delirium tremens at 48 to 96 hours. Treat with benzodiazepines guided by CIWA-Ar, and give thiamine before glucose."
+  ],
+  "deep": [
+    {
+      "h": "Preoperative anaemia and patient blood management",
+      "p": [
+        "Anaemia is present in roughly a third of patients presenting for major surgery internationally and in a far higher proportion in India, where iron deficiency, nutritional B12 and folate deficiency, hookworm, chronic disease and haemoglobinopathies overlap. It is associated with transfusion, infection, longer stay and death, and transfusion carries its own risks. The preoperative clinic should therefore detect anaemia early enough to treat it: ideally 4 to 6 weeks before major elective surgery with expected blood loss above 500 mL."
+      ],
+      "list": [
+        "**Work-up**: full blood count with indices, ferritin, transferrin saturation, CRP, creatinine, B12 and folate, reticulocytes; haemoglobin electrophoresis or HPLC where thalassaemia trait or sickle disease is likely; investigate the cause of iron deficiency (gastrointestinal or gynaecological loss).",
+        "**Oral iron**: 40 to 100 mg of elemental iron once daily or on alternate days (alternate-day dosing improves fractional absorption and tolerance); needs 6 to 8 weeks.",
+        "**Intravenous iron** (ferric carboxymaltose up to 1000 mg per dose, iron sucrose 200 mg per dose repeated): response starts within about a week and is maximal by 2 to 4 weeks. Hypophosphataemia occurs with ferric carboxymaltose; serious hypersensitivity is rare.",
+        "**Erythropoiesis-stimulating agents**: for anaemia of chronic disease or renal failure, or where transfusion is refused or impossible; with iron; thrombotic risk.",
+        "**Defer or not**: non-urgent major surgery should be postponed to treat significant anaemia; cancer and urgent surgery proceed with whatever can be achieved, often a single dose of intravenous iron.",
+        "**Intraoperative pillar**: meticulous haemostasis, tranexamic acid (commonly 1 g IV, or 10 to 15 mg/kg, before incision in surgery with significant expected blood loss; POISE-3 confirmed reduced bleeding), cell salvage, normothermia, positioning, regional anaesthesia, controlled blood pressure where appropriate, point-of-care coagulation testing, and limiting phlebotomy.",
+        "**Tolerance pillar**: optimise cardiac output and oxygenation; restrictive thresholds (Hb 7 g/dL in stable patients; 8 g/dL in cardiovascular disease or orthopaedic surgery in the elderly, as in FOCUS); single-unit transfusion and reassessment.",
+        "WHO issued a policy brief in 2021 calling for urgent implementation of patient blood management worldwide."
+      ]
+    },
+    {
+      "h": "Sickle cell disease and thalassaemia",
+      "list": [
+        "**Genetics and prevalence**: HbS results from a valine-for-glutamate substitution in the beta-globin chain. In India sickle haemoglobin is concentrated in tribal populations of central, western and southern states (Maharashtra, Madhya Pradesh, Chhattisgarh, Odisha, Gujarat, Jharkhand, the Nilgiris); a National Sickle Cell Anaemia Elimination Mission was launched in 2023. The Arab-Indian haplotype has high fetal haemoglobin and often a milder course, but severe crises occur. Sickle trait (HbAS) is generally benign perioperatively; HbSS, HbSC and HbS-beta thalassaemia are sickling disorders.",
+        "**Pathophysiology**: deoxygenated HbS polymerises, red cells sickle, causing vaso-occlusion, haemolysis, endothelial dysfunction and chronic organ damage: stroke, pulmonary hypertension, restrictive lung disease, cardiomegaly, renal concentrating defect and nephropathy, avascular necrosis, functional asplenia with infection risk, gallstones, leg ulcers, and chronic pain with opioid tolerance.",
+        "**Preoperative (Association of Anaesthetists 2021 guideline)**: joint plan with the haematologist; baseline haemoglobin, HbS percentage, red cell phenotype and antibody screen (alloimmunisation is common; use extended-phenotype-matched blood); assess organ damage; continue hydroxycarbamide (hydroxyurea); first on the list; avoid prolonged fasting with intravenous fluids if clear fluids cannot be taken; schedule surgery at centres with experience where possible.",
+        "**Transfusion**: the TAPS randomised trial (Lancet 2013) in HbSS and HbS-beta-zero patients having low and medium-risk surgery was stopped early because the untransfused group had more complications, mostly acute chest syndrome. Simple top-up to about 10 g/dL if Hb is below 9 g/dL; exchange transfusion when Hb is already 9 g/dL or more or surgery is high-risk, aiming for HbS below 30%. Do not exceed about 10 to 11 g/dL (hyperviscosity).",
+        "**Intraoperative**: preoxygenation and generous oxygenation, normothermia with active warming, hydration, normocarbia and avoidance of acidosis, careful positioning to avoid stasis, antibiotic prophylaxis. Regional anaesthesia is acceptable and useful for analgesia. Tourniquets are not absolutely contraindicated: use only when necessary, after careful exsanguination, for minimum time. Cell salvage is generally avoided.",
+        "**Postoperative**: oxygen to maintain saturation, incentive spirometry, early mobilisation, effective multimodal analgesia with opioids as required (these patients are often opioid tolerant; do not under-treat), thromboprophylaxis, and vigilance for **acute chest syndrome** (new infiltrate with fever, chest pain, hypoxia, typically day 2 to 3): oxygen, antibiotics, bronchodilators, analgesia, transfusion or exchange, and ventilatory support.",
+        "**Thalassaemia major and intermedia**: chronic anaemia and transfusion dependence; iron overload causing cardiomyopathy and arrhythmia (cardiac MRI T2*), liver disease, diabetes, hypothyroidism, hypoparathyroidism and adrenal insufficiency; extramedullary haematopoiesis with maxillary overgrowth and difficult airway, and paraspinal masses relevant to neuraxial block; osteoporosis; alloimmunisation; splenectomy (vaccination, infection risk, thrombocytosis and thrombosis, pulmonary hypertension); transfusion-transmitted infection in older patients. Beta-thalassaemia trait is common in India and causes mild microcytic anaemia that does not respond to iron; do not give iron unless deficiency is proven."
+      ]
+    },
+    {
+      "h": "Haemophilia and von Willebrand disease",
+      "table": {
+        "head": [
+          "Disorder",
+          "Defect and tests",
+          "Perioperative treatment"
+        ],
+        "rows": [
+          [
+            "Haemophilia A",
+            "Factor VIII deficiency, X-linked; prolonged aPTT, normal PT and platelets. Severe under 1%, moderate 1 to 5%, mild above 5 to 40%",
+            "Factor VIII concentrate: dose (IU) = weight x desired rise (%) x 0.5; half-life 8 to 12 h. Major surgery: 80 to 100% preoperatively, then maintained at falling targets for 10 to 14 days (WFH 2020). Mild disease: desmopressin after a test dose"
+          ],
+          [
+            "Haemophilia B",
+            "Factor IX deficiency; same pattern of tests",
+            "Factor IX concentrate: dose (IU) = weight x desired rise (%) x 1; half-life 18 to 24 h. Major surgery target 60 to 80%. Desmopressin is ineffective"
+          ],
+          [
+            "Inhibitors (alloantibodies)",
+            "Poor recovery after factor; Bethesda assay",
+            "Bypassing agents: recombinant factor VIIa 90 micrograms/kg every 2 to 3 h, or activated prothrombin complex concentrate. Patients on emicizumab still need factor or bypassing cover for major surgery; avoid high cumulative doses of activated PCC with emicizumab (thrombotic microangiopathy)"
+          ],
+          [
+            "Von Willebrand disease type 1",
+            "Partial quantitative deficiency; commonest inherited bleeding disorder",
+            "Desmopressin 0.3 micrograms/kg IV over 30 min (raises VWF and factor VIII two- to five-fold; tachyphylaxis after repeated doses; hyponatraemia, restrict fluids); tranexamic acid"
+          ],
+          [
+            "Von Willebrand disease type 2 (2A, 2B, 2M, 2N)",
+            "Qualitative defects",
+            "VWF-containing factor VIII concentrate; desmopressin response variable, and generally avoided in 2B because it can worsen thrombocytopenia"
+          ],
+          [
+            "Von Willebrand disease type 3",
+            "Virtually absent VWF, low factor VIII",
+            "VWF-containing concentrate; desmopressin ineffective"
+          ]
+        ]
+      },
+      "list": [
+        "Plan in a haemophilia treatment centre with the haematologist and laboratory factor assays available; schedule early in the week and early in the day; confirm factor availability for the whole postoperative period. In India factor supply is often through state programmes and can be the limiting step; cryoprecipitate (factor VIII, VWF, fibrinogen) and fresh frozen plasma (factor IX) are fallbacks with infection and volume disadvantages.",
+        "Measure a post-infusion factor level before incision.",
+        "Airway: gentle laryngoscopy, avoid nasal intubation; no intramuscular injections; careful positioning and padding of joints.",
+        "Neuraxial and deep blocks only if factor levels are normalised (above 50%) for insertion and catheter removal, after discussion with the haematologist; many centres prefer general anaesthesia.",
+        "Analgesia: paracetamol, opioids, COX-2 selective inhibitors with caution; avoid aspirin and non-selective NSAIDs.",
+        "Tranexamic acid is useful, particularly for mucosal and dental surgery; avoid combining with activated PCC.",
+        "Acquired von Willebrand syndrome occurs in aortic stenosis, ventricular assist devices and lymphoproliferative disease."
+      ]
+    },
+    {
+      "h": "The anticoagulated patient",
+      "p": [
+        "Three questions: what is the bleeding risk of the procedure, what is the thrombotic risk of stopping, and is a neuraxial or deep block planned? Minimal-bleeding-risk procedures (cataract, minor dental and skin surgery, some endoscopy) can usually be done without interruption."
+      ],
+      "table": {
+        "head": [
+          "Drug",
+          "Preoperative interruption for surgery",
+          "Restart",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "Warfarin",
+            "Stop 5 days before; check INR the day before (below 1.5; give oral vitamin K 1 to 2 mg if higher)",
+            "Evening of surgery or next day at usual dose",
+            "Bridging with LMWH only for high thrombotic risk: mechanical mitral valve, older or multiple mechanical valves, recent (within 3 months) stroke or venous thromboembolism, very high stroke-risk AF, severe thrombophilia. BRIDGE (AF) showed no benefit and more bleeding with bridging; PERIOP-2 (AF or mechanical valves) found no significant benefit from postoperative bridging"
+          ],
+          [
+            "Apixaban, rivaroxaban, edoxaban",
+            "Low bleeding risk: omit 1 day (last dose 2 days before). High bleeding risk: omit 2 days (last dose 3 days before). Longer if creatinine clearance is under 30 mL/min",
+            "24 h after low-risk, 48 to 72 h after high-risk surgery",
+            "PAUSE protocol; no bridging; no routine levels"
+          ],
+          [
+            "Dabigatran",
+            "Creatinine clearance 50 or more: 1 day (low risk), 2 days (high risk). Below 50: 2 days and 4 days",
+            "As above",
+            "About 80% renal excretion; dialysable"
+          ],
+          [
+            "Therapeutic LMWH",
+            "Last dose 24 h before (give half the daily dose if once-daily regimen)",
+            "24 h (low risk) to 48 to 72 h (high risk) after",
+            "Prophylactic dose: 12 h before"
+          ],
+          [
+            "Unfractionated heparin infusion",
+            "Stop 4 to 6 h before",
+            "Per surgeon, usually 12 to 24 h without bolus",
+            "Check aPTT"
+          ],
+          [
+            "Aspirin",
+            "Continue for secondary prevention in most surgery",
+            "",
+            "Stop for 7 days only for closed-space surgery where bleeding would be catastrophic"
+          ],
+          [
+            "Clopidogrel / ticagrelor / prasugrel",
+            "5 days / 3 to 5 days / 7 days",
+            "24 to 48 h",
+            "See coronary stent rules"
+          ]
+        ]
+      },
+      "list": [
+        "**Emergency reversal**: warfarin: intravenous vitamin K 5 to 10 mg plus four-factor prothrombin complex concentrate 25 to 50 IU/kg by INR (fresh frozen plasma 15 mL/kg only if PCC is unavailable). Dabigatran: idarucizumab 5 g IV. Factor Xa inhibitors: andexanet alfa where available, otherwise four-factor PCC 25 to 50 IU/kg; activated charcoal if ingestion was within about 2 hours; tranexamic acid as an adjunct. Heparin: protamine 1 mg per 100 units given in the previous 2 to 3 hours; LMWH is only partially reversed.",
+        "**Neuraxial block**: surgical interruption intervals are shorter than those needed for a spinal or epidural. ASRA 5th edition (2025) distinguishes high-dose from low-dose regimens and in general requires about 72 hours off a treatment-dose factor Xa inhibitor (or a measured drug level below a safe threshold), 24 hours after therapeutic LMWH, 12 hours after prophylactic LMWH and a normal INR after warfarin. Refer to the regional anaesthesia and anticoagulants topic for the full table.",
+        "**Venous thromboembolism within the last month** with necessary surgery: consider a temporary inferior vena cava filter.",
+        "Guideline: American College of Chest Physicians 2022 perioperative antithrombotic guideline covers all of the above with mostly conditional recommendations."
+      ]
+    },
+    {
+      "h": "HIV, hepatitis B and C: the patient and the staff",
+      "list": [
+        "**Standard (universal) precautions for every patient**: status is often unknown, and routine preoperative viral screening does not replace precautions. Gloves (double gloving for surgery), eye protection, fluid-resistant gowns, safety-engineered devices, no recapping of needles, a neutral zone for passing sharps, sharps containers at the point of use, and hepatitis B vaccination of all staff with documented antibody response.",
+        "**HIV: the patient**: stage (CD4 count, viral load), opportunistic infection, and organ involvement: pulmonary (Pneumocystis, tuberculosis co-infection, which is common in India), cardiac (cardiomyopathy, accelerated coronary disease), neurological (neuropathy, dementia, space-occupying lesions; document before regional blocks), haematological (cytopenias), renal (HIV nephropathy, tenofovir toxicity) and hepatic (co-infection). Continue antiretroviral therapy without interruption.",
+        "**Antiretroviral interactions**: ritonavir and cobicistat are potent CYP3A4 inhibitors: prolonged effect of midazolam, fentanyl, alfentanil and some calcium-channel blockers; efavirenz and nevirapine are inducers. The current Indian first-line regimen of tenofovir, lamivudine and dolutegravir has few interactions. Propofol, volatile agents, remifentanil, atracurium and cisatracurium are unaffected.",
+        "**Regional anaesthesia** is not contraindicated in HIV, including neuraxial block and epidural blood patch; check platelets and neurology.",
+        "**Hepatitis B and C**: assess for chronic liver disease and cirrhosis; hepatitis C is now curable with direct-acting antivirals.",
+        "**Occupational exposure**: first aid (wash with soap and water, irrigate mucosa; do not squeeze or use antiseptic in the wound), report at once, assess the source and exposed person (HIV, HBsAg, anti-HCV, with consent and counselling), and document.",
+        "**Risk after a percutaneous exposure**: hepatitis B 6 to 30% depending on e-antigen status in the non-immune, hepatitis C about 1.8% (range 0 to 7%; recent estimates are lower), HIV about 0.3% (mucosal about 0.09%). Risk is higher with hollow-bore needles, deep injury, visible blood and high source viral load.",
+        "**HIV post-exposure prophylaxis**: start as early as possible, ideally within 2 hours and not later than 72 hours, continue for 28 days; the NACO-recommended regimen is tenofovir 300 mg, lamivudine 300 mg and dolutegravir 50 mg once daily. Follow-up testing at baseline, 6 weeks, 3 months and 6 months.",
+        "**Hepatitis B**: if the exposed person is unvaccinated or a non-responder, give hepatitis B immunoglobulin (0.06 mL/kg IM) and start vaccination, ideally within 24 hours. **Hepatitis C**: no prophylaxis; monitor and treat early infection.",
+        "**Theatre practice**: there is no evidence base for listing infected patients last or for special 'fumigation'; routine cleaning with hypochlorite, single-use breathing filters and standard decontamination are sufficient. Confidentiality and non-discrimination are legal obligations under the HIV and AIDS (Prevention and Control) Act, 2017."
+      ]
+    },
+    {
+      "h": "Pregnancy testing, alcohol and substance use",
+      "list": [
+        "**Pregnancy testing (NICE NG45)**: on the day of surgery, sensitively ask all women of childbearing potential whether there is any possibility of pregnancy; explain the risks of anaesthesia and surgery to a pregnancy; offer a urine test with consent if there is any possibility; document. Do not test without consent. In minors and in the Indian social context, ask privately and maintain confidentiality. A positive test leads to a discussion about deferring elective surgery, not automatic cancellation of necessary surgery.",
+        "**Alcohol: chronic effects**: liver disease and coagulopathy, cardiomyopathy and arrhythmia, malnutrition and thiamine deficiency, electrolyte disturbance (magnesium, potassium, phosphate), immune dysfunction, bleeding, and a two- to three-fold increase in postoperative complications. Abstinence for 4 weeks before surgery reduces complications. Acute intoxication reduces anaesthetic requirement and carries a full stomach; chronic use increases requirements through tolerance and enzyme induction.",
+        "**Screening**: AUDIT or AUDIT-C questionnaire; raised MCV and gamma-GT are supportive.",
+        "**Withdrawal timeline**: 6 to 24 hours tremor, anxiety, sweating, tachycardia; 12 to 48 hours seizures; 12 to 24 hours hallucinosis with clear sensorium; 48 to 96 hours delirium tremens (confusion, hallucinations, autonomic storm, fever), which has significant mortality if untreated.",
+        "**Management**: symptom-triggered benzodiazepines guided by the CIWA-Ar score (treat at about 8 to 10 or more; above 20 is severe): diazepam or chlordiazepoxide, or lorazepam in liver disease and the elderly; high-dose parenteral thiamine before any glucose to prevent Wernicke's encephalopathy; correct magnesium, potassium and phosphate; fluids; ICU with dexmedetomidine, propofol or phenobarbital for refractory cases. Dexmedetomidine controls autonomic signs but does not prevent seizures. Prophylactic benzodiazepines for dependent drinkers admitted for surgery.",
+        "**Opioid use disorder**: common in parts of India, including injecting heroin use in the north-eastern states with associated HIV and hepatitis C. Continue methadone or buprenorphine through the perioperative period (current consensus is to continue buprenorphine, not to stop it, and add multimodal and regional analgesia with full agonists as needed); expect tolerance and hyperalgesia; never use partial agonists or antagonists as analgesics in patients on full agonists. Oral naltrexone should be stopped 72 hours before elective surgery; extended-release injectable naltrexone about 4 weeks.",
+        "**Cannabis**: airway hyper-reactivity and bronchospasm in smokers, tachycardia and myocardial ischaemia after recent use, increased anaesthetic and postoperative analgesic requirements, and cannabis hyperemesis; the ASRA 2023 guideline recommends screening all patients, postponing elective surgery in those acutely intoxicated, and delaying elective surgery for at least 2 hours after smoking because of myocardial infarction risk.",
+        "**Stimulants (cocaine, amphetamines, methamphetamine)**: hypertension, arrhythmia, coronary spasm; acute intoxication is a reason to defer elective surgery; treat hypertension with vasodilators and benzodiazepines and avoid unopposed beta-blockade; chronic amphetamine use depletes catecholamines, giving refractory hypotension that needs direct-acting vasopressors.",
+        "**Benzodiazepine dependence**: continue to avoid withdrawal seizures. **Solvent and other inhalants** in adolescents: arrhythmias. Always ask without judgement, in private, and test only with consent or clinical necessity."
+      ]
+    }
+  ],
+  "pearls": [
+    "Anaemia found in the pre-anaesthetic clinic is a finding to investigate and treat, not something to 'correct' with a unit of blood the night before.",
+    "Microcytosis with normal ferritin in an Indian patient is thalassaemia trait until proven otherwise; iron will not help.",
+    "Factor VIII: 1 IU/kg raises by 2%; factor IX: 1 IU/kg raises by 1%. Examiners ask you to calculate a dose.",
+    "BRIDGE and PAUSE are the two trials to name: no bridging for most patients on warfarin, and simple time-based interruption for DOACs.",
+    "Surgical interruption times are not neuraxial times; always cross-check ASRA before a spinal.",
+    "Give thiamine before glucose in the alcohol-dependent or malnourished patient."
+  ],
+  "guidelines": [
+    {
+      "name": "International consensus statement on the peri-operative management of anaemia and iron deficiency (Muñoz et al., Anaesthesia)",
+      "year": "2017",
+      "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.13773"
+    },
+    {
+      "name": "Association of Anaesthetists: Guideline on the peri-operative management of patients with sickle cell disease",
+      "year": "2021",
+      "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.15349"
+    },
+    {
+      "name": "World Federation of Hemophilia: Guidelines for the Management of Hemophilia, 3rd edition",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32744769/"
+    },
+    {
+      "name": "American College of Chest Physicians: Perioperative Management of Antithrombotic Therapy clinical practice guideline",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35964704/"
+    },
+    {
+      "name": "ASRA Pain Medicine: Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy, evidence-based guidelines (fifth edition)",
+      "year": "2025",
+      "url": "https://rapm.bmj.com/content/early/2025/01/21/rapm-2024-105766"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Preoperative anaemia and patient blood management",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=preoperative+anaemia+patient+blood+management+three+pillars+anaesthesia",
+      "kind": "search"
+    },
+    {
+      "title": "Perioperative management of anticoagulants: BRIDGE and PAUSE",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=perioperative+anticoagulant+management+BRIDGE+PAUSE+DOAC+interruption",
+      "kind": "search"
+    },
+    {
+      "title": "Anaesthesia for sickle cell disease",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=anaesthesia+sickle+cell+disease+perioperative+management",
+      "kind": "search"
+    }
+  ],
+  "reading": [
+    "Stoelting's Anesthesia and Co-Existing Disease: haematological disorders; infectious diseases; psychiatric disease, substance abuse and drug overdose",
+    "Miller's Anesthesia: chapters on patient blood management and on coagulation",
+    "Barash Clinical Anesthesia: haemostasis and transfusion medicine chapter",
+    "National AIDS Control Organisation (NACO), India: guidelines on post-exposure prophylaxis for occupational exposure",
+    "Douketis et al., BRIDGE trial, NEJM 2015 and PAUSE study, JAMA Internal Medicine 2019; Howard et al., TAPS trial, Lancet 2013; Richards et al., PREVENTT, Lancet 2020",
+    "BJA Education articles on preoperative anaemia, sickle cell disease, haemophilia and von Willebrand disease, HIV and anaesthesia, and alcohol and the anaesthetist"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 44-year-old woman with menorrhagia from fibroids is listed for abdominal hysterectomy in three weeks. Her haemoglobin is 8.2 g/dL with an MCV of 68 fL. The gynaecologist proposes two units of blood the day before surgery. What is your advice?",
+      "framework": "Diagnose, treat the cause with the right agent in the available time, apply the three pillars, and state when you would transfuse.",
+      "answer": [
+        "This is a microcytic anaemia, most likely iron deficiency from chronic blood loss, and it is a modifiable risk factor; transfusion the night before treats a number, exposes her to transfusion risk and does nothing for her iron stores.",
+        "I confirm with ferritin and transferrin saturation, and in an Indian patient I also check haemoglobin HPLC for thalassaemia trait if ferritin is normal, plus B12 and folate.",
+        "With three weeks available, oral iron is too slow, so I give intravenous iron: ferric carboxymaltose 1000 mg, repeated after a week if the calculated deficit requires. I expect a rise of 1 to 2 g/dL in two to three weeks.",
+        "I ask the gynaecologist to reduce ongoing loss: tranexamic acid during menses, hormonal suppression or a GnRH analogue, which also shrinks the fibroids.",
+        "If the haemoglobin is still very low at three weeks, this is benign disease and I would defer a little longer.",
+        "Intraoperatively: tranexamic acid before incision, meticulous haemostasis, normothermia, cell salvage if available, and neuraxial or regional analgesia.",
+        "Postoperatively: a restrictive threshold of 7 g/dL unless she is symptomatic, single units with reassessment, and continued iron.",
+        "I would use this case to propose an anaemia pathway at the pre-anaesthetic clinic so that such patients are referred six weeks ahead."
+      ],
+      "pitfalls": [
+        "Agreeing to prophylactic transfusion.",
+        "Prescribing oral iron for three weeks and expecting correction.",
+        "Not excluding thalassaemia trait."
+      ],
+      "followups": [
+        "What did the PREVENTT trial show, and does it change your advice?",
+        "How do you calculate iron deficit?",
+        "What are the three pillars of patient blood management?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 19-year-old man from a tribal district of Odisha with homozygous sickle cell disease, haemoglobin 7.4 g/dL, is scheduled for laparoscopic cholecystectomy. How will you prepare and anaesthetise him?",
+      "framework": "Team and assessment, transfusion decision with evidence, perioperative avoid-list translated into actions, postoperative complications.",
+      "answer": [
+        "I plan jointly with the haematologist and surgeon and schedule him first on the list in a setting with HDU and blood bank support.",
+        "Assessment: frequency of crises and admissions, previous acute chest syndrome or stroke, transfusion history and alloantibodies, baseline saturation, echocardiogram if any sign of pulmonary hypertension, renal and liver function, chronic opioid use, and vaccination status. He continues hydroxyurea.",
+        "Transfusion: cholecystectomy is medium-risk surgery. The TAPS trial showed fewer complications, mainly acute chest syndrome, with preoperative transfusion in HbSS. With a haemoglobin of 7.4 I would give a simple top-up to about 10 g/dL a few days before, using extended-phenotype-matched, sickle-negative blood.",
+        "Fasting: clear fluids to two hours and intravenous fluids if delayed, to avoid dehydration.",
+        "Anaesthesia: thorough preoxygenation, general anaesthesia with tracheal intubation, generous inspired oxygen, normocarbia, low insufflation pressure, active warming from arrival, and careful positioning without venous stasis.",
+        "Analgesia: multimodal with port-site infiltration or plane blocks, paracetamol, an NSAID if renal function is normal, and opioids titrated to effect, recognising possible tolerance.",
+        "Antibiotic prophylaxis, and thromboprophylaxis after surgery.",
+        "Postoperatively: oxygen to keep saturation at baseline or above 95%, incentive spirometry, hydration, early mobilisation, good pain control, and monitoring for acute chest syndrome over the next three days.",
+        "If he develops fever, chest pain, a falling saturation and a new infiltrate, I treat as acute chest syndrome with oxygen, antibiotics, analgesia, transfusion or exchange and early ventilatory support."
+      ],
+      "pitfalls": [
+        "Transfusing above 10 to 11 g/dL.",
+        "Under-treating pain for fear of opioids.",
+        "Forgetting warming and hydration."
+      ],
+      "followups": [
+        "When is exchange transfusion indicated?",
+        "Would you allow a tourniquet in a sickle patient?",
+        "What are the anaesthetic implications of sickle cell trait?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 70-year-old man with atrial fibrillation on apixaban 5 mg twice daily, creatinine clearance 60 mL/min, is scheduled for a total hip replacement under spinal anaesthesia. How do you manage his anticoagulation?",
+      "framework": "Separate the surgical interruption from the neuraxial requirement, give the days, state no bridging, and plan the restart.",
+      "answer": [
+        "Hip replacement is high bleeding risk surgery, and he is to have a neuraxial block, so two sets of rules apply.",
+        "For surgery alone, the PAUSE protocol omits apixaban for two days before a high-bleeding-risk procedure, so the last dose is three days before surgery, with no bridging and no routine level.",
+        "For a spinal, ASRA requires a longer interval for treatment-dose apixaban: about 72 hours from the last dose, longer with renal impairment, or a measured drug level below the accepted threshold.",
+        "So I instruct him to take his last dose on the morning three days before surgery, giving at least 72 hours, and I confirm the timing on the day. If the timing is uncertain, I use general anaesthesia or check an anti-Xa calibrated level.",
+        "I do not bridge with heparin: bridging increases bleeding without reducing thromboembolism, as BRIDGE showed for warfarin, and DOACs have a rapid offset and onset.",
+        "Intraoperatively: tranexamic acid is given; single-shot spinal, no epidural catheter.",
+        "Postoperatively: prophylactic-dose anticoagulation for venous thromboprophylaxis from the evening or next morning if haemostasis is secure, respecting the interval after the spinal needle, and full-dose apixaban resumed at 48 to 72 hours.",
+        "I write these dates on a patient instruction sheet at the pre-anaesthetic clinic, since errors in stopping dates are the commonest cause of cancellation."
+      ],
+      "pitfalls": [
+        "Applying the surgical interval to the spinal.",
+        "Bridging a DOAC with LMWH.",
+        "Restarting full dose on the evening of major surgery."
+      ],
+      "followups": [
+        "How would the plan change with dabigatran and a creatinine clearance of 40?",
+        "How would you reverse apixaban for emergency surgery?",
+        "Which patients on warfarin still need bridging?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Your resident sustains a deep needle-stick injury with a hollow-bore needle while cannulating a patient known to be HIV positive with an unknown viral load. What do you do?",
+      "framework": "First aid, risk assessment, prophylaxis with timing, testing and follow-up, then the system response.",
+      "answer": [
+        "Immediate first aid: wash the wound with soap and running water; do not squeeze, suck or apply antiseptics into it. I relieve the resident from the case.",
+        "Report at once to the designated officer or casualty; this is an emergency measured in hours.",
+        "Risk assessment: a deep injury with a hollow-bore needle from a known positive source is a high-risk exposure; the average percutaneous risk is about 0.3% and higher with these features and a high viral load.",
+        "Post-exposure prophylaxis is started immediately, ideally within two hours and certainly within 72 hours, without waiting for results: the NACO regimen is tenofovir, lamivudine and dolutegravir once daily for 28 days.",
+        "Baseline tests on the resident with counselling and consent: HIV, HBsAg, anti-HBs and anti-HCV, plus renal function; the source is tested for hepatitis B and C and viral load.",
+        "Hepatitis B: if the resident is fully vaccinated with a documented response nothing more is needed; otherwise immunoglobulin and vaccine.",
+        "Follow-up testing at 6 weeks, 3 months and 6 months, advice on barrier protection meanwhile, and support for anxiety and for side effects to ensure adherence.",
+        "Documentation, incident reporting, and confidentiality for both resident and patient.",
+        "As faculty I review why it happened: safety cannulas, sharps disposal at the bedside, staffing and fatigue, and I confirm that every new resident is vaccinated and knows the PEP pathway."
+      ],
+      "pitfalls": [
+        "Delaying prophylaxis until the next morning or until test results.",
+        "Forgetting hepatitis B and C.",
+        "No system-level action."
+      ],
+      "followups": [
+        "What are the transmission risks for hepatitis B and C?",
+        "Would you operate differently on a known HIV-positive patient?",
+        "What are the anaesthetic drug interactions with antiretrovirals?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 45-year-old labourer, 36 hours after fixation of a tibial fracture, becomes tremulous, sweaty, tachycardic and starts seeing insects on the wall. His wife says he drinks country liquor daily. How will you manage him?",
+      "framework": "Diagnosis and differentials, severity scoring, specific treatment, supportive care, prevention next time.",
+      "answer": [
+        "This is alcohol withdrawal progressing towards delirium tremens: the timing, autonomic hyperactivity and visual hallucinations fit.",
+        "I still exclude other causes of postoperative delirium: hypoxia and fat embolism after a long-bone fracture, sepsis, pain, hypoglycaemia, electrolyte disturbance, head injury from the original trauma, and withdrawal from other drugs.",
+        "I move him to a monitored area and score severity with CIWA-Ar.",
+        "Benzodiazepines are the treatment: diazepam 10 mg intravenously or orally repeated until calm but rousable, or lorazepam 2 to 4 mg if liver function is impaired, then symptom-triggered dosing.",
+        "Thiamine parenterally in high dose before any glucose-containing fluid, to prevent Wernicke's encephalopathy; multivitamins.",
+        "Correct magnesium, potassium and phosphate; intravenous fluids; check glucose.",
+        "If he is refractory to large benzodiazepine doses: ICU, with phenobarbital, propofol or dexmedetomidine as adjuncts and airway protection as needed. Haloperidol alone lowers the seizure threshold and is only an adjunct for hallucinations.",
+        "Supportive: quiet lit room, family presence, protect the limb and lines, thromboprophylaxis.",
+        "Prevention: we should have screened him on admission with AUDIT-C and given prophylactic benzodiazepines and thiamine; before discharge I refer him to de-addiction services."
+      ],
+      "pitfalls": [
+        "Attributing agitation to pain or 'ICU psychosis' and giving only haloperidol.",
+        "Glucose before thiamine.",
+        "Missing fat embolism or hypoxia."
+      ],
+      "followups": [
+        "What is the timeline of alcohol withdrawal?",
+        "How does chronic alcohol use alter anaesthetic requirements?",
+        "What is the role of dexmedetomidine in withdrawal?"
+      ]
+    }
+  ]
+}

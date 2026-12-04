@@ -1,0 +1,263 @@
+{
+  "id": "clinical-awareness-positioning",
+  "domain": "clinical",
+  "order": 25,
+  "title": "Accidental awareness, positioning injuries, visual loss and tourniquets",
+  "priority": "should",
+  "summary": "Know NAP5 well enough to prevent and manage accidental awareness, and explain the mechanisms and prevention of position-related nerve, eye and pressure injuries and of tourniquet complications.",
+  "highYield": [
+    "NAP5 (2014): spontaneously reported accidental awareness during general anaesthesia (AAGA) about **1 in 19,600** anaesthetics; **1 in 8,000 with neuromuscular blockade** versus about 1 in 136,000 without; caesarean section under general anaesthesia about **1 in 670**; cardiothoracic about 1 in 8,600.",
+    "Studies using structured (Brice) interviews find a much higher incidence, about **1-2 per 1,000**.",
+    "Two-thirds of NAP5 cases occurred at **induction or emergence** (the dynamic phases), not during maintenance.",
+    "Risk factors: neuromuscular blockade, thiopentone, rapid sequence induction, total intravenous anaesthesia (especially with transfers and non-TCI techniques), obesity, female sex, younger adults, obstetric, cardiac and thoracic surgery, emergencies, out-of-hours work, junior anaesthetists, difficult airway, previous awareness.",
+    "The experience of **paralysis** rather than pain is the strongest determinant of distress; about 40% of reports involved moderate to severe longer-term psychological harm.",
+    "Prevention: nerve stimulator whenever a relaxant is used, end-tidal agent alarms (0.7 MAC or more), processed EEG for TIVA with paralysis, a pre-induction checklist, and no gap in hypnotic delivery during airway difficulty or transfer.",
+    "Commonest perioperative peripheral neuropathy is **ulnar**; then brachial plexus, lumbosacral roots and common peroneal. Abduct arms no more than 90 degrees, forearm supinated or neutral, pad the elbow and fibular head, avoid shoulder braces in steep head-down.",
+    "Perioperative visual loss after prone spine surgery is mostly **ischaemic optic neuropathy** (painless, bilateral in many, no effective treatment); risk factors are male sex, obesity, Wilson frame, long anaesthesia, large blood loss and low colloid proportion. Central retinal artery occlusion is from direct globe pressure and is unilateral.",
+    "Tourniquet: cuff width more than half the limb diameter; pressure by limb occlusion pressure plus a margin, or systolic plus 50 mmHg (arm) and plus 100 mmHg (leg); time ideally under 2 hours with a reperfusion interval if longer; expect a CO2 and potassium surge and a fall in blood pressure and temperature at deflation."
+  ],
+  "deep": [
+    {
+      "h": "NAP5: epidemiology and what patients experience",
+      "p": [
+        "NAP5 collected all new patient reports of AAGA to UK and Irish hospitals over a year (about 300 reports from roughly 2.8 million general anaesthetics). Because it relied on spontaneous reporting, the incidence is lower than in Brice-interview studies, but the reports reflect what patients found memorable and distressing."
+      ],
+      "list": [
+        "**Phase**: induction about half, maintenance about a third, emergence about a fifth of certain or probable cases.",
+        "**Induction causes**: under-dosing (especially in the obese and with thiopentone), a gap between intravenous induction and adequate volatile concentration ('mind the gap'), prolonged or difficult airway management without re-dosing, rapid sequence induction, syringe swaps and drug errors (relaxant given before hypnotic), disconnected or tissued TIVA lines.",
+        "**Maintenance causes**: vaporiser empty or not switched on, low volatile delivery after cardiopulmonary bypass or transfer, TIVA pump or line failure, deliberate light anaesthesia in unstable patients.",
+        "**Emergence**: residual paralysis with the hypnotic switched off; patients interpret inability to move as awareness. Prevented by quantitative neuromuscular monitoring and reversal before waking.",
+        "**Experiences**: touch, voices, inability to move or breathe, pain in a minority; interpretation as dying. Distress was most strongly associated with paralysis. Sequelae include anxiety, flashbacks, nightmares and post-traumatic stress disorder.",
+        "NAP5 also reported 'awareness' during sedation, where the usual cause was miscommunication: the patient expected to be unconscious. The remedy is clear consent language."
+      ]
+    },
+    {
+      "h": "Prevention and depth of anaesthesia monitoring",
+      "list": [
+        "**NAP5 pre-induction checklist** (ABCDE): Allergies, Airway; Blockers (relaxant and nerve stimulator); Circuit, Circulation access; Drugs, Dose, Delivery checked; EEG or End-tidal monitoring planned.",
+        "**Volatile anaesthesia**: age-adjusted end-tidal concentration with a low alarm at about 0.7 MAC; overpressure after intravenous induction.",
+        "**TIVA** (Association of Anaesthetists and Society for Intravenous Anaesthesia 2018): target-controlled infusion preferred, visible cannula site, anti-syphon and anti-reflux valves, dedicated line, and processed EEG whenever a neuromuscular blocker is used.",
+        "**Neuromuscular blockers**: use only when needed, monitor with a nerve stimulator, and do not allow paralysis to outlast hypnosis.",
+        "**Processed EEG evidence**: B-Aware (2004) showed bispectral index guidance reduced awareness in high-risk patients compared with routine care (0.17% versus 0.91%). B-Unaware (2008) and BAG-RECALL (2011) found BIS no better than a protocol based on end-tidal agent concentration with alarms. So for volatile anaesthesia an end-tidal alarm protocol is sufficient; for TIVA with paralysis, EEG monitoring is the only real-time guide.",
+        "**Limitations of BIS**: lag of 15-30 seconds, unreliable with ketamine, nitrous oxide and xenon, EMG and diathermy artefact, age effects; a number in range does not guarantee unconsciousness.",
+        "**Isolated forearm technique** shows that responsiveness without later recall is commoner than explicit awareness; it is a research tool.",
+        "**High-risk scenarios** need explicit plans: general anaesthesia for caesarean section (adequate induction dose, rapid establishment of volatile at 1 MAC with nitrous oxide), shocked patients (ketamine, accept lighter planes but consider amnestic and EEG), cardiopulmonary bypass, rigid bronchoscopy and jet ventilation, transfers."
+      ]
+    },
+    {
+      "h": "Managing a report of awareness",
+      "list": [
+        "If awake paralysis is recognised at the time (drug error, tearing, tachycardia in a paralysed patient): reassure the patient verbally that you know they are awake and are safe, induce or deepen anaesthesia immediately, then manage the cause; explain afterwards.",
+        "**NAP5 support pathway**: the anaesthetist concerned, ideally with a senior colleague, meets the patient as soon as possible; listen without interrupting and take a detailed account; accept the report as genuine, express regret and apologise; explain what may have happened once the record has been reviewed.",
+        "Check the chart for corroboration (timing, drugs, monitoring) and classify (for example by the Michigan Awareness Classification: class 0 no awareness to class 5 paralysis and pain, with D for distress).",
+        "Assess psychological impact and arrange follow-up at about 24 hours and 2 weeks; refer early for psychological therapy if there are flashbacks, nightmares or new anxiety.",
+        "Document in the notes, inform the surgeon and general practitioner, give the patient a letter for future anaesthetists, and report through the incident system. Notify the medico-legal or indemnity body.",
+        "Departmental learning: review at the morbidity meeting without blame."
+      ]
+    },
+    {
+      "h": "Positioning: physiology and nerve injuries",
+      "table": {
+        "head": ["Position", "Physiological effects", "Typical injuries and prevention"],
+        "rows": [
+          ["Supine", "FRC falls by about 20% under anaesthesia", "Ulnar nerve at the elbow (pad, supinate or neutral forearm); brachial plexus if arm abducted over 90 degrees or head turned away; occipital alopecia; heel and sacral pressure sores; backache (slight hip and knee flexion)"],
+          ["Lithotomy", "Autotransfusion on raising legs, hypotension on lowering; reduced FRC", "Common peroneal nerve against the stirrup at the fibular head; sciatic and obturator stretch with extreme hip flexion or abduction; femoral nerve under the inguinal ligament; saphenous nerve; lower-limb compartment syndrome after more than about 2-3 hours, particularly with head-down tilt and calf supports: lower the legs periodically"],
+          ["Steep Trendelenburg (robotic)", "Raised central venous, intracranial and intraocular pressure; cephalad diaphragm, endobronchial tube migration; facial and airway oedema", "Brachial plexus from shoulder braces or sliding; use non-slip mattress, check for leak before extubation; limit duration"],
+          ["Lateral", "V/Q mismatch (dependent lung perfused, non-dependent ventilated)", "Chest roll placed just caudal to the axilla to relieve the dependent shoulder and plexus; dependent common peroneal and lateral femoral cutaneous nerves; neck in neutral; dependent eye and ear"],
+          ["Prone", "Caval compression if abdomen not free (epidural venous engorgement and bleeding); improved V/Q if abdomen free", "Eyes (no pressure on globes), face, breasts, genitalia, knees; brachial plexus and ulnar nerve with arms above head ('surrender' position under 90 degrees); tube displacement; difficult CPR"],
+          ["Sitting / beach chair", "Venous pooling, hypotension; cerebral perfusion pressure falls (about 0.77 mmHg for each cm the brain is above the cuff or transducer)", "Venous air embolism, pneumocephalus, cervical cord ischaemia from neck flexion (keep two finger-breadths between chin and sternum), macroglossia, sciatic stretch; cerebral ischaemia in the beach chair with deliberate hypotension"]
+        ]
+      },
+      "list": [
+        "**Mechanisms**: stretch, compression and ischaemia of the vasa nervorum, compounded by hypotension, hypothermia, diabetes, alcohol, smoking, very low or high BMI and pre-existing neuropathy.",
+        "**Ulnar neuropathy**: more frequent in men and with prolonged hospital stay; may appear more than 24 hours after surgery and occurs in medical inpatients too, so not all cases are preventable.",
+        "**ASA practice advisory (updated 2018)**: pre-operative assessment of whether the patient can comfortably tolerate the planned position; specific limits on arm abduction and elbow flexion; padding; periodic intraoperative checks; documentation of positioning.",
+        "**Responsibility** is shared by the anaesthetist, surgeon and nursing staff; documentation of the position and protective measures is essential medico-legally."
+      ]
+    },
+    {
+      "h": "Eye injuries and perioperative visual loss",
+      "list": [
+        "**Corneal abrasion** is the commonest eye injury: caused by lagophthalmos under anaesthesia, reduced tear production and direct trauma (masks, drapes, name badges, the patient's own finger with a pulse oximeter on waking). Prevent by taping the eyelids closed immediately after induction; treat with lubricants and antibiotic ointment and ophthalmic review.",
+        "**Ischaemic optic neuropathy** accounts for most visual loss after spine surgery (posterior more often than anterior) and occurs after cardiac surgery (typically anterior). Proposed mechanism: raised venous pressure and interstitial oedema in the optic nerve in the prone, head-down position causing a compartment-like syndrome, with anaemia and hypotension as contributors. It can occur without any pressure on the globe.",
+        "**Risk factors** in the multicentre case-control study by the Postoperative Visual Loss Study Group (2012): male sex, obesity, use of the Wilson frame, longer anaesthetic duration, greater estimated blood loss, and a lower percentage of colloid in the non-blood replacement.",
+        "**Central retinal artery occlusion**: unilateral, from direct pressure on the globe (horseshoe headrest, displaced head) or emboli; periorbital bruising and a cherry-red spot.",
+        "**Cortical blindness**: watershed infarction after profound hypotension, arrest or embolism; normal pupillary reflexes.",
+        "**ASA practice advisory on perioperative visual loss with spine surgery (2019)**: identify high-risk patients (prolonged procedures, substantial blood loss, or both) and consider informing them of the small risk; position the head at or above the level of the heart, in neutral, with no direct pressure on the eyes and check periodically; monitor blood pressure continuously in high-risk patients; use colloids along with crystalloids; monitor haemoglobin periodically (no transfusion threshold is established); consider staging very long procedures; assess vision as soon as the patient is alert and obtain urgent ophthalmology review if there is any concern.",
+        "There is no proven treatment for ischaemic optic neuropathy; optimise haemoglobin, blood pressure and oxygenation, and arrange MRI to exclude intracranial causes."
+      ]
+    },
+    {
+      "h": "Arterial tourniquets",
+      "list": [
+        "**Application**: widest cuff that fits (width greater than half the limb diameter), over smooth padding, away from joints and nerves; exclude skin preparation from soaking under the cuff (chemical burns); exsanguinate by elevation or Esmarch bandage (avoid Esmarch in infection, malignancy, deep vein thrombosis and poor cardiac reserve).",
+        "**Pressure**: best set from the measured limb occlusion pressure plus a safety margin (about 40-80 mmHg depending on the occlusion pressure); common empirical rules are systolic plus 50 mmHg for the arm and systolic plus 100 mmHg for the thigh, rather than fixed 250 and 300 mmHg.",
+        "**Time**: no absolutely safe limit; most recommend not exceeding about 2 hours (1.5 hours upper limb); beyond that deflate for 10-15 minutes of reperfusion. Record inflation time and remind the surgeon at 60 and 90 minutes.",
+        "**On inflation**: rise in systemic vascular resistance and central blood volume (significant with bilateral thigh cuffs in poor ventricles); after 30-60 minutes 'tourniquet pain' and hypertension that are resistant to deepening anaesthesia and even to regional block, attributed to unmyelinated C fibres.",
+        "**On deflation**: fall in blood pressure and central venous pressure from reactive hyperaemia and metabolite release; fall in core temperature; rise in end-tidal CO2 peaking in 1-3 minutes, with lactate and potassium; transient rise in intracranial pressure (dangerous with head injury); emboli of thrombus, fat or cement; return of bleeding; antibiotics must have been given before inflation.",
+        "**Complications**: nerve injury (radial most often in the arm, sciatic in the leg) from compression at the cuff edge, muscle injury and post-tourniquet syndrome (stiffness, weakness, oedema), skin burns and blisters, compartment syndrome, rhabdomyolysis, deep vein thrombosis.",
+        "**Cautions**: severe peripheral vascular disease or vascular graft, sickle cell disease (acceptable in many centres with careful exsanguination, oxygenation, warmth and minimal time, but the decision is individual), crush injury, severe infection, deep vein thrombosis in the limb, poor skin.",
+        "**Children**: larger temperature rise during inflation because of reduced heat loss; avoid active warming."
+      ]
+    },
+    {
+      "h": "Pressure injuries and other position-related harm",
+      "list": [
+        "Pressure ulcers arise when tissue pressure exceeds capillary perfusion for a prolonged period, with shear, moisture and hypoperfusion; operations over 2-3 hours, the elderly, malnourished, diabetic, hypotensive and vasopressor-dependent patients are at risk. Sites: sacrum and heels supine; face, chest, iliac crests and knees prone; greater trochanter lateral.",
+        "Device-related injuries: tube ties, nasal tubes (alar necrosis), blood pressure cuffs, pulse oximeter probes, ECG leads and cables under the patient, and lines taped on the forehead.",
+        "Prevention: risk scoring (for example Braden), pressure-redistributing mattresses and gel pads, relieving pressure on bony points, repositioning the head and probes periodically in long cases, keeping skin dry, and inspection and documentation at the end.",
+        "Pressure alopecia from prolonged occipital pressure; rotate the head or use a gel ring in long cases.",
+        "Diathermy burns and warming device burns are grouped with positioning in closed-claims analyses: ensure correct plate placement and never apply forced-air hoses without the blanket."
+      ]
+    }
+  ],
+  "pearls": [
+    "When quoting awareness incidence, give both figures and explain why they differ: 1 in 19,600 by spontaneous report (NAP5) and 1-2 in 1,000 by Brice interview.",
+    "The most effective single step against awareness is not a BIS monitor: it is avoiding unmonitored paralysis.",
+    "Ischaemic optic neuropathy occurs without pressure on the eye; do not tell the examiner that careful head positioning prevents it.",
+    "The roll in the lateral position goes under the chest wall, not in the axilla.",
+    "At tourniquet deflation in a patient with a head injury, hyperventilate briefly beforehand: the CO2 load raises intracranial pressure."
+  ],
+  "guidelines": [
+    { "name": "RCoA and Association of Anaesthetists NAP5: Accidental Awareness during General Anaesthesia in the UK and Ireland", "year": "2014", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap5-accidental-awareness-during-general" },
+    { "name": "NAP5 summary of main findings and risk factors (Pandit et al.)", "year": "2014", "url": "https://pubmed.ncbi.nlm.nih.gov/25204697/" },
+    { "name": "ASA Practice advisory for perioperative visual loss associated with spine surgery (open access)", "year": "2019", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556164/" },
+    { "name": "APSF: Postoperative visual loss resource page", "year": "current", "url": "https://www.apsf.org/article/postoperative-visual-loss-povl/" }
+  ],
+  "videos": [
+    { "title": "NAP5 accidental awareness: findings and recommendations", "source": "YouTube search (RCoA)", "url": "https://www.youtube.com/results?search_query=NAP5+accidental+awareness+general+anaesthesia+findings", "kind": "search" },
+    { "title": "Patient positioning in anaesthesia and nerve injuries", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=patient+positioning+anaesthesia+nerve+injuries+prone+lithotomy+lecture", "kind": "search" },
+    { "title": "Perioperative visual loss", "source": "YouTube search (APSF)", "url": "https://www.youtube.com/results?search_query=perioperative+visual+loss+spine+surgery+APSF", "kind": "search" }
+  ],
+  "reading": [
+    "NAP5 full report (RCoA website), especially the chapters on induction, TIVA, obstetrics and the patient support pathway",
+    "Nimmo AF et al. Guidelines for the safe practice of total intravenous anaesthesia (TIVA). Anaesthesia 2019",
+    "ASA Practice advisory for the prevention of perioperative peripheral neuropathies (2018 update), Anesthesiology",
+    "Postoperative Visual Loss Study Group. Risk factors associated with ischemic optic neuropathy after spinal fusion surgery. Anesthesiology 2012",
+    "Miller's Anesthesia, chapters on Patient Positioning and Associated Risks and on Monitoring Brain State (depth of anaesthesia)",
+    "BJA Education articles on arterial tourniquets, on patient positioning and on perioperative visual loss"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "On your postoperative round a woman who had an emergency caesarean section under general anaesthesia yesterday tells you, crying, that she heard people talking and felt pulling but could not move. How do you handle this?",
+      "framework": "Believe, listen, apologise, investigate, support, document, learn: the NAP5 pathway.",
+      "answer": [
+        "I sit down with her in private, with a senior colleague or midwife if she wishes, and let her tell the whole story without interruption; I take notes of exactly what she recalls and when.",
+        "I accept her account, tell her that I believe her, express sincere regret that this happened and apologise. I explain that this is a recognised complication, more frequent with emergency caesarean under general anaesthesia.",
+        "I review the anaesthetic record: induction dose relative to weight, time to adequate end-tidal volatile, use of nitrous oxide, relaxant dosing, any airway difficulty, haemodynamic clues, and whether events she recalls correspond to the timeline.",
+        "I give her an honest explanation of the probable cause once I have reviewed it, and reassure her about what can be done differently in future, such as regional anaesthesia or depth monitoring.",
+        "I screen for distress, sleep disturbance and flashbacks, arrange review the next day and at about two weeks, and refer to psychology or psychiatry early if symptoms persist; I involve the obstetric team so that postnatal follow-up is linked.",
+        "I document the conversation in the notes, complete an incident report, inform the consultant responsible and the head of department, and write a letter she can show future anaesthetists.",
+        "The case is reviewed in the departmental meeting to check our obstetric general anaesthesia practice."
+      ],
+      "pitfalls": [
+        "Suggesting it was a dream or emergence phenomena without investigation",
+        "Defensive or absent apology",
+        "No follow-up arranged"
+      ],
+      "followups": [
+        "Why is caesarean section high risk for awareness?",
+        "What induction and maintenance regimen do you use for obstetric general anaesthesia?",
+        "What are the medico-legal implications in India?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Does BIS monitoring prevent awareness? What is the evidence?",
+      "framework": "What BIS measures, the three key trials, a balanced conclusion and where you use it.",
+      "answer": [
+        "BIS is a dimensionless number from 0 to 100 derived from frontal EEG, with 40-60 suggested for general anaesthesia; it reflects cortical hypnotic effect of GABAergic agents with a time lag.",
+        "B-Aware in 2004 randomised about 2,500 high-risk patients and found fewer cases of awareness with BIS guidance than routine care, 0.17% versus 0.91%.",
+        "B-Unaware in 2008 and BAG-RECALL in 2011, from St Louis, compared BIS with a protocol keeping end-tidal anaesthetic concentration at 0.7-1.3 MAC with audible alarms in high-risk patients on volatile anaesthesia; BIS was not superior, and awareness was no less frequent.",
+        "So BIS is better than nothing, but for volatile anaesthesia a properly alarmed end-tidal agent protocol is as good and cheaper.",
+        "With total intravenous anaesthesia there is no equivalent of end-tidal monitoring, so processed EEG is recommended whenever a relaxant is used, as NAP5 and the 2018 TIVA guideline state.",
+        "Limitations: ketamine, nitrous oxide and dexmedetomidine give misleading values; EMG and diathermy artefact; inter-patient variability; it does not predict movement.",
+        "My practice: EEG monitoring for TIVA with paralysis, high-risk patients, and the elderly to avoid excessive depth; and nerve stimulator for every paralysed patient."
+      ],
+      "pitfalls": [
+        "Quoting only B-Aware",
+        "Claiming BIS guarantees unconsciousness"
+      ],
+      "followups": [
+        "What other depth monitors do you know?",
+        "Does deep anaesthesia cause harm (the 'triple low' and Balanced trial)?",
+        "How does the isolated forearm technique work?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 58-year-old obese man wakes after a seven-hour prone lumbar fusion with 2.5 litres of blood loss and says he cannot see. What are the possibilities and what do you do?",
+      "framework": "Differential by mechanism, immediate assessment, urgent referrals and optimisation, disclosure, prevention review.",
+      "answer": [
+        "This is perioperative visual loss. The most likely cause after long prone spine surgery with major blood loss is posterior ischaemic optic neuropathy; the alternatives are central retinal artery occlusion from globe pressure, cortical blindness from watershed infarction, and rarer causes such as acute angle-closure glaucoma or posterior reversible encephalopathy.",
+        "I examine at the bedside: is it one eye or both, any perception of light, pupillary responses (a relative afferent defect suggests optic nerve or retinal pathology; normal pupils suggest cortical blindness), periorbital oedema or bruising, eye movements and pain.",
+        "I call ophthalmology urgently for fundoscopy: the disc is normal initially in posterior ischaemic optic neuropathy; a cherry-red spot indicates retinal artery occlusion, for which ocular massage and pressure-lowering measures may be attempted within hours.",
+        "I arrange urgent MRI of brain and orbits to exclude stroke or pituitary apoplexy and involve neurology.",
+        "Optimise oxygen delivery: correct anaemia and hypotension, give oxygen, nurse head-up to reduce venous congestion. There is no treatment proven to restore vision in ischaemic optic neuropathy; steroids are unproven.",
+        "I speak openly to the patient and family, document thoroughly, inform the surgeon and department, and report the event.",
+        "On review I would look at the known risk factors here: male, obese, long duration, large blood loss, the frame used, head position relative to the heart, and the fluid strategy; in future such cases I would discuss the risk at consent, keep the head neutral and at or above heart level, monitor arterial pressure and haemoglobin, include colloid in the replacement, and discuss staging with the surgeon."
+      ],
+      "pitfalls": [
+        "Attributing it to ointment or oedema and waiting",
+        "Stating that it must have been pressure on the eyes",
+        "Promising recovery"
+      ],
+      "followups": [
+        "What did the 2012 case-control study identify as risk factors?",
+        "What does the ASA advisory recommend about blood pressure and haemoglobin?",
+        "Would you inform every prone spine patient about visual loss?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What are the physiological effects of inflating and deflating a thigh tourniquet, and how do they influence your anaesthetic?",
+      "framework": "Inflation effects (immediate, late), deflation effects by system, then practical precautions.",
+      "answer": [
+        "Inflation after exsanguination shifts blood centrally and raises systemic vascular resistance; this is modest for one limb but bilateral thigh cuffs can add several hundred millilitres and precipitate failure in a poor ventricle.",
+        "After 30-60 minutes heart rate and blood pressure rise progressively with tourniquet pain, which is poorly responsive to deeper anaesthesia or even a working spinal; I treat with opioid, ketamine, or vasodilators, and deflation cures it.",
+        "Temperature tends to rise during inflation, particularly in children.",
+        "Deflation causes reactive hyperaemia and washout of metabolites: blood pressure and central venous pressure fall, core temperature falls, end-tidal CO2 rises by up to about 1-2 kPa peaking within three minutes, with rises in lactate and potassium.",
+        "The CO2 rise increases cerebral blood flow and intracranial pressure, so in head injury I hyperventilate around deflation; emboli may be released and bleeding resumes, with a brief increase in fibrinolysis.",
+        "Practical points: prophylactic antibiotics at least several minutes before inflation, record time and pressure, warn the surgeon at an hour, limit to about two hours, ensure volume status before release, stagger release of bilateral cuffs, and watch for local anaesthetic toxicity if a Bier's block was used."
+      ],
+      "pitfalls": [
+        "Describing only inflation",
+        "Not linking CO2 release to intracranial pressure"
+      ],
+      "followups": [
+        "How do you set the tourniquet pressure?",
+        "Would you use a tourniquet in sickle cell disease?",
+        "What is post-tourniquet syndrome?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents to position a patient prone safely for spine surgery?",
+      "framework": "Brief, demonstrate in theatre step by step, head-to-toe check, then assess.",
+      "answer": [
+        "Before the list I give a ten-minute briefing on why prone positioning is hazardous: airway loss, haemodynamic change, pressure and nerve injury, and visual loss.",
+        "In theatre I lead a team huddle: who controls the head and tube, how many helpers, where the lines and monitors will run, and when monitoring is disconnected and reconnected.",
+        "Preparation on the trolley: tube secured with tape rather than tie, eyes lubricated and taped, bite block, lines secured, 100% oxygen before turning.",
+        "The turn: log-roll with the anaesthetist commanding and holding the head and airway in neutral; arms brought through a natural arc one at a time.",
+        "Head-to-toe check after turning, performed aloud by the resident: tube position and breath sounds; eyes free of pressure and nose not kinked; neck neutral; arms abducted and flexed less than 90 degrees with elbows padded; chest and pelvic supports with abdomen free; breasts and genitalia free; knees padded and feet off the table; catheter and lines free; monitoring restored.",
+        "During surgery: recheck eyes and face every 30 minutes or after any movement and record it.",
+        "Assessment: the resident leads the next turn under supervision with a checklist-based workplace assessment, and we rehearse prone cardiac arrest and accidental extubation in simulation."
+      ],
+      "pitfalls": [
+        "Describing positioning without assigning roles or a check sequence",
+        "Forgetting documentation of eye checks"
+      ],
+      "followups": [
+        "How would you manage accidental extubation in the prone position?",
+        "How do you perform CPR prone?",
+        "Why must the abdomen be free?"
+      ]
+    }
+  ]
+}

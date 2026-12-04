@@ -1,0 +1,252 @@
+{
+  "id": "subspec-vascular-endocrine-surgery",
+  "domain": "subspec",
+  "order": 24,
+  "title": "Vascular and endocrine surgery",
+  "priority": "should",
+  "summary": "Explain the haemodynamics of carotid and aortic surgery including cross-clamping and spinal cord protection, and manage the specific complications of thyroid, parathyroid and phaeochromocytoma surgery.",
+  "highYield": [
+    "Carotid endarterectomy for symptomatic 50-99% stenosis should be done within 14 days of the index event (ESVS 2023). **GALA** (Lancet 2008, n=3526): no difference in stroke, MI or death between general and local anaesthesia.",
+    "Awake neurological testing is the most reliable monitor of cerebral perfusion during carotid clamping; alternatives are stump pressure, transcranial Doppler, EEG, evoked potentials and near-infrared spectroscopy.",
+    "After carotid surgery: neck haematoma threatens the airway, hypertension risks cerebral hyperperfusion syndrome (ipsilateral headache, seizures, haemorrhage, typically within the first week), and hypotension and bradycardia follow baroreceptor disturbance.",
+    "Aortic cross-clamp: abrupt rise in afterload and arterial pressure proximal to the clamp, greater the higher the clamp; distal ischaemia. Unclamping: fall in SVR and venous return, washout of acid, potassium and CO2 causing 'declamping shock'.",
+    "Renal blood flow falls even with an infrarenal clamp; no drug has been proven to protect the kidney. Short clamp time and maintained perfusion are what work.",
+    "ESVS 2024: elective AAA repair threshold 5.5 cm in men and 5.0 cm in women. Ruptured AAA: permissive hypotension, and endovascular repair under local anaesthesia where anatomy allows.",
+    "Spinal cord perfusion pressure = MAP minus CSF pressure. Protection in thoracoabdominal repair: CSF drainage to about 10 mmHg, MAP 80-100 mmHg, mild hypothermia, distal perfusion, reimplantation of intercostals, evoked potential monitoring.",
+    "Thyroidectomy: haematoma needs immediate bedside opening of the wound (SCOOP), not a journey to theatre; other complications are recurrent laryngeal nerve palsy, hypocalcaemia, tracheomalacia and thyroid storm.",
+    "Phaeochromocytoma: alpha-blockade for 7-14 days before surgery with salt and fluid loading, beta-blocker only after alpha-blockade (Endocrine Society 2014).",
+    "After the tumour veins are tied expect hypotension and, within hours, hypoglycaemia."
+  ],
+  "deep": [
+    {
+      "h": "Carotid endarterectomy",
+      "p": [
+        "The patient is an arteriopath: coronary disease is the leading cause of perioperative and late death. The operation is prophylactic, so the combined stroke and death rate must stay low (commonly quoted audit standards are under about 6% for symptomatic and 3% for asymptomatic patients). Continue aspirin and statin; control blood pressure without delaying urgent surgery."
+      ],
+      "table": {
+        "head": ["Aspect", "Regional (cervical plexus block)", "General"],
+        "rows": [
+          ["Neurological monitoring", "Direct: speech, contralateral hand grip and consciousness during test clamping", "Indirect: stump pressure, transcranial Doppler, EEG, somatosensory potentials, cerebral oximetry"],
+          ["Shunt use", "Selective and lower", "Selective by monitor or routine"],
+          ["Haemodynamics", "Tends to hypertension and tachycardia", "Tends to hypotension at induction, hypertension at emergence"],
+          ["Problems", "Patient discomfort, need for conversion, phrenic or recurrent laryngeal block, local anaesthetic toxicity", "Loss of the best cerebral monitor; emergence coughing"],
+          ["Outcome", "GALA: no difference in stroke, MI or death at 30 days", "Same"]
+        ]
+      },
+      "list": [
+        "Blocks: superficial or intermediate cervical plexus block is sufficient with surgical supplementation; deep cervical plexus block adds complications without better analgesia.",
+        "Before clamping: heparin (commonly 5000 units or about 70-100 units/kg); keep arterial pressure at or up to 20% above baseline during cross-clamp to drive collateral flow; normocapnia; avoid hyperglycaemia.",
+        "Bradycardia and hypotension during carotid sinus manipulation: ask the surgeon to stop or infiltrate lidocaine; atropine or glycopyrrolate if needed.",
+        "New deficit on clamping: release the clamp or insert a shunt, raise pressure, give 100% oxygen.",
+        "Emergence: smooth, with early neurological assessment in theatre; a new deficit prompts immediate re-exploration or imaging.",
+        "Post-operative blood pressure control in a monitored area is as important as the anaesthetic: treat systolic pressure above the agreed limit (often 160 mmHg) with labetalol or similar.",
+        "Cranial nerve injuries (hypoglossal, vagus and recurrent laryngeal, marginal mandibular) and, after bilateral surgery, loss of carotid body hypoxic drive.",
+        "Carotid stenting is an alternative in selected patients: bradycardia and hypotension at balloon inflation are the anaesthetic issues."
+      ]
+    },
+    {
+      "h": "Open aortic surgery and cross-clamp physiology",
+      "list": [
+        "Clamp application: sudden increase in impedance to ejection raises systemic vascular resistance and arterial pressure above the clamp; blood volume redistributes from the splanchnic bed. Infrarenal clamping raises mean pressure by a modest amount; supracoeliac clamping can raise it by half, with a marked rise in left ventricular wall stress, a fall in ejection fraction and new wall motion abnormalities.",
+        "The ischaemic left ventricle is the organ at risk: deepen anaesthesia, use vasodilators (nitroglycerin) and maintain coronary perfusion.",
+        "Below the clamp: anaerobic metabolism, mediator accumulation, and reduced renal, mesenteric and spinal cord perfusion depending on level. Renal cortical blood flow falls and renal vascular resistance rises even with an infrarenal clamp, persisting after release.",
+        "Before release: volume load, lighten anaesthesia, stop vasodilators, have vasopressor and calcium ready, increase ventilation, and ask for gradual or sequential (one limb at a time) release.",
+        "Release: reactive hyperaemia and vasodilator metabolites drop systemic resistance; venous return falls; acid, potassium, lactate, CO2 and cold blood return, depressing the myocardium and raising pulmonary vascular resistance. If hypotension is severe the surgeon re-applies the clamp.",
+        "General conduct: arterial line, central access, large-bore lines, cell salvage, rapid infuser, warming (do not warm the legs during clamping), thoracic epidural or other regional technique for analgesia timed around heparin, and high-dependency care.",
+        "Renal protection: maintain volume and pressure, limit clamp time, avoid nephrotoxins. Mannitol, furosemide, dopamine and fenoldopam have no outcome evidence.",
+        "Ruptured aneurysm: do not induce until the patient is prepared and draped and the surgeon is ready to clamp; accept a systolic pressure of about 70-90 mmHg in the conscious patient; expect collapse at induction as abdominal wall tone and sympathetic drive are lost; an aortic occlusion balloon is an alternative."
+      ]
+    },
+    {
+      "h": "Endovascular aortic repair",
+      "list": [
+        "EVAR lowers early mortality and morbidity compared with open repair, but in long-term follow-up of the EVAR-1 trial the survival advantage was lost and reinterventions were more frequent; lifelong surveillance is needed.",
+        "Anaesthesia: local with sedation, regional or general all work; choice depends on access (percutaneous or cut-down), duration, complexity (fenestrated and branched grafts take hours) and patient factors.",
+        "For rupture, the IMPROVE trial found no 30-day mortality difference between an endovascular strategy and open repair, with faster discharge after EVAR; observational data from the same trial associated local anaesthesia with lower mortality.",
+        "Issues in the hybrid suite: remote location, radiation, contrast load and kidney injury (hydrate, minimise contrast), heparin, hypothermia in long cases, and readiness to convert to open repair with blood available.",
+        "Complications: endoleak (type I at the seal zones, II from branch vessels, III graft junction or fabric, IV porosity, V endotension), access vessel rupture, limb ischaemia, post-implantation syndrome (fever, raised inflammatory markers without infection), renal and mesenteric ischaemia.",
+        "Thoracic endografts (TEVAR): spinal cord ischaemia risk rises with long coverage, previous abdominal aortic repair and coverage of the left subclavian artery; controlled hypotension or rapid pacing may be requested for precise deployment in the arch."
+      ]
+    },
+    {
+      "h": "Spinal cord protection",
+      "p": [
+        "The anterior two-thirds of the cord depend on the single anterior spinal artery, reinforced by segmental radicular arteries, the largest being the artery of Adamkiewicz, arising usually on the left between T8 and L1. The blood supply behaves as a collateral network that also draws on the subclavian and internal iliac arteries. Crawford type II thoracoabdominal aneurysms carry the highest paraplegia risk."
+      ],
+      "list": [
+        "Spinal cord perfusion pressure is mean arterial pressure minus cerebrospinal fluid pressure (or central venous pressure if higher). Clamping raises CSF pressure and lowers distal aortic pressure.",
+        "CSF drainage through a lumbar catheter: keep pressure at about 10 mmHg, drain no more than about 10-15 mL/h, continue for 48-72 hours. A randomised trial by Coselli (2002) showed a large reduction in paraplegia with drainage in open repair.",
+        "Hazards of drains: intracranial hypotension with subdural or intracerebral haemorrhage, spinal haematoma, meningitis, catheter fracture; coagulation must be normal for insertion and removal.",
+        "Raise MAP to 80-100 mmHg, keep haemoglobin and oxygen delivery adequate, avoid vasodilators.",
+        "Mild systemic hypothermia (about 32-34 C) in open repair, or regional epidural cooling in some centres.",
+        "Distal aortic perfusion (left heart bypass), sequential clamping, and reimplantation of intercostal arteries.",
+        "Motor and somatosensory evoked potentials to detect ischaemia and guide reimplantation: requires total intravenous anaesthesia without ongoing paralysis.",
+        "Delayed paraplegia can appear hours to days later, often after hypotension: treat as an emergency with a higher MAP, more drainage and correction of anaemia."
+      ]
+    },
+    {
+      "h": "Thyroid and parathyroid surgery",
+      "list": [
+        "Pre-operative: render the patient clinically and biochemically euthyroid (carbimazole or propylthiouracil, beta-blocker, with iodine before surgery in Graves' disease). Uncontrolled thyrotoxicosis risks thyroid storm.",
+        "Airway: assess for tracheal deviation and compression, retrosternal extension and vocal cord function (pre-operative laryngoscopy). CT is more useful than chest X-ray; most large goitres are intubated conventionally after pre-oxygenation with a videolaryngoscope and a small reinforced tube. Reserve awake intubation for stridor, severe compression or added predictors of difficulty. Long-standing goitres are common in parts of India.",
+        "Nerve monitoring tube: electrodes must sit at the cords (confirm with a videolaryngoscope); use a short-acting relaxant for intubation only or reverse fully; avoid lidocaine on the cords.",
+        "Positioning: neck extension with a shoulder roll; protect the eyes in exophthalmos; head-up tilt (venous air embolism is possible).",
+        "Emergence: smooth, with control of cough; remifentanil or dexmedetomidine techniques help.",
+        "Haematoma: occurs in about 1-2%, mostly within the first 6-24 hours. Venous and lymphatic congestion cause laryngeal oedema, so airway obstruction is out of proportion to the visible swelling. The DAS, British Association of Endocrine and Thyroid Surgeons and ENT-UK consensus guideline uses DESATS to prompt recognition (difficulty swallowing or discomfort, early warning score rise, swelling, anxiety, tachypnoea, stridor) and **SCOOP** for bedside evacuation: skin exposure, cut sutures, open skin, open muscles (superficial and deep layers), pack the wound. Oxygen, head-up, senior help, then intubation with a small tube.",
+        "Recurrent laryngeal nerve injury: unilateral gives hoarseness and a weak cough; bilateral gives stridor at extubation needing reintubation and usually tracheostomy. Superior laryngeal nerve injury alters voice pitch.",
+        "Hypocalcaemia from parathyroid injury appears at 24-72 hours: perioral tingling, tetany, laryngospasm, prolonged QT. Treat with 10 mL of 10% calcium gluconate IV over 10 minutes, then infusion and oral calcium with vitamin D.",
+        "Tracheomalacia after removal of a large long-standing goitre is rare; test with a cuff leak and extubate over an exchange catheter if in doubt.",
+        "Thyroid storm (intra-operative or within 24 hours): hyperpyrexia, tachyarrhythmia, agitation. Treat with cooling, fluids, beta-blocker (esmolol or propranolol), thionamide then iodine, and hydrocortisone. Distinguish from malignant hyperthermia (no hypercarbia out of proportion, no rigidity).",
+        "Parathyroidectomy: correct severe hypercalcaemia first (saline, bisphosphonate, calcitonin, cinacalcet); osteoporotic bones need careful positioning; response to relaxants is unpredictable. Intra-operative PTH falling by more than 50% at about 10 minutes confirms removal. Post-operative 'hungry bone' hypocalcaemia can be profound. Methylene blue, sometimes used to stain glands, can precipitate serotonin syndrome in patients on serotonergic drugs."
+      ]
+    },
+    {
+      "h": "Phaeochromocytoma and adrenal surgery",
+      "p": [
+        "A catecholamine-secreting tumour of chromaffin tissue, diagnosed by plasma free or urinary fractionated metanephrines and localised by CT or MRI, with functional imaging when needed. A substantial proportion are hereditary (MEN 2, von Hippel-Lindau, neurofibromatosis type 1, succinate dehydrogenase mutations). Chronic catecholamine excess causes vasoconstriction with a contracted plasma volume, hypertension, cardiomyopathy and glucose intolerance."
+      ],
+      "list": [
+        "Pre-operative alpha-blockade for 7-14 days (Endocrine Society 2014): phenoxybenzamine (non-competitive, long-acting; more reflex tachycardia and post-operative hypotension) or selective alpha-1 blockers such as doxazosin or prazosin. Calcium channel blockers are add-on or alternative agents.",
+        "Beta-blocker only after adequate alpha-blockade, for tachycardia: giving it first leaves alpha vasoconstriction unopposed and can cause a hypertensive crisis and heart failure.",
+        "High-sodium diet and fluids to re-expand volume. Endocrine Society targets: seated blood pressure below 130/80 mmHg, standing systolic above 90 mmHg, heart rate 60-70 seated and 70-80 standing. The older Roizen criteria add no ST-T changes for a week and no more than one ventricular ectopic every 5 minutes.",
+        "Echocardiography for catecholamine cardiomyopathy; check glucose.",
+        "Intra-operative: arterial line before induction, central access, smooth deep induction. Surges occur at laryngoscopy, pneumoperitoneum and tumour handling.",
+        "Avoid drugs that release catecholamines or histamine or block reuptake: ketamine, ephedrine, pethidine, morphine in large doses, atracurium, desflurane, droperidol, metoclopramide, pancuronium.",
+        "Hypertensive crises: phentolamine 1-5 mg boluses, sodium nitroprusside or nicardipine infusion, magnesium sulphate (bolus 40-60 mg/kg then 1-2 g/h), with esmolol for tachyarrhythmia. Dexmedetomidine and remifentanil are useful adjuncts.",
+        "After venous ligation: abrupt fall in catecholamines with persistent alpha-blockade and down-regulated receptors gives hypotension. Stop vasodilators, give fluid, then noradrenaline; vasopressin is effective in catecholamine-resistant hypotension.",
+        "Post-operative: monitored bed for 24-48 hours; hypoglycaemia from rebound insulin release; persistent hypertension suggests residual tumour, fluid overload or pain; steroid replacement after bilateral adrenalectomy.",
+        "Other adrenal surgery: Conn's syndrome (hypokalaemia, alkalosis, hypertension: spironolactone and potassium pre-operatively); Cushing's syndrome (obesity, difficult access, fragile skin and bones, hyperglycaemia, hypokalaemia, thrombosis risk; glucocorticoid replacement starts at tumour removal). Pituitary surgery and steroid cover are dealt with in the neuroanaesthesia and endocrine topics."
+      ]
+    }
+  ],
+  "pearls": [
+    "In carotid surgery the commonest cause of death is myocardial, and the most preventable cause of stroke afterwards is uncontrolled hypertension in the ward.",
+    "For a bleeding neck after thyroid or carotid surgery, open the wound first, then intubate: decompression improves the laryngeal view.",
+    "Clamp level determines everything: always ask the surgeon where the clamp will go.",
+    "A lumbar drain that pours CSF is as dangerous as one that is blocked: cap the hourly volume.",
+    "Never give a beta-blocker alone to a patient with undiagnosed hypertension and paroxysmal symptoms, and remember labetalol is predominantly a beta-blocker.",
+    "An unexplained hypertensive surge during any abdominal operation, unresponsive to deepening anaesthesia, should raise the thought of undiagnosed phaeochromocytoma."
+  ],
+  "guidelines": [
+    { "name": "ESVS Clinical Practice Guidelines on the Management of Atherosclerotic Carotid and Vertebral Artery Disease", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/35598721/" },
+    { "name": "ESVS Clinical Practice Guidelines on the Management of Abdominal Aorto-Iliac Artery Aneurysms", "year": "2024", "url": "https://esvs.org/guideline/2024-abdominal-aorto-iliac-artery-aneurysms-guidelines/" },
+    { "name": "Endocrine Society Clinical Practice Guideline: Pheochromocytoma and Paraganglioma", "year": "2014", "url": "https://pubmed.ncbi.nlm.nih.gov/24893135/" }
+  ],
+  "videos": [
+    { "title": "Aortic cross-clamp physiology", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=aortic+cross+clamp+physiology+anaesthesia", "kind": "search" },
+    { "title": "Post-thyroidectomy haematoma: SCOOP approach", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=post+thyroidectomy+haematoma+SCOOP+DAS+BAETS", "kind": "search" },
+    { "title": "Anaesthesia for phaeochromocytoma", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+phaeochromocytoma+perioperative+management", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapter on anesthesia for vascular surgery",
+    "Kaplan's Cardiac Anesthesia: chapter on thoracic aortic surgery (spinal cord protection)",
+    "Stoelting's Anesthesia and Co-Existing Disease: chapters on endocrine disease and vascular disease",
+    "Yao & Artusio's Anesthesiology: chapters on carotid endarterectomy, abdominal aortic aneurysm and phaeochromocytoma",
+    "Iliff HA et al. Management of haematoma after thyroid surgery: DAS, BAETS and ENT-UK consensus guidelines. Anaesthesia 2022",
+    "OrphanAnesthesia recommendations for paraganglioma and phaeochromocytoma (open access)",
+    "BJA Education articles on carotid endarterectomy, EVAR, and anaesthesia for thyroid and parathyroid surgery"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the haemodynamic and metabolic consequences of applying and releasing an infrarenal aortic cross-clamp, and how you manage them.",
+      "framework": "Clamp on: proximal and distal effects. Clamp off: mechanisms of hypotension. Then preparation and treatment for each.",
+      "answer": [
+        "Application suddenly raises the impedance to left ventricular ejection: systemic resistance and proximal arterial pressure rise, with a modest fall in cardiac output.",
+        "Wall stress and oxygen demand increase, which a diseased ventricle may not tolerate; the higher the clamp, the greater the effect.",
+        "Distally there is ischaemia with anaerobic metabolism, and renal blood flow falls even though the clamp is below the renal arteries.",
+        "I manage clamping by deepening anaesthesia and using a vasodilator such as nitroglycerin if there is ventricular strain, while keeping coronary perfusion.",
+        "Before release I fill the patient, lighten anaesthesia, stop vasodilators, increase ventilation and have vasopressor and calcium ready.",
+        "On release systemic resistance falls sharply from reactive hyperaemia and vasodilator metabolites, blood pools in the reperfused bed, and acidic, potassium- and CO2-rich blood returns and depresses the heart.",
+        "I ask for gradual, one-limb-at-a-time release, treat hypotension with fluid and vasopressor, and if it is severe ask the surgeon to re-clamp.",
+        "I then check gas, potassium, haemoglobin and temperature and watch urine output."
+      ],
+      "pitfalls": [
+        "Describing only blood pressure, with no mention of the heart or the kidneys.",
+        "Giving bicarbonate routinely before release."
+      ],
+      "followups": [
+        "How does a supracoeliac clamp differ?",
+        "Is there any proven renal protective agent?",
+        "How would you manage a ruptured aneurysm?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are called to the ward at 2 a.m. Four hours after a total thyroidectomy, a patient has neck swelling, is anxious, tachypnoeic and has a muffled voice. What do you do?",
+      "framework": "Recognise haematoma with airway compromise, act at the bedside with SCOOP, then secure the airway and return to theatre.",
+      "answer": [
+        "This is a post-thyroidectomy haematoma with impending airway obstruction; I treat it as a time-critical emergency at the bedside.",
+        "I call for senior surgical and anaesthetic help and the airway trolley, sit her up and give high-flow oxygen.",
+        "With signs of airway compromise I open the wound immediately using SCOOP: expose the skin, cut the sutures or remove clips, open the skin, open the strap muscle layer, and pack the wound.",
+        "Decompression relieves venous and lymphatic congestion of the larynx, which is what obstructs the airway, and often improves her within moments.",
+        "I then secure the airway with a videolaryngoscope and a smaller tube, with a second anaesthetist and front-of-neck equipment open, since oedema may persist.",
+        "She goes to theatre for haemostasis and washout.",
+        "Afterwards I consider keeping her intubated until a cuff leak returns, give dexamethasone, and extubate in a controlled setting.",
+        "I would make sure the ward has a haematoma box at the bedside and that nurses are trained to recognise the DESATS signs."
+      ],
+      "pitfalls": [
+        "Transferring to theatre or CT with an obstructing airway.",
+        "Attempting intubation before decompressing.",
+        "Being falsely reassured by a small external swelling or normal saturation."
+      ],
+      "followups": [
+        "What other causes of post-thyroidectomy stridor do you know?",
+        "How and when does hypocalcaemia present?",
+        "How would you implement a post-thyroidectomy monitoring protocol?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 38-year-old woman with a 5 cm right adrenal phaeochromocytoma is scheduled for laparoscopic adrenalectomy. How do you prepare her, and how do you manage a pressure of 240/130 during tumour handling and 70/40 after the vein is clipped?",
+      "framework": "Pre-operative preparation with targets, intra-operative set-up, crisis management in two opposite directions, post-operative risks.",
+      "answer": [
+        "Preparation takes one to two weeks: alpha-blockade with phenoxybenzamine or doxazosin titrated up, liberal salt and fluid, then a beta-blocker only if tachycardia persists.",
+        "I aim for a seated pressure below 130/80 mmHg with a standing systolic above 90 mmHg and a controlled heart rate, and I check echo, ECG and glucose.",
+        "On the day I continue her drugs, place an arterial line before induction and central access, and induce smoothly and deeply, avoiding histamine-releasing and sympathomimetic drugs.",
+        "I warn the surgeon to tell me before insufflation and tumour manipulation.",
+        "For the hypertensive surge I ask the surgeon to stop handling, deepen anaesthesia and give phentolamine in 1-5 mg boluses or start nitroprusside or nicardipine, with magnesium as an adjunct and esmolol for tachycardia.",
+        "After the vein is clipped I stop all vasodilators, give fluid rapidly and start noradrenaline; if she is resistant because of residual alpha-blockade I add vasopressin.",
+        "Post-operatively she needs a monitored bed with hourly glucose for the first several hours because of rebound hypoglycaemia, and continued blood pressure monitoring.",
+        "I arrange genetic counselling and follow-up biochemistry through the endocrine team."
+      ],
+      "pitfalls": [
+        "Beta-blocker before alpha-blocker.",
+        "Using labetalol as sole pre-operative agent.",
+        "Forgetting post-operative hypoglycaemia."
+      ],
+      "followups": [
+        "What are the Roizen criteria?",
+        "Why magnesium?",
+        "How would you manage an undiagnosed phaeochromocytoma discovered during another operation?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Would you do a carotid endarterectomy under regional or general anaesthesia? Justify your choice.",
+      "framework": "Evidence, advantages of each, then your own default and the exceptions.",
+      "answer": [
+        "The GALA trial of over 3500 patients found no difference in stroke, myocardial infarction or death between the two, so the evidence allows either.",
+        "Regional anaesthesia gives the best cerebral monitor, an awake patient, and so fewer unnecessary shunts, with better haemodynamic stability at induction.",
+        "Its costs are patient tolerance, restricted access to the airway under the drapes, and the occasional urgent conversion.",
+        "General anaesthesia gives a still patient, a secured airway and control of CO2, but relies on indirect monitors of cerebral perfusion, each with false positives and negatives.",
+        "My choice depends on the team: with a surgeon comfortable operating on awake patients I would use an ultrasound-guided intermediate cervical plexus block with minimal sedation.",
+        "I would choose general anaesthesia for the anxious or uncooperative patient, a high bifurcation or difficult neck, or a patient who cannot lie flat and still.",
+        "Whatever the technique, the outcome depends more on blood pressure control during and after surgery and on continued antiplatelet and statin therapy."
+      ],
+      "pitfalls": [
+        "Claiming one technique is proven superior.",
+        "Advocating deep cervical plexus block as routine."
+      ],
+      "followups": [
+        "How would you manage a new neurological deficit on cross-clamping?",
+        "What is cerebral hyperperfusion syndrome?",
+        "How do you perform a cervical plexus block?"
+      ]
+    }
+  ]
+}

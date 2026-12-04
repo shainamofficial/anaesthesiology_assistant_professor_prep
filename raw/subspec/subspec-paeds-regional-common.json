@@ -1,0 +1,254 @@
+{
+  "id": "subspec-paeds-regional-common",
+  "domain": "subspec",
+  "order": 8,
+  "title": "Paediatric regional anaesthesia and common paediatric cases",
+  "priority": "must",
+  "summary": "Perform and dose a caudal safely, quote the registry safety data, and run the bread-and-butter paediatric cases (tonsillectomy and the bleeding tonsil, cleft, squint, hernia, the child with congenital heart disease) with their specific traps.",
+  "highYield": [
+    "Caudal: single-shot for surgery below the umbilicus in children up to about 6-7 years. Armitage volumes with 0.25% bupivacaine or 0.2% ropivacaine: 0.5 mL/kg sacral, 1.0 mL/kg lumbar (inguinal), 1.25 mL/kg lower thoracic; ESRA/ASRA 2018 suggest about 1.0 mL/kg as a practical dose.",
+    "Maximum single dose of bupivacaine or levobupivacaine 2.5 mg/kg and ropivacaine 3 mg/kg; reduce in neonates and infants under 6 months. Continuous epidural infusion limits: 0.2 mg/kg/h under 3 months, 0.3 mg/kg/h to 1 year, 0.4 mg/kg/h above 1 year (ESRA/ASRA 2018).",
+    "Anatomy: at birth the cord ends at about L3 and the dural sac at S3-4, reaching the adult L1 and S2 by around 1 year: dural puncture during caudal is easier in infants.",
+    "Adjuvants: clonidine 1-2 micrograms/kg or dexmedetomidine 1 microgram/kg roughly double the duration of a caudal; avoid in neonates and ex-premature infants (apnoea). Preservative-free morphine 30-50 micrograms/kg needs 24 h monitoring. IV dexamethasone also prolongs caudal analgesia.",
+    "PRAN (Walker, Anesthesiology 2018; more than 100,000 blocks): no permanent neurological deficit; transient deficit 2.4 per 10,000; severe local anaesthetic toxicity 0.76 per 10,000. Blocks under GA are as safe as awake blocks: asleep is the standard of care in children.",
+    "Tonsillectomy in obstructive sleep apnoea: halve opioid doses, dexamethasone 0.15 mg/kg, no codeine (FDA contraindication under 12 years), ibuprofen is acceptable (AAO-HNS 2019), monitored admission for under 3 years or severe apnoea.",
+    "Bleeding tonsil: hypovolaemia underestimated because blood is swallowed, full stomach, difficult view, recent anaesthetic. Resuscitate first, then rapid sequence induction with two suckers, an experienced anaesthetist and a smaller tube.",
+    "Cleft: lip repaired around 3 months, palate at 9-18 months. Look for syndromes (Pierre Robin, Treacher Collins, 22q11 deletion); postoperative airway obstruction is the main danger after palate repair.",
+    "Strabismus: oculocardiac reflex, high PONV risk (give two antiemetics), suxamethonium interferes with the forced duction test.",
+    "Congenital heart disease for non-cardiac surgery: highest risk with single-ventricle physiology, pulmonary hypertension, severe left-sided obstruction and cardiomyopathy: these belong in a cardiac centre."
+  ],
+  "deep": [
+    {
+      "h": "Caudal block: technique, dosing and adjuvants",
+      "p": [
+        "Indications are sub-umbilical procedures: circumcision, hypospadias, orchidopexy, herniotomy, lower limb surgery. Contraindications: parental refusal, local infection or pilonidal sinus, coagulopathy, major sacral anomaly or tethered cord suspicion (dimple above the natal cleft, hairy patch: image first), raised intracranial pressure. Landmarks are the sacral cornua forming an equilateral triangle with the posterior superior iliac spines; a 22-23 G cannula or short-bevel needle is passed through the sacrococcygeal membrane at about 45 degrees and then flattened and advanced only 2-3 mm. Ultrasound confirms needle position and shows anterior displacement of the dura on injection; the swoosh test and absence of subcutaneous swelling are clinical checks.",
+        "Safety steps: aspirate (a negative aspirate does not exclude intravascular or intraosseous placement, the sacrum being cartilaginous in infants), inject slowly in increments watching the ECG. An adrenaline-containing test dose of 0.5 micrograms/kg is positive under GA if the T wave amplitude increases by 25% or more, heart rate rises by 10 or more, or systolic pressure by 15 mmHg or more. Duration of a plain caudal is 4-6 hours; motor block and urinary retention are concentration dependent, so 0.2% ropivacaine or 0.125-0.25% levobupivacaine suit day surgery."
+      ],
+      "table": {
+        "head": ["Adjuvant", "Caudal dose (paediatric)", "Comment"],
+        "rows": [
+          ["Clonidine", "1-2 micrograms/kg", "Extends analgesia by several hours; sedation, bradycardia; avoid under about 3 months and in ex-premature infants"],
+          ["Dexmedetomidine", "1 microgram/kg", "Similar prolongation; same cautions; off-label neuraxial use"],
+          ["Morphine (preservative-free)", "30-50 micrograms/kg", "12-24 h analgesia for major surgery; pruritus, retention, late respiratory depression: inpatients with monitoring only"],
+          ["Ketamine (preservative-free S-ketamine)", "0.5 mg/kg", "Effective but concerns about neurotoxicity; not recommended in infants and little used now"],
+          ["Dexamethasone", "IV 0.5 mg/kg (maximum 10 mg) rather than caudal", "Systemic route prolongs block and treats PONV"]
+        ]
+      }
+    },
+    {
+      "h": "Safety data and other blocks",
+      "list": [
+        "ADARPEF (Ecoffey 2010, about 31,000 blocks): overall complication rate 0.12%, about six times higher for central than peripheral blocks, with no lasting sequelae: this drove the shift towards peripheral and fascial plane blocks.",
+        "PRAN awake-versus-asleep analysis (Taenzer 2014) and the ESRA/ASRA practice advisory (2015): performing blocks under GA or deep sedation is safe and is the standard.",
+        "Local anaesthetic toxicity in children presents under GA as arrhythmia, ST-T changes or cardiovascular collapse: stop injection, airway and CPR, 20% lipid emulsion 1.5 mL/kg over 1 minute then 0.25 mL/kg/min (15 mL/kg/h), adrenaline in small doses (1 microgram/kg).",
+        "Infant spinal: hyperbaric bupivacaine 0.5% about 1 mg/kg in neonates and infants, 0.5 mg/kg in older children (ESRA/ASRA 2018); duration only 60-90 minutes; minimal haemodynamic change under 5-6 years.",
+        "Ultrasound-guided alternatives to caudal: ilioinguinal-iliohypogastric and TAP blocks for hernia (0.2-0.3 mL/kg per side), dorsal penile or pudendal block for circumcision and hypospadias, rectus sheath for umbilical hernia, quadratus lumborum and erector spinae blocks for abdominal surgery.",
+        "Lignocaine maximum 3 mg/kg plain and 7 mg/kg with adrenaline; calculate the total dose including surgeon infiltration before every case."
+      ]
+    },
+    {
+      "h": "Tonsillectomy and the bleeding tonsil",
+      "p": [
+        "Indications are recurrent tonsillitis and obstructive sleep-disordered breathing. Children with severe obstructive sleep apnoea have upregulated opioid sensitivity from recurrent hypoxia, and ultra-rapid CYP2D6 metabolisers have died after codeine: assess with history, oximetry or polysomnography where available, and plan opioid-sparing analgesia (paracetamol, ibuprofen, dexamethasone, small titrated doses of fentanyl or morphine at about half the usual dose). The AAO-HNS 2019 guideline recommends a single intra-operative dose of dexamethasone, ibuprofen and paracetamol for pain, no perioperative antibiotics and no codeine under 12 years, and overnight monitoring for children under 3 years or with severe apnoea (apnoea-hypopnoea index of 10 or more, or saturation nadir below 80%).",
+        "Airway: a south-facing RAE tube or a reinforced laryngeal mask; the Boyle-Davis gag can compress, kink or displace either, so watch airway pressure and capnography at insertion and removal. Extubate either deep in the lateral head-down (tonsillar) position in uncomplicated children or awake in those with apnoea or URTI, after suction under vision and confirmation that the throat pack, if used, is out."
+      ],
+      "list": [
+        "Post-tonsillectomy haemorrhage: primary within 24 hours (usually within 6-8 hours, surgical) or secondary at 5-10 days (slough separation and infection); overall rate a few percent.",
+        "Assess blood loss by tachycardia, pallor, capillary refill, restlessness and frequent swallowing; hypotension is late. Check haemoglobin and crossmatch, review the previous anaesthetic chart for grade of laryngoscopy and tube size.",
+        "Resuscitate before induction with isotonic fluid 10-20 mL/kg and blood if needed; tranexamic acid 15 mg/kg is commonly given.",
+        "Induction: experienced anaesthetist and assistant, two working large-bore suckers, pre-oxygenation, rapid sequence with a reduced dose of induction agent (ketamine or propofol) and suxamethonium or rocuronium, videolaryngoscope with direct option as blood can obscure the camera, tube half a size smaller with stylet. Inhalational induction head-down in the left lateral position is an older alternative now rarely used.",
+        "After haemostasis pass a wide orogastric tube to empty swallowed blood, extubate fully awake on the side, and observe for re-bleeding; consider a coagulation screen for von Willebrand disease if bleeding was unexplained."
+      ]
+    },
+    {
+      "h": "Cleft lip and palate",
+      "list": [
+        "Timing: lip at about 3 months (the traditional rule of tens: 10 weeks, 10 pounds, haemoglobin 10 g/dL), palate at 9-18 months before speech develops, alveolar bone graft at 8-11 years.",
+        "Up to 30% are syndromic. Pierre Robin sequence (micrognathia, glossoptosis, cleft palate) gives a difficult airway that improves with growth; Treacher Collins and hemifacial microsomia worsen with age; 22q11 deletion brings conotruncal cardiac defects, hypocalcaemia and immune deficiency. Look for chronic rhinorrhoea, aspiration, failure to thrive and anaemia, common in Indian outreach settings.",
+        "Laryngoscopy can be difficult with bilateral or wide left-sided clefts and a protruding premaxilla: the blade falls into the cleft; pack it with gauze and use a paramedian approach or videolaryngoscope. Maintain spontaneous ventilation in the syndromic difficult airway.",
+        "Airway: oral south-facing RAE tube fixed in the midline of the lower lip; the Dingman gag can compress the tube or push it endobronchial; throat pack inserted and removed by the surgeon with explicit counts.",
+        "Analgesia: bilateral infraorbital nerve block for lip repair; for palate, surgeon infiltration, greater palatine or suprazygomatic maxillary nerve blocks, paracetamol and NSAID, minimal opioid.",
+        "After palate repair the nasopharyngeal airway is narrowed and the tongue swollen: extubate awake after gentle suction along the tongue only, consider a tongue stitch or nasopharyngeal airway in syndromic children, avoid oral airways, give humidified oxygen and monitor overnight with arm splints.",
+        "Bleeding into the airway and laryngospasm are the other early complications. Safety standards for outreach cleft surgery (for example Smile Train protocols) require pulse oximetry, capnography, a trained paediatric anaesthesia provider and postoperative monitoring."
+      ]
+    },
+    {
+      "h": "Strabismus and inguinal hernia",
+      "list": [
+        "Oculocardiac reflex: afferent via ciliary nerves and the ophthalmic division of the trigeminal nerve to the trigeminal sensory nucleus, efferent via the vagus; bradycardia, junctional rhythm or asystole on traction, especially of the medial rectus. It fatigues with repetition and is worsened by hypercapnia, hypoxia and light anaesthesia.",
+        "Management: ask the surgeon to release traction, check depth and ventilation, then atropine 10-20 micrograms/kg or glycopyrrolate 10 micrograms/kg IV; prophylactic IV anticholinergic at induction is reasonable; peribulbar or sub-Tenon block reduces the reflex and pain.",
+        "PONV after squint surgery is common without prophylaxis: give ondansetron 0.1-0.15 mg/kg and dexamethasone 0.15 mg/kg, use propofol-based anaesthesia where practical, avoid nitrous oxide and long-acting opioids, hydrate well.",
+        "A flexible laryngeal mask is suitable; suxamethonium causes sustained extraocular muscle contraction for about 15-20 minutes, invalidating the forced duction test. The historical association of squint with malignant hyperthermia is weak; watch for masseter spasm if suxamethonium is used.",
+        "Inguinal hernia in the well child over 1 year: day case, laryngeal mask, caudal or ilioinguinal or TAP block, paracetamol and ibuprofen.",
+        "Laparoscopic hernia repair needs tracheal intubation in infants and is covered poorly by a caudal for port-site and peritoneal pain: add local infiltration.",
+        "Ex-premature infant: awake spinal or GA with block, no opioid, and overnight apnoea monitoring under 60 weeks post-conceptional age. Incarcerated hernia is a full-stomach emergency after fluid resuscitation."
+      ]
+    },
+    {
+      "h": "The child with congenital heart disease for non-cardiac surgery",
+      "p": [
+        "Establish the anatomy and current physiology: unrepaired, palliated or repaired; shunt direction; cyanosis and haematocrit; ventricular function; pulmonary hypertension; arrhythmia or pacemaker; medication including anticoagulants; recent echo and the cardiologist's letter. Registry data (Pediatric Perioperative Cardiac Arrest registry; ACS NSQIP Pediatric analyses) show that major and severe lesions carry several-fold higher perioperative mortality, and that arrests cluster in single-ventricle patients, severe aortic stenosis and cardiomyopathy."
+      ],
+      "table": {
+        "head": ["Physiology", "Aims", "Practical points"],
+        "rows": [
+          ["Left-to-right shunt (ASD, VSD, PDA)", "Avoid falls in pulmonary vascular resistance and big rises in systemic resistance that increase shunt and pulmonary flow", "Avoid high FiO2 and hyperventilation in large shunts; volatile induction little affected; watch for heart failure and pulmonary hypertension"],
+          ["Right-to-left shunt (tetralogy of Fallot, Eisenmenger)", "Maintain systemic resistance and preload, lower pulmonary resistance, avoid tachycardia and catecholamine surges", "Inhalational induction is slower and IV faster; meticulous de-airing of lines; hydrate during fasting; ketamine is useful; phenylephrine for desaturation"],
+          ["Hypercyanotic spell", "Relieve infundibular spasm and raise systemic resistance", "100% oxygen, deepen anaesthesia, knees to chest, fluid 10-20 mL/kg, phenylephrine 5-10 micrograms/kg, morphine 0.1 mg/kg, esmolol or propranolol, bicarbonate"],
+          ["Single ventricle: Glenn or Fontan", "Passive pulmonary blood flow needs preload, low pulmonary resistance, low intrathoracic pressure and sinus rhythm", "Avoid dehydration; spontaneous ventilation or low mean airway pressure with short inspiratory time and minimal PEEP; laparoscopy with low pressures and caution; cardiac centre"],
+          ["Left-sided obstruction (aortic stenosis, Williams syndrome)", "Maintain coronary perfusion pressure, rate and rhythm", "High risk of arrest at induction: titrate slowly, treat hypotension immediately with phenylephrine"],
+          ["Pulmonary hypertension", "Avoid hypoxia, hypercapnia, acidosis, hypothermia and pain", "Adequate depth before airway instrumentation; pulmonary vasodilators and inotropes ready; consider avoiding elective surgery outside a specialist centre"]
+        ]
+      },
+      "list": [
+        "Endocarditis prophylaxis (AHA 2007, reaffirmed 2021): only for dental procedures involving gingival manipulation or respiratory mucosal incision in patients with prosthetic valves or material, previous endocarditis, unrepaired cyanotic disease, repairs with prosthetic material within 6 months or with residual defects next to prosthetic material, and transplant valvulopathy: amoxicillin 50 mg/kg (maximum 2 g) 30-60 minutes before.",
+        "Cyanotic children with haematocrit above about 65% are at risk of thrombosis: avoid prolonged fasting without IV fluid; coagulation is often abnormal.",
+        "Decide the venue: simple repaired lesions with normal function can be done locally; functionally single ventricle, pulmonary hypertension, ventricular dysfunction and severe obstruction need a centre with paediatric cardiac anaesthesia and intensive care."
+      ]
+    }
+  ],
+  "pearls": [
+    "Negative aspiration does not exclude intravascular caudal injection: watch the T wave.",
+    "Never use caudal clonidine in a 44-week ex-premature infant.",
+    "In the bleeding tonsil the first drug is fluid, not propofol.",
+    "After palate repair, an oropharyngeal airway can disrupt the repair: use a nasopharyngeal airway placed by the surgeon.",
+    "A Fontan patient who is hypotensive after induction and positive-pressure ventilation needs volume and lower airway pressure, not more anaesthetic."
+  ],
+  "guidelines": [
+    { "name": "ESRA/ASRA recommendations on local anesthetics and adjuvants dosage in pediatric regional anesthesia", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29319604/" },
+    { "name": "Walker et al. Complications in pediatric regional anesthesia: an analysis of more than 100,000 blocks from the Pediatric Regional Anesthesia Network (Anesthesiology)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/30074928/" },
+    { "name": "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update)", "year": "2019", "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/tonsillectomy-in-children-update/" }
+  ],
+  "videos": [
+    { "title": "Ultrasound-guided caudal block in children", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+guided+caudal+block+children+technique", "kind": "search" },
+    { "title": "Anaesthesia for the bleeding tonsil", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=bleeding+tonsil+anaesthesia+management", "kind": "search" },
+    { "title": "Anaesthesia for children with congenital heart disease undergoing non-cardiac surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=congenital+heart+disease+non-cardiac+surgery+anaesthesia+children", "kind": "search" }
+  ],
+  "reading": [
+    "Smith's Anesthesia for Infants and Children: chapters on regional anesthesia, otorhinolaryngologic procedures and plastic surgery",
+    "A Practice of Anesthesia for Infants and Children (Cote, Lerman, Anderson): chapters on regional anesthesia and on the child with congenital heart disease for non-cardiac surgery",
+    "NYSORA: paediatric caudal and peripheral nerve block chapters (open access)",
+    "WFSA Anaesthesia Tutorial of the Week: tutorials on caudal anaesthesia, cleft lip and palate surgery, and the bleeding tonsil",
+    "BJA Education: articles on anaesthesia for paediatric tonsillectomy and on children with heart disease for non-cardiac surgery"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "You are the consultant on call at 11 pm. A 6-year-old who had a tonsillectomy that morning is spitting blood and has a heart rate of 150. Tell me how you manage this.",
+      "framework": "Assess and resuscitate, prepare, induction plan with justification, after haemostasis.",
+      "answer": [
+        "This is primary haemorrhage with at least moderate hypovolaemia; the child has also swallowed blood, has a potentially difficult view and has residual effects of the morning's anaesthetic.",
+        "I go to the child: airway, colour, capillary refill, blood pressure; sit forward; two IV cannulae or intraosseous if needed; bolus 20 mL/kg balanced crystalloid and repeat; haemoglobin, crossmatch and coagulation; tranexamic acid 15 mg/kg.",
+        "I do not induce until heart rate and perfusion improve, unless bleeding is torrential, in which case resuscitation continues in theatre.",
+        "I read the morning's chart: laryngoscopy grade, tube size, drugs and doses.",
+        "Theatre set-up: second anaesthetist or senior resident, skilled assistant, two wide-bore Yankauer suckers, tubes of the previous size and half a size smaller with a stylet, video and direct laryngoscopes, surgeon scrubbed.",
+        "Pre-oxygenate in whatever position the child tolerates, then rapid sequence induction with ketamine 1-2 mg/kg or reduced-dose propofol and suxamethonium 1.5-2 mg/kg or rocuronium 1 mg/kg; suction under vision and intubate.",
+        "Maintain with volatile, continue fluid and transfuse if haemoglobin or ongoing loss warrants; empty the stomach with a large orogastric tube at the end.",
+        "Extubate wide awake in the lateral position, observe in a high-dependency area overnight and recheck haemoglobin."
+      ],
+      "pitfalls": [
+        "Inducing a shocked child with a full dose of propofol.",
+        "Forgetting the stomach full of blood."
+      ],
+      "followups": [
+        "You see only blood at laryngoscopy and saturation is falling: what now?",
+        "Would you consider an inhalational induction?",
+        "How do you estimate this child's blood volume and transfusion trigger?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe how you perform a caudal block in a 15 kg child for orchidopexy, including the drug and dose.",
+      "framework": "Consent and contraindications, technique, dose calculation, safety checks, adjuvant, discharge.",
+      "answer": [
+        "Parental consent including failure, motor weakness, retention and rare serious complications; I check for contraindications such as a sacral dimple, infection or coagulopathy.",
+        "Under GA with monitoring, left lateral position with hips and knees flexed, full asepsis.",
+        "I identify the sacral cornua and hiatus, insert a 22 G cannula at 45 degrees until I feel the membrane give, flatten and advance the cannula only, and confirm with ultrasound when available.",
+        "Orchidopexy needs a block to about T10-L1 for cord traction: 1 mL/kg, that is 15 mL of 0.2% ropivacaine (30 mg, 2 mg/kg) or 0.25% levobupivacaine (37.5 mg, 2.5 mg/kg).",
+        "Aspirate for blood and CSF, inject slowly in 2-3 mL increments watching the ECG T wave and heart rate, and feel for subcutaneous swelling.",
+        "For a longer block in a day case I prefer IV dexamethasone; caudal clonidine 1 microgram/kg is an option if a slightly longer stay is acceptable.",
+        "Regular paracetamol and ibuprofen; discharge when comfortable and able to move the legs, with advice about residual weakness; voiding before discharge is not mandatory in low-risk children."
+      ],
+      "pitfalls": [
+        "Exceeding the maximum dose by using 1.25 mL/kg of 0.25% bupivacaine without checking mg/kg.",
+        "Advancing the needle deep into the canal in a small child."
+      ],
+      "followups": [
+        "What does PRAN tell us about the safety of blocks under GA?",
+        "How would you recognise and treat intravascular injection?",
+        "What alternatives to caudal would you offer?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 4-year-old with unrepaired tetralogy of Fallot, saturation 78% in air and haematocrit 62%, needs dental extractions for abscesses. How do you proceed?",
+      "framework": "Where and who, pre-operative optimisation, physiological goals, induction and spell management, prophylaxis and postoperative care.",
+      "answer": [
+        "This is a cyanotic child with a right-to-left shunt for a procedure that carries endocarditis and bacteraemia risk: I discuss with the cardiologist and do it in a centre with paediatric cardiac support, on a morning list.",
+        "Review echo and history of spells, continue propranolol, avoid dehydration with IV maintenance fluid during fasting or clear fluids to 1 hour.",
+        "Premedication with oral midazolam to avoid crying; endocarditis prophylaxis with amoxicillin 50 mg/kg before the procedure.",
+        "Goals: maintain systemic vascular resistance and preload, avoid tachycardia, hypovolaemia and increases in pulmonary resistance; all lines free of air.",
+        "Induction with ketamine 1-2 mg/kg IV or a careful sevoflurane induction accepting slower uptake; phenylephrine drawn up and diluted.",
+        "Nasal or oral intubation with throat pack; controlled ventilation with normocapnia and low airway pressures; adequate analgesia with local anaesthetic by the dentist and paracetamol.",
+        "If a spell occurs: 100% oxygen, deepen, fluid bolus, phenylephrine 5-10 micrograms/kg, then esmolol; abdominal compression or knees to chest.",
+        "Extubate awake and calm, monitor in a high-dependency area, keep hydrated, and refer for definitive cardiac repair."
+      ],
+      "pitfalls": [
+        "Treating desaturation with more oxygen and hyperventilation alone.",
+        "Giving endocarditis prophylaxis to every cardiac child, or forgetting it in this one."
+      ],
+      "followups": [
+        "Why is inhalational induction slower in right-to-left shunt?",
+        "Would you venesect this child before surgery?",
+        "Which congenital lesions carry the highest anaesthetic risk?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 10-month-old with Pierre Robin sequence is listed for cleft palate repair. What are the issues and how will you manage the airway before and after surgery?",
+      "framework": "Assessment, airway plan A to D, intra-operative points, extubation and postoperative monitoring.",
+      "answer": [
+        "Issues: difficult mask ventilation and laryngoscopy from micrognathia and glossoptosis, possible obstructive sleep apnoea and associated anomalies, and a high risk of postoperative airway obstruction once the palate is closed.",
+        "I ask about feeding, prone sleeping, apnoea and previous anaesthetics, examine mouth opening and jaw, and check for cardiac disease.",
+        "Plan: inhalational induction keeping spontaneous breathing, with a nasopharyngeal airway and a correctly sized laryngeal mask available as rescue; IV access before airway manipulation; atropine ready.",
+        "Videolaryngoscope with a hyperangulated or paediatric blade as the first attempt; if that fails, fibreoptic intubation through the laryngeal mask; ENT surgeon and front-of-neck equipment informed for a severe case.",
+        "South-facing RAE tube secured in the midline; I check ventilation again when the Dingman gag is opened.",
+        "Analgesia with paracetamol, NSAID and maxillary or palatine nerve blocks, minimal opioid.",
+        "Extubate fully awake after the surgeon places a tongue suture or nasopharyngeal airway; no oral airway; nurse lateral or prone.",
+        "Postoperative high-dependency care with continuous oximetry for at least 24 hours."
+      ],
+      "pitfalls": [
+        "Giving a muscle relaxant before proving mask ventilation.",
+        "Deep extubation."
+      ],
+      "followups": [
+        "How does the airway in Treacher Collins syndrome change with age?",
+        "What would you do if the child obstructs in recovery?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents to perform paediatric regional blocks safely?",
+      "framework": "Knowledge, supervised skill acquisition, safety culture, assessment.",
+      "answer": [
+        "Start with a short seminar on anatomy by age, weight-based maximum doses and the PRAN and ADARPEF safety data.",
+        "Teach a pre-block routine: consent, calculated maximum dose written on the chart, stop-before-you-block side check, asepsis, lipid emulsion location known.",
+        "Skills on gel phantoms and ultrasound scanning of volunteers, then caudal and ilioinguinal or TAP blocks under direct supervision with a logbook and a target number before independent practice.",
+        "Emphasise incremental injection with ECG observation and never exceeding dose limits when the surgeon also infiltrates.",
+        "Use workplace-based assessment (direct observation of procedural skills) and a simulation of local anaesthetic toxicity in a child.",
+        "Audit block success, complications and postoperative pain scores, and feed results back at departmental meetings."
+      ],
+      "pitfalls": [
+        "Teaching technique without dose discipline and rescue."
+      ],
+      "followups": [
+        "Which block would you teach first and why?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "clinical-anaphylaxis",
+  "domain": "clinical",
+  "order": 21,
+  "title": "Perioperative anaphylaxis",
+  "priority": "must",
+  "summary": "Recognise anaphylaxis when hypotension is the only sign, treat with titrated intravenous adrenaline and large-volume fluid, time the tryptase samples, and take responsibility for referral and communication.",
+  "highYield": [
+    "NAP6 (RCoA 2018): incidence of severe perioperative anaphylaxis about **1 in 10,000 anaesthetics**; 266 grade 3-5 cases analysed; 10 deaths.",
+    "Culprits in NAP6: **antibiotics 47%** (co-amoxiclav and teicoplanin most often; teicoplanin had the highest rate per exposure), **neuromuscular blockers 33%** (rocuronium and suxamethonium; suxamethonium about twice the rate of others), **chlorhexidine 9%**, **Patent Blue dye** fourth. Latex caused no cases.",
+    "Presentation: **hypotension was the first feature in about half** and present in all; bronchospasm was the first feature in about one in five; rash is often absent or late. Onset within 5 minutes in two-thirds and within 10 minutes in over 80%.",
+    "Adult adrenaline dose for anaesthetists: **50 micrograms IV** (0.5 mL of 1:10,000), repeated every 1-2 minutes and escalated; start an infusion after about three boluses. No IV access: 500 micrograms IM (0.5 mL of 1:1,000). Paediatric IV: 1 microgram/kg titrated; IM 10 micrograms/kg.",
+    "Fluid: rapid crystalloid boluses of 500-1,000 mL in adults (20 mL/kg in children), repeated; several litres may be needed because of capillary leak and vasodilatation.",
+    "Start chest compressions if systolic pressure falls **below 50 mmHg** in an anaesthetised adult (NAP6 recommendation).",
+    "Refractory anaphylaxis: adrenaline infusion plus second vasopressor (noradrenaline, vasopressin or metaraminol); **glucagon 1-2 mg IV** in patients on beta-blockers; consider sugammadex only if rocuronium is suspected and standard treatment has failed (evidence is weak).",
+    "Mast cell tryptase: first sample **as soon as the patient is stable**, second at **1-2 hours** (no later than 4 hours), baseline at **more than 24 hours**. A rise above (1.2 x baseline) + 2 micrograms/L supports mast cell activation.",
+    "Antihistamines and corticosteroids are not part of initial resuscitation (Resuscitation Council UK 2021); they may be given later for skin symptoms or refractory reactions.",
+    "The anaesthetist is responsible for referral to an allergy clinic with full records, for telling the patient, and for reporting; in India report the adverse drug reaction to the Pharmacovigilance Programme of India."
+  ],
+  "deep": [
+    {
+      "h": "Mechanisms and grading",
+      "list": [
+        "**IgE-mediated (allergic)**: prior sensitisation; cross-linking of IgE on mast cells and basophils releases histamine, tryptase, leukotrienes and platelet activating factor. Sensitisation to neuromuscular blockers may arise from quaternary ammonium ions in cosmetics, disinfectants and the cough suppressant pholcodine; a French case-control study (ALPHO) found a strong association and pholcodine was withdrawn from European and several other markets in 2023.",
+        "**Non-IgE-mediated**: direct mast cell activation via the MRGPRX2 receptor (atracurium, mivacurium, vancomycin, fluoroquinolones, opioids such as morphine), complement activation (contrast media, protamine), or bradykinin pathways (ACE inhibitor angioedema). Clinically indistinguishable in the acute phase and treated identically.",
+        "**Grading** (modified Ring and Messmer as used in NAP6): grade 1 cutaneous only; grade 2 moderate multi-organ features not life-threatening; grade 3 life-threatening hypotension or bronchospasm; grade 4 cardiac or respiratory arrest; grade 5 fatal.",
+        "**Risk factors for poor outcome** in NAP6: older age, obesity, ASA 3 or more, coronary artery disease, and treatment with beta-blockers or ACE inhibitors.",
+        "**Kounis syndrome**: allergic coronary vasospasm or plaque rupture; consider when ST changes accompany anaphylaxis."
+      ]
+    },
+    {
+      "h": "Recognition and differential diagnosis",
+      "p": [
+        "Under anaesthesia the patient cannot report symptoms, the skin is covered and vasodilatation is expected. The usual error is to treat hypotension repeatedly with ordinary vasopressor boluses before considering anaphylaxis. In NAP6, recognition and starting specific treatment was prompt in most cases, but adrenaline was sometimes delayed or underdosed and fluid resuscitation was frequently inadequate."
+      ],
+      "list": [
+        "Suspect anaphylaxis with unexplained hypotension unresponsive to usual treatment, bronchospasm or sudden rise in airway pressure, fall in end-tidal CO2, tachycardia (bradycardia occurs in about 10% and is ominous), flushing, urticaria or angioedema.",
+        "Differential for hypotension: anaesthetic overdose, hypovolaemia or bleeding, high neuraxial block, sepsis, embolism (air, cement, amniotic fluid, thrombus), tension pneumothorax, myocardial ischaemia or arrhythmia, LAST, vasovagal reflex.",
+        "Differential for bronchospasm: light anaesthesia, airway irritation, aspiration, endobronchial intubation, asthma or COPD, kinked or blocked tube.",
+        "Timing clues: antibiotics and neuromuscular blockers within minutes of induction; chlorhexidine (skin preparation, coated central venous catheters, urethral gel) and Patent Blue dye 15-30 minutes or later; sugammadex at the end of surgery; latex typically 30-60 minutes into surgery."
+      ]
+    },
+    {
+      "h": "Immediate management",
+      "list": [
+        "**Call for help**, state the diagnosis aloud, note the time, and use a cognitive aid (Association of Anaesthetists Quick Reference Handbook or the Resuscitation Council UK peri-operative anaphylaxis algorithm).",
+        "**Remove triggers**: stop infusions of colloid or antibiotic, remove chlorhexidine-coated lines or gels and latex if implicated; ask the surgeon to stop.",
+        "**Airway and breathing**: 100% oxygen; secure the airway early if there is angioedema; maintain anaesthesia with a volatile if blood pressure allows (also a bronchodilator).",
+        "**Adrenaline IV**: adults and children over 12 years 50 micrograms; children 1 microgram/kg; repeat and double if no response. For grade 4 (arrest), 1 mg IV as per advanced life support (children 10 micrograms/kg).",
+        "**Fluids**: elevate the legs; crystalloid 500-1,000 mL boluses rapidly, up to 3-5 L may be required. Avoid colloids already running.",
+        "**Infusion**: if more than three boluses are needed start adrenaline by infusion (peripheral initially), titrated to effect.",
+        "**Bronchospasm**: adrenaline is first-line; add salbutamol (inhaled through the circuit or IV), magnesium, and deepen volatile anaesthesia.",
+        "**Refractory**: second vasopressor; glucagon 1-2 mg for beta-blocked patients; vasopressin 1-2 units boluses; echocardiography to assess filling and contractility; consider extracorporeal support.",
+        "**Decide about surgery**: abandon unless stopping would be more dangerous; in NAP6 proceeding was not associated with worse outcome in less severe cases, but the default is to stop and stabilise.",
+        "**After stabilisation**: tryptase samples, transfer to critical care for at least 6-12 hours (biphasic reactions are uncommon but recognised), chlorphenamine and hydrocortisone at this stage if desired."
+      ]
+    },
+    {
+      "h": "Investigation, referral and what the anaesthetist must do",
+      "table": {
+        "head": ["Step", "Detail"],
+        "rows": [
+          ["Tryptase timing", "Immediately after resuscitation is under way; 1-2 hours after onset (not beyond 4 hours); baseline after 24 hours or at clinic. Label times clearly. A normal tryptase does not exclude anaphylaxis"],
+          ["Interpretation", "Acute level above (1.2 x baseline) + 2 micrograms/L indicates mast cell degranulation. A persistently high baseline suggests mastocytosis or hereditary alpha-tryptasaemia"],
+          ["Referral", "To a specialist allergy service for all grade 3-5 reactions and unexplained grade 1-2 reactions. Send: anaesthetic chart, timeline of every exposure including chlorhexidine, latex, dyes, colloids, antibiotics and the surgeon's drugs, description and treatment of the reaction, tryptase results. The NAP6 referral form is a useful template"],
+          ["Testing", "Skin prick and intradermal tests ideally 4-6 weeks after the reaction (earlier testing is acceptable if surgery is urgent, but negatives are less reliable). Specific IgE available for chlorhexidine, latex, suxamethonium and some antibiotics. Drug provocation testing for antibiotics, local anaesthetics and others under supervision. Basophil activation tests in specialised centres"],
+          ["Communication", "Explain to the patient and give a written letter listing suspects pending tests; flag the hospital record; advise a medical alert bracelet after confirmation"],
+          ["Reporting", "Hospital incident system and the national pharmacovigilance scheme (Pharmacovigilance Programme of India, coordinated by the Indian Pharmacopoeia Commission)"]
+        ]
+      },
+      "p": [
+        "In much of India, access to a perioperative allergy clinic with intradermal testing for anaesthetic drugs is limited to a few tertiary centres. A faculty candidate should be able to describe how a department can still provide a minimum service: timed tryptase (or at least stored serum), complete documentation, a standard referral letter and a link with the nearest immunology or dermatology unit able to perform testing."
+      ]
+    },
+    {
+      "h": "Culprits worth knowing in detail",
+      "list": [
+        "**Antibiotics**: now the leading cause in the UK, reflecting timing of prophylaxis at induction. Give antibiotics before induction with the patient awake and monitored where feasible, as NAP6 suggested. Most patients labelled penicillin-allergic are not; de-labelling reduces teicoplanin exposure. Cross-reactivity between penicillins and cephalosporins relates to side chains and is low (around 1-2%) for cefazolin.",
+        "**Neuromuscular blockers**: cross-sensitivity between agents is common, so the clinic should identify a safe alternative. Rocuronium and suxamethonium have the highest rates; cisatracurium among the lowest.",
+        "**Chlorhexidine**: the 'hidden allergen' in skin preparation, impregnated central lines, lubricating gels, wipes and mouthwash. Reactions are often delayed in onset and severe when exposure is via a central line or mucosa. Ask about it specifically and test every referred patient for it.",
+        "**Sugammadex**: anaphylaxis is well documented, typically within minutes of administration at the end of surgery; incidence estimates from Japanese series are of a similar order to those for neuromuscular blockers. The sugammadex-rocuronium complex can itself be allergenic. There is no convincing evidence that sugammadex treats rocuronium anaphylaxis.",
+        "**Blue dyes**: Patent Blue V and isosulfan blue for sentinel node mapping; onset 10-30 minutes; pulse oximetry reads falsely low; skin may be blue rather than red.",
+        "**Colloids**: gelatins far more than albumin. **Others**: protamine, aprotinin, tranexamic acid (rare), ondansetron, NSAIDs, contrast media, bone cement, ethylene oxide.",
+        "**Latex**: has declined sharply with latex-free environments; still relevant for spina bifida patients, healthcare workers and those with fruit cross-reactivity.",
+        "**Opioids, propofol and local anaesthetics** are very rare causes; egg or soya allergy is not a contraindication to propofol; true amide local anaesthetic allergy is exceptional."
+      ]
+    },
+    {
+      "h": "Anaesthesia after a previous suspected reaction",
+      "list": [
+        "**Elective surgery**: postpone until allergy investigation is complete if this does not harm the patient.",
+        "**Urgent surgery before testing** (recommendations of the International Suspected Perioperative Allergic Reaction group, 2019): obtain the previous records; avoid every drug and substance given before the reaction if alternatives exist; if a neuromuscular blocker was given, avoid all of them where possible, or choose one from a different class with awareness that cross-reactivity cannot be excluded; latex-free environment; no chlorhexidine (use povidone iodine); avoid histamine-releasing drugs.",
+        "Regional or volatile-based techniques are suitable: inhalational agents have not been shown to cause anaphylaxis.",
+        "Premedication with antihistamines and steroids does not prevent IgE-mediated anaphylaxis and should not create false security.",
+        "Have adrenaline drawn up, good IV access, and give each drug separately and slowly with observation."
+      ]
+    }
+  ],
+  "pearls": [
+    "The commonest fatal error is under-treatment: too little adrenaline, too little fluid, too late.",
+    "Absence of rash and absence of bronchospasm do not exclude anaphylaxis; isolated cardiovascular collapse is the most common presentation under anaesthesia.",
+    "Give the tryptase timing in a single sentence: now, 1-2 hours, and 24 hours.",
+    "Chlorhexidine is the allergen that non-anaesthetists forget: check the central line and the urethral gel.",
+    "Know both adult adrenaline doses and why IV titration is reserved for monitored settings: IV 50 micrograms for anaesthetists; IM 500 micrograms for everyone else."
+  ],
+  "guidelines": [
+    { "name": "RCoA NAP6: Perioperative Anaphylaxis (report and resources)", "year": "2018", "url": "https://www.rcoa.ac.uk/research/research-projects/national-audit-projects-naps/nap6-perioperative-anaphylaxis" },
+    { "name": "NAP6 full report PDF", "year": "2018", "url": "https://www.rcoa.ac.uk/sites/default/files/documents/2023-02/NAP6%20Report%202018.pdf" },
+    { "name": "Resuscitation Council UK / Association of Anaesthetists: Peri-operative anaphylaxis algorithm", "year": "2024", "url": "https://www.resus.org.uk/sites/default/files/2024-01/2526%20AAP%20RCUK%20periop%20anaphylaxis-8C.pdf" },
+    { "name": "Resuscitation Council UK: Emergency treatment of anaphylaxis, guidelines for healthcare providers", "year": "2021", "url": "https://www.resus.org.uk/sites/default/files/2021-05/Emergency%20Treatment%20of%20Anaphylaxis%20May%202021_0.pdf" },
+    { "name": "Association of Anaesthetists: Anaphylaxis and allergies resources", "year": "2018", "url": "https://anaesthetists.org/Our-work/Safety-alerts/Anaesthesia-emergencies/Anaphylaxis-and-allergies" }
+  ],
+  "videos": [
+    { "title": "NAP6 perioperative anaphylaxis: key findings", "source": "YouTube search (RCoA)", "url": "https://www.youtube.com/results?search_query=NAP6+perioperative+anaphylaxis+RCoA+findings", "kind": "search" },
+    { "title": "Perioperative anaphylaxis management simulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=perioperative+anaphylaxis+management+simulation+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Harper NJN et al. Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in NAP6. Br J Anaesth 2018",
+    "Garvey LH et al. Management of suspected immediate perioperative allergic reactions: an international overview and consensus recommendations. Br J Anaesth 2019",
+    "Miller's Anesthesia, chapter on Anaphylaxis and adverse drug reactions; Stoelting's Pharmacology and Physiology, chapter on allergic reactions",
+    "BJA Education article on perioperative anaphylaxis; WFSA Anaesthesia Tutorial of the Week on anaphylaxis",
+    "Pouessel G et al. Management of refractory anaphylaxis: an overview of current guidelines (open access, PMC)"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "Five minutes after induction with propofol, fentanyl and rocuronium and a dose of co-amoxiclav for a laparoscopic cholecystectomy, your patient's blood pressure is 55/30 mmHg, heart rate 135/min and the airway pressure is rising. What will you do?",
+      "framework": "Declare, adrenaline and fluids early, remove triggers, escalate for refractory shock, then samples, disposal and follow-up.",
+      "answer": [
+        "I declare suspected anaphylaxis, call for help, ask for the anaphylaxis box and cognitive aid, and tell the surgeon not to start.",
+        "Stop the antibiotic infusion, give 100% oxygen, confirm tube position and ventilation, and maintain anaesthesia with sevoflurane as pressure allows.",
+        "Adrenaline 50 micrograms IV immediately, repeated every one to two minutes, increasing the dose if there is no response; legs elevated.",
+        "Rapid crystalloid, 1 L as fast as possible through a pressurised line and repeated; I expect to need several litres. Insert a second large cannula and an arterial line.",
+        "If systolic pressure falls below 50 mmHg or the pulse is lost I start chest compressions and give 1 mg adrenaline per the arrest algorithm.",
+        "After three boluses I start an adrenaline infusion; if still refractory, add noradrenaline or vasopressin, give glucagon if he is on a beta-blocker, treat bronchospasm with salbutamol and magnesium, and get an echocardiogram.",
+        "Once stable: blood for tryptase now, at 1-2 hours and at 24 hours; cancel surgery; transfer to ICU; chlorphenamine and hydrocortisone can be given now.",
+        "Later I document a timed list of all exposures including chlorhexidine, explain to the patient, give a provisional warning letter, refer to the allergy clinic and report to the Pharmacovigilance Programme of India."
+      ],
+      "pitfalls": [
+        "Repeated phenylephrine or ephedrine before adrenaline",
+        "500 mL of fluid in total",
+        "Forgetting tryptase and referral"
+      ],
+      "followups": [
+        "Which agent is the most likely culprit and why?",
+        "Would you give sugammadex?",
+        "The patient needs the cholecystectomy next week for worsening cholecystitis: how will you anaesthetise him?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What were the main findings and recommendations of NAP6?",
+      "framework": "Method in a line, epidemiology, culprits, clinical features, management lessons, recommendations.",
+      "answer": [
+        "NAP6 was the Royal College of Anaesthetists' prospective one-year audit of grade 3 to 5 perioperative anaphylaxis in all UK NHS hospitals, reported in 2018, with 266 cases reviewed in detail.",
+        "Incidence was estimated at 1 in 10,000 anaesthetics; there were 10 deaths, and death was associated with older age, obesity, coronary disease and beta-blocker or ACE inhibitor therapy.",
+        "Antibiotics were the leading trigger at 47%, particularly co-amoxiclav and teicoplanin; neuromuscular blockers 33%; chlorhexidine 9%; Patent Blue dye next. Teicoplanin and suxamethonium had the highest rates per exposure. No latex cases.",
+        "Hypotension was the presenting feature in about half and universal eventually; bronchospasm presented first in under a fifth; rash was uncommon as a first sign. Most reactions began within 10 minutes.",
+        "Management was generally prompt but fluid administration was often inadequate, adrenaline was sometimes delayed, and cardiac compressions were often not started despite profound hypotension.",
+        "Recommendations: start CPR in adults when systolic pressure is below 50 mmHg; a departmental lead for perioperative anaphylaxis; anaphylaxis treatment and investigation packs in every theatre; give antibiotics before induction where practical; three tryptase samples; referral using a standard form, with testing for chlorhexidine in all cases.",
+        "It also highlighted long waits and variable quality in allergy clinics, and that many patients were not given adequate information."
+      ],
+      "pitfalls": [
+        "Saying neuromuscular blockers were the leading cause in NAP6",
+        "Not knowing the CPR threshold"
+      ],
+      "followups": [
+        "Why might teicoplanin feature so prominently?",
+        "How do Indian data or practice differ?",
+        "How would you implement NAP6 recommendations here?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How do you investigate a patient after a suspected perioperative anaphylactic reaction?",
+      "framework": "Acute (tryptase), documentation, clinic testing with timing, outcome communication.",
+      "answer": [
+        "Acutely, mast cell tryptase at three time points: as soon as resuscitation allows, at 1-2 hours, and a baseline after 24 hours. Tryptase peaks within about an hour and has a half-life of about two hours.",
+        "I interpret a rise greater than 1.2 times baseline plus 2 micrograms per litre as confirming mast cell activation; a negative result does not exclude anaphylaxis, especially in milder reactions.",
+        "I assemble a complete record: the anaesthetic chart, timing of every drug, antiseptic, dye, colloid, latex and line exposure, the clinical features, treatment and response.",
+        "I refer to a specialist allergy clinic. Testing is ideally at 4-6 weeks: skin prick and intradermal tests to all agents given and to chlorhexidine and latex, with alternative neuromuscular blockers tested to identify a safe option.",
+        "Serum specific IgE supports the diagnosis for chlorhexidine, latex, suxamethonium and some beta-lactams. Drug provocation is used when skin tests are negative or unavailable, for example antibiotics and local anaesthetics.",
+        "The clinic should return a clear statement of culprit, safe alternatives and advice for future anaesthesia, copied to the patient, surgeon and general practitioner; I ensure the hospital record is flagged."
+      ],
+      "pitfalls": [
+        "Single tryptase sample or wrong timing",
+        "Omitting chlorhexidine from the referral"
+      ],
+      "followups": [
+        "What causes a raised baseline tryptase?",
+        "What if there is no allergy service nearby?",
+        "How reliable are skin tests for neuromuscular blockers?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "As a new faculty member, how would you improve this department's preparedness for perioperative anaphylaxis?",
+      "framework": "Lead, kits, training, pathway, data.",
+      "answer": [
+        "Propose a named departmental lead for perioperative allergy, as NAP6 recommends, and offer to take it on.",
+        "Standardise anaphylaxis packs in every anaesthetising location including remote sites: adrenaline ampoules with pre-printed dilution instructions, the laminated algorithm, tryptase tubes with timing labels and request forms, and the referral proforma.",
+        "Agree with the laboratory how tryptase is processed; if it is sent out, define storage and transport so that samples are not wasted.",
+        "Training: simulation-based drills for residents, technicians and nurses twice a year, emphasising early adrenaline, volume and CPR at a systolic below 50 mmHg.",
+        "A referral pathway with the nearest immunology or dermatology unit capable of skin testing, and a template patient letter.",
+        "Prevention measures: antibiotic prophylaxis before induction where practical, chlorhexidine allergy question on the pre-anaesthetic form, latex-free theatre policy, penicillin allergy de-labelling with medicine and microbiology.",
+        "Keep a departmental register and report every case to the Pharmacovigilance Programme of India; review at morbidity meetings."
+      ],
+      "pitfalls": [
+        "Only describing the drug treatment",
+        "Ignoring the laboratory and referral logistics"
+      ],
+      "followups": [
+        "What goes in the pack?",
+        "How would you measure improvement?",
+        "How would you set up skin testing locally?"
+      ]
+    }
+  ]
+}
