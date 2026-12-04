@@ -1,0 +1,292 @@
+{
+  "id": "subspec-bariatric-plastic-misc",
+  "domain": "subspec",
+  "order": 27,
+  "title": "Bariatric, plastic and liposuction, ECT, dental chair, and the patient on psychiatric medication",
+  "priority": "should",
+  "summary": "Dose and ventilate the obese patient correctly, know tumescent lidocaine limits and when toxicity peaks, modify the physiological response to ECT, run safe dental anaesthesia, and avoid the dangerous interactions of MAOIs, lithium and serotonergic drugs.",
+  "highYield": [
+    "Obesity dosing: induction propofol, non-depolarising relaxants, opioids and paracetamol on lean or ideal body weight; suxamethonium on total body weight; sugammadex is licensed on actual body weight.",
+    "Screen for sleep apnoea with STOP-Bang (5 or more is high risk) and for obesity hypoventilation (daytime PaCO2 above 45 mmHg, raised bicarbonate).",
+    "Induce and extubate in the ramped, head-up position; use PEEP and recruitment. **PROBESE** (JAMA 2019): higher PEEP with recruitment did not reduce post-operative pulmonary complications in obese patients.",
+    "Bariatric surgery eligibility (ASMBS/IFSO 2022): BMI 35 or more regardless of comorbidity, 30-34.9 with metabolic disease; thresholds are lower for Asian populations.",
+    "Tumescent liposuction: lidocaine up to 35 mg/kg is widely accepted and up to 55 mg/kg is quoted in dermatological guidance; plasma levels peak about 8-16 hours after infiltration, so toxicity presents after discharge.",
+    "ECT: brief parasympathetic discharge (bradycardia, asystole) then a sympathetic surge for several minutes. Propofol shortens the seizure, etomidate and ketamine lengthen it; suxamethonium 0.5-1 mg/kg modifies the convulsion.",
+    "India's **Mental Healthcare Act 2017** prohibits ECT without muscle relaxant and anaesthesia, and restricts ECT in minors.",
+    "MAOIs: avoid pethidine and tramadol (serotonin syndrome) and indirect sympathomimetics such as ephedrine (hypertensive crisis). Use morphine or fentanyl and titrated direct-acting vasopressors. Current practice is to continue the drug.",
+    "Lithium: therapeutic 0.6-1.0 mmol/L, toxic above 1.5 mmol/L; prolongs neuromuscular block; levels rise with NSAIDs, ACE inhibitors, thiazides and dehydration. Omit for 24 hours before major surgery.",
+    "Serotonin syndrome (Hunter criteria): a serotonergic drug plus clonus, with agitation, sweating, tremor, hyperreflexia and hyperthermia; onset within hours. Treat by stopping the drug, benzodiazepines, cooling and cyproheptadine."
+  ],
+  "deep": [
+    {
+      "h": "Bariatric surgery: assessment and pharmacology",
+      "p": [
+        "Obesity (WHO class 1 BMI 30-34.9, class 2 35-39.9, class 3 40 or more; Asian cut-offs are lower, with overweight from 23 and obesity from 25-27.5) matters to the anaesthetist through its effects on the airway, lungs and heart, and through the metabolic syndrome. Fat distribution is more informative than BMI: central (android) obesity carries the cardiometabolic and airway risk."
+      ],
+      "list": [
+        "Respiratory: reduced FRC and expiratory reserve volume, so airway closure during tidal breathing, rapid desaturation during apnoea, increased oxygen consumption and work of breathing.",
+        "Sleep-disordered breathing: STOP-Bang (snoring, tiredness, observed apnoea, pressure, BMI above 35, age above 50, neck above 40 cm, male gender). Obesity hypoventilation syndrome and pulmonary hypertension mark high risk: get a blood gas, bicarbonate and echocardiogram. Continue CPAP perioperatively.",
+        "Cardiovascular: hypertension, left ventricular hypertrophy and diastolic dysfunction, atrial fibrillation, ischaemic disease, venous thromboembolism.",
+        "Other: type 2 diabetes, fatty liver, reflux, difficult venous access and non-invasive pressure measurement.",
+        "Airway: mask ventilation is more often difficult than intubation. Predictors are large neck circumference, high Mallampati class and sleep apnoea. Videolaryngoscope first.",
+        "GLP-1 receptor agonists delay gastric emptying. Multisociety guidance issued in 2024 moved from routine withholding to continuing in most patients with risk assessment, a clear-liquid diet beforehand for those at higher risk, and gastric ultrasound or rapid sequence precautions when the stomach may be full."
+      ],
+      "table": {
+        "head": ["Drug", "Dose on", "Comment"],
+        "rows": [
+          ["Propofol induction", "Lean body weight", "Titrate to effect; infusion maintenance closer to total or adjusted weight"],
+          ["Thiopentone", "Lean body weight", ""],
+          ["Suxamethonium", "Total body weight", "Increased plasma cholinesterase and extracellular volume"],
+          ["Rocuronium, vecuronium, atracurium, cisatracurium", "Ideal or lean body weight", "Dosing on total weight prolongs block"],
+          ["Fentanyl, remifentanil, morphine", "Lean body weight", "Sensitivity to respiratory depression is increased with sleep apnoea"],
+          ["Neostigmine", "Total body weight up to the usual maximum", ""],
+          ["Sugammadex", "Actual body weight per label", "Dosing on ideal weight plus 40% has been shown adequate in studies; always confirm with a monitor"],
+          ["Local anaesthetics", "Ideal or lean body weight", ""],
+          ["LMWH prophylaxis", "Increased dose by weight band", "Follow local protocol"]
+        ]
+      }
+    },
+    {
+      "h": "Bariatric surgery: conduct",
+      "list": [
+        "Procedures: sleeve gastrectomy and Roux-en-Y gastric bypass make up most work, almost all laparoscopic, in steep reverse Trendelenburg.",
+        "Position: ramped, with the external auditory meatus level with the sternal notch; operating table rated for the weight; padding and straps; both arms accessible.",
+        "Pre-oxygenation head-up 25-30 degrees with a tight mask and CPAP, or high-flow nasal oxygen; aim for an end-tidal oxygen above 0.9.",
+        "Ventilation: tidal volume 6-8 mL/kg of predicted body weight, PEEP and recruitment manoeuvres after intubation and after pneumoperitoneum, avoid routine 100% oxygen. PROBESE found that PEEP 12 cmH2O with recruitment gave no fewer pulmonary complications than PEEP 4 cmH2O, though intraoperative oxygenation was better.",
+        "Anaesthetic: short-acting agents (desflurane or sevoflurane, or propofol-remifentanil), depth monitoring, quantitative neuromuscular monitoring with deep block if the surgeon needs it and complete reversal to a train-of-four ratio of at least 0.9.",
+        "Analgesia: opioid-sparing multimodal regimen (paracetamol, NSAID if not contraindicated, dexamethasone, local anaesthetic to ports or transversus abdominis plane block, and adjuncts such as dexmedetomidine or ketamine). Fully opioid-free anaesthesia is debated; a randomised trial of dexmedetomidine-based opioid-free anaesthesia was stopped for bradycardia.",
+        "Nausea prophylaxis with at least two or three agents: this population is high risk.",
+        "Calibration tube and leak test: remember to withdraw the orogastric tube before stapling.",
+        "Extubation: awake, head-up, fully reversed. Recovery sitting up with CPAP or high-flow oxygen if needed; continuous oximetry for those with sleep apnoea on opioids.",
+        "Post-operative: early mobilisation, thromboprophylaxis, and a low threshold to investigate tachycardia (leak or bleed). Rhabdomyolysis after long cases presents as buttock or back pain with raised creatine kinase.",
+        "ERAS Society bariatric guideline (2021 update) covers pre-operative weight loss and liver-shrinking diet, smoking and alcohol cessation, multimodal analgesia and prophylaxis against nausea and thrombosis.",
+        "Later presentations after bariatric surgery: nutritional deficiencies (iron, B12, thiamine), altered absorption of oral drugs, dumping, internal hernia."
+      ]
+    },
+    {
+      "h": "Plastic surgery, liposuction and tumescent anaesthesia",
+      "p": [
+        "Free-flap principles are covered under onco-anaesthesia. Aesthetic surgery adds a healthy patient with high expectations, long procedures, combined operations, and frequently an office or day-care setting with fewer resources. Liposuction is the procedure with the most anaesthetic-specific knowledge."
+      ],
+      "list": [
+        "Wetting solutions: 'superwet' infiltrates about 1 mL per mL of aspirate; 'tumescent' infiltrates 2-3 mL per mL. Klein's solution is very dilute lidocaine (0.05-0.1%) with adrenaline 1:1,000,000 in Ringer's lactate or saline, with bicarbonate.",
+        "Lidocaine dose: the conventional 7 mg/kg limit with adrenaline does not apply, because of slow absorption from poorly perfused fat, tissue binding, vasoconstriction and removal of part of the dose in the aspirate. Klein proposed 35 mg/kg; later studies supported up to 55 mg/kg, and dermatological society guidance adopts that ceiling. Many anaesthetic authorities advise staying at or below 35 mg/kg, particularly under general anaesthesia. For tumescent infiltration without liposuction a lower limit of 28 mg/kg has been proposed.",
+        "Peak plasma concentration occurs about 8-16 hours after infiltration, so toxicity appears on the ward or at home; inhibitors of CYP3A4 and CYP1A2 and reduced hepatic blood flow raise levels. Do not add other local anaesthetics on top.",
+        "Fluid: most of the infiltrate is absorbed over hours. Large-volume liposuction (over about 5 litres of aspirate) causes significant fluid shifts and needs monitored overnight care; fluid overload and pulmonary oedema are as real as hypovolaemia.",
+        "Adrenaline load, hypothermia from litres of room-temperature fluid and exposed skin, and blood loss (small with tumescent technique, roughly 1% of aspirate) must be tracked.",
+        "Causes of death: pulmonary thromboembolism (the commonest), fat embolism, visceral perforation, local anaesthetic toxicity, fluid overload and necrotising infection.",
+        "Local anaesthetic systemic toxicity: stop injection, call for help, airway and oxygen, benzodiazepine for seizures, 20% lipid emulsion 1.5 mL/kg bolus then infusion, and modified resuscitation with small adrenaline doses; lipid must be stocked wherever tumescent anaesthesia is used.",
+        "Other plastic surgery points: prone or multiple positions, long duration with pressure and thrombosis risk, nausea prophylaxis, smooth emergence after facial surgery, and the oculocardiac reflex in blepharoplasty."
+      ]
+    },
+    {
+      "h": "Electroconvulsive therapy",
+      "p": [
+        "ECT induces a generalised seizure, with therapeutic adequacy conventionally judged by a motor seizure of at least about 20-25 seconds or a longer EEG seizure. The anaesthetist provides brief unconsciousness and muscle relaxation without abolishing the seizure, and manages the autonomic response. Indications include severe or treatment-resistant depression, catatonia and acute suicidality."
+      ],
+      "list": [
+        "Physiology: the stimulus produces vagal discharge for 10-15 seconds (bradycardia, occasionally asystole, salivation), then a sympathetic surge for 5-10 minutes (tachycardia, hypertension, increased myocardial oxygen demand, arrhythmias), with raised cerebral blood flow, intracranial, intraocular and intragastric pressures.",
+        "Assessment: cardiac and cerebrovascular disease, raised intracranial pressure, aneurysms, reflux, dentition, pregnancy, current drugs. There are no absolute contraindications; relative ones are raised intracranial pressure or intracranial mass, recent myocardial infarction or stroke, unstable angina, untreated aneurysm, phaeochromocytoma and retinal detachment.",
+        "Hypnotics: methohexital is the reference agent but is not available in India. Thiopentone and propofol (about 1 mg/kg) are used; propofol shortens seizures but gives better haemodynamic control and recovery. Etomidate and ketamine prolong seizures and are useful when seizures are inadequate; ketamine has antidepressant action but more emergence phenomena and hypertension.",
+        "Relaxant: suxamethonium 0.5-1 mg/kg; where it is contraindicated use rocuronium with sugammadex. An isolated-limb cuff allows observation of the motor seizure.",
+        "Conduct: standard monitoring, pre-oxygenation, bite block placed before the stimulus, hyperventilation by mask to lower the seizure threshold, then assisted ventilation until breathing returns.",
+        "Modifying responses: glycopyrrolate or atropine for marked bradycardia or with sub-convulsive stimuli; esmolol or labetalol for hypertension and tachycardia in patients with cardiac disease.",
+        "Drug interactions: benzodiazepines and anticonvulsants raise seizure threshold; lithium prolongs suxamethonium block and is associated with post-ictal confusion; theophylline risks status epilepticus; MAOIs call for avoidance of indirect sympathomimetics.",
+        "Complications: headache, myalgia, confusion and memory impairment, dental and tongue injury, prolonged seizure (treat after about 2-3 minutes with propofol or a benzodiazepine), aspiration, arrhythmia, and rarely Takotsubo cardiomyopathy.",
+        "Special groups: pregnancy (left tilt, fetal monitoring after viability, aspiration precautions); pacemakers are safe, defibrillators have therapy disabled during treatment.",
+        "Law in India: the Mental Healthcare Act 2017 prohibits unmodified ECT (without muscle relaxant and anaesthesia); ECT for a minor needs informed consent of the guardian and prior permission of the Mental Health Review Board. An ECT suite must meet the same standards as any remote anaesthetising location: oxygen, suction, monitoring, resuscitation equipment and recovery."
+      ]
+    },
+    {
+      "h": "Dental chair anaesthesia",
+      "list": [
+        "Patients: young children with extensive caries, people with learning disability or autism, severe needle phobia, and medically complex patients such as those with congenital heart disease.",
+        "Principles: shared airway, short procedures with rapid turnover, day-case criteria, and the same standards of staff, monitoring and recovery as in the main theatre. General anaesthesia should be given in a hospital setting with resuscitation facilities.",
+        "Airway options: nasal mask for very short extractions; flexible reinforced supraglottic airway; nasal tracheal tube for longer conservation work. The mouth is propped and the airway is repeatedly disturbed by the dentist.",
+        "Throat packs: protect against blood and debris but can be retained. Use only when needed, with a documented insertion and removal check.",
+        "Position: supine or slightly head-up. The old practice of anaesthetising patients sitting upright risked unrecognised hypotension and cerebral hypoperfusion.",
+        "Arrhythmias are common from trigeminal stimulation, light anaesthesia, hypercapnia and adrenaline in the dentist's local anaesthetic; they were especially frequent with halothane.",
+        "Account for the dentist's local anaesthetic dose (lidocaine with adrenaline) in small children.",
+        "Bleeding into an unprotected airway on emergence: recover in the lateral head-down position, suction under vision.",
+        "Sedation alternatives: inhaled nitrous oxide-oxygen titrated by the dentist, or midazolam, with verbal contact maintained; deeper techniques need an anaesthetist.",
+        "Endocarditis prophylaxis for high-risk cardiac lesions is one of the few remaining indications and applies to dental extractions."
+      ]
+    },
+    {
+      "h": "Psychiatric medication: MAOIs, lithium, antidepressants and antipsychotics",
+      "table": {
+        "head": ["Drug", "Problem", "Anaesthetic management"],
+        "rows": [
+          ["Irreversible non-selective MAOIs (phenelzine, tranylcypromine)", "Type I (excitatory) interaction with pethidine, tramadol and other serotonergic drugs: serotonin syndrome. Exaggerated pressor response to indirect sympathomimetics (ephedrine, metaraminol) and tyramine. Type II (depressive) potentiation of opioids is rare", "Continue with an 'MAOI-safe' anaesthetic: morphine, fentanyl or remifentanil; phenylephrine or noradrenaline in small titrated doses; avoid pethidine, tramadol, ephedrine, cocaine. Stopping needs 2 weeks and risks relapse"],
+          ["Reversible MAO-A inhibitor (moclobemide); MAO-B inhibitors (selegiline, rasagiline)", "Fewer interactions; serotonin syndrome with pethidine still reported", "Same precautions; moclobemide can be omitted for 24 hours"],
+          ["Lithium", "Narrow therapeutic index; prolongs depolarising and non-depolarising block; reduces anaesthetic requirement; nephrogenic diabetes insipidus, hypothyroidism; toxicity with sodium depletion, dehydration, NSAIDs, ACE inhibitors, thiazides", "Check level, electrolytes, renal and thyroid function. Omit for 24 hours before major surgery and restart when eating and drinking with normal renal function; continue for minor surgery. Avoid NSAIDs; monitor neuromuscular block"],
+          ["SSRIs and SNRIs", "Serotonin syndrome with tramadol, pethidine, methylene blue, linezolid; platelet dysfunction and bleeding, more with NSAIDs; hyponatraemia; discontinuation syndrome", "Continue. Avoid interacting drugs; consider bleeding risk"],
+          ["Tricyclic antidepressants", "Anticholinergic effects, QT prolongation and arrhythmia, exaggerated response to sympathomimetics, increased anaesthetic requirement", "Continue. Titrate direct vasopressors; care with adrenaline-containing local anaesthetic"],
+          ["Antipsychotics", "Alpha-blockade and hypotension, QT prolongation, lowered seizure threshold, neuroleptic malignant syndrome; clozapine agranulocytosis and myocarditis", "Continue. ECG; avoid additional QT-prolonging and antidopaminergic drugs where possible"]
+        ]
+      },
+      "list": [
+        "Serotonin syndrome: triad of altered mental state, autonomic hyperactivity and neuromuscular excitability, developing within hours of a new drug or dose change. Hunter criteria require a serotonergic agent plus one of: spontaneous clonus; inducible clonus with agitation or sweating; ocular clonus with agitation or sweating; tremor with hyperreflexia; or hypertonia with temperature above 38 C and ocular or inducible clonus.",
+        "Theatre triggers: tramadol, pethidine, tapentadol, methylene blue (a potent MAO-A inhibitor), linezolid; fentanyl and ondansetron are weak contributors.",
+        "Treatment: stop the drugs, benzodiazepines for agitation and rigidity, fluids, active cooling; cyproheptadine 12 mg orally or by nasogastric tube then 2 mg every 2 hours as needed; for temperature above 41 C, intubate and paralyse with a non-depolarising relaxant. Antipyretics and dantrolene have no role.",
+        "Differentiate from neuroleptic malignant syndrome (dopamine antagonists, onset over days, lead-pipe rigidity, bradykinesia, treated with bromocriptine and dantrolene), malignant hyperthermia and anticholinergic toxicity.",
+        "General rule: psychotropic drugs are continued through the perioperative period unless a specific interaction dictates otherwise, and the psychiatrist is consulted."
+      ]
+    }
+  ],
+  "pearls": [
+    "In the obese, 'ramp, pre-oxygenate head-up, and have the videolaryngoscope in your hand' prevents most airway emergencies.",
+    "A tachycardic bariatric patient on day one has a leak or a bleed until proven otherwise.",
+    "Tumescent lidocaine toxicity is a night-time event: the patient who has gone home is the one at risk.",
+    "In ECT, if seizures are getting shorter, reduce or change the hypnotic before the psychiatrist increases the stimulus.",
+    "Clonus and hyperreflexia point to serotonin syndrome; lead-pipe rigidity and slowness point to neuroleptic malignant syndrome.",
+    "Methylene blue and linezolid are the serotonergic drugs anaesthetists forget."
+  ],
+  "guidelines": [
+    { "name": "ERAS Society: Guidelines for Perioperative Care in Bariatric Surgery, 2021 update", "year": "2021", "url": "https://pubmed.ncbi.nlm.nih.gov/34984504/" },
+    { "name": "ERAS Society guidelines library", "year": "2021", "url": "https://erassociety.org/guidelines/" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia for the obese patient and bariatric surgery (SOBA)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=SOBA+anaesthesia+obese+patient+bariatric+surgery", "kind": "search" },
+    { "title": "Anaesthesia for electroconvulsive therapy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+electroconvulsive+therapy+ECT", "kind": "search" },
+    { "title": "Serotonin syndrome vs neuroleptic malignant syndrome", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=serotonin+syndrome+vs+neuroleptic+malignant+syndrome+anaesthesia", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for bariatric surgery and on non-operating room anesthesia",
+    "Stoelting's Anesthesia and Co-Existing Disease: chapters on psychiatric disease and on nutritional diseases including obesity",
+    "Association of Anaesthetists and Society for Obesity and Bariatric Anaesthesia: Peri-operative management of the obese surgical patient (2015)",
+    "Mental Healthcare Act 2017 (India), sections on restricted treatments",
+    "Klein JA, Jeske DR. Estimated maximal safe dosages of tumescent lidocaine. Anesthesia & Analgesia 2016",
+    "BJA Education articles on anaesthesia for ECT, on psychiatric drugs and anaesthesia, and on serotonin syndrome"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 38-year-old woman, BMI 48, with snoring and daytime sleepiness, is listed for laparoscopic sleeve gastrectomy. How do you assess her and conduct the anaesthetic?",
+      "framework": "Risk stratification, optimisation, then airway, drugs by weight scalar, ventilation, analgesia, extubation and post-operative monitoring.",
+      "answer": [
+        "I screen for sleep apnoea with STOP-Bang and for obesity hypoventilation with saturation, bicarbonate and a blood gas, and look for hypertension, diabetes, reflux and heart failure; if she already has CPAP it comes with her.",
+        "I ask about GLP-1 agonist use and assess the airway, including neck circumference.",
+        "In theatre I ramp her so the ear is level with the sternum, pre-oxygenate head-up with CPAP or high-flow oxygen, and intubate with a videolaryngoscope.",
+        "I dose propofol, rocuronium and opioid on lean or ideal weight, and use short-acting maintenance with depth and quantitative neuromuscular monitoring.",
+        "I ventilate with tidal volumes based on predicted weight, PEEP and recruitment after intubation and after insufflation.",
+        "Analgesia is opioid-sparing: paracetamol, NSAID if suitable, dexamethasone, port-site or transversus abdominis plane block; with two or three antiemetics.",
+        "I reverse fully, confirm a train-of-four ratio above 0.9, and extubate awake and sitting up.",
+        "She recovers sitting, on CPAP if she uses it, with continuous oximetry, early mobilisation and weight-adjusted thromboprophylaxis."
+      ],
+      "pitfalls": [
+        "Dosing everything on total body weight.",
+        "Inducing flat.",
+        "Sending a patient with untreated sleep apnoea to an unmonitored ward on opioids."
+      ],
+      "followups": [
+        "What did the PROBESE trial show?",
+        "How would you dose sugammadex in this patient?",
+        "How would you manage her if she took semaglutide two days ago?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is tumescent anaesthesia? What dose of lidocaine is acceptable and what are the risks of large-volume liposuction?",
+      "framework": "Definition and composition, why doses exceed usual limits, the numbers and their sources, timing of toxicity, other risks and safety measures.",
+      "answer": [
+        "It is infiltration of large volumes of very dilute lidocaine with adrenaline into subcutaneous fat until the tissue is firm, giving analgesia, vasoconstriction and a medium for liposuction.",
+        "A typical solution is 0.05-0.1% lidocaine with adrenaline 1 in a million in Ringer's lactate with bicarbonate.",
+        "Doses far above the usual 7 mg/kg are tolerated because absorption from fat is slow, adrenaline reduces it further, lidocaine binds to tissue and part is removed with the aspirate.",
+        "Klein's figure of 35 mg/kg is the conservative limit that most anaesthetists accept; up to 55 mg/kg is cited in dermatological guidance.",
+        "The key safety fact is that plasma levels peak 8 to 16 hours later, so toxicity occurs after the procedure, and is more likely with enzyme-inhibiting drugs or added local anaesthetics.",
+        "Other risks are fluid overload or hypovolaemia, hypothermia, adrenaline effects, blood loss, fat and pulmonary thromboembolism, and visceral perforation.",
+        "Large-volume cases above about five litres of aspirate should be done in a hospital with monitored overnight care, a recorded total lidocaine dose, thromboprophylaxis and lipid emulsion available."
+      ],
+      "pitfalls": [
+        "Quoting 7 mg/kg as the limit.",
+        "Not knowing the delayed peak."
+      ],
+      "followups": [
+        "How do you treat local anaesthetic systemic toxicity?",
+        "What is the commonest cause of death after liposuction?",
+        "Would you add a general anaesthetic to full-dose tumescent lidocaine?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old man with severe depression, hypertension and a coronary stent placed two years ago is referred for a course of ECT. How will you anaesthetise him?",
+      "framework": "Physiology of ECT, assessment and optimisation, drug choices with reasons, attenuation of the response, recovery and course planning.",
+      "answer": [
+        "ECT causes a brief vagal discharge followed by several minutes of intense sympathetic stimulation, so his heart is the main concern.",
+        "I assess his functional capacity, ECG, blood pressure control and medication; he continues aspirin, statin, beta-blocker and antihypertensives, and I check for drugs that affect the seizure such as benzodiazepines and lithium.",
+        "The treatment is given in a properly equipped area with full monitoring, oxygen, suction and a defibrillator.",
+        "After pre-oxygenation I give propofol about 1 mg/kg, which blunts the haemodynamic response, and suxamethonium 0.5-1 mg/kg, and place a bite block.",
+        "I hyperventilate by mask before the stimulus and support ventilation afterwards.",
+        "To limit the sympathetic surge I give esmolol or labetalol just before or after the stimulus, and keep glycopyrrolate ready for marked bradycardia.",
+        "I record seizure duration; if seizures are inadequate I would reduce the propofol dose or change to etomidate rather than abandon haemodynamic control.",
+        "He is monitored until fully awake, with ECG review if he has chest pain, and I write a plan that can be reproduced at each session of the course."
+      ],
+      "pitfalls": [
+        "Not describing the biphasic autonomic response.",
+        "Forgetting the bite block.",
+        "Not knowing that unmodified ECT is illegal in India."
+      ],
+      "followups": [
+        "Which induction agents prolong and which shorten seizure duration?",
+        "How would you manage a seizure lasting more than three minutes?",
+        "What does the Mental Healthcare Act 2017 say about ECT?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A woman on fluoxetine was given tramadol and ondansetron after a laparoscopic cholecystectomy. Two hours later she is agitated, sweating, with a temperature of 38.9 C, heart rate 130 and jerking of her legs. What is your diagnosis and management?",
+      "framework": "Diagnosis using criteria, differential, immediate treatment by severity, prevention.",
+      "answer": [
+        "This is serotonin syndrome: she is on an SSRI and has received tramadol, with ondansetron a possible minor contributor.",
+        "I examine for clonus, hyperreflexia and tremor, which are more marked in the legs; by the Hunter criteria a serotonergic drug with inducible clonus and agitation or sweating is diagnostic.",
+        "My differential is sepsis, malignant hyperthermia, neuroleptic malignant syndrome, anticholinergic toxicity, alcohol or drug withdrawal and thyroid storm.",
+        "I stop all serotonergic drugs and move her to a monitored area with oxygen, intravenous fluids and continuous temperature monitoring.",
+        "I give benzodiazepines for agitation and muscle activity, and cool her actively.",
+        "If she does not improve I give cyproheptadine 12 mg by mouth or nasogastric tube, then 2 mg every two hours.",
+        "If her temperature exceeds 41 C or she becomes rigid, I intubate, paralyse with a non-depolarising relaxant and ventilate; I check creatine kinase, electrolytes, renal function and coagulation.",
+        "Most cases resolve within 24 hours. I would change her analgesia to paracetamol, an NSAID and morphine or fentanyl, record the reaction and tell her and her psychiatrist."
+      ],
+      "pitfalls": [
+        "Treating as sepsis or malignant hyperthermia with dantrolene.",
+        "Giving antipyretics and physical restraint only.",
+        "Continuing tramadol."
+      ],
+      "followups": [
+        "How do you distinguish serotonin syndrome from neuroleptic malignant syndrome?",
+        "Which other perioperative drugs are serotonergic?",
+        "Should SSRIs be stopped before surgery?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "How would you manage a patient taking phenelzine, and one taking lithium, who each need a laparotomy?",
+      "framework": "For each drug: mechanism, hazard, whether to stop, and the specific drug choices.",
+      "answer": [
+        "Phenelzine irreversibly inhibits monoamine oxidase, so amines accumulate in nerve terminals.",
+        "The hazards are serotonin syndrome with pethidine and tramadol, and a hypertensive crisis with indirect sympathomimetics such as ephedrine.",
+        "Stopping it takes two weeks to restore the enzyme and risks relapse of severe depression, so current practice is to continue and give an MAOI-safe anaesthetic.",
+        "I would use morphine, fentanyl or remifentanil for analgesia, treat hypotension with fluid and small titrated doses of phenylephrine or noradrenaline, and avoid pethidine, tramadol and ephedrine; an arterial line is sensible for a laparotomy.",
+        "Lithium has a narrow therapeutic range, 0.6-1.0 mmol/L, with toxicity above 1.5.",
+        "It prolongs both suxamethonium and non-depolarising block and may reduce anaesthetic requirement; its level rises with dehydration, sodium loss, NSAIDs, ACE inhibitors and thiazides.",
+        "For a laparotomy I would omit it for 24 hours, check the level, electrolytes and renal function, keep the patient well hydrated with sodium-containing fluid, avoid NSAIDs and monitor neuromuscular block.",
+        "I restart it once the patient is eating and renal function is normal, and involve the psychiatrist in both cases."
+      ],
+      "pitfalls": [
+        "Insisting on stopping MAOIs for two weeks before urgent surgery.",
+        "Using ephedrine or pethidine.",
+        "Prescribing NSAIDs to a patient on lithium."
+      ],
+      "followups": [
+        "What are the features and treatment of lithium toxicity?",
+        "What is the difference between type I and type II MAOI-opioid interactions?",
+        "Is regional anaesthesia safe with MAOIs?"
+      ]
+    }
+  ]
+}
