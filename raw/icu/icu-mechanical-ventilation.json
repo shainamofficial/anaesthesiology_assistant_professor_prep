@@ -1,0 +1,243 @@
+{
+  "id": "icu-mechanical-ventilation",
+  "domain": "icu",
+  "order": 4,
+  "title": "Mechanical ventilation: modes, waveforms, weaning, NIV and HFNO",
+  "priority": "must",
+  "summary": "Explain modes by trigger, target and cycle, read ventilator waveforms to diagnose problems and asynchrony, and manage liberation from ventilation with the evidence for SBT, NIV, HFNO and tracheostomy timing.",
+  "highYield": [
+    "Every breath is described by **trigger** (time, pressure, flow), **target/limit** (volume or pressure) and **cycle** (time, flow, volume). Equation of motion: airway pressure = flow x resistance + volume / compliance + PEEP.",
+    "Peak pressure reflects resistance plus elastic load; **plateau pressure** (inspiratory hold) reflects elastic load only. High peak with normal plateau = resistance (bronchospasm, secretions, kinked tube); both high = compliance (ARDS, pneumothorax, endobronchial tube, abdominal distension).",
+    "**Driving pressure** = plateau - total PEEP; aim below 15 cmH2O. **Auto-PEEP** shows as expiratory flow not returning to zero; measure with an expiratory hold.",
+    "Asynchronies: ineffective triggering, auto-triggering, double triggering, reverse triggering, flow starvation, premature and delayed cycling. An asynchrony index above 10% is associated with longer ventilation.",
+    "Readiness to wean: cause improving, FiO2 0.4 or less with PEEP 5-8, haemodynamically stable, able to initiate breaths. Daily **spontaneous awakening trial paired with SBT** (ABC trial, Lancet 2008) reduced ventilator days and 1-year mortality.",
+    "SBT: 30-120 min; ATS/ACCP 2017 suggests **pressure support 5-8 cmH2O** rather than T-piece. Subira (JAMA 2019): 30 min of PSV gave more successful extubation than 2 h T-piece. **RSBI** (f/VT) below 105 breaths/min/L predicts success.",
+    "Extubation failure = reintubation within 48-72 h, about 10-15%; it carries much higher mortality. Cuff-leak test in high-risk patients; if failed, give systemic steroid at least 4 h before extubation (ATS/ACCP 2017).",
+    "After extubation: **prophylactic NIV** for high-risk patients (hypercapnia, COPD, heart failure); HFNO for lower-risk patients; NIV as rescue for established post-extubation failure delays reintubation and increased mortality (Esteban, NEJM 2004).",
+    "NIV has strongest evidence in COPD exacerbation with pH below 7.35 and in cardiogenic pulmonary oedema. HFNO delivers up to 60 L/min heated humidified gas, washes out dead space and gives a few cmH2O of PEEP.",
+    "Tracheostomy: TracMan (JAMA 2013) found no mortality difference between early (within 4 days) and late (after 10 days) tracheostomy; decide individually, usually when ventilation beyond 10-14 days is expected."
+  ],
+  "deep": [
+    {
+      "h": "Modes of ventilation",
+      "table": {
+        "head": ["Mode", "Trigger / target / cycle", "Strength", "Weakness"],
+        "rows": [
+          ["Volume control (assist-control)", "Time or patient / flow-volume / volume or time", "Guaranteed minute ventilation; easy plateau measurement", "Fixed flow may not match demand (flow starvation); pressure varies"],
+          ["Pressure control (assist-control)", "Time or patient / pressure / time", "Decelerating flow matches demand; limits pressure", "Tidal volume varies with compliance, resistance and effort"],
+          ["Pressure-regulated volume control (PRVC, VC+, AutoFlow)", "Pressure-targeted breaths adjusted to a volume goal", "Combines both", "Ventilator lowers support as the patient pulls harder"],
+          ["SIMV", "Mandatory breaths plus spontaneous breaths between", "Familiar", "Slowest weaning method in the Brochard and Esteban trials"],
+          ["Pressure support", "Patient / pressure / flow (cycles at about 25% of peak flow)", "Comfortable; weaning", "No backup rate; over-assistance causes ineffective efforts and apnoea"],
+          ["APRV / BiLevel", "Time-cycled high and low CPAP with unrestricted spontaneous breathing", "High mean airway pressure, recruitment", "Tidal volumes uncontrolled; no outcome benefit shown"],
+          ["Proportional modes (PAV+, NAVA)", "Support proportional to effort or diaphragm electrical activity", "Better synchrony", "No consistent outcome benefit; NAVA needs a special catheter"]
+        ]
+      },
+      "list": [
+        "No mode has been shown to improve survival over another; what matters is tidal volume, pressures, synchrony and timely liberation.",
+        "Initial settings in a normal lung: tidal volume 6-8 mL/kg predicted body weight, rate 12-16, PEEP 5, FiO2 titrated to SpO2 92-96%, inspiratory time giving I:E about 1:2.",
+        "Obstructive disease: low rate (10-12), long expiratory time (I:E 1:4 or more), accept hypercapnia, watch auto-PEEP; in a hypotensive asthmatic disconnect the circuit to exclude dynamic hyperinflation.",
+        "Brain injury: normocapnia, PaO2 above 80 mmHg, PEEP is acceptable with attention to cerebral perfusion pressure."
+      ]
+    },
+    {
+      "h": "Waveforms and troubleshooting",
+      "list": [
+        "Scalars: pressure-time, flow-time, volume-time. Loops: pressure-volume (compliance, overdistension 'beaking', lower inflection) and flow-volume (obstruction 'scooped' expiratory limb, leak when the loop does not close, secretions as a saw-tooth pattern).",
+        "Volume control shows square or decelerating set flow with rising pressure; pressure control shows square pressure with decelerating flow.",
+        "Time constant = resistance x compliance; three time constants empty 95% of tidal volume. Long time constants (COPD) need long expiratory time.",
+        "Stress index on the pressure-time curve in constant-flow volume control: upward concavity suggests overdistension, downward concavity suggests tidal recruitment.",
+        "Sudden desaturation or high-pressure alarm: use **DOPE** (displacement, obstruction, pneumothorax, equipment). Disconnect and hand-ventilate with 100% oxygen, pass a suction catheter, auscultate and use lung ultrasound, check the ventilator.",
+        "Low-pressure or low-volume alarm: disconnection, cuff leak, circuit leak, bronchopleural fistula.",
+        "Oesophageal pressure, P0.1 (normal about 1.5-3.5 cmH2O) and occlusion pressure estimate respiratory drive and effort; diaphragm ultrasound thickening fraction below about 20-30% suggests dysfunction."
+      ]
+    },
+    {
+      "h": "Patient-ventilator asynchrony",
+      "table": {
+        "head": ["Asynchrony", "Waveform clue", "Usual cause", "Fix"],
+        "rows": [
+          ["Ineffective triggering", "Pressure dip and flow deflection in expiration with no breath delivered", "Auto-PEEP, over-assistance, weak effort, insensitive trigger", "Reduce support or tidal volume, lengthen expiration, add external PEEP to about 80% of auto-PEEP, adjust trigger"],
+          ["Auto-triggering", "Breaths without patient effort", "Leak, water in circuit, cardiac oscillation, over-sensitive trigger", "Fix leak, drain circuit, reduce sensitivity"],
+          ["Double triggering", "Two breaths stacked without full exhalation", "Neural inspiratory time longer than ventilator time; high drive", "Lengthen inspiratory time, raise volume cautiously or switch mode, treat drive, sedate"],
+          ["Reverse triggering", "Patient effort at the end of each mandatory breath in a deeply sedated patient", "Entrainment", "Lighten sedation or paralyse if causing breath stacking"],
+          ["Flow starvation", "Scooped (concave) pressure-time curve in volume control", "Set flow below demand", "Increase flow, use decelerating pattern or pressure-targeted mode"],
+          ["Premature cycling", "Flow continues to be demanded after the breath ends; may double trigger", "Short inspiratory time or high cycle threshold", "Lengthen inspiratory time, lower flow-cycle percentage"],
+          ["Delayed cycling", "Pressure spike at end-inspiration from active exhalation", "Long inspiratory time, low cycle threshold, COPD", "Shorten inspiratory time, raise cycle percentage"]
+        ]
+      },
+      "p": [
+        "The approach is to look at the patient and the waveform before reaching for sedation. Treat pain, fever, acidosis and delirium; adjust the ventilator; then consider sedation, and neuromuscular blockade only for injurious asynchrony in severe lung injury."
+      ]
+    },
+    {
+      "h": "Liberation from ventilation",
+      "list": [
+        "Screen daily. Criteria: cause reversing; PaO2/FiO2 above 150-200 with FiO2 0.4 or less and PEEP 5-8; no or low-dose vasopressor; no ongoing ischaemia; adequate cough; awake or easily roused.",
+        "SBT technique: pressure support 5-8 cmH2O with PEEP 0-5 or T-piece, for 30 min (up to 120 min in prolonged ventilation). Failure signs: respiratory rate above 35, SpO2 below 90%, heart rate above 140 or change over 20%, systolic pressure above 180 or below 90, agitation, sweating, accessory muscle use.",
+        "Predictors: RSBI below 105; maximal inspiratory pressure more negative than -20 to -30 cmH2O; vital capacity above 10 mL/kg; none is better than the SBT itself.",
+        "Classification (2007 consensus): simple (first SBT succeeds, about 60-70%), difficult (up to three SBTs or 7 days), prolonged (more than three SBTs or more than 7 days). WIND classification is the newer equivalent.",
+        "Weaning failure causes: load (resistance, compliance, auto-PEEP), pump (ICU-acquired weakness, diaphragm dysfunction, phosphate and magnesium depletion), cardiac (weaning-induced pulmonary oedema; look for rising B-lines, BNP or haemoconcentration), neurological (delirium, sedation), metabolic and nutritional.",
+        "Before extubation check airway protection: cough strength, secretion volume, ability to follow commands; cuff-leak volume below about 110 mL or under 25% of tidal volume predicts stridor. ATS/ACCP 2017 suggests a cuff-leak test in high-risk patients (traumatic or prolonged intubation, large tube, female, reintubation) and steroid (for example methylprednisolone 20-40 mg) at least 4 h before extubation if it fails.",
+        "Protocolised, nurse- or therapist-driven weaning and rehabilitation directed at early mobilisation are recommended by ATS/ACCP 2017."
+      ]
+    },
+    {
+      "h": "NIV, HFNO and tracheostomy: the evidence",
+      "table": {
+        "head": ["Setting", "Evidence and recommendation"],
+        "rows": [
+          ["COPD exacerbation with hypercapnic acidosis", "NIV reduces intubation and mortality; start when pH is below 7.35 with PaCO2 above 45 mmHg; ISCCM 2020 NIV guideline concurs"],
+          ["Cardiogenic pulmonary oedema", "CPAP or bilevel NIV reduces intubation; mortality effect uncertain (3CPO trial neutral)"],
+          ["De novo hypoxaemic failure", "HFNO preferred to conventional oxygen (FLORALI 2015; ERS 2022); SSC 2026 suggests HFNO over conventional oxygen and over NIV as initial therapy in sepsis-related hypoxaemic failure; NIV failure with large tidal volumes is harmful"],
+          ["Immunocompromised", "HIGH trial (JAMA 2018): HFNO did not reduce mortality compared with standard oxygen; avoid delayed intubation"],
+          ["Post-extubation, high risk", "Prophylactic NIV reduces reintubation; HFNO plus NIV was better than HFNO alone (Thille, JAMA 2019)"],
+          ["Post-extubation, low risk", "HFNO reduces reintubation compared with conventional oxygen (Hernandez, JAMA 2016)"],
+          ["Established post-extubation failure", "Rescue NIV not recommended except in COPD; reintubate without delay"],
+          ["Peri-intubation", "NIV or HFNO for pre-oxygenation and apnoeic oxygenation in hypoxaemic patients"]
+        ]
+      },
+      "list": [
+        "NIV contraindications: arrest, inability to protect the airway, copious secretions, facial trauma or surgery, vomiting, undrained pneumothorax, uncooperative patient, shock. Reassess at 1-2 h; **HACOR** score above 5 at 1 h predicts failure.",
+        "HFNO: start 40-60 L/min, FiO2 titrated; monitor ROX index. Benefits: reliable FiO2, dead-space washout, humidification, comfort, small PEEP effect.",
+        "Tracheostomy benefits: comfort, less sedation, oral care, speech, easier weaning in prolonged cases. Percutaneous dilatational technique at the bedside with bronchoscopic and ultrasound guidance is standard; contraindications are relative (difficult anatomy, coagulopathy, high FiO2/PEEP, unstable cervical spine, children).",
+        "Complications to quote: early (bleeding, false passage, pneumothorax, tube displacement in the first 7 days before the tract matures), late (tracheal stenosis, tracheo-innominate fistula, tracheomalacia). Keep bedside emergency algorithms and equipment as in the UK National Tracheostomy Safety Project."
+      ]
+    },
+    {
+      "h": "Ventilator-induced injury and bedside monitoring",
+      "list": [
+        "Mechanisms: volutrauma, barotrauma, atelectrauma, biotrauma; plus ventilator-induced diaphragm dysfunction (disuse atrophy within days) and patient self-inflicted lung injury.",
+        "Lung- and diaphragm-protective ventilation aims for modest effort: avoid both over-assistance and under-assistance.",
+        "Mechanical power as an integrating concept; driving pressure and respiratory rate are its modifiable parts.",
+        "Capnography on every ventilated patient; a rising arterial-to-end-tidal CO2 gap indicates increasing dead space.",
+        "Ventilator care bundle: head-up 30-45 degrees, sedation minimisation with daily SAT and SBT, oral care, early mobilisation, thromboprophylaxis; change circuits only when soiled."
+      ]
+    }
+  ],
+  "pearls": [
+    "Describe any mode by trigger, target and cycle and you can answer questions about modes you have never used.",
+    "Peak-plateau difference above about 5-10 cmH2O points to resistance; this one manoeuvre separates bronchospasm from pneumothorax.",
+    "A hypotensive, hyperinflated asthmatic on a ventilator needs disconnection, not adrenaline first.",
+    "The SBT tests the patient's ability to breathe; it does not test airway patency or protection. Extubation failure is often an airway failure.",
+    "Rescue NIV for post-extubation distress is a trap except in COPD.",
+    "SIMV is the least effective weaning mode in the classic trials."
+  ],
+  "guidelines": [
+    { "name": "ATS/ACCP clinical practice guideline: Liberation from Mechanical Ventilation in Critically Ill Adults", "year": "2017", "url": "https://pubmed.ncbi.nlm.nih.gov/28029806/" },
+    { "name": "ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure", "year": "2022", "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/" },
+    { "name": "ISCCM Guidelines for the Use of Non-invasive Ventilation in Acute Respiratory Failure in Adult ICUs", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32205957/" },
+    { "name": "ESICM guidelines on ARDS: definition, phenotyping and respiratory support strategies", "year": "2023", "url": "https://pubmed.ncbi.nlm.nih.gov/37326646/" }
+  ],
+  "videos": [
+    { "title": "Ventilator waveforms and patient-ventilator asynchrony", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ventilator+waveforms+asynchrony+lecture+ICU", "kind": "search" },
+    { "title": "Weaning from mechanical ventilation and spontaneous breathing trial", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=weaning+mechanical+ventilation+spontaneous+breathing+trial+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Tobin's Principles and Practice of Mechanical Ventilation, chapters on modes, asynchrony and weaning",
+    "Miller's Anesthesia, chapter on respiratory care and mechanical ventilation in critical care",
+    "Deranged Physiology (open access): respiratory system and mechanical ventilation sections",
+    "BJA Education: articles on weaning from mechanical ventilation and non-invasive ventilation",
+    "StatPearls (NCBI Bookshelf): Ventilator Management; Noninvasive Ventilation"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "The high-pressure alarm is sounding on a ventilated patient and saturation is falling. How do you approach it?",
+      "framework": "Safety action first, then a structured search (DOPE), then use peak versus plateau pressure to localise.",
+      "answer": [
+        "I go to the bedside, look at the patient and monitor, call for help and increase FiO2 to 1.0.",
+        "If the patient is deteriorating I disconnect from the ventilator and hand-ventilate with a bag: easy ventilation means a ventilator or circuit problem; difficult ventilation means the tube or the patient.",
+        "Displacement: check tube depth, capnography trace and bilateral chest movement for endobronchial migration or extubation.",
+        "Obstruction: pass a suction catheter; look for biting, kinking, a blocked HME filter or mucus plug.",
+        "Pneumothorax: unilateral chest movement, hypotension, absent lung sliding on ultrasound; decompress if tension.",
+        "Equipment: circuit, valves, water in tubing, settings.",
+        "Once stable I do an inspiratory hold: high peak with normal plateau means a resistance problem such as bronchospasm or secretions; both high means reduced compliance such as pulmonary oedema, collapse, abdominal distension, or auto-PEEP, which I check with an expiratory hold.",
+        "I also consider asynchrony, coughing and pain, and treat the cause rather than simply sedating or silencing the alarm."
+      ],
+      "pitfalls": [
+        "Raising the alarm limit or sedating before examining.",
+        "Forgetting to hand-ventilate."
+      ],
+      "followups": [
+        "How do you measure auto-PEEP?",
+        "What does a saw-tooth flow-volume loop mean?",
+        "How does lung ultrasound diagnose pneumothorax?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 68-year-old man with COPD and ischaemic cardiomyopathy has been ventilated for 9 days for pneumonia and has failed two spontaneous breathing trials. How will you get him off the ventilator?",
+      "framework": "Classify (difficult weaning), find the reason for failure by system, optimise, then plan extubation strategy and tracheostomy decision.",
+      "answer": [
+        "He is in the difficult-to-prolonged weaning group, so I look for the cause rather than simply repeating trials.",
+        "Respiratory load: treat bronchospasm and secretions, check auto-PEEP, look for effusion or residual consolidation on ultrasound, and ensure a tube of adequate size.",
+        "Cardiac: weaning-induced pulmonary oedema is likely with his ventricle; I look for B-lines, rising BNP or blood pressure during the trial, and give diuretics, nitrates and optimise afterload before the next attempt.",
+        "Muscle pump: examine for ICU-acquired weakness, correct phosphate, magnesium and potassium, ensure adequate protein, review steroids and relaxants, and assess the diaphragm by ultrasound.",
+        "Brain: screen for delirium, stop benzodiazepines, use a daily awakening trial.",
+        "I use pressure support between trials with enough rest overnight, daily SBT, and active physiotherapy and mobilisation.",
+        "When he passes an SBT I check cough, secretions and a cuff-leak test, then extubate directly on to prophylactic NIV because he is high risk with hypercapnic COPD and heart failure.",
+        "If he fails again by about day 10-14, or has poor cough or weakness, I discuss percutaneous tracheostomy with the family and continue progressive tracheostomy-mask trials."
+      ],
+      "pitfalls": [
+        "Repeating SBTs without diagnosing the reason for failure.",
+        "Using NIV as rescue after he is already failing rather than prophylactically."
+      ],
+      "followups": [
+        "How does an SBT precipitate pulmonary oedema?",
+        "What did the TracMan trial show?",
+        "How do you assess the diaphragm with ultrasound?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "HFNO or NIV for acute hypoxaemic respiratory failure: what is your practice?",
+      "framework": "Physiology of each, the trials, guideline position, then a clear practice statement with monitoring and failure criteria.",
+      "answer": [
+        "HFNO delivers heated humidified gas at up to 60 L/min with reliable FiO2, dead-space washout and a small PEEP effect, and is well tolerated for days.",
+        "NIV gives real PEEP and inspiratory support but can deliver large tidal volumes, is poorly tolerated, and interrupts eating and coughing.",
+        "FLORALI showed fewer deaths at 90 days with HFNO than with NIV or standard oxygen in de novo hypoxaemic failure, although intubation rates did not differ significantly overall.",
+        "ERS 2022 suggests HFNO over conventional oxygen, and the Surviving Sepsis Campaign 2026 suggests HFNO over conventional oxygen and over NIV as initial therapy.",
+        "So for pneumonia or ARDS without hypercapnia I start HFNO; I reserve NIV for COPD with acidosis, cardiogenic pulmonary oedema, obesity hypoventilation and post-extubation prophylaxis in high-risk patients.",
+        "I add awake prone positioning if the patient tolerates it.",
+        "I monitor closely in ICU with respiratory rate, work of breathing and ROX index at 2, 6 and 12 hours, and with NIV the HACOR score and tidal volume.",
+        "If the patient is not improving within a few hours I intubate; delayed intubation after failed non-invasive support is associated with worse outcome."
+      ],
+      "pitfalls": [
+        "Presenting HFNO as proven to reduce intubation in all groups.",
+        "No stated failure criteria."
+      ],
+      "followups": [
+        "What is the ROX index and its cut-offs?",
+        "How does HFNO generate PEEP and how much?",
+        "What oxygen supply implications does HFNO have for a hospital?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "How would you teach residents to recognise patient-ventilator asynchrony?",
+      "framework": "Start from the three phases of a breath, link each to one asynchrony and its waveform, then bedside practice.",
+      "answer": [
+        "I teach that a breath has a trigger phase, a flow-delivery phase and a cycling phase, and that asynchrony is a mismatch between the patient's neural timing and the machine in one of them.",
+        "Trigger problems: ineffective efforts, seen as a dip in expiratory flow without a breath, usually from auto-PEEP or over-assistance; and auto-triggering from leaks or water.",
+        "Flow problems: the scooped pressure curve of flow starvation in volume control.",
+        "Cycling problems: double triggering when the machine stops before the patient does, and an end-inspiratory pressure spike when the machine goes on too long; plus reverse triggering in deeply sedated patients.",
+        "I use frozen screenshots from our own ventilators in a short quiz, then a bedside round where each resident identifies one asynchrony and proposes a ventilator change before any sedation.",
+        "A simulator or test lung lets them create each pattern by changing trigger sensitivity, flow and cycle threshold.",
+        "The take-home rule is patient first, ventilator second, sedation third.",
+        "I assess with a waveform OSCE station."
+      ],
+      "pitfalls": [
+        "Teaching only definitions without waveforms.",
+        "Suggesting sedation as the first response."
+      ],
+      "followups": [
+        "What is the asynchrony index?",
+        "How would NAVA or PAV help?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "subspec-laparoscopy-robotic",
+  "domain": "subspec",
+  "order": 14,
+  "title": "Laparoscopic and robotic surgery",
+  "priority": "must",
+  "summary": "Explain the cardiorespiratory effects of carbon dioxide pneumoperitoneum and steep Trendelenburg, recognise and treat gas embolism, capnothorax and subcutaneous emphysema, choose a ventilation strategy, and plan for the access and positioning problems of the robot.",
+  "highYield": [
+    "Carbon dioxide is used because it is highly soluble, rapidly buffered and excreted, and does not support combustion; working pressure is usually 12-15 mmHg, with lower pressures (8-10 mmHg) used when deep neuromuscular block allows.",
+    "Cardiovascular: SVR and MAP rise (mechanical compression, catecholamines, vasopressin), cardiac output falls by about 10-30% at 15 mmHg, and filling pressures rise misleadingly. Below about 10 mmHg venous return may increase by splanchnic autotransfusion; above about 15 mmHg caval compression reduces it.",
+    "Respiratory: FRC and compliance fall (compliance by 30-50%), airway pressures rise, basal atelectasis and V/Q mismatch develop, and the carina moves cephalad so the tube can become endobronchial.",
+    "PaCO2 rises from absorption, reaching a plateau after about 15-30 minutes; minute ventilation needs to increase by about 15-25%. A continuing rise after that suggests subcutaneous emphysema, capnothorax or hypoventilation.",
+    "Bradycardia or asystole at insufflation is vagal from peritoneal stretch: stop insufflation and deflate, then atropine.",
+    "Gas embolism: usually at initial insufflation from a misplaced Veress needle or trocar; sudden fall in end-tidal CO2, hypotension, hypoxia, arrhythmia, mill-wheel murmur. Stop insufflation and release the pneumoperitoneum, 100% oxygen, left lateral head-down position, aspirate via a central line if present, CPR.",
+    "Capnothorax: rising airway pressure and end-tidal CO2 with falling saturation, especially in hiatal and upper abdominal surgery; treat with PEEP, lower insufflation pressure and hyperventilation; it resolves quickly after deflation; drain only if tension physiology persists.",
+    "Steep Trendelenburg (25-45 degrees) for robotic pelvic surgery raises CVP, intracranial and intraocular pressure and causes facial, conjunctival and airway oedema; risks include ischaemic optic neuropathy, brachial plexus injury, cephalad sliding and lower limb compartment syndrome.",
+    "Once the robot is docked the table must not move and access to the patient is limited: rehearse emergency undocking.",
+    "Analgesia is multimodal: paracetamol, NSAID, dexamethasone, port-site local anaesthetic; shoulder-tip pain is from diaphragmatic irritation by residual gas."
+  ],
+  "deep": [
+    {
+      "h": "Physiology of pneumoperitoneum",
+      "table": {
+        "head": ["System", "Effect", "Mechanism"],
+        "rows": [
+          ["Cardiovascular", "Increased SVR and MAP, reduced cardiac output, increased CVP and wedge pressure, arrhythmias", "Aortic and splanchnic compression, neurohumoral release (catecholamines, vasopressin, renin-angiotensin), caval compression at higher pressures, transmitted intrathoracic pressure, hypercapnia, vagal reflexes"],
+          ["Respiratory", "Reduced FRC and compliance, raised peak and plateau pressures, atelectasis, increased dead space and shunt, hypercapnia", "Cephalad diaphragm displacement, carbon dioxide absorption (greater with extraperitoneal insufflation)"],
+          ["Renal", "Oliguria during pneumoperitoneum", "Reduced renal blood flow and GFR, raised renal venous pressure, ADH and renin release; usually reversible, so urine output is a poor guide to volume status"],
+          ["Splanchnic", "Reduced hepatic and mesenteric flow", "Direct compression, partly offset by vasodilatation from hypercapnia"],
+          ["Central nervous system", "Raised intracranial and intraocular pressure", "Hypercapnia, raised central venous and intra-abdominal pressure, head-down position"],
+          ["Lower limbs", "Venous stasis", "Caval compression, worse in reverse Trendelenburg: thromboprophylaxis"]
+        ]
+      },
+      "p": [
+        "Position modifies everything. Head-down increases venous return and cardiac filling, worsens respiratory mechanics and cerebral venous pressure; head-up (cholecystectomy, bariatric, fundoplication) reduces venous return and can produce marked hypotension at insufflation in hypovolaemic or elderly patients. Healthy patients tolerate these changes; those with poor ventricular function, severe valvular disease, pulmonary hypertension or severe COPD may not. Relative contraindications to laparoscopy are raised intracranial pressure, uncorrected hypovolaemia, severe right heart failure or pulmonary hypertension, known right-to-left shunt and large bullae; ventriculoperitoneal shunts are generally tolerated with monitoring. Options for the high-risk patient are low-pressure pneumoperitoneum, slow insufflation, invasive monitoring, limited tilt, or conversion to open surgery."
+      ]
+    },
+    {
+      "h": "Conduct of anaesthesia and ventilation strategy",
+      "list": [
+        "Airway: cuffed tracheal tube is standard; second-generation supraglottic airways are used for short gynaecological and other low-risk cases in non-obese patients with moderate pressures and tilt.",
+        "Neuromuscular block: moderate block suffices for most cases; deep block (post-tetanic count 1-2) improves surgical space at low insufflation pressure and may reduce pain, with low to moderate quality evidence; it requires quantitative monitoring and sugammadex for reliable reversal.",
+        "Gastric decompression before upper abdominal trocar placement; bladder catheter for pelvic work.",
+        "Re-check tube position after insufflation and after each change in tilt.",
+        "Protective ventilation: tidal volume 6-8 mL/kg predicted body weight, PEEP of at least 5 cmH2O adjusted upwards for obesity and pneumoperitoneum (commonly 8-12 cmH2O), recruitment manoeuvres after insufflation and before extubation if oxygenation falls, FiO2 titrated, and respiratory rate increased to control CO2.",
+        "Driving pressure is the useful bedside target: individualised PEEP that minimises it is physiologically attractive. Large trials of fixed high PEEP with recruitment did not reduce pulmonary complications (PROVHILO in open abdominal surgery, PROBESE in obese patients) and caused more hypotension.",
+        "Pressure-controlled and volume-controlled ventilation give similar outcomes; pressure control lowers peak pressure but tidal volume changes with compliance, so alarms must be set; pressure-controlled volume-guaranteed modes combine the two.",
+        "Accept moderate hypercapnia (end-tidal up to about 45-50 mmHg) if airway pressures are high, except where it is harmful (raised intracranial pressure, pulmonary hypertension, pregnancy, sickle cell disease).",
+        "The arterial to end-tidal CO2 gradient widens in obesity, lung disease and low cardiac output: check a blood gas in long or high-risk cases.",
+        "Fluids: goal-directed or modestly restrictive; in robotic prostatectomy fluids are limited until the urethral anastomosis is complete to keep the field dry and reduce facial oedema.",
+        "PONV risk is high: two or three prophylactic agents and TIVA in high-risk patients."
+      ]
+    },
+    {
+      "h": "Complications of gas insufflation",
+      "table": {
+        "head": ["Complication", "Clues", "Management"],
+        "rows": [
+          ["Venous gas embolism", "At or soon after insufflation: abrupt fall in end-tidal CO2 (a brief rise may precede it), hypotension, desaturation, raised airway pressure, arrhythmia, right heart strain, mill-wheel murmur; TOE confirms", "Stop insufflation and deflate; 100% oxygen and stop nitrous oxide; left lateral head-down position; fluids and vasopressors; aspirate from a central venous catheter if in place; CPR (compressions may break up the gas lock); consider hyperbaric oxygen for paradoxical embolism. Carbon dioxide is soluble, so small emboli resolve quickly and the lethal volume is several times that of air"],
+          ["Subcutaneous emphysema", "Crepitus over chest, neck and face, end-tidal CO2 rising progressively after the expected plateau; risk with operations longer than about 200 minutes, six or more ports, extraperitoneal surgery, fundoplication, high pressures and older age", "Increase ventilation, reduce insufflation pressure, check for capnothorax and pneumomediastinum; at the end assess for airway swelling (cuff leak), and delay extubation until CO2 is controlled if extensive"],
+          ["Capnothorax, pneumomediastinum, pneumopericardium", "Raised airway pressure, reduced air entry, desaturation, hypotension if tension; surgeon may see a bulging hemidiaphragm; associated with diaphragmatic or pleural breach, congenital defects and barotrauma", "Confirm clinically or with ultrasound; apply PEEP, hyperventilate, lower or release pneumoperitoneum; because carbon dioxide is absorbed rapidly, a drain is needed only for tension or persistence; a true pneumothorax from ruptured bullae needs a drain"],
+          ["Endobronchial intubation", "Desaturation and raised airway pressure after insufflation or head-down tilt with unilateral air entry", "Withdraw the tube; re-confirm after every position change"],
+          ["Vascular or visceral injury at entry", "Unexplained hypotension, tachycardia, blood on aspiration; retroperitoneal bleeding may be concealed", "Tell the surgeon, resuscitate, convert to laparotomy; injuries to bowel may present late with sepsis"],
+          ["Bradyarrhythmia", "At insufflation or on traction", "Deflate, deepen, atropine or glycopyrrolate"]
+        ]
+      }
+    },
+    {
+      "h": "Robotic surgery and steep Trendelenburg",
+      "list": [
+        "Common procedures: radical prostatectomy, cystectomy, hysterectomy, low anterior resection (steep head-down), and nephrectomy, thoracic and transoral robotic surgery (other positions). Operations are long, particularly early in a unit's learning curve.",
+        "Once docked, the robot arms fix the patient: any change of table position requires undocking unless an integrated table is used, the airway and limbs are hidden, and the patient must not move or cough (maintain adequate relaxation with monitoring).",
+        "Preparation: two reliable IV lines with extensions and an arterial line where indicated before draping, all connections checked, face and tube protected from the camera and arms, eyes taped and padded, pressure points padded.",
+        "Preventing sliding and nerve injury: non-slip mattress or bean bag and chest strapping, arms tucked neutral at the sides; avoid shoulder braces, which are associated with brachial plexus injury.",
+        "Cardiovascular effects of steep head-down with pneumoperitoneum: CVP and pulmonary pressures rise two- to three-fold, MAP rises, cardiac output is usually maintained in healthy patients; patients with poor ventricular function may decompensate.",
+        "Respiratory: further fall in compliance and FRC, high plateau pressures; use the ventilation strategy above and accept some hypercapnia.",
+        "Head and neck: raised intracranial pressure and cerebral venous congestion, intraocular pressure rising progressively with time (roughly 10-15 mmHg above baseline after several hours in published measurements), conjunctival and periorbital oedema, corneal abrasion, and rare ischaemic optic neuropathy. Limit duration and angle where possible, restrict fluids, and consider a brief levelling of the table in very long cases.",
+        "Airway oedema: assess facial swelling and perform a cuff leak test before extubation; extubate head-up; delay extubation if there is no leak or marked oedema; postoperative stridor and reintubation are described.",
+        "Lower limb compartment syndrome: lithotomy with head-down for more than about 4 hours, with hypotension, obesity, muscular legs and compression stockings or calf compressors as contributory factors; keep legs as low and as little flexed as surgery allows and reposition periodically in long cases; have a high index of suspicion for postoperative calf pain.",
+        "Emergency plan: the team must be able to undock rapidly (aim for under a minute or so in drills) for cardiac arrest or major bleeding; start resuscitation in position while undocking proceeds."
+      ]
+    },
+    {
+      "h": "Analgesia and recovery",
+      "list": [
+        "Pain after laparoscopy has three components: incisional (port sites and the extraction wound), visceral, and referred shoulder-tip pain from phrenic irritation by residual carbon dioxide and diaphragmatic stretch.",
+        "Baseline for all: paracetamol and an NSAID or COX-2 inhibitor started before or during surgery, single-dose dexamethasone, port-site infiltration with long-acting local anaesthetic, and opioid reserved for rescue (PROSPECT recommendations for laparoscopic cholecystectomy).",
+        "TAP and other fascial plane blocks are options when the basic regimen is not possible or for larger extraction incisions; their added benefit over good port-site infiltration in laparoscopic cholecystectomy is small.",
+        "Reducing shoulder pain: low-pressure pneumoperitoneum, active evacuation of residual gas, and a pulmonary recruitment manoeuvre at the end have supporting trials.",
+        "Intraperitoneal local anaesthetic gives modest early benefit.",
+        "Laparoscopic colorectal surgery within ERAS pathways: intrathecal morphine or fascial plane blocks rather than thoracic epidural, IV lignocaine infusion as an option, early feeding and mobilisation.",
+        "Bariatric laparoscopy: opioid-sparing multimodal regimens with dexmedetomidine or ketamine adjuncts, attention to sleep apnoea.",
+        "Day-case laparoscopy needs effective PONV prophylaxis and clear discharge advice about shoulder pain and about warning signs of bowel injury or bleeding."
+      ]
+    },
+    {
+      "h": "Special populations",
+      "list": [
+        "Pregnancy: laparoscopy is acceptable in any trimester (SAGES): left tilt, open entry, pressures 10-15 mmHg, maintain maternal end-tidal CO2 about 30-34 mmHg, fetal heart check before and after.",
+        "Children and infants: lower pressures (6-12 mmHg), greater CO2 absorption relative to size, tracheal tube migration is easy, and bradycardia at insufflation is more common.",
+        "Obesity: pneumoperitoneum is better tolerated haemodynamically than expected, but atelectasis is marked: ramped pre-oxygenation, higher PEEP with recruitment, reverse Trendelenburg where possible.",
+        "Cardiac disease: slow insufflation to the lowest workable pressure, arterial line, vasoactive drugs ready, avoid extremes of tilt; severe aortic stenosis, severe LV dysfunction and pulmonary hypertension warrant discussion of open surgery or regional techniques.",
+        "COPD and bullous disease: risk of hypercapnia and pneumothorax; longer expiratory time, monitor for auto-PEEP.",
+        "Laparoscopy under neuraxial anaesthesia is feasible for short lower abdominal procedures with low pressures in selected patients, limited by shoulder pain and respiratory discomfort.",
+        "Alternatives to carbon dioxide (helium, nitrous oxide, gasless abdominal wall lift) have niche roles: helium avoids hypercapnia but is poorly soluble, making embolism more dangerous."
+      ]
+    }
+  ],
+  "pearls": [
+    "End-tidal CO2 tells the story: a sudden fall means embolism or loss of cardiac output; a progressive rise beyond 30 minutes means emphysema or capnothorax.",
+    "The CVP rises during pneumoperitoneum while true preload may be falling.",
+    "First response to any catastrophe in laparoscopy is to ask the surgeon to deflate the abdomen.",
+    "Before the robot docks, ask yourself what you will not be able to reach for the next four hours.",
+    "No cuff leak after a long steep head-down case: do not extubate yet."
+  ],
+  "guidelines": [
+    { "name": "Anaesthesia for minimally invasive abdominal and pelvic surgery (BJA Education, open access via PMC)", "year": "2019", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807985/" },
+    { "name": "Anaesthesia for robot-assisted laparoscopic surgery (Continuing Education in Anaesthesia, Critical Care and Pain)", "year": "2009", "url": "https://www.bjaed.org/article/S1743-1816(17)30306-2/fulltext" },
+    { "name": "ASA Practice Advisory for Perioperative Visual Loss Associated with Spine Surgery (principles applied to prolonged head-down surgery)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30531555/" }
+  ],
+  "videos": [
+    { "title": "Physiology of pneumoperitoneum and anaesthesia for laparoscopic surgery", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+laparoscopic+surgery+pneumoperitoneum+physiology+lecture", "kind": "search" },
+    { "title": "Anaesthesia for robotic surgery and steep Trendelenburg", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anesthesia+robotic+surgery+steep+Trendelenburg", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia: chapters on anesthesia for laparoscopic surgery and for robotic surgery",
+    "Barash Clinical Anesthesia: chapter on anesthesia for laparoscopic and robotic surgeries",
+    "PROSPECT (ESRA) procedure-specific recommendations: laparoscopic cholecystectomy",
+    "PROVHILO trial, Lancet 2014; PROBESE trial, JAMA 2019",
+    "WFSA Anaesthesia Tutorial of the Week: anaesthesia for laparoscopic surgery",
+    "StatPearls (NCBI Bookshelf): Pneumoperitoneum; Venous gas embolism"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "During a laparoscopic cholecystectomy, one minute after insufflation begins, the end-tidal CO2 drops from 36 to 12 mmHg, saturation falls and the blood pressure is unrecordable. What do you do?",
+      "framework": "Name the likely cause and differentials, immediate actions in order, supportive care, afterwards.",
+      "answer": [
+        "Timing at insufflation with a sudden fall in end-tidal CO2 and collapse means venous carbon dioxide embolism until proven otherwise; I also consider vagal asystole, major vessel injury, tension capnothorax and anaphylaxis.",
+        "I tell the surgeon to stop insufflating and release the pneumoperitoneum, and I call for help.",
+        "100% oxygen, check the ECG rhythm and pulse; start CPR if there is no output.",
+        "Position head-down and left lateral to move gas away from the right ventricular outflow tract.",
+        "Fluids, adrenaline or other vasopressors; if a central line is present I aspirate from it; I do not delay resuscitation to insert one.",
+        "I ask the surgeon to check for bleeding and the position of the Veress needle or trocar, and look for unequal air entry and rash.",
+        "With carbon dioxide, recovery is often rapid once insufflation stops; I then get a blood gas, ECG, and TOE or bedside echo if available, and decide with the surgeon whether to abandon, convert to open or re-insufflate cautiously.",
+        "Postoperatively I monitor in a high-dependency area for neurological and cardiac sequelae, document and discuss with the patient."
+      ],
+      "pitfalls": [
+        "Not asking for deflation first.",
+        "Assuming a monitoring fault."
+      ],
+      "followups": [
+        "Why is carbon dioxide embolism better tolerated than air?",
+        "How would bradycardia from peritoneal stretch differ in presentation and treatment?",
+        "What would make you suspect a major vessel injury instead?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 64-year-old man with BMI 34, hypertension and glaucoma is scheduled for robotic radical prostatectomy in steep Trendelenburg. How do you plan and conduct his anaesthetic?",
+      "framework": "Pre-operative concerns specific to position, set-up before docking, intra-operative physiology and ventilation, fluids, extubation.",
+      "answer": [
+        "Specific concerns are the combined effects of pneumoperitoneum and 30-40 degrees head-down for several hours: respiratory mechanics in an obese patient, raised intraocular and intracranial pressure, airway and facial oedema, nerve and compartment injury.",
+        "I discuss the glaucoma with his ophthalmologist: he continues his drops, and I warn him about the small risk of visual complications; poorly controlled glaucoma would prompt a discussion about limiting tilt or an open approach.",
+        "Before docking: tracheal tube well secured, two cannulae with extensions, arterial line, eyes taped and padded, non-slip mattress with chest strap, arms tucked and padded, no shoulder braces, legs in low lithotomy with calf protection.",
+        "Ventilation: 6-8 mL/kg predicted weight, PEEP 8-10 cmH2O with recruitment after positioning, rate adjusted for CO2, accepting mild hypercapnia; I re-check tube depth after tilting.",
+        "Adequate neuromuscular block with quantitative monitoring so he cannot move while docked.",
+        "Fluids restricted to under about a litre until the anastomosis is complete, then replaced; blood pressure maintained to protect optic nerve perfusion.",
+        "I ask the surgeon to keep the pressure and angle as low as workable and note the time head-down.",
+        "At the end: table level then head-up, look for facial and conjunctival oedema, cuff leak test, full reversal with sugammadex, extubate awake head-up; analgesia with paracetamol, NSAID and port-site infiltration."
+      ],
+      "pitfalls": [
+        "No plan for emergency undocking.",
+        "Giving liberal fluid early."
+      ],
+      "followups": [
+        "There is no cuff leak at the end: what do you do?",
+        "He complains of severe calf pain six hours later: what is your concern?",
+        "How does steep Trendelenburg affect intraocular pressure?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "Describe the cardiovascular and respiratory effects of carbon dioxide pneumoperitoneum.",
+      "framework": "Mechanical, chemical and neurohumoral effects, then how position and patient factors modify them.",
+      "answer": [
+        "Mechanical: raised intra-abdominal pressure compresses the aorta and splanchnic bed, increasing afterload, and at higher pressures compresses the vena cava, reducing venous return.",
+        "Neurohumoral: catecholamines, vasopressin and renin-angiotensin activation raise SVR and blood pressure.",
+        "Net effect at 12-15 mmHg: MAP and SVR up, cardiac output down by 10-30%, measured filling pressures up because intrathoracic pressure is transmitted.",
+        "Vagal stimulation from peritoneal stretch can cause bradycardia or asystole at insufflation.",
+        "Respiratory mechanical: the diaphragm is pushed up, reducing FRC and compliance, raising airway pressures and causing atelectasis and V/Q mismatch; the tube can migrate endobronchially.",
+        "Chemical: carbon dioxide is absorbed, raising PaCO2 to a plateau by 15-30 minutes, needing about 15-25% more minute ventilation; hypercapnia itself causes sympathetic stimulation and arrhythmias.",
+        "Position: head-up exaggerates the fall in venous return, head-down the respiratory and cerebral effects.",
+        "Patients with limited cardiac or respiratory reserve tolerate these poorly, which is why I use slow insufflation, low pressures and invasive monitoring for them."
+      ],
+      "pitfalls": [
+        "Saying cardiac output increases.",
+        "Omitting the neurohumoral component."
+      ],
+      "followups": [
+        "Why does urine output fall during laparoscopy?",
+        "What are the contraindications to laparoscopy?",
+        "Why is carbon dioxide chosen as the insufflating gas?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "Ninety minutes into a laparoscopic fundoplication the end-tidal CO2 has climbed to 62 mmHg despite increasing ventilation, peak pressures are rising and saturation is 92%. How do you approach this?",
+      "framework": "Structured differential, examination, targeted treatment, extubation decision.",
+      "answer": [
+        "A progressive rise after the usual plateau means extra carbon dioxide load or failing elimination: subcutaneous emphysema, capnothorax, endobronchial intubation, bronchospasm, circuit or absorber problem, or rarely malignant hyperthermia.",
+        "I check the machine quickly (fresh gas, soda lime, valves), then examine the patient: chest movement and air entry both sides, crepitus over the chest and neck, temperature and heart rate.",
+        "Fundoplication dissects at the hiatus, so pleural breach with capnothorax is likely: I ask the surgeon to look at the diaphragm and use lung ultrasound if available.",
+        "Treatment for capnothorax: add PEEP of 5-10 cmH2O, increase minute ventilation, 100% oxygen, and ask for a lower insufflation pressure; if there is haemodynamic compromise, release the pneumoperitoneum and decompress the chest.",
+        "For extensive subcutaneous emphysema: the same ventilatory measures and lower pressure; check that the ports are not insufflating the abdominal wall.",
+        "I take an arterial gas to quantify PaCO2 and pH, and agree with the surgeon whether to continue, pause or convert.",
+        "At the end I do not extubate until CO2 is normalising, the patient is haemodynamically stable and there is a cuff leak if the neck and face are swollen; a chest radiograph is obtained in recovery."
+      ],
+      "pitfalls": [
+        "Simply increasing the ventilator rate without examining the patient.",
+        "Inserting a chest drain for a stable capnothorax."
+      ],
+      "followups": [
+        "How do you distinguish capnothorax from tension pneumothorax due to barotrauma?",
+        "What are the risk factors for subcutaneous emphysema?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "The institute is about to start a robotic surgery programme. What would you do as the anaesthesia lead?",
+      "framework": "Team training, theatre layout and equipment, protocols, patient selection, audit.",
+      "answer": [
+        "Join the multidisciplinary implementation group from the start and visit an established centre with the surgical and nursing team.",
+        "Theatre layout: position of the patient cart, anaesthesia machine and monitors so that I can reach the airway; long circuits and line extensions; integrated or compatible table.",
+        "Positioning equipment: non-slip mattress, strapping, padding, leg supports; a written positioning checklist signed by surgeon, anaesthetist and nurse.",
+        "Protocols: ventilation and fluid strategy for steep head-down, eye care, time limits or levelling breaks for very long cases, extubation criteria with cuff leak test, compartment syndrome surveillance.",
+        "Emergency undocking drill practised by the whole team with timed simulation, including cardiac arrest and major haemorrhage scenarios.",
+        "Patient selection in the early phase: avoid those with severe cardiorespiratory disease, raised intracranial pressure or advanced glaucoma until the team's operating times shorten.",
+        "Audit: operating and head-down times, positioning injuries, airway oedema and reintubation, visual symptoms, length of stay; report at the programme review."
+      ],
+      "pitfalls": [
+        "Focusing only on the anaesthetic drugs and not the system."
+      ],
+      "followups": [
+        "How would you teach residents emergency undocking?",
+        "Which patients would you exclude from steep Trendelenburg robotic surgery?"
+      ]
+    }
+  ]
+}

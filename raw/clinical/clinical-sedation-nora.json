@@ -1,0 +1,279 @@
+{
+  "id": "clinical-sedation-nora",
+  "domain": "clinical",
+  "order": 27,
+  "title": "Procedural sedation and non-operating-room anaesthesia (NORA)",
+  "priority": "must",
+  "summary": "Define the sedation continuum and the requirements for safe sedation, describe the hazards specific to MRI, radiation areas, endoscopy, interventional suites and ECT, and state the minimum standards you would insist on at any remote site.",
+  "highYield": [
+    "Sedation is a **continuum**: minimal (anxiolysis), moderate ('conscious' sedation: purposeful response to verbal or light tactile stimulation, airway and ventilation maintained), deep (purposeful response only to repeated or painful stimulation, airway intervention may be needed), general anaesthesia. Patients drift between levels, so the provider must be able to **rescue from one level deeper** than intended.",
+    "ASA 2018 moderate sedation guideline: pre-procedure evaluation and fasting, **continuous capnography**, a **designated individual other than the proceduralist** to monitor the patient, supplemental oxygen, immediate availability of reversal agents and rescue equipment, and care consistent with general anaesthesia when drugs intended for general anaesthesia (propofol, ketamine, etomidate) are used.",
+    "Closed-claims analyses of remote-location anaesthesia: **respiratory depression from oversedation** is the commonest mechanism, with a higher proportion of deaths than in theatre claims, and many judged preventable by better monitoring, especially capnography.",
+    "Remote sites must meet the **same standards as an operating theatre**: oxygen with a back-up cylinder, suction, tilting table or trolley, self-inflating bag, full monitoring including capnography, airway and emergency drugs, defibrillator, trained assistant, lighting, communication and a recovery plan.",
+    "MRI: four safety zones; ferromagnetic **projectile risk** inside the 5 gauss line; equipment labelled MR Safe, MR Conditional or MR Unsafe; burns from looped cables; acoustic noise; **quench** releases helium (asphyxia and cold injury); in cardiac arrest **remove the patient from the scan room** before resuscitation.",
+    "Radiation: ALARA; **time, distance, shielding**; dose falls with the inverse square of distance; lead apron 0.25-0.5 mm lead equivalent, thyroid collar, lead glasses; occupational limit 20 mSv per year averaged over 5 years (ICRP; regulated in India by the Atomic Energy Regulatory Board), with personal dosimeter badges.",
+    "ERCP: prone or semi-prone, shared airway, long procedures in sick patients: propofol-based deep sedation with capnography and airway adjuncts, or general anaesthesia with a tube for high aspiration risk, obesity, or long complex procedures.",
+    "ECT: brief parasympathetic discharge (bradycardia, asystole) followed by sympathetic surge (tachycardia, hypertension), with raised cerebral blood flow and intracranial pressure. Propofol 0.75-1 mg/kg or thiopentone, suxamethonium 0.5-1 mg/kg, bite block, pre-oxygenation and mask ventilation.",
+    "India: the **Mental Healthcare Act 2017 prohibits ECT without muscle relaxants and anaesthesia** (unmodified ECT), and ECT for minors requires guardian consent and prior permission of the Mental Health Review Board.",
+    "Fasting for elective sedation follows general anaesthesia rules: clear fluids up to 2 hours (1 hour in children under many current guidelines), breast milk 4 hours, light meal and formula 6 hours."
+  ],
+  "deep": [
+    {
+      "h": "The sedation continuum and patient selection",
+      "table": {
+        "head": ["", "Minimal", "Moderate", "Deep", "General anaesthesia"],
+        "rows": [
+          ["Responsiveness", "Normal response to voice", "Purposeful response to voice or light touch", "Purposeful response after repeated or painful stimulation", "Unrousable even to pain"],
+          ["Airway", "Unaffected", "No intervention required", "Intervention may be required", "Intervention often required"],
+          ["Spontaneous ventilation", "Unaffected", "Adequate", "May be inadequate", "Frequently inadequate"],
+          ["Cardiovascular function", "Unaffected", "Usually maintained", "Usually maintained", "May be impaired"]
+        ]
+      },
+      "list": [
+        "Reflex withdrawal from pain is not a purposeful response.",
+        "**Pre-procedure assessment**: as for anaesthesia: comorbidity, airway (obstructive sleep apnoea, obesity, limited mouth opening, syndromes), aspiration risk, previous sedation problems, drugs (opioid or benzodiazepine tolerance, alcohol), pregnancy, fasting and consent.",
+        "**Who should not be sedated by non-anaesthetists**: ASA 3-4 with significant cardiorespiratory disease, anticipated difficult airway, severe sleep apnoea, morbid obesity, high aspiration risk, extremes of age, uncooperative or intellectually disabled patients, and long or painful procedures. These need an anaesthesiologist and often a secured airway.",
+        "**Documentation**: sedation record with observations every 5 minutes, drugs and doses, level of sedation, and discharge criteria."
+      ]
+    },
+    {
+      "h": "Drugs and techniques",
+      "table": {
+        "head": ["Drug", "Typical adult sedation dose", "Notes"],
+        "rows": [
+          ["Midazolam", "0.5-1 mg IV increments to effect (often 1-3 mg total); reduce in the elderly", "Anxiolysis and amnesia; synergistic respiratory depression with opioids; reversed by flumazenil 0.2 mg increments (re-sedation possible)"],
+          ["Fentanyl", "25-50 microgram increments (about 0.5-1 microgram/kg)", "Give the opioid first and reduce the sedative; naloxone 40-100 microgram increments"],
+          ["Propofol", "10-20 mg boluses or infusion 25-75 micrograms/kg/min; target-controlled infusion at low effect-site targets", "Narrow margin to general anaesthesia; no reversal agent; anaesthesia-trained provider"],
+          ["Dexmedetomidine", "Load 0.5-1 microgram/kg over 10 minutes then 0.2-0.7 micrograms/kg/h", "Rousable sedation with minimal respiratory depression; bradycardia and hypotension; slow onset and offset; useful for MRI and awake fibreoptic intubation; intranasal 2-3 micrograms/kg in children"],
+          ["Ketamine", "0.25-0.5 mg/kg IV increments (dissociative dose 1-2 mg/kg IV, 4-5 mg/kg IM)", "Analgesia with preserved airway reflexes and breathing; emergence phenomena, salivation, laryngospasm rarely; mainstay in emergency departments and resource-limited settings"],
+          ["Remimazolam", "Small IV boluses as per product labelling", "Ultra-short-acting ester benzodiazepine reversible with flumazenil; evidence for endoscopy sedation with less hypotension than propofol; has become available in India recently"],
+          ["Nitrous oxide 50% in oxygen", "Self-administered", "Minimal sedation and analgesia for brief procedures; scavenging needed"]
+        ]
+      },
+      "list": [
+        "Combinations are more dangerous than single agents; titrate with time to peak effect in mind.",
+        "Supplemental oxygen delays detection of hypoventilation by pulse oximetry, hence capnography. High-flow nasal oxygen prolongs safe apnoea time and reduces hypoxaemia during endoscopy sedation in randomised trials.",
+        "Patient-maintained and target-controlled propofol sedation are established in some centres; computer-assisted personalised sedation devices have not been widely adopted."
+      ]
+    },
+    {
+      "h": "Minimum standards at a remote site",
+      "p": [
+        "The problems of remote locations are well described: unfamiliar and cramped rooms designed around imaging equipment, distance from help, limited access to the patient, dim lighting, older equipment, staff unfamiliar with anaesthesia, sick patients declined for surgery, and production pressure. The ASA statement on non-operating room anesthetizing locations and the ISA monitoring standards require parity with theatre."
+      ],
+      "list": [
+        "**Oxygen**: reliable piped source plus a full back-up cylinder; **suction**; **scavenging** if volatile agents are used.",
+        "**Anaesthesia machine or delivery system** checked and equivalent to theatre standard, and a self-inflating bag capable of delivering at least 90% oxygen.",
+        "**Monitoring**: pulse oximetry, ECG, non-invasive blood pressure, capnography, temperature availability; visible and audible alarms; a slave screen if the anaesthetist must leave the room.",
+        "**Drugs and equipment**: anaesthetic and emergency drugs, airway equipment including difficult airway devices, defibrillator, MH and LAST and anaphylaxis kits accessible.",
+        "**Space, power and light**: sufficient electrical outlets with back-up power, adequate illumination and a torch, a tilting trolley, and access to the patient's airway.",
+        "**People**: a trained anaesthesia assistant; a means of two-way emergency communication; staff who know how to summon the resuscitation team.",
+        "**Recovery**: a designated, equipped and staffed area or transfer to the main recovery unit with oxygen and monitoring; documented discharge criteria.",
+        "**Governance**: scheduled anaesthesia sessions rather than ad hoc requests, pre-procedure assessment clinic access, a WHO-style checklist adapted to the location, and audit of adverse events."
+      ]
+    },
+    {
+      "h": "MRI and radiation safety",
+      "list": [
+        "**Zones**: I public; II screening interface; III controlled access (control room; fringe field may exceed 5 gauss); IV the magnet room. All persons and equipment are screened before zone III.",
+        "**Static field** (1.5-3 tesla, always on): ferromagnetic objects become projectiles; implanted devices may move, heat or malfunction (pacemakers and defibrillators unless MR-conditional and reprogrammed, cochlear implants, some aneurysm clips, intraocular metallic foreign bodies, programmable shunts). **Gradient fields**: peripheral nerve stimulation and noise above 85 dB (ear protection for all, including anaesthetised patients). **Radiofrequency**: heating and burns where cables form loops or touch skin.",
+        "**Equipment**: MR-conditional anaesthesia machine, monitor and infusion pumps, fibre-optic pulse oximetry, carbon-fibre ECG leads; or conventional equipment outside the room with long circuits and extension lines through the waveguide (increased compliance and dead-space considerations, delayed capnography). ECG shows artefact from the magnetohydrodynamic effect.",
+        "**Conduct**: usually children, claustrophobic adults, or critically ill patients. Options: propofol infusion with nasal cannula capnography, dexmedetomidine, or general anaesthesia with a supraglottic airway or tube. Induce in a dedicated bay outside zone IV, transfer on an MR-safe trolley, and observe through the window with slave monitors.",
+        "**Emergencies**: for cardiac arrest call for help and move the patient out of the scan room to the induction bay; the resuscitation team must never enter zone IV with standard equipment. Quench is reserved for a life-threatening entrapment; on a quench evacuate because helium displaces oxygen.",
+        "**Contrast**: gadolinium agents are associated with nephrogenic systemic fibrosis in severe renal impairment (eGFR below 30); anaphylaxis is rare.",
+        "**Radiation areas**: sources are the primary beam and, for staff, scatter from the patient. Halving exposure time halves dose; doubling distance quarters it (stand 2 m or more from the source where possible); wear a wrap-around apron, thyroid shield and eye protection, use ceiling and table shields, and step out during digital subtraction runs when feasible. Dose limits (ICRP): 20 mSv per year effective dose averaged over 5 years and not more than 50 mSv in any one year; lens of the eye 20 mSv per year; after declaration of pregnancy, 1 mSv to the fetus for the remainder of pregnancy. In India the AERB mandates licensing and personal monitoring.",
+        "**Iodinated contrast**: hypersensitivity reactions and contrast-associated acute kidney injury; identify high-risk patients, ensure hydration, minimise volume."
+      ]
+    },
+    {
+      "h": "Gastrointestinal endoscopy, ERCP, interventional radiology and cardiology",
+      "table": {
+        "head": ["Setting", "Specific issues", "Typical approach"],
+        "rows": [
+          ["Upper GI endoscopy and colonoscopy", "Shared airway, laryngospasm, hypoxaemia; vagal responses and abdominal distension at colonoscopy; aspiration in bleeding or obstruction", "Topical anaesthesia with or without minimal sedation; midazolam with fentanyl; propofol sedation by anaesthesia teams with capnography; intubate for haematemesis, full stomach, achalasia"],
+          ["ERCP and endoscopic ultrasound", "Prone or semi-prone, long, stimulating; elderly with cholangitis and sepsis; fluoroscopy; CO2 insufflation; air or gas embolism rarely; pancreatitis, perforation", "Propofol-based deep sedation with nasal capnography, nasopharyngeal airway or endoscopy mask and high-flow oxygen; general anaesthesia with tube for aspiration risk, obesity, sleep apnoea, complex or prolonged procedures"],
+          ["Interventional neuroradiology", "Immobility, radiation, anticoagulation, contrast load, remote site; aneurysm rupture or vessel occlusion", "Coiling: general anaesthesia with arterial line, tight blood pressure control; if rupture occurs reverse heparin with protamine, lower pressure, treat raised intracranial pressure. Stroke thrombectomy: sedation or general anaesthesia are both acceptable (randomised trials such as SIESTA, AnStroke and GOLIATH showed no disadvantage with general anaesthesia); avoid delay and hypotension, keeping systolic pressure about 140-180 mmHg before recanalisation"],
+          ["Body interventional radiology", "TIPS (bleeding, encephalopathy, cardiac decompensation), embolisation for haemorrhage, ablation, CT-guided procedures with limited access", "Individualise; massive haemorrhage readiness for embolisation cases"],
+          ["Cardiac catheter and electrophysiology laboratory", "Sick hearts, long procedures, arrhythmia induction, tamponade, vascular complications; TOE; heparin", "Sedation for devices and simple ablation; general anaesthesia for prolonged ablation (sometimes with jet or low-tidal-volume ventilation), TAVI under sedation or general anaesthesia, paediatric catheterisation; defibrillator pads on; pericardiocentesis set available"]
+        ]
+      }
+    },
+    {
+      "h": "Electroconvulsive therapy",
+      "list": [
+        "**Aim**: a generalised seizure of adequate duration (commonly at least 15-25 seconds of motor or EEG activity), typically two or three sessions per week for a course of 6-12.",
+        "**Physiology**: immediate vagal discharge for seconds (bradycardia, occasionally asystole, salivation), then sympathetic surge for several minutes (tachycardia, hypertension, increased myocardial oxygen demand, arrhythmias); cerebral blood flow, intracranial and intraocular and intragastric pressures rise.",
+        "**Assessment**: cardiovascular disease, intracranial pathology, aneurysms, pregnancy, dentition, reflux, pacemakers (generally safe; have a magnet available; defibrillators have tachy-therapy deactivated), drug therapy (lithium prolongs neuromuscular block and may cause confusion; MAO inhibitors and tricyclics interact with sympathomimetics; benzodiazepines and anticonvulsants raise seizure threshold).",
+        "**Relative contraindications** (none absolute): raised intracranial pressure or intracranial mass, recent myocardial infarction or stroke, unstable angina, decompensated heart failure, phaeochromocytoma, unstable aneurysm, retinal detachment.",
+        "**Technique**: monitoring, pre-oxygenation, induction with methohexital where available (the reference agent; not marketed in India), propofol 0.75-1 mg/kg (shortens seizures but smoother haemodynamics), thiopentone 2-3 mg/kg, etomidate 0.15-0.3 mg/kg (lowers seizure threshold) or ketamine; suxamethonium 0.5-1 mg/kg (rocuronium with sugammadex when suxamethonium is contraindicated); bite block; hyperventilate by mask before the stimulus to lower seizure threshold; resume ventilation until breathing returns.",
+        "**Adjuncts**: glycopyrrolate or atropine for marked bradycardia or secretions; esmolol or labetalol for the hypertensive response in at-risk patients (beta-blockers may shorten seizures).",
+        "**Complications**: prolonged seizure (over 2 minutes: terminate with propofol or benzodiazepine), headache, myalgia, confusion, memory loss, dental and tongue injury, aspiration, arrhythmia, rarely fracture.",
+        "**Law in India**: section 95 of the Mental Healthcare Act 2017 prohibits ECT without muscle relaxants and anaesthesia; ECT is not to be performed on minors except with informed consent of the guardian and prior permission of the concerned Board. Consent and capacity provisions of the Act apply to adults."
+      ]
+    },
+    {
+      "h": "Paediatric and special-population sedation",
+      "list": [
+        "Children need deeper sedation than adults for the same procedure and often general anaesthesia; the dedicated sedation team should have paediatric airway skills and equipment in all sizes.",
+        "Non-painful imaging: intranasal dexmedetomidine, oral chloral hydrate or triclofos in infants (still used in India; prolonged and unpredictable), propofol infusion by anaesthetists, or 'feed and wrap' in neonates.",
+        "Painful procedures: ketamine with or without midazolam, nitrous oxide, local anaesthesia and distraction.",
+        "Discharge criteria after paediatric sedation: return to baseline consciousness and vital signs; ex-premature infants and those given long-acting agents need extended observation because of re-sedation in car seats.",
+        "The elderly: reduced doses, slower titration, risk of delirium; avoid long-acting benzodiazepines.",
+        "Dental and office-based sedation: the same standards apply; in India, sedation by non-anaesthetists in small facilities without monitoring or rescue capability is a recurrent cause of medico-legal cases."
+      ]
+    }
+  ],
+  "pearls": [
+    "The defining statement: you must be able to rescue from a level deeper than you intend, so propofol sedation requires general anaesthesia competence.",
+    "In the MRI suite, the answer to cardiac arrest is 'take the patient out', not 'bring the crash trolley in'.",
+    "Capnography during sedation is recommended by the ASA 2018 guideline and by the Association of Anaesthetists monitoring standards; absence of a trace under drapes or in the dark is the earliest warning of apnoea or obstruction.",
+    "For ECT, state the autonomic sequence correctly: parasympathetic first, then sympathetic.",
+    "Unmodified ECT is illegal in India under the Mental Healthcare Act 2017: a favourite question for psychiatry-linked postings."
+  ],
+  "guidelines": [
+    { "name": "ASA Practice guidelines for moderate procedural sedation and analgesia 2018 (Anesthesiology)", "year": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/29334501/" },
+    { "name": "ASA 2018 moderate sedation guideline full text (Anesthesiology journal site)", "year": "2018", "url": "https://journals.lww.com/anesthesiology/fulltext/10.1097/aln.0000000000002043~practice-guidelines-for-moderate-procedural-sedation-and" },
+    { "name": "Indian Society of Anaesthesiologists: Monitoring standards (hosted by ISA West Bengal)", "year": "current", "url": "https://www.isawb.in/monitoring_standards.php" },
+    { "name": "Association of Anaesthetists: Recommendations for standards of monitoring during anaesthesia and recovery 2021", "year": "2021", "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia in the MRI suite: safety and conduct", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+MRI+suite+safety+zones+lecture", "kind": "search" },
+    { "title": "Non-operating room anaesthesia (NORA): challenges and standards", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=non+operating+room+anesthesia+NORA+lecture+standards", "kind": "search" },
+    { "title": "Anaesthesia for electroconvulsive therapy", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+for+electroconvulsive+therapy+ECT+lecture", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, chapter on Non-Operating Room Anesthesia; Barash Clinical Anesthesia, chapter on Nonoperating Room Anesthesia and Sedation",
+    "Association of Anaesthetists and Neuro Anaesthesia and Critical Care Society: Guidelines for the safe provision of anaesthesia in magnetic resonance units 2019",
+    "Academy of Medical Royal Colleges: Safe sedation practice for healthcare procedures (2013, with later update)",
+    "ASA Statement on nonoperating room anesthetizing locations",
+    "The Mental Healthcare Act 2017 (India), sections on electroconvulsive therapy and on consent",
+    "BJA Education articles on anaesthesia for ECT, anaesthesia for ERCP, anaesthesia in the MRI unit and radiation safety for anaesthetists"
+  ],
+  "questions": [
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "The gastroenterology department wants anaesthesia cover for a new ERCP suite. What would you insist on before agreeing to start the service?",
+      "framework": "Site visit, minimum standards (space, gases, monitoring, equipment, people), patient pathway, recovery, governance.",
+      "answer": [
+        "I would visit the room with the gastroenterologist, radiographer and nursing in-charge and assess it against the same standard as an operating theatre, as the ISA monitoring standards and ASA remote-location statement require.",
+        "Infrastructure: piped oxygen with a back-up cylinder, suction dedicated to anaesthesia, scavenging if volatile agents will be used, enough power sockets with back-up supply, good lighting, a tilting table and room for me to reach the airway with the C-arm in place.",
+        "Equipment: a checked anaesthesia workstation or at least a ventilator and self-inflating bag, multiparameter monitor with capnography (including nasal sampling for sedation), infusion pumps, airway equipment including videolaryngoscope and supraglottic devices, emergency drugs, defibrillator, and access to anaphylaxis and LAST kits.",
+        "People: a trained anaesthesia assistant for every session, nurses trained in recovery, and a tested way of calling for help.",
+        "Patient pathway: pre-procedure anaesthetic assessment with criteria for sedation versus general anaesthesia with a tube, fasting and consent, and a WHO-style checklist adapted to endoscopy.",
+        "Recovery: a monitored bay with oxygen and suction and a nurse, with written discharge criteria; transfer route to ICU.",
+        "Safety and governance: radiation protection (aprons, thyroid shields, dosimeters, AERB compliance), fixed lists with adequate time, incident reporting and joint audit meetings.",
+        "I would put this in a written agreement and start with a pilot list."
+      ],
+      "pitfalls": [
+        "Agreeing to 'just give some propofol' in an unequipped room",
+        "Forgetting recovery and radiation protection"
+      ],
+      "followups": [
+        "Sedation or general anaesthesia for ERCP: how do you decide?",
+        "How would you manage hypoxaemia in a prone sedated patient?",
+        "What would you audit in the first six months?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 3-year-old with developmental delay needs an MRI brain under your care. Describe your conduct of the case and the safety issues.",
+      "framework": "Screening and assessment, choice of technique, MR-specific equipment and monitoring, emergencies, recovery.",
+      "answer": [
+        "Pre-procedure: history including seizures, reflux, airway and previous sedation; fasting; consent; and the MRI safety questionnaire for the child, the accompanying parent and myself: implants, shunts, metallic objects.",
+        "Technique: at this age and with developmental delay I choose anaesthetist-delivered deep sedation or general anaesthesia: inhalational or intravenous induction in the adjoining induction bay with standard equipment, then maintenance with a propofol infusion and spontaneous breathing with nasal capnography, or a supraglottic airway with sevoflurane on an MR-conditional machine. Intranasal dexmedetomidine is an alternative for a shorter scan.",
+        "Before entering zone IV: remove all ferromagnetic items, use MR-conditional monitor, pump and laryngoscope alternatives, ear protection for the child, cables straight without loops and padded from skin, and temperature awareness, since small children cool in the scanner room but can also be heated by radiofrequency energy.",
+        "Monitoring: SpO2, ECG, blood pressure and capnography viewed from the control room through the window and slave monitor; I must be able to see the chest move.",
+        "Emergency plan agreed beforehand: for airway obstruction or arrest, stop the scan, slide the table out and take the child to the induction bay where resuscitation equipment is kept; nobody brings cylinders or the crash trolley into the magnet room.",
+        "If gadolinium is used, check renal function where relevant.",
+        "Recovery in a monitored bay with a trained nurse until awake, then discharge by criteria with written advice to the parents."
+      ],
+      "pitfalls": [
+        "Oral sedation by untrained staff with no monitoring",
+        "Planning resuscitation inside the scan room",
+        "Ignoring burns from cable loops and noise protection"
+      ],
+      "followups": [
+        "What do MR Safe, MR Conditional and MR Unsafe mean?",
+        "What is a quench and when is it used?",
+        "How does the long breathing circuit affect ventilation and capnography?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Describe the physiological effects of ECT and your anaesthetic technique.",
+      "framework": "Autonomic sequence and cerebral effects, pre-assessment and contraindications, drugs with reasons, complications, Indian law.",
+      "answer": [
+        "The electrical stimulus causes a generalised seizure. There is an immediate parasympathetic discharge lasting seconds, with bradycardia and sometimes brief asystole, followed by a sympathetic surge for several minutes with tachycardia, hypertension and arrhythmias.",
+        "Cerebral blood flow and oxygen consumption rise sharply, with increases in intracranial, intraocular and intragastric pressure.",
+        "So I assess for ischaemic heart disease, heart failure, aneurysms, raised intracranial pressure and recent stroke or infarction, and review psychotropic drugs, lithium in particular.",
+        "Technique: standard monitoring, intravenous access, pre-oxygenation; induction with propofol about 1 mg/kg or thiopentone 2-3 mg/kg, keeping the dose low because hypnotics shorten the seizure; etomidate or ketamine if seizures are inadequate.",
+        "Suxamethonium 0.5-1 mg/kg to modify the convulsion, a bite block before the stimulus, mild hyperventilation by mask, then assisted ventilation until breathing resumes.",
+        "I treat pronounced bradycardia with atropine or glycopyrrolate and blunt the hypertensive response with esmolol or labetalol in patients at cardiac risk.",
+        "Complications to anticipate: prolonged seizure, post-ictal agitation, headache, myalgia, dental injury, aspiration and arrhythmia.",
+        "In India the Mental Healthcare Act 2017 requires that ECT be given only with anaesthesia and muscle relaxation, and restricts its use in minors."
+      ],
+      "pitfalls": [
+        "Sympathetic then parasympathetic sequence stated the wrong way round",
+        "Large induction doses that abolish the seizure",
+        "Unaware of the legal position on unmodified ECT"
+      ],
+      "followups": [
+        "How does lithium affect your anaesthetic?",
+        "How would you manage ECT in a patient with a pacemaker or in pregnancy?",
+        "What would you do if the seizure lasts three minutes?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "You are called urgently to the cath lab, where a cardiologist has given midazolam and fentanyl to a 70-year-old for a pacemaker insertion. The patient is unresponsive, saturation is 70% and there is no anaesthetic equipment in the room. What do you do, and what do you do afterwards?",
+      "framework": "Immediate rescue with what is available, reversal, stabilisation; then system response without blame.",
+      "answer": [
+        "I call for the resuscitation trolley and more help, ask the cardiologist to stop the procedure and cover the wound, and check for a pulse and rhythm on their monitor.",
+        "Airway first: head tilt, chin lift, jaw thrust and suction; ventilate with a self-inflating bag and oxygen from the nearest source; insert an oropharyngeal airway or a supraglottic device if needed.",
+        "If there is a pulse and this is oversedation, I give naloxone in 100 microgram increments and flumazenil 0.2 mg increments while supporting ventilation, remembering that both antagonists are shorter-acting than the agonists.",
+        "If there is no pulse I start CPR and follow advanced life support, considering procedure-related causes: tamponade from lead perforation, pneumothorax from subclavian puncture, arrhythmia; I ask for an echocardiogram.",
+        "Once oxygenation is restored I decide with the cardiologist whether to complete the procedure with anaesthesia support and monitoring including capnography, and arrange observation in a monitored unit for re-sedation.",
+        "Afterwards: full documentation, disclosure to the family, and an incident report.",
+        "System response: I would offer to work with cardiology on a sedation policy: patient selection and anaesthesia referral criteria, a dedicated trained sedation monitor, capnography, oxygen and airway equipment and reversal agents in the room, drug dose limits in the elderly, and joint training, rather than treating it as an individual's error."
+      ],
+      "pitfalls": [
+        "Giving reversal agents before opening the airway and ventilating",
+        "Forgetting procedural causes of collapse",
+        "Blaming the cardiologist in the room"
+      ],
+      "followups": [
+        "What does the ASA 2018 guideline require for moderate sedation?",
+        "What are the risks of flumazenil?",
+        "How would you design a sedation credentialing programme for non-anaesthetists?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "How do you protect yourself and your team from radiation in the interventional suite?",
+      "framework": "Sources, the three principles, protective equipment, monitoring and regulation, special groups.",
+      "answer": [
+        "The main source of staff exposure is scatter from the patient, greatest on the X-ray tube side and during digital subtraction acquisition.",
+        "The guiding principle is ALARA, as low as reasonably achievable, through time, distance and shielding.",
+        "Time: minimise time close to the patient during fluoroscopy; set up infusions and extensions so that I do not need to approach during runs.",
+        "Distance: dose falls with the inverse square of distance, so I position the machine and myself 2 metres or more away where possible, on the detector side rather than the tube side.",
+        "Shielding: a well-fitting wrap-around lead apron of 0.25-0.5 mm lead equivalence, thyroid collar, lead glasses, and mobile or ceiling-suspended screens; aprons are hung, not folded, and checked annually for cracks.",
+        "Monitoring: personal dosimeter badges worn under the apron, with a second at collar level for high workloads, read regularly; limits are 20 mSv per year averaged over five years, with a lower limit for the lens of the eye.",
+        "Regulation and special cases: in India the Atomic Energy Regulatory Board licenses facilities and monitoring; a pregnant staff member should declare pregnancy so that fetal dose is kept below 1 mSv, usually by reassignment or additional shielding and monitoring."
+      ],
+      "pitfalls": [
+        "Forgetting eye and thyroid protection",
+        "Not knowing who regulates radiation safety in India"
+      ],
+      "followups": [
+        "What are deterministic and stochastic effects?",
+        "Where should the dosimeter be worn?",
+        "Does the patient's dose concern you as the anaesthetist?"
+      ]
+    }
+  ]
+}
