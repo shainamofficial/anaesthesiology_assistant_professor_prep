@@ -1,0 +1,279 @@
+{
+  "id": "pain-chronic-postsurgical",
+  "domain": "pain",
+  "order": 14,
+  "title": "Chronic post-surgical pain and the acute-to-chronic transition",
+  "priority": "must",
+  "summary": "Define chronic post-surgical pain by ICD-11, know its incidence by operation and its risk factors, appraise the prevention evidence honestly, and describe how a transitional pain service works.",
+  "highYield": [
+    "**ICD-11 definition** (Schug et al., Pain 2019): chronic pain that develops or increases in intensity after a surgical procedure and persists beyond the healing process, that is **at least 3 months** after surgery; localised to the surgical field, projected to the territory of a nerve in that field, or referred to a dermatome; other causes (infection, malignancy, pre-existing pain) excluded.",
+    "It sits under 'chronic postsurgical or post-traumatic pain', one of the chronic secondary pain groups in the IASP classification for ICD-11.",
+    "Incidence about **10%** of surgical patients overall; severe, disabling pain in about 1-2% or more. In the European multicentre cohort (Fletcher et al., 2015) 11.8% had moderate-to-severe pain at 12 months and 2.2% severe pain.",
+    "Highest-risk operations: **amputation, thoracotomy, mastectomy, cardiac surgery (sternotomy), inguinal hernia repair**, and also caesarean section, hysterectomy, and hip and knee arthroplasty (about 20% after knee replacement).",
+    "Often **neuropathic** in character, most after thoracic and breast surgery and least after joint replacement (Haroutiunian et al., 2013).",
+    "Risk factors: preoperative pain (at the site or elsewhere) and opioid use, younger age, female sex, anxiety, depression, catastrophising, nerve injury and extensive or repeat surgery, **severe and prolonged acute postoperative pain**, radiotherapy and chemotherapy.",
+    "Prevention evidence is weak: best signals are for **epidural analgesia in thoracotomy and paravertebral block in breast cancer surgery** (Cochrane, Weinstein et al., 2018; low-certainty); IV lidocaine and ketamine show small, inconsistent effects; **gabapentinoids do not prevent it**.",
+    "Persistent postoperative opioid use: about 6% of previously opioid-naive patients after both minor and major surgery in a large US cohort (Brummett et al., JAMA Surgery 2017).",
+    "**Transitional pain service** (Toronto General Hospital model, Katz and Clarke, 2015): identifies high-risk patients, provides multidisciplinary care from before surgery to about 6 months after, and supports opioid tapering."
+  ],
+  "deep": [
+    {
+      "h": "Definition and classification",
+      "p": [
+        "Macrae's working definition (2001) required pain developing after surgery, lasting at least 2 months, with other causes and pre-existing pain excluded. Werner and Kongsgaard (2014) refined it, and the IASP task force for ICD-11 adopted a 3-month threshold to align with all chronic pain. The ICD-11 wording allows pain that **increases in intensity** after surgery, recognising that many patients have pain beforehand, and specifies that the pain is in the surgical field or in a related nerve or dermatomal territory.",
+        "ICD-11 lists subtypes including chronic pain after amputation, spinal surgery, thoracotomy, breast surgery, herniotomy, hysterectomy and arthroplasty. Coding the condition makes it visible in hospital data, which it never was under ICD-10.",
+        "Clinically, document whether the pain is nociceptive, neuropathic or mixed (using examination and a screening tool such as DN4), its intensity and its interference with function, since treatment and prognosis differ."
+      ]
+    },
+    {
+      "h": "Incidence by operation",
+      "table": {
+        "head": ["Operation", "Approximate reported incidence of chronic pain", "Comment"],
+        "rows": [
+          ["Limb amputation", "30-85%", "Phantom and stump pain; preoperative limb pain predicts phantom pain"],
+          ["Thoracotomy", "5-65% (commonly quoted about a third to a half)", "Intercostal nerve injury from retraction and sutures; lower but not absent after VATS"],
+          ["Mastectomy and breast surgery", "11-57%", "Intercostobrachial nerve injury, axillary dissection, radiotherapy"],
+          ["Coronary artery bypass and sternotomy", "30-50%", "Sternal and internal mammary harvest-related"],
+          ["Inguinal hernia repair", "5-63% (clinically significant about 10%)", "Ilioinguinal, iliohypogastric and genitofemoral nerves; mesh"],
+          ["Caesarean section", "6-55% (most studies near the lower end at one year)", "Pfannenstiel incision nerve entrapment"],
+          ["Hysterectomy", "About 5-30%", "Preoperative pelvic pain is the main predictor"],
+          ["Total knee arthroplasty", "About 20%", "Often with features of central sensitisation; a major source of dissatisfaction"],
+          ["Total hip arthroplasty", "About 10% (reported up to 27%)", ""],
+          ["Spinal surgery", "Variable; 'persistent spinal pain syndrome' in a substantial minority", "Terminology updated from failed back surgery syndrome"]
+        ]
+      },
+      "p": [
+        "Ranges are wide because of differing definitions, follow-up times and whether any pain or only moderate-to-severe pain is counted (source for the ranges: Kehlet, Jensen and Woolf, Lancet 2006, and later reviews including the Lancet series of 2019). The useful statements are that roughly one in ten patients has persistent pain at a year and that about one in a hundred has severe disabling pain."
+      ]
+    },
+    {
+      "h": "Mechanisms of the transition",
+      "list": [
+        "**Nerve injury**: transection, stretch, compression or entrapment in sutures and mesh produces ectopic activity, neuroma formation and altered sodium channel expression. Nerve injury is neither necessary nor sufficient: many patients with nerve damage have no pain.",
+        "**Persistent inflammation**: mesh, implants, infection.",
+        "**Central sensitisation**: sustained nociceptive input drives NMDA-dependent plasticity, loss of inhibition and glial activation in the dorsal horn; secondary hyperalgesia around the wound in the first days correlates with later chronic pain in some studies.",
+        "**Descending modulation**: inefficient conditioned pain modulation and enhanced temporal summation before surgery predict chronic pain in some cohorts.",
+        "**Psychological and social factors** act through attention, fear-avoidance, sleep and activity as well as through neurobiology.",
+        "**Opioid-related**: high-dose intraoperative remifentanil and opioid-induced hyperalgesia have been associated with more postoperative pain; a causal role in chronic pain is not established.",
+        "**Genetic and epigenetic** contributors are under study; none is yet clinically useful.",
+        "The trajectory of pain in the first days matters more than a single score: failure of pain to decline, or a rising trajectory, signals risk."
+      ]
+    },
+    {
+      "h": "Risk factors and prediction",
+      "table": {
+        "head": ["Period", "Risk factors"],
+        "rows": [
+          ["Patient, preoperative", "Pain at the surgical site for more than a month; other chronic pain conditions (headache, back pain, fibromyalgia, irritable bowel); preoperative opioid use; younger adult age; female sex; anxiety, depression, catastrophising, hypervigilance, poor sleep; low socio-economic support; litigation or compensation"],
+          ["Surgical", "Type and site of operation; open versus minimally invasive; duration over about 3 hours; nerve handling and division; re-operation; mesh or implants; low-volume surgical unit"],
+          ["Early postoperative", "Severe acute pain and the proportion of time spent in severe pain; neuropathic features early; early secondary hyperalgesia; high opioid consumption"],
+          ["Later", "Radiotherapy, neurotoxic chemotherapy, infection, persistent functional limitation, psychological distress, prolonged opioid use"]
+        ]
+      },
+      "p": [
+        "Prediction tools exist (for example the index of Althaus and colleagues, using capacity overload, preoperative pain in the surgical area, other chronic pain, postoperative acute pain and comorbid stress symptoms; and risk scores developed by Montes and colleagues for specific operations). Their discrimination is moderate and none has been shown to improve outcomes when used to direct treatment. In practice a short checklist at pre-assessment (existing chronic pain, opioid or gabapentinoid use, high anxiety or catastrophising, high-risk operation) is enough to flag patients for an enhanced plan."
+      ]
+    },
+    {
+      "h": "Prevention: what the evidence supports",
+      "table": {
+        "head": ["Intervention", "Evidence", "Verdict"],
+        "rows": [
+          ["Surgical technique", "Minimally invasive approaches, nerve identification and preservation, intracostal sutures, lightweight mesh, avoiding unnecessary surgery", "Probably the most effective modifiable factor; evidence mainly observational and procedure specific"],
+          ["Regional anaesthesia", "Cochrane review (Weinstein et al., 2018): epidural for thoracotomy and paravertebral block for breast cancer surgery reduced persistent pain at 3-12 months; numbers needed to treat of about 7; low-certainty evidence from small trials with attrition", "Reasonable to offer for these operations; do not promise prevention"],
+          ["Intravenous lidocaine", "Small trials, mainly breast surgery, suggest benefit; Cochrane rates the evidence low to moderate", "Promising but unconfirmed; safety constraints apply"],
+          ["Ketamine", "Meta-analyses (for example Chaparro et al., Cochrane 2013) show a small reduction at 3-6 months, mainly with infusions longer than 24 hours; trials small and heterogeneous", "Uncertain; reasonable in high-risk or opioid-tolerant patients for acute benefit"],
+          ["Gabapentinoids", "Large meta-analyses (Verret et al., 2020; Martinez et al., 2017 for pregabalin) show no prevention of chronic pain", "Not recommended for prevention"],
+          ["Antidepressants (duloxetine, venlafaxine), NSAIDs, steroids, nitrous oxide avoidance", "Individual positive trials; no consistent effect", "Insufficient"],
+          ["Psychological and educational interventions", "Perioperative cognitive-behavioural and acceptance-based interventions show promise in small trials", "Plausible, low risk, under-studied"],
+          ["Good acute pain control in general", "Strong association between severe acute pain and chronic pain; causation not proven", "Worth doing for its own sake"]
+        ]
+      },
+      "p": [
+        "A comprehensive systematic review of pharmacological prevention (Carley et al., Anesthesiology 2021) concluded that no drug has consistent, robust evidence. The honest summary is that prevention remains unproven except for modest regional anaesthesia effects in two operations, and that the field needs large trials with chronic pain as the primary outcome."
+      ]
+    },
+    {
+      "h": "Transitional pain services",
+      "p": [
+        "The concept was pioneered at Toronto General Hospital (Katz, Clarke and colleagues, described in 2015). It bridges the gap between the acute pain service, which stops at discharge, and the chronic pain clinic, which often sees patients months or years later."
+      ],
+      "list": [
+        "Who: patients flagged before surgery (chronic pain, opioid use, substance use disorder, high psychological vulnerability) or after surgery (severe or neuropathic pain, high opioid consumption, pain trajectory not improving).",
+        "Team: anaesthesiologist-pain physician, nurse practitioner, psychologist (acceptance and commitment therapy in the Toronto model), physiotherapist, with links to addiction medicine and primary care.",
+        "Three stages: preoperative optimisation and expectation setting; inpatient multimodal management with the acute pain service; outpatient follow-up for up to about 6 months with early treatment of neuropathic pain, functional rehabilitation and supervised opioid tapering.",
+        "Outcomes reported from observational cohorts: reductions in opioid dose after discharge in both opioid-naive and opioid-experienced patients, and improvements in pain interference and mood. Randomised evidence and cost-effectiveness data are still limited.",
+        "Low-resource adaptation for an Indian teaching hospital: a risk flag at pre-anaesthetic check-up, a telephone call by the pain nurse at 2 and 6 weeks to high-risk patients, a monthly joint clinic slot in the existing pain clinic, and a standard discharge letter with a tapering plan."
+      ]
+    },
+    {
+      "h": "Persistent postoperative opioid use",
+      "list": [
+        "Definition varies; commonly new opioid prescriptions filled between 90 and 180 days after surgery in a previously opioid-naive patient.",
+        "Brummett et al. (JAMA Surgery 2017): about 6% after both minor and major surgery, compared with 0.4% in non-surgical controls; associated with tobacco and alcohol or substance use, mood disorders and pre-existing pain conditions, not with the magnitude of surgery. This suggests it is not simply due to surgical pain.",
+        "Drivers: preoperative opioid, benzodiazepine or antidepressant use; initial prescription size and duration; modified-release preparations; lack of a tapering plan.",
+        "Prevention: preoperative screening, expectation setting, non-opioid baseline, immediate-release opioids only, discharge supply for days not weeks, de-prescribing instructions, and follow-up for those at risk (FPM 'Surgery and Opioids' 2021; Association of Anaesthetists and British Pain Society 2024).",
+        "Indian data are sparse. Tramadol and tapentadol dominate discharge prescriptions, and their continued use after surgery deserves audit; this is a ready research question for a department."
+      ]
+    },
+    {
+      "h": "Assessment and management of established chronic post-surgical pain",
+      "list": [
+        "Exclude treatable surgical causes first: infection, recurrence of tumour or hernia, implant loosening, neuroma, nerve entrapment in mesh or sutures. Involve the surgeon.",
+        "Characterise: distribution, sensory signs, neuropathic screening tool, function, mood, sleep, analgesic and opioid use.",
+        "Neuropathic component: first-line tricyclic antidepressant, SNRI or gabapentinoid; topical lidocaine 5% or capsaicin 8% for localised pain.",
+        "Physiotherapy and graded activity, desensitisation, scar management; psychological therapy for distress and fear-avoidance.",
+        "Avoid long-term opioid escalation; taper if function has not improved.",
+        "Interventions in selected patients: diagnostic and therapeutic nerve blocks, pulsed radiofrequency, neurolysis or neurectomy for entrapment, neuromodulation; these are covered in the chronic and interventional pain topics.",
+        "Explain the diagnosis: patients are often told that 'the operation was a success' and that the pain cannot be real."
+      ]
+    },
+    {
+      "h": "What a perioperative physician should actually do",
+      "list": [
+        "Ask about pain and opioids at pre-assessment and flag high-risk patients.",
+        "Mention the risk of persistent pain during consent for high-risk operations; this is increasingly regarded as material information.",
+        "Encourage surgical choices that reduce nerve injury.",
+        "Deliver effective procedure-specific analgesia, with regional techniques for thoracic and breast surgery.",
+        "Watch the pain trajectory on the ward and treat neuropathic features early.",
+        "Give a discharge plan with tapering and a route back to the pain clinic.",
+        "Follow up high-risk patients and audit chronic pain rates at 3 and 12 months for index operations using the ICD-11 definition."
+      ]
+    }
+  ],
+  "pearls": [
+    "Quote the ICD-11 definition with its four elements: after surgery, at least 3 months, in the surgical field or related territory, other causes excluded.",
+    "The ICD-11 wording says 'develops or increases in intensity', so pre-existing pain does not exclude the diagnosis.",
+    "Severe acute pain predicts chronic pain, but treating acute pain has not been proven to prevent it: association is not causation.",
+    "Gabapentinoids do not prevent chronic post-surgical pain.",
+    "Best prevention data: thoracic epidural for thoracotomy and paravertebral block for breast surgery, low-certainty evidence.",
+    "Persistent opioid use after surgery relates to patient factors and prescribing, not to how big the operation was.",
+    "Offer a practical, low-cost version of a transitional pain service when asked how you would apply this locally."
+  ],
+  "guidelines": [
+    { "name": "IASP classification of chronic pain for ICD-11: chronic postsurgical or posttraumatic pain (Schug et al., Pain)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30586070/" },
+    { "name": "Lancet series: Transition from acute to chronic pain after surgery (Glare, Aubrey and Myles)", "year": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/30983589/" },
+    { "name": "Faculty of Pain Medicine and partners: Surgery and Opioids, Best Practice Guidelines", "year": "2021", "url": "https://fpm.ac.uk/surgery-and-opioids-best-practice-guidelines-2021" },
+    { "name": "Association of Anaesthetists and British Pain Society: Peri-operative pain management in adults", "year": "2024", "url": "https://doi.org/10.1111/anae.16391" },
+    { "name": "Verret et al.: perioperative gabapentinoids meta-analysis (no effect on chronic pain)", "year": "2020", "url": "https://pubmed.ncbi.nlm.nih.gov/32667154/" }
+  ],
+  "videos": [
+    { "title": "Chronic post-surgical pain: risk factors and prevention", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=chronic+post+surgical+pain+risk+factors+prevention+lecture", "kind": "search" },
+    { "title": "Transitional pain service (Toronto General Hospital)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=transitional+pain+service+Toronto+General+Hospital+Katz+Clarke", "kind": "search" }
+  ],
+  "reading": [
+    "Kehlet H, Jensen TS, Woolf CJ. Persistent postsurgical pain: risk factors and prevention. Lancet 2006",
+    "Glare P, Aubrey KR, Myles PS. Transition from acute to chronic pain after surgery. Lancet 2019",
+    "Schug SA et al. The IASP classification of chronic pain for ICD-11: chronic postsurgical or posttraumatic pain. Pain 2019",
+    "Weinstein EJ et al. Local anaesthetics and regional anaesthesia versus conventional analgesia for preventing persistent postoperative pain. Cochrane Database of Systematic Reviews 2018",
+    "Katz J et al. The Toronto General Hospital Transitional Pain Service. Journal of Pain Research 2015 (open access)",
+    "ANZCA Acute Pain Management: Scientific Evidence, 5th edition (2020): sections on progression of acute to chronic pain",
+    "Wall and Melzack's Textbook of Pain: chapter on persistent postsurgical pain"
+  ],
+  "questions": [
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Define chronic post-surgical pain. How common is it?",
+      "framework": "ICD-11 definition, earlier definitions, overall incidence, high-risk operations, severity.",
+      "answer": [
+        "In ICD-11 it is chronic pain that develops or increases in intensity after a surgical procedure and persists beyond the healing process, meaning at least 3 months after surgery.",
+        "The pain is localised to the surgical field, projected to the territory of a nerve in that field, or referred to a dermatome, and other causes such as infection, malignancy or continuation of a pre-existing condition are excluded.",
+        "Earlier definitions by Macrae used 2 months; the 3-month threshold aligns it with other chronic pain.",
+        "Overall about one in ten surgical patients has persistent pain at a year, and about one in a hundred has severe disabling pain; in a European cohort 11.8% had moderate-to-severe pain at 12 months.",
+        "Incidence is highest after amputation, thoracotomy, breast surgery, cardiac surgery and hernia repair, and is about 20% after knee replacement.",
+        "A large proportion has neuropathic features, especially after thoracic and breast surgery.",
+        "Because surgery is so common, this is one of the largest sources of new chronic pain and deserves mention in consent."
+      ],
+      "pitfalls": ["Using 6 months", "Forgetting the exclusion of other causes"],
+      "followups": ["Why are reported ranges so wide?", "How would you code it?", "Which operations in our hospital would you audit first?"]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What are the risk factors for developing chronic pain after surgery?",
+      "framework": "Preoperative patient factors, surgical factors, postoperative factors; then how you would use them.",
+      "answer": [
+        "Preoperative: existing pain at the operative site or elsewhere, preoperative opioid use, younger age, female sex, and psychological factors, particularly anxiety, depression and catastrophising.",
+        "Surgical: the type of operation, open rather than minimally invasive approaches, longer duration, nerve injury, repeat surgery, and implants such as mesh.",
+        "Postoperative: severe acute pain and the time spent in severe pain, early neuropathic symptoms, and high opioid consumption.",
+        "Later: radiotherapy, neurotoxic chemotherapy and infection.",
+        "Genetic susceptibility is likely but not clinically usable.",
+        "Prediction scores built from these factors have only moderate accuracy.",
+        "I use them as a simple flag at pre-assessment to plan regional anaesthesia, set expectations and arrange follow-up."
+      ],
+      "pitfalls": ["Listing only surgical factors", "Implying that psychological risk means the pain is imaginary"],
+      "followups": ["Which single factor is most consistently predictive?", "Is nerve injury necessary for chronic pain?", "How would you screen for catastrophising?"]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Can we prevent chronic post-surgical pain? What does the evidence say?",
+      "framework": "Surgical, regional, pharmacological, psychological; quality of evidence; your practice.",
+      "answer": [
+        "Honestly, we can reduce it a little but cannot reliably prevent it.",
+        "The most plausible measure is surgical: minimally invasive approaches and nerve-sparing technique.",
+        "For regional anaesthesia, the Cochrane review found that epidural analgesia for thoracotomy and paravertebral block for breast cancer surgery reduced persistent pain, with numbers needed to treat of about seven, but the evidence was low certainty.",
+        "For drugs, ketamine and intravenous lidocaine show small and inconsistent benefits in small trials.",
+        "Gabapentinoids do not prevent it; that was shown in large meta-analyses.",
+        "A 2021 systematic review of all drug prevention concluded that nothing has consistent robust evidence.",
+        "Psychological interventions and transitional pain services are promising but still lack randomised confirmation.",
+        "My practice is to identify high-risk patients, use regional techniques where the evidence exists, control acute pain well, treat neuropathic features early and follow up after discharge."
+      ],
+      "pitfalls": ["Claiming that pre-emptive analgesia or pregabalin prevents chronic pain", "Therapeutic nihilism"],
+      "followups": ["Why might good acute pain control not prevent chronic pain?", "How would you design a prevention trial?", "Would you give ketamine to every thoracotomy?"]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "What is a transitional pain service, and could we run one here?",
+      "framework": "Define, describe the Toronto model, evidence, then a scaled local version.",
+      "answer": [
+        "A transitional pain service follows patients at high risk of chronic pain and persistent opioid use from before surgery, through the admission, to several months after discharge, bridging the acute pain service and the chronic pain clinic.",
+        "It was developed at Toronto General Hospital by Katz and Clarke, with pain physicians, nurse practitioners, psychologists and physiotherapists.",
+        "Patients are identified by pre-existing chronic pain or opioid use, psychological vulnerability, or severe or neuropathic pain after surgery.",
+        "Care includes optimisation and education before surgery, multimodal inpatient analgesia, and outpatient review for about six months with early neuropathic pain treatment, rehabilitation, psychology and supervised opioid tapering.",
+        "Observational data show reduced opioid use and better function; randomised and cost data are limited.",
+        "Here I would start small: a risk flag at pre-anaesthetic check-up, pain nurse telephone calls at two and six weeks, a monthly slot in our pain clinic for those still in pain, and a standard discharge letter with a tapering plan.",
+        "I would audit pain and opioid use at three months for two index operations, for example thoracotomy and mastectomy, and build the case for expansion from those data."
+      ],
+      "pitfalls": ["Describing only an inpatient acute pain service", "Proposing a resource-heavy copy without adaptation"],
+      "followups": ["Who would staff the telephone follow-up?", "What outcome would convince the administration?", "How does it link with palliative care and the chronic pain clinic?"]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "Six months after an open inguinal hernia repair with mesh, a 40-year-old manual labourer has burning groin pain radiating to the scrotum and cannot work. How do you assess and manage him?",
+      "framework": "Confirm diagnosis and exclude recurrence, characterise as neuropathic, stepwise management, when to refer for intervention or surgery.",
+      "answer": [
+        "This meets the definition of chronic post-surgical pain; the character suggests neuropathic pain in the ilioinguinal or genitofemoral territory.",
+        "I take a history including pain before surgery, the acute course, function, mood, sleep and analgesic use.",
+        "I examine for sensory loss, allodynia, a trigger point or Tinel sign, and for recurrence or testicular pathology, and ask the surgeon to review with ultrasound if needed.",
+        "A DN4 score supports a neuropathic component.",
+        "I explain the diagnosis and start first-line neuropathic treatment, such as a tricyclic at night or an SNRI or gabapentinoid, titrated, with a topical lidocaine patch if the area is small.",
+        "Physiotherapy, graded return to activity and attention to work and financial stress are part of treatment.",
+        "I avoid long-term opioids.",
+        "A diagnostic ilioinguinal and iliohypogastric block under ultrasound helps confirm the source; if it gives good temporary relief, options through the pain clinic include repeat blocks, pulsed radiofrequency, or referral for surgical neurectomy with or without mesh removal."
+      ],
+      "pitfalls": ["Not excluding recurrence", "Opioid escalation", "Ignoring occupational impact"],
+      "followups": ["Which nerves are at risk in open hernia repair?", "What is the evidence for prophylactic neurectomy?", "What would you tell him about prognosis?"]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What do we know about persistent opioid use after surgery, and is it relevant in India?",
+      "framework": "Definition, key study, risk factors, prevention, Indian context.",
+      "answer": [
+        "It is usually defined as continued opioid prescription filling 3 to 6 months after surgery in someone who was not taking opioids before.",
+        "A large United States cohort published in 2017 found it in about 6% of patients after both minor and major operations, compared with 0.4% of non-surgical controls.",
+        "The risk was related to patient factors, such as tobacco use, alcohol and substance use, mood disorders and other pain conditions, not to the size of the operation.",
+        "Prescribing factors include large or prolonged discharge supplies and modified-release formulations.",
+        "Prevention is by screening, expectation setting, non-opioid baseline analgesia, immediate-release opioids only, a few days' supply with a tapering plan, and follow-up of those at risk.",
+        "In India strong opioids are seldom prescribed at discharge, so the pattern differs; but tramadol and tapentadol are widely prescribed and available, and tramadol was brought under narcotic control in 2018 because of misuse.",
+        "We lack Indian data, so I would propose auditing discharge analgesic prescriptions and three-month use as a departmental project."
+      ],
+      "pitfalls": ["Assuming it is purely an American problem", "Blaming intraoperative opioids"],
+      "followups": ["How would you write a discharge analgesia plan?", "What is the role of the anaesthesiologist after discharge?", "How would you study this here?"]
+    }
+  ]
+}

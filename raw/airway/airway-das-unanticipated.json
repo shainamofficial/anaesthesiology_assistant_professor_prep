@@ -97,22 +97,82 @@
     {
       "h": "DAS 2015 versus DAS 2025: what changed",
       "table": {
-        "head": ["Domain", "DAS 2015", "DAS 2025"],
+        "head": [
+          "Domain",
+          "DAS 2015",
+          "DAS 2025"
+        ],
         "rows": [
-          ["Emphasis", "Managing failure after NAP4", "Maximising first-attempt success, while retaining the failure pathway"],
-          ["Scope", "Algorithm from induction onwards", "Adds assessment, planning, monitoring, drugs, RSI, physiologically difficult airway, obesity, POCUS, documentation, education"],
-          ["Laryngoscope", "Direct or video; all anaesthetists should be skilled in VL", "VL first-line whenever possible"],
-          ["Oxygenation", "Pre-oxygenation; nasal oxygen and HFNO encouraged in high risk", "Named concept of peroxygenation; head-up plus positive pressure pre-oxygenation; HFNO ideally for at-risk patients"],
-          ["Neuromuscular block", "Ensure full block before abandoning; discussed checking mask ventilation", "Routine NMB; do not delay NMB to check mask ventilation; quantitative monitoring before attempts"],
-          ["Attempts at intubation", "3 + 1", "3 + 1 retained; failure may be declared at any time"],
-          ["Tube confirmation", "Waveform capnography", "Two-point check: sustained exhaled CO2 plus visualisation"],
-          ["Bougie use", "Encouraged; blind passage cautioned", "Blind passage in grade 3 or 4 and the hold-up sign should be avoided"],
-          ["Plan B", "Second-generation SAD, maximum 3 attempts; four options after success", "Same limits; explicit default to wake; proceeding with a SAD labelled high-risk; blind intubation via SAD not recommended"],
-          ["Plan C", "Final facemask attempt; if CICO, paralyse and proceed", "Same, with an explicit five-point optimisation list and four-handed technique"],
-          ["Plan D incision", "Transverse stab if membrane palpable; 8 to 10 cm vertical incision if impalpable", "Vertical incision default unless palpability was determined beforehand; decision moved out of the crisis"],
-          ["Human factors", "Stop and think; declare failure", "Priming, transitioning, role of the airway assistant, graded assertiveness, psychological support"],
-          ["Cricoid force", "10 N awake, 30 N after loss of consciousness; release if difficulty", "Use in patients at particularly high aspiration risk; trained assistant; remove for poor view, SAD insertion or vomiting"],
-          ["Method", "Evidence review and expert consensus", "Systematic review plus formal Delphi with strength of consensus"]
+          [
+            "Emphasis",
+            "Managing failure after NAP4",
+            "Maximising first-attempt success, while retaining the failure pathway"
+          ],
+          [
+            "Scope",
+            "Algorithm from induction onwards",
+            "Adds assessment, planning, monitoring, drugs, RSI, physiologically difficult airway, obesity, POCUS, documentation, education"
+          ],
+          [
+            "Laryngoscope",
+            "Direct or video; all anaesthetists should be skilled in VL",
+            "VL first-line whenever possible"
+          ],
+          [
+            "Oxygenation",
+            "Pre-oxygenation; nasal oxygen and HFNO encouraged in high risk",
+            "Named concept of peroxygenation; head-up plus positive pressure pre-oxygenation; HFNO ideally for at-risk patients"
+          ],
+          [
+            "Neuromuscular block",
+            "Ensure full block before abandoning; discussed checking mask ventilation",
+            "Routine NMB; do not delay NMB to check mask ventilation; quantitative monitoring before attempts"
+          ],
+          [
+            "Attempts at intubation",
+            "3 + 1",
+            "3 + 1 retained; failure may be declared at any time"
+          ],
+          [
+            "Tube confirmation",
+            "Waveform capnography",
+            "Two-point check: sustained exhaled CO2 plus visualisation"
+          ],
+          [
+            "Bougie use",
+            "Encouraged; blind passage cautioned",
+            "Blind passage in grade 3 or 4 and the hold-up sign should be avoided"
+          ],
+          [
+            "Plan B",
+            "Second-generation SAD, maximum 3 attempts; four options after success",
+            "Same limits; explicit default to wake; proceeding with a SAD labelled high-risk; blind intubation via SAD not recommended"
+          ],
+          [
+            "Plan C",
+            "Final facemask attempt; if CICO, paralyse and proceed",
+            "Same, with an explicit five-point optimisation list and four-handed technique"
+          ],
+          [
+            "Plan D incision",
+            "Transverse stab if membrane palpable; 8 to 10 cm vertical incision if impalpable",
+            "Vertical incision default unless palpability was determined beforehand; decision moved out of the crisis"
+          ],
+          [
+            "Human factors",
+            "Stop and think; declare failure",
+            "Priming, transitioning, role of the airway assistant, graded assertiveness, psychological support"
+          ],
+          [
+            "Cricoid force",
+            "10 N awake, 30 N after loss of consciousness; release if difficulty",
+            "Use in patients at particularly high aspiration risk; trained assistant; remove for poor view, SAD insertion or vomiting"
+          ],
+          [
+            "Method",
+            "Evidence review and expert consensus",
+            "Systematic review plus formal Delphi with strength of consensus"
+          ]
         ]
       }
     },
@@ -147,16 +207,45 @@
     "Know the citation: BJA 2026; 136: 283-307, first author Imran Ahmad, senior author Alistair McNarry."
   ],
   "guidelines": [
-    { "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (algorithms page)", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
-    { "name": "Difficult Airway Society 2025 guidelines, full text, British Journal of Anaesthesia (open access)", "year": "2025", "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(25)00693-2/fulltext" },
-    { "name": "DAS 2025 guideline, PubMed record (Br J Anaesth 2026; 136: 283-307)", "year": "2025", "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/" },
-    { "name": "DAS/ICS/FICM/RCoA guidelines for the management of tracheal intubation in critically ill adults", "year": "2018", "url": "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/" },
-    { "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics", "year": "2015", "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/" }
+    {
+      "name": "Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults (algorithms page)",
+      "year": "2025",
+      "url": "https://das.uk.com/guidelines/das_intubation_guidelines/"
+    },
+    {
+      "name": "Difficult Airway Society 2025 guidelines, full text, British Journal of Anaesthesia (open access)",
+      "year": "2025",
+      "url": "https://www.bjanaesthesia.org.uk/article/S0007-0912(25)00693-2/fulltext"
+    },
+    {
+      "name": "DAS 2025 guideline, PubMed record (Br J Anaesth 2026; 136: 283-307)",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41203471/"
+    },
+    {
+      "name": "DAS/ICS/FICM/RCoA guidelines for the management of tracheal intubation in critically ill adults",
+      "year": "2018",
+      "url": "https://das.uk.com/guidelines/guidelines-for-the-management-of-tracheal-intubation-in-critically-ill-adults/"
+    },
+    {
+      "name": "OAA/DAS guidelines for the management of difficult and failed tracheal intubation in obstetrics",
+      "year": "2015",
+      "url": "https://das.uk.com/guidelines/obstetric_airway_guidelines_2015/"
+    }
   ],
   "videos": [
-    { "title": "DAS 2025 unanticipated difficult intubation guidelines explained (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=DAS+2025+guidelines+unanticipated+difficult+tracheal+intubation", "kind": "search" },
-    { "title": "DAS scalpel-bougie-tube emergency front-of-neck airway (search)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Difficult+Airway+Society+scalpel+bougie+tube+eFONA", "kind": "search" },
-    { "title": "DAS algorithm education package images", "source": "Difficult Airway Society", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/", "kind": "search" }
+    {
+      "title": "DAS 2025 unanticipated difficult intubation guidelines explained (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=DAS+2025+guidelines+unanticipated+difficult+tracheal+intubation",
+      "kind": "search"
+    },
+    {
+      "title": "DAS scalpel-bougie-tube emergency front-of-neck airway (search)",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=Difficult+Airway+Society+scalpel+bougie+tube+eFONA",
+      "kind": "search"
+    }
   ],
   "reading": [
     "Ahmad I, El-Boghdadly K, et al. Difficult Airway Society 2025 guidelines for management of unanticipated difficult tracheal intubation in adults. Br J Anaesth 2026; 136: 283-307 (open access)",
