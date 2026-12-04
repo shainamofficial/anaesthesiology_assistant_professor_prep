@@ -1,0 +1,343 @@
+{
+  "id": "clinical-daycare",
+  "domain": "clinical",
+  "order": 28,
+  "title": "Day-care (ambulatory) anaesthesia",
+  "priority": "should",
+  "summary": "Select patients and procedures on functional and social grounds rather than arbitrary limits, deliver a short-acting multimodal anaesthetic, discharge by criteria, and describe how to set up and audit a day-care unit.",
+  "highYield": [
+    "Day surgery: the patient is admitted, operated on and discharged on the **same calendar day**; a 23-hour stay is short-stay surgery, not day surgery.",
+    "Selection is based on **physiological status and stability, not ASA grade, age or BMI alone**. Stable ASA 3 (and selected ASA 4) patients do well; obesity is not a contraindication and such patients benefit from early mobilisation.",
+    "Social criteria: a **responsible adult to escort the patient home and stay for 24 hours** after general or regional anaesthesia or sedation, access to a telephone, suitable home conditions and reasonable travel time to a hospital.",
+    "Procedure criteria: controllable pain with oral and regional analgesia, low risk of major bleeding or airway compromise, early return to oral intake and mobilisation; duration alone is not a limit.",
+    "Infants: term infants below about 44-46 weeks and ex-premature infants below about **60 weeks post-conceptual age** need overnight apnoea monitoring.",
+    "Technique: propofol induction, TIVA or low-solubility volatile, supraglottic airway, short-acting opioid, **multimodal opioid-sparing analgesia** (paracetamol, NSAID, local infiltration or block, dexamethasone) and risk-based PONV prophylaxis.",
+    "Day-case spinal: low-dose bupivacaine, or short-acting **hyperbaric prilocaine 2%** or **preservative-free 2-chloroprocaine 1%**, which give earlier ambulation and voiding.",
+    "Discharge by **PADSS** (vital signs, ambulation, nausea and vomiting, pain, surgical bleeding; 9 or more out of 10). Mandatory oral intake and voiding are no longer required for low-risk patients.",
+    "After anaesthesia or sedation: no driving, operating machinery, alcohol or signing legal documents for 24 hours; written and verbal instructions, take-home analgesia, a contact number and a next-day telephone call.",
+    "Current UK guidance is the 2026 consensus statement 'Peri-operative management of patients having day surgery' from the Association of Anaesthetists, the British Association for Day Surgery and the Association of Paediatric Anaesthetists, which supersedes the 2019 day-case guideline."
+  ],
+  "deep": [
+    {
+      "h": "Why day surgery, and the Indian context",
+      "list": [
+        "Benefits: less disruption for the patient and family, lower risk of hospital-acquired infection and venous thromboembolism, fewer cancellations for lack of beds, shorter waiting lists and lower cost. In the UK the stated ambition is for around three-quarters of elective surgery to be day case, with day surgery as the default for listed procedures.",
+        "Pathway principle: 'day surgery is the norm': the question is 'is there any reason this patient cannot be a day case?' rather than the reverse.",
+        "In India, day-care procedures are recognised by insurers (the insurance regulator's standard definition is treatment under general or local anaesthesia in a hospital or day-care centre in less than 24 hours because of technological advancement) and are included as packages under Ayushman Bharat PM-JAY; free-standing centres come under state Clinical Establishments regulation and NABH standards where accredited.",
+        "Practical constraints in Indian public institutes: patients travelling long distances, limited home support and telephone access, poor primary-care back-up, and bed-based funding habits. Solutions include a 'hospital hotel' or dharamshala stay near the institute, clear escort rules, and telephone follow-up in the local language."
+      ]
+    },
+    {
+      "h": "Patient selection",
+      "table": {
+        "head": [
+          "Issue",
+          "Current approach"
+        ],
+        "rows": [
+          [
+            "ASA status",
+            "ASA 1-3 acceptable if stable and optimised; ASA 4 for minor procedures under local or regional anaesthesia case by case"
+          ],
+          [
+            "Age",
+            "No upper limit; assess frailty, cognition and home support; delirium risk lower at home"
+          ],
+          [
+            "Obesity",
+            "No absolute BMI cut-off; assess for sleep apnoea, airway and comorbidity; schedule with experienced staff and suitable equipment"
+          ],
+          [
+            "Obstructive sleep apnoea",
+            "Suitable if comorbidities are optimised, pain can be managed with minimal opioid, and the patient can use CPAP after discharge (SAMBA consensus 2012); avoid day surgery for airway surgery in severe untreated disease"
+          ],
+          [
+            "Diabetes",
+            "Suitable if reasonably controlled (many guidelines use HbA1c below 8.5%, 69 mmol/mol); first on the list, minimal fasting, usual treatment resumed with first meal; see perioperative diabetes guidance"
+          ],
+          [
+            "Cardiovascular disease",
+            "Stable disease with good functional capacity is acceptable; defer for recent myocardial infarction, unstable angina, decompensated failure, severe symptomatic valve disease; continue most cardiac drugs"
+          ],
+          [
+            "Respiratory disease",
+            "Stable asthma and COPD acceptable; postpone for active infection or exacerbation; prefer regional techniques"
+          ],
+          [
+            "Anticoagulants",
+            "Manage by bleeding risk of the procedure; many minor procedures proceed with continued therapy"
+          ],
+          [
+            "Malignant hyperthermia susceptibility",
+            "Not a contraindication with a trigger-free anaesthetic"
+          ],
+          [
+            "Children",
+            "Ideal day-case patients; exclude young infants at apnoea risk, uncontrolled epilepsy, complex cardiac disease, and severe sleep apnoea for tonsillectomy (young age under about 2-3 years, low weight, syndromes)"
+          ]
+        ]
+      },
+      "list": [
+        "Pre-assessment should be nurse-led with protocols and consultant anaesthetist support, done early enough to allow optimisation; routine investigations are not needed for healthy patients having minor surgery (ISA and NICE pre-operative testing guidance).",
+        "Give written information about fasting ('drink clear fluids until two hours before; many units now allow sips until called'), medication, escort and what to expect.",
+        "Reasons to exclude are usually social rather than medical: no escort, no carer at home, unsuitable housing or travel."
+      ]
+    },
+    {
+      "h": "Procedure selection",
+      "list": [
+        "Suitable procedures have minimal physiological disturbance, low risk of serious early complications, pain manageable by oral and regional techniques, and allow drinking and mobilising within hours. The British Association of Day Surgery directory lists procedures and target day-case rates.",
+        "Examples now routine as day cases: hernia repair, laparoscopic cholecystectomy, arthroscopy and anterior cruciate ligament reconstruction, hand and foot surgery, cataract and squint surgery, tonsillectomy, septoplasty, hysteroscopy and laparoscopy, lumpectomy, TURBT, laser prostate procedures. Increasingly: thyroidectomy, mastectomy, laparoscopic hysterectomy, unicompartmental and total joint replacement, lumbar microdiscectomy in selected patients.",
+        "Order the list so that major and painful procedures, children, and diabetic patients go first, leaving time to recover.",
+        "Emergency ambulatory surgery (abscess drainage, minor trauma, evacuation of retained products, laparoscopic appendicectomy in selected cases) can run through the same pathway with a dedicated list."
+      ]
+    },
+    {
+      "h": "Anaesthetic technique",
+      "list": [
+        "**Premedication**: avoid long-acting sedatives; oral paracetamol and NSAID pre-operatively; anxiolysis by information and, if needed, a small dose of midazolam.",
+        "**General anaesthesia**: propofol induction; maintenance with propofol TIVA (less PONV, smoother recovery) or sevoflurane or desflurane; supraglottic airway where appropriate; avoid or minimise neuromuscular blockade and reverse with quantitative monitoring; avoid long-acting opioids (fentanyl in modest doses, remifentanil for stimulating short procedures).",
+        "**Analgesia**: multimodal and opioid-sparing: paracetamol, NSAID or COX-2 inhibitor, dexamethasone, wound infiltration or field block by the surgeon, ultrasound-guided peripheral nerve or fascial plane blocks; short course of weak opioid only if needed. Patients can go home with a blocked limb if given a sling or crutches, protection advice and a plan for when the block wears off (start oral analgesia before bedtime).",
+        "**Spinal anaesthesia**: excellent for perineal, lower-limb and lower abdominal surgery. Choices: hyperbaric bupivacaine in low dose (for example 5-7.5 mg, unilateral or saddle) accepting some delay; hyperbaric prilocaine 2% 40-60 mg (about 90 minutes of surgical block); 2-chloroprocaine 1% 40-50 mg (about 40-60 minutes). Avoid intrathecal morphine. Lidocaine is avoided because of transient neurological symptoms. Fine pencil-point needles keep headache rates low.",
+        "**Sedation with local anaesthesia**: cataract, hand surgery (including wide-awake techniques), minor plastics.",
+        "**PONV**: risk-score every patient; under the 2025 fifth consensus guidelines two prophylactic agents are the default for adults; use long-acting drugs because post-discharge nausea is common.",
+        "**Fluids and warming**: a litre of crystalloid reduces dizziness, thirst and nausea; maintain normothermia.",
+        "**Avoid**: urinary catheters, drains and nasogastric tubes where possible."
+      ]
+    },
+    {
+      "h": "Recovery and discharge",
+      "table": {
+        "head": [
+          "PADSS item",
+          "2",
+          "1",
+          "0"
+        ],
+        "rows": [
+          [
+            "Vital signs",
+            "Within 20% of pre-operative value",
+            "20-40%",
+            "More than 40%"
+          ],
+          [
+            "Ambulation",
+            "Steady gait, no dizziness",
+            "With assistance",
+            "Unable"
+          ],
+          [
+            "Nausea and vomiting",
+            "Minimal",
+            "Moderate",
+            "Severe"
+          ],
+          [
+            "Pain",
+            "Minimal",
+            "Moderate",
+            "Severe"
+          ],
+          [
+            "Surgical bleeding",
+            "Minimal",
+            "Moderate",
+            "Severe"
+          ]
+        ]
+      },
+      "list": [
+        "Two stages: first-stage recovery (awake, airway secure, stable: Aldrete criteria) and second-stage recovery in a chair area until home-ready. Selected patients can be fast-tracked directly to second stage.",
+        "**Nurse-led discharge** against written criteria is standard; a score of 9 or more plus procedure-specific checks. Drinking and voiding are required only for those at risk (spinal or epidural anaesthesia, urological, anorectal and hernia surgery, history of retention): use a bladder scan.",
+        "**After spinal anaesthesia**: return of perianal (S4-5) sensation, plantar flexion of the foot and proprioception in the big toe indicate regression sufficient for ambulation; check for postural hypotension.",
+        "**Going home**: escort present, written instructions covering wound care, analgesic schedule, warning symptoms and a 24-hour contact number; a discharge summary for the general practitioner; analgesics dispensed pre-packed.",
+        "**Follow-up**: telephone call the next day for pain, nausea, bleeding and satisfaction, feeding into audit.",
+        "**Unanticipated admission**: causes are surgical (bleeding, more extensive surgery than planned, complications), anaesthetic (uncontrolled pain, PONV, drowsiness, aspiration, cardiovascular events), and social (no escort, late finish). There must be an agreed route to an inpatient bed."
+      ]
+    },
+    {
+      "h": "Setting up and running a day-care unit",
+      "list": [
+        "**Models**: a self-contained dedicated unit with its own admission area, theatres, recovery and staff performs best; alternatives are a day ward using main theatres, or free-standing centres with a transfer agreement.",
+        "**Leadership**: a clinical lead (often an anaesthetist) with a nurse manager and a multidisciplinary operational group; day surgery represented in hospital management.",
+        "**Pathway**: default-to-day-case booking by surgeons, nurse-led pre-assessment with protocols, patient information, scheduled admission times (staggered to reduce fasting and waiting), dedicated lists, protocol-driven anaesthesia and analgesia, nurse-led discharge, telephone follow-up.",
+        "**Facilities and equipment**: to the same standard as inpatient theatres and recovery, including difficult airway, resuscitation, MH, LAST and anaphylaxis provisions; trolleys on which the patient is operated and recovered; a pleasant second-stage area; a paediatric area and parents' access.",
+        "**Staffing**: experienced anaesthetists and surgeons (day surgery is not a training ground for unsupervised novices), cross-trained nurses, and a daily coordinator.",
+        "**Free-standing units**: written arrangements for emergency transfer, blood availability and after-hours contact; stricter patient selection.",
+        "**Quality and audit** (International Association for Ambulatory Surgery indicators and local standards): day-of-surgery cancellations and failures to attend, unplanned overnight admission, unplanned return to theatre, readmission within 7 days, pain and PONV at 24 hours, patient-reported experience, day-case rates by procedure against benchmarks.",
+        "**Teaching and research**: structured resident rotation with objectives (selection, short-acting techniques, blocks, discharge decisions) and a ready source of audit and quality-improvement projects."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked for contraindications to day surgery, lead with social factors and unstable disease; say explicitly that age, BMI and ASA 3 are not contraindications in themselves.",
+    "Know the PADSS components by heart, and that drinking and voiding were dropped as universal criteria.",
+    "Ex-premature infants: 60 weeks post-conceptual age is the figure most examiners expect for day-case eligibility.",
+    "The best antiemetic and analgesic strategy in day surgery is what you avoid: long-acting opioids, nitrous oxide for long cases, dehydration.",
+    "A day unit without an agreed admission pathway and a next-day phone call is not a safe unit."
+  ],
+  "guidelines": [
+    {
+      "name": "Association of Anaesthetists, British Association for Day Surgery and Association of Paediatric Anaesthetists: Peri-operative management of patients having day surgery (consensus statement)",
+      "year": "2026",
+      "url": "https://anaesthetists.org/Guidelines-and-publications/Guidelines/Peri-operative-management-of-patients-having-day-surgery"
+    },
+    {
+      "name": "Peri-operative management of patients having day surgery: consensus statement, full text (Anaesthesia)",
+      "year": "2026",
+      "url": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/full/10.1111/anae.70408"
+    },
+    {
+      "name": "Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41237407/"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Day surgery anaesthesia: selection, techniques and discharge",
+      "source": "YouTube search (BADS, university departments)",
+      "url": "https://www.youtube.com/results?search_query=day+surgery+anaesthesia+patient+selection+discharge+criteria+lecture",
+      "kind": "search"
+    },
+    {
+      "title": "Spinal anaesthesia for day surgery: short-acting agents",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=spinal+anaesthesia+day+surgery+chloroprocaine+prilocaine",
+      "kind": "search"
+    }
+  ],
+  "reading": [
+    "Association of Anaesthetists 2026 consensus statement on day surgery (free PDF on the Association website) and the 2019 Guidelines for day-case surgery (Bailey et al., Anaesthesia) for comparison",
+    "Miller's Anesthesia, chapter on Ambulatory (Outpatient) Anesthesia",
+    "RCoA Guidelines for the Provision of Anaesthesia Services (GPAS), chapter on day surgery services",
+    "Chung F. Discharge criteria: a new trend. Can J Anaesth 1995 (PADSS)",
+    "Society for Ambulatory Anesthesia (SAMBA) consensus statements on obstructive sleep apnoea and on diabetes in ambulatory surgery",
+    "BJA Education and WFSA Anaesthesia Tutorial of the Week articles on day surgery and on spinal anaesthesia for ambulatory surgery"
+  ],
+  "questions": [
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "A 62-year-old man with a BMI of 41, treated hypertension, type 2 diabetes on metformin (HbA1c 7.8%) and snoring is listed for day-care laparoscopic inguinal hernia repair. Is he suitable, and how will you manage him?",
+      "framework": "Suitability by stability and social factors; optimise; technique; discharge and safety net.",
+      "answer": [
+        "Yes, he can be a day case provided his conditions are stable and his social circumstances are suitable; BMI, age and ASA 3 alone are not exclusions.",
+        "In pre-assessment I screen for obstructive sleep apnoea with STOP-Bang; if high risk, I look for evidence of severity (daytime somnolence, resting saturation, bicarbonate), and arrange CPAP assessment if time allows. He is acceptable as a day case if I can avoid significant opioids and he can use CPAP if prescribed.",
+        "Diabetes is adequately controlled: first on the morning list, omit metformin only as per local policy, check capillary glucose on arrival and hourly, and resume diet and drugs with the first meal. Check renal function, ECG and blood pressure control; continue antihypertensives.",
+        "Confirm an escort and a carer for 24 hours, telephone, and travel time.",
+        "Anaesthetic: aspiration and airway assessment, ramped position, pre-oxygenation; general anaesthesia with a tube for laparoscopy in this habitus, short-acting agents, quantitative neuromuscular monitoring with full reversal; lung-protective ventilation with PEEP.",
+        "Opioid-sparing analgesia: paracetamol, NSAID if renal function allows, dexamethasone 4 mg (accepting a transient glucose rise), port-site infiltration or TAP blocks, minimal fentanyl; two-drug PONV prophylaxis.",
+        "Recovery semi-upright with continuous oximetry; observe on room air unstimulated for desaturation before discharge; nurse-led discharge by PADSS with glucose in range, written advice, non-opioid analgesia and next-day call. Admit overnight if there are recurrent desaturations or opioid requirement."
+      ],
+      "pitfalls": [
+        "Refusing day surgery on BMI alone",
+        "Liberal long-acting opioids in probable sleep apnoea",
+        "No plan for glucose monitoring or escort"
+      ],
+      "followups": [
+        "What does the SAMBA consensus say about sleep apnoea and ambulatory surgery?",
+        "Would you give dexamethasone to a diabetic?",
+        "Would an open repair under local or regional anaesthesia be better?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 1,
+      "q": "What criteria must a patient meet before going home after day surgery?",
+      "framework": "Scoring system, extra checks, special cases (spinal, blocks), discharge package.",
+      "answer": [
+        "Discharge is nurse-led against written criteria, with the anaesthetist available for those who do not meet them.",
+        "The usual tool is the Post-Anaesthetic Discharge Scoring System: five items each scored 0 to 2: vital signs within 20% of baseline, ambulation with a steady gait, minimal nausea and vomiting, pain controlled with oral analgesia, and minimal surgical bleeding. A score of 9 or 10 means fit for discharge.",
+        "The patient should be orientated, and procedure-specific checks completed, for example limb perfusion or voice after thyroid surgery.",
+        "Passing urine and drinking are no longer mandatory for everyone; voiding or a bladder scan is required for those at risk of retention.",
+        "After a spinal: return of perianal sensation, plantar flexion and big-toe proprioception, no postural drop, and voiding. After a peripheral block: limb protected in a sling or with crutches, with instructions.",
+        "A responsible adult must accompany the patient and stay overnight; the patient is told not to drive, drink alcohol or make important decisions for 24 hours.",
+        "They leave with written instructions, analgesics, a discharge letter and a 24-hour phone number, and receive a call the next day."
+      ],
+      "pitfalls": [
+        "Insisting on voiding and oral intake for all",
+        "Forgetting the escort and written instructions"
+      ],
+      "followups": [
+        "What would you do if the escort does not turn up?",
+        "How does PADSS differ from the Aldrete score?",
+        "Can a patient go home with a continuous nerve catheter?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 3,
+      "q": "The Director asks you to set up a day-care surgery unit in this institute. How would you go about it?",
+      "framework": "Case for change, team, design, pathway and protocols, staffing and training, launch, audit; adapt to regional realities.",
+      "answer": [
+        "I would begin with a needs assessment: elective waiting lists, bed occupancy, which current inpatient procedures could be day cases, and patient geography, to make the clinical and economic case.",
+        "Form a steering group with surgery, anaesthesia, nursing, administration, pharmacy and finance, with a named clinical lead and nurse manager.",
+        "Design: ideally a self-contained unit with reception, a pre-operative area, one or two dedicated theatres, first-stage recovery and a second-stage chair area, close to parking and to the main theatre complex for back-up. Equipment to full theatre and recovery standard.",
+        "Pathway and protocols: a list of approved procedures starting with high-volume low-risk ones (hernia, cataract, arthroscopy, minor gynaecology, paediatric general surgery); selection criteria based on stability and social support; nurse-led pre-assessment; patient information in local languages; standard anaesthetic, analgesic and PONV protocols; nurse-led discharge by PADSS; take-home drug packs; next-day telephone follow-up; and a guaranteed admission route.",
+        "Regional adaptation: many patients here travel long distances over hill roads, so I would arrange low-cost overnight accommodation near the institute for patient and attendant on the first night, define a maximum travel time otherwise, and coordinate with district hospitals for after-care.",
+        "Staffing and training: experienced consultants initially, dedicated nurses trained in pre-assessment and discharge, a coordinator; resident rotation with objectives.",
+        "Financing and regulation: align packages with PM-JAY and state schemes, comply with clinical establishment rules and NABH standards.",
+        "Launch as a pilot, audit from day one (cancellations, unplanned admissions, readmissions, pain and nausea at 24 hours, satisfaction, day-case rate) and report quarterly, expanding the procedure list as results allow."
+      ],
+      "pitfalls": [
+        "Describing only theatre equipment",
+        "Ignoring social and geographic constraints of the population served",
+        "No audit indicators"
+      ],
+      "followups": [
+        "What unplanned admission rate would you consider acceptable?",
+        "How would you handle surgeons reluctant to change practice?",
+        "Which procedures would you start with and why?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "What is your preferred anaesthetic for a day-care knee arthroscopy, and why?",
+      "framework": "State the options, choose one with reasons, describe analgesia and discharge implications, and the alternative you would accept.",
+      "answer": [
+        "Both general and spinal anaesthesia are suitable; my default is a general anaesthetic with a supraglottic airway using propofol TIVA or sevoflurane, because recovery is predictable and discharge rapid.",
+        "Analgesia is multimodal: pre-operative paracetamol and an NSAID, dexamethasone, surgeon-delivered intra-articular and portal local anaesthetic, and small doses of fentanyl; for ligament reconstruction I add an adductor canal block, which preserves quadriceps function.",
+        "Two-agent PONV prophylaxis and a litre of crystalloid.",
+        "A spinal is a good alternative, particularly for patients with airway or respiratory concerns or by preference, but I would use a short-acting agent such as 2-chloroprocaine or hyperbaric prilocaine, or a low-dose unilateral bupivacaine technique, so that ambulation and voiding are not delayed.",
+        "I avoid femoral nerve block because of quadriceps weakness and fall risk, and avoid intrathecal opioids because of retention and pruritus.",
+        "Discharge with crutches as required, written instructions about weight-bearing, regular paracetamol and NSAID with a few doses of a weak opioid for rescue, and a next-day call."
+      ],
+      "pitfalls": [
+        "Plain 15 mg bupivacaine spinal with morphine for a day case",
+        "No mention of surgeon-delivered local anaesthesia"
+      ],
+      "followups": [
+        "What are the doses and durations of chloroprocaine and prilocaine spinals?",
+        "What are transient neurological symptoms?",
+        "How do you counsel a patient going home with a numb leg?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 2,
+      "q": "At 6 pm the day-care nurse tells you that a patient who had a laparoscopic cholecystectomy at 2 pm still has a pain score of 7 and has vomited twice. What will you do?",
+      "framework": "Assess for a surgical or medical complication first, treat symptoms, decide on admission, and learn from it.",
+      "answer": [
+        "I review the patient personally: vital signs, abdomen, shoulder-tip versus localised pain, wound and drain if any, and the anaesthetic and recovery charts.",
+        "Disproportionate pain, tachycardia, hypotension, fever or peritonism suggests a surgical complication such as bleeding, bile leak or visceral injury; I call the surgeon and arrange bloods and imaging as indicated.",
+        "If the assessment is reassuring, I treat: intravenous paracetamol and NSAID if not yet given, titrated fentanyl or a small dose of a longer opioid, and consider a rescue block such as bilateral subcostal TAP blocks.",
+        "For vomiting I give an antiemetic from a class not used intra-operatively, intravenous fluids, and check that hypotension, opioids or gastric distension are not the cause.",
+        "I reassess in 30-60 minutes. If pain and nausea are controlled and PADSS is 9 or more with an escort and sensible travel, she may go home with clear advice and a phone number.",
+        "If not, she is admitted overnight through the agreed pathway; unplanned admission is the correct, safe decision, not a failure.",
+        "I record this for audit and review whether intra-operative analgesia, PONV prophylaxis by risk score, low-pressure pneumoperitoneum and list order could have prevented it."
+      ],
+      "pitfalls": [
+        "Treating symptoms without excluding a surgical complication",
+        "Discharging at closing time under pressure"
+      ],
+      "followups": [
+        "What are the common causes of unplanned admission after day surgery?",
+        "What analgesic regimen would you standardise for day-case cholecystectomy?",
+        "How would you audit this?"
+      ]
+    }
+  ]
+}

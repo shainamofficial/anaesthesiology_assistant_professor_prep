@@ -1,0 +1,233 @@
+{
+  "id": "icu-sepsis",
+  "domain": "icu",
+  "order": 5,
+  "title": "Sepsis and septic shock, including tropical sepsis",
+  "priority": "must",
+  "summary": "State Sepsis-3, apply the Surviving Sepsis Campaign 2026 guideline (the current edition) with its changes from 2021, and manage tropical sepsis seen in North-East India: scrub typhus, malaria and leptospirosis.",
+  "highYield": [
+    "**Sepsis-3 (2016)**: life-threatening organ dysfunction from a dysregulated host response to infection; operationalised as a **SOFA rise of 2 or more**. **Septic shock**: vasopressor needed for MAP 65 mmHg or more **and** lactate above 2 mmol/L despite adequate fluid; hospital mortality above 40%.",
+    "Current guideline is **Surviving Sepsis Campaign 2026** (Critical Care Medicine and Intensive Care Medicine, March 2026): 129 statements, 46 new, replacing the 2021 edition.",
+    "Screening: SSC 2026 recommends NEWS, NEWS2, MEWS or SIRS **over qSOFA** as a single screening tool; sepsis is a clinical diagnosis, not ruled in or out by one biomarker.",
+    "Antimicrobials: **within 1 hour** for septic shock and for probable or definite sepsis; for possible sepsis without shock, rapid investigation and antimicrobials **within 3 hours** if concern persists. Blood cultures first if this causes no delay.",
+    "Fluids: at least **30 mL/kg crystalloid in the first 3 hours** (conditional), **balanced crystalloid** over saline, no starch, no gelatin, albumin not routine; then dynamic measures, capillary refill time and serial lactate to guide further fluid.",
+    "Vasopressors: **noradrenaline first**, started **peripherally** rather than waiting for a central line; MAP target **65 mmHg**; new in 2026: **60-65 mmHg in patients aged 65 or older**. Add **vasopressin**, then adrenaline; dobutamine (or adrenaline alone) for cardiac dysfunction.",
+    "Steroids: IV corticosteroids suggested in septic shock (hydrocortisone 200 mg/day; APROCCHSS added fludrocortisone 50 micrograms).",
+    "New or strengthened in 2026: **prolonged infusion of beta-lactams** after a loading dose (strong), de-escalation, shorter courses with procalcitonin to stop, source control ideally within 6 h, **active fluid removal** after resuscitation, HFNO first for hypoxaemia, and suggestions against vitamin C, beta-blockers for shock, blood purification and antipyretics for outcome.",
+    "Scrub typhus: fever, eschar, multi-organ failure; **doxycycline**; in severe disease the INTREST trial (NEJM 2023, India) favoured IV doxycycline plus azithromycin.",
+    "Severe falciparum malaria: **IV artesunate 2.4 mg/kg at 0, 12 and 24 h then daily**, followed by a full oral ACT course (artemether-lumefantrine in the North-Eastern states). Severe leptospirosis: penicillin G or ceftriaxone."
+  ],
+  "deep": [
+    {
+      "h": "Definitions, screening and pathophysiology",
+      "list": [
+        "Sepsis-1 (1991) used SIRS; Sepsis-2 (2001) expanded signs; **Sepsis-3** (JAMA 2016) dropped SIRS and 'severe sepsis' and defined sepsis by organ dysfunction.",
+        "SOFA scores six systems 0-4: PaO2/FiO2, platelets, bilirubin, MAP or vasopressor dose, Glasgow Coma Scale, creatinine or urine output. A rise of 2 or more carries about 10% hospital mortality.",
+        "qSOFA (respiratory rate 22 or more, altered mentation, systolic pressure 100 mmHg or less) is specific but insensitive; it is a risk marker, not a screen. Both SSC 2021 and 2026 recommend against using it alone for screening.",
+        "Pathophysiology: pathogen- and damage-associated molecular patterns activate innate immunity; endothelial glycocalyx injury causes capillary leak and vasoplegia (nitric oxide, vasopressin deficiency); microcirculatory shunting and mitochondrial dysfunction give cytopathic hypoxia; septic cardiomyopathy; coagulopathy; later immunoparalysis.",
+        "Lactate rises from hypoperfusion but also from adrenergic-driven aerobic glycolysis and reduced clearance; it is a severity marker and a guide to trend, not a pure measure of oxygen debt.",
+        "SSC 2026 system recommendations: hospital sepsis performance-improvement programme, a 'code sepsis' or sepsis huddle, prehospital screening, and ICU admission within 6 hours for those who need it."
+      ]
+    },
+    {
+      "h": "Initial resuscitation: fluids, targets and monitoring",
+      "table": {
+        "head": ["Question", "SSC 2026 position", "Evidence to quote"],
+        "rows": [
+          ["How much fluid initially?", "Suggest at least 30 mL/kg IV crystalloid in the first 3 h; individualise; use actual weight, or adjusted/ideal weight if BMI above 30", "Observational bundle data; ProCESS, ARISE and ProMISe showed protocolised early goal-directed therapy no better than usual care"],
+          ["Which fluid?", "Crystalloid (strong); balanced over 0.9% saline (conditional); saline in traumatic brain injury; against starch (strong) and gelatin; crystalloid alone rather than adding albumin", "SMART, BaSICS, PLUS; 6S and CHEST (starch harm); ALBIOS"],
+          ["After 30 mL/kg?", "Either a restrictive or a liberal strategy according to patient and system", "CLASSIC 2022 and CLOVERS 2023: no mortality difference"],
+          ["How to guide further fluid?", "Dynamic measures (passive leg raise or bolus with stroke volume, SVV, PPV) over static measures; capillary refill time as an adjunct; serial lactate", "ANDROMEDA-SHOCK (capillary refill-guided resuscitation at least as good as lactate-guided)"],
+          ["Blood pressure target?", "MAP 65 mmHg; 60-65 mmHg in those aged 65 or over", "SEPSISPAM (no benefit from 80-85 overall); the 65 trial (permissive hypotension safe in older patients)"],
+          ["After stabilisation?", "Suggest active fluid removal (diuretics, then ultrafiltration)", "New 2026 statement; fluid overload is associated with harm"]
+        ]
+      },
+      "p": [
+        "The older **Hour-1 bundle** (2018) remains a useful teaching frame: measure lactate and repeat if above 2 mmol/L, take blood cultures, give broad-spectrum antimicrobials, begin 30 mL/kg crystalloid for hypotension or lactate of 4 mmol/L or more, and start vasopressors if hypotensive during or after fluid. SSC 2026 softens the lactate measurement to a suggestion and allows concurrent early vasopressors in unstable shock."
+      ]
+    },
+    {
+      "h": "Vasopressors, inotropes and steroids",
+      "list": [
+        "**Noradrenaline** first line (strong, over dopamine, adrenaline and selepressin). Typical range 0.05-1 microgram/kg/min. Start through a good peripheral cannula proximal to the wrist with regular site checks; do not delay for central access. Arterial line for intermediate to high doses.",
+        "**Vasopressin** added on escalating noradrenaline (SSC 2021 suggested when the dose reaches 0.25-0.5 microgram/kg/min); usual fixed dose up to 0.03 units/min. VASST and VANISH showed no mortality benefit but a noradrenaline-sparing effect.",
+        "**Adrenaline** third; where vasopressin is unavailable it is added directly to noradrenaline. SSC 2026 suggests **against terlipressin** and makes no recommendation on methylene blue or oral midodrine (insufficient evidence). Angiotensin II (ATHOS-3) is not first line.",
+        "Septic cardiomyopathy with persistent hypoperfusion despite adequate filling and pressure: add **dobutamine** to noradrenaline or use adrenaline alone; against levosimendan (LeoPARDS).",
+        "SSC 2026 suggests against short-acting beta-blockers as treatment for septic shock.",
+        "**Corticosteroids**: suggested for septic shock. Usual regimen hydrocortisone 50 mg IV every 6 h or 200 mg/day infusion; SSC 2021 timing was noradrenaline 0.25 microgram/kg/min or more for at least 4 h. ADRENAL (2018) showed faster shock reversal without a mortality difference; APROCCHSS (2018) with fludrocortisone showed lower 90-day mortality (43% versus 49.1%).",
+        "Other supportive statements in 2026: restrictive transfusion; insulin at glucose 180 mg/dL or more; bicarbonate only for pH 7.2 or less with AKI stage 2-3; LMWH thromboprophylaxis; stress-ulcer prophylaxis with a PPI only if risk factors; enteral feeding within 72 h; against IV vitamin C (LOVIT showed harm), immunoglobulin, polymyxin B haemoperfusion and other blood purification, vitamin D and probiotics."
+      ]
+    },
+    {
+      "h": "Antimicrobials and source control",
+      "list": [
+        "Timing is stratified by certainty and by shock (see high-yield). For low likelihood of infection without shock, SSC 2026 suggests deferring antimicrobials with close monitoring; procalcitonin should not decide **starting**.",
+        "Empirical choice: cover likely pathogens for the site and local antibiogram. Add MDR cover only when there are risk factors (known colonisation or prior infection, prolonged broad-spectrum antibiotics, prolonged stay in a high-prevalence unit). No routine empirical antifungal or anaerobic cover without risk factors.",
+        "In Indian ICUs carbapenem-resistant Klebsiella and Acinetobacter are common in hospital-acquired sepsis, so local data and the ICMR treatment guidelines must drive hospital policy; community-acquired sepsis usually does not need a carbapenem.",
+        "Dosing: full loading doses regardless of renal function; **prolonged or continuous beta-lactam infusion** after the load (strong in 2026; BLING III and its companion meta-analysis); therapeutic drug monitoring where available.",
+        "**De-escalation** when cultures return (strong) and also when cultures are negative; daily review. Shorter courses with adequate source control; procalcitonin plus clinical judgement to stop.",
+        "**Source control** as soon as possible, ideally within 6 hours: drain abscess, debride necrotising infection, relieve obstruction, remove infected devices. The anaesthetist's task is to resuscitate in parallel, not to delay surgery for 'optimisation'.",
+        "Selective digestive decontamination is suggested only in ventilated patients in units with low resistance prevalence, which excludes most Indian ICUs."
+      ]
+    },
+    {
+      "h": "Tropical sepsis in North-East India",
+      "p": [
+        "An adult from Meghalaya or Assam with fever, thrombocytopenia, jaundice, AKI or ARDS in the monsoon and post-monsoon months has tropical infection until proved otherwise. The ISCCM tropical fever guideline advises syndromic empirical therapy without waiting for tests: typically **ceftriaxone plus doxycycline (or azithromycin) plus artesunate** when malaria cannot be excluded."
+      ],
+      "table": {
+        "head": ["Disease", "Clues", "Diagnosis", "Treatment (adult doses)"],
+        "rows": [
+          ["Scrub typhus (Orientia tsutsugamushi; larval trombiculid mite)", "Fever 1-2 weeks, **eschar** (search axilla, groin, perineum, under breasts), lymphadenopathy, transaminitis, thrombocytopenia; ARDS, myocarditis, meningoencephalitis, AKI", "IgM ELISA, PCR; Weil-Felix OX-K is insensitive", "Doxycycline 100 mg twice daily for 7 days (DHR-ICMR 2015); azithromycin in pregnancy; severe disease: IV doxycycline plus azithromycin (INTREST)"],
+          ["Severe falciparum malaria", "Impaired consciousness, severe anaemia, jaundice, AKI, acidosis, hypoglycaemia, pulmonary oedema, shock, parasitaemia above 10%", "Thick and thin smear, rapid antigen test; repeat if negative", "IV artesunate 2.4 mg/kg at 0, 12, 24 h then daily until oral intake; then full ACT (artemether-lumefantrine in the North-East); single-dose primaquine as per national policy; cautious fluids"],
+          ["Leptospirosis", "Exposure to water or rodents; conjunctival suffusion, myalgia, jaundice with modest transaminases, non-oliguric hypokalaemic AKI, pulmonary haemorrhage", "IgM ELISA, MAT (reference), PCR early", "Penicillin G 1.5 million units IV every 6 h or ceftriaxone 1-2 g daily for 7 days; doxycycline for mild disease; early dialysis; lung-protective ventilation"],
+          ["Dengue", "Abrupt fever, retro-orbital pain, rash; warning signs then plasma leak around defervescence", "NS1 antigen early, IgM after day 5", "Careful crystalloid titrated to haematocrit and perfusion; no prophylactic platelets; no NSAIDs"],
+          ["Enteric fever", "Step-ladder fever, relative bradycardia, abdominal signs", "Blood culture", "Ceftriaxone; azithromycin; guided by sensitivity"]
+        ]
+      },
+      "list": [
+        "Fluids in severe malaria and dengue are restrictive compared with bacterial sepsis because of pulmonary oedema and capillary leak risk; do not apply 30 mL/kg reflexively.",
+        "Acute encephalitis syndrome, including Japanese encephalitis, is endemic in Assam and neighbouring states and enters the differential of febrile coma.",
+        "Co-infection (malaria with bacteraemia, scrub typhus with leptospirosis) occurs; cover broadly, then narrow.",
+        "The ISCCM 2024 position statement on sepsis in resource-limited settings supports adapted bundles, clinical perfusion markers when lactate is unavailable, and peripheral vasopressors."
+      ]
+    },
+    {
+      "h": "After the first day: de-resuscitation, goals of care and recovery",
+      "list": [
+        "Four fluid phases (ROSE: resuscitation, optimisation, stabilisation, evacuation). Cumulative positive balance is associated with mortality, AKI and prolonged ventilation.",
+        "Look for a missed source, resistant organism, fungal infection or non-infective mimic if there is no improvement in 48-72 h.",
+        "SSC 2026 asks for goals-of-care discussion early (within 72 h), palliative principles where appropriate, structured handover at transitions, and screening for post-sepsis physical, cognitive and psychological morbidity.",
+        "Quality indicators for a unit: time to antimicrobials, blood cultures before antimicrobials, lactate measured and repeated, compliance with fluid and vasopressor timing, de-escalation rate, standardised mortality ratio."
+      ]
+    }
+  ],
+  "pearls": [
+    "The current SSC edition is 2026; quoting 2021 as the latest loses marks. Know three new items: MAP 60-65 mmHg in older adults, prolonged beta-lactam infusion, active fluid removal.",
+    "Septic shock under Sepsis-3 needs both vasopressor dependence and lactate above 2 mmol/L after fluid.",
+    "30 mL/kg is a conditional suggestion with low-quality evidence; defend individualisation in heart failure, dialysis patients, malaria and dengue.",
+    "Start noradrenaline peripherally; a central line is not a prerequisite.",
+    "Always look for an eschar; it converts an undifferentiated fever into a treatable diagnosis.",
+    "Source control is a time-critical intervention; the anaesthetist who postpones a laparotomy for septic shock to 'stabilise' the patient is making the patient worse."
+  ],
+  "guidelines": [
+    { "name": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (SCCM page with all statements)", "year": "2026", "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026" },
+    { "name": "Surviving Sepsis Campaign 2026, Intensive Care Medicine full text", "year": "2026", "url": "https://link.springer.com/article/10.1007/s00134-026-08361-1" },
+    { "name": "ISCCM Position Statement on the Management of Sepsis in Resource-limited Settings", "year": "2024", "url": "https://pubmed.ncbi.nlm.nih.gov/39234230/" },
+    { "name": "ISCCM Tropical fevers: Management guidelines", "year": "2014", "url": "https://pubmed.ncbi.nlm.nih.gov/24678147/" },
+    { "name": "DHR-ICMR Guidelines for Diagnosis and Management of Rickettsial Diseases in India", "year": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/26112842/" }
+  ],
+  "videos": [
+    { "title": "Surviving Sepsis Campaign 2026 adult guidelines: key updates", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=Surviving+Sepsis+Campaign+2026+adult+guidelines+key+updates", "kind": "search" },
+    { "title": "Scrub typhus and tropical fever in the ICU", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=scrub+typhus+tropical+fever+ICU+management+ISCCM", "kind": "search" }
+  ],
+  "reading": [
+    "Surviving Sepsis Campaign 2026 quick guides and infographics (survivingsepsis.org)",
+    "Singer M et al. The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA 2016",
+    "Varghese GM et al. Intravenous doxycycline, azithromycin, or both for severe scrub typhus (INTREST). NEJM 2023",
+    "WHO Guidelines for malaria (severe malaria chapter) and the National Drug Policy on Malaria, India",
+    "Miller's Anesthesia, chapter on sepsis and critical care; BJA Education articles on sepsis"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 3,
+      "q": "What is new in the latest Surviving Sepsis Campaign guideline?",
+      "framework": "Identify the edition, then group changes: recognition, antimicrobials, haemodynamics, organ support, post-acute care.",
+      "answer": [
+        "The current edition is the 2026 guideline, published in March 2026 with 129 statements, 46 of them new.",
+        "Recognition: NEWS, NEWS2, MEWS or SIRS preferred to qSOFA for screening; prehospital screening; code-sepsis huddles; sepsis is not ruled in or out by a single biomarker.",
+        "Antimicrobials: immediate, within an hour, for shock and for probable sepsis; a three-hour window for possible sepsis without shock; prehospital antibiotics when transfer exceeds an hour; prolonged infusion of beta-lactams is now a strong recommendation; no routine anaerobic or antifungal cover; de-escalation and shorter courses.",
+        "Haemodynamics: still at least 30 mL/kg crystalloid and balanced solutions, but with explicit individualisation; noradrenaline started peripherally; MAP 65, and 60-65 mmHg in patients 65 and older; capillary refill time and dynamic indices to guide fluid; gelatin joins starch as not advised.",
+        "Vasoactive ladder: noradrenaline, then vasopressin, then adrenaline; against terlipressin and levosimendan; no recommendation for methylene blue.",
+        "Organ support: HFNO first for hypoxaemia, awake proning, intermittent rather than continuous relaxants in ARDS, steroids for shock, against vitamin C, blood purification and antipyretics given to improve outcome.",
+        "A new emphasis on active fluid removal after resuscitation.",
+        "Post-acute care: early goals-of-care discussion, structured transitions and follow-up for post-sepsis morbidity."
+      ],
+      "pitfalls": [
+        "Quoting the 2021 guideline as current.",
+        "Calling the 30 mL/kg statement a strong recommendation."
+      ],
+      "followups": [
+        "What is the evidence for a lower MAP target in the elderly?",
+        "Why prolonged infusion of beta-lactams?",
+        "What changed for lactate?"
+      ]
+    },
+    {
+      "type": "case",
+      "difficulty": 3,
+      "q": "A 34-year-old farmer from East Khasi Hills presents in September with 8 days of fever, breathlessness, jaundice, platelets 40,000 and creatinine 3.2 mg/dL. BP is 80/50 and SpO2 86% on room air. How do you manage him?",
+      "framework": "Simultaneous resuscitation and syndromic diagnosis; empirical cover for tropical causes; organ support adapted to the likely diseases.",
+      "answer": [
+        "This is sepsis with multi-organ dysfunction and probable septic shock; in this region and season my working differential is scrub typhus, leptospirosis, severe malaria and dengue, with bacterial sepsis and viral hepatitis alongside.",
+        "Oxygen by HFNO or early intubation if he tires; two large cannulae; lactate, cultures, blood gas, glucose.",
+        "I examine specifically for an eschar, conjunctival suffusion, calf tenderness, hepatosplenomegaly and bleeding.",
+        "Tests: malaria smear and antigen, scrub typhus IgM, leptospira IgM, dengue NS1 and IgM, liver and renal profile, coagulation, chest radiograph and bedside ultrasound.",
+        "Empirical treatment within the hour, without waiting for results: ceftriaxone, doxycycline with azithromycin for severe scrub typhus, and IV artesunate until malaria is excluded.",
+        "Fluids in measured boluses of balanced crystalloid guided by ultrasound, passive leg raise and capillary refill, because he is hypoxaemic and these diseases cause capillary leak; early noradrenaline through a peripheral line.",
+        "Lung-protective ventilation if intubated; early nephrology input for dialysis, noting hypokalaemia suggests leptospirosis; platelets only for bleeding or procedures.",
+        "Reassess at 6 hours, de-escalate antimicrobials when results return, and notify public health if a cluster is suspected."
+      ],
+      "pitfalls": [
+        "Giving 30 mL/kg rapidly to a hypoxaemic patient with possible malaria or leptospiral lung involvement.",
+        "Waiting for serology before doxycycline.",
+        "Not looking for an eschar."
+      ],
+      "followups": [
+        "What did the INTREST trial show?",
+        "How do you dose artesunate and what follows it?",
+        "What is the Jarisch-Herxheimer reaction?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Which vasopressor do you use in septic shock, when do you add a second agent, and what is the role of steroids?",
+      "framework": "First line with rationale, escalation ladder with doses, inotrope for cardiac dysfunction, steroid indication and evidence.",
+      "answer": [
+        "Noradrenaline is first line: it restores vascular tone with a modest inotropic effect and causes fewer arrhythmias than dopamine, as SOAP II showed.",
+        "I start it early through a secure peripheral cannula if no central line is in place, targeting MAP 65 mmHg, or 60-65 in older patients as the 2026 guideline suggests.",
+        "When the dose is escalating, around 0.25-0.5 microgram/kg/min, I add vasopressin at a fixed dose up to 0.03 units/min; it spares catecholamines although VASST and VANISH showed no mortality difference.",
+        "If MAP is still inadequate I add adrenaline; where vasopressin is unavailable adrenaline is the second agent.",
+        "If echo shows poor ventricular function with persistent hypoperfusion despite adequate pressure, I add dobutamine.",
+        "I give hydrocortisone 50 mg six-hourly once shock is established on moderate doses of noradrenaline; ADRENAL showed faster shock resolution, APROCCHSS with fludrocortisone a mortality benefit.",
+        "I do not use terlipressin or levosimendan routinely, and I treat methylene blue as unproven rescue.",
+        "Throughout I reassess volume status, source control and antimicrobial adequacy, because escalating vasopressors usually mean something is being missed."
+      ],
+      "pitfalls": [
+        "Dopamine as first line.",
+        "Titrating vasopressin like a catecholamine."
+      ],
+      "followups": [
+        "What are the risks of peripheral noradrenaline and how do you mitigate them?",
+        "How do you wean vasopressors: which first?",
+        "What is the role of angiotensin II?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "How would you set up a sepsis quality-improvement programme in this hospital?",
+      "framework": "Team, tool, bundle, resources, measurement and feedback; adapt to local epidemiology.",
+      "answer": [
+        "Form a multidisciplinary sepsis committee with emergency medicine, medicine, surgery, microbiology, nursing and pharmacy, reporting to the hospital quality cell.",
+        "Adopt one screening tool for all adult areas, NEWS2 on the observation chart, with a trigger that activates a 'code sepsis' call.",
+        "A one-page local bundle: lactate, cultures, antimicrobials within the hour from a ward-stocked first-dose kit, measured fluid, early noradrenaline, and a source-control decision within six hours.",
+        "An empirical antibiotic guide built from our own antibiogram and ICMR guidance, with a tropical-fever pathway for the monsoon months.",
+        "Make point-of-care lactate and blood culture bottles available round the clock in the emergency department and wards.",
+        "Train nurses and residents with short simulations; nurses are empowered to trigger the call.",
+        "Measure monthly: time to antimicrobials, bundle compliance, ICU admission delay, mortality and de-escalation at 72 hours, and feed back by unit.",
+        "Link with antimicrobial stewardship so that faster antibiotics do not mean more unnecessary antibiotics."
+      ],
+      "pitfalls": [
+        "A programme of posters without measurement.",
+        "Ignoring stewardship and local resistance."
+      ],
+      "followups": [
+        "What would you do if lactate testing is unavailable at night?",
+        "How do you prevent over-treatment of non-infective mimics?"
+      ]
+    }
+  ]
+}
