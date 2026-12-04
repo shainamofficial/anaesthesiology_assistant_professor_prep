@@ -1,0 +1,286 @@
+{
+  "id": "academic-recent-advances-drugs-tech",
+  "domain": "academic",
+  "order": 17,
+  "title": "Recent advances I: drugs and technology",
+  "priority": "must",
+  "summary": "For each new drug or device, be able to say what it is, what problem it solves, the best evidence, the catch, and whether it is available and affordable in India.",
+  "highYield": [
+    "**Remimazolam**: ester-linked benzodiazepine hydrolysed by tissue carboxylesterases to an inactive metabolite; rapid onset and offset with a short context-sensitive half-time, reversible with flumazenil; less hypotension and no injection pain compared with propofol. Catches: re-sedation after flumazenil, unreliable processed-EEG targets, incompatibility with Ringer's lactate, rare anaphylaxis.",
+    "**Sugammadex**: 2 mg/kg at TOF count 2 or more, 4 mg/kg at post-tetanic count 1 to 2, 16 mg/kg for immediate reversal of rocuronium 1.2 mg/kg (actual body weight per label). ASA 2023 and ESAIC 2023 guidelines: quantitative monitoring, confirm TOF ratio 0.9 or more at the adductor pollicis before extubation, sugammadex preferred for deep and moderate block.",
+    "**Liposomal bupivacaine**: extended-release formulation; meta-analyses (for example Hussain et al., Anesthesiology 2021) show no clinically important advantage over plain bupivacaine for nerve blocks; expensive.",
+    "**Oliceridine**: G-protein-biased mu-opioid agonist, US FDA approved 2020 for acute pain in hospital; modest, not transformative, respiratory safety advantage; QT caution and a daily dose cap.",
+    "**Suzetrigine**: oral selective NaV1.8 sodium-channel blocker, US FDA approved January 2025 for moderate-to-severe acute pain; the first new non-opioid analgesic class in decades; efficacy roughly comparable to a weak opioid combination in bunionectomy and abdominoplasty trials.",
+    "PONV (Fourth Consensus Guidelines 2020): multimodal prophylaxis with two agents for patients with one or two risk factors, three or four agents for higher risk; newer options include amisulpride, palonosetron, aprepitant or fosaprepitant, and olanzapine.",
+    "**Videolaryngoscopy**: Cochrane 2022 supports fewer failed intubations and higher first-pass success; DEVICE (NEJM 2023) showed first-pass success of about 85% versus 71% in critically ill adults; DAS 2025 guidelines make videolaryngoscopy the default.",
+    "**Closed-loop anaesthesia**: BIS-guided propofol delivery (including the Indian CLADS system developed at PGIMER) maintains target depth more consistently than manual control; outcome benefit is unproven.",
+    "**Hypotension Prediction Index**: machine-learning index from the arterial waveform; early single-centre trials reduced hypotension, later trials are mixed, critics argue it largely mirrors current MAP, and no patient-outcome benefit is established.",
+    "**Large language models**: useful for drafting, summarising and question generation; unreliable for facts, doses and references; cannot be an author (ICMJE); patient data must not be entered into public tools."
+  ],
+  "deep": [
+    {
+      "h": "Remimazolam",
+      "list": [
+        "**Pharmacology**: benzodiazepine with an ester side chain (the remifentanil design principle); GABA-A positive allosteric modulator; hydrolysed mainly by liver carboxylesterase-1 to an inactive carboxylic acid metabolite; clearance is high and largely independent of renal function; prolonged effect in severe hepatic impairment.",
+        "**Kinetics that matter**: onset in 1 to 3 minutes; context-sensitive half-time remains short (of the order of minutes) after several hours of infusion; terminal half-life under an hour.",
+        "**Regulatory**: general anaesthesia in Japan (2020) and later in Europe; procedural sedation in the United States (2020) and Europe. Check current Indian marketing status and price before the interview; I could not confirm it from the regulator's site.",
+        "**Dosing on label**: procedural sedation 5 mg IV over 1 minute with 2.5 mg top-ups at intervals of at least 2 minutes (reduced in ASA III-IV); for general anaesthesia the Japanese label uses an induction infusion of 6 or 12 mg/kg/h until loss of consciousness, then about 1 mg/kg/h titrated.",
+        "**Advantages**: haemodynamic stability at induction (attractive in the elderly, cardiac disease and shock), no injection pain, flumazenil reversal, no propofol-infusion-syndrome or lipid load, suitable where propofol or egg-soy concerns exist.",
+        "**Problems**: slower loss of consciousness than propofol; BIS values run higher at adequate depth so targets validated for propofol do not transfer; re-sedation when flumazenil wears off; tolerance in chronic benzodiazepine users; precipitation with Ringer's lactate and acetate solutions; anaphylaxis reports; benzodiazepine-delirium concern in the elderly is unresolved; cost.",
+        "**Where it fits**: procedural sedation, induction in the haemodynamically fragile, and TIVA when propofol is undesirable. It does not replace propofol."
+      ]
+    },
+    {
+      "h": "Sugammadex update and neuromuscular monitoring",
+      "list": [
+        "Modified gamma-cyclodextrin that encapsulates rocuronium (and vecuronium, with lower affinity) in a 1:1 complex excreted by the kidney.",
+        "**Doses (adult, actual body weight)**: 2 mg/kg for moderate block (TOF count 2 or more), 4 mg/kg for deep block (post-tetanic count 1 to 2), 16 mg/kg for immediate reversal after rocuronium 1.2 mg/kg.",
+        "**Guidelines**: ASA 2023 practice guidelines and ESAIC 2023 guidelines both recommend quantitative monitoring over qualitative assessment and clinical signs, the adductor pollicis as the site, a TOF ratio of 0.9 or more before extubation, sugammadex over neostigmine for deep, moderate and shallow block, and neostigmine as a reasonable alternative only at minimal block (TOF ratio 0.4 to below 0.9).",
+        "**Evidence on outcomes**: residual block is common without quantitative monitoring; the multicentre POPULAR study linked use of neuromuscular blockers with pulmonary complications; the STRONGER matched cohort (2020) associated sugammadex with fewer pulmonary complications than neostigmine. These are observational; under-dosing sugammadex without monitoring still leaves residual block and recurarisation.",
+        "**Cautions**: anaphylaxis, bradycardia and rare asystole, interaction with hormonal contraceptives (advise additional contraception for 7 days), interference with re-paralysis by rocuronium (use a benzylisoquinoline or wait), prolonged excretion in severe renal impairment (label advises against; accumulating data suggest efficacy with dialysable complex), toremifene displacement.",
+        "**Special uses**: 'cannot intubate, cannot oxygenate' is not rescued reliably by sugammadex alone; rocuronium anaphylaxis treatment with sugammadex is not established; useful in myasthenia, neuromuscular disease and after short procedures.",
+        "**India**: generics have reduced the price considerably, but neostigmine with quantitative monitoring remains the workhorse; the stronger argument to make to an administrator is for a quantitative monitor in every theatre."
+      ]
+    },
+    {
+      "h": "Newer analgesics and local anaesthetic formulations",
+      "table": {
+        "head": ["Agent", "What it is", "Evidence and caveats"],
+        "rows": [
+          ["Liposomal bupivacaine", "Bupivacaine in multivesicular liposomes releasing drug over about 72 hours; US approvals for infiltration and selected blocks (interscalene, and more recently adductor canal and popliteal sciatic)", "Independent meta-analyses show little or no clinically meaningful benefit over plain bupivacaine perineurally or by infiltration; industry-funded trials more favourable; cost high; not to be mixed with other local anaesthetics except bupivacaine"],
+          ["Bupivacaine-meloxicam extended-release (HTX-011)", "Polymer formulation instilled into the wound", "Reduced pain and opioid use versus bupivacaine in herniorrhaphy and bunionectomy trials; limited availability"],
+          ["Oliceridine", "Mu-agonist biased towards G-protein signalling over beta-arrestin recruitment", "APOLLO-1 and -2: analgesia comparable to morphine with a somewhat better respiratory and GI tolerability at lower doses; QT prolongation warning; cumulative daily limit of 27 mg; the 'biased agonism' explanation itself is debated"],
+          ["Suzetrigine (VX-548)", "Oral selective NaV1.8 blocker acting on peripheral nociceptors; no opioid receptor activity", "US FDA approval January 2025 for acute pain; superior to placebo, not superior to hydrocodone-paracetamol in phase 3; CYP3A interactions; not yet a neuropathic pain drug"],
+          ["Intravenous methadone, single intra-operative dose", "Long-acting opioid with NMDA antagonism", "Randomised trials show lower post-operative opioid use and pain in spine and cardiac surgery; needs monitoring for respiratory depression"],
+          ["Dexmedetomidine as block adjuvant; IV dexamethasone", "Adjuvants prolonging single-shot blocks", "Both prolong analgesia by several hours; IV dexamethasone is about as effective as perineural, which is off-label"]
+        ]
+      },
+      "p": [
+        "Opioid-free anaesthesia is a technique rather than a drug: the POFA trial (Anesthesiology 2021) of dexmedetomidine-based opioid-free anaesthesia was stopped early for severe bradycardia with no reduction in opioid-related adverse events, so 'opioid-sparing multimodal' is the defensible phrase."
+      ]
+    },
+    {
+      "h": "Newer antiemetics and the 2020 consensus",
+      "list": [
+        "Risk scoring: Apfel (female sex, non-smoker, history of PONV or motion sickness, post-operative opioids) in adults; Eberhart in children. The 2020 Fourth Consensus Guidelines lowered the threshold: two-drug prophylaxis for one or two risk factors, three or four for more.",
+        "Baseline risk reduction: regional anaesthesia, propofol TIVA, avoid nitrous oxide and volatile agents where practical, minimise opioids, adequate hydration, sugammadex rather than neostigmine.",
+        "**Amisulpride**: dopamine D2/D3 antagonist; 5 mg IV for prophylaxis, 10 mg for rescue (including after failed prophylaxis); minimal QT effect at these doses.",
+        "**NK1 antagonists**: aprepitant 40 mg orally before induction, fosaprepitant 150 mg IV, and an IV aprepitant emulsion; long acting, especially useful for vomiting and for post-discharge nausea; interact with hormonal contraception.",
+        "**Palonosetron** 0.075 mg IV: second-generation 5-HT3 antagonist with a half-life of about 40 hours and no significant QT prolongation; widely available in India.",
+        "**Olanzapine** 10 mg orally pre-operatively reduced post-discharge nausea and vomiting in a randomised trial in ambulatory patients (Hyman et al., Anesthesiology 2020); sedation is the trade-off.",
+        "**Dexamethasone** 4 to 8 mg at induction remains core; PADDI (NEJM 2021) showed 8 mg was non-inferior to placebo for surgical site infection, including in diabetics.",
+        "Rescue: use a drug from a class not given for prophylaxis; repeating ondansetron within 6 hours is ineffective."
+      ]
+    },
+    {
+      "h": "Airway technology: video, single-use and robotic",
+      "list": [
+        "**Videolaryngoscopy**: Macintosh-shaped blades allow direct and indirect views and are ideal for teaching; hyperangulated blades give the best view in difficult anatomy but need a pre-shaped stylet or bougie and can make tube delivery the hard step. Channelled devices guide the tube.",
+        "**Evidence**: Cochrane review 2022 (adults): fewer failed intubations, higher first-attempt success and better glottic views with all three designs. DEVICE (NEJM 2023), stopped early for efficacy: first-attempt success 85.1% with videolaryngoscopy versus 70.8% with direct laryngoscopy in emergency department and ICU intubations.",
+        "**Guidelines**: DAS 2025 recommends videolaryngoscopy for all tracheal intubations where available, limits attempts, and embeds peroxygenation, human factors and the physiologically difficult airway. For a department this means a videolaryngoscope in every theatre and remote site, and residents who are still taught direct laryngoscopy on a Macintosh-type video blade.",
+        "**Single-use flexible bronchoscopes** remove reprocessing delays and cross-infection risk; cost per use and waste are the trade-offs.",
+        "**Second-generation supraglottic airways** with gastric drainage and higher seal pressures are the rescue device of choice; video-supraglottic devices that show the glottis are emerging.",
+        "**Robotic and automated intubation**: the Kepler Intubation System (a robotic arm driving a videolaryngoscope, reported by Hemmerling's group) and prototype robotic endoscope-automated systems that steer towards the glottis by image recognition have been reported in manikins and small human series. They are proof of concept; no outcome data, regulatory clearance or routine role.",
+        "**High-flow nasal oxygen** for pre- and apnoeic oxygenation and **point-of-care ultrasound** (gastric volume, cricothyroid membrane, tube position) complete the modern airway toolkit."
+      ]
+    },
+    {
+      "h": "Closed-loop systems, AI and machine learning",
+      "list": [
+        "**Closed-loop anaesthesia delivery**: a controller adjusts propofol (and sometimes remifentanil) infusion to a processed-EEG target. Meta-analyses show more time within the target range and lower propofol consumption than manual control. Indian contribution: the Closed-Loop Anaesthesia Delivery System (CLADS) from PGIMER, Chandigarh, with a multicentre Indian trial. Limits: EEG index validity (ketamine, nitrous oxide, extremes of age), signal artefact, regulatory approval, and no proven outcome benefit.",
+        "**Closed-loop vasopressor and fluid control** (for example noradrenaline titrated to MAP by a controller) reduces time in hypotension in small trials.",
+        "**Hypotension Prediction Index (HPI)**: derived by machine learning from arterial waveform features to predict MAP below 65 mmHg minutes ahead. The HYPE trial (JAMA 2020) showed less time-weighted hypotension in 68 patients; subsequent trials and meta-analyses are inconsistent, a selection-bias critique suggests the index adds little beyond current MAP, and no trial shows fewer complications. It requires a proprietary arterial sensor.",
+        "**Other applications**: prediction of difficult airway from facial images, post-induction hypotension and post-operative complications from records, ultrasound anatomy highlighting for nerve blocks (assistive software with regulatory clearance exists), automated echocardiography measurements, ICU deterioration and sepsis alerts.",
+        "**How to appraise an AI tool**: Was it externally validated in a population like ours? Calibration as well as discrimination (AUROC)? Compared against simple clinical predictors? Prospective impact study or only retrospective accuracy? Bias across sex, age, skin tone? Explainability and failure modes? Regulatory status as software as a medical device (CDSCO) and data protection (Digital Personal Data Protection Act 2023)? Who is liable when it is wrong? The clinician remains responsible.",
+        "Reporting standards worth naming: TRIPOD+AI for prediction models, CONSORT-AI and SPIRIT-AI for trials."
+      ]
+    },
+    {
+      "h": "Telemedicine pre-anaesthetic check-up and wearable monitoring",
+      "list": [
+        "**Legal basis**: Telemedicine Practice Guidelines (March 2020), issued under the Indian Medical Council regulations and now under NMC: a registered medical practitioner may consult by video, audio or text, must identify self and patient, obtain consent (implied if the patient initiates), document, and prescribe within the listed categories; controlled drugs (NDPS schedule) cannot be prescribed by teleconsultation.",
+        "**Tele-PAC**: suitable for low-risk patients and for review of investigations and optimisation; saves travel in a hill region; platforms include the national eSanjeevani service and institutional systems. Limits: airway assessment (partly possible on video), auscultation, venous access, frailty tests; so examination is repeated on admission and high-risk patients are seen in person.",
+        "Published experience shows no increase in cancellations or complications for selected patients, with high satisfaction; quality depends on triage criteria.",
+        "**Wearable and continuous ward monitoring**: wireless patches and wrist devices for heart rate, respiratory rate, saturation and temperature aim to detect deterioration between nursing rounds, when most post-operative hypoxaemia and hypotension go unnoticed. Evidence so far: earlier detection and fewer rescue calls in some before-after studies; randomised outcome evidence is limited; alarm fatigue, connectivity and response pathways decide success.",
+        "**Remote and tele-ICU**: hub-and-spoke support to district ICUs, relevant to the North-East."
+      ]
+    },
+    {
+      "h": "Large language models in anaesthesia education and practice",
+      "list": [
+        "**Reasonable uses**: drafting patient information in local languages for clinician review, generating practice MCQs and viva prompts, summarising long guidelines the teacher has read, structuring feedback, coding and statistics help, language polishing of manuscripts with disclosure.",
+        "**Known failures**: fabricated references and plausible but wrong doses, out-of-date guidance, inconsistent answers to the same question, weak performance on image-based and calculation items, and automation bias in learners.",
+        "**Rules**: no identifiable patient data in public tools; AI cannot be an author and its use must be disclosed (ICMJE, journal policies); assessment must be redesigned (supervised vivas, workplace-based assessment) rather than rely on detection software; teach residents to verify against primary sources.",
+        "**Educational risk**: de-skilling in clinical reasoning and writing if used as an oracle rather than a tutor.",
+        "A balanced closing line: 'a useful assistant for a teacher who already knows the subject, a hazard for a learner who does not'."
+      ]
+    }
+  ],
+  "pearls": [
+    "For every 'new' item use the same five beats: what, why, evidence, catch, India.",
+    "Remimazolam's BIS trap and Ringer's lactate incompatibility are favourite follow-ups.",
+    "Sugammadex without quantitative monitoring is not best practice; the monitor is the advance.",
+    "Liposomal bupivacaine and HPI are examples of technologies where independent evidence has been cooler than early industry-linked studies; saying so shows critical appraisal.",
+    "Do not oversell AI: no closed-loop or predictive system has yet shown improved patient outcomes in a large trial.",
+    "If you mention a drug not marketed in India, say so and say what you use instead."
+  ],
+  "guidelines": [
+    { "name": "American Society of Anesthesiologists: Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade", "year": "2023", "url": "https://www.asahq.org/standards-and-practice-parameters/practice-guideline-monitoring-and-antagonism-of-neuromuscular-blockade" },
+    { "name": "Difficult Airway Society: 2025 guidelines for management of unanticipated difficult tracheal intubation in adults", "year": "2025", "url": "https://das.uk.com/guidelines/das_intubation_guidelines/" },
+    { "name": "Board of Governors in supersession of MCI / MoHFW: Telemedicine Practice Guidelines", "year": "2020", "url": "https://www.mohfw.gov.in/pdf/Telemedicine.pdf" }
+  ],
+  "videos": [
+    { "title": "Remimazolam: pharmacology and clinical use", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=remimazolam+pharmacology+clinical+use+anaesthesia+lecture", "kind": "search" },
+    { "title": "Hypotension Prediction Index and AI in anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=hypotension+prediction+index+artificial+intelligence+anaesthesia+evidence", "kind": "search" },
+    { "title": "Quantitative neuromuscular monitoring and sugammadex (ASA 2023 guideline)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ASA+2023+neuromuscular+blockade+guideline+quantitative+monitoring+sugammadex", "kind": "search" }
+  ],
+  "reading": [
+    "BJA Education articles on remimazolam, on sugammadex, and on artificial intelligence in anaesthesia",
+    "Gan TJ et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting. Anesthesia and Analgesia 2020",
+    "Hussain N et al. Perineural liposomal bupivacaine is not superior to nonliposomal bupivacaine for peripheral nerve block analgesia. Anesthesiology 2021",
+    "Prekker ME et al. Video versus direct laryngoscopy for tracheal intubation of critically ill adults (DEVICE). NEJM 2023",
+    "Telemedicine practice guidelines of India, 2020: implications and challenges (open access, PMC)",
+    "Miller's Anesthesia, chapters on intravenous anaesthetics, neuromuscular blocking drugs and reversal, and on artificial intelligence in anaesthesia (recent editions)"
+  ],
+  "questions": [
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "What is remimazolam and where would you use it?",
+      "framework": "What, kinetics, advantages, problems, place in practice, India.",
+      "answer": [
+        "Remimazolam is an ultra-short-acting benzodiazepine with an ester linkage, hydrolysed by tissue esterases, mainly hepatic carboxylesterase, to an inactive metabolite.",
+        "Onset is within a few minutes and the context-sensitive half-time stays short even after hours of infusion; flumazenil reverses it.",
+        "Compared with propofol it causes less hypotension and no injection pain, and it avoids lipid load.",
+        "It is licensed in different countries for procedural sedation and for induction and maintenance of general anaesthesia.",
+        "Problems: slower induction, BIS values that read higher than with propofol, re-sedation after flumazenil, incompatibility with Ringer's lactate, tolerance in benzodiazepine users, and cost.",
+        "I see its place in endoscopy and bronchoscopy sedation and in induction of elderly or haemodynamically unstable patients, not as a general replacement for propofol.",
+        "In India I would check availability and price locally before proposing it to the drug committee."
+      ],
+      "pitfalls": [
+        "Saying it is metabolised by plasma esterases like remifentanil; it is tissue (mainly hepatic) carboxylesterase.",
+        "Presenting it as outcome-proven."
+      ],
+      "followups": [
+        "How does it differ from midazolam?",
+        "How would you monitor depth of anaesthesia with it?",
+        "What is ciprofol?"
+      ]
+    },
+    {
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What do the current guidelines say about reversal of neuromuscular blockade, and how does that change what we should do in this department?",
+      "framework": "Guideline statements, doses, evidence, departmental implication.",
+      "answer": [
+        "The ASA 2023 and ESAIC 2023 guidelines agree that clinical tests and tactile fade are unreliable and recommend quantitative monitoring whenever a relaxant is given.",
+        "The site is the adductor pollicis, and extubation should follow a documented train-of-four ratio of 0.9 or more.",
+        "Sugammadex is preferred to neostigmine for deep, moderate and shallow rocuronium or vecuronium block: 4 mg/kg at a post-tetanic count of 1 to 2, 2 mg/kg at a TOF count of 2 or more.",
+        "Neostigmine is acceptable at minimal block, a TOF ratio of 0.4 to 0.9, and needs at least 10 minutes with re-measurement.",
+        "The background is that residual block is common and associated with hypoxaemia, airway obstruction and pulmonary complications.",
+        "For us the priority purchase is a quantitative monitor for every theatre; sugammadex should be stocked for deep block, failed reversal and special patients, with a protocol.",
+        "I would audit TOF ratio documentation at extubation as a quality indicator."
+      ],
+      "pitfalls": [
+        "Dosing sugammadex without knowing the depth of block.",
+        "Believing sustained head lift excludes residual block."
+      ],
+      "followups": [
+        "What are the side effects of sugammadex?",
+        "How do acceleromyography and electromyography differ?",
+        "How do you re-paralyse after sugammadex?"
+      ]
+    },
+    {
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "A company offers us a monitor that predicts hypotension using artificial intelligence. Should we buy it?",
+      "framework": "What it is, evidence, critique, cost and alternatives, recommendation.",
+      "answer": [
+        "The Hypotension Prediction Index is an algorithm trained on arterial waveforms to predict a mean pressure below 65 mmHg several minutes ahead.",
+        "An early randomised trial, HYPE, showed less hypotension, but it was small and single-centre; later trials and meta-analyses are inconsistent.",
+        "There is a methodological critique that the way training data were selected makes the index behave largely like the current mean arterial pressure.",
+        "Most importantly, no trial has shown fewer complications such as kidney or myocardial injury, and even trials of tight pressure management themselves give mixed outcome results.",
+        "It needs a proprietary disposable sensor on an arterial line, which adds recurring cost.",
+        "My recommendation would be not to buy it for routine use; invest instead in invasive pressure monitoring where indicated, a hypotension protocol and vasopressor infusions.",
+        "If the institute wants to evaluate it, do so as a funded research study with patient outcomes."
+      ],
+      "pitfalls": [
+        "Being dazzled by 'AI'.",
+        "Dismissing it without knowing the evidence."
+      ],
+      "followups": [
+        "How would you appraise any machine-learning prediction tool?",
+        "What MAP would you defend intra-operatively and why?"
+      ]
+    },
+    {
+      "type": "teaching",
+      "difficulty": 2,
+      "q": "Your residents are using ChatGPT-type tools to prepare seminars and write thesis drafts. What is your policy as a teacher?",
+      "framework": "Accept reality, define permitted and prohibited use, teach verification, adapt assessment.",
+      "answer": [
+        "I would neither ban nor ignore it; the tools are here and can help learning if used properly.",
+        "Permitted: brainstorming an outline, generating practice questions, simplifying language, checking grammar, and coding help, with disclosure.",
+        "Not permitted: submitting generated text as their own analysis, citing references they have not read, or entering patient-identifiable data.",
+        "I would demonstrate in a session how these models fabricate references and doses, so residents learn to verify against the guideline or paper.",
+        "For theses and papers, they follow ICMJE and journal policy: AI is not an author and use is declared.",
+        "Assessment shifts towards things a chatbot cannot do for them: bedside case discussion, viva, simulation and workplace-based assessment.",
+        "As a department we could even use them constructively, for example drafting patient information in Khasi or Garo for native-speaker review."
+      ],
+      "pitfalls": [
+        "A blanket ban that cannot be enforced.",
+        "Uncritical enthusiasm."
+      ],
+      "followups": [
+        "How would you detect misuse?",
+        "Would you use AI to mark answer scripts?"
+      ]
+    },
+    {
+      "type": "admin",
+      "difficulty": 2,
+      "q": "Patients come to us from Arunachal, Nagaland and Mizoram, sometimes travelling two days. Can pre-anaesthetic assessment be done by telemedicine?",
+      "framework": "Legal basis, who is suitable, how, limits, safeguards, measures.",
+      "answer": [
+        "Yes, for selected patients; the Telemedicine Practice Guidelines of 2020 permit consultation by a registered practitioner with consent and documentation.",
+        "Suitable: ASA 1 and 2 patients for low or intermediate-risk surgery, and review visits after optimisation.",
+        "Method: structured questionnaire, video consultation using the institute or eSanjeevani platform, ideally with the patient at a district hospital where a local doctor or nurse records vitals, does basic tests and assists airway viewing.",
+        "Limits: airway and chest examination are incomplete, so every patient is re-examined on admission and high-risk patients are called in person.",
+        "Benefits: fewer wasted journeys, earlier optimisation of anaemia, diabetes and hypertension, and fewer on-day cancellations.",
+        "Safeguards: identity verification, records, no controlled drugs prescribed, clear instructions in the patient's language.",
+        "I would pilot it with one surgical department and measure cancellations, travel saved and satisfaction."
+      ],
+      "pitfalls": [
+        "Claiming telemedicine replaces examination.",
+        "Not knowing there are national guidelines."
+      ],
+      "followups": [
+        "Can you take anaesthesia consent by video?",
+        "What airway information can you get on a video call?"
+      ]
+    },
+    {
+      "type": "recent",
+      "difficulty": 2,
+      "q": "Should videolaryngoscopy replace direct laryngoscopy?",
+      "framework": "Evidence, guideline position, caveats, training implication, commit.",
+      "answer": [
+        "The evidence now favours videolaryngoscopy as the first choice.",
+        "A 2022 Cochrane review found fewer failed intubations and higher first-attempt success; the DEVICE trial in critically ill adults showed first-pass success of about 85% against 71%.",
+        "The DAS 2025 guidelines recommend a videolaryngoscope for tracheal intubation wherever available.",
+        "Caveats: hyperangulated blades need a stylet and practice, blood or secretions can obscure the camera, and equipment may fail, so direct laryngoscopy skill is still needed.",
+        "For training I would use Macintosh-type video blades, which teach direct technique while the teacher watches the screen.",
+        "So yes as the default, with every resident still competent in direct laryngoscopy, and with a videolaryngoscope available at every anaesthetising location including ICU and emergency."
+      ],
+      "pitfalls": [
+        "Saying a good view guarantees intubation.",
+        "Ignoring cost and maintenance of blades."
+      ],
+      "followups": [
+        "What changed between DAS 2015 and DAS 2025?",
+        "What is the role of robotic intubation today?"
+      ]
+    }
+  ]
+}
