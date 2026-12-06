@@ -163,12 +163,14 @@
     { "title": "ROC curves and AUC explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ROC+curve+AUC+explained+diagnostic+test", "kind": "search" }
   ],
   "reading": [
+    "Miller's Anesthesia, 10th ed (2025), Ch 87: Interpreting the Medical Literature",
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 7: Experimental Design and Statistics",
     "Indian Journal of Anaesthesia 2016 supplement on research methodology and biostatistics (open access series: data types, tests of significance, sample size, survival analysis)",
     "Altman DG. Practical Statistics for Medical Research (textbook)",
     "Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. The American Statistician 2016",
     "Bland JM, Altman DG. Statistical methods for assessing agreement between two methods of clinical measurement. Lancet 1986",
     "Walsh M et al. The statistical significance of randomized controlled trial results is frequently fragile: a case for a Fragility Index. J Clin Epidemiol 2014",
-    "BJA Education and Anaesthesia 'statistics in anaesthesia' review articles; Miller's Anesthesia chapter on interpreting the medical literature"
+    "BJA Education and Anaesthesia 'statistics in anaesthesia' review articles"
   ],
   "questions": [
     {

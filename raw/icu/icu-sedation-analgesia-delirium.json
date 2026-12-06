@@ -125,10 +125,12 @@
     { "title": "CAM-ICU demonstration", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=CAM-ICU+demonstration+delirium+assessment", "kind": "search" }
   ],
   "reading": [
+    "Miller's Anesthesia, 10th ed (2025), Ch 79: Critical Care Anesthesiology",
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 57: Critical Care Medicine",
     "Devlin JW et al. PADIS clinical practice guidelines. Critical Care Medicine 2018",
     "Vincent JL et al. Comfort and patient-centred care without excessive sedation: the eCASH concept. Intensive Care Medicine 2016",
     "ICU Delirium website (icudelirium.org): CAM-ICU manual and ABCDEF bundle resources",
-    "Miller's Anesthesia, chapter on critical care sedation and analgesia; Stoelting's Pharmacology and Physiology in Anesthetic Practice, chapters on sedatives and neuromuscular blockers",
+    "Stoelting's Pharmacology and Physiology in Anesthetic Practice, chapters on sedatives and neuromuscular blockers",
     "BJA Education: sedation in the intensive care unit; ICU-acquired weakness"
   ],
   "questions": [
