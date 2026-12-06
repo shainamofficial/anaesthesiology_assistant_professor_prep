@@ -1,0 +1,394 @@
+{
+  "id": "mywork-defending-your-work",
+  "domain": "mywork",
+  "order": 1,
+  "title": "Defending your thesis and publications before a selection committee",
+  "priority": "must",
+  "summary": "A panel uses your own thesis and papers to test whether you understand research method, can criticise your own work honestly, and have a plan that goes beyond isolated publications. Use the one-page template below for each paper on your CV.",
+  "highYield": [
+    "Re-read every paper on your CV in full the week before: panels quote your own numbers back to you, and the commonest failure is not remembering your own primary outcome, sample-size basis or p-values.",
+    "Prepare a **one-minute summary** for each paper: question, design, n, primary outcome, main result with the actual number, one limitation, one implication. Stop at 60 seconds.",
+    "State limitations **before** the panel does. 'The three weaknesses I would fix are...' converts an attack into a demonstration of maturity.",
+    "Know the reporting standard for each design: **CONSORT 2025** (30-item checklist) for randomised trials, **CARE** for case reports, STROBE for observational studies, PRISMA 2020 for systematic reviews.",
+    "Authorship follows the four **ICMJE** criteria: substantial contribution to conception/design or data acquisition/analysis/interpretation; drafting or critical revision; final approval; accountability for the work. Be able to say exactly what you did.",
+    "In India, interventional trials should be registered **prospectively** on CTRI (before the first participant is enrolled); ICMR National Ethical Guidelines 2017 govern ethics review. Know your IEC number, CTRI number and the date of first enrolment.",
+    "Case reports need written patient consent for publication; most institutions do not require full IEC review for a single case report but many journals and institutes ask for an IEC waiver or intimation. Know what was done for yours.",
+    "On journal standing, give facts, not defence: where the journal is indexed, whether it was peer reviewed, and that the work should be judged on its methods. Never run down the journal you published in and never inflate it.",
+    "Negative or 'no difference' results are publishable and defensible, but only as 'no difference detected', unless the study was designed and powered as an equivalence or non-inferiority trial.",
+    "End every answer about past work with what comes next: panels appoint a future researcher, not a list of PDFs."
+  ],
+  "deep": [
+    {
+      "h": "What the panel is really testing",
+      "p": [
+        "A selection committee for Assistant Professor usually has an external subject expert, the head of department, the Director or Dean, and an administrative or reservation-roster nominee. Only one or two members will have read your papers closely; the others listen for how you handle challenge.",
+        "Questions on your own work are rarely about the clinical topic alone. They test five things: (1) do you actually own the work or were you a passenger; (2) do you understand design and statistics at the level needed to guide MD theses; (3) can you appraise your own work without becoming defensive; (4) are you honest about ethics, registration and authorship; (5) is there a coherent direction."
+      ],
+      "list": [
+        "Opening gambit: 'Tell us about your thesis' or 'Which of your publications are you proudest of, and why?'",
+        "Method probe: 'How did you arrive at 30 per group?' 'Who generated the randomisation sequence and who opened the envelopes?'",
+        "Statistics probe: 'Why a t-test? Was the data normally distributed?' 'What does p = 0.09 mean?'",
+        "Integrity probe: 'What exactly was your contribution?' 'Why this journal?' 'When was the trial registered?'",
+        "Forward probe: 'If we gave you a seed grant, what would you do in the first two years?'"
+      ]
+    },
+    {
+      "h": "The preparation template: one page per paper",
+      "p": [
+        "Write a single page for each paper using the headings below and rehearse it aloud. The same structure answers almost any question the panel can ask."
+      ],
+      "table": {
+        "head": [
+          "Heading",
+          "What to have ready",
+          "Typical trap"
+        ],
+        "rows": [
+          [
+            "One-minute summary",
+            "Question, design, setting, n, primary outcome, headline number, one limitation, one implication",
+            "Rambling through the introduction; not giving a number"
+          ],
+          [
+            "Why this question",
+            "The gap in the literature and the clinical problem in your own theatre that prompted it",
+            "Saying 'my guide gave me the topic' and stopping there"
+          ],
+          [
+            "Design choices",
+            "Why RCT versus observational; why this comparator; why this population; what was simulated versus real",
+            "Unable to justify exclusions or the comparator"
+          ],
+          [
+            "Sample size",
+            "The outcome it was based on, the source study, the effect size, alpha, power, and the software",
+            "Basing it on a different outcome from your stated primary outcome"
+          ],
+          [
+            "Primary outcome",
+            "Exact definition, who measured it, when, and whether the assessor was blinded",
+            "A surrogate outcome with no link to patient benefit"
+          ],
+          [
+            "Statistics",
+            "Test used for each variable type, assumptions checked, handling of multiple comparisons and missing data",
+            "Parametric tests on ordinal or skewed data; chi-square with expected counts below 5"
+          ],
+          [
+            "Limitations",
+            "Three, ranked, each with how it could bias the result and in which direction",
+            "Listing only 'small sample size, single centre'"
+          ],
+          [
+            "What I would do differently",
+            "Concrete changes: outcome, blinding, power, registration, reporting",
+            "Saying 'nothing'"
+          ],
+          [
+            "What next",
+            "The follow-on study, already sketched",
+            "No plan"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Sample size, power and the 'no difference' problem",
+      "p": [
+        "You must be able to derive your sample size in words. For two proportions you need the expected proportion in each group, alpha (usually 0.05 two-sided) and power (usually 80% or 90%). For two means you need the expected difference and the standard deviation. The effect size should come from a published study or a pilot, and it must relate to the outcome you call primary.",
+        "A superiority trial that finds p > 0.05 has not shown that two techniques are equal. It has failed to detect a difference of the size it was powered for. To claim 'comparable' or 'equivalent' you need a pre-specified margin and a confidence interval that lies within it (equivalence or non-inferiority design). When your result is 'no difference', report the **confidence interval** of the difference and say what size of effect your study could and could not exclude.",
+        "Ceiling and floor effects matter. If almost every patient in both groups achieves the outcome, the study cannot discriminate between techniques however large it is; the outcome definition was too generous."
+      ],
+      "list": [
+        "Type I error (alpha): finding a difference that is not there. Inflated by multiple secondary outcomes and repeated time points without correction.",
+        "Type II error (beta): missing a difference that exists. Power = 1 minus beta.",
+        "Minimal clinically important difference: the panel may ask whether a statistically significant difference (for example an insertion a few seconds faster) matters to a patient."
+      ]
+    },
+    {
+      "h": "Randomisation, concealment and blinding: say them separately",
+      "list": [
+        "**Sequence generation**: how the random list was produced (computer-generated, block size, stratification).",
+        "**Allocation concealment**: how the next assignment was hidden from the person enrolling (sequentially numbered opaque sealed envelopes, central telephone or web system). This is different from blinding and is possible in every trial.",
+        "**Blinding**: who was unaware of the allocation after assignment: participant, operator, outcome assessor, data analyst. In device and technique trials the operator cannot be blinded, so a blinded outcome assessor and objective outcomes carry the weight.",
+        "**Analysis population**: intention-to-treat versus per-protocol; what happened to failures and withdrawals. Excluding failed insertions from analysis is a per-protocol approach and should be acknowledged.",
+        "CONSORT 2025 (Hopewell et al., published simultaneously in The BMJ, JAMA, The Lancet, Nature Medicine and PLOS Medicine) replaced CONSORT 2010 and has a 30-item checklist with a new open-science section (registration, protocol and statistical analysis plan access, data sharing). Expect 'what changed in CONSORT' as a question."
+      ]
+    },
+    {
+      "h": "Ethics approval, CTRI registration and consent",
+      "p": [
+        "For any study on human participants in India you need approval from an Institutional Ethics Committee registered with the appropriate authority, in line with the ICMR National Ethical Guidelines for Biomedical and Health Research Involving Human Participants (2017). The thesis protocol approval letter number should be on the tip of your tongue.",
+        "The Clinical Trials Registry-India (CTRI) requires prospective registration of interventional trials, that is, before enrolment of the first participant. Editors following ICMJE policy expect the same. If your registration date falls after your stated study start date, the panel may ask whether enrolment began before registration. Know the dates of IEC approval, CTRI registration and first enrolment, and if registration was retrospective say so plainly and say what you learnt.",
+        "Case reports: written informed consent from the patient (or legal guardian) for publication of details and images is the core requirement, with de-identification. A single case report describing care already given is generally not classed as research needing full committee review, but practice varies: some institutes require intimation or a waiver, and the journal's own consent form may be needed. If the patient declined treatment (informed refusal), that documentation is separate from consent to publish."
+      ],
+      "list": [
+        "Carry copies: IEC letter, CTRI printout, consent form template, plagiarism report, thesis acceptance certificate.",
+        "If a paper arose from your MD thesis at another institute, be clear where the data were collected, who the guide was, and why your current affiliation appears on the paper."
+      ]
+    },
+    {
+      "h": "Authorship and contribution questions",
+      "p": [
+        "Expect 'What was your contribution?' for every paper, and expect it most sharply where you are a middle or last author on another department's paper. Answer with verbs: 'I anaesthetised the patient, wrote the anaesthetic section, and reviewed and approved the final manuscript.' Do not claim concept or design credit that the published contribution statement gives to someone else; panel members can read it.",
+        "Know the conventions: the first author usually did most of the work and writing; the corresponding author takes responsibility for communication and integrity of the submission; the last author is often the senior or supervising author in many disciplines, but in multi-department case reports the last position may simply be the collaborating specialty.",
+        "For promotion under NMC rules, author position matters. The NMC Teachers Eligibility Qualifications regulations of 2022 counted original papers, meta-analyses, systematic reviews and case series (not single case reports) in listed indexing databases, and secondary summaries of the Medical Institutions (Qualifications of Faculty) Regulations, 2025 describe a requirement of two research publications as one of the first three authors for each promotion step. Verify the current text on the NMC website and your own institute's recruitment rules before the interview, because central institutes apply their own rules."
+      ]
+    },
+    {
+      "h": "Answering a challenge about journal standing",
+      "p": [
+        "A panel member may say, 'This journal has a poor reputation; why did you publish there?' The wrong answers are to attack the journal, to pretend it is top-tier, or to blame a co-author. The right answer has four parts."
+      ],
+      "list": [
+        "**Facts**: state indexing accurately as of today, and say it before the panel does. For example, a journal can be indexed in PubMed and archived in PubMed Central yet have been removed from Web of Science (Clarivate removed Cureus on 27 October 2025 after an on-hold period from September 2024), so it no longer receives an impact factor.",
+        "**Reason**: why you chose it at the time (open access without high article charges, speed, PubMed visibility, acceptance of thesis-derived work and case reports, institutional familiarity).",
+        "**Judge the work**: invite appraisal of methods: registration, ethics approval, blinded assessment, reporting to CONSORT or CARE.",
+        "**Trajectory**: say where you intend to send the next study (for example the Indian Journal of Anaesthesia, Journal of Anaesthesiology Clinical Pharmacology, or specialty journals) and what you are doing to make it competitive: prospective registration, adequate power, a statistician on the protocol.",
+        "Check each journal against the indexing databases your institute's rules recognise, for the year of publication, and carry the evidence."
+      ]
+    },
+    {
+      "h": "Turning publications into a research programme",
+      "p": [
+        "A list of unrelated case reports reads as opportunism; the same papers arranged around two or three themes read as a programme. Group your work, name the themes, and for each theme state one answerable question, one feasible design in your own institute, and one collaborator."
+      ],
+      "list": [
+        "Ladder of evidence within a theme: case report, then case series or audit, then prospective observational study, then randomised trial, then multicentre collaboration.",
+        "Use what your institute uniquely has: patient population, geography, referral pattern, existing registries.",
+        "Funding routes to mention: intramural seed grants, ICMR extramural ad hoc and small grants, DBT and DST schemes, state science councils, ISA research grants. Name the one you will apply to first.",
+        "Build capacity: every MD thesis you co-guide should be registered, powered and written to a reporting guideline so that it is publishable.",
+        "Audit and quality improvement are legitimate early outputs for a new faculty member and feed directly into patient safety."
+      ]
+    }
+  ],
+  "pearls": [
+    "Never say 'I do not remember, my guide did the statistics.' Say what test was used, why, and what you would now do differently.",
+    "If the panel finds an inconsistency in your paper (two different p-values for the same comparison, a typographical error in an approval number), acknowledge it, say which figure is correct, and say you will request a correction. Arguing loses the room.",
+    "'Comparable' is not 'equivalent'. A superiority trial with p > 0.05 shows no detected difference.",
+    "Allocation concealment and blinding are different; examiners enjoy catching candidates who merge them.",
+    "A case report cannot show that a technique is safe or superior; it can show feasibility and generate a hypothesis. Use those words.",
+    "Finish with the next study. The best closing line is a specific, registered or ready-to-register protocol."
+  ],
+  "guidelines": [
+    {
+      "name": "CONSORT 2025 statement: updated guideline for reporting randomised trials (Hopewell et al.)",
+      "year": "2025",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10222481/"
+    },
+    {
+      "name": "CARE guidelines for case reports: explanation and elaboration document (Riley et al.)",
+      "year": "2017",
+      "url": "https://www.semanticscholar.org/paper/CARE-guidelines-for-case-reports%3A-explanation-and-Riley-Barber/c961f4ec69f09554e501fe9eee521241923d46c6"
+    },
+    {
+      "name": "ICMR National Ethical Guidelines for Biomedical and Health Research Involving Human Participants (commentary in Indian Journal of Medical Ethics)",
+      "year": "2017",
+      "url": "https://ijme.in/articles/national-ethical-guidelines-for-biomedical-and-health-research-involving-human-participants-2017-a-commentary/"
+    },
+    {
+      "name": "National Medical Commission PGMEB public notice on the Medical Institutions (Qualifications of Faculty) Regulations, 2025",
+      "year": "2025",
+      "url": "https://nmc.org.in/rules-regulation-nmc/12/file"
+    },
+    {
+      "name": "Cureus statement on removal from Web of Science (journal's own account)",
+      "year": "2025",
+      "url": "https://blog.cureus.com/cureus-web-of-science-update"
+    }
+  ],
+  "videos": [
+    {
+      "title": "How to defend your thesis in a viva or interview",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=how+to+defend+your+thesis+viva+medical+postgraduate",
+      "kind": "search"
+    },
+    {
+      "title": "CONSORT 2025 explained",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=CONSORT+2025+statement+explained",
+      "kind": "search"
+    },
+    {
+      "title": "Sample size calculation for clinical trials",
+      "source": "YouTube search",
+      "url": "https://www.youtube.com/results?search_query=sample+size+calculation+clinical+trial+two+proportions+G*Power",
+      "kind": "search"
+    }
+  ],
+  "reading": [
+    "ICMJE Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals: section on defining the role of authors and contributors",
+    "CONSORT 2025 statement and explanation and elaboration paper (The BMJ, 2025)",
+    "CARE checklist for case reports (care-statement.org)",
+    "Clinical Trials Registry-India (ctri.nic.in): registration requirements and FAQs",
+    "Indian Journal of Anaesthesia: series of articles on research methodology and biostatistics for anaesthesiologists",
+    "Miller's Anesthesia, chapter on interpreting the medical literature and evidence-based practice"
+  ],
+  "questions": [
+    {
+      "id": "mywork-defending-your-work-q1",
+      "type": "personal",
+      "difficulty": 1,
+      "q": "Tell us about your MD thesis in one minute.",
+      "framework": "Question, design, n, primary outcome, headline result with a number, one limitation, one implication. Stop.",
+      "answer": [
+        "State the clinical question in one sentence and why it mattered in your theatre.",
+        "Give the design and setting: for example, a prospective randomised trial at a named institute, with IEC approval and CTRI registration.",
+        "Give the sample size and the two groups.",
+        "Name the primary outcome and who assessed it, and whether that person was blinded.",
+        "Give the main result with the actual figures, including what was not different.",
+        "Volunteer the most important limitation.",
+        "Close with what it means for practice and the study you would do next."
+      ],
+      "pitfalls": [
+        "Spending the minute on background",
+        "Giving no numbers",
+        "Claiming superiority for a secondary outcome"
+      ],
+      "followups": [
+        "How was the sample size calculated?",
+        "Who performed the procedures?",
+        "Why was there a delay between completing the study and publishing it?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q2",
+      "type": "viva",
+      "difficulty": 2,
+      "q": "Your study found no significant difference in the primary outcome. Does that mean the two techniques are equivalent?",
+      "framework": "Distinguish absence of evidence from evidence of absence; explain equivalence design; apply to your own study.",
+      "answer": [
+        "No. A superiority trial with p above 0.05 shows that I did not detect a difference of the size I powered for.",
+        "Equivalence or non-inferiority needs a margin defined in advance and a confidence interval of the difference lying inside that margin.",
+        "I would report the difference with its 95% confidence interval and state what effect size my study could exclude.",
+        "If nearly all patients in both arms achieved the outcome, there is a ceiling effect and the outcome cannot discriminate.",
+        "So the honest wording is 'no difference detected', and I would redesign with a more discriminating outcome or a non-inferiority margin."
+      ],
+      "pitfalls": [
+        "Saying 'yes, they are equal'",
+        "Not mentioning confidence intervals"
+      ],
+      "followups": [
+        "How would you choose a non-inferiority margin?",
+        "What is the difference between a one-sided and two-sided test here?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q3",
+      "type": "viva",
+      "difficulty": 2,
+      "q": "What is the difference between allocation concealment and blinding?",
+      "framework": "Define each, say when each acts, give an example from a device trial.",
+      "answer": [
+        "Allocation concealment protects the randomisation sequence before and at the moment of assignment, so the enrolling clinician cannot foresee or influence which group the next patient enters.",
+        "It prevents selection bias and is always possible: sealed opaque sequentially numbered envelopes or a central system.",
+        "Blinding acts after assignment and keeps participants, operators, assessors or analysts unaware of the group, preventing performance and detection bias.",
+        "In an airway device or technique trial the operator cannot be blinded, so I rely on a blinded outcome assessor and objective, pre-defined outcomes.",
+        "A report should describe sequence generation, concealment mechanism and who was blinded as three separate items, as CONSORT asks."
+      ],
+      "pitfalls": [
+        "Treating them as the same",
+        "Saying concealment was impossible because the operator knew the technique"
+      ],
+      "followups": [
+        "Which outcomes in your trial were vulnerable to an unblinded operator?",
+        "Who timed the insertion?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q4",
+      "type": "opinion",
+      "difficulty": 3,
+      "q": "Some of your papers are in a journal that has been removed from Web of Science. Why should we count them?",
+      "framework": "Facts first, reason for choice, invite judgement on methods, state trajectory. Calm, no defensiveness.",
+      "answer": [
+        "State the facts first: where the journal is indexed today (for example PubMed and PubMed Central), when and why it lost Web of Science coverage, and that it therefore has no current impact factor.",
+        "Give the reason you chose it at the time: open access, PubMed visibility, timely peer review, acceptance of thesis-derived work or case reports.",
+        "Invite the committee to judge the work on its methods: ethics approval, CTRI registration, blinded assessment in a trial, consent and CARE-style reporting in a case report.",
+        "Show that you know the limitations of those papers and can list them.",
+        "Say that eligibility depends on the indexing databases named in the institute's rules, that you have checked them for the year of publication, and that you can show the listing.",
+        "Close with your trajectory: the society or specialty journal you are aiming at for the next original study, with prospective registration and a statistician involved from the protocol stage."
+      ],
+      "pitfalls": [
+        "Criticising the journal or its reviewers",
+        "Not knowing the delisting",
+        "Overstating the journal's standing"
+      ],
+      "followups": [
+        "Was the paper submitted elsewhere first?",
+        "How do you identify a predatory journal?",
+        "Which databases does NMC recognise?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q5",
+      "type": "personal",
+      "difficulty": 2,
+      "q": "You are a middle or last author on another department's case report. What exactly did you contribute?",
+      "framework": "Use verbs, map to ICMJE criteria, do not claim what the contribution statement gives to others.",
+      "answer": [
+        "Describe your role in the patient's care in one sentence, for example as the anaesthesiologist responsible for perioperative management.",
+        "Say what you wrote or checked: the anaesthesia-related sections and the accuracy of the perioperative details.",
+        "Confirm that you read and approved the final version and are accountable for the parts relating to your specialty, which maps to the ICMJE criteria.",
+        "Do not claim the concept or technique where the contribution statement credits the other team.",
+        "Turn it forward: how this collaboration could become a joint prospective study with that department."
+      ],
+      "pitfalls": [
+        "Claiming concept and design",
+        "Being unable to describe the case",
+        "Appearing to be a gift author"
+      ],
+      "followups": [
+        "What are the ICMJE criteria?",
+        "What is gift authorship and ghost authorship?",
+        "What anaesthetic did the patient receive?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q6",
+      "type": "admin",
+      "difficulty": 2,
+      "q": "When must a clinical trial be registered, and what would you do if a resident's thesis had started enrolling before CTRI registration?",
+      "framework": "Rule, reason, practical action, prevention.",
+      "answer": [
+        "Interventional trials should be registered prospectively with CTRI, before the first participant is enrolled; this is expected by CTRI and by journals following ICMJE policy.",
+        "The reason is to prevent selective reporting and outcome switching and to make the existence of the trial public.",
+        "If enrolment has begun, I would stop further enrolment, inform the guide and the IEC, register immediately and declare it as retrospective registration, with the true date of first enrolment.",
+        "I would not alter dates. Journals may still consider the paper if this is declared, but some will not.",
+        "To prevent it, I would make the CTRI number a requirement before the department releases randomisation envelopes for any thesis."
+      ],
+      "pitfalls": [
+        "Suggesting that dates can be adjusted",
+        "Not knowing that observational studies can also be registered"
+      ],
+      "followups": [
+        "What other registries are acceptable to ICMJE?",
+        "What is outcome switching?"
+      ]
+    },
+    {
+      "id": "mywork-defending-your-work-q7",
+      "type": "opinion",
+      "difficulty": 2,
+      "q": "Most of your publications are case reports. How does that make you a researcher?",
+      "framework": "Accept the observation, state what case reports do and do not show, show the ladder to original research.",
+      "answer": [
+        "Accept the observation plainly, for example: I have [n] original studies and the rest are case reports.",
+        "Case reports show clinical exposure to rare and high-risk cases and the discipline of writing them up; they generate hypotheses but do not test them.",
+        "Group your papers into two or three named themes, and show that each points to an answerable question.",
+        "Give the plan to move up the ladder: an audit or case series in the first year, a prospective registered study in the second, with residents' theses aligned to those themes.",
+        "Offer to describe the first protocol."
+      ],
+      "pitfalls": [
+        "Becoming defensive",
+        "Claiming that a case report 'proved' a technique"
+      ],
+      "followups": [
+        "Describe that first protocol.",
+        "Where will the funding come from?",
+        "Who will be your collaborators?"
+      ]
+    }
+  ]
+}
