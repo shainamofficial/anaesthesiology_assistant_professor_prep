@@ -1,0 +1,170 @@
+{
+  "id": "basic-ultrasound-physics",
+  "domain": "basic",
+  "order": 13,
+  "title": "Ultrasound physics, knobology, Doppler and artefacts",
+  "priority": "should",
+  "summary": "Explain how an ultrasound image is made, choose probe and settings rationally, use Doppler correctly, recognise artefacts (including the ones that help in lung ultrasound), and teach needle visualisation safely.",
+  "highYield": [
+    "**Piezoelectric elements** expand and contract with alternating voltage to produce sound and convert returning echoes back to electrical signals; probes transmit brief pulses (a few microseconds) and spend most of the time listening (Barash Ch 27).",
+    "**V = f x wavelength**; machines assume an average soft-tissue speed of **1,540 m/s** to calculate depth from echo time (fat about 1,450, muscle 1,580, bone about 4,080, air 330 m/s). Diagnostic ultrasound uses about 2-15 MHz (above the 20 kHz audible limit).",
+    "**Frequency trade-off**: higher frequency gives shorter wavelength and better axial resolution but more attenuation and less penetration. A 5 MHz probe has a wavelength of about 0.3 mm, a 10 MHz probe about 0.15 mm (Barash Ch 27). High-frequency linear probes (6-15 MHz) for superficial blocks and vessels; curvilinear (2-5 MHz) for deep blocks, neuraxial and abdominal; phased array (1-5 MHz) for cardiac and intercostal windows.",
+    "**Reflection** depends on the difference in **acoustic impedance** (density x speed) at an interface: soft tissue-bone and soft tissue-air reflect almost everything, producing acoustic shadows; homogeneous fluid (blood, effusion) reflects nothing and looks black (anechoic).",
+    "**Attenuation** (absorption, scattering, reflection, refraction) is roughly 0.5-1 dB/cm/MHz in soft tissue; **time-gain compensation** amplifies deeper echoes; overall **gain** brightens everything (signal and noise).",
+    "**Resolution**: axial (along the beam; about half the spatial pulse length; better with high frequency), lateral (beam width; best at the **focal zone**), elevational (slice thickness; the reason a needle can appear in-plane when it is slightly off), and temporal (frame rate; reduce depth and sector width to raise it).",
+    "**Anisotropy**: tendons and nerves change brightness with probe angle; tilt the probe to make a nerve 'pop' (Miller Ch 42). **Needle visibility** is best when the needle is perpendicular to the beam: steep needles reflect away; echogenic needles, beam steering, needle-guidance technology and hydrolocation help.",
+    "**Doppler**: frequency shift = 2 x transmitted frequency x velocity x cos(angle) / speed of sound. Keep the angle of insonation below **60 degrees** (cos 90 = 0, no signal). Colour flow is mean velocity, not direction relative to an artery or vein: 'BART' (blue away, red towards). **Aliasing** occurs when velocity exceeds the Nyquist limit (half the pulse repetition frequency); continuous-wave Doppler avoids aliasing but cannot localise depth.",
+    "**Useful artefacts in lung ultrasound**: A-lines (reverberation of the pleural line: normal aerated lung, or pneumothorax if sliding is absent), **B-lines** (vertical comet-tail artefacts reaching the bottom of the screen and moving with sliding: interstitial fluid; three or more per intercostal space is abnormal), lung sliding, the **lung point** (specific for pneumothorax), and the seashore versus barcode sign on M-mode.",
+    "**Safety**: thermal index and mechanical index displayed on screen; keep both as low as reasonably achievable (ALARA), especially in obstetrics, eye and neonatal imaging; probe disinfection (high-level disinfection for TOE and intracavitary probes, sterile sheaths for procedures)."
+  ],
+  "deep": [
+    {
+      "h": "How the image is built",
+      "list": [
+        "Pulse-echo principle: depth = (speed x time) / 2, using 1,540 m/s. Errors in assumed speed cause depth and size errors (for example, speed displacement artefact in fat).",
+        "**Modes**: A-mode (amplitude, historical), **B-mode** (brightness; two-dimensional greyscale), **M-mode** (motion along one line over time; very high temporal resolution, used for lung sliding, valve motion and IVC collapsibility), Doppler modes (colour, power, pulsed-wave, continuous-wave, tissue Doppler).",
+        "**Transducers**: linear array (rectangular image, high frequency), curvilinear (fan-shaped wide field, low frequency), phased array (small footprint; beam steered electronically; sector image), and matrix arrays for 3D TOE.",
+        "**Pulse repetition frequency** limits maximum depth and Doppler velocity; deeper imaging lowers PRF and frame rate.",
+        "**Harmonic imaging**: receives at twice the transmitted frequency; reduces near-field clutter and improves endocardial border definition; standard in cardiac imaging."
+      ]
+    },
+    {
+      "h": "Knobology: a systematic approach",
+      "table": {
+        "head": ["Control", "What it does", "Practical tip"],
+        "rows": [
+          ["Preset", "Optimises many parameters for a body region", "Choose 'nerve', 'vascular', 'lung' or 'cardiac' first"],
+          ["Depth", "Sets image field; affects frame rate", "Target in the middle of the screen with a little tissue beyond"],
+          ["Frequency", "Trade-off between resolution and penetration", "Highest frequency that reaches the target"],
+          ["Gain and TGC", "Amplifies returning signals overall and by depth", "Fluid should be black; adjust so tissues look uniform from top to bottom"],
+          ["Focus", "Narrowest beam (best lateral resolution) at a set depth", "Place at or just below the target"],
+          ["Colour Doppler box and scale", "Region and velocity range for colour", "Small box, scale suited to vessel (low for veins); check before needle insertion for vessels in the path"],
+          ["Compound imaging and speckle reduction", "Smooths texture", "Can blur needle tips; switch off if needle is hard to see"],
+          ["Freeze, measure, store", "Documentation", "Store images of the target, needle and spread for the record and audit"]
+        ]
+      }
+    },
+    {
+      "h": "Artefacts every anaesthetist should know",
+      "list": [
+        "**Acoustic shadowing**: behind bone, calcification, air, or prosthetic valves (Barash Ch 27).",
+        "**Posterior acoustic enhancement**: tissue behind fluid (vessels, cysts, bladder) appears brighter; it can mimic a nerve beneath an artery (as can happen in the axillary or supraclavicular region).",
+        "**Reverberation**: multiple reflections between two strong parallel reflectors (needle shaft, pleura) give equally spaced lines; **comet-tail and ring-down** are special cases.",
+        "**Mirror image**: a strong curved reflector (diaphragm, pleura) duplicates structures; seen with the subclavian artery below the pleura, and the liver above the diaphragm.",
+        "**Refraction and edge shadowing**: bending of the beam at oblique interfaces of different speed (vessel walls); lateral displacement of structures.",
+        "**Side lobe and beam width artefacts**: spurious echoes in anechoic structures; the reason a needle tip may appear in a vessel it is not in.",
+        "**Bayonet artefact**: a needle appears bent where it passes through tissues of different speeds.",
+        "**Anisotropy**: brightness changes with angle in tendons and nerves."
+      ]
+    },
+    {
+      "h": "Needle visualisation and block safety",
+      "list": [
+        "**In-plane** approach shows the whole needle shaft and tip if aligned with the narrow (elevational) beam; small movements lose it. **Out-of-plane** shows only a bright dot, which may be the shaft rather than the tip: use hydrodissection or 'walk-down' to confirm the tip.",
+        "Steep angles reduce visibility; use a heel-in technique, beam steering, an echogenic needle, or move the insertion point away from the probe.",
+        "Confirm spread with small volumes; absent spread may mean intravascular injection; perineural rather than intraneural injection is the aim; opening injection pressure monitoring adds safety.",
+        "Ultrasound reduces LAST compared with nerve stimulation alone and allows smaller volumes, but does not eliminate nerve injury (Miller Ch 42).",
+        "**Ergonomics**: screen in line of sight beyond the probe, operator, probe and target in a line; good ergonomics improve success and teaching."
+      ]
+    },
+    {
+      "h": "Doppler in practice",
+      "list": [
+        "**Colour Doppler**: identify vessels before needle insertion (for example, the dorsal scapular artery near the brachial plexus, the inferior epigastric artery in rectus sheath blocks).",
+        "**Pulsed-wave Doppler**: velocities at a chosen depth; used for LVOT velocity-time integral and stroke volume estimation, mitral inflow, and arterial waveforms; limited by aliasing at high velocities.",
+        "**Continuous-wave Doppler**: high velocities such as aortic stenosis and tricuspid regurgitation jets (modified Bernoulli: pressure gradient = 4 x velocity squared).",
+        "**Power Doppler**: sensitive to slow flow, no direction; useful in small vessels.",
+        "**Angle error**: the main source of error in velocity measurement; cardiac Doppler aims for near-parallel alignment, and vascular studies use angle correction."
+      ]
+    },
+    {
+      "h": "Teaching, governance and the Indian setting",
+      "p": [
+        "Ultrasound is now part of airway assessment, regional anaesthesia, vascular access, gastric volume assessment, lung and cardiac POCUS. A faculty member should propose a structured curriculum: physics and knobology workshop, phantom-based needle skills (gel or meat phantoms are cheap and effective), supervised scanning with a logbook, image archiving and audit, and credentialing. In India, the PCPNDT Act regulates ultrasound machines because of sex-selection concerns: machines must be registered, their location documented, and departments using portable machines for anaesthesia must comply with registration and record-keeping. Probe disinfection and maintenance budgets should be part of any procurement proposal."
+      ]
+    }
+  ],
+  "pearls": [
+    "Choose the highest frequency that reaches the target; resolution costs penetration.",
+    "Doppler fails at 90 degrees: tilt the probe to get an angle of insonation below 60 degrees.",
+    "A bright dot in out-of-plane imaging may be the shaft, not the tip: hydrolocate before injecting.",
+    "Posterior acoustic enhancement under an artery can look like a nerve; always scan up and down.",
+    "Under the PCPNDT Act, every ultrasound machine, including a portable one used for blocks, must be registered and its use documented."
+  ],
+  "guidelines": [
+    { "name": "ASRA/ESRA: recommendations for education and training in ultrasound-guided regional anaesthesia", "year": "2009 (with later ESRA/ASRA updates)", "url": "" },
+    { "name": "International evidence-based recommendations for point-of-care lung ultrasound (Volpicelli et al., Intensive Care Med 2012)", "year": "2012", "url": "" },
+    { "name": "Pre-Conception and Pre-Natal Diagnostic Techniques (PCPNDT) Act, 1994 and Rules (registration of ultrasound machines)", "year": "1994 (amended 2003)", "url": "" }
+  ],
+  "videos": [
+    { "title": "Ultrasound physics and knobology for regional anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+physics+knobology+regional+anesthesia+NYSORA", "kind": "search" },
+    { "title": "Ultrasound artefacts explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=ultrasound+artifacts+explained+POCUS", "kind": "search" },
+    { "title": "Lung ultrasound A-lines, B-lines and lung point", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=lung+ultrasound+A+lines+B+lines+lung+point", "kind": "search" }
+  ],
+  "reading": [
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 27: Echocardiography and Point-of-Care Ultrasound (physics of sound, resolution and artefacts)",
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 36: Peripheral Nerve Blockade",
+    "Miller's Anesthesia, 10th ed (2025), Ch 33: Perioperative Echocardiography and Point-of-Care Ultrasound (POCUS)",
+    "Miller's Anesthesia, 10th ed (2025), Ch 42: Peripheral Nerve Blocks and Ultrasound Guidance for Regional Anesthesia",
+    "Benumof and Hagberg's Airway Management, 3rd ed (2013), Ch 3: Ultrasonography in Airway Management",
+    "NYSORA open-access chapters on ultrasound physics and needle visualisation"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "Why would you choose a linear high-frequency probe for an interscalene block but a curvilinear probe for a quadratus lumborum block?",
+      "framework": "Frequency-resolution-penetration trade-off, probe geometry and field of view.",
+      "answer": [
+        "The brachial plexus at the interscalene level is about 1-2 cm deep: a 10-15 MHz linear probe gives excellent axial and lateral resolution at that depth.",
+        "Attenuation rises with frequency, so high frequencies cannot image deep structures well.",
+        "Quadratus lumborum and its fascial planes may be 4-8 cm or deeper, especially in obese patients, so a 2-5 MHz curvilinear probe is needed for penetration and a wide field of view.",
+        "Curvilinear geometry gives a fan-shaped image that shows broader anatomy and the needle path at depth.",
+        "Optimise depth, focus and gain for each; accept lower resolution at depth."
+      ],
+      "pitfalls": ["Saying higher frequency penetrates deeper"],
+      "followups": ["What is axial resolution?", "How do you improve needle visibility at steep angles?"]
+    },
+    {
+      "type": "viva", "difficulty": 3,
+      "q": "Explain the Doppler equation and the causes of aliasing.",
+      "framework": "Equation, angle dependence, pulsed versus continuous wave, Nyquist limit, fixes.",
+      "answer": [
+        "Doppler shift is proportional to transmitted frequency, the velocity of the reflector and the cosine of the angle between beam and flow, divided by the speed of sound.",
+        "At 90 degrees cos is 0, so no shift; at angles above about 60 degrees errors become large.",
+        "Pulsed-wave Doppler samples at the pulse repetition frequency; velocities that produce shifts above half of it (the Nyquist limit) are displayed wrapped around: aliasing.",
+        "Fixes: increase the scale (PRF), shift the baseline, reduce depth, use a lower transmitted frequency, or switch to continuous-wave Doppler, which has no aliasing but cannot localise depth.",
+        "In colour Doppler, aliasing shows as colour reversal at high velocities (useful for spotting jets)."
+      ],
+      "pitfalls": ["Forgetting the factor of two in the equation"],
+      "followups": ["How do you estimate a pressure gradient from a velocity?"]
+    },
+    {
+      "type": "case", "difficulty": 2,
+      "q": "After a right internal jugular cannulation in theatre, the patient's SpO2 falls. How would ultrasound help you?",
+      "framework": "Pneumothorax assessment with lung ultrasound, then other causes.",
+      "answer": [
+        "Place a linear or phased array probe on the anterior chest at the second and third intercostal spaces with the patient supine.",
+        "Presence of lung sliding or B-lines rules out pneumothorax at that point with high negative predictive value.",
+        "Absent sliding with A-lines only suggests pneumothorax; on M-mode a barcode pattern replaces the seashore sign.",
+        "A lung point (where sliding reappears) confirms pneumothorax and shows its extent.",
+        "Also check for haemothorax, pericardial effusion and right ventricular strain if air embolism or tamponade is possible."
+      ],
+      "pitfalls": ["Calling absent sliding diagnostic: it also occurs with bullae, adhesions, one-lung ventilation or apnoea"],
+      "followups": ["What causes B-lines?", "What is the BLUE protocol?"]
+    },
+    {
+      "type": "admin", "difficulty": 2,
+      "q": "You want to buy two portable ultrasound machines for the department. What legal and practical steps are involved?",
+      "framework": "Specification, regulatory compliance, training, maintenance and governance.",
+      "answer": [
+        "Specification: linear and curvilinear probes (and phased array for POCUS), needle visualisation features, image storage, battery life and durability.",
+        "Registration under the PCPNDT Act with the appropriate authority before use, declaration of the place of use, and records as required.",
+        "Training plan and credentialing for residents and faculty; image archiving for audit.",
+        "Infection control: probe covers, disinfection protocol, and storage.",
+        "Maintenance contract and probe replacement budget; total cost of ownership comparison on GeM."
+      ],
+      "pitfalls": ["Forgetting PCPNDT registration"],
+      "followups": ["How would you audit block success after introducing ultrasound?"]
+    }
+  ]
+}

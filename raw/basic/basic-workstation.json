@@ -1,0 +1,207 @@
+{
+  "id": "basic-workstation",
+  "domain": "basic",
+  "order": 8,
+  "title": "The anaesthesia workstation: gas supply, flowmeters, vaporizers and the machine check",
+  "priority": "must",
+  "summary": "Trace gas from the pipeline or cylinder to the common gas outlet, name the safety device at each stage and what it cannot protect against, explain how vaporizers work, and run (and teach) a complete pre-use check.",
+  "highYield": [
+    "**Three pressure zones**: high-pressure (cylinder to first regulator: oxygen cylinder about 137 bar or 2,000-2,200 psig; nitrous oxide 44-52 bar or about 745-750 psig at 20 °C), intermediate (pipeline about 4 bar in UK/Indian practice, 50 psig in US machines, and regulated cylinder supply about 45 psig) and low-pressure (downstream of the flow-control valves to the common gas outlet).",
+    "Pipeline gas is used preferentially because it is supplied at a slightly higher pressure than the regulated cylinder supply; so a cylinder left open drains silently if the pipeline pressure falls, and in a **pipeline crossover** you must both turn the cylinder on **and disconnect the wall hose** (Barash Ch 25).",
+    "**Nitrous oxide** is stored as a liquid (critical temperature 36.5 °C): gauge pressure stays at the saturated vapour pressure until almost all liquid is gone, so only **weight** tells you the contents. Oxygen (critical temperature about -118 °C) is a gas in the cylinder, so pressure falls linearly with contents.",
+    "**Pin Index Safety System**: oxygen 2-5, nitrous oxide 3-5, air 1-5, Entonox a single central pin (7). Non-interchangeable screw thread / probe systems protect pipeline outlets. None of these protects against a wrongly filled cylinder or a crossed pipeline: only the **oxygen analyser** does.",
+    "**Oxygen failure safeguards**: an audible alarm when oxygen supply pressure falls (threshold typically about 30 psig, or about 2 bar), and a pressure-sensor shut-off ('fail-safe') valve that cuts nitrous oxide and other gases (threshold about 20-30 psig). They respond to **pressure, not to composition**.",
+    "**Proportioning systems**: mechanical-pneumatic links (GE Link-25: 14-tooth and 29-tooth sprockets giving a maximum nitrous oxide:oxygen flow ratio of 3:1, so at least 25% oxygen) or the Dräger sensitive oxygen ratio controller. They can still deliver a hypoxic mixture with a wrong supply gas, a leak downstream, a third inert gas or very high volatile concentrations.",
+    "**Flowmeters** (Thorpe tubes) are variable-orifice, constant-pressure devices: flow is laminar and viscosity-dependent at low flows, turbulent and density-dependent at high flows; gas-specific and calibrated at sea level and 20 °C. **Oxygen enters the manifold last (downstream)** so a cracked upstream tube leaks other gases rather than oxygen.",
+    "**Variable-bypass vaporizers** split fresh gas between a bypass and a vaporising chamber that saturates gas with vapour; output depends on the splitting ratio and the agent's saturated vapour pressure (at 20 °C: halothane 243, isoflurane 238, sevoflurane 157, desflurane 669 mmHg). A bimetallic strip compensates for cooling.",
+    "**Desflurane** (boiling point 22.8 °C) needs a heated, pressurised dual-circuit vaporizer (Tec 6 heated to 39 °C, about 2 atmospheres) or an electronic cassette system; a desflurane-type vaporizer delivers a constant **percentage**, so at altitude it delivers a lower partial pressure and needs a higher dial setting.",
+    "The **low-pressure circuit** is the vulnerable area: downstream of every safety device except the oxygen analyser. Machines with an outlet check valve need a **negative-pressure (suction bulb) leak test**; internal vaporizer leaks appear only with the vaporizer turned on. A self-inflating bag and a full reserve oxygen cylinder are the two items most often forgotten (Barash Ch 25)."
+  ],
+  "deep": [
+    {
+      "h": "From the wall to the patient: a guided tour",
+      "list": [
+        "**Supply**: bulk liquid oxygen or a manifold of cylinders, medical oxygen concentrators (pressure swing adsorption, about 93% oxygen) in many Indian district hospitals, plus pipeline outlets to each theatre with area valve service units. Medical air comes from compressors or a cylinder manifold; Entonox from cylinders.",
+        "**Pipeline hoses**: gas-specific colour-coded hoses with non-interchangeable connectors at the wall (Schrader-type probe) and at the machine (non-interchangeable screw thread / DISS). Machine inlets carry check valves.",
+        "**Reserve cylinders**: hanging yoke with pin index, a Bourdon gauge, and a first-stage regulator to a little below pipeline pressure. Keep the reserve cylinder **closed** when the pipeline is in use, and check it is full at the start of every list.",
+        "**Intermediate-pressure circuit**: oxygen supply-failure alarm, shut-off valve to other gases, the oxygen flush (35-75 L/min direct to the common gas outlet, bypassing flowmeters and vaporizers), pneumatically driven ventilator drive gas on some machines, and auxiliary oxygen outlets.",
+        "**Second-stage regulators** on some machines reduce pressure further so that flow is stable despite pipeline fluctuations.",
+        "**Flow control**: needle valves feeding the flowmeter bank, or electronic flow sensors with a virtual flowmeter and a mechanical back-up oxygen flowmeter; proportioning device; minimum oxygen flow (about 150-250 mL/min) on many machines.",
+        "**Back bar**: vaporizers mounted on Selectatec or similar interlocking manifolds so only one can be switched on at a time; check that each is seated and locked.",
+        "**Common gas outlet** to the breathing system, often with a non-return valve and a pressure-relief valve; then the circle or an alternative breathing system, ventilator, APL valve and scavenging."
+      ]
+    },
+    {
+      "h": "Safety devices and what each can and cannot prevent",
+      "table": {
+        "head": ["Device", "Protects against", "Does not protect against"],
+        "rows": [
+          ["Gas-specific hoses, connectors, pin index", "Connecting the wrong gas to the wrong inlet", "Wrongly filled cylinder or crossed pipeline at source; damaged or forced pins"],
+          ["Oxygen supply-failure alarm", "Falling oxygen supply pressure", "Normal pressure of the wrong gas"],
+          ["Shut-off (fail-safe) valve", "Continued nitrous oxide flow when oxygen pressure falls", "Hypoxic mixture with normal oxygen pressure; air or other gases may continue on some machines"],
+          ["Proportioning system (Link-25, S-ORC)", "Setting a nitrous oxide:oxygen ratio below about 1:3", "Wrong supply gas, downstream leaks, third gases (helium, carbon dioxide), high volatile dilution"],
+          ["Oxygen analyser (galvanic fuel cell or paramagnetic)", "Delivery of a hypoxic inspired mixture whatever the cause", "Disconnection, apnoea, hypoventilation; must be calibrated and alarms set"],
+          ["Vaporizer interlock", "Two agents switched on together", "Wrong agent in a vaporizer (use keyed fillers)"],
+          ["Capnography and airway pressure alarms", "Disconnection, oesophageal intubation, rebreathing, obstruction", "Hypoxic mixture until late"]
+        ]
+      }
+    },
+    {
+      "h": "Vaporizers in depth",
+      "list": [
+        "**Plenum, variable-bypass, agent-specific, out-of-circuit** design (Tec 5/7, Dräger Vapor): fresh gas splits; the fraction entering the chamber leaves fully saturated; the two streams rejoin. Output is set by the splitting ratio for a given agent.",
+        "**Temperature compensation**: evaporation cools the liquid and lowers saturated vapour pressure; a bimetallic strip or expansion element opens the chamber path as it cools. Wicks increase surface area; the metal mass acts as a heat sink.",
+        "**Flow dependence**: output is accurate across roughly 0.5-15 L/min; it falls at very high flows (incomplete saturation) and may be inaccurate at very low flows. Carrier gas composition matters slightly (nitrous oxide transiently lowers output because it dissolves in the agent).",
+        "**Pumping effect**: back-pressure from positive-pressure ventilation or the flush pushes saturated gas back into the bypass, raising output at low flows and low dial settings; prevented by long inlet tubes, baffles and check valves in modern designs.",
+        "**Wrong agent**: a vaporizer filled with an agent of higher saturated vapour pressure than intended delivers more (sevoflurane vaporizer filled with isoflurane over-delivers); lower vapour pressure delivers less. Desflurane in a variable-bypass vaporizer would boil and could produce a gross overdose. Keyed filling systems (Quik-Fil for sevoflurane, Saf-T-Fil for desflurane) prevent most errors.",
+        "**Tipping** a conventional vaporizer can spill liquid into the bypass, giving a very high output; purge at high flow with the dial on before use (follow the manufacturer).",
+        "**Desflurane vaporizer** (Tec 6, D-Vapor): sump heated to 39 °C at about 2 atmospheres, a separate vapour circuit metered into the fresh gas by a pressure-regulating valve controlled electronically, with power-failure and low-level alarms. Delivers a set volume percentage independent of ambient pressure.",
+        "**Electronic and injection vaporizers**: GE Aladin cassettes with flow sensors and computer-controlled valves; direct-injection systems on some Dräger and Maquet workstations; these allow automated end-tidal control (target-controlled volatile delivery), which helps low-flow practice."
+      ]
+    },
+    {
+      "h": "Modern workstation features you should be able to discuss",
+      "list": [
+        "**Fresh gas decoupling** (Dräger): during inspiration fresh gas is diverted to the reservoir bag, so tidal volume does not change with fresh gas flow and flushing cannot cause barotrauma; but a missing or leaking bag allows room-air entrainment, diluting oxygen and agent (risk of awareness and hypoxaemia).",
+        "**Fresh gas compensation** (GE): the ventilator measures and subtracts fresh gas contribution to keep delivered tidal volume constant.",
+        "**Ventilator types**: bellows (ascending bellows make a disconnection obvious because they do not refill; modern descending bellows have sensors and PEEP-loaded housings), piston (electrically driven, no drive gas consumption, fresh gas decoupled) and turbine ventilators with ICU-grade modes (pressure support, SIMV, PCV-VG).",
+        "**Self-tests**: automated leak and compliance tests at start-up do not test every component, and may not detect internal vaporizer leaks unless each vaporizer is turned on in turn.",
+        "**Low-flow and minimal-flow anaesthesia** need a tight circle, an accurate oxygen analyser, end-tidal agent monitoring and attention to compound A (sevoflurane) and carbon monoxide (desiccated absorbent). Fresh gas flow of 0.5-1 L/min after an initial wash-in is standard practice and saves money and greenhouse emissions.",
+        "**Gas supply resilience**: the COVID-19 surge exposed oxygen supply limits in many Indian hospitals; every theatre should know what to do in loss of pipeline oxygen (open the cylinder, disconnect the hose if contamination is suspected, reduce flows, switch to TIVA with a self-inflating bag and portable cylinder if needed)."
+      ]
+    },
+    {
+      "h": "The pre-use check",
+      "p": [
+        "The Association of Anaesthetists 'Checking Anaesthesia Equipment' guideline (2019 edition) and the ASA 2008 recommendations for pre-anaesthesia checkout share the same logic: a full check by a trained person at the start of each session, a shorter check before each case, and a check after any change of component. The check is recorded in the anaesthetic record or machine log."
+      ],
+      "list": [
+        "Self-inflating bag, oxygen source and suction available and working.",
+        "Machine power, back-up battery, service label in date.",
+        "Gas supplies: pipelines connected by a 'tug test', pressures normal; reserve cylinders present, full and turned off.",
+        "Oxygen analyser calibrated and alarms set; flowmeters move smoothly; anti-hypoxic device tested (try to set nitrous oxide without oxygen); oxygen flush works.",
+        "Vaporizers: correctly seated and locked, filled, filling ports closed; leak test each vaporizer in the on position.",
+        "Low-pressure leak test appropriate to the machine (negative pressure where an outlet check valve exists).",
+        "Breathing system: correct configuration, static leak test at about 30 cmH2O, APL valve function, unidirectional valves, two-bag test (ventilator bellows or piston against a test lung), absorbent colour and age.",
+        "Ventilator settings, disconnection and high-pressure alarms; scavenging connected and active.",
+        "Monitors switched on with alarms set; airway equipment, drugs and a back-up plan for machine failure (portable oxygen, self-inflating bag, TIVA)."
+      ]
+    },
+    {
+      "h": "Scavenging and theatre pollution",
+      "list": [
+        "**Active systems** (low-pressure, high-flow suction with an air brake and reservoir) are standard; passive systems rely on the patient's expiratory effort through wide tubing to the outside.",
+        "Interface must protect the patient from both positive pressure (relief valve) and negative pressure (negative-pressure relief / open reservoir).",
+        "**Exposure limits** differ by country: the US NIOSH recommendation is 25 ppm nitrous oxide and 2 ppm halogenated agent alone (0.5 ppm when combined with nitrous oxide); UK workplace exposure limits are 100 ppm nitrous oxide and 50 ppm isoflurane or enflurane, 10 ppm halothane. India has no specific statutory limit for anaesthetic gases, so departments usually adopt NIOSH or UK figures.",
+        "Sources of pollution: leaks at the facemask, uncuffed tubes and SGAs, filling vaporizers, high flows, poorly maintained scavenging and the recovery room. Paediatric gas inductions are a large source."
+      ]
+    },
+    {
+      "h": "Teaching and departmental angle",
+      "p": [
+        "As a faculty member you will be asked how you would ensure machine safety in a department: a written checklist on every machine, induction training for new residents on each machine model, a named consultant for equipment, preventive maintenance contracts (and the documentation the procurement committee will ask for), incident reporting for equipment failures, and periodic simulation drills of pipeline failure and crossover. Barash Ch 25 notes that critical incidents with delivery systems are most often user errors rather than equipment failures, which is a strong argument for training rather than only new machines."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked 'what is the only device that detects a crossed pipeline?', the answer is the oxygen analyser; the fail-safe valve senses pressure, not gas identity.",
+    "In a suspected crossover, turning on the cylinder is not enough: the machine still preferentially draws the higher-pressure pipeline gas until the hose is disconnected.",
+    "A nitrous oxide cylinder gauge reads 'full' until it is nearly empty: weigh it.",
+    "Desflurane vaporizers deliver a constant percentage; variable-bypass vaporizers deliver a roughly constant partial pressure. This matters at altitude (relevant for hill-station hospitals in the North-East).",
+    "Fresh gas decoupling is safer against barotrauma but a missing reservoir bag lets room air in: awareness and hypoxaemia.",
+    "Examiners like 'Why is oxygen the last flowmeter on the manifold?': so that a leak in an upstream tube loses other gases, not oxygen."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists: Checking Anaesthesia Equipment (Anaesthesia 2019)", "year": "2019", "url": "" },
+    { "name": "ASA Recommendations for Pre-Anesthesia Checkout Procedures", "year": "2008", "url": "" },
+    { "name": "Association of Anaesthetists: Recommendations for standards of monitoring during anaesthesia and recovery", "year": "2021", "url": "" }
+  ],
+  "videos": [
+    { "title": "Anaesthesia machine check (Association of Anaesthetists checklist)", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anaesthesia+machine+check+association+of+anaesthetists", "kind": "search" },
+    { "title": "Variable bypass vaporizer explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=variable+bypass+vaporizer+anaesthesia+explained", "kind": "search" },
+    { "title": "Pipeline crossover and loss of oxygen supply drill", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=anesthesia+pipeline+crossover+loss+of+oxygen+simulation", "kind": "search" }
+  ],
+  "reading": [
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 25: The Anesthesia Workstation and Delivery Systems for Inhaled Anesthetics",
+    "Miller's Anesthesia, 10th ed (2025), Ch 20: Inhaled Anesthetic Delivery Systems",
+    "Miller's Anesthesia, 10th ed (2025), Ch 70: Clinical Care in Extreme Environments: Physiology at High Altitude and in Space (anaesthetic equipment at altitude)",
+    "Dorsch and Dorsch, Understanding Anesthesia Equipment: chapters on medical gas supply, the anaesthesia machine and vaporizers",
+    "Al-Shaikh B, Stacey S. Essentials of Equipment in Anaesthesia, Critical Care and Perioperative Medicine: chapters on medical gas supply and the anaesthetic machine"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "Take me through the anaesthesia machine from the wall outlet to the common gas outlet, and tell me the safety feature at each stage.",
+      "framework": "Follow the gas: supply, connection, high/intermediate/low-pressure circuits, flowmeters, vaporizers, outlet; at each step name the hazard and the safeguard, and finish with the oxygen analyser as the final check.",
+      "answer": [
+        "Supply from liquid oxygen, cylinder manifold or concentrator to pipeline outlets at about 4 bar; non-interchangeable probes and gas-specific hoses with screw-thread connectors at the machine, plus check valves.",
+        "Reserve cylinders on pin-indexed yokes with regulators set slightly below pipeline pressure, kept closed when the pipeline is in use.",
+        "Intermediate-pressure circuit: oxygen supply-failure alarm and the shut-off valve to other gases, the oxygen flush and auxiliary outlets.",
+        "Flow-control valves and flowmeters (or electronic sensors), with oxygen entering the manifold last and a proportioning device limiting nitrous oxide to a maximum 3:1 ratio.",
+        "Back bar with interlocked, agent-specific, temperature-compensated vaporizers and keyed fillers.",
+        "Common gas outlet with non-return and pressure-relief valves, then breathing system, ventilator and scavenging.",
+        "Inspired oxygen analyser with alarms is the only device that detects a hypoxic mixture from any cause; capnography and pressure alarms catch disconnection."
+      ],
+      "pitfalls": ["Calling the fail-safe valve protection against a wrong gas", "Forgetting the oxygen flush bypasses the vaporizers and flowmeters"],
+      "followups": ["What happens if the pipeline pressure falls with the cylinder left open?", "How does a Link-25 work?", "Why is a nitrous oxide gauge misleading?"]
+    },
+    {
+      "type": "case", "difficulty": 3,
+      "q": "Twenty minutes after induction in a new operation theatre complex, the inspired oxygen reads 18% and falling despite 100% oxygen on the flowmeter, and SpO2 is 93%. What do you do?",
+      "framework": "Treat as pipeline contamination or crossover until proven otherwise: switch to an independent oxygen source, disconnect the pipeline, maintain anaesthesia and investigate.",
+      "answer": [
+        "Call for help, declare the problem, and confirm the analyser reading against the clinical picture.",
+        "Open the reserve oxygen cylinder and **disconnect the oxygen pipeline hose** from the machine, otherwise the machine keeps drawing the higher-pressure pipeline gas.",
+        "If inspired oxygen does not recover, ventilate with a self-inflating bag from a separate portable cylinder.",
+        "Maintain anaesthesia: the volatile may be diluted or the cylinder may run out, so switch to intravenous anaesthesia if needed.",
+        "Alert all theatres on the same supply, engineering and the medical gas officer; stop new inductions until the supply is checked.",
+        "Afterwards: incident report, root-cause analysis (new pipeline commissioning without gas identity testing is a classic cause), and review of commissioning procedure."
+      ],
+      "pitfalls": ["Only turning on the cylinder", "Assuming an analyser fault without excluding a gas problem"],
+      "followups": ["What tests should be done before a new pipeline is commissioned?", "How long does a full E-size oxygen cylinder last at 6 L/min?"]
+    },
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "Why does desflurane need a special vaporizer, and what happens if you use it at high altitude?",
+      "framework": "Physical properties, then the design solution, then the altitude consequence contrasted with variable-bypass vaporizers.",
+      "answer": [
+        "Boiling point 22.8 °C and saturated vapour pressure about 669 mmHg at 20 °C: in a variable-bypass vaporizer output would swing with small temperature changes and the agent could boil.",
+        "Solution: heated (39 °C), pressurised (about 2 atmospheres) sump with an electronically controlled metering valve adding vapour to the fresh gas, or an electronic cassette or injection system.",
+        "It delivers a set volume percentage. Depth of anaesthesia depends on partial pressure, so at reduced barometric pressure the same dial setting gives a lower partial pressure.",
+        "Variable-bypass vaporizers deliver roughly the same partial pressure at altitude (the percentage reading rises), so their clinical effect is similar.",
+        "Practical point: titrate to end-tidal partial pressure (or MAC corrected for barometric pressure) rather than percentage."
+      ],
+      "pitfalls": ["Saying all vaporizers under-deliver at altitude"],
+      "followups": ["What is the pumping effect?", "What happens if a sevoflurane vaporizer is filled with isoflurane?"]
+    },
+    {
+      "type": "teaching", "difficulty": 1,
+      "q": "How would you teach a first-year resident to check the anaesthesia machine?",
+      "framework": "Demonstrate, then supervised practice, then assessment, using a written checklist and simulated faults.",
+      "answer": [
+        "Start with why: delivery-system incidents are mostly user errors, and checking catches most of them.",
+        "Walk through the national checklist at the machine, explaining each step and the failure it detects.",
+        "Introduce faults deliberately (closed cylinder, loose vaporizer, leak in the circle, missing bag) and let the resident find them.",
+        "Sign-off with a direct observation tool before independent checking; repeat for each machine model in the department.",
+        "Reinforce with periodic simulation of pipeline failure and record checks in the machine log."
+      ],
+      "pitfalls": ["Relying on the machine's automated self-test alone"],
+      "followups": ["How would you audit compliance with machine checks?"]
+    },
+    {
+      "type": "admin", "difficulty": 2,
+      "q": "As head of equipment in your department, what would you put in the specification for buying ten new anaesthesia workstations?",
+      "framework": "Clinical requirements, safety features, interoperability, service and training, cost of ownership and sustainability.",
+      "answer": [
+        "Compliance with ISO 80601-2-13 and Indian regulatory approval, with documented local service support and uptime guarantee.",
+        "Ventilator with volume, pressure, pressure-support and paediatric capability; accurate low tidal volumes; PEEP.",
+        "Electronic flow with mechanical back-up, hypoxic guard, oxygen analyser, integrated agent and capnography monitoring, and automated low-flow features (end-tidal control) to cut volatile use.",
+        "Battery back-up of adequate duration, auxiliary oxygen flowmeter, self-test that includes vaporizers.",
+        "Compatibility with existing vaporizers, absorbent and monitors; data export to an electronic record.",
+        "Comprehensive maintenance contract, spare parts for at least 7-10 years, user training and a total-cost-of-ownership comparison rather than lowest purchase price alone (GFR / GeM procedures)."
+      ],
+      "pitfalls": ["Specifying a single brand", "Ignoring maintenance and training"],
+      "followups": ["How do you handle a technical committee that wants the cheapest bid?"]
+    }
+  ]
+}

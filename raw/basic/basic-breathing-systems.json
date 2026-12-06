@@ -1,0 +1,172 @@
+{
+  "id": "basic-breathing-systems",
+  "domain": "basic",
+  "order": 9,
+  "title": "Breathing systems: Mapleson classification, the circle system and carbon dioxide absorption",
+  "priority": "must",
+  "summary": "Classify breathing systems, explain why fresh gas requirements differ between spontaneous and controlled ventilation, describe the circle system and its absorbent chemistry, and recognise the hazards of each system.",
+  "highYield": [
+    "**Ideal breathing system**: delivers the intended gas mixture, removes carbon dioxide, low resistance and dead space, efficient with fresh gas, conserves heat and moisture, light, scavengeable, safe in a disconnection, and suitable for both spontaneous and controlled ventilation.",
+    "**Mapleson A** (Magill; coaxial version: Lack) is the most efficient for **spontaneous** breathing (fresh gas about equal to minute ventilation, roughly alveolar ventilation) and the least efficient for **controlled** ventilation (Barash Ch 25 quotes up to 20 L/min).",
+    "**Mapleson D, E and F** are more efficient for controlled ventilation; Barash Ch 25 gives about **2.5 times minute ventilation** to prevent rebreathing in D, E and F. The **Bain** is a coaxial Mapleson D with fresh gas in the inner tube.",
+    "**Bain hazard**: disconnection or kinking of the inner tube converts the whole outer limb into dead space; the **Pethick test** (flush with the patient end open: the bag should deflate by Venturi effect) checks the inner tube.",
+    "**Mapleson E** (Ayre's T-piece) and **F** (Jackson-Rees: T-piece with an open-tailed bag) give very low resistance and dead space and remain popular for children under about 20 kg; the bag of the F system shows breathing and allows manual ventilation and CPAP.",
+    "**Circle system** components: fresh gas inlet, inspiratory and expiratory unidirectional valves, corrugated limbs, Y-piece, APL valve, reservoir bag, absorber canister and ventilator. Rules: unidirectional valves between the patient and the bag on both limbs; fresh gas must not enter between the expiratory valve and the patient; the APL valve must not sit between the patient and the inspiratory valve.",
+    "**Soda lime** (high-moisture formulation, by weight): about 80% calcium hydroxide, 15% water, 4% sodium hydroxide, 1% potassium hydroxide; granules **4-8 mesh**; theoretical capacity about **26 L carbon dioxide per 100 g** (calcium hydroxide lime about 10 L/100 g); the reaction is chemical and exothermic, producing heat and water (Barash Ch 25).",
+    "**Ethyl violet** indicator (critical pH 10.3) turns from white to violet as the absorbent is exhausted; colour can revert after rest, so colour alone is unreliable. A rising inspired carbon dioxide on the capnograph is the real sign of exhaustion or a stuck valve.",
+    "**Absorbent hazards**: **compound A** from sevoflurane, favoured by low flows, warm and fresh strong-base absorbent; **carbon monoxide** from desflurane (and isoflurane, much less sevoflurane) on **desiccated** strong-base absorbent; fires with desiccated barium hydroxide lime and sevoflurane. Calcium hydroxide lime and lithium hydroxide absorbents avoid these reactions.",
+    "**Faults that mimic patient disease**: a stuck-open expiratory valve or exhausted absorbent gives a raised inspired carbon dioxide and baseline on the capnograph; an obstructed filter or HME mimics bronchospasm; a circle disconnection is caught by capnography and the low-pressure alarm."
+  ],
+  "deep": [
+    {
+      "h": "Mapleson classification at a glance",
+      "table": {
+        "head": ["System", "Arrangement", "Spontaneous ventilation", "Controlled ventilation", "Comment"],
+        "rows": [
+          ["A (Magill, Lack)", "Fresh gas at the bag end, APL valve at patient end", "Most efficient: fresh gas about equal to minute ventilation", "Least efficient: very high flows", "Lack is the coaxial A (expiratory gas in the inner tube); popular in UK practice for spontaneous breathing"],
+          ["B", "Fresh gas and APL valve both near patient, bag at the far end", "Inefficient", "Moderately inefficient", "Rarely used"],
+          ["C (Waters without absorber)", "As B with a short limb", "Inefficient", "Inefficient", "Used for short-term manual ventilation and transfers"],
+          ["D (Bain)", "Fresh gas at the patient end, APL valve at the bag end", "Inefficient: about 2-3 times minute ventilation", "Efficient: about 2.5 times minute ventilation per Barash, lower with careful settings", "Bain is coaxial D with fresh gas in the inner tube"],
+          ["E (Ayre's T-piece)", "Open T-piece with an expiratory limb, no bag", "Needs about 2.5-3 times minute ventilation", "Intermittent occlusion of the limb", "Very low resistance; difficult to scavenge"],
+          ["F (Jackson-Rees)", "E with an open-tailed bag", "About 2.5-3 times minute ventilation", "About 2.5 times minute ventilation", "Children; low dead space; bag movement shows breathing"]
+        ]
+      },
+      "p": [
+        "Why A is efficient in spontaneous breathing: during expiration the dead-space gas (no carbon dioxide) passes back towards the bag first, and the alveolar gas that follows is vented through the APL valve once the bag is full, provided fresh gas flow at least equals alveolar ventilation. In controlled ventilation the APL valve opens during inspiration, so fresh gas is vented and alveolar gas is pushed back to the patient. The D system is the reverse: in controlled ventilation the fresh gas pushes alveolar gas away from the patient during the expiratory pause.",
+        "The mnemonic 'All Dogs Can Bite' ranks efficiency in spontaneous breathing (A > D > C > B); for controlled ventilation 'Dogs Bite Can Ache' (D > B > C > A)."
+      ]
+    },
+    {
+      "h": "The circle system in detail",
+      "list": [
+        "**Advantages**: low fresh gas flows with economy and less pollution and greenhouse emission, conservation of heat and humidity, stable inspired concentrations once equilibrated.",
+        "**Disadvantages**: many connections and valves (leaks, valve incompetence), larger compressible volume, resistance of valves and absorbent, slow change of inspired concentration at low flows (time constant = system volume / fresh gas flow), and absorbent-related toxicity.",
+        "**Valve positions**: the optimal arrangement places the unidirectional valves close to the patient-end of the absorber housing (in practice in the machine block), fresh gas entering between absorber and inspiratory valve, APL valve and bag on the expiratory side before the absorber.",
+        "**Time constants**: Barash Ch 25 gives the worked example of an 8 L circuit with 2 L/min fresh gas: time constant 4 minutes, 95% of the new concentration after three time constants (12 minutes). Speed changes by raising fresh gas flow or over-pressuring the vaporizer briefly.",
+        "**Low-flow anaesthesia**: below 1 L/min fresh gas after wash-in; minimal flow 0.5 L/min; closed-circuit when fresh gas equals uptake. Requirements: tight system, oxygen and agent monitoring, inspired oxygen alarm set high enough, awareness that inspired oxygen falls below delivered oxygen as nitrogen and the patient's oxygen uptake accumulate.",
+        "**Paediatric use**: modern circles with small-bore tubing and accurate low tidal volume ventilators are used even in small infants; manual ventilation with T-pieces is still taught and essential for transport."
+      ]
+    },
+    {
+      "h": "Carbon dioxide absorbents",
+      "list": [
+        "**Reactions** (Barash Ch 25, paraphrased): carbon dioxide dissolves in the water film to form carbonic acid; carbonic acid reacts with sodium or potassium hydroxide to give the carbonate, water and heat; calcium hydroxide then regenerates the hydroxide and becomes calcium carbonate.",
+        "**Granule size** 4-8 mesh balances surface area against resistance; channelling along the canister wall reduces the functional capacity well below theory.",
+        "**Exhaustion**: rising inspired carbon dioxide, colour change through most of the canister, and the canister no longer warm. Change both canisters of a double system according to local policy.",
+        "**Desiccation**: high fresh gas flows left running over a weekend dry the absorbent; a dry strong-base absorbent degrades desflurane to carbon monoxide and sevoflurane can produce heat and flammable products. Turn off fresh gas when not in use and change absorbent that may have dried out.",
+        "**Compound A** (a vinyl ether) is nephrotoxic in rats; human renal injury has not been convincingly shown, but product labelling in some countries recommends fresh gas of at least 1-2 L/min with sevoflurane for longer cases. Most departments now accept lower flows with modern absorbents.",
+        "**Newer absorbents**: calcium hydroxide lime (calcium hydroxide with calcium chloride; no strong bases; about half the capacity and dearer) and lithium hydroxide based products avoid compound A and carbon monoxide."
+      ]
+    },
+    {
+      "h": "Heat and moisture, filters and dead space",
+      "list": [
+        "Dry medical gases at room temperature cause airway heat and water loss, impaired mucociliary clearance and atelectasis. Inspired gas ideally reaches the trachea at about 32-34 °C with absolute humidity of about 30 g/m3 or more (full saturation at 37 °C is 44 g/m3).",
+        "**Heat and moisture exchanger (HME)**: hygroscopic or hydrophobic material that recovers heat and water from expired gas; efficiency about 60-70% or more; adds dead space (important in small children) and resistance, and can block with secretions or nebulised drugs.",
+        "**Breathing filters**: electrostatic or pleated hydrophobic membranes; filter efficiency for bacteria and viruses is high; a filter at the patient end or at the machine end is recommended by national guidance to protect the machine between patients; combined HMEF devices are common.",
+        "**Apparatus dead space** includes the facemask or catheter mount, filter and the Y-piece distal to the point where inspiratory and expiratory gas separate. Keep it small in children."
+      ]
+    },
+    {
+      "h": "Specialist and resuscitation systems",
+      "list": [
+        "**Self-inflating bag** (Ambu type): non-rebreathing valve, reservoir bag to reach high inspired oxygen; works without gas supply; Barash Ch 25 calls it the most overlooked item in the machine check.",
+        "**Waters' to-and-fro system** with a canister at the facemask: historical, heavy, risk of inhaling alkaline dust.",
+        "**Humphrey ADE** system: a lever converts between A-type and D/E-type function for spontaneous and controlled ventilation; used in UK practice.",
+        "**Draw-over systems** (Oxford Miniature Vaporizer, EMO, Diamedica, Glostavent): low-resistance vaporizer in which the patient draws room air with supplemental oxygen; important in austere, disaster and military settings and still relevant for remote areas of the North-East when compressed gases fail."
+      ]
+    },
+    {
+      "h": "Testing and troubleshooting",
+      "list": [
+        "Circle: static leak test at about 30 cmH2O with the APL valve closed; dynamic two-bag test with a test lung to check unidirectional valves and ventilator.",
+        "Bain: Pethick test for the inner tube; check the APL valve and bag.",
+        "Rising baseline on the capnograph: exhausted absorbent, incompetent expiratory or inspiratory valve, inadequate fresh gas in a Mapleson system, or an absorbent bypass switch left open.",
+        "High airway pressure: kinked tube, blocked filter, closed APL valve in a manual system, ventilator relief valve fault, flush during inspiration in older machines.",
+        "Low inspired oxygen in low-flow anaesthesia: increase fresh gas oxygen; check for air entrainment with a missing bag in fresh-gas-decoupled machines."
+      ]
+    }
+  ],
+  "pearls": [
+    "If asked which Mapleson system is best for a spontaneously breathing adult, say A (Lack or Magill), and explain why it is the worst for controlled ventilation.",
+    "The Bain's inner tube disconnects at the machine end: do the Pethick test as part of every check where Bain circuits are used.",
+    "Colour change is a poor guide to absorbent exhaustion; inspired carbon dioxide on the capnograph is the definitive monitor.",
+    "Carbon monoxide poisoning under anaesthesia classically follows a Monday-morning first case after the machine was left on high flows over the weekend.",
+    "A blocked HME or filter can present as 'bronchospasm' with an obstructive capnograph: change the filter before giving bronchodilators."
+  ],
+  "guidelines": [
+    { "name": "Association of Anaesthetists: Checking Anaesthesia Equipment (includes breathing system and filter checks)", "year": "2019", "url": "" },
+    { "name": "Association of Anaesthetists: Guidelines on infection prevention and control in anaesthesia (breathing system filters)", "year": "2020", "url": "" }
+  ],
+  "videos": [
+    { "title": "Mapleson breathing systems explained", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=mapleson+breathing+systems+explained+anaesthesia", "kind": "search" },
+    { "title": "Circle system and soda lime", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=circle+breathing+system+soda+lime+anaesthesia", "kind": "search" },
+    { "title": "Bain circuit Pethick test", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=bain+circuit+pethick+test", "kind": "search" }
+  ],
+  "reading": [
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 25: The Anesthesia Workstation and Delivery Systems for Inhaled Anesthetics (circle system, absorbents and Mapleson circuits)",
+    "Miller's Anesthesia, 10th ed (2025), Ch 20: Inhaled Anesthetic Delivery Systems",
+    "Miller's Anesthesia, 10th ed (2025), Ch 18: Inhaled Anesthetic Uptake, Distribution, Metabolism, and Toxicity (compound A and carbon monoxide)",
+    "Dorsch and Dorsch, Understanding Anesthesia Equipment: chapters on Mapleson systems and the circle system",
+    "Mapleson WW. The elimination of rebreathing in various semi-closed anaesthetic systems. Br J Anaesth 1954"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "Classify breathing systems and explain why the Mapleson A is efficient for spontaneous breathing but not for controlled ventilation.",
+      "framework": "Classification (open, semi-open, semi-closed, closed or Mapleson A-F plus circle), then a phase-by-phase explanation of gas movement in A during spontaneous and controlled breathing.",
+      "answer": [
+        "Functional classification: systems with carbon dioxide absorption (circle) and without (Mapleson A-F, non-rebreathing systems).",
+        "Mapleson A: fresh gas enters at the bag end; APL valve at the patient end.",
+        "Spontaneous expiration: dead-space gas returns towards the bag; when the bag is full, pressure rises and alveolar gas is vented through the APL valve near the patient.",
+        "During the expiratory pause fresh gas flushes the remaining alveolar gas out through the valve, so fresh gas equal to alveolar ventilation prevents rebreathing.",
+        "Controlled ventilation: the APL valve is partly closed and opens during inspiration, so fresh gas is lost and alveolar gas is pushed back to the patient, requiring very high flows.",
+        "Hence use A (or Lack) for spontaneous breathing, D (Bain) or a circle for controlled ventilation."
+      ],
+      "pitfalls": ["Giving fresh gas figures without explaining the mechanism"],
+      "followups": ["What is the fresh gas requirement for a Bain in controlled ventilation?", "What is the Humphrey ADE system?"]
+    },
+    {
+      "type": "case", "difficulty": 2,
+      "q": "During a long laparoscopic case under a circle system, the capnograph baseline rises to 6 mmHg and end-tidal carbon dioxide climbs. What are the causes and what do you do?",
+      "framework": "Rebreathing versus increased production versus absorption from the peritoneum; check the equipment first, then the patient.",
+      "answer": [
+        "A raised baseline (inspired carbon dioxide) means rebreathing: exhausted absorbent, incompetent unidirectional valve, absorbent bypass open, or inadequate fresh gas in a non-absorber system.",
+        "Increase fresh gas flow at once to wash out carbon dioxide and buy time.",
+        "Look at the absorbent colour and temperature, check the valve discs move correctly, and change the absorbent canister if exhausted (many machines allow change during ventilation).",
+        "Rising end-tidal with a normal baseline points elsewhere: insufflated carbon dioxide absorption or subcutaneous emphysema, hypoventilation, hypermetabolic states (malignant hyperthermia, sepsis, thyroid storm).",
+        "If equipment cannot be fixed, ventilate with a self-inflating bag and change the breathing system."
+      ],
+      "pitfalls": ["Increasing minute ventilation alone without addressing rebreathing"],
+      "followups": ["What does a stuck expiratory valve do to the capnograph?", "How does soda lime absorb carbon dioxide?"]
+    },
+    {
+      "type": "viva", "difficulty": 3,
+      "q": "What is compound A, and how does absorbent choice affect the safety of low-flow sevoflurane and desflurane anaesthesia?",
+      "framework": "Chemistry, determinants, clinical relevance, mitigation; then carbon monoxide with desiccated absorbent.",
+      "answer": [
+        "Compound A is a vinyl ether formed when sevoflurane reacts with strong-base absorbents (sodium and potassium hydroxide).",
+        "Production rises with low fresh gas flow, high absorbent temperature, fresh absorbent and high sevoflurane concentration.",
+        "It is nephrotoxic in rats; human studies have not shown clinically important renal injury at usual exposures, but some labelling advises minimum flows.",
+        "Desiccated strong-base absorbent degrades desflurane (and to a lesser extent isoflurane) to carbon monoxide, and dry absorbent with sevoflurane can produce heat and fires.",
+        "Mitigation: absorbents without strong bases (calcium hydroxide lime) or lithium-based products, avoid leaving high flows running, replace absorbent suspected of drying."
+      ],
+      "pitfalls": ["Saying compound A is a proven cause of renal failure in humans"],
+      "followups": ["How would you introduce a low-flow policy in your department?"]
+    },
+    {
+      "type": "teaching", "difficulty": 1,
+      "q": "How would you teach undergraduate students the difference between a Bain circuit and a circle system in a 15-minute session?",
+      "framework": "Concrete objects, one key concept each, a check of understanding.",
+      "answer": [
+        "Bring both systems to the skills lab; let students trace the gas path with their fingers.",
+        "One key idea for the Bain: carbon dioxide is removed by washing out with fresh gas, so flow matters.",
+        "One key idea for the circle: carbon dioxide is removed chemically, so low flows are possible; show the soda lime colour change.",
+        "Demonstrate the Pethick test and a circle leak test.",
+        "Close with three quick questions and a one-page handout."
+      ],
+      "pitfalls": ["Drowning undergraduates in the full Mapleson classification"],
+      "followups": ["Which competency in the NMC CBME curriculum does this address?"]
+    }
+  ]
+}

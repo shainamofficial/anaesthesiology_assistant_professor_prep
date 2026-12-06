@@ -1,0 +1,167 @@
+{
+  "id": "basic-physics",
+  "domain": "basic",
+  "order": 11,
+  "title": "Applied physics: gases, flow, humidity, electricity, diathermy, fires and lasers",
+  "priority": "should",
+  "summary": "Apply the gas laws, flow physics and electrical principles to everyday anaesthetic equipment and hazards, with numbers you can quote and examples you can draw.",
+  "highYield": [
+    "**Gas laws**: Boyle (P1V1 = P2V2 at constant temperature: cylinder contents, bellows, expansion of gas spaces at altitude), Charles (V proportional to T at constant pressure), Gay-Lussac (P proportional to T at constant volume: cylinders heat in sunlight), and the universal gas law PV = nRT. **Dalton**: total pressure equals the sum of partial pressures. **Henry**: dissolved gas is proportional to its partial pressure (dissolved oxygen 0.023 mL/dL/kPa, roughly 0.003 mL/dL/mmHg).",
+    "**Critical temperature**: the temperature above which a gas cannot be liquefied by pressure alone (oxygen about -118 °C; nitrous oxide 36.5 °C; carbon dioxide 31 °C). **Pseudo-critical temperature** of Entonox is about -5.5 °C at cylinder pressure (about -30 °C in the pipeline); below it the mixture separates and an oxygen-poor, nitrous-oxide-rich mixture may be delivered last.",
+    "**Laminar flow** (Hagen-Poiseuille): flow proportional to pressure gradient and the **fourth power of radius**, inversely to viscosity and length. Halving the radius increases resistance 16-fold. **Turbulent flow**: flow proportional to the square root of the pressure gradient, depends on **density**, not viscosity.",
+    "**Reynolds number** = (density x velocity x diameter) / viscosity: flow is generally laminar below about 2,000 in long straight tubes, and becomes turbulent at lower values at bends, branches and orifices (Benumof and Hagberg Ch 4). **Heliox** (70:30 or 79:21) has a much lower density than air, so it lowers Reynolds number and resistance where flow is turbulent: upper airway obstruction, not distal small-airway disease.",
+    "**Bernoulli and Venturi**: at a constriction velocity rises and pressure falls; entrainment of air in fixed-performance (Venturi) oxygen masks, nebulisers, jet ventilation and the Pethick test of the Bain circuit. The **Coanda effect** explains preferential flow along one wall after a bifurcation.",
+    "**Humidity**: absolute (g/m3) versus relative (%); saturated air at 37 °C holds about 44 g/m3 (saturated vapour pressure of water 47 mmHg, 6.3 kPa); at 20 °C about 17 g/m3. **Latent heat of vaporisation** cools vaporizers and patients; evaporation from open body cavities is a major intraoperative heat loss.",
+    "**Laplace's law**: for a sphere P = 2T/r (alveoli, surfactant); for a cylinder P = T/r (blood vessels, the dilated left ventricle needs more wall tension for the same pressure).",
+    "**Electrical hazards** (Barash Ch 5): perception threshold about 1 mA at the skin; 'let-go' current 10-20 mA; ventricular fibrillation with about 100 mA across the skin but only about **100 microamperes (0.1 mA)** applied directly to the myocardium (**microshock**) via a saline-filled catheter or pacing wire. Equipment classes: Class I (earthed casing), Class II (double insulation), Class III (safety extra-low voltage); patient-applied parts: type B, BF (floating) and **CF** (cardiac, leakage current limits about 10 microamperes in normal condition).",
+    "**Isolated power** and line isolation monitors (alarm at 5 mA hazard current in newer, 2 mA in older systems) protect against macroshock from a first fault; earth leakage circuit breakers (residual current devices) cut power when live and neutral currents differ (commonly 30 mA in Indian building wiring). Mains supply in India is 230 V, 50 Hz.",
+    "**Fire triad**: oxidiser (oxygen, nitrous oxide), fuel (drapes, alcohol preps, tubes, hair, gut gases) and ignition (diathermy, laser, fibreoptic light source). Barash Ch 5: on-patient fires during head and neck surgery under sedation with open oxygen are the commonest scenario; stop supplemental oxygen or keep FiO2 at or below about 30%, let alcohol preparations dry, use bipolar diathermy, and have a fire protocol."
+  ],
+  "deep": [
+    {
+      "h": "Gases and vapours in the theatre",
+      "list": [
+        "**Vapour versus gas**: a vapour is a substance below its critical temperature; it has a saturated vapour pressure that depends only on temperature (basis of vaporizer design).",
+        "**Cylinders**: an oxygen cylinder obeys Boyle's law, so pressure indicates contents (a size E cylinder at 137 bar holds about 680 L in UK specifications; capacities differ by manufacturer and country). Nitrous oxide is a liquid in the cylinder with filling ratio about 0.67-0.75 in temperate and tropical climates respectively: weigh it.",
+        "**Adiabatic changes**: rapid compression heats gas (fires when cylinder valves are opened quickly with grease or oil present: never lubricate valves); rapid expansion cools it (frosting of nitrous oxide cylinders at high flows).",
+        "**Diffusion and solubility**: Graham's law (rate inversely proportional to the square root of molecular weight) and Fick's law (flux proportional to area, concentration gradient and solubility, inversely to thickness). Nitrous oxide is about 30-35 times more soluble in blood than nitrogen, so it enters closed gas spaces faster than nitrogen leaves; Barash Ch 18 notes that 75% nitrous oxide can double a pneumothorax within about 10 minutes.",
+        "**Osmosis**: osmolarity (per litre of solution) versus osmolality (per kg of water); colligative properties (freezing point depression is how osmometers measure osmolality)."
+      ]
+    },
+    {
+      "h": "Flow, resistance and the airway",
+      "list": [
+        "**Practical consequences of Hagen-Poiseuille**: a 6 mm tube has about 1.8 times the resistance of a 7 mm tube under laminar flow; airway oedema in infants has a disproportionate effect (1 mm of oedema in a 4 mm airway raises resistance about 16-fold laminar, more if turbulent); wide-bore short cannulas give fastest infusion (14G versus 18G; length matters as well as gauge).",
+        "**Flowmeters**: at low flow through the narrow bottom of a Thorpe tube flow is laminar and viscosity matters; at high flow at the wider top the annular orifice acts like an orifice and density matters. Hence a flowmeter calibrated for one gas misreads another, and density changes at altitude cause flowmeter under-reading (Miller Ch 70 quotes errors up to about 21% in floating-bobbin meters).",
+        "**Pneumotachograph**: measures the pressure drop across a fixed laminar resistance; **hot-wire anemometers** measure cooling of a heated wire; **variable orifice** sensors in ventilators; **ultrasonic** flowmeters use transit-time differences.",
+        "**Work of breathing through tubes and circuits**: valves, HMEs and narrow tubes add resistive work, important in spontaneously breathing infants and in weaning.",
+        "**Heliox**: density of helium about one-seventh that of air; useful for upper airway obstruction and post-extubation stridor as a temporising measure; reduces maximum deliverable FiO2; flowmeters need correction."
+      ]
+    },
+    {
+      "h": "Electricity and patient safety",
+      "list": [
+        "**Ohm's law**: V = IR; power = VI = I squared R. What harms tissue is current density and duration, frequency (50-60 Hz is most dangerous for fibrillation; above about 100 kHz, as in diathermy, current does not depolarise excitable tissue and only heats).",
+        "**Macroshock and microshock**: macroshock flows through intact skin from one limb to another; microshock is a tiny current delivered close to the heart through a low-resistance path such as a central line or pacing wire.",
+        "**Protective measures**: earthing, isolated power (isolation transformer with line isolation monitor), residual current devices, equipotential earthing in cardiac theatres, CF-rated equipment for intracardiac use, regular electrical safety testing (biomedical engineering logs).",
+        "**Capacitance and induction**: leakage current can flow through capacitive coupling even without a fault; the reason microshock limits are so strict.",
+        "**Defibrillation**: stored energy E = 0.5 CV squared; biphasic waveforms achieve defibrillation at lower energies; inductor shapes the waveform."
+      ]
+    },
+    {
+      "h": "Surgical diathermy (electrosurgery)",
+      "list": [
+        "High-frequency current (about 0.3-3 MHz) concentrated at a small active electrode heats tissue; the large return plate spreads current to keep current density low.",
+        "**Monopolar**: cutting (continuous sine wave) and coagulation (interrupted, higher-voltage bursts); return-plate burns occur with partial detachment, poor contact or plate over bony prominences or implants.",
+        "**Bipolar**: current flows only between the forceps tips; no return plate; preferred with pacemakers, ICDs, deep brain stimulators and in fire-risk situations.",
+        "**Interference**: oversensing by pacemakers and ICDs (inhibition or inappropriate shocks), ECG artefact, pulse oximeter and processed EEG interference; manage with bipolar diathermy, short bursts, plate positioning so the current path avoids the device, and device reprogramming or magnet use according to the device plan.",
+        "**Capacitive coupling and insulation failure** in laparoscopy can burn bowel out of the field of view."
+      ]
+    },
+    {
+      "h": "Fires and lasers",
+      "list": [
+        "**Airway fire**: tracheal tube or SGA ignited by laser or diathermy in an oxygen-enriched environment. Immediate response: stop ventilation and oxygen, remove the tube, pour saline into the airway, re-establish ventilation with air, then bronchoscopy to assess injury and re-intubate.",
+        "**On-patient fire**: stop gas flow, remove burning material, extinguish with saline or water or a carbon dioxide extinguisher, care for the patient, evacuate if necessary. Barash Ch 5: an air-oxygen ratio of at least about 7:1 is needed around an open oxygen source to keep local oxygen at or below 30%; a nasal cannula at 2 L/min delivers 100% oxygen at its tip.",
+        "**Laser**: Light Amplification by Stimulated Emission of Radiation: monochromatic, coherent, collimated. Carbon dioxide laser (10,600 nm, absorbed by water, superficial, used in laryngeal surgery), Nd:YAG (1,064 nm, deep penetration, tracheobronchial tumours), KTP (532 nm), diode lasers.",
+        "**Laser safety**: designated laser safety officer, warning signs, wavelength-specific eye protection for staff and patient, laser-resistant tubes (metal or wrapped, cuff filled with saline coloured with methylene blue), lowest FiO2 compatible with saturation, avoid nitrous oxide, wet swabs around the field.",
+        "**Smoke plume**: contains particulates and viral DNA; use smoke evacuation."
+      ]
+    },
+    {
+      "h": "Heat, temperature and measurement",
+      "list": [
+        "**Heat loss**: radiation (about 40-60%), convection, evaporation (including from wounds and respiratory tract) and conduction.",
+        "**Thermometers**: thermistors (resistance changes non-linearly with temperature, small and fast), thermocouples (Seebeck effect: voltage at junction of two dissimilar metals), infrared tympanic thermometers, liquid crystal strips (poor correlation with core).",
+        "**Specific heat capacity**: energy needed to raise 1 kg by 1 K; warming 1 L of fluid from 20 to 37 °C takes about 70 kJ, which a patient would otherwise lose from body heat; justifies fluid warmers in large-volume resuscitation.",
+        "**SI units and measurement concepts**: accuracy versus precision, drift, hysteresis, zero and gain calibration; Bland-Altman analysis for agreement studies (a common thesis design question)."
+      ]
+    },
+    {
+      "h": "Why physics matters for a faculty candidate",
+      "p": [
+        "Physics is examined in the MD Anaesthesiology curriculum and is usually taught poorly. A strong answer links each principle to a clinical decision (a cannula's flow, why heliox helps stridor, why a nitrous oxide cylinder gauge misleads, why fires happen in head and neck surgery). As a teacher you can offer a physics-through-equipment module, run in the skills lab with real devices, and an annual electrical and fire safety drill with biomedical engineering."
+      ]
+    }
+  ],
+  "pearls": [
+    "Turbulent flow depends on density, laminar flow on viscosity: that one sentence answers heliox, flowmeter calibration and altitude errors.",
+    "Microshock needs a direct path to the heart: about 100 microamperes can cause VF, a current nobody would feel.",
+    "Diathermy at radiofrequency heats tissue without causing fibrillation because the frequency is too high to depolarise membranes.",
+    "Entonox separates below its pseudo-critical temperature: store cylinders horizontally above about 10 °C and invert them before use if cold.",
+    "In airway fire, stop gas flow and remove the tube first; saline second; then re-establish the airway."
+  ],
+  "guidelines": [
+    { "name": "ASA Practice Advisory for the Prevention and Management of Operating Room Fires", "year": "2013 (with 2023 ASA guideline update on OR fires)", "url": "" },
+    { "name": "IEC 60601-1: Medical electrical equipment, general requirements for basic safety and essential performance", "year": "current edition", "url": "" }
+  ],
+  "videos": [
+    { "title": "Laminar and turbulent flow, Reynolds number in anaesthesia", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=laminar+turbulent+flow+reynolds+number+anaesthesia+physics", "kind": "search" },
+    { "title": "Electrical safety in the operating room: microshock and macroshock", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=microshock+macroshock+operating+room+electrical+safety", "kind": "search" },
+    { "title": "Airway fire management simulation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=airway+fire+operating+room+simulation", "kind": "search" }
+  ],
+  "reading": [
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 5: Electrical Safety and Fires in the Operating Room",
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 18: Inhaled Anesthetics (gas laws, partial pressure and solubility)",
+    "Benumof and Hagberg's Airway Management, 3rd ed (2013), Ch 4: Physics and Modeling of the Airway",
+    "Miller's Anesthesia, 10th ed (2025), Ch 20: Inhaled Anesthetic Delivery Systems",
+    "Miller's Anesthesia, 10th ed (2025), Ch 70: Clinical Care in Extreme Environments: Physiology at High Altitude and in Space",
+    "Davis PD, Kenny GNC. Basic Physics and Measurement in Anaesthesia; Cross ME, Plunkett EVE. Physics, Pharmacology and Physiology for Anaesthetists"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "Why does heliox help a patient with upper airway obstruction but not a patient with severe asthma?",
+      "framework": "Laminar versus turbulent flow, Reynolds number, sites of turbulent flow, then practical limits.",
+      "answer": [
+        "Laminar flow resistance depends on viscosity and the fourth power of radius; turbulent flow depends on gas density.",
+        "Turbulent flow occurs at high Reynolds number, which is high at the larynx, trachea and around obstructions where velocity and diameter are large.",
+        "Helium has a much lower density than nitrogen, so heliox lowers Reynolds number and resistance where flow is turbulent: upper airway obstruction and stridor.",
+        "In small airways flow is mainly laminar, where viscosity dominates; helium's viscosity is similar to air, so benefit in asthma is limited.",
+        "Heliox is temporising, limits FiO2 to 21-30% and confuses flowmeters calibrated for oxygen."
+      ],
+      "pitfalls": ["Saying helium is less viscous"],
+      "followups": ["What is the Reynolds number?", "What else causes turbulence in a tube?"]
+    },
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "What is microshock, and how is the patient in the cardiac theatre protected from it?",
+      "framework": "Definition and thresholds, the path, protective design and practice.",
+      "answer": [
+        "Microshock: small currents delivered directly to the myocardium through a low-resistance path such as a pacing wire or saline-filled central catheter.",
+        "About 100 microamperes can cause ventricular fibrillation by this route, compared with about 100 mA through intact skin; perception threshold is about 1 mA, so staff do not feel it.",
+        "Protection: CF-rated equipment with very low leakage current limits, equipotential earthing, isolated power supplies, regular safety testing.",
+        "Practice: do not touch exposed pacing wires and the patient or equipment simultaneously, insulate wire ends, use battery-powered devices where possible."
+      ],
+      "pitfalls": ["Confusing microshock with diathermy burns"],
+      "followups": ["What is a line isolation monitor?", "What do the classes and types of equipment mean?"]
+    },
+    {
+      "type": "case", "difficulty": 3,
+      "q": "During a tracheostomy under general anaesthesia, the surgeon uses monopolar diathermy to enter the trachea and you see a flash in the neck. What do you do?",
+      "framework": "Airway fire protocol, then prevention and reporting.",
+      "answer": [
+        "Shout 'fire', stop ventilation and disconnect the oxygen source, and ask the surgeon to stop.",
+        "Remove the tracheal tube and any burning material; pour saline into the airway and wound.",
+        "Re-establish the airway (mask, re-intubation or insertion of the tracheostomy tube) with air or the lowest FiO2 tolerable.",
+        "Inspect the airway by bronchoscopy for burns and debris; consider steroids and ICU care; document and report.",
+        "Prevention next time: reduce FiO2 to 30% or less several minutes before entering the trachea, avoid nitrous oxide, use cold steel to open the trachea, communicate before diathermy."
+      ],
+      "pitfalls": ["Keeping the tube in and continuing to ventilate with oxygen"],
+      "followups": ["What are the elements of the fire triad?", "How do laser tubes differ?"]
+    },
+    {
+      "type": "teaching", "difficulty": 1,
+      "q": "Residents find physics boring. How would you teach it?",
+      "framework": "Relevance, active learning, equipment-based teaching, assessment.",
+      "answer": [
+        "Start every session from a clinical problem: 'why does this cannula flow faster?', 'why did this monitor alarm?'.",
+        "Teach in the skills lab with real devices: flowmeters, vaporizers, diathermy unit, oxygen analysers.",
+        "Use short demonstrations (Venturi masks, Pethick test, fast-flush test) and quick drawing practice for viva answers.",
+        "Weekly 10-minute physics question in the morning meeting, and assessment with structured viva questions."
+      ],
+      "pitfalls": ["Teaching equations without clinical use"],
+      "followups": ["How would you evaluate the teaching?"]
+    }
+  ]
+}

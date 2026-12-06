@@ -1,0 +1,194 @@
+{
+  "id": "basic-monitoring",
+  "domain": "basic",
+  "order": 10,
+  "title": "Monitoring principles: oximetry, capnography, blood pressure, temperature, depth of anaesthesia and neuromuscular function",
+  "priority": "must",
+  "summary": "Explain how each standard monitor works, where it fails and what it cannot tell you, set out minimum monitoring standards, and interpret the classic traces examiners show.",
+  "highYield": [
+    "**Minimum monitoring** for every anaesthetic (ASA standards and the Association of Anaesthetists 2021 recommendations): continuous presence of a trained anaesthetist, pulse oximetry, NIBP, ECG, inspired oxygen, airway pressure and disconnection alarms, **waveform capnography** (also for moderate or deep sedation), vapour analysis when volatiles are used, temperature where change is anticipated, and **quantitative neuromuscular monitoring** whenever a neuromuscular blocker is given; processed EEG with TIVA and neuromuscular block.",
+    "**Pulse oximetry**: red (660 nm) and near-infrared (940 nm) LEDs; the ratio of pulsatile absorbances is mapped to saturation by an empirical calibration curve from volunteers (Beer-Lambert law plus plethysmography). Accuracy about plus or minus 2-3% between 70 and 100% (Barash Ch 26).",
+    "Pulse oximeters measure **functional** saturation; co-oximeters measure **fractional** saturation. Methaemoglobin drives SpO2 towards about 85%; carboxyhaemoglobin reads falsely high (Barash Ch 26 cites SpO2 of 90% at 70% COHb). Dyes (methylene blue more than indocyanine green or indigo carmine), nail polish, motion, low perfusion and ambient light cause error; skin pigmentation leads to **overestimation** at low saturations, a recognised equity issue.",
+    "**Capnography**: infrared absorption at about 4.3 micrometres; mainstream or sidestream (sampling about 50-200 mL/min, transit delay, water trap). Phase I inspiratory baseline, II expiratory upstroke, III alveolar plateau, 0 inspiratory downstroke; the alpha angle widens with obstruction.",
+    "Normal **PaCO2-EtCO2 gradient** is about 2-5 mmHg; it widens with increased alveolar dead space (low cardiac output, pulmonary embolism, hypovolaemia, high PEEP, age, COPD). In cardiac arrest an EtCO2 below 10 mmHg after 20 minutes of good CPR is a poor sign, and an abrupt rise suggests ROSC.",
+    "**Invasive arterial pressure** depends on the natural frequency and damping of the fluid-filled system; the arterial waveform contains frequencies of roughly 1-30 Hz (Barash Ch 26). Use stiff, short, narrow tubing without bubbles; the **fast-flush (square-wave) test** shows under-damping (overshoot, exaggerated systolic) or over-damping (blunted trace, falsely low systolic, mean preserved). Optimal damping coefficient is about 0.64.",
+    "**Oscillometric NIBP**: maximal oscillation occurs at **mean** arterial pressure (the most accurate value); systolic and diastolic are derived by manufacturer algorithms. Cuff bladder width about 40% of arm circumference (length about 80%); a small cuff over-reads.",
+    "**Temperature**: core sites are pulmonary artery, distal oesophagus, nasopharynx and tympanic membrane; bladder and rectal lag; liquid crystal skin strips correlate poorly (Barash Ch 26). Redistribution causes a fall of about 1-1.5 °C in the first hour of anaesthesia.",
+    "**Processed EEG**: BIS target about 40-60 (SedLine PSi 25-50); burst suppression indicates excess depth; values are unreliable with ketamine, nitrous oxide, xenon, neuromuscular activity (EMG) and in infants. Processed EEG has not been shown superior to end-tidal agent monitoring with alarms for preventing awareness (B-Unaware, BAG-RECALL), but it is recommended for TIVA with neuromuscular block (NAP5).",
+    "**Neuromuscular monitoring**: train-of-four at 2 Hz; adequate recovery is a **TOF ratio of 0.9 or more** measured quantitatively (acceleromyography, electromyography or kinemyography) at the adductor pollicis; subjective assessment of fade cannot detect ratios above about 0.4. The 2023 ASA and 2023 ESAIC guidelines recommend quantitative monitoring whenever a neuromuscular blocker is used."
+  ],
+  "deep": [
+    {
+      "h": "A framework for any monitor",
+      "list": [
+        "**Principle**: the physical or chemical basis of measurement.",
+        "**Calibration and accuracy**: reference standard, bias and limits of agreement (Bland-Altman), not correlation.",
+        "**Response time and sampling**: averaging time in oximeters, sidestream delay, NIBP cycle time.",
+        "**Artefacts and failure modes**: what makes it lie.",
+        "**What it cannot tell you**: a normal SpO2 does not mean adequate ventilation (desaturation is a late sign of apnoea, especially with supplemental oxygen); normal MAP does not mean adequate flow.",
+        "**Alarm philosophy**: alarms set and audible, avoid alarm fatigue, escalate.",
+        "**Evidence**: few monitors have randomised outcome data (pulse oximetry trials showed fewer hypoxaemic episodes but no mortality difference); adoption rests on physiology, closed-claims data and patient safety logic."
+      ]
+    },
+    {
+      "h": "Capnography traces to recognise",
+      "table": {
+        "head": ["Trace", "Meaning", "Action"],
+        "rows": [
+          ["Flat line after intubation", "Oesophageal intubation, disconnection, total obstruction, cardiac arrest, analyser failure", "'No trace = wrong place' (PUMA, DAS): remove the tube unless there is sustained exhaled carbon dioxide"],
+          ["Sloping plateau ('shark fin')", "Expiratory obstruction: bronchospasm, COPD, kinked tube, blocked filter", "Check equipment, then treat bronchospasm"],
+          ["Raised baseline", "Rebreathing: exhausted absorbent, faulty valve, inadequate fresh gas in Mapleson system", "Increase flow, check valves and absorbent"],
+          ["Cleft in plateau ('curare cleft')", "Spontaneous respiratory effort during controlled ventilation", "Assess depth and neuromuscular block"],
+          ["Sudden fall in EtCO2 with stable ventilation", "Fall in cardiac output, pulmonary or air embolism, circuit leak", "Check circulation; consider embolism"],
+          ["Gradual rise in EtCO2", "Hypoventilation, absorption of insufflated carbon dioxide, rising metabolism (sepsis, malignant hyperthermia), tourniquet release", "Treat the cause; in malignant hyperthermia follow the crisis protocol"],
+          ["Cardiogenic oscillations", "Heart beats transmitted to small expiratory flows at low respiratory rates", "Normal phenomenon"]
+        ]
+      }
+    },
+    {
+      "h": "Invasive and advanced haemodynamic monitoring",
+      "list": [
+        "**Arterial cannulation**: radial preferred; Barash Ch 26 notes the modified Allen test has poor predictive value and is no longer considered essential. Complications: thrombosis, distal embolism, haematoma, infection, inadvertent intra-arterial injection, nerve injury (brachial), pseudoaneurysm.",
+        "**Transducer set-up**: zero to atmosphere at the level of the phlebostatic axis (fourth intercostal space, mid-axillary line); in the sitting neurosurgical patient also consider the external auditory meatus for cerebral perfusion pressure.",
+        "**Waveform information**: rate of upstroke (contractility, roughly), dicrotic notch, area under the systolic curve (stroke volume), respiratory variation (pulse pressure variation above about 12-13% suggests fluid responsiveness only under strict conditions: controlled ventilation with tidal volume about 8 mL/kg, sinus rhythm, closed chest).",
+        "**Central venous pressure**: a poor predictor of fluid responsiveness; trend and waveform (a, c, v waves; cannon a waves in atrioventricular dissociation; large v waves in tricuspid regurgitation) still useful; central venous oxygen saturation for oxygen delivery-demand balance.",
+        "**Pulmonary artery catheter**: thermodilution cardiac output remains the clinical reference (Barash Ch 26); outcome benefit unproven in general populations; reserve for selected cardiac surgery, pulmonary hypertension and complex shock.",
+        "**Less invasive cardiac output**: pulse contour analysis (calibrated or uncalibrated), oesophageal Doppler, bioreactance, transthoracic and transoesophageal echocardiography; accuracy falls with arrhythmias, vasoplegia, aortic regurgitation and changing vascular tone."
+      ]
+    },
+    {
+      "h": "Neuromuscular monitoring in practice",
+      "list": [
+        "**Patterns of stimulation**: single twitch (0.1 Hz), train-of-four (four stimuli at 2 Hz), double-burst stimulation (two short tetanic bursts 750 ms apart, easier to detect fade by feel than TOF), tetanus (50 Hz for 5 seconds) and post-tetanic count (deep block).",
+        "**Sites**: ulnar nerve with adductor pollicis is the reference for recovery; the orbicularis oculi and corrugator supercilii recover earlier and better reflect laryngeal and diaphragmatic block (so they overestimate recovery at the hand).",
+        "**Depth of block** by count: intense (no post-tetanic response), deep (post-tetanic count of 1 or more, TOF count 0), moderate (TOF count 1-3), shallow (TOF count 4 with fade), recovered (TOF ratio 0.9 or more).",
+        "**Residual block** after non-depolarising relaxants remains common without quantitative monitoring; it is associated with hypoxaemia, aspiration, airway obstruction and postoperative pulmonary complications.",
+        "**Acceleromyography** needs baseline calibration (it can read a TOF ratio above 1.0 before block; normalise to the baseline) and a free-moving thumb; **electromyography** works with arms tucked and needs no free movement."
+      ]
+    },
+    {
+      "h": "Depth of anaesthesia monitoring",
+      "list": [
+        "**Raw EEG** under anaesthesia: increasing frontal alpha (8-12 Hz) and slow-delta (0.1-4 Hz) oscillations with propofol and volatiles; burst suppression at excessive depth; this physiological reading is increasingly taught alongside indices.",
+        "**Indices**: BIS (0-100, combines beta ratio, SynchFastSlow and burst suppression), entropy (state and response entropy; difference suggests EMG or nociception), PSi (SedLine), Narcotrend, and spectral edge frequency.",
+        "**Limitations**: lag of 15-30 seconds or more; misleading with ketamine and nitrous oxide; EMG and electrocautery artefact; values are not interchangeable between devices; in children under about one year the algorithms are not validated.",
+        "**Awareness prevention**: end-tidal anaesthetic concentration with an alarm at about 0.7 MAC is as effective as BIS in volatile anaesthesia; with TIVA, processed EEG is recommended when neuromuscular block is used (NAP5, Association of Anaesthetists and SIVA 2018).",
+        "**Elderly**: avoiding burst suppression has been hypothesised to reduce delirium; the ENGAGES trial (2019) did not show a reduction in delirium with EEG-guided anaesthesia, though it reduced volatile use and burst suppression."
+      ]
+    },
+    {
+      "h": "Temperature and other monitors",
+      "list": [
+        "**Phases of perioperative hypothermia**: redistribution (first hour), linear heat loss (radiation is the largest component, then convection, evaporation and conduction), then plateau as thermoregulatory vasoconstriction returns.",
+        "Mild hypothermia increases wound infection, blood loss and transfusion, myocardial events, drug duration and length of stay; forced-air warming plus warmed fluids are standard; monitor core temperature for cases over 30 minutes (NICE CG65 principle).",
+        "**Inspired oxygen** analysers: galvanic fuel cell (slow, consumable, oxygen-specific), paramagnetic (fast, breath-by-breath; oxygen is attracted into a magnetic field), polarographic (Clark electrode, used in blood gas machines).",
+        "**Agent analysis**: infrared absorption at specific wavelengths for each agent; older single-wavelength devices could not distinguish agents; Raman and mass spectrometry are historical.",
+        "**Urine output**, **near-infrared spectroscopy** (regional cerebral oxygen saturation), **evoked potentials** and **ICP** monitoring are covered in the neuroanaesthesia and cardiac topics."
+      ]
+    },
+    {
+      "h": "Departmental and Indian perspective",
+      "p": [
+        "A faculty candidate should be able to argue for minimum monitoring in every location where anaesthesia or sedation is given, including endoscopy, MRI, cath labs and peripheral hospitals. Practical issues in India include capnography availability outside the main theatres, shared monitors in recovery, maintenance contracts for older monitors and quantitative neuromuscular monitors that are often not purchased. A business case can point to residual block and unrecognised oesophageal intubation as preventable harm, and to the Lifebox oximetry experience as evidence that low-cost devices can be made universal."
+      ]
+    }
+  ],
+  "pearls": [
+    "SpO2 is a measure of oxygenation, not ventilation: with supplemental oxygen, a patient can be apnoeic for minutes before it falls.",
+    "With methaemoglobinaemia (after prilocaine, benzocaine, dapsone or nitrates), SpO2 settles near 85% regardless of true saturation; send a co-oximetry sample.",
+    "Over-damped arterial traces under-read systolic and over-read diastolic, but the mean is preserved: do the fast-flush test before acting on a strange number.",
+    "Subjective TOF assessment cannot detect fade above a ratio of about 0.4; 'four good twitches' is not recovery.",
+    "End-tidal agent monitoring with alarms is as good as BIS for preventing awareness in volatile anaesthesia; BIS matters most in TIVA with paralysis."
+  ],
+  "guidelines": [
+    { "name": "ASA Standards for Basic Anesthetic Monitoring", "year": "2020 (last affirmed)", "url": "" },
+    { "name": "Association of Anaesthetists: Recommendations for standards of monitoring during anaesthesia and recovery (Anaesthesia 2021)", "year": "2021", "url": "" },
+    { "name": "ASA Practice Guidelines for Monitoring and Antagonism of Neuromuscular Blockade", "year": "2023", "url": "" },
+    { "name": "ESAIC guidelines on peri-operative management of neuromuscular block", "year": "2023", "url": "" }
+  ],
+  "videos": [
+    { "title": "Capnography waveforms interpretation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=capnography+waveform+interpretation+anaesthesia", "kind": "search" },
+    { "title": "Arterial line fast flush test and damping", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=arterial+line+fast+flush+test+damping", "kind": "search" },
+    { "title": "Quantitative neuromuscular monitoring", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=quantitative+neuromuscular+monitoring+train+of+four+ratio", "kind": "search" }
+  ],
+  "reading": [
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 26: Commonly Used Monitoring Techniques",
+    "Miller's Anesthesia, 10th ed (2025), Ch 32: Cardiovascular Monitoring",
+    "Miller's Anesthesia, 10th ed (2025), Ch 36: Monitoring the Brain's Response to Anesthesia and Surgery",
+    "Miller's Anesthesia, 10th ed (2025), Ch 37: Respiratory Monitoring",
+    "Miller's Anesthesia, 10th ed (2025), Ch 39: Neuromuscular Monitoring",
+    "Benumof and Hagberg's Airway Management, 3rd ed (2013), Ch 32: Confirmation of Endotracheal Intubation, and Ch 49: Monitoring the Airway and Pulmonary Function"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "How does a pulse oximeter work, and when will it mislead you?",
+      "framework": "Principle, then sources of error grouped as patient, haemoglobin, signal and device, then what it cannot tell you.",
+      "answer": [
+        "Two LEDs at 660 and 940 nm; oxyhaemoglobin absorbs more infrared and deoxyhaemoglobin more red light.",
+        "Plethysmography isolates the pulsatile (arterial) component; the ratio of ratios is converted to SpO2 by a calibration curve from healthy volunteers.",
+        "Measures functional saturation; accuracy about plus or minus 2-3% above 70%.",
+        "Errors from dyshaemoglobins (carboxyhaemoglobin falsely high, methaemoglobin towards 85%), dyes, nail polish, motion, low perfusion, venous pulsation, ambient light and electrocautery.",
+        "Darker skin pigmentation causes overestimation at low saturations, leading to occult hypoxaemia.",
+        "It does not measure ventilation, oxygen content or delivery; desaturation is a late sign of apnoea."
+      ],
+      "pitfalls": ["Saying it measures fractional saturation", "Ignoring the skin pigmentation bias"],
+      "followups": ["What is the difference between functional and fractional saturation?", "How does a co-oximeter differ?"]
+    },
+    {
+      "type": "case", "difficulty": 2,
+      "q": "After intubation, you see a small capnograph trace for three breaths that then disappears. Breath sounds are present bilaterally. What do you do?",
+      "framework": "Apply PUMA sustained exhaled carbon dioxide criteria; default to removing the tube unless an alternative is proven immediately.",
+      "answer": [
+        "Treat as oesophageal intubation until proven otherwise; carbon dioxide from gastric insufflation can give a few small breaths.",
+        "Check the circuit and sampling line quickly, but do not let examination of the chest reassure you.",
+        "If sustained exhaled carbon dioxide (at least seven breaths, consistent amplitude more than 1 kPa above baseline) is not present, remove the tube and oxygenate by facemask or SGA.",
+        "Exceptions: cardiac arrest with absent flow; even then use videolaryngoscopy or a scope to confirm placement.",
+        "Re-intubate with a videolaryngoscope and confirm with both waveform capnography and direct sight of the tube passing the cords."
+      ],
+      "pitfalls": ["Relying on auscultation or chest movement"],
+      "followups": ["What are the PUMA criteria?", "What does a flat trace mean during CPR?"]
+    },
+    {
+      "type": "viva", "difficulty": 3,
+      "q": "Explain natural frequency and damping in an invasive arterial pressure system and how you would check them at the bedside.",
+      "framework": "Second-order system physics, effect on waveform, fast-flush test, practical fixes.",
+      "answer": [
+        "The catheter-tubing-transducer system behaves like a spring-mass system with a natural frequency and a damping coefficient.",
+        "The arterial pulse contains harmonics up to about 30 Hz; the system's natural frequency must be well above the important harmonics to avoid resonance.",
+        "Under-damping causes overshoot (falsely high systolic, low diastolic); over-damping blunts the trace (low systolic, high diastolic); mean pressure is relatively preserved.",
+        "Fast-flush test: a square wave followed by oscillations; one to two oscillations before returning to baseline suggests optimal damping (about 0.6-0.7).",
+        "Improve fidelity with short, stiff, wide-bore tubing, no air bubbles or clots, minimal stopcocks; resonance-overdamping devices can be added."
+      ],
+      "pitfalls": ["Confusing zeroing with calibration or damping"],
+      "followups": ["Where do you zero the transducer in a sitting craniotomy?"]
+    },
+    {
+      "type": "opinion", "difficulty": 2,
+      "q": "Should quantitative neuromuscular monitoring be mandatory in your department?",
+      "framework": "Evidence of harm from residual block, guideline position, practical barriers, implementation plan.",
+      "answer": [
+        "Yes, wherever a neuromuscular blocker is used, as recommended by the 2023 ASA and ESAIC guidelines and the Association of Anaesthetists monitoring standards.",
+        "Residual block (TOF ratio below 0.9) is common without objective monitoring and causes hypoxaemia, aspiration and pulmonary complications.",
+        "Subjective fade detection is unreliable; sugammadex does not remove the need to monitor (under-dosing and re-curarisation occur).",
+        "Barriers: cost, availability, training, perceived nuisance; electromyography-based monitors avoid calibration problems.",
+        "Plan: buy monitors in phases, teach residents, put a 'TOF ratio at extubation' field in the record and audit it."
+      ],
+      "pitfalls": ["Saying sugammadex makes monitoring unnecessary"],
+      "followups": ["How does acceleromyography work?", "What is post-tetanic count used for?"]
+    },
+    {
+      "type": "teaching", "difficulty": 1,
+      "q": "How would you use capnography traces to teach residents in a 30-minute small-group session?",
+      "framework": "Case-based, pattern recognition, deliberate practice and a check of learning.",
+      "answer": [
+        "Start with the normal waveform phases on a whiteboard.",
+        "Show eight to ten real traces from the department's monitors; residents diagnose and propose an action.",
+        "Link each trace to a simulated crisis (oesophageal intubation, bronchospasm, embolism, malignant hyperthermia).",
+        "Finish with a short quiz and a pocket card; review traces at the next morbidity meeting."
+      ],
+      "pitfalls": ["Lecturing physics without clinical traces"],
+      "followups": ["How would you assess whether the session changed practice?"]
+    }
+  ]
+}

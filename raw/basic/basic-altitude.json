@@ -1,0 +1,162 @@
+{
+  "id": "basic-altitude",
+  "domain": "basic",
+  "order": 12,
+  "title": "Altitude physiology and anaesthesia at altitude (with hyperbaric and space notes)",
+  "priority": "should",
+  "summary": "Explain hypobaric hypoxia and acclimatisation, recognise and treat AMS, HACE and HAPE, and adapt anaesthesia, equipment and gas monitoring for hospitals in the hills of the North-East and high-altitude postings.",
+  "highYield": [
+    "**Barometric pressure falls non-linearly with altitude** while the fraction of oxygen stays 20.9%; at the summit of Everest (8,848 m) pressure is about one-third of sea level (Miller Ch 70). Shillong is roughly 1,500 m; Tawang and parts of Sikkim are about 3,000 m or higher; Indian Army postings in Ladakh exceed 3,500-5,000 m.",
+    "**Inspired PO2** = FiO2 x (PB - 47 mmHg). At 1,500 m PB is about 630 mmHg (inspired PO2 about 122 mmHg versus 149 at sea level); at 3,000 m about 525 mmHg (inspired PO2 about 100 mmHg). Values are approximate and vary with latitude and weather.",
+    "**Acclimatisation**: immediate peripheral chemoreceptor-driven hyperventilation (limited at first by respiratory alkalosis, then renal bicarbonate excretion over days allows further hyperventilation); tachycardia and raised cardiac output that settles over days with a lower stroke volume and higher heart rate; rise in haemoglobin over weeks (erythropoietin); increased 2,3-DPG; hypoxic pulmonary vasoconstriction raises pulmonary artery pressure. VO2 max falls about 1% per 100 m above 1,500 m (Miller Ch 70).",
+    "**Acute mountain sickness (AMS)**: headache plus nausea, dizziness, fatigue, usually above 2,500 m, onset 4-12 hours after ascent; prevalence about 25% below 3,000 m and about 50% above 4,000 m; fitness does not protect; diagnosis is clinical (2018 Lake Louise score, which removed sleep disturbance) (Miller Ch 70).",
+    "**AMS prevention**: graded ascent (above 3,000 m increase sleeping altitude by no more than about 300-500 m per day, with a rest day every 3-4 days), 'climb high, sleep low'; acetazolamide 125 mg twice daily is the recommended prophylaxis (Miller Ch 70; Wilderness Medical Society 2024 guideline); dexamethasone is second line. **Treatment**: stop ascent; descent (even about 300 m helps); oxygen; dexamethasone for moderate-severe AMS.",
+    "**HACE**: ataxia, confusion or altered consciousness, vasogenic oedema with corpus callosum microhaemorrhages on MRI; prevalence about 0.3-1%; treat with descent, oxygen to SpO2 above 90%, and dexamethasone 8 mg then 4 mg six-hourly; portable hyperbaric bag if descent is impossible (Miller Ch 70).",
+    "**HAPE**: non-cardiogenic, high-permeability oedema from exaggerated, uneven hypoxic pulmonary vasoconstriction, usually 2-5 days after ascent above 2,500 m; risk factors: rapid ascent, previous HAPE, male sex, respiratory infection, cold, pulmonary hypertension; descent and oxygen are the treatment; nifedipine is the recommended drug adjunct; diuretics are not advised (Miller Ch 70). Highlanders returning after a stay at low altitude can develop 're-entry HAPE'.",
+    "**Variable-bypass vaporizers** deliver roughly constant partial pressure at altitude (the percentage reading rises) so clinical effect is similar; **desflurane vaporizers deliver constant percentage**, so partial pressure falls and the setting must be increased. **Nitrous oxide** becomes less effective in proportion to the fall in pressure (Miller Ch 70).",
+    "**Gas analysers measure partial pressure**; an oxygen analyser calibrated to read 21% at sea level reads about 17.4% in air at 1,500 m unless recalibrated, and floating-bobbin flowmeters under-read at low gas density (errors up to about 21%) (Miller Ch 70). Think in partial pressures (kPa or mmHg) and MAC corrected for barometric pressure.",
+    "**Anaesthetic implications**: higher risk of perioperative hypoxaemia, sensitivity to respiratory depressants (Miller Ch 70 describes a fatal case of postoperative respiratory depression at 4,300 m), reported increased surgical bleeding, slower recovery; supplemental oxygen throughout and after; ketamine is useful in austere settings but may raise pulmonary vascular resistance (caution with HAPE risk); regional anaesthesia preserves acclimatisation responses."
+  ],
+  "deep": [
+    {
+      "h": "Physiology of hypobaric hypoxia",
+      "list": [
+        "**Ventilation**: carotid body hypoxic drive; initial rise limited by hypocapnia and alkalosis; renal compensation over 2-5 days; ventilatory acclimatisation takes about a week at a given altitude; periodic (Cheyne-Stokes) breathing during sleep is common.",
+        "**Oxygen cascade**: lower inspired and alveolar PO2; hyperventilation lowers PaCO2 and so raises alveolar PO2 (alveolar gas equation); diffusion limitation appears on exercise at extreme altitude.",
+        "**Cardiovascular**: early tachycardia, increased cardiac output and blood pressure (sympathetic), then cardiac output returns to baseline over days with lower stroke volume and persistently higher heart rate; blood pressure can remain elevated for weeks (Miller Ch 70).",
+        "**Pulmonary circulation**: hypoxic pulmonary vasoconstriction raises pulmonary pressure; uneven vasoconstriction over-perfuses some capillaries, causing stress failure and HAPE in susceptible people.",
+        "**Haematology**: haemoconcentration in the first days (plasma volume falls), then true erythrocytosis over weeks; chronic mountain sickness (Monge's disease) with excessive erythrocytosis in some long-term residents.",
+        "**Cerebral**: cerebral blood flow rises transiently on ascent; raised intracranial pressure and reduced intracranial compliance may contribute to AMS (Miller Ch 70 recounts the Cummins telemetric ICP study).",
+        "**Population adaptation**: Tibetan and Sherpa highlanders have lower haemoglobin and blunted pulmonary vasoconstriction compared with Andean populations; genetic variants (EPAS1, EGLN1) are implicated."
+      ]
+    },
+    {
+      "h": "AMS, HACE and HAPE compared",
+      "table": {
+        "head": ["Feature", "AMS", "HACE", "HAPE"],
+        "rows": [
+          ["Typical altitude and timing", "Above 2,500 m; 4-12 h after ascent", "Usually above 3,000 m; may follow AMS or appear abruptly", "Above 2,500 m (uncommon below 3,000 m); day 2-5"],
+          ["Key features", "Headache with nausea, anorexia, dizziness, fatigue", "Ataxia, confusion, altered consciousness, coma", "Reduced exercise tolerance, dry then productive cough, breathlessness at rest, crackles, cyanosis, low SpO2"],
+          ["Mechanism", "Uncertain; cerebral swelling and reduced compliance", "Vasogenic oedema, microhaemorrhages", "Exaggerated uneven hypoxic pulmonary vasoconstriction, capillary stress failure"],
+          ["Prevention", "Graded ascent; acetazolamide; dexamethasone second line", "As for AMS", "Graded ascent; nifedipine for those with previous HAPE"],
+          ["Treatment", "Halt ascent, descend if worse, oxygen, dexamethasone", "Immediate descent, oxygen, dexamethasone, hyperbaric bag", "Descent, oxygen, nifedipine; avoid exertion; hyperbaric bag"]
+        ]
+      }
+    },
+    {
+      "h": "Anaesthesia at altitude: practical plan",
+      "list": [
+        "**Preoperative**: ask about time at altitude and acclimatisation, symptoms of AMS, HAPE history, haematocrit and pulmonary hypertension in long-term residents; Miller Ch 70 suggests that, where feasible, unacclimatised patients may benefit from descent before elective surgery.",
+        "**Airway and oxygenation**: lower baseline SpO2 (for example about 92-95% at 1,500-2,000 m in healthy residents, lower above 3,000 m); shorter safe apnoea time; pre-oxygenate well; use supplemental oxygen through to recovery and on the ward after opioids.",
+        "**Drugs**: titrate sedatives and opioids carefully; consider regional anaesthesia to preserve hypoxic ventilatory and cardiovascular responses; ketamine for austere settings, accepting its pulmonary vascular effects.",
+        "**Volatiles**: dose by partial pressure. MAC expressed in kPa is relatively constant; expressed in percent it rises as pressure falls. Many modern monitors display percent calculated from measured partial pressure using an assumed sea-level pressure; know your monitor.",
+        "**Nitrous oxide**: less effective; also expands gas spaces, which matters for patients evacuated by air.",
+        "**Equipment**: recalibrate oxygen analysers to local pressure; be aware of flowmeter under-reading; check vaporizer type; oxygen concentrators produce about 90-95% oxygen and their output is limited.",
+        "**Postoperative**: monitored bed with continuous oximetry; continue oxygen; watch for HAPE in recently arrived patients; mobilise carefully."
+      ]
+    },
+    {
+      "h": "Air transport and aeromedical evacuation",
+      "list": [
+        "Commercial cabins are pressurised to an equivalent altitude of about 1,800-2,400 m (6,000-8,000 ft): PaO2 falls in healthy passengers to roughly 55-65 mmHg; patients with lung disease may need oxygen.",
+        "**Boyle's law**: trapped gas expands about 30% at cabin altitude: pneumothorax must be drained before flight; tracheal tube and catheter cuffs should be filled with saline or pressure-monitored; post-operative bowel, intracranial and intra-ocular gas (after vitreoretinal surgery with SF6 or C3F8) are contraindications to flying until absorbed.",
+        "Relevant to the North-East, where helicopter and fixed-wing evacuation from remote areas and border postings is common."
+      ]
+    },
+    {
+      "h": "Hyperbaric and space environments (brief)",
+      "list": [
+        "**Hyperbaric oxygen**: 2-3 atmospheres absolute in a chamber; dissolved oxygen rises (at 3 ATA breathing 100% oxygen, dissolved oxygen alone approaches resting needs); indications include carbon monoxide poisoning, decompression illness, arterial gas embolism, necrotising soft tissue infection and radiation injury; hazards are barotrauma (ears, sinuses, pneumothorax), oxygen toxicity seizures and fire. Equipment must be chamber-certified; cuffs filled with saline; defibrillation is restricted (Miller Ch 71).",
+        "**Diving and decompression illness**: nitrogen bubbles on ascent; treatment is 100% oxygen and recompression.",
+        "**Space** (Miller Ch 70): microgravity causes fluid shifts, cardiovascular deconditioning, bone and muscle loss; anaesthesia in space remains largely theoretical, with emphasis on regional techniques and ketamine."
+      ]
+    },
+    {
+      "h": "North-East and Indian context",
+      "p": [
+        "NEIGRIHMS sits at about 1,500 m. Patients are referred from higher districts of Arunachal Pradesh, Sikkim and Nagaland, and the region has armed forces and paramilitary personnel posted at high altitude. Faculty should be able to advise on recognising HAPE and HACE in emergency departments, on oxygen supply planning (concentrators and pressure swing adsorption plants), on recalibrating gas analysers, and on research opportunities: local normative SpO2 data, anaesthetic requirements at altitude, and postoperative hypoxaemia in highland populations. The Indian armed forces medical services have extensive experience and published guidance on high-altitude illness."
+      ]
+    }
+  ],
+  "pearls": [
+    "Depth of anaesthesia depends on partial pressure, not percentage: at altitude a desflurane vaporizer under-delivers, a variable-bypass vaporizer does not.",
+    "An oxygen analyser reads partial pressure; uncorrected, it reads about 17.4% in room air at 1,500 m.",
+    "HACE is a clinical diagnosis: ataxia in a trekker with headache is HACE until proven otherwise; descend first.",
+    "Nifedipine and descent for HAPE; acetazolamide for prevention of AMS; dexamethasone for HACE.",
+    "Before flying, drain a pneumothorax, avoid nitrous oxide-filled spaces, and remember intra-ocular gas after retinal surgery."
+  ],
+  "guidelines": [
+    { "name": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Acute Altitude Illness (2024 update)", "year": "2024", "url": "" },
+    { "name": "2018 Lake Louise Acute Mountain Sickness Score (Roach et al., High Alt Med Biol 2018)", "year": "2018", "url": "" }
+  ],
+  "videos": [
+    { "title": "High altitude physiology and acclimatisation", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=high+altitude+physiology+acclimatization+lecture", "kind": "search" },
+    { "title": "HAPE and HACE recognition and treatment", "source": "YouTube search", "url": "https://www.youtube.com/results?search_query=HAPE+HACE+treatment+wilderness+medicine", "kind": "search" }
+  ],
+  "reading": [
+    "Miller's Anesthesia, 10th ed (2025), Ch 70: Clinical Care in Extreme Environments: Physiology at High Altitude and in Space",
+    "Miller's Anesthesia, 10th ed (2025), Ch 71: Clinical Care in Extreme Environments: High Pressure, Immersion, Drowning, Hypo-, and Hyperthermia",
+    "Miller's Anesthesia, 10th ed (2025), Ch 12: Respiratory Physiology and Pathophysiology",
+    "Barash, Cullen and Stoelting's Clinical Anesthesia, 9th ed (2024), Ch 15: Respiratory Function in Anesthesia",
+    "West JB, Schoene RB, Luks AM, Milledge JS. High Altitude Medicine and Physiology",
+    "Nunn and Lumb's Applied Respiratory Physiology: chapters on high altitude and on hyperbaria"
+  ],
+  "questions": [
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "What physiological changes occur when a lowlander travels from Guwahati to Tawang, and how does the body acclimatise?",
+      "framework": "Immediate, days, weeks; system by system; then failure of acclimatisation.",
+      "answer": [
+        "Barometric pressure falls from near sea level to roughly 525 mmHg at about 3,000 m; inspired PO2 falls to about 100 mmHg.",
+        "Immediate: peripheral chemoreceptor hyperventilation, tachycardia, raised cardiac output, hypoxic pulmonary vasoconstriction.",
+        "Days: renal bicarbonate excretion corrects alkalosis and allows ventilation to rise further; plasma volume falls (haemoconcentration); cardiac output returns towards baseline with higher heart rate and lower stroke volume.",
+        "Weeks: erythropoietin-driven increase in red cell mass, increased 2,3-DPG, capillary and mitochondrial changes.",
+        "Failure of acclimatisation presents as AMS, HACE or HAPE."
+      ],
+      "pitfalls": ["Saying FiO2 falls at altitude"],
+      "followups": ["How does acetazolamide help?", "What is chronic mountain sickness?"]
+    },
+    {
+      "type": "case", "difficulty": 3,
+      "q": "A 28-year-old soldier flown down from a 4,500 m post needs a laparotomy at your hospital at 1,500 m. He arrived two days after ascent, is breathless with SpO2 84% on air and has bilateral crackles. How do you proceed?",
+      "framework": "Recognise HAPE versus aspiration or pneumonia, optimise oxygenation, choose technique and timing, plan postoperative care.",
+      "answer": [
+        "Likely HAPE (rapid ascent, onset at day 2, hypoxaemia, crackles) though aspiration, pneumonia and sepsis must be considered; chest radiograph and lung ultrasound, echo for pulmonary pressures if available.",
+        "Descent has already occurred; give oxygen to SpO2 above 90% and rest; consider nifedipine; avoid diuretics in a possibly hypovolaemic surgical patient.",
+        "If surgery cannot wait, prepare for difficult oxygenation: pre-oxygenation with CPAP or HFNO, RSI with haemodynamically stable induction, lung-protective ventilation with PEEP.",
+        "Avoid nitrous oxide; volatiles blunt hypoxic vasoconstriction modestly, which may help pulmonary pressures but worsen shunt; monitor closely.",
+        "Postoperatively: ICU or HDU, oxygen, careful opioid-sparing analgesia (regional techniques), and watch for resolution, which is usually rapid with oxygen."
+      ],
+      "pitfalls": ["Treating HAPE as cardiogenic oedema with diuretics"],
+      "followups": ["Would you use ketamine?", "How does the gas analyser reading need interpreting at 1,500 m?"]
+    },
+    {
+      "type": "viva", "difficulty": 2,
+      "q": "How do vaporizers, flowmeters and gas analysers behave at altitude?",
+      "framework": "Partial pressure principle; each device in turn.",
+      "answer": [
+        "Variable-bypass vaporizers produce a saturated vapour at a pressure set by temperature, so they deliver about the same partial pressure; the percentage rises as ambient pressure falls; clinical effect is similar.",
+        "Desflurane vaporizers meter a set percentage, so partial pressure falls; increase the dial setting to achieve the target partial pressure.",
+        "Floating-bobbin flowmeters are density-dependent at higher flows and under-read at altitude (errors up to about 21%).",
+        "Gas analysers sense partial pressure; displayed percentages depend on the assumed barometric pressure; recalibrate locally.",
+        "Nitrous oxide at a given percentage is less potent because its partial pressure is lower."
+      ],
+      "pitfalls": ["Saying all vaporizers under-deliver"],
+      "followups": ["What is MAC in kPa?"]
+    },
+    {
+      "type": "admin", "difficulty": 2,
+      "q": "How would you prepare a district hospital in the hills of Meghalaya or Arunachal to manage altitude-related emergencies and safe anaesthesia?",
+      "framework": "People, protocols, equipment, oxygen, referral and transport.",
+      "answer": [
+        "Training of emergency and anaesthesia staff in recognising AMS, HACE and HAPE and in low-oxygen anaesthesia.",
+        "Simple protocols for oxygen therapy, dexamethasone and nifedipine use, and criteria for referral.",
+        "Reliable oxygen: concentrators or pressure swing adsorption plant with cylinder back-up; pulse oximeters everywhere.",
+        "Equipment calibrated for local pressure; draw-over capability for power or gas failure.",
+        "Clear referral pathways with road and air evacuation, including pre-flight checks (pneumothorax, gas-filled spaces)."
+      ],
+      "pitfalls": ["Ignoring oxygen supply logistics"],
+      "followups": ["What research question would you ask in this setting?"]
+    }
+  ]
+}
