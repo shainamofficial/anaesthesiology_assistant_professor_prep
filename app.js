@@ -61,7 +61,8 @@
   }
 
   /* ---------- map ---------- */
-  var mapFilter = 'all', mapMode = 'graph';
+  var SMALL = window.matchMedia ? window.matchMedia('(max-width: 700px)') : { matches: false };
+  var mapFilter = 'all', mapMode = SMALL.matches ? 'grid' : 'graph';
   function renderMap() {
     var all = []; IDX.domains.forEach(function (d) { all = all.concat(d.topics); });
     var strong = all.filter(function (t) { return store.conf[t.id] === 3; }).length;
@@ -255,6 +256,7 @@
     var d = dom(did) || IDX.domains[0];
     var side = '<nav class="side" aria-label="Domains">' + IDX.domains.map(function (x) { return '<a href="#scan-' + x.id + '" class="' + (x.id === d.id ? 'on' : '') + '"><span>' + esc(x.title) + '</span><span class="mono">' + x.topics.length + '</span></a>'; }).join('') + '</nav>';
     view.innerHTML = '<div class="stack"><h1>Scan</h1><p class="lead">The 60-second version of each topic. Read down the cards for fast revision; open a title for the full deep dive.</p></div><div class="split">' + side + '<div class="stack" id="scan-body"><p class="loading">Loading…</p></div></div>';
+    var on = view.querySelector('.side a.on'); if (on && on.parentNode.scrollWidth > on.parentNode.clientWidth) on.parentNode.scrollLeft = on.offsetLeft - 14;
     loadDomain(d.id).then(function (data) {
       var body = document.getElementById('scan-body'); if (!body) return;
       var ts = data.topics.filter(function (t) { return !scanMust || t.priority === 'must'; });
@@ -291,13 +293,14 @@
       view.innerHTML = '<p class="crumb"><a href="#map">Map</a> / <a href="#scan-' + d.id + '">' + esc(d.title) + '</a></p>' +
         '<div class="stack"><div class="row spread"><h1>' + esc(t.title) + '</h1>' + confCtl(t.id) + '</div><p class="lead"><i class="pri ' + t.priority + '"></i> ' + PRI[t.priority] + ' · ' + fmt(t.summary) + '</p></div>' +
         '<div class="topic"><div class="prose">' +
+        '<details class="toc-m"><summary>On this page</summary><nav aria-label="On this page">' + toc.slice(1).join('') + '</nav></details>' +
         '<section class="box" id="s-hy"><h2>High-yield in 60 seconds</h2>' + ul(t.highYield) + '</section>' + secs +
         (t.pearls.length ? '<section class="box pearls" id="s-pe"><h2>Viva pearls and traps</h2>' + ul(t.pearls) + '</section>' : '') +
         '<section id="s-res">' + (t.guidelines.length ? '<h2>Guidelines and key sources</h2>' + linkList(t.guidelines) : '') +
         (t.videos.length ? '<h2>Videos</h2>' + linkList(t.videos, true) : '') +
         (t.reading.length ? '<h2>Read further</h2>' + ul(t.reading) : '') + '</section>' +
         '<section id="s-q"><h2>Interview questions on this topic</h2><p class="muted">Answer aloud first, then open the model answer.</p>' + t.questions.map(function (q) { return qCard(q, false); }).join('') + '</section>' +
-        '<div class="row spread">' + (i > 0 ? '<a class="btn" href="#t-' + list[i - 1].id + '">← ' + esc(list[i - 1].title) + '</a>' : '<span></span>') + (i < list.length - 1 ? '<a class="btn" href="#t-' + list[i + 1].id + '">' + esc(list[i + 1].title) + ' →</a>' : '') + '</div>' +
+        '<div class="row spread prev-next">' + (i > 0 ? '<a class="btn" href="#t-' + list[i - 1].id + '">← ' + esc(list[i - 1].title) + '</a>' : '<span></span>') + (i < list.length - 1 ? '<a class="btn" href="#t-' + list[i + 1].id + '">' + esc(list[i + 1].title) + ' →</a>' : '') + '</div>' +
         '</div><aside class="toc">' + toc.join('') + '</aside></div>';
       window.scrollTo(0, 0);
     });
@@ -460,7 +463,7 @@
   view.addEventListener('click', function (e) {
     var b = e.target.closest('button,a[data-jump]'); if (!b) return;
     var d = b.dataset;
-    if (d.jump) { e.preventDefault(); var el = document.getElementById(d.jump); if (el) el.scrollIntoView(); return; }
+    if (d.jump) { e.preventDefault(); var el = document.getElementById(d.jump), tm = b.closest('.toc-m'); if (tm) tm.open = false; if (el) el.scrollIntoView(); return; }
     if (d.conf) { var k = +d.conf; store.conf[d.topic] = store.conf[d.topic] === k ? 0 : k; save(); b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', store.conf[d.topic] === +x.dataset.conf); }); return; }
     if (d.rate) { var r = +d.rate, cur = (store.q[d.q] || {}).r; if (cur === r) delete store.q[d.q]; else store.q[d.q] = { r: r, t: Date.now() }; save(); var nr = (store.q[d.q] || {}).r || 0; b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', nr === +x.dataset.rate); }); var card = b.closest('details.q'); if (card) card.className = 'q r' + nr; return; }
     if (d.mapf) { mapFilter = d.mapf; render(); return; }
@@ -494,9 +497,29 @@
   }
   sb.addEventListener('focus', function () { if (IDX) loadAll().then(doSearch); });
   sb.addEventListener('input', doSearch);
-  sr.addEventListener('click', function () { sr.hidden = true; sb.value = ''; });
-  document.addEventListener('click', function (e) { if (!e.target.closest('.search')) sr.hidden = true; });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') sr.hidden = true; });
+  var topEl = document.querySelector('.top'), st = document.getElementById('search-toggle');
+  function setSearch(on) { topEl.classList.toggle('searching', on); st.setAttribute('aria-expanded', on); if (on) sb.focus(); else sr.hidden = true; }
+  st.addEventListener('click', function () { setSearch(!topEl.classList.contains('searching')); });
+  sr.addEventListener('click', function () { sr.hidden = true; sb.value = ''; setSearch(false); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.search') && !e.target.closest('#search-toggle')) { sr.hidden = true; if (topEl.classList.contains('searching')) setSearch(false); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { sr.hidden = true; if (topEl.classList.contains('searching')) { setSearch(false); st.focus(); } } });
+
+  /* ---------- small screens ---------- */
+  // Label table cells with their column heading so wide tables can stack into cards on phones.
+  function labelTables() {
+    view.querySelectorAll('table:not([data-lab])').forEach(function (tb) {
+      tb.setAttribute('data-lab', '');
+      var hs = Array.prototype.map.call(tb.querySelectorAll('thead th'), function (th) { return th.textContent.trim(); });
+      var cols = hs.length || (tb.rows[0] ? tb.rows[0].cells.length : 0);
+      if (cols < 3) return;
+      tb.classList.add('stack-sm');
+      if (hs.length) Array.prototype.forEach.call(tb.tBodies[0] ? tb.tBodies[0].rows : [], function (tr) { Array.prototype.forEach.call(tr.cells, function (td, k) { if (hs[k]) td.setAttribute('data-label', hs[k]); }); });
+    });
+  }
+  if (window.MutationObserver) new MutationObserver(labelTables).observe(view, { childList: true, subtree: true });
+  var tt = document.getElementById('to-top'), ttRaf = 0;
+  window.addEventListener('scroll', function () { if (ttRaf) return; ttRaf = requestAnimationFrame(function () { ttRaf = 0; tt.hidden = window.scrollY < 900; }); }, { passive: true });
+  tt.addEventListener('click', function () { window.scrollTo(0, 0); view.focus({ preventScroll: true }); });
 
   getJSON('data/index.json').then(function (d) { IDX = d; render(); }).catch(function () { view.innerHTML = '<p class="empty">The syllabus could not be loaded. Reload the page to try again.</p>'; });
 })();
